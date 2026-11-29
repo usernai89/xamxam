@@ -420,6 +420,11 @@ button.kpi:disabled{opacity:1;cursor:default}
 .rap-steps{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
 .rap-self summary{cursor:pointer;color:var(--link)}
 .redo-sample{border-left:3px solid var(--line);padding-left:10px}
+.clist .lvl-h{margin:10px 0 2px;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.clist .lvl-h:first-child{margin-top:0}
+.lvl-tag{display:inline-grid;place-items:center;width:1.5em;height:1.5em;margin-right:6px;border-radius:50%;background:var(--surface2);font-size:.75em;font-weight:700;vertical-align:.1em}
+.flash .spread{flex-wrap:wrap}
+.badge.lvl{white-space:nowrap}
 .learn-row .rs-t strong{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3}
 @media (min-width:1100px){.learn-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px}}
 .wk-list{display:flex;flex-direction:column;gap:14px}
@@ -1565,9 +1570,9 @@ function scopeLabel(scope){
 function liveCards(scope){ return Object.values(S.cards).filter(c=>isLive(c) && inScope(c,scope)); }
 function counts(scope){
   const t=now(), end=dayStart(t)+DAY, today=S.stats.days[dayKey()]||{n:0,r:0};
-  let rev=0, lrn=0, nw=0, late=0; const dk=dayKey();
-  for(const c of liveCards(scope)){
-    if(c.srs.state==='new'){ if(c.later!==dk) nw++; }
+  let rev=0, lrn=0, nw=0, late=0; const dk=dayKey(); const cs=liveCards(scope), open=lvlGate(cs);
+  for(const c of cs){
+    if(c.srs.state==='new'){ if(c.later!==dk && open(c)) nw++; }
     else if(isLearning(c)){ if(c.srs.due<=end) lrn++; }
     else if(c.srs.due<end){ rev++; if(c.srs.due<end-DAY) late++; }
   }
@@ -1751,7 +1756,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 63; // à changer avec VERSION dans sw.js
+const APP_VER = 64; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -1802,6 +1807,20 @@ const AI_PLANS=`Plans de réponse, dans cet ordre, en gardant seulement les rubr
 - Une classification : son nom, puis chaque classe avec ses critères, dans l'ordre du texte.
 - Un mécanisme : les étapes numérotées « 1. », « 2. »… dans l'ordre de cause à effet.`;
 const AI_JSON="Si ta réponse est limitée en longueur, écris moins d'éléments mais rends un tableau JSON complet et valide (crochets et accolades fermés) ; on te demandera la suite si besoin. Pas de commentaire avant ni après le tableau.";
+// ---------- Niveaux de lecture : 1 = en gros (grandes lignes), 2 = en profondeur, 3 = plus en profondeur ----------
+const LVL_NAME={1:'Lecture 1 · en gros', 2:'Lecture 2 · en profondeur', 3:'Lecture 3 · plus en profondeur'};
+const lvlOf = c => (c && [1,2,3].includes(c.lvl)) ? c.lvl : 2; // carte sans niveau : rangée au milieu
+const byLvl = list => list.map((c,i)=>[c,i]).sort((a,b)=>lvlOf(a[0])-lvlOf(b[0]) || a[1]-b[1]).map(x=>x[0]); // du général au détail, ordre gardé
+function lvlGate(cards){ // une nouvelle carte d'un niveau n'arrive qu'une fois découvertes celles des niveaux plus généraux de la même leçon
+  const min={}; for(const c of cards) if(c && c.srs && c.srs.state==='new' && c.lvl && c.chap) min[c.chap]=Math.min(min[c.chap]||9, c.lvl);
+  return c => !c.lvl || !c.chap || c.lvl<=(min[c.chap]||9);
+}
+function cardListGrouped(list, grouped){ // liste des cartes d'une leçon, rangée par niveau de lecture
+  if(!grouped) return list.map(cardRow).join('');
+  let prev=null, out=''; for(const c of list){ const k=c.lvl||4; if(k!==prev){ out+=`<p class="lvl-h">${k===4?'Sans niveau de lecture':LVL_NAME[k]}</p>`; prev=k; } out+=cardRow(c); }
+  return out;
+}
+const rapMaxLvl = id => Math.min(3, ((rapOf(id)||{}).n||0)+1); // rappel 1 : en gros ; rappel 2 : + en profondeur ; ensuite tout
 function cardRules(o){ // règles des questions et des réponses : création des cartes et réécriture (o.redo)
   return `Les questions :
 - Elles suivent les objectifs : reprends leur verbe (définir, décrire, citer, expliquer, classer…) et leur sujet. Rien en dehors des objectifs, pas de question sur un détail isolé.
@@ -1810,6 +1829,11 @@ function cardRules(o){ // règles des questions et des réponses : création des
 ${o.redo?"":"- Si un objectif porte sur plusieurs éléments (plusieurs douleurs, plusieurs signes, plusieurs syndromes…), fais une carte par élément, chacune complète.\n"}${o.redo?"- Avant tout, faire comprendre : si la leçon explique le pourquoi de la carte, la réponse le donne, sur une ligne « **Pourquoi** : … ». La compréhension mène à la mémorisation.\n":"- Avant tout, faire comprendre : quand la leçon explique un mécanisme ou une logique, au moins une carte de l\'objectif demande le pourquoi (« Pourquoi… ? », « Explique… »). La compréhension mène à la mémorisation.\n"}- Texte à trous : dans "front", entoure 1 ou 2 mots-clés avec {{ et }} ; "back" donne une courte explication tirée de la leçon.
 - QCM : 4 ou 5 propositions dans "choices", une ou plusieurs justes ; "answer" = liste des indices (à partir de 0) de TOUTES les bonnes propositions ; "back" explique pourquoi, avec ce que dit la leçon.
 - ${o.hint?'"hint" : une astuce pour retenir ce que dit la leçon (moyen mnémotechnique, analogie ou mini-histoire de 1 à 2 phrases, en tutoyant ; exemples du quotidien sénégalais bienvenus), sans ajouter de connaissance médicale absente de la leçon.':'"hint" : chaîne vide.'}
+
+Niveaux de lecture ("lvl"), du général au détail, comme trois lectures successives de la leçon :
+- 1 = première lecture, en gros : les grandes lignes, ce qui est marquant (la définition, l'idée principale, les signes majeurs, le plan général). Chaque objectif a au moins une carte de niveau 1.
+- 2 = deuxième lecture, en profondeur : les caractéristiques, le mécanisme, les étapes, les valeurs principales.
+- 3 = troisième lecture, plus en profondeur : les détails, les exceptions, les formes particulières, les chiffres précis, les diagnostics différentiels, les pièges.
 
 Les réponses ("back") : complètes, ordonnées, rangées, classées. JAMAIS un bloc de texte.
 - Complètes : tout ce que la leçon dit pour répondre à la question, sans rien couper ni trop résumer.
@@ -1848,11 +1872,12 @@ Méthode, dans cet ordre :
 2. Pour chaque objectif, dans l'ordre du cours, écris toutes les cartes nécessaires pour l'atteindre, et seulement celles-là : une carte par notion à retenir (définition, classification, signe, mécanisme, valeur, étiologie, conduite à tenir). Un objectif simple donne 1 ou 2 cartes, un objectif riche en donne davantage. Tous les objectifs sont couverts ; pas de doublon, pas de carte de remplissage, rien en dehors des objectifs. Reprends les définitions, les classifications, les chiffres et les formulations de la leçon mot pour mot, ou de très près si une reformulation est nécessaire. Ne contredis jamais la leçon et n'en change pas les valeurs.
 3. Utilise SEULEMENT ce qui est écrit dans la leçon : aucune notion, aucun chiffre, aucun nom, aucun exemple ni aucune recommandation qui n'y figure pas, même si tu le sais exact. Chaque réponse doit pouvoir se retrouver dans la leçon. Si la leçon ne traite pas un objectif, ne l'invente pas : passe-le.
 4. Dans chaque carte, "obj" rappelle l'objectif qu'elle sert : son numéro puis quelques mots, par exemple « 2. Décrire les signes du syndrome pyramidal ». Toutes les cartes d'un même objectif portent exactement le même "obj".
+5. Donne à chaque carte son niveau de lecture "lvl" (1, 2 ou 3, expliqué plus bas) et range le tableau du général au détail : d'abord toutes les cartes de niveau 1, dans l'ordre des objectifs, puis celles de niveau 2, puis celles de niveau 3.${o.maxLvl&&o.maxLvl<3?'\nPour ce test, écris seulement des cartes de niveau '+(o.maxLvl===1?'1 (en gros).':'1 et 2.'):''}
 
 ${cardRules(o)}
 
 Réponds uniquement avec un tableau JSON, sans texte autour ni balises de code, de cette forme. ${AI_JSON}
-[{"obj":"1. …","type":"qa","front":"…","back":"**…** : …\\n\\n**Rubrique** : …\\n**Rubrique** :\\n- …\\n- …","hint":"…"},{"obj":"1. …","type":"cloze","front":"… {{mot-clé}} …","back":"…","hint":"…"},{"obj":"2. …","type":"qcm","front":"…","choices":["…","…","…","…"],"answer":[0,2],"back":"A. Vrai : …\\nB. Faux : …\\nC. Vrai : …\\nD. Faux : …","hint":"…"}]`;
+[{"obj":"1. …","lvl":1,"type":"qa","front":"…","back":"**…** : …\\n\\n**Rubrique** : …\\n**Rubrique** :\\n- …\\n- …","hint":"…"},{"obj":"1. …","lvl":2,"type":"cloze","front":"… {{mot-clé}} …","back":"…","hint":"…"},{"obj":"2. …","lvl":3,"type":"qcm","front":"…","choices":["…","…","…","…"],"answer":[0,2],"back":"A. Vrai : …\\nB. Faux : …\\nC. Vrai : …\\nD. Faux : …","hint":"…"}]`;
 }
 function buildLessonPrompt(chapId){
   const ctx=chapCtx(chapId); const notes=(S.notes[chapId]||{}).text||'';
@@ -1902,7 +1927,7 @@ function normalizeGenerated(arr){
     const front=String(get(x,'front','question','recto','enonce','q')).trim(); if(!front) continue;
     let backV=get(x,'back','verso','explication','explanation','reponse','answer_text','correction');
     if(!backV && type!=='qcm' && typeof x.answer==='string') backV=x.answer;
-    const c={type, front, back:shapeBack(String(backV).trim()), hint:String(get(x,'hint','astuce','mnemo','mnemotechnique')).trim(), obj:String(get(x,'obj','objectif','objective')).trim().slice(0,160), rid:String(get(x,'id','carte','card')).trim(), choices:[], answer:[]};
+    const c={type, front, back:shapeBack(String(backV).trim()), hint:String(get(x,'hint','astuce','mnemo','mnemotechnique')).trim(), obj:String(get(x,'obj','objectif','objective')).trim().slice(0,160), rid:String(get(x,'id','carte','card')).trim(), lvl:Math.max(0,Math.min(3,parseInt(get(x,'lvl','niveau','level','lecture'),10)||0)), choices:[], answer:[]};
     if(type==='qcm'){
       c.choices=Array.isArray(choicesRaw)?choicesRaw.map(s=>String(s).replace(/^\s*[A-Fa-f][.)]\s+/,'').trim()).filter(Boolean).slice(0,6):[];
       let ans=get(x,'answer','answers','bonnes','correct','reponses');
@@ -2142,7 +2167,7 @@ function weekSheet(){
 function chapterSheet(id){
   const c=CH[id]; if(!c) return sheetTop('Chapitre')+'<p>Chapitre introuvable.</p>';
   const s=SUBS[c.sub], st=statusOf(id), note=(S.notes[id]||{}).text||'';
-  const cards=Object.values(S.cards).filter(x=>x.chap===id).sort((a,b)=>(a.created||0)-(b.created||0));
+  const cards=Object.values(S.cards).filter(x=>x.chap===id).sort((a,b)=>((a.lvl||4)-(b.lvl||4))||((a.created||0)-(b.created||0)));
   const cnt=counts('c:'+id), long=noteLong(note);
   const allCards=UI.chapAll===id || cards.length<=CARDS_SHOW+2;
   return sheetTop(s.name+' · '+c.n+'/'+s.all.length)+`
@@ -2160,7 +2185,7 @@ function chapterSheet(id){
      <div class="row" style="margin-top:10px"><button class="btn btn-soft" style="flex:1" data-act="ant-open" data-id="${id}">Me tester (sans enregistrer)</button><button class="btn btn-soft" style="flex:1" data-act="gen-for" data-id="${id}">Préparer des cartes</button></div>
    </section>
    <section class="panel" id="chapCards"><div class="section-title"><h3>Cartes${cards.length?' <span class="small muted">· '+cards.length+'</span>':''}</h3><div class="row" style="gap:4px">${cards.length?`<button class="btn btn-ghost" data-act="share-chap" data-id="${id}">Partager</button>`:''}<button class="btn btn-ghost" data-act="edit-card" data-chap="${id}">${I.plus} Ajouter</button></div></div>
-     ${cards.length?`<div class="clist">${(allCards?cards:cards.slice(0,CARDS_SHOW)).map(cardRow).join('')}</div>${cards.length>CARDS_SHOW+2?`<button class="btn btn-ghost" style="width:100%;margin-top:8px" data-act="chap-cards" data-id="${id}">${allCards?'Réduire la liste':'Voir les '+cards.length+' cartes'}</button>`:''}`:'<p class="muted small">Pas encore de carte pour ce chapitre.</p>'}
+     ${cards.length?`<div class="clist">${cardListGrouped(allCards?cards:cards.slice(0,CARDS_SHOW), cards.some(x=>x.lvl))}</div>${cards.length>CARDS_SHOW+2?`<button class="btn btn-ghost" style="width:100%;margin-top:8px" data-act="chap-cards" data-id="${id}">${allCards?'Réduire la liste':'Voir les '+cards.length+' cartes'}</button>`:''}`:'<p class="muted small">Pas encore de carte pour ce chapitre.</p>'}
      ${cards.some(redoPending)?`<button class="btn btn-soft" style="width:100%;margin-top:8px" data-act="redo-open" data-id="${id}">Refaire ces cartes avec les nouvelles règles (${cards.filter(redoPending).length})</button>`:''}
    </section>
    ${readyPanel(id)}
@@ -2441,6 +2466,7 @@ function editorSheet(){
   return sheetTop(isNew?'Nouvelle carte':'Modifier la carte')+`
    <label class="field">Chapitre<select id="edChap" data-input="ed" data-f="chap">${scopeOptions(c.chap,true)}</select></label>
    <div class="seg" role="group" aria-label="Type">${types.map(([k,l])=>`<button data-act="ed-type" data-t="${k}" aria-pressed="${c.type===k}">${l}</button>`).join('')}</div>
+   <div class="field"><span>Niveau de lecture <span class="field-hint">Du général au détail : les révisions commencent par la lecture 1.</span></span><div class="seg" role="group" aria-label="Niveau de lecture">${[[1,'1 · En gros'],[2,'2 · Profond'],[3,'3 · Plus profond']].map(([v,l])=>`<button data-act="ed-lvl" data-v="${v}" aria-pressed="${c.lvl===v}">${l}</button>`).join('')}</div></div>
    <label class="field">${c.type==='cloze'?'Texte (mets les mots à cacher entre {{ }})':'Question'}<textarea id="edFront" data-input="ed" data-f="front" placeholder="${esc(ph)}">${esc(c.front)}</textarea></label>
    ${c.type==='cloze'?`<button class="btn btn-soft" data-act="ed-wrap">Cacher le texte sélectionné</button>`:''}
    ${c.type==='qcm'?`<div class="field"><span>Propositions <span class="field-hint">Coche toutes les bonnes réponses.</span></span>
@@ -2486,20 +2512,19 @@ function startSession(mode, scope, opt){
   if(mode==='srs'){
     const c=counts(scope); const end=dayStart(t)+DAY;
     const lrn=cards.filter(x=>isLearning(x)&&x.srs.due<=end).sort((a,b)=>a.srs.due-b.srs.due);
-    const rev=shuffle(cards.filter(x=>x.srs.state==='review'&&x.srs.due<end)).sort((a,b)=>a.srs.due-b.srs.due).slice(0,c.rev); // les plus en retard d'abord
-    const dk=dayKey(); const nw=cards.filter(x=>x.srs.state==='new'&&x.later!==dk).sort((a,b)=>(a.created||0)-(b.created||0)).slice(0,c.nw);
-    // on intercale les nouvelles parmi les révisions
-    const mixed=[]; const step=nw.length?Math.max(1,Math.floor(rev.length/nw.length)):0; let ni=0;
-    rev.forEach((r,i)=>{ mixed.push(r); if(step && (i+1)%step===0 && ni<nw.length) mixed.push(nw[ni++]); });
-    while(ni<nw.length) mixed.push(nw[ni++]);
-    queue=lrn.filter(x=>x.srs.due<=t).concat(opt.minutes?rev.concat(nw):mixed);
+    const rev=byLvl(shuffle(cards.filter(x=>x.srs.state==='review'&&x.srs.due<end)).sort((a,b)=>a.srs.due-b.srs.due).slice(0,c.rev)); // les plus en retard, rangées du général au détail
+    const dk=dayKey(), open=lvlGate(cards); const nw=cards.filter(x=>x.srs.state==='new'&&x.later!==dk&&open(x)).sort((a,b)=>lvlOf(a)-lvlOf(b)||(a.created||0)-(b.created||0)).slice(0,c.nw);
+    // du général au détail : lecture 1, puis 2, puis 3 ; à chaque niveau, les nouvelles intercalées parmi les révisions
+    const mixed=[]; for(const lv of [1,2,3]){ const rv=rev.filter(x=>lvlOf(x)===lv), nv=nw.filter(x=>lvlOf(x)===lv); const step=nv.length?Math.max(1,Math.floor(rv.length/nv.length)):0; let ni=0;
+      rv.forEach((r,i)=>{ mixed.push(r); if(step && (i+1)%step===0 && ni<nv.length) mixed.push(nv[ni++]); }); while(ni<nv.length) mixed.push(nv[ni++]); }
+    queue=lrn.filter(x=>x.srs.due<=t).concat(opt.minutes?byLvl(rev.concat(nw)):mixed);
     SESS={mode, scope, queue:queue.map(x=>x.id), later:lrn.filter(x=>x.srs.due>t).map(x=>x.id), done:0, ok:0, start:t, shown:0, total:queue.length+lrn.filter(x=>x.srs.due>t).length, missed:[]};
     if(opt.minutes){ SESS.limit=opt.minutes*MIN; SESS.minutes=opt.minutes; }
   } else {
     if(mode==='hard') cards=cards.filter(isHard);
     if(mode==='recent'){ const lim=t-7*DAY; cards=cards.filter(c=>(c.created||0)>lim); }
     if(mode==='list'){ const ids=new Set(opt.ids||[]); cards=cards.filter(c=>ids.has(c.id)); }
-    queue=shuffle(cards.slice()).map(x=>x.id);
+    queue=byLvl(shuffle(cards.slice())).map(x=>x.id);
     SESS={mode, scope, queue, later:[], done:0, ok:0, start:t, shown:0, total:queue.length, missed:[], seen:new Set()};
   }
   if(!SESS.queue.length && !SESS.later.length){ toast('Rien à réviser dans cette sélection.'); SESS=null; return; }
@@ -2556,7 +2581,7 @@ function paintSession(anim){
    <p class="sess-where">${esc(where)}</p>
    <div class="sess-grid"><div class="sess-main">
    <article class="flash ${cur.revealed?'rev':''} ${anim&&S.prefs.anim!=='none'?'anim-'+S.prefs.anim:''}" id="flash">
-     <div class="spread"><p class="eyebrow">${ch?esc(SUBS[ch.sub].name)+' · '+esc(ch.title):(c.syn&&SYN_BY[c.syn]?'Syndromes · '+esc(SYN_SYS[SYN_BY[c.syn].sys]):c.tri&&TRI_BY[c.tri]?'Triades · '+esc(TRI_SYS[TRI_BY[c.tri].sys]):c.exa&&EXA_BY[c.exa]?'Examen clinique · '+esc(EXA_SYS[EXA_BY[c.exa].sys]):c.eng&&ENG_BY[c.eng]?'Anglais médical · '+esc(ENG_BY[c.eng].n):c.sch&&SCH_BY[c.sch]?"Analyse d'images · "+esc(SCH_BY[c.sch].n):'Sans chapitre')}</p><span class="fl-kind">${kind}</span>${cur.disc?'<span class="badge new">Nouvelle · à découvrir</span>':''}${c.example?'<span class="badge ex">Exemple</span>':''}${c.exam?'<span class="badge">'+esc(annLabel(c.exam))+'</span>':''}</div>
+     <div class="spread"><p class="eyebrow">${ch?esc(SUBS[ch.sub].name)+' · '+esc(ch.title):(c.syn&&SYN_BY[c.syn]?'Syndromes · '+esc(SYN_SYS[SYN_BY[c.syn].sys]):c.tri&&TRI_BY[c.tri]?'Triades · '+esc(TRI_SYS[TRI_BY[c.tri].sys]):c.exa&&EXA_BY[c.exa]?'Examen clinique · '+esc(EXA_SYS[EXA_BY[c.exa].sys]):c.eng&&ENG_BY[c.eng]?'Anglais médical · '+esc(ENG_BY[c.eng].n):c.sch&&SCH_BY[c.sch]?"Analyse d'images · "+esc(SCH_BY[c.sch].n):'Sans chapitre')}</p><span class="fl-kind">${kind}</span>${c.lvl&&LVL_NAME[c.lvl]?'<span class="badge lvl">'+LVL_NAME[c.lvl]+'</span>':''}${cur.disc?'<span class="badge new">Nouvelle · à découvrir</span>':''}${c.example?'<span class="badge ex">Exemple</span>':''}${c.exam?'<span class="badge">'+esc(annLabel(c.exam))+'</span>':''}</div>
      ${img('front')}${front}${back}
    </article>
    ${cur.revealed?`<div class="tools">${AI.sample?`<button class="btn btn-ghost" data-act="explain">${I.spark} Expliquer</button>`:''}${c.tmp?'<span class="small muted" style="align-self:center">Carte temporaire : elle ne sera pas enregistrée.</span>':`<button class="btn btn-ghost" data-act="sess-edit">${I.pen} Modifier</button>${c.srs.state==='new'&&s.mode==='srs'?'<button class="btn btn-ghost" data-act="sess-later">Pas aujourd\'hui</button>':''}<button class="btn btn-ghost" data-act="sess-suspend">Retirer de mes révisions</button>`}</div>`:''}
@@ -2658,7 +2683,8 @@ async function generate(){
 }
 function saveGenerated(){ // les cartes de Claude vont directement dans la leçon, sans étape de relecture
   const g=UI.gen; const ids=[];
-  for(const r of (g.results||[])){ if(r.off) continue; const c=newCard({chap:g.chap, type:r.type, front:r.front, back:r.back, hint:r.hint||'', obj:r.obj||'', choices:r.choices||[], answer:r.answer||[]}); saveCard(c); ids.push(c.id); }
+  const base=now(); let k=0; // créées du général au détail : les nouvelles cartes arrivent dans cet ordre
+  for(const r of byLvl((g.results||[]).filter(r=>!r.off))){ const c=newCard({chap:g.chap, type:r.type, front:r.front, back:r.back, hint:r.hint||'', obj:r.obj||'', lvl:r.lvl||0, redo:REDO_V, created:base+(k++)*10, choices:r.choices||[], answer:r.answer||[]}); saveCard(c); ids.push(c.id); }
   if(g.chap && statusOf(g.chap)===0) setStatus(g.chap,1);
   g.results=null; g.saved=ids.length?{ids, chap:g.chap}:null; updateDueDot();
   toast(ids.length?plural(ids.length,'carte')+' ajoutée'+(ids.length>1?'s':'')+' à la leçon':'Aucune carte à ajouter.', 3200); rerender();
@@ -2682,10 +2708,10 @@ function objGroups(cards){ // regroupe les cartes par objectif du cours (champ �
   return [...m.values()];
 }
 function genSavedList(cs){
-  const li=c=>`<li>${esc(plain(c.front).slice(0,160))}</li>`, gs=objGroups(cs);
+  const li=c=>`<li>${c.lvl?`<span class="lvl-tag" title="${LVL_NAME[c.lvl]}">${c.lvl}</span>`:''}${esc(plain(c.front).slice(0,160))}</li>`, gs=objGroups(cs);
   if(!gs.length) return `<ol class="gen-saved">${cs.map(li).join('')}</ol>`;
   const loose=cs.filter(c=>!String(c.obj||'').trim()); if(loose.length) gs.push({t:'Autres cartes', cards:loose});
-  return `<p class="eyebrow" style="margin:0">${plural(gs.length-(loose.length?1:0),'objectif')} du cours</p>
+  return `<p class="eyebrow" style="margin:0">${plural(gs.length-(loose.length?1:0),'objectif')} du cours</p>${cs.some(c=>c.lvl)?'<p class="small muted" style="margin:0">Niveaux de lecture : 1 en gros, 2 en profondeur, 3 plus en profondeur. Tes révisions suivent cet ordre.</p>':''}
     <ol class="obj-groups">${gs.map(g=>`<li><strong>${esc(g.t)}</strong> <span class="small muted">· ${plural(g.cards.length,'carte')}</span><ul>${g.cards.map(li).join('')}</ul></li>`).join('')}</ol>`;
 }
 function objDoneHTML(oAll, oMiss){ // fin du test : les objectifs à revoir
@@ -2695,7 +2721,7 @@ function objDoneHTML(oAll, oMiss){ // fin du test : les objectifs à revoir
     <ul class="obj-miss">${oMiss.map(g=>`<li><strong>${esc(g.t)}</strong> <span class="small muted">· ${plural(g.cards.length,'carte ratée','cartes ratées')}</span></li>`).join('')}</ul></section>`;
 }
 // ---------- Refaire mes cartes : même carte, mêmes jours de révision ; nouvelle question et nouvelle réponse ----------
-const REDO_V=1, REDO_BATCH=20;
+const REDO_V=2, REDO_BATCH=20; // 2 : avec les niveaux de lecture
 const redoEligible = c => !!(c && !c.tmp && !c.example && CH[c.chap] && !c.syn && !c.tri && !c.exa && !c.eng && !c.sch && !c.exam);
 const redoPending = c => redoEligible(c) && (c.redo||0)<REDO_V;
 function redoMods(){ // matières qui ont des cartes ; la sémiologie d'abord
@@ -2732,17 +2758,18 @@ Méthode :
 1. Relève les objectifs de la leçon : ceux qui sont écrits (« Objectifs », « À la fin de ce cours, l'étudiant doit… ») ou, s'il n'y en a pas, ceux qui découlent de ses titres et de ses parties.
 2. Rattache chaque carte à l'objectif qu'elle sert : "obj" = son numéro puis quelques mots, le même texte pour toutes les cartes d'un même objectif.
 3. Réécris la question pour qu'elle suive cet objectif, et la réponse pour qu'elle soit complète, ordonnée, rangée et classée, avec SEULEMENT ce que dit la leçon : aucune notion, aucun chiffre, aucun nom qui n'y figure pas. Ne contredis jamais la leçon et n'en change pas les valeurs.
+4. Donne à chaque carte son niveau de lecture "lvl" (1, 2 ou 3, expliqué plus bas), du général au détail.
 
 ${cardRules({redo:true, hint:false})}
 Réponds uniquement avec un tableau JSON : une entrée par carte, dans le même ordre, avec exactement le même "id". ${AI_JSON}
-[{"id":"…","obj":"1. …","type":"qa","front":"…","back":"**…** : …\\n\\n**Rubrique** : …\\n**Rubrique** :\\n- …\\n- …"}]`;
+[{"id":"…","obj":"1. …","lvl":1,"type":"qa","front":"…","back":"**…** : …\\n\\n**Rubrique** : …\\n**Rubrique** :\\n- …\\n- …"}]`;
 }
 function redoApply(chapId, batch, res){ // remplace question et réponse ; la carte garde son id, son historique et ses dates de révision
   const lesson=new Map(Object.values(S.cards).filter(c=>c.chap===chapId && redoEligible(c)).map(c=>[c.id,c]));
   const ids=res.some(r=>r.rid), undo=[], done=new Set(); let sample=null;
   res.forEach((r,i)=>{ const c=ids?lesson.get(r.rid):(res.length===batch.length?batch[i]:null); if(!c||done.has(c.id)||!r.front) return;
-    undo.push({id:c.id, type:c.type, front:c.front, back:c.back, choices:c.choices, answer:c.answer, obj:c.obj, redo:c.redo});
-    Object.assign(c, {type:r.type, front:r.front, back:r.back, choices:r.choices||[], answer:r.answer||[], obj:r.obj||c.obj||'', redo:REDO_V});
+    undo.push({id:c.id, type:c.type, front:c.front, back:c.back, choices:c.choices, answer:c.answer, obj:c.obj, lvl:c.lvl, redo:c.redo});
+    Object.assign(c, {type:r.type, front:r.front, back:r.back, choices:r.choices||[], answer:r.answer||[], obj:r.obj||c.obj||'', lvl:r.lvl||c.lvl||0, redo:REDO_V});
     saveCard(c); done.add(c.id); if(!sample) sample={front:c.front, back:c.back}; });
   const miss=batch.filter(c=>!done.has(c.id)).length;
   UI.redo.last=done.size?{chap:chapId, n:done.size, miss, undo, sample}:null;
@@ -2750,7 +2777,7 @@ function redoApply(chapId, batch, res){ // remplace question et réponse ; la ca
 }
 function redoUndo(){
   const L=UI.redo.last; if(!L) return 0; let n=0;
-  for(const u of L.undo){ const c=S.cards[u.id]; if(!c) continue; Object.assign(c, {type:u.type, front:u.front, back:u.back, choices:u.choices||[], answer:u.answer||[], obj:u.obj||'', redo:u.redo||0}); saveCard(c); n++; }
+  for(const u of L.undo){ const c=S.cards[u.id]; if(!c) continue; Object.assign(c, {type:u.type, front:u.front, back:u.back, choices:u.choices||[], answer:u.answer||[], obj:u.obj||'', lvl:u.lvl||0, redo:u.redo||0}); saveCard(c); n++; }
   UI.redo.last=null; return n;
 }
 async function redoRunBatch(chapId){ // quand Claude est joignable depuis la page : sans copier-coller
@@ -4943,7 +4970,7 @@ document.addEventListener('click', async e=>{
     case 'rap-score': if(UI.rap){ UI.rap.sc=+d.v; UI.rap.cnt=null; UI.rap.missed=[]; paintSheet(true); } break;
     case 'rap-ms-add': if(UI.rap){ const cur=String(UI.rap.ms||'').trim(); UI.rap.ms=(cur?cur+'\n':'')+d.t; paintSheet(true); } break;
     case 'rap-cards': { const id=UI.rap&&UI.rap.id; if(!id) break; if(!liveCards('c:'+id).length){ toast('Pas encore de carte à réviser dans cette leçon.'); break; }
-      const st=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('cram', 'c:'+id); if(SESS){ SESS.rap=id; SESS.rapStack=st; } break; }
+      const st=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } const mx=rapMaxLvl(id), all=liveCards('c:'+id), pick=all.filter(c=>(c.lvl||0)<=mx); startSession('list', 'c:'+id, {ids:(pick.length?pick:all).map(c=>c.id)}); if(SESS){ SESS.rap=id; SESS.rapStack=st; } break; }
     case 'rap-test': { const id=UI.rap&&UI.rap.id; if(!id) break; ANT.rap=id; antOpen(id); break; }
     case 'rap-back': { const tmp=SESS&&SESS.tmp, st=SESS&&SESS.rapStack; closeSession(); if(tmp) UI.sheetStack=UI.sheetStack.filter(f=>f!==antSheet); else if(st) UI.sheetStack=st;
       if(UI.sheetStack[UI.sheetStack.length-1]!==rapSheet) UI.sheetStack.push(rapSheet); paintSheet(); break; }
@@ -5095,6 +5122,7 @@ document.addEventListener('click', async e=>{
     case 'pref-set': { const k=d.k; let v=d.v; if(k==='buttons') v=+v; S.prefs[k]=v; savePrefs(); applyTheme(); rerender(); break; }
     case 'home-move': { const h=S.prefs.home, i=+d.i, j=i+(+d.d); if(j<0||j>=h.length) break; [h[i],h[j]]=[h[j],h[i]]; savePrefs(); rerender(); break; }
     // éditeur
+    case 'ed-lvl': ED.lvl=ED.lvl===+d.v?0:+d.v; paintSheet(true); break;
     case 'ed-type': ED.type=d.t; if(ED.type==='qcm' && ED.choices.length<2){ ED.choices=['','','','']; ED.answer=[]; } paintSheet(true); break;
     case 'ed-add-choice': ED.choices.push(''); paintSheet(true); break;
     case 'ed-wrap': { const ta=$('#edFront'); const s0=ta.selectionStart, s1=ta.selectionEnd; if(s1<=s0){ toast('Sélectionne d\'abord un mot dans le texte.'); break; }
@@ -7553,7 +7581,7 @@ function dashRappels(){
 }
 function rapSheet(){
   const R=UI.rap, id=R&&R.id, c=CH[id]; if(!c) return sheetTop('Rappel')+'<p>Leçon introuvable.</p>';
-  const r=rapOf(id)||{n:0, hist:[], ms:''}, k=r.n+1, note=(S.notes[id]||{}).text||'', mine=liveCards('c:'+id).length, sc=R.sc;
+  const r=rapOf(id)||{n:0, hist:[], ms:''}, k=r.n+1, note=(S.notes[id]||{}).text||'', mx=rapMaxLvl(id), mAll=liveCards('c:'+id), mPick=mAll.filter(c=>(c.lvl||0)<=mx), mine=(mPick.length?mPick:mAll).length, sc=R.sc;
   const mission=String(r.ms||'').trim(), def=RAP_MISSION[Math.min(r.n, RAP_MISSION.length-1)], scores=rapScores(r);
   const missed=R.missed||[], objs=[...new Set(missed.map(m=>String(m.obj||'').replace(/^\d+\s*[.)\-:]\s*/,'').trim()).filter(Boolean))];
   const sugg=objs.map(o=>'Revoir : '+o).concat([RAP_MISSION[Math.min(k, RAP_MISSION.length-1)]]).filter(t=>!String(R.ms||'').includes(t));
@@ -7563,6 +7591,7 @@ function rapSheet(){
      <p class="small muted" style="margin:0">${mission?'Notée à la fin du rappel '+r.n+'.':'Mission conseillée pour le rappel '+k+'.'}</p></section>
    <section class="panel stack"><h3 style="margin:0">1. Exercice : teste-toi d'abord</h3>
      <p class="small muted" style="margin:0">Sans relire avant : apprendre, c'est restituer. Des erreurs aux premiers rappels, c'est normal : elles montrent quoi travailler.</p>
+     <p class="small" style="margin:0">${mx===1?'Rappel 1 : les cartes de la lecture 1, en gros.':mx===2?'Rappel 2 : lectures 1 et 2, en gros puis en profondeur.':'Toutes les lectures, du général au détail.'}</p>
      <div class="row">${mine?`<button class="btn ${sc==null?'btn-primary':'btn-soft'}" style="flex:1" data-act="rap-cards">Mes cartes (${mine})</button>`:''}<button class="btn btn-soft" style="flex:1" data-act="rap-test">Me tester (Claude)</button></div>
      <details class="rap-self"${sc!=null&&R.cnt==null?' open':''}><summary class="small">Feuille blanche ou QCM sur papier : je note mon score</summary>
        <div class="chips" style="margin-top:8px">${[20,40,60,80,100].map(v=>`<button class="chip" data-act="rap-score" data-v="${v}" aria-pressed="${sc===v&&R.cnt==null}">${v} %</button>`).join('')}</div></details>
@@ -7689,7 +7718,7 @@ function sessAsideHTML(r){
 // Les cartes du test sont « temporaires » (tmp) : jamais sauvegardées, ni synchronisées, ni comptées dans les statistiques.
 const ANT={chap:'', text:'', loading:false, cards:[], cardsFor:'', paste:'', busy:false};
 function antPurge(){ for(const [k,c] of Object.entries(S.cards)) if(c&&c.tmp) delete S.cards[k]; }
-const antPrompt = () => buildCardPrompt({chap:ANT.chap, text:ANT.text, types:['qa','cloze','qcm'], level:'l3', hint:false});
+const antPrompt = () => buildCardPrompt({chap:ANT.chap, text:ANT.text, types:['qa','cloze','qcm'], level:'l3', hint:false, maxLvl:ANT.rap&&ANT.rap===ANT.chap?rapMaxLvl(ANT.chap):0});
 async function antOpen(id){
   if(ANT.chap!==id){ ANT.chap=id; ANT.cards=[]; ANT.cardsFor=id; ANT.text=''; } ANT.paste='';
   openSheet(antSheet);
@@ -7725,17 +7754,17 @@ async function antGo(){
 function antStart(list){ // séance avec des cartes temporaires
   const stack=UI.sheetStack.length?UI.sheetStack.slice():((SESS&&SESS.stack)||[]);
   antPurge(); const ids=[];
-  for(const r of list){ const c=newCard({chap:ANT.chap, type:r.type, front:r.front, back:r.back||'', hint:r.hint||'', obj:r.obj||'', choices:r.choices||[], answer:r.answer||[], tmp:true}); S.cards[c.id]=c; ids.push(c.id); }
+  for(const r of list){ const c=newCard({chap:ANT.chap, type:r.type, front:r.front, back:r.back||'', hint:r.hint||'', obj:r.obj||'', lvl:r.lvl||0, choices:r.choices||[], answer:r.answer||[], tmp:true}); S.cards[c.id]=c; ids.push(c.id); }
   if(!ids.length) return;
   UI.sheetStack=[]; paintSheet(); if(SESS){ SESS=null; }
-  SESS={mode:'list', scope:'all', tmp:true, stack, queue:shuffle(ids.slice()), later:[], done:0, ok:0, start:now(), shown:0, total:ids.length, missed:[], seen:new Set()};
+  SESS={mode:'list', scope:'all', tmp:true, stack, queue:byLvl(shuffle(ids.map(id=>S.cards[id]))).map(c=>c.id), later:[], done:0, ok:0, start:now(), shown:0, total:ids.length, missed:[], seen:new Set()};
   $('#session').hidden=false; document.body.style.overflow='hidden'; histSync(); nextCard();
 }
 function antDone(){
   const s=SESS, pct=s.done?Math.round(s.ok/s.done*100):0, missed=[...new Set(s.missed)].filter(id=>S.cards[id]);
   const oAll=objGroups(Object.values(S.cards).filter(c=>c.tmp)), oMiss=objGroups(missed.map(id=>S.cards[id]));
   const inRap=!!ANT.rap && ANT.rap===ANT.chap; if(inRap) rapRecord(ANT.chap, pct, s.done, missed.map(id=>S.cards[id]));
-  s.antMissed=missed.map(id=>{ const c=S.cards[id]; return {type:c.type, front:c.front, back:c.back, hint:c.hint, obj:c.obj||'', choices:c.choices, answer:c.answer}; });
+  s.antMissed=missed.map(id=>{ const c=S.cards[id]; return {type:c.type, front:c.front, back:c.back, hint:c.hint, obj:c.obj||'', lvl:c.lvl||0, choices:c.choices, answer:c.answer}; });
   $('#sessIn').innerHTML=`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Fermer">${I.x}</button><div class="sess-bar"><i style="width:100%"></i></div></div>
    <div class="done"><h1>Entraînement terminé</h1>
    <div class="count-grid"><div class="count"><span class="eyebrow">Cartes</span><span class="num">${s.done}</span></div><div class="count"><span class="eyebrow">Réussite</span><span class="num">${pct}<small>%</small></span></div></div>
