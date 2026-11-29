@@ -419,6 +419,7 @@ button.kpi:disabled{opacity:1;cursor:default}
 .rap-miss .rt{margin-top:2px}
 .rap-steps{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
 .rap-self summary{cursor:pointer;color:var(--link)}
+.redo-sample{border-left:3px solid var(--line);padding-left:10px}
 .learn-row .rs-t strong{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3}
 @media (min-width:1100px){.learn-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px}}
 .wk-list{display:flex;flex-direction:column;gap:14px}
@@ -1750,7 +1751,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 62; // à changer avec VERSION dans sw.js
+const APP_VER = 63; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -1801,6 +1802,28 @@ const AI_PLANS=`Plans de réponse, dans cet ordre, en gardant seulement les rubr
 - Une classification : son nom, puis chaque classe avec ses critères, dans l'ordre du texte.
 - Un mécanisme : les étapes numérotées « 1. », « 2. »… dans l'ordre de cause à effet.`;
 const AI_JSON="Si ta réponse est limitée en longueur, écris moins d'éléments mais rends un tableau JSON complet et valide (crochets et accolades fermés) ; on te demandera la suite si besoin. Pas de commentaire avant ni après le tableau.";
+function cardRules(o){ // règles des questions et des réponses : création des cartes et réécriture (o.redo)
+  return `Les questions :
+- Elles suivent les objectifs : reprends leur verbe (définir, décrire, citer, expliquer, classer…) et leur sujet. Rien en dehors des objectifs, pas de question sur un détail isolé.
+- Une question précise par carte, jamais de question à réponse oui/non.
+- Objectif « Définir … » : la carte demande la définition, et la réponse donne la définition COMPLÈTE de la leçon, mot pour mot, sans en couper une partie.
+${o.redo?"":"- Si un objectif porte sur plusieurs éléments (plusieurs douleurs, plusieurs signes, plusieurs syndromes…), fais une carte par élément, chacune complète.\n"}${o.redo?"- Avant tout, faire comprendre : si la leçon explique le pourquoi de la carte, la réponse le donne, sur une ligne « **Pourquoi** : … ». La compréhension mène à la mémorisation.\n":"- Avant tout, faire comprendre : quand la leçon explique un mécanisme ou une logique, au moins une carte de l\'objectif demande le pourquoi (« Pourquoi… ? », « Explique… »). La compréhension mène à la mémorisation.\n"}- Texte à trous : dans "front", entoure 1 ou 2 mots-clés avec {{ et }} ; "back" donne une courte explication tirée de la leçon.
+- QCM : 4 ou 5 propositions dans "choices", une ou plusieurs justes ; "answer" = liste des indices (à partir de 0) de TOUTES les bonnes propositions ; "back" explique pourquoi, avec ce que dit la leçon.
+- ${o.hint?'"hint" : une astuce pour retenir ce que dit la leçon (moyen mnémotechnique, analogie ou mini-histoire de 1 à 2 phrases, en tutoyant ; exemples du quotidien sénégalais bienvenus), sans ajouter de connaissance médicale absente de la leçon.':'"hint" : chaîne vide.'}
+
+Les réponses ("back") : complètes, ordonnées, rangées, classées. JAMAIS un bloc de texte.
+- Complètes : tout ce que la leçon dit pour répondre à la question, sans rien couper ni trop résumer.
+- Première ligne : l'essentiel, avec ses mots-clés en **gras**.
+- Puis les rubriques, une par ligne : son nom en **gras**, suivi de « : » et de son contenu. Plusieurs éléments dans une rubrique : une liste en dessous, un élément par ligne, avec « - ».
+- Si une explication aide à comprendre, termine par une ligne « **Pourquoi** : … » tirée de la leçon.
+- Phrases courtes (20 mots au plus), jamais de paragraphe, en français médical correct.
+- QCM : dans "back", une ligne par proposition, par exemple « A. Vrai : … » puis « B. Faux : … ».
+- Dans le JSON, chaque retour à la ligne s'écrit \\n et une ligne vide \\n\\n.
+
+${AI_PLANS}
+
+Exemple de "back" bien rangé, pour une douleur : "**Douleur …** : …\\n\\n**Siège** : …\\n**Irradiation** : …\\n**Type** : …\\n**Facteurs déclenchants ou aggravants** : …\\n**Signes accompagnateurs** :\\n- …\\n- …".`;
+}
 function buildCardPrompt(o){
   const ctx=chapCtx(o.chap);
   const typesTxt={qa:'question / réponse', cloze:'texte à trous', qcm:'QCM à réponses multiples (style examen)'};
@@ -1826,28 +1849,7 @@ Méthode, dans cet ordre :
 3. Utilise SEULEMENT ce qui est écrit dans la leçon : aucune notion, aucun chiffre, aucun nom, aucun exemple ni aucune recommandation qui n'y figure pas, même si tu le sais exact. Chaque réponse doit pouvoir se retrouver dans la leçon. Si la leçon ne traite pas un objectif, ne l'invente pas : passe-le.
 4. Dans chaque carte, "obj" rappelle l'objectif qu'elle sert : son numéro puis quelques mots, par exemple « 2. Décrire les signes du syndrome pyramidal ». Toutes les cartes d'un même objectif portent exactement le même "obj".
 
-Les questions :
-- Elles suivent les objectifs : reprends leur verbe (définir, décrire, citer, expliquer, classer…) et leur sujet. Rien en dehors des objectifs, pas de question sur un détail isolé.
-- Une question précise par carte, jamais de question à réponse oui/non.
-- Objectif « Définir … » : la carte demande la définition, et la réponse donne la définition COMPLÈTE de la leçon, mot pour mot, sans en couper une partie.
-- Si un objectif porte sur plusieurs éléments (plusieurs douleurs, plusieurs signes, plusieurs syndromes…), fais une carte par élément, chacune complète.
-- Avant tout, faire comprendre : quand la leçon explique un mécanisme ou une logique, au moins une carte de l'objectif demande le pourquoi (« Pourquoi… ? », « Explique… »). La compréhension mène à la mémorisation.
-- Texte à trous : dans "front", entoure 1 ou 2 mots-clés avec {{ et }} ; "back" donne une courte explication tirée de la leçon.
-- QCM : 4 ou 5 propositions dans "choices", une ou plusieurs justes ; "answer" = liste des indices (à partir de 0) de TOUTES les bonnes propositions ; "back" explique pourquoi, avec ce que dit la leçon.
-- ${o.hint?'"hint" : une astuce pour retenir ce que dit la leçon (moyen mnémotechnique, analogie ou mini-histoire de 1 à 2 phrases, en tutoyant ; exemples du quotidien sénégalais bienvenus), sans ajouter de connaissance médicale absente de la leçon.':'"hint" : chaîne vide.'}
-
-Les réponses ("back") : complètes, ordonnées, rangées, classées. JAMAIS un bloc de texte.
-- Complètes : tout ce que la leçon dit pour répondre à la question, sans rien couper ni trop résumer.
-- Première ligne : l'essentiel, avec ses mots-clés en **gras**.
-- Puis les rubriques, une par ligne : son nom en **gras**, suivi de « : » et de son contenu. Plusieurs éléments dans une rubrique : une liste en dessous, un élément par ligne, avec « - ».
-- Si une explication aide à comprendre, termine par une ligne « **Pourquoi** : … » tirée de la leçon.
-- Phrases courtes (20 mots au plus), jamais de paragraphe, en français médical correct.
-- QCM : dans "back", une ligne par proposition, par exemple « A. Vrai : … » puis « B. Faux : … ».
-- Dans le JSON, chaque retour à la ligne s'écrit \\n et une ligne vide \\n\\n.
-
-${AI_PLANS}
-
-Exemple de "back" bien rangé, pour une douleur : "**Douleur …** : …\\n\\n**Siège** : …\\n**Irradiation** : …\\n**Type** : …\\n**Facteurs déclenchants ou aggravants** : …\\n**Signes accompagnateurs** :\\n- …\\n- …".
+${cardRules(o)}
 
 Réponds uniquement avec un tableau JSON, sans texte autour ni balises de code, de cette forme. ${AI_JSON}
 [{"obj":"1. …","type":"qa","front":"…","back":"**…** : …\\n\\n**Rubrique** : …\\n**Rubrique** :\\n- …\\n- …","hint":"…"},{"obj":"1. …","type":"cloze","front":"… {{mot-clé}} …","back":"…","hint":"…"},{"obj":"2. …","type":"qcm","front":"…","choices":["…","…","…","…"],"answer":[0,2],"back":"A. Vrai : …\\nB. Faux : …\\nC. Vrai : …\\nD. Faux : …","hint":"…"}]`;
@@ -1900,7 +1902,7 @@ function normalizeGenerated(arr){
     const front=String(get(x,'front','question','recto','enonce','q')).trim(); if(!front) continue;
     let backV=get(x,'back','verso','explication','explanation','reponse','answer_text','correction');
     if(!backV && type!=='qcm' && typeof x.answer==='string') backV=x.answer;
-    const c={type, front, back:shapeBack(String(backV).trim()), hint:String(get(x,'hint','astuce','mnemo','mnemotechnique')).trim(), obj:String(get(x,'obj','objectif','objective')).trim().slice(0,160), choices:[], answer:[]};
+    const c={type, front, back:shapeBack(String(backV).trim()), hint:String(get(x,'hint','astuce','mnemo','mnemotechnique')).trim(), obj:String(get(x,'obj','objectif','objective')).trim().slice(0,160), rid:String(get(x,'id','carte','card')).trim(), choices:[], answer:[]};
     if(type==='qcm'){
       c.choices=Array.isArray(choicesRaw)?choicesRaw.map(s=>String(s).replace(/^\s*[A-Fa-f][.)]\s+/,'').trim()).filter(Boolean).slice(0,6):[];
       let ans=get(x,'answer','answers','bonnes','correct','reponses');
@@ -2159,6 +2161,7 @@ function chapterSheet(id){
    </section>
    <section class="panel" id="chapCards"><div class="section-title"><h3>Cartes${cards.length?' <span class="small muted">· '+cards.length+'</span>':''}</h3><div class="row" style="gap:4px">${cards.length?`<button class="btn btn-ghost" data-act="share-chap" data-id="${id}">Partager</button>`:''}<button class="btn btn-ghost" data-act="edit-card" data-chap="${id}">${I.plus} Ajouter</button></div></div>
      ${cards.length?`<div class="clist">${(allCards?cards:cards.slice(0,CARDS_SHOW)).map(cardRow).join('')}</div>${cards.length>CARDS_SHOW+2?`<button class="btn btn-ghost" style="width:100%;margin-top:8px" data-act="chap-cards" data-id="${id}">${allCards?'Réduire la liste':'Voir les '+cards.length+' cartes'}</button>`:''}`:'<p class="muted small">Pas encore de carte pour ce chapitre.</p>'}
+     ${cards.some(redoPending)?`<button class="btn btn-soft" style="width:100%;margin-top:8px" data-act="redo-open" data-id="${id}">Refaire ces cartes avec les nouvelles règles (${cards.filter(redoPending).length})</button>`:''}
    </section>
    ${readyPanel(id)}
    ${exaChapPanel(id)}
@@ -2232,6 +2235,7 @@ function viewRev(){
    </section>
    ${r.mode==='srs'?forecastHTML():''}
    <section class="panel"><div class="section-title"><h3>Mes cartes</h3><div class="row" style="gap:4px"><button class="btn btn-ghost" data-act="share-scope">Partager</button><button class="btn btn-ghost" data-act="edit-card">${I.plus} Nouvelle</button></div></div>
+    ${Object.values(S.cards).some(redoPending)?`<button class="btn btn-soft" style="width:100%;margin-bottom:8px" data-act="redo-open">Refaire mes cartes avec les nouvelles règles</button>`:''}
     <div class="search" style="margin-bottom:8px">${I.search}<input type="search" id="cardSearch" placeholder="Chercher dans mes cartes" value="${esc(r.q)}" data-input="card-q" aria-label="Chercher dans mes cartes"></div>
     <div id="cardResults">${cardResults()}</div></section>`;
   return html;
@@ -2689,6 +2693,100 @@ function objDoneHTML(oAll, oMiss){ // fin du test : les objectifs à revoir
   if(!oMiss.length) return `<div class="notice">${oAll.length>1?'Les '+oAll.length+' objectifs du cours sont acquis.':'L\'objectif du cours est acquis.'}</div>`;
   return `<section class="panel stack" style="text-align:left"><h3 style="margin:0">Objectifs à revoir · ${oMiss.length} sur ${oAll.length}</h3>
     <ul class="obj-miss">${oMiss.map(g=>`<li><strong>${esc(g.t)}</strong> <span class="small muted">· ${plural(g.cards.length,'carte ratée','cartes ratées')}</span></li>`).join('')}</ul></section>`;
+}
+// ---------- Refaire mes cartes : même carte, mêmes jours de révision ; nouvelle question et nouvelle réponse ----------
+const REDO_V=1, REDO_BATCH=20;
+const redoEligible = c => !!(c && !c.tmp && !c.example && CH[c.chap] && !c.syn && !c.tri && !c.exa && !c.eng && !c.sch && !c.exam);
+const redoPending = c => redoEligible(c) && (c.redo||0)<REDO_V;
+function redoMods(){ // matières qui ont des cartes ; la sémiologie d'abord
+  const n={}, left={}; for(const c of Object.values(S.cards)) if(redoEligible(c)){ const m=CH[c.chap].mod; n[m]=(n[m]||0)+1; if(redoPending(c)) left[m]=(left[m]||0)+1; }
+  return Object.keys(n).filter(id=>MODS[id]).map(id=>({id, name:MODS[id].name, n:n[id], left:left[id]||0}))
+    .sort((a,b)=>(/sémio/i.test(b.name)-/sémio/i.test(a.name)) || (b.left-a.left) || (b.n-a.n));
+}
+function redoChaps(modId){ // leçons de la matière qui ont des cartes, dans l'ordre du programme
+  const m=MODS[modId]; if(!m) return [];
+  const by={}; for(const c of Object.values(S.cards)) if(redoEligible(c) && CH[c.chap].mod===modId) (by[c.chap]=by[c.chap]||[]).push(c);
+  return modChaps(m).filter(ch=>by[ch.id]).map(ch=>({id:ch.id, title:ch.title, n:by[ch.id].length, left:by[ch.id].filter(redoPending).length}));
+}
+const redoBatch = chapId => Object.values(S.cards).filter(c=>c.chap===chapId && redoPending(c)).sort((a,b)=>(a.created||0)-(b.created||0)).slice(0, REDO_BATCH);
+async function buildRedoPrompt(chapId, batch){
+  const ctx=chapCtx(chapId), text=String(await chapCourseText(chapId)||'').trim();
+  const lv=(()=>{ try{ const l=LEVELS.find(x=>x.id===myLvl()); return l?l.name+' ('+l.an+')':'L3'; }catch{ return 'L3'; } })();
+  const cards=batch.map(c=>{ const o={id:c.id, type:c.type, front:c.front, back:c.back}; if(c.type==='qcm'){ o.choices=c.choices; o.answer=c.answer; } return o; });
+  return `${AI_GO}
+
+Tu es un enseignant de médecine. Un étudiant en ${lv} de la Faculté de médecine de l'UCAD à Dakar (Sénégal) a déjà ces flashcards sur une leçon. Réécris CHACUNE d'elles selon les règles ci-dessous. Chaque carte garde son sujet et son "id" : tu améliores la question et la réponse, tu n'ajoutes aucune carte et n'en supprimes aucune.
+
+Module : ${ctx.mod}${ctx.sub?' › '+ctx.sub:''}
+${ctx.title?'Leçon : '+ctx.title:''}
+
+${text?`Voici la leçon (le cours de l'étudiant) :
+"""
+${text.slice(0,30000)}
+"""`:"Le cours de cette leçon n'est pas disponible : garde exactement les informations des cartes, sans rien ajouter ; améliore seulement la question et le rangement de la réponse."}
+
+Ses ${batch.length} cartes actuelles :
+${JSON.stringify(cards)}
+
+Méthode :
+1. Relève les objectifs de la leçon : ceux qui sont écrits (« Objectifs », « À la fin de ce cours, l'étudiant doit… ») ou, s'il n'y en a pas, ceux qui découlent de ses titres et de ses parties.
+2. Rattache chaque carte à l'objectif qu'elle sert : "obj" = son numéro puis quelques mots, le même texte pour toutes les cartes d'un même objectif.
+3. Réécris la question pour qu'elle suive cet objectif, et la réponse pour qu'elle soit complète, ordonnée, rangée et classée, avec SEULEMENT ce que dit la leçon : aucune notion, aucun chiffre, aucun nom qui n'y figure pas. Ne contredis jamais la leçon et n'en change pas les valeurs.
+
+${cardRules({redo:true, hint:false})}
+Réponds uniquement avec un tableau JSON : une entrée par carte, dans le même ordre, avec exactement le même "id". ${AI_JSON}
+[{"id":"…","obj":"1. …","type":"qa","front":"…","back":"**…** : …\\n\\n**Rubrique** : …\\n**Rubrique** :\\n- …\\n- …"}]`;
+}
+function redoApply(chapId, batch, res){ // remplace question et réponse ; la carte garde son id, son historique et ses dates de révision
+  const lesson=new Map(Object.values(S.cards).filter(c=>c.chap===chapId && redoEligible(c)).map(c=>[c.id,c]));
+  const ids=res.some(r=>r.rid), undo=[], done=new Set(); let sample=null;
+  res.forEach((r,i)=>{ const c=ids?lesson.get(r.rid):(res.length===batch.length?batch[i]:null); if(!c||done.has(c.id)||!r.front) return;
+    undo.push({id:c.id, type:c.type, front:c.front, back:c.back, choices:c.choices, answer:c.answer, obj:c.obj, redo:c.redo});
+    Object.assign(c, {type:r.type, front:r.front, back:r.back, choices:r.choices||[], answer:r.answer||[], obj:r.obj||c.obj||'', redo:REDO_V});
+    saveCard(c); done.add(c.id); if(!sample) sample={front:c.front, back:c.back}; });
+  const miss=batch.filter(c=>!done.has(c.id)).length;
+  UI.redo.last=done.size?{chap:chapId, n:done.size, miss, undo, sample}:null;
+  return done.size;
+}
+function redoUndo(){
+  const L=UI.redo.last; if(!L) return 0; let n=0;
+  for(const u of L.undo){ const c=S.cards[u.id]; if(!c) continue; Object.assign(c, {type:u.type, front:u.front, back:u.back, choices:u.choices||[], answer:u.answer||[], obj:u.obj||'', redo:u.redo||0}); saveCard(c); n++; }
+  UI.redo.last=null; return n;
+}
+async function redoRunBatch(chapId){ // quand Claude est joignable depuis la page : sans copier-coller
+  const batch=redoBatch(chapId); if(!batch.length) return 0;
+  const prompt=await buildRedoPrompt(chapId, batch); let res=[];
+  aiCtl=new AbortController();
+  try{ res=normalizeGenerated(await AI.sample.json(prompt, {signal:aiCtl.signal, modelTier:'default'})); }
+  catch(e){ if(e&&e.code==='invalid_json'&&e.text) res=parseLoose(e.text); else throw e; }
+  return redoApply(chapId, batch, res);
+}
+function redoCurrent(){ const R=UI.redo, chs=redoChaps(R.mod), todo=chs.filter(x=>x.left && !R.skip.includes(x.id)); return {chs, cur:chs.find(x=>x.id===R.chap && x.left)||todo[0]||null}; }
+function redoSheet(){
+  const R=UI.redo, mods=redoMods();
+  let html=sheetTop('Refaire mes cartes')+`<div class="notice">Claude réécrit tes cartes avec les nouvelles règles : questions qui suivent les objectifs, réponses complètes, ordonnées et classées. <strong>Tes jours de révision ne changent pas</strong> : chaque carte garde son historique.</div>`;
+  if(!mods.length) return html+'<p class="muted">Pas encore de carte rangée dans une leçon.</p>';
+  if(!R.mod || !mods.some(m=>m.id===R.mod)) R.mod=(mods.find(m=>m.left)||mods[0]).id;
+  html+=`<label class="field">Matière<select data-input="redo-mod">${mods.map(m=>`<option value="${m.id}" ${m.id===R.mod?'selected':''}>${esc(m.name)} · ${m.left?m.left+' à refaire sur '+m.n:'tout est refait'}</option>`).join('')}</select></label>`;
+  if(R.last && CH[R.last.chap]) html+=`<section class="panel stack" id="redoLast"><span class="tag-hl">Fait</span>
+    <p style="margin:0"><strong>${plural(R.last.n,'carte refaite','cartes refaites')}</strong> · ${esc(CH[R.last.chap].title)}${R.last.miss?' · '+plural(R.last.miss,'carte absente de la réponse','cartes absentes de la réponse')+', à refaire avec le lot suivant':''}</p>
+    ${R.last.sample?`<div class="redo-sample"><p class="small muted" style="margin:0">Exemple de carte refaite :</p><p style="margin:4px 0"><strong>${esc(plain(R.last.sample.front))}</strong></p><div class="rt small">${md(R.last.sample.back)}</div></div>`:''}
+    <button class="btn-link" data-act="redo-undo">Annuler ce lot (remettre les anciennes versions)</button></section>`;
+  const {chs, cur}=redoCurrent();
+  const list=`<section class="panel stack"><h3 style="margin:0">Leçons de la matière</h3><div class="clist">${chs.map(x=>`<button class="citem" data-act="redo-pick" data-id="${x.id}"><span style="min-width:0"><span class="q">${esc(x.title)}</span><span class="meta"><span>${x.left?x.left+' à refaire sur '+x.n:'Refaite · '+plural(x.n,'carte')}</span></span></span></button>`).join('')}</div></section>`;
+  if(!cur) return html+`<section class="panel"><p style="margin:0"><strong>${chs.some(x=>x.left)?'Les leçons restantes ont été passées.':'Toutes les cartes de cette matière sont refaites.'}</strong></p></section>`+list;
+  const batch=redoBatch(cur.id);
+  html+=`<section class="panel stack"><p class="eyebrow" style="margin:0">Leçon ${chs.indexOf(cur)+1} sur ${chs.length}</p><h3 style="margin:0">${esc(cur.title)}</h3>
+    <p class="small muted" style="margin:0">${plural(cur.left,'carte')} à refaire${cur.left>batch.length?' : '+batch.length+' maintenant, la suite ensuite':''}.</p>
+    ${AI.sample?(R.busy?`<div class="row"><button class="btn btn-primary" style="flex:1" disabled>Claude réécrit… <span id="redoCount">${esc(R.prog||'')}</span></button><button class="btn" data-act="redo-stop">Arrêter</button></div>`
+      :`<button class="btn btn-primary btn-lg" data-act="redo-go">Refaire ces ${batch.length} cartes</button><button class="btn btn-soft" data-act="redo-all">Tout refaire dans cette matière</button>`)
+     :`<p class="small" style="margin:0">1. Copie la consigne. 2. Colle-la dans Claude. 3. Colle sa réponse ici, puis applique.</p>
+       <button class="btn btn-soft" data-act="redo-copy">Copier la consigne (${plural(batch.length,'carte')})</button>${PWA?aiLinks():''}
+       <label class="field">Réponse de Claude<textarea id="redoPaste" data-input="redo-paste" rows="5" placeholder="[{&quot;id&quot;:&quot;…&quot;, …}]">${esc(R.paste||'')}</textarea></label>
+       <button class="btn btn-primary" data-act="redo-parse">Appliquer à mes cartes</button>`}
+    ${R.err?`<div class="notice warn">${esc(R.err)}</div>`:''}
+    <button class="btn-link" data-act="redo-skip" data-id="${cur.id}">Passer cette leçon</button></section>`;
+  return html+list;
 }
 async function genFromLesson(id, types, text){ // depuis la page d'une leçon : la leçon est chargée et Claude lance tout de suite
   const txt=String(text||await chapCourseText(id)||'').trim();
@@ -4821,6 +4919,23 @@ document.addEventListener('click', async e=>{
     case 'del-chap': armConfirm(a,'Confirmer la suppression',()=>{ const c=S.custom.find(x=>x.id===d.id); if(c){ c.del=true; c.t=now(); }
       Object.values(S.cards).filter(x=>x.chap===d.id).forEach(x=>{ x.chap=''; saveCard(x); }); saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Chapitre supprimé (ses cartes sont gardées sans chapitre)'); }); break;
     case 'learn-done': { if(!CH[d.id]) break; setStatus(d.id, 2); rapStart(d.id); updateDueDot(); rerender(); toast('« '+CH[d.id].title+' » : découverte faite. 1er rappel '+rapWhen(rapOf(d.id).due)+'.', 3200); break; }
+    case 'redo-open': { const R=UI.redo=UI.redo||{}; Object.assign(R, {paste:'', err:'', last:null, busy:false, skip:[], prog:''}); if(d.id&&CH[d.id]){ R.mod=CH[d.id].mod; R.chap=d.id; } else R.chap=null; openSheet(redoSheet); break; }
+    case 'redo-pick': UI.redo.chap=d.id; UI.redo.skip=UI.redo.skip.filter(x=>x!==d.id); UI.redo.err=''; paintSheet(); break;
+    case 'redo-skip': UI.redo.skip.push(d.id); UI.redo.chap=null; UI.redo.paste=''; UI.redo.err=''; paintSheet(); break;
+    case 'redo-copy': { const {cur}=redoCurrent(); if(!cur) break; UI.redo.chap=cur.id; await copyText(await buildRedoPrompt(cur.id, redoBatch(cur.id))); toast('Consigne copiée : colle-la dans Claude, puis colle sa réponse ici.', 3600); break; }
+    case 'redo-parse': { const R=UI.redo, {cur}=redoCurrent(); if(!cur) break; const res=parseLoose(R.paste);
+      if(!res.length){ R.err="Je n'ai trouvé aucune carte dans ce texte. Colle toute la réponse de Claude."; paintSheet(true); break; }
+      const n=redoApply(cur.id, redoBatch(cur.id), res); R.err=n?'':"Aucune carte reconnue : la réponse doit garder les « id » des cartes. Recopie la consigne et réessaie."; if(n) R.paste='';
+      paintSheet(); if(n) toast(plural(n,'carte refaite','cartes refaites')+'. Les jours de révision ne changent pas.', 3200); break; }
+    case 'redo-go': { const R=UI.redo, {cur}=redoCurrent(); if(!cur||R.busy||!AI.sample) break; R.busy=true; R.err=''; R.stop=false; paintSheet(true);
+      try{ const n=await redoRunBatch(cur.id); if(!n) R.err='Aucune carte reçue. Réessaie.'; }catch(e){ R.err=aiErr(e); }
+      R.busy=false; paintSheet(true); break; }
+    case 'redo-all': { const R=UI.redo; if(R.busy||!AI.sample) break; R.busy=true; R.err=''; R.stop=false; let tot=0; paintSheet(true);
+      while(!R.stop){ const {cur}=redoCurrent(); if(!cur) break; R.prog=tot?plural(tot,'carte')+' refaites':''; const el=$('#redoCount'); if(el) el.textContent=R.prog;
+        try{ const n=await redoRunBatch(cur.id); tot+=n; if(!n) R.skip.push(cur.id); }catch(e){ R.err=aiErr(e); break; } }
+      R.busy=false; R.prog=''; paintSheet(true); if(tot) toast(plural(tot,'carte refaite','cartes refaites')+'.', 3200); break; }
+    case 'redo-stop': UI.redo.stop=true; try{ aiCtl&&aiCtl.abort(); }catch{} break;
+    case 'redo-undo': { const n=redoUndo(); paintSheet(true); if(n) toast(plural(n,'carte remise','cartes remises')+' comme avant.'); break; }
     case 'rap-open': { if(!CH[d.id]) break; if(!UI.rap||UI.rap.id!==d.id) UI.rap={id:d.id, sc:null, cnt:null, missed:[], ms:''}; openSheet(rapSheet); break; }
     case 'rap-all': UI.rapAll=!UI.rapAll; rerender(); break;
     case 'rap-method': openSheet(rapMethodSheet); break;
@@ -5006,6 +5121,8 @@ document.addEventListener('input', e=>{
     case 'card-q': UI.rev.q=el.value; $('#cardResults').innerHTML=cardResults(); break;
     case 'note': saveNote(d.id, el.value); break;
     case 'rap-ms': if(UI.rap) UI.rap.ms=el.value; break;
+    case 'redo-paste': if(UI.redo) UI.redo.paste=el.value; break;
+    case 'redo-mod': if(UI.redo){ UI.redo.mod=el.value; UI.redo.chap=null; UI.redo.last=null; UI.redo.err=''; UI.redo.paste=''; paintSheet(); } break;
     case 'gen-focus': UI.gen.focus=el.value; break;
     case 'gen-text': UI.gen.text=el.value; break;
     case 'gen-paste': UI.gen.paste=el.value; break;
