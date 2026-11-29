@@ -249,6 +249,7 @@ a.citem{text-decoration:none}
 .rt li+li{margin-top:.2em}
 .rt mark{background:var(--hl);color:var(--hl-ink);border-radius:2px;padding:0 3px}
 .rt strong{font-weight:700}
+.rt p.kv-l+p.kv-l{margin-top:.2em}
 .blank{display:inline-block;min-width:4.5em;border-bottom:2px solid var(--fg);color:var(--muted);text-align:center;font-weight:700}
 mark.filled{background:var(--hl)!important;color:var(--hl-ink)!important;font-weight:700;padding:0 4px!important}
 
@@ -1275,7 +1276,7 @@ function md(text){
     if((m=l.match(/^#{1,4}\s+(.*)/))){ close(); html+='<h4>'+inline(m[1])+'</h4>'; continue; }
     if((m=l.match(/^[-•*]\s+(.*)/))){ if(list!=='ul'){ close(); html+='<ul>'; list='ul'; } html+='<li>'+inline(m[1])+'</li>'; continue; }
     if((m=l.match(/^\d+[.)]\s+(.*)/))){ if(list!=='ol'){ close(); html+='<ol>'; list='ol'; } html+='<li>'+inline(m[1])+'</li>'; continue; }
-    close(); html+='<p>'+inline(l)+'</p>';
+    close(); html+=(/^\*\*[^*]{1,60}\*\*\s*:/.test(l)?'<p class="kv-l">':'<p>')+inline(l)+'</p>';
   }
   close(); return html;
 }
@@ -1749,7 +1750,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 61; // à changer avec VERSION dans sw.js
+const APP_VER = 62; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -1791,6 +1792,14 @@ async function compressForCard(file){
 
 function chapCtx(chapId){ const c=CH[chapId]; if(!c) return {mod:'Médecine L3', sub:'', title:''}; return {mod:MODS[c.mod].name, sub:SUBS[c.sub].name, title:c.title}; }
 const AI_GO="Exécute cette demande tout de suite, en une seule réponse, sans poser de question, sans demander de confirmation et sans résumer la consigne.";
+const AI_PLANS=`Plans de réponse, dans cet ordre, en gardant seulement les rubriques que le texte renseigne (jamais de rubrique vide ni de « non précisé ») :
+- Un symptôme (douleur, dyspnée, toux…) : **Siège**, **Irradiation**, **Type**, **Intensité**, **Mode de début**, **Durée**, **Horaire et rythme**, **Facteurs déclenchants ou aggravants**, **Facteurs calmants**, **Signes accompagnateurs**, **Évolution**.
+- Un signe physique : **Définition**, **Technique de recherche**, **Résultat**, **Signification et causes**.
+- Un syndrome : **Définition**, **Signes fonctionnels**, **Signes physiques**, **Signes paracliniques**, **Étiologies**.
+- Une maladie : **Définition**, **Causes et mécanisme**, **Clinique**, **Paraclinique**, **Évolution et complications**, **Traitement**.
+- Un examen complémentaire : **Indications**, **Technique**, **Résultats normaux**, **Anomalies et signification**.
+- Une classification : son nom, puis chaque classe avec ses critères, dans l'ordre du texte.
+- Un mécanisme : les étapes numérotées « 1. », « 2. »… dans l'ordre de cause à effet.`;
 const AI_JSON="Si ta réponse est limitée en longueur, écris moins d'éléments mais rends un tableau JSON complet et valide (crochets et accolades fermés) ; on te demandera la suite si besoin. Pas de commentaire avant ni après le tableau.";
 function buildCardPrompt(o){
   const ctx=chapCtx(o.chap);
@@ -1817,25 +1826,31 @@ Méthode, dans cet ordre :
 3. Utilise SEULEMENT ce qui est écrit dans la leçon : aucune notion, aucun chiffre, aucun nom, aucun exemple ni aucune recommandation qui n'y figure pas, même si tu le sais exact. Chaque réponse doit pouvoir se retrouver dans la leçon. Si la leçon ne traite pas un objectif, ne l'invente pas : passe-le.
 4. Dans chaque carte, "obj" rappelle l'objectif qu'elle sert : son numéro puis quelques mots, par exemple « 2. Décrire les signes du syndrome pyramidal ». Toutes les cartes d'un même objectif portent exactement le même "obj".
 
-Règles :
-- Une seule idée par carte, formulée précisément ; pas de question à réponse oui/non.
-- Réponses courtes, en français médical correct.
-- Choisis dans la leçon ce qui tombe à l'examen : définitions, signes cliniques, mécanismes (le pourquoi), valeurs normales, étiologies, diagnostics différentiels, conduite à tenir.
+Les questions :
+- Elles suivent les objectifs : reprends leur verbe (définir, décrire, citer, expliquer, classer…) et leur sujet. Rien en dehors des objectifs, pas de question sur un détail isolé.
+- Une question précise par carte, jamais de question à réponse oui/non.
+- Objectif « Définir … » : la carte demande la définition, et la réponse donne la définition COMPLÈTE de la leçon, mot pour mot, sans en couper une partie.
+- Si un objectif porte sur plusieurs éléments (plusieurs douleurs, plusieurs signes, plusieurs syndromes…), fais une carte par élément, chacune complète.
+- Avant tout, faire comprendre : quand la leçon explique un mécanisme ou une logique, au moins une carte de l'objectif demande le pourquoi (« Pourquoi… ? », « Explique… »). La compréhension mène à la mémorisation.
 - Texte à trous : dans "front", entoure 1 ou 2 mots-clés avec {{ et }} ; "back" donne une courte explication tirée de la leçon.
 - QCM : 4 ou 5 propositions dans "choices", une ou plusieurs justes ; "answer" = liste des indices (à partir de 0) de TOUTES les bonnes propositions ; "back" explique pourquoi, avec ce que dit la leçon.
 - ${o.hint?'"hint" : une astuce pour retenir ce que dit la leçon (moyen mnémotechnique, analogie ou mini-histoire de 1 à 2 phrases, en tutoyant ; exemples du quotidien sénégalais bienvenus), sans ajouter de connaissance médicale absente de la leçon.':'"hint" : chaîne vide.'}
 
-Mise en forme des réponses ("back") : JAMAIS un bloc de texte. L'étudiant doit lire la réponse d'un coup d'œil.
-- Première ligne : la réponse essentielle, avec ses mots-clés en **gras** (1 à 4 mots-clés : signes, valeurs, noms, étapes).
-- Ensuite, s'il y a plusieurs éléments : une liste, un élément par ligne, avec des tirets "- " ; pour des étapes ou un ordre, numérote « 1. », « 2. »…
-- Une explication éventuelle va sur une ligne à part, après une ligne vide.
-- Phrases courtes (20 mots au plus), pas de paragraphe.
+Les réponses ("back") : complètes, ordonnées, rangées, classées. JAMAIS un bloc de texte.
+- Complètes : tout ce que la leçon dit pour répondre à la question, sans rien couper ni trop résumer.
+- Première ligne : l'essentiel, avec ses mots-clés en **gras**.
+- Puis les rubriques, une par ligne : son nom en **gras**, suivi de « : » et de son contenu. Plusieurs éléments dans une rubrique : une liste en dessous, un élément par ligne, avec « - ».
+- Si une explication aide à comprendre, termine par une ligne « **Pourquoi** : … » tirée de la leçon.
+- Phrases courtes (20 mots au plus), jamais de paragraphe, en français médical correct.
 - QCM : dans "back", une ligne par proposition, par exemple « A. Vrai : … » puis « B. Faux : … ».
 - Dans le JSON, chaque retour à la ligne s'écrit \\n et une ligne vide \\n\\n.
-Exemple de "back" bien présenté : "**Mot-clé 1**, **mot-clé 2** et **mot-clé 3**\\n\\n- détail tiré de la leçon\\n- autre détail".
+
+${AI_PLANS}
+
+Exemple de "back" bien rangé, pour une douleur : "**Douleur …** : …\\n\\n**Siège** : …\\n**Irradiation** : …\\n**Type** : …\\n**Facteurs déclenchants ou aggravants** : …\\n**Signes accompagnateurs** :\\n- …\\n- …".
 
 Réponds uniquement avec un tableau JSON, sans texte autour ni balises de code, de cette forme. ${AI_JSON}
-[{"obj":"1. …","type":"qa","front":"…","back":"**…** …\\n\\n- …\\n- …","hint":"…"},{"obj":"1. …","type":"cloze","front":"… {{mot-clé}} …","back":"…","hint":"…"},{"obj":"2. …","type":"qcm","front":"…","choices":["…","…","…","…"],"answer":[0,2],"back":"A. Vrai : …\\nB. Faux : …\\nC. Vrai : …\\nD. Faux : …","hint":"…"}]`;
+[{"obj":"1. …","type":"qa","front":"…","back":"**…** : …\\n\\n**Rubrique** : …\\n**Rubrique** :\\n- …\\n- …","hint":"…"},{"obj":"1. …","type":"cloze","front":"… {{mot-clé}} …","back":"…","hint":"…"},{"obj":"2. …","type":"qcm","front":"…","choices":["…","…","…","…"],"answer":[0,2],"back":"A. Vrai : …\\nB. Faux : …\\nC. Vrai : …\\nD. Faux : …","hint":"…"}]`;
 }
 function buildLessonPrompt(chapId){
   const ctx=chapCtx(chapId); const notes=(S.notes[chapId]||{}).text||'';
@@ -1866,6 +1881,7 @@ Explique en 120 à 200 mots, en le tutoyant : pourquoi c'est la bonne réponse (
 }
 function shapeBack(t){ // découpe une réponse arrivée en un seul bloc : listes, propositions de QCM, phrases
   t=String(t||'').replace(/\\n/g,'\n').trim(); if(!t || /\n/.test(t)) return t;
+  if((t.match(/\*\*[^*\n]{2,40}\*\*\s*:/g)||[]).length>=2) return t.replace(/\s+(?=\*\*[^*\n]{2,40}\*\*\s*:)/g,'\n');
   if((t.match(/ - /g)||[]).length>=2){ const parts=t.split(/ - /).map(x=>x.trim()).filter(Boolean); const head=/[:.]$/.test(parts[0])||parts[0].length>60?parts.shift():''; return (head?head+'\n\n':'')+parts.map(x=>'- '+x).join('\n'); }
   if((t.match(/(^|\s)[A-E][.)]\s/g)||[]).length>=3) return t.replace(/\s+(?=[B-E][.)]\s)/g,'\n');
   if(t.length>160){ const u=t.replace(/([.!?])\s+(?=[A-ZÀ-Ý«])/g,'$1\n'); if(u.includes('\n')) return u; }
@@ -2903,9 +2919,11 @@ Voici le texte d'une épreuve d'examen de médecine (L3, Faculté de médecine d
 
 Transforme CHAQUE question de l'épreuve en carte de révision, dans l'ordre, sans en inventer d'autres :
 - QCM (propositions A, B, C…) : "type":"qcm", "front" = l'énoncé (avec le cas clinique s'il y en a un), "choices" = les propositions sans la lettre, "answer" = indices (à partir de 0) de TOUTES les bonnes propositions.
-- Question rédactionnelle ou QROC : "type":"qa", "front" = la question, "back" = la réponse attendue, courte et structurée (tirets "- ").
+- Question rédactionnelle ou QROC : "type":"qa", "front" = la question, "back" = la réponse attendue, complète, ordonnée et classée : l'essentiel en **gras** sur la première ligne, puis une rubrique par ligne (son nom en **gras** suivi de « : »), selon les plans ci-dessous ; chaque retour à la ligne s'écrit \\n.
 - Si un corrigé figure dans le texte, utilise-le. Sinon, donne la réponse la plus sûre et commence "back" par « Réponse proposée par l'IA, à vérifier. », puis justifie en 1 à 3 lignes.
 - Corrige les fautes de lecture évidentes, sans changer le sens.
+
+${AI_PLANS}
 
 Réponds uniquement avec un tableau JSON, sans texte autour :
 [{"type":"qcm","front":"…","choices":["…","…","…","…","…"],"answer":[0,2],"back":"…"},{"type":"qa","front":"…","back":"…"}]
@@ -4284,7 +4302,7 @@ function mdLesson(text){
       if(!table){ close(); html+='<div class="tbl-mini"><table><thead><tr>'+cells.map(c=>'<th>'+inline(c)+'</th>').join('')+'</tr></thead><tbody>'; table=true; }
       else html+='<tr>'+cells.map(c=>'<td>'+inline(c)+'</td>').join('')+'</tr>'; continue; }
     if((m=l.match(/^[-•]\s+(.*)/))){ if(!list){ close(); html+='<ul>'; list=true; } html+='<li'+(raw.match(/^\s*/)[0].length>=2?' class="li2"':'')+'>'+inline(m[1])+'</li>'; continue; }
-    close(); html+='<p>'+inline(l)+'</p>';
+    close(); html+=(/^\*\*[^*]{1,60}\*\*\s*:/.test(l)?'<p class="kv-l">':'<p>')+inline(l)+'</p>';
   }
   close(); return html;
 }
