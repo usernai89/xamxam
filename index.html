@@ -1756,7 +1756,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 64; // à changer avec VERSION dans sw.js
+const APP_VER = 65; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2554,6 +2554,7 @@ function remaining(){ const s=SESS; if(s.mode!=='srs') return {n:s.queue.length+
   return {nw,lrn,rev}; }
 function paintSession(anim){
   const s=SESS, cur=s.cur, c=S.cards[cur.id]; const ch=CH[c.chap];
+  const keepY=cur.shown?$('#session').scrollTop:0; cur.shown=true; // même carte (correction, réponse) : on reste au même endroit ; nouvelle carte : en haut
   const r=remaining(); const prog=s.total?Math.min(100, s.done/(s.done+(s.mode==='srs'?r.nw+r.lrn+r.rev:r.n))*100):0;
   const tl=s.limit?`<span class="c-time">${Math.max(1,Math.ceil((s.limit-(now()-s.start))/MIN))} min</span>`:'';
   const counter=s.mode==='srs'?`<div class="sess-counts">${tl}<span class="c-new">${r.nw}</span><span class="c-lrn">${r.lrn}</span><span class="c-rev">${r.rev}</span></div>`:`<div class="sess-counts"><span>${r.n}</span></div>`;
@@ -2586,7 +2587,7 @@ function paintSession(anim){
    </article>
    ${cur.revealed?`<div class="tools">${AI.sample?`<button class="btn btn-ghost" data-act="explain">${I.spark} Expliquer</button>`:''}${c.tmp?'<span class="small muted" style="align-self:center">Carte temporaire : elle ne sera pas enregistrée.</span>':`<button class="btn btn-ghost" data-act="sess-edit">${I.pen} Modifier</button>${c.srs.state==='new'&&s.mode==='srs'?'<button class="btn btn-ghost" data-act="sess-later">Pas aujourd\'hui</button>':''}<button class="btn btn-ghost" data-act="sess-suspend">Retirer de mes révisions</button>`}</div>`:''}
    ${(!cur.revealed&&!cur.disc&&(c.type==='qa'||c.type==='cloze'))?ansModesHTML():''}<div class="sess-actions">${actions}</div></div>${sessAsideHTML(r)}</div>`;
-  $('#session').scrollTop=0;
+  $('#session').scrollTop=keepY;
   if(am==='voice' && !cur.revealed && !cur.spoke){ cur.spoke=true; sayText(ansQuestion(c), 'fr-FR'); }
 }
 function discButtons(c){
