@@ -17,7 +17,7 @@
 <title>XamXam Révisions</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,700&family=Nunito:wght@400;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,700&family=Nunito:wght@400;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap">
 <style>
 /* Style « Cahier » : papier, encre, surligneur.
    Mise en page : une colonne de blocs par onglet, barre d'onglets fixe en bas,
@@ -428,6 +428,7 @@ button.kpi:disabled{opacity:1;cursor:default}
 .badge.lvl{white-space:nowrap}
 .learn-row .rs-t strong{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3}
 @media (min-width:1100px){.learn-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px}}
+@media (min-width:1100px){.d-half .learn-list{grid-template-columns:minmax(0,1fr)}}
 .wk-list{display:flex;flex-direction:column;gap:14px}
 .wk-row{display:flex;align-items:center;gap:12px}
 .wk-main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:4px}
@@ -518,6 +519,190 @@ button.kpi:disabled{opacity:1;cursor:default}
 /* Page d'une leçon : notes longues repliées */
 .note-clip{max-height:16em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
 .note-more{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+/* ---------- Accueil « tableau de bord » (maquettes A, B, C) : base pour tous les thèmes ---------- */
+.xh-tools{display:flex;justify-content:flex-end}
+@media (max-width:1099px){.xh-tools{display:none}}
+.xh-hero{position:relative;overflow:hidden;border-radius:calc(var(--r) + 6px);padding:20px 18px;min-height:150px;background:var(--accent-soft);border:1px solid var(--line)}
+.xh-hero-t{position:relative;z-index:1;display:flex;flex-direction:column;gap:10px;max-width:60%}
+.xh-hero h1{font-size:1.85rem;font-weight:800}
+.xh-hero p{margin:0;font-weight:600;line-height:1.35;color:var(--muted)}
+.xh-date{align-self:flex-start;display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:.8125rem;font-weight:700}
+.xh-date svg{width:15px;height:15px;flex:none}
+.xh-books{position:absolute;right:-6px;bottom:22px;display:flex;flex-direction:column;align-items:flex-end;gap:4px;transform:rotate(-4deg)}
+.xh-books span{display:block;height:26px;line-height:26px;padding:0 14px 0 11px;border-radius:5px;font-size:.6875rem;font-weight:800;color:#fff;background:var(--accent);border:1px solid rgba(255,255,255,.18);white-space:nowrap;max-width:140px;overflow:hidden;text-overflow:ellipsis}
+.xh-books .xb0{min-width:108px}.xh-books .xb1{min-width:120px;background:var(--accent2)}.xh-books .xb2{min-width:134px}
+.xh-next{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:10px;background:var(--accent);color:var(--accent-ink);border:0}
+.xh-next h2{font-size:1.3rem;font-weight:800;line-height:1.2}
+.xh-eyebrow{margin:0;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.88}
+.xh-sub{margin:0;opacity:.92}
+.xh-mission{margin:0;padding:10px 12px;border-radius:var(--r-sm);background:rgba(255,255,255,.13);font-size:.875rem;line-height:1.4}
+.xh-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.xh-next .xh-go{flex:1;min-height:48px;background:var(--surface);color:var(--fg);border:0;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.xh-next .xh-alt{min-height:48px;background:transparent;color:inherit;border:1px solid currentColor;font-weight:700}
+.xh-next .btn svg{width:14px;height:14px}
+.xh-head{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.xh-head h2{flex:1;margin:0;font-size:1.0625rem;font-weight:800;line-height:1.25}
+.xh-head>svg{width:22px;height:22px;flex:none;color:var(--accent2)}
+.xh-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--line2);background:var(--surface2);color:var(--fg);font:inherit;font-size:.8125rem;font-weight:700;white-space:nowrap}
+.xh-glob-in{display:flex;align-items:center;gap:10px}
+.xh-ring{position:relative;width:96px;height:96px;flex:none}
+.xh-ring svg{width:96px;height:96px;display:block}
+.xr-bg{fill:none;stroke:var(--surface2);stroke-width:9}
+.xr-fg{fill:none;stroke:var(--accent2);stroke-width:9;stroke-linecap:round}
+.xh-ring>span{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.xh-ring strong{font-size:1.45rem;font-weight:800;line-height:1}
+.xh-ring small{font-size:.6875rem;color:var(--muted)}
+.xh-stats{list-style:none;margin:0;padding:0 0 0 10px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:9px;flex:1;min-width:0}
+.xh-stats li{display:flex;align-items:center;gap:7px}
+.xh-stats svg{width:19px;height:19px;flex:none;color:var(--accent)}
+.xh-stats li+li svg{color:var(--hard)}
+.xh-stats span{display:flex;flex-direction:column;min-width:0}
+.xh-stats strong{font-size:1.1rem;font-weight:800;line-height:1.1}
+.xh-stats small{font-size:.6875rem;color:var(--muted);line-height:1.2}
+.xh-streak{width:96px;flex:none;border-radius:var(--r);padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;background:var(--surface2);border:1px solid var(--line)}
+.xh-streak svg{width:24px;height:24px;color:#F97316}
+.xh-streak strong{font-size:1.3rem;font-weight:800;line-height:1.1;color:var(--hard)}
+.xh-streak small{font-size:.6875rem;color:var(--muted);line-height:1.25}
+.xh-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.xt{min-height:100px;border-radius:calc(var(--r) + 6px);border:1px solid var(--line);background:var(--surface);color:var(--fg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:8px 4px;text-align:center;font:inherit;font-weight:800;font-size:.8125rem;line-height:1.2}
+.xt svg{width:28px;height:28px}
+.xt1 svg{color:var(--accent)}.xt2 svg{color:#2563EB}.xt3 svg{color:var(--accent2)}.xt4 svg{color:#EA580C}
+.xd-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.xd-list li{display:flex;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}
+.xd-list li:last-child{border-bottom:0}
+.xd-ic{width:34px;height:34px;flex:none;box-sizing:border-box;border-radius:50%;display:grid;place-items:center;border:2px solid var(--line2)}
+.xd-ic svg{width:15px;height:15px}
+.xs-now .xd-ic{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.xs-done .xd-ic{background:var(--good);border-color:var(--good);color:#fff}
+.xd-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.xd-t strong{font-size:.9375rem;line-height:1.3}
+.xd-t small{font-size:.75rem;color:var(--muted)}
+.xs-done .xd-t strong{color:var(--muted)}
+.xd-go,.xd-todo{min-height:36px;padding:0 12px;border-radius:999px;font-size:.8125rem;font-weight:800;display:inline-flex;align-items:center;gap:5px;flex:none}
+.xd-go{background:var(--accent);color:var(--accent-ink);border:0}
+.xd-todo{background:transparent;border:1.5px solid var(--line2);color:var(--fg)}
+.xd-go svg,.xd-todo svg{width:12px;height:12px}
+.xd-ok{display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border-radius:999px;background:var(--good-soft);color:var(--good);font-size:.8125rem;font-weight:800;flex:none}
+.xd-ok svg{width:13px;height:13px}
+.xh-mix{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:10px}
+.xh-mix.solo{grid-template-columns:minmax(0,1fr)}
+.xh-rep .xh-head h2,.xh-rem .xh-head h2{font-size:.9375rem}
+.xh-rep .xh-head>svg{color:var(--accent)}
+.xm-donut{display:flex;align-items:center;gap:10px}
+.xm-donut svg{width:66px;height:66px;flex:none}
+.xm-donut ul,.xm-bars{list-style:none;margin:0;padding:0;flex:1;min-width:0;display:flex;flex-direction:column;gap:5px;font-size:.75rem}
+.xm-donut li{display:flex;align-items:center;gap:6px}
+.xm-donut li i{width:8px;height:8px;border-radius:50%;flex:none}
+.xm-donut li span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xm-bars{gap:9px;font-size:.8125rem}
+.xm-bars li{display:grid;grid-template-columns:minmax(0,6em) minmax(0,1fr) 2.8em;align-items:center;gap:8px}
+.xm-bars li span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xm-bars strong{text-align:right}
+.xm-bar{height:8px;border-radius:999px;background:var(--surface2);overflow:hidden}
+.xm-bar i{display:block;height:100%;border-radius:999px}
+:root{--xm0:#F59E0B;--xm1:#14B8A6;--xm2:#22D3EE;--xm3:#6366F1}
+.xm0{stroke:var(--xm0);background:var(--xm0)}.xm1{stroke:var(--xm1);background:var(--xm1)}.xm2{stroke:var(--xm2);background:var(--xm2)}.xm3{stroke:var(--xm3);background:var(--xm3)}
+.xh-rem{display:flex;flex-direction:column}
+.xh-rem .xh-head>svg{color:var(--bad)}
+.xh-remb{flex:1;display:flex;align-items:center;gap:6px;text-align:left;border-radius:var(--r);padding:12px;border:1px solid var(--line);background:var(--bad-soft);color:var(--fg);font:inherit}
+.xh-remb span{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.xh-remb small{font-size:.75rem;color:var(--muted)}
+.xh-remb strong{font-size:.9375rem;line-height:1.3}
+.xh-remb svg{width:16px;height:16px;flex:none}
+.xh-goal{display:flex;align-items:center;gap:12px}
+.xh-goal>svg{width:42px;height:42px;flex:none;color:#F59E0B}
+.xh-goal-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.xh-goal-t small{font-size:.75rem;color:var(--muted)}
+.xh-goal-t h2{margin:0;font-size:1rem;font-weight:800;line-height:1.25}
+.xh-pbar{display:flex;align-items:center;gap:8px}
+.xh-pbar span{flex:1;height:8px;border-radius:999px;background:var(--surface2);overflow:hidden}
+.xh-pbar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#FDE047,#F59E0B)}
+.xh-pbar strong{font-size:.8125rem}
+.xh-link{align-self:flex-end;border:0;background:none;padding:6px 0;color:var(--link);font:inherit;font-size:.8125rem;font-weight:800;cursor:pointer}
+.ab-btn{position:relative}
+.ab-badge{position:absolute;top:5px;right:3px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--bad);color:#fff;font-size:10.5px;font-weight:800;display:grid;place-items:center;line-height:1}
+.ab-badge[hidden]{display:none}
+
+/* ---------- Néon nuit (maquette A) : mode sombre ---------- */
+[data-skin="neon"][data-dk="1"] body{background:#09091F radial-gradient(130% 60% at 85% 0%,#2B1B6E 0%,#0C0D27 55%,#07081A 100%) no-repeat}
+[data-skin="neon"][data-dk="1"] .panel{background:linear-gradient(180deg,rgba(28,24,72,.94),rgba(17,15,48,.94));border-color:rgba(129,140,248,.26)}
+[data-skin="neon"][data-dk="1"] .xh-hero{background:linear-gradient(135deg,#34238C 0%,#1C1652 58%,#2A1F6E 100%);border-color:rgba(167,139,250,.3);box-shadow:0 10px 30px rgba(76,29,149,.35)}
+[data-skin="neon"][data-dk="1"] .xh-hero p{color:#CFC4FF}
+[data-skin="neon"][data-dk="1"] .xh-date{background:rgba(124,58,237,.38);border-color:rgba(196,181,253,.35);color:#EDE9FE}
+[data-skin="neon"][data-dk="1"] .xh-books .xb0{background:linear-gradient(180deg,#5163E0,#2E3A9E)}
+[data-skin="neon"][data-dk="1"] .xh-books .xb1{background:linear-gradient(180deg,#4250C4,#262F88)}
+[data-skin="neon"][data-dk="1"] .xh-books .xb2{background:linear-gradient(180deg,#6352DA,#3A2CA0)}
+[data-skin="neon"][data-dk="1"] .xh-next{background:linear-gradient(135deg,#6D28D9,#4C1D95);color:#fff;box-shadow:0 10px 26px rgba(109,40,217,.35)}
+[data-skin="neon"][data-dk="1"] .xh-next .xh-go{background:#fff;color:#3B0F8C}
+[data-skin="neon"][data-dk="1"] .xh-head>svg{color:#2DD4BF}
+[data-skin="neon"][data-dk="1"] .xr-fg{stroke:#2DD4BF}
+[data-skin="neon"][data-dk="1"] .xh-stats svg{color:#818CF8}
+[data-skin="neon"][data-dk="1"] .xh-stats li+li svg{color:#FBBF24}
+[data-skin="neon"][data-dk="1"] .xh-streak{background:linear-gradient(180deg,rgba(67,56,202,.38),rgba(30,27,75,.65));border-color:rgba(165,180,252,.28)}
+[data-skin="neon"][data-dk="1"] .xh-streak strong{color:#FBBF24}
+[data-skin="neon"][data-dk="1"] .xh-pill{background:rgba(76,29,149,.5);border-color:rgba(167,139,250,.5);color:#EDE9FE}
+[data-skin="neon"][data-dk="1"] .xt{color:#fff;border-color:rgba(255,255,255,.16)}
+[data-skin="neon"][data-dk="1"] .xt svg{color:#fff}
+[data-skin="neon"][data-dk="1"] .xt1{background:linear-gradient(160deg,#7C3AED,#4C1D95);box-shadow:0 8px 20px rgba(124,58,237,.35)}
+[data-skin="neon"][data-dk="1"] .xt2{background:linear-gradient(160deg,#2563EB,#1E3A8A);box-shadow:0 8px 20px rgba(37,99,235,.3)}
+[data-skin="neon"][data-dk="1"] .xt3{background:linear-gradient(160deg,#0D9488,#134E4A);box-shadow:0 8px 20px rgba(13,148,136,.3)}
+[data-skin="neon"][data-dk="1"] .xt4{background:linear-gradient(160deg,#F59E0B,#C2410C);box-shadow:0 8px 20px rgba(234,88,12,.3)}
+[data-skin="neon"][data-dk="1"] .xs-now .xd-ic{background:#6D28D9;border-color:#6D28D9;color:#fff}
+[data-skin="neon"][data-dk="1"] .xs-done .xd-ic{background:#14B8A6;border-color:#14B8A6}
+[data-skin="neon"][data-dk="1"] .xd-go{background:rgba(76,29,149,.45);border:1.5px solid #8B5CF6;color:#EDE9FE}
+[data-skin="neon"][data-dk="1"] .xd-todo{border-color:#3B82F6;color:#BFDBFE;background:rgba(30,58,138,.35)}
+[data-skin="neon"][data-dk="1"] .xd-ok{background:rgba(20,184,166,.18);color:#5EEAD4;border:1px solid rgba(45,212,191,.4)}
+[data-skin="neon"][data-dk="1"] .xh-rem{background:linear-gradient(180deg,rgba(80,20,64,.88),rgba(42,14,50,.92));border-color:rgba(244,114,182,.32)}
+[data-skin="neon"][data-dk="1"] .xh-rem .xh-head h2{color:#FBCFE8}
+[data-skin="neon"][data-dk="1"] .xh-rem .xh-head>svg{color:#FB7185}
+[data-skin="neon"][data-dk="1"] .xh-remb{background:rgba(131,24,67,.38);border-color:rgba(244,114,182,.38);color:#FCE7F3}
+[data-skin="neon"][data-dk="1"] .xh-remb small{color:#F9A8D4}
+[data-skin="neon"][data-dk="1"] .xh-goal{background:linear-gradient(110deg,#3B1F7A 0%,#1E3A8A 70%,#1D4ED8 100%);border-color:rgba(147,197,253,.3)}
+[data-skin="neon"][data-dk="1"] .xh-goal-t small{color:#BFDBFE}
+[data-skin="neon"][data-dk="1"] .xh-goal .xh-link{color:#DBEAFE}
+[data-skin="neon"][data-dk="1"] .xh-pbar span{background:rgba(15,23,42,.6)}
+
+/* ---------- Néon en mode clair (maquette C) ---------- */
+[data-skin="neon"][data-dk="0"] .xh-hero{background:#E0E7FF;border-color:#C7D2FE}
+[data-skin="neon"][data-dk="0"] .xh-hero p{color:#3F4466}
+[data-skin="neon"][data-dk="0"] .xh-next{box-shadow:0 12px 28px rgba(67,56,202,.28)}
+[data-skin="neon"][data-dk="0"] .xh-next .xh-go{color:#3730A3}
+[data-skin="neon"][data-dk="0"] .xt{border-color:transparent}
+[data-skin="neon"][data-dk="0"] .xt1{background:#E0E7FF}[data-skin="neon"][data-dk="0"] .xt2{background:#E0F2FE}[data-skin="neon"][data-dk="0"] .xt3{background:#CCFBF1}[data-skin="neon"][data-dk="0"] .xt4{background:#FEF3C7}
+[data-skin="neon"][data-dk="0"] .xt2 svg{color:#0369A1}[data-skin="neon"][data-dk="0"] .xt3 svg{color:#0F766E}[data-skin="neon"][data-dk="0"] .xt4 svg{color:#B45309}
+[data-skin="neon"][data-dk="0"] .xh-goal>svg{color:#B45309}
+[data-skin="neon"][data-dk="0"] .xh-pbar i{background:#D97706}
+
+/* ---------- Sahel nuit (maquette B) ---------- */
+[data-skin="sahel"]{--xm0:#F4B740;--xm1:#2EC4A0;--xm2:#8A93FF;--xm3:#8E9AAF}
+[data-skin="sahel"] .xh-hero,[data-skin="sahel"] .xh-next{padding-top:26px}
+[data-skin="sahel"] .xh-hero::before,[data-skin="sahel"] .xh-next::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10'%3E%3Cpath d='M0 10L5 0L10 10z' fill='%23EA7A5C'/%3E%3Cpath d='M10 0L15 10L20 0z' fill='%23F4B740'/%3E%3C/svg%3E") repeat-x}
+[data-skin="sahel"] .xt1 svg{color:#C98A12}[data-skin="sahel"] .xt2 svg{color:#0E7C66}[data-skin="sahel"] .xt3 svg{color:#5B63D6}[data-skin="sahel"] .xt4 svg{color:#C2583A}
+[data-skin="sahel"] .xh-pbar i{background:#2EC4A0}
+[data-skin="sahel"][data-dk="1"] .xh-hero{background:#1E2547;border-color:rgba(138,147,255,.28)}
+[data-skin="sahel"][data-dk="1"] .xh-hero p{color:#D6D0C4}
+[data-skin="sahel"][data-dk="1"] .xh-date{background:#182033;border-color:rgba(244,183,64,.3)}
+[data-skin="sahel"][data-dk="1"] .xh-books .xb0{background:#C98A12}[data-skin="sahel"][data-dk="1"] .xh-books .xb1{background:#0E7C66}[data-skin="sahel"][data-dk="1"] .xh-books .xb2{background:#B5533A}
+[data-skin="sahel"][data-dk="1"] .xh-next{background:#1E2547;color:#F5EFE6;border:1px solid rgba(138,147,255,.28)}
+[data-skin="sahel"][data-dk="1"] .xh-next .xh-eyebrow{color:#F4B740;opacity:1}
+[data-skin="sahel"][data-dk="1"] .xh-next .xh-go{background:#F4B740;color:#1A1206}
+[data-skin="sahel"][data-dk="1"] .xh-next .xh-alt{border-color:rgba(245,239,230,.35)}
+[data-skin="sahel"][data-dk="1"] .xh-mission{background:rgba(244,183,64,.12)}
+[data-skin="sahel"][data-dk="1"] .xt{background:#182033;border-color:rgba(245,239,230,.12)}
+[data-skin="sahel"][data-dk="1"] .xt1 svg{color:#F4B740}[data-skin="sahel"][data-dk="1"] .xt2 svg{color:#2EC4A0}[data-skin="sahel"][data-dk="1"] .xt3 svg{color:#A5ACFF}[data-skin="sahel"][data-dk="1"] .xt4 svg{color:#F09A80}
+[data-skin="sahel"][data-dk="1"] .xh-head>svg{color:#F4B740}
+[data-skin="sahel"][data-dk="1"] .xr-fg{stroke:#2EC4A0}
+[data-skin="sahel"][data-dk="1"] .xh-streak svg{color:#EA7A5C}
+[data-skin="sahel"][data-dk="1"] .xh-streak strong{color:#F4B740}
+[data-skin="sahel"][data-dk="1"] .xs-now .xd-ic,[data-skin="sahel"][data-dk="1"] .xd-go{background:#F4B740;border-color:#F4B740;color:#1A1206}
+[data-skin="sahel"][data-dk="1"] .xs-done .xd-ic{background:#2EC4A0;border-color:#2EC4A0;color:#0F1420}
+[data-skin="sahel"][data-dk="1"] .xd-ok{background:rgba(46,196,160,.16);color:#4FD8B7}
+[data-skin="sahel"][data-dk="1"] .xh-rem .xh-head>svg{color:#EA7A5C}
+[data-skin="sahel"][data-dk="1"] .xh-remb{background:rgba(234,122,92,.14);border-color:rgba(234,122,92,.35)}
+[data-skin="sahel"][data-dk="1"] .xh-goal{background:#13302B;border-color:rgba(46,196,160,.35)}
+[data-skin="sahel"][data-dk="1"] .xh-goal>svg{color:#F4B740}
+[data-skin="sahel"][data-dk="1"] .xh-goal-t small{color:#9FE3D1}
+[data-skin="sahel"][data-dk="1"] .xh-pbar span{background:rgba(15,20,32,.7)}
 /* Internat */
 .plan{display:flex;flex-direction:column}
 .pl{padding:3px 0;line-height:1.4}
@@ -826,6 +1011,7 @@ details.syn[open]>summary .chev{transform:rotate(90deg)}
 <header class="appbar" id="appbar">
   <button class="ab-brand" data-act="tab" data-tab="home" aria-label="XamXam : accueil"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="5" fill="var(--hl)"/><path d="M8 12h10M8 17h14M8 22h8" stroke="#1E1C18" stroke-width="2.4" stroke-linecap="round"/></svg><span>XamXam</span></button>
   <button class="ab-btn" data-act="gs-open" aria-label="Chercher dans tout XamXam"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4"/></svg></button>
+  <button class="ab-btn" id="abBell" data-act="bell" aria-label="Rappels du jour"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 3 8 3 8H3s3-2 3-8"/><path d="M10.3 21a2 2 0 0 0 3.4 0"/></svg><span class="ab-badge" id="abBellN" hidden></span></button>
   <button class="ab-btn" id="abNew" data-act="tab" data-tab="new" aria-label="Créer des cartes ou importer un cours" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.5h13a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2zM12 8v8M8 12h8"/></svg></button>
 </header>
 
@@ -1187,7 +1373,13 @@ const THEMES = {
  teranga:{name:'Teranga', light:{bg:'#F3F7F3',surface:'#FFFFFF',surface2:'#E4EEE6',fg:'#132017',muted:'#53655A',line:'#D3E1D6',accent:'#00853F',accent2:'#D21F28'}, dark:{bg:'#0D1510',surface:'#152019',surface2:'#1D2B22',fg:'#E7F1E9',muted:'#91A897',line:'#283A2E',accent:'#3BC272',accent2:'#FF6B6B'}},
  baobab:{name:'Baobab', light:{bg:'#F4F4EF',surface:'#FFFFFF',surface2:'#EAE9DF',fg:'#22201A',muted:'#666250',line:'#DEDBCC',accent:'#7A4F22',accent2:'#2F7A55'}, dark:{bg:'#15140F',surface:'#1F1D16',surface2:'#2A271E',fg:'#F1EDE2',muted:'#ABA48F',line:'#393428',accent:'#E0A867',accent2:'#7CC79E'}},
  nuit:{name:'Garde de nuit', light:{bg:'#F2F3F7',surface:'#FFFFFF',surface2:'#E7E9F0',fg:'#171A24',muted:'#5B6173',line:'#DADDE7',accent:'#B83E0B',accent2:'#3352C4'}, dark:{bg:'#0B0D14',surface:'#141824',surface2:'#1C2131',fg:'#E8EAF2',muted:'#9AA1B5',line:'#272D40',accent:'#FB923C',accent2:'#8AA4FF'}},
- graphite:{name:'Graphite', light:{bg:'#F4F4F5',surface:'#FFFFFF',surface2:'#E9E9EC',fg:'#18181B',muted:'#5F5F67',line:'#DCDCE0',accent:'#27272A',accent2:'#2563EB'}, dark:{bg:'#111113',surface:'#1A1A1D',surface2:'#242428',fg:'#EDEDEF',muted:'#A0A0A8',line:'#303036',accent:'#E4E4E7',accent2:'#60A5FA'}}
+ graphite:{name:'Graphite', light:{bg:'#F4F4F5',surface:'#FFFFFF',surface2:'#E9E9EC',fg:'#18181B',muted:'#5F5F67',line:'#DCDCE0',accent:'#27272A',accent2:'#2563EB'}, dark:{bg:'#111113',surface:'#1A1A1D',surface2:'#242428',fg:'#EDEDEF',muted:'#A0A0A8',line:'#303036',accent:'#E4E4E7',accent2:'#60A5FA'}},
+ neon:{name:'Néon nuit', display:"'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif",
+  light:{bg:'#F3F4F9',surface:'#FFFFFF',surface2:'#ECEEF6',fg:'#14162B',muted:'#565B75',line:'#E4E6F0',line2:'#C7CBDB',accent:'#4338CA',accent2:'#0F766E',link:'#4338CA',ink:'#FFFFFF'},
+  dark:{bg:'#0B0C24',surface:'#15143A',surface2:'#1F1D4D',fg:'#F1EEFF',muted:'#B9B3E6',line:'#2A2860',line2:'#3E3B80',accent:'#7C3AED',accent2:'#2DD4BF',link:'#C4B5FD',ink:'#FFFFFF'}},
+ sahel:{name:'Sahel nuit', display:"'Sora','Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif",
+  light:{bg:'#FBF6EC',surface:'#FFFFFF',surface2:'#F2EADB',fg:'#1F1A12',muted:'#6A5F4E',line:'#E7DCC8',line2:'#CDBFA6',accent:'#9A5B0A',accent2:'#0E7C66',link:'#9A5B0A',ink:'#FFFFFF'},
+  dark:{bg:'#0F1420',surface:'#182033',surface2:'#1E2547',fg:'#F5EFE6',muted:'#C8C0B0',line:'#263048',line2:'#36415E',accent:'#F4B740',accent2:'#2EC4A0',link:'#F4B740',ink:'#1A1206'}},
 };
 const SEM = {light:{bad:'#B83A33',hard:'#A16207',good:'#15803D',easy:'#1D63B8'}, dark:{bad:'#F87171',hard:'#FBBF24',good:'#4ADE80',easy:'#60A5FA'}};
 const ACCENTS = ['#2742A0','#1E6B3A','#B3261E','#B4532A','#0F766E','#7A4F22','#5B3FA8','#9D174D'];
@@ -1195,9 +1387,10 @@ const FONTS = {
  nunito:{name:'Ronde', css:"'Nunito',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"},
  atkinson:{name:'Lisible', css:"'Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"},
  serif:{name:'Livre', css:"'Source Serif 4',Georgia,'Times New Roman',serif"},
+ jakarta:{name:'Moderne', css:"'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"},
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
-const HOME_SECTIONS = {today:'Révisions du jour', countdown:'Prochain examen', rappels:'Rappels du jour', learn:'Leçons à apprendre', stats:'Objectif, série et semaine', plan:'Programme du jour', resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', eng:'Anglais médical', cas:'Cas cliniques', img:"Analyse d'images", exo:'Exercices de calcul', edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
+const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et rappel à venir', goal:'Objectif majeur', today:'Révisions du jour', countdown:'Prochain examen', rappels:'Rappels du jour', learn:'Leçons à apprendre', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', eng:'Anglais médical', cas:'Cas cliniques', img:"Analyse d'images", exo:'Exercices de calcul', edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
 const DEFAULT_PREFS = {t:0, name:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4,
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
@@ -1326,7 +1519,7 @@ function loadLocal(){
 }
 // Passage au style « Cahier » : une seule fois (les anciens thèmes restent dans Moi → Apparence).
 // « ui » n'est volontairement pas dans DEFAULT_PREFS : son absence signale des réglages d'avant ce style.
-function migratePrefs(){ const p=S.prefs; if(!p.level && (Object.keys(S.progress||{}).length || Object.keys(S.cards||{}).length)){ p.level='L3'; p.levelSem=1; } if(!(p.ui>=2)){ p.theme='cahier'; p.accent=''; p.font='nunito'; p.heads='expressive'; p.radius='soft'; p.density='normal'; p.ui=2; } if(p.ui<3){ p.font='atkinson'; p.radius='round'; p.ui=3; } }
+function migratePrefs(){ const p=S.prefs; if(!p.level && (Object.keys(S.progress||{}).length || Object.keys(S.cards||{}).length)){ p.level='L3'; p.levelSem=1; } if(!(p.ui>=2)){ p.theme='cahier'; p.accent=''; p.font='nunito'; p.heads='expressive'; p.radius='soft'; p.density='normal'; p.ui=2; } if(p.ui<3){ p.font='atkinson'; p.radius='round'; p.ui=3; } if(p.ui<4){ p.theme='neon'; p.mode='dark'; p.accent=''; p.font='jakarta'; p.radius='round'; p.ui=4; } }
 let localTimer;
 function saveLocal(){ clearTimeout(localTimer); localTimer=setTimeout(writeLocal, 250); }
 function writeLocal(){
@@ -1466,6 +1659,7 @@ function mergeData(inc){
     const days=inc.stats.days||{};
     for(const [k,v] of Object.entries(days)){ const l=S.stats.days[k]; if(!l){ S.stats.days[k]=v; fromInc.docs.add('stats'); continue; }
       const m={r:Math.max(l.r||0,v.r||0), ok:Math.max(l.ok||0,v.ok||0), n:Math.max(l.n||0,v.n||0), ms:Math.max(l.ms||0,v.ms||0)};
+      const mm={...(l.m||{})}; for(const [a,b] of Object.entries(v.m||{})) mm[a]=Math.max(mm[a]||0,b); if(Object.keys(mm).length) m.m=mm;
       if(m.r!==(l.r||0)||m.ms!==(l.ms||0)||m.n!==(l.n||0)) fromInc.docs.add('stats');
       if(m.r!==(v.r||0)||m.ms!==(v.ms||0)||m.n!==(v.n||0)) toInc.docs.add('stats');
       S.stats.days[k]=m; }
@@ -1493,9 +1687,9 @@ function saveNote(chapId, text){
   clearTimeout(noteTimers[chapId]); noteTimers[chapId]=setTimeout(()=>cloudPut('notes/'+chapId, 100), 1200);
 }
 function savePrefs(){ S.prefs.t=now(); saveLocal(); cloudPut('prefs', 1200); }
-function logReview(ok, isNew, ms){
+function logReview(ok, isNew, ms, mod){
   const k=dayKey(); const d=S.stats.days[k]||{r:0,ok:0,n:0,ms:0};
-  d.r++; if(ok) d.ok++; if(isNew) d.n++; d.ms+=Math.min(ms, 120000); S.stats.days[k]=d; saveLocal(); cloudPut('stats', 4000);
+  d.r++; if(ok) d.ok++; if(isNew) d.n++; d.ms+=Math.min(ms, 120000); if(mod){ d.m=d.m||{}; d.m[mod]=(d.m[mod]||0)+1; } S.stats.days[k]=d; saveLocal(); cloudPut('stats', 4000);
 }
 function newCard(fields){
   return {id:uid('c'), chap:'', type:'qa', front:'', back:'', hint:'', img:'', imgSide:'front', choices:[], answer:[], example:false, suspended:false,
@@ -1702,6 +1896,9 @@ function ensureHome(){
     const order=['today','countdown','rappels','learn','stats','plan','resume','weak','train','edt','progress','heatmap','exams','internat','syn','tri','exa','eng','cas','img','exo'];
     const moved=new Set(['exams','internat','syn','tri','exa','eng','cas','img','exo']); // rangés dans « S'entraîner » et l'onglet Examens
     h.length=0; order.forEach(k=>h.push([k, moved.has(k)?0:(vis[k]===0?0:1)])); S.prefs.homeV=2; }
+  if((S.prefs.homeV||0)<3){ // une fois : l'accueil « tableau de bord » des maquettes A, B et C
+    const on=['hero','next','glob','tiles','day','learn','mix','goal','resume','weak','train'];
+    h.length=0; on.forEach(k=>h.push([k,1])); for(const k of Object.keys(HOME_SECTIONS)) if(!on.includes(k)) h.push([k,0]); S.prefs.homeV=3; }
   S.prefs.home=h.filter(r=>HOME_SECTIONS[r[0]]);
 }
 function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
@@ -1744,12 +1941,14 @@ function applyTheme(){
   const r=document.documentElement.style;
   for(const [k,val] of Object.entries(v)) r.setProperty('--'+k, val);
   r.setProperty('--font-body', (FONTS[p.font]||FONTS.nunito).css);
-  r.setProperty('--font-display', p.heads==='sober' ? (FONTS[p.font]||FONTS.nunito).css : "'Fraunces',Georgia,'Times New Roman',serif");
+  const TH=THEMES[p.theme]||THEMES.cahier;
+  r.setProperty('--font-display', p.heads==='sober' ? (FONTS[p.font]||FONTS.nunito).css : (TH.display||"'Fraunces',Georgia,'Times New Roman',serif"));
   r.setProperty('--fs', (p.size||16)+'px');
   const rad={square:[3,2], soft:[10,7], round:[18,12]}[p.radius]||[10,7];
   r.setProperty('--r', rad[0]+'px'); r.setProperty('--r-sm', rad[1]+'px');
   r.setProperty('--sp', {tight:0.9, normal:1.15, airy:1.5}[p.density]||1.15);
   r.setProperty('color-scheme', dark?'dark':'light');
+  const de=document.documentElement; de.dataset.skin=THEMES[p.theme]?p.theme:'cahier'; de.dataset.dk=dark?'1':'0'; // décors propres à chaque style
   const meta=document.querySelector('meta[name="theme-color"]'); if(meta) meta.setAttribute('content', v.bg);
 }
 if(mql){ try{ mql.addEventListener('change', applyTheme); }catch{ try{ mql.addListener(applyTheme); }catch{} } }
@@ -1757,7 +1956,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 66; // à changer avec VERSION dans sw.js
+const APP_VER = 67; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2005,21 +2204,22 @@ function rerender(){ UI.keepScroll=true; render(); }
 function sideFootHTML(){ const ex=examDate(), n=daysUntil(ex.date);
   return `<button class="side-card" data-act="plan-open"><span class="eyebrow">Examens${ex.set?'':' · date estimée'}</span><b>${n>0?'J-'+n:n===0?"Aujourd'hui":'Passés'}</b><span class="small muted">${esc(fmtShort(ex.date))} · mon programme</span></button>
    <button class="side-card" data-act="tab" data-tab="me"><span class="row" style="gap:6px;flex-wrap:nowrap;align-items:center">${I.flame}<b class="mono" style="font-size:1.25rem">${streak()}</b><span class="small muted">jour${streak()>1?'s':''} de suite</span></span></button>`; }
-function updateDueDot(){ const c=counts('all'); const n=c.rev+c.lrn+c.nw; const d=$('#dueDot'); if(!d) return; d.hidden=!n; d.textContent=n>99?'99+':n; }
+function updateDueDot(){ try{ bellSync(); }catch{} const c=counts('all'); const n=c.rev+c.lrn+c.nw; const d=$('#dueDot'); if(!d) return; d.hidden=!n; d.textContent=n>99?'99+':n; }
 
 // ---------- Vue : Accueil ----------
 function viewHome(){
   ensureHome(); rapMigrate(); const p=S.prefs; const h=new Date().getHours();
   const hello=(h<5||h>=18)?'Bonsoir':'Bonjour';
   const who=[capFirst(fmtLong(new Date())), S.prefs.level?LV[myLvl()].id+' · semestre '+semNo(myLvl(),mySem()):''].filter(Boolean).join(' · ');
-  let html=`<header class="dash-head"><div class="stack" style="gap:4px"><p class="eyebrow">${esc(who)}</p><h1>${hello}${p.name?' '+esc(p.name):''} ! Voici ta journée.</h1></div>
+  const heroOn=p.home.some(r=>r[0]==='hero'&&r[1]);
+  let html=heroOn?`<div class="dash-tools xh-tools"><button class="dash-search" data-act="gs-open">${I.search}<span>Chercher dans tes cours</span></button><button class="btn btn-soft" data-act="tab" data-tab="new">Importer un cours</button></div>`:`<header class="dash-head"><div class="stack" style="gap:4px"><p class="eyebrow">${esc(who)}</p><h1>${hello}${p.name?' '+esc(p.name):''} ! Voici ta journée.</h1></div>
     <div class="dash-tools"><button class="dash-search" data-act="gs-open">${I.search}<span>Chercher dans tes cours</span></button><button class="btn btn-soft" data-act="tab" data-tab="new">Importer un cours</button></div></header>`;
   if(!S.prefs.level) html+=levelPickHome();
   html+='<div class="dash">'; for(const [key,on] of p.home){ if(on && HOME_SECTIONS[key]) html+=homeSection(key); } html+='</div>';
   return html;
 }
 function homeSection(k){
-  const dash={today:dashToday, countdown:dashExam, rappels:dashRappels, learn:dashLearn, stats:dashStats, resume:dashResume, weak:dashWeak, train:dashTrain}[k]; if(dash) return dash();
+  const dash={hero:dashHero, next:dashNext, glob:dashGlobal, tiles:dashTiles, day:dashDay, mix:dashMix, goal:dashGoal, today:dashToday, countdown:dashExam, rappels:dashRappels, learn:dashLearn, stats:dashStats, resume:dashResume, weak:dashWeak, train:dashTrain}[k]; if(dash) return dash();
   if(k==='today'){
     const c=counts('all'); const total=Object.keys(S.cards).length;
     if(!total) return `<section class="today"><p class="eyebrow">Pour commencer</p><h2>Ouvre tes cours</h2>
@@ -2617,9 +2817,9 @@ function grade(g){
     c.srs=nextSrs(c.srs,g); saveCard(c,{fast:true});
     if(g===1) s.missed.push(c.id);
     if(isLearning(c)) s.later.push(c.id);
-    logReview(g>=3, wasNew, ms);
+    logReview(g>=3, wasNew, ms, CH[c.chap]&&CH[c.chap].mod);
   } else {
-    if(!c.tmp) logReview(g>=3, false, ms);
+    if(!c.tmp) logReview(g>=3, false, ms, CH[c.chap]&&CH[c.chap].mod);
     if(g===1){ s.missed.push(c.id); const pos=Math.min(s.queue.length, 3+Math.floor(Math.random()*4)); s.queue.splice(pos,0,c.id); }
   }
   updateDueDot(); nextCard();
@@ -4948,6 +5148,11 @@ document.addEventListener('click', async e=>{
     case 'del-chap': armConfirm(a,'Confirmer la suppression',()=>{ const c=S.custom.find(x=>x.id===d.id); if(c){ c.del=true; c.t=now(); }
       Object.values(S.cards).filter(x=>x.chap===d.id).forEach(x=>{ x.chap=''; saveCard(x); }); saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Leçon supprimée (ses cartes sont gardées sans leçon)'); }); break;
     case 'learn-done': { if(!CH[d.id]) break; setStatus(d.id, 2); rapStart(d.id); updateDueDot(); rerender(); toast('« '+CH[d.id].title+' » : découverte faite. 1er rappel '+rapWhen(rapOf(d.id).due)+'.', 3200); break; }
+    case 'goal-open': openSheet(goalSheet); break;
+    case 'goal-set': S.prefs.goal=d.g; savePrefs(); paintSheet(true); rerender(); break;
+    case 'xh-day': { const el=$('#xhDay'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); break; }
+    case 'bell': { if(UI.sheetStack.length){ UI.sheetStack=[]; paintSheet(); } if(UI.tab!=='home'){ UI.tab='home'; lsSet('xamxam.tab','home'); render(); } const n=rapDueList().length;
+      setTimeout(()=>{ const el=$('#xhDay'); if(n&&el) el.scrollIntoView({behavior:'smooth', block:'start'}); else toast(n?plural(n,'rappel')+" aujourd'hui.":"Aucun rappel aujourd'hui."); }, 80); break; }
     case 'redo-open': { const R=UI.redo=UI.redo||{}; Object.assign(R, {paste:'', err:'', last:null, busy:false, skip:[], prog:''}); if(d.id&&CH[d.id]){ R.mod=CH[d.id].mod; R.chap=d.id; } else R.chap=null; openSheet(redoSheet); break; }
     case 'redo-pick': UI.redo.chap=d.id; UI.redo.skip=UI.redo.skip.filter(x=>x!==d.id); UI.redo.err=''; paintSheet(); break;
     case 'redo-skip': UI.redo.skip.push(d.id); UI.redo.chap=null; UI.redo.paste=''; UI.redo.err=''; paintSheet(); break;
@@ -5119,7 +5324,7 @@ document.addEventListener('click', async e=>{
     case 'copy-export': copyText($('#exportText').value, $('#exportText')); break;
     case 'drive-del': armConfirm(a,'Confirmer : retirer les liens',()=>{ DRV={removed:true, at:now()}; lsSet('xamxam.drive', JSON.stringify(DRV)); if(typeof gsSchedule==='function') gsSchedule(); rerender(); toast('Liens du Drive retirés'); }); break;
     case 'del-examples': armConfirm(a,'Confirmer : supprimer les exemples',()=>{ Object.values(S.cards).filter(c=>c.example).forEach(c=>deleteCard(c.id)); updateDueDot(); rerender(); toast('Exemples supprimés'); }); break;
-    case 'theme': S.prefs.theme=d.k; savePrefs(); applyTheme(); rerender(); break;
+    case 'theme': S.prefs.theme=d.k; if(d.k==='neon'||d.k==='sahel'){ S.prefs.font='jakarta'; S.prefs.radius='round'; } savePrefs(); applyTheme(); rerender(); break;
     case 'theme-std': S.prefs.theme='cahier'; S.prefs.accent=''; S.prefs.mode='light'; savePrefs(); applyTheme(); rerender(); toast('Couleurs des captures remises : thème Cahier, mode clair.'); break;
     case 'accent': S.prefs.accent=d.v; savePrefs(); applyTheme(); rerender(); break;
     case 'pref-set': { const k=d.k; let v=d.v; if(k==='buttons') v=+v; S.prefs[k]=v; savePrefs(); applyTheme(); rerender(); break; }
@@ -7482,7 +7687,7 @@ function planSheet(){
 }
 function planHomeHTML(){
   const P=planBuild();
-  const sec=b=>`<section class="panel stack d-half"><div class="section-title" style="margin-bottom:0"><h3>Programme du jour</h3><button class="btn btn-ghost" data-act="plan-open">Tout voir</button></div>${b}</section>`;
+  const sec=b=>`<section class="panel stack d-half"><div class="section-title" style="margin-bottom:0"><h3>Programme d'examen</h3><button class="btn btn-ghost" data-act="plan-open">Tout voir</button></div>${b}</section>`;
   if(P.over) return sec(`<p style="margin:0">Ta date d'examen est passée. Indique la prochaine pour recalculer ton programme.</p><button class="btn btn-soft" data-act="plan-open">Fixer la date</button>`);
   const x=P.days[0], ex=P.ex; const out=[];
   out.push(`<p class="small muted" style="margin:0">J-${P.N} · ${x.rev?'révision générale':plural(P.K,'leçon')+' à apprendre avant la révision'}${ex.set?'':' · date estimée'}</p>`);
@@ -7533,11 +7738,11 @@ function seenAgo(t){ if(!t) return ''; const d=Math.round((new Date().setHours(0
 function dashLearn(){
   const ids=learnList(), show=UI.learnAll?ids:ids.slice(0,5);
   const head=`<h3 style="margin:0">À apprendre${ids.length?` <span class="small muted">· ${plural(ids.length,'leçon')}</span>`:''}</h3>`;
-  if(!ids.length) return `<section class="panel stack">${head}<p class="small muted" style="margin:0">Aucune leçon en attente. Quand tu marques une leçon « Vu en cours », elle s'affiche ici jusqu'à ce que tu la marques « Appris ».</p></section>`;
+  if(!ids.length) return `<section class="panel stack d-half">${head}<p class="small muted" style="margin:0">Aucune leçon en attente. Quand tu marques une leçon « Vu en cours », elle s'affiche ici jusqu'à ce que tu la marques « Appris ».</p></section>`;
   const rows=show.map(id=>{ const c=CH[id], m=MODS[c.mod], n=Object.values(S.cards).filter(x=>x.chap===id && !x.tmp).length;
     const meta=[m?(m.short||m.name):'', seenAgo((S.progress[id]||{}).t), n?plural(n,'carte'):''].filter(Boolean).join(' · ');
     return `<div class="learn-row"><button class="rs-row" data-act="chap" data-id="${id}"><span class="rs-t"><strong>${esc(c.title)}</strong><span class="small muted">${esc(meta)}</span></span>${I.chev}</button><button class="btn btn-soft btn-sm" data-act="learn-done" data-id="${id}" aria-label="Marquer « ${esc(c.title)} » comme apprise">Appris</button></div>`; }).join('');
-  return `<section class="panel stack"><div class="stack" style="gap:4px">${head}<p class="small muted" style="margin:0">Vues en cours, pas encore apprises${ids.length>1?" : les plus anciennes d'abord":''}. Pour la découverte, vise les grands concepts, pas tout le détail ; touche « Appris » quand c'est fait et XamXam programme tes rappels.</p></div>
+  return `<section class="panel stack d-half"><div class="stack" style="gap:4px">${head}<p class="small muted" style="margin:0">Vues en cours, pas encore apprises${ids.length>1?" : les plus anciennes d'abord":''}. Pour la découverte, vise les grands concepts, pas tout le détail ; touche « Appris » quand c'est fait et XamXam programme tes rappels.</p></div>
     <div class="learn-list">${rows}</div>
     ${ids.length>5?`<button class="btn btn-ghost" data-act="learn-all">${UI.learnAll?'Réduire la liste':'Voir les '+ids.length+' leçons'}</button>`:''}</section>`;
 }
@@ -7649,6 +7854,107 @@ function rapChapPanel(id){
     <button class="btn ${now0?'btn-primary':'btn-soft'}" data-act="rap-open" data-id="${id}">${now0?'Faire le rappel':'Faire le rappel maintenant'}</button>
     ${rapMastered(id)?`<p class="small" style="margin:0">Tes derniers rappels sont réussis à 80 % ou plus.</p><button class="btn btn-soft" data-act="set-status" data-id="${id}" data-s="3">Marquer « Maîtrisé »</button>`:''}</section>`;
 }
+// ---------- Accueil « tableau de bord » : maquettes A (Néon nuit), B (Sahel nuit) et C (Clair) ----------
+const XI = {
+  play:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>',
+  cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg>',
+  calok:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4M9 15l2 2 4-4"/></svg>',
+  bars:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 20V12M12 20V5M19 20v-9"/></svg>',
+  target:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>',
+  trend:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 7-7M15 8h5v5"/></svg>',
+  book:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6c3-1.5 6.5-1.5 9.5.5v13c-3-2-6.5-2-9.5-.5zM21.5 6c-3-1.5-6.5-1.5-9.5.5v13c3-2 6.5-2 9.5-.5z"/></svg>',
+  alarm:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M5 3L2 6M19 3l3 3"/></svg>',
+  trophy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg>',
+  flame:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 22c4 0 7-3 7-7 0-4-3-6-4-9-1 2-2 3-3 3 0-2-1-4-3-6 0 4-4 6-4 12 0 4 3 7 7 7z"/></svg>',
+  check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
+  chev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>'
+};
+function xhTasks(){ // programme du jour : rappels dus, cartes du jour, leçons prévues par le programme d'examen, puis ce qui est déjà fait
+  const t0=dayStart(now()), out=[], seen=new Set();
+  for(const id of rapDueList()){ const r=rapOf(id); seen.add(id); out.push({kind:'rap', id, n:r.n+1, title:CH[id].title, sub:'Rappel '+(r.n+1)+' · environ 15 min', act:`data-act="rap-open" data-id="${id}"`, done:false}); }
+  const c=counts('all'), n=c.rev+c.lrn+c.nw, td=S.stats.days[dayKey()]||{};
+  if(n){ const mins=Math.max(1,Math.round(n*avgSec()/60)); out.push({kind:'cards', title:'Cartes du jour', sub:plural(n,'carte')+' · environ '+plural(mins,'minute'), act:'data-act="start" data-mode="srs" data-scope="all"', done:false}); }
+  try{ const P=planBuild(), x=!P.over&&P.days&&P.days[0]; if(x&&x.ch) for(const ch of x.ch.slice(0,4)){ if(seen.has(ch.id)) continue; seen.add(ch.id); const ok=planDone(ch);
+    out.push({kind:'plan', id:ch.id, title:ch.title, sub:"Programme d'examen · "+(ok?'leçon apprise':'leçon à apprendre'), act:`data-act="chap" data-id="${ch.id}"`, done:ok}); } }catch{}
+  for(const id of Object.keys(S.progress)){ if(seen.has(id)||!CH[id]) continue; const r=rapOf(id), h=r&&r.hist&&r.hist[r.hist.length-1];
+    if(h&&h.t>=t0){ seen.add(id); out.push({kind:'rap', id, title:CH[id].title, sub:'Rappel '+h.n+' fait'+(h.sc!=null?' · '+h.sc+' %':''), act:`data-act="chap" data-id="${id}"`, done:true}); } }
+  if(!n && td.r) out.push({kind:'cards', title:'Cartes du jour', sub:plural(td.r,'carte révisée','cartes révisées'), act:'data-act="tab" data-tab="rev"', done:true});
+  return out.filter(x=>!x.done).concat(out.filter(x=>x.done));
+}
+function dashHero(){
+  const p=S.prefs, h=new Date().getHours(), hello=(h<5||h>=18)?'Bonsoir':'Bonjour';
+  const books=modsOf(myLvl(),mySem()).slice(0,3).map(m=>m.short||m.name); const dflt=['Médecine','Sémiologie','Physiopathologie'];
+  while(books.length<3) books.push(dflt[books.length]);
+  return `<section class="xh-hero" aria-label="Bienvenue"><div class="xh-hero-t"><h1>${hello}${p.name?' '+esc(p.name):''} !</h1><p>Chaque révision aujourd'hui te rapproche de ton rêve</p><span class="xh-date">${XI.cal}${esc(capFirst(fmtLong(new Date())))}</span></div>
+    <div class="xh-books" aria-hidden="true">${books.map((b,i)=>`<span class="xb${i}">${esc(b)}</span>`).join('')}</div></section>`;
+}
+function dashNext(){
+  const todo=xhTasks().filter(x=>!x.done), x=todo[0];
+  if(!x){ const L=learnList()[0];
+    return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><p class="xh-eyebrow">Ta prochaine action</p>${L?`<h2 id="xhNextT">Découverte : ${esc(CH[L].title)}</h2><p class="xh-sub">Vue en cours, pas encore apprise : vise les grands concepts.</p><div class="xh-row"><button class="btn xh-go" data-act="chap" data-id="${L}">${XI.play}Ouvrir la leçon</button></div>`
+      :`<h2 id="xhNextT">Tout est fait pour aujourd'hui</h2><p class="xh-sub">Tu peux t'entraîner : examen blanc ou cas cliniques.</p><div class="xh-row"><button class="btn xh-go" data-act="bl-open">Examen blanc</button><button class="btn xh-alt" data-act="cas-open">Cas cliniques</button></div>`}</section>`; }
+  const r=x.kind==='rap'?rapOf(x.id):null, ms=r?(String(r.ms||'').trim().split('\n')[0]||RAP_MISSION[Math.min(r.n,RAP_MISSION.length-1)]):'';
+  return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><p class="xh-eyebrow">Ta prochaine action · 1 sur ${todo.length}</p>
+    <h2 id="xhNextT">${r?'Rappel '+(r.n+1)+' · ':''}${esc(x.title)}</h2><p class="xh-sub">${esc(r?'Exercice, correction, relecture · environ 15 min':x.sub)}</p>${ms?`<p class="xh-mission"><strong>Ta mission :</strong> ${esc(ms)}</p>`:''}
+    <div class="xh-row"><button class="btn xh-go" ${x.act}>${XI.play}Commencer</button><button class="btn xh-alt" data-act="xh-day">Voir la journée</button></div></section>`;
+}
+function dashGlobal(){
+  const pr=progOf(modsOf(myLvl(),mySem()).flatMap(modChaps)), rap=rapDueList().length, s=streak(), R=40, C=2*Math.PI*R;
+  return `<section class="panel xh-glob d-half" aria-labelledby="xhGlobT"><div class="xh-head">${XI.trend}<h2 id="xhGlobT">Ta progression globale</h2><button class="xh-pill" data-act="tab" data-tab="prog">Voir le détail</button></div>
+   <div class="xh-glob-in"><div class="xh-ring" role="img" aria-label="Programme du semestre appris à ${pr.pct} %"><svg viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="${R}" class="xr-bg"/><circle cx="48" cy="48" r="${R}" class="xr-fg" stroke-dasharray="${(C*pr.pct/100).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 48 48)"/></svg><span><strong>${pr.pct}%</strong><small>du semestre</small></span></div>
+    <ul class="xh-stats"><li>${XI.book}<span><strong>${pr.st[3]}</strong><small>${pr.st[3]>1?'Leçons maîtrisées':'Leçon maîtrisée'}</small></span></li><li>${XI.alarm}<span><strong>${rap}</strong><small>${rap>1?'Rappels à faire':'Rappel à faire'}</small></span></li><li>${XI.trophy}<span><strong>${pr.st[1]}</strong><small>En cours</small></span></li></ul>
+    <div class="xh-streak">${XI.flame}<small>Série actuelle</small><strong>${plural(s,'jour')}</strong><small>${s?'Continue comme ça !':"Commence aujourd'hui"}</small></div></div></section>`;
+}
+function dashTiles(){
+  const c=counts('all'), n=c.rev+c.lrn+c.nw, t=(k,ic,lab,act)=>`<button class="xt ${k}" ${act}>${ic}<span>${lab}</span></button>`;
+  return `<nav class="xh-tiles" aria-label="Raccourcis">${t('xt1',XI.play,'Réviser maintenant',n?'data-act="start" data-mode="srs" data-scope="all"':'data-act="tab" data-tab="rev"')}${t('xt2',XI.cal,'Mon planning','data-act="plan-open"')}${t('xt3',XI.bars,'Mes statistiques','data-act="tab" data-tab="me"')}${t('xt4',XI.target,'Mes objectifs','data-act="goal-open"')}</nav>`;
+}
+function dashDay(){
+  const T=xhTasks(), done=T.filter(x=>x.done).length;
+  const head=`<div class="xh-head">${XI.calok}<h2 id="xhDayT">Programme du jour</h2><span class="xh-pill">${plural(T.length,'tâche')}</span></div>`;
+  if(!T.length) return `<section class="panel xh-day d-half" id="xhDay" aria-labelledby="xhDayT">${head}<p class="small muted" style="margin:0">Rien de prévu aujourd'hui. Les rappels de tes leçons apprises et tes cartes du jour s'afficheront ici.</p></section>`;
+  let first=true;
+  const rows=T.map(x=>{ const st=x.done?'done':(first?(first=false,'now'):'todo');
+    const end=x.done?`<span class="xd-ok">${XI.check}Terminé</span>`:st==='now'?`<button class="btn xd-go" ${x.act}>Commencer${XI.play}</button>`:`<button class="btn xd-todo" ${x.act}>À faire${XI.chev}</button>`;
+    return `<li class="xs-${st}"><span class="xd-ic" aria-hidden="true">${x.done?XI.check:st==='now'?XI.play:''}</span><span class="xd-t"><strong>${esc(x.title)}</strong><small>${esc(x.sub)}</small></span>${end}</li>`; }).join('');
+  return `<section class="panel xh-day d-half" id="xhDay" aria-labelledby="xhDayT">${head}<p class="small muted" style="margin:0 0 4px">${done} sur ${T.length} fait${done>1?'s':''}</p><ol class="xd-list">${rows}</ol></section>`;
+}
+function xhMixData(){ // révisions des 7 derniers jours, par matière
+  const lim=dayKey(now()-6*DAY), agg={}; let tot=0;
+  for(const [k,v] of Object.entries(S.stats.days)) if(k>=lim && v && v.m) for(const [m,c] of Object.entries(v.m)){ if(!MODS[m]) continue; agg[m]=(agg[m]||0)+c; tot+=c; }
+  const rows=Object.entries(agg).sort((a,b)=>b[1]-a[1]), list=rows.slice(0,3).map(([m,c])=>({name:MODS[m].short||MODS[m].name, c}));
+  const rest=rows.slice(3).reduce((a,[,c])=>a+c,0); if(rest) list.push({name:'Autres', c:rest});
+  return {tot, list:list.map(x=>({...x, pct:tot?Math.round(x.c/tot*100):0}))};
+}
+function xhUpcoming(){ const t0=dayStart(now()); let best=null; for(const id of rapLive()){ const r=rapOf(id); if(r.due>t0 && (!best||r.due<best.due)) best={id, due:r.due}; } return best; }
+function dashMix(){
+  const D=xhMixData(), up=xhUpcoming();
+  const rem=up?`<section class="panel xh-rem" aria-labelledby="xhRemT"><div class="xh-head">${XI.alarm}<h2 id="xhRemT">À ne pas oublier !</h2></div><button class="xh-remb" data-act="rap-open" data-id="${up.id}"><span><small>Rappel :</small><strong>${esc(CH[up.id].title)}</strong><small>${esc(rapWhen(up.due))}</small></span>${XI.chev}</button></section>`:'';
+  let chart;
+  if(!D.tot) chart=`<p class="small muted" style="margin:0">Tes révisions des 7 derniers jours, par matière, s'afficheront ici dès tes prochaines cartes.</p>`;
+  else if(S.prefs.theme==='sahel') chart=`<ul class="xm-bars">${D.list.map((x,i)=>`<li><span>${esc(x.name)}</span><span class="xm-bar" aria-hidden="true"><i class="xm${i}" style="width:${Math.max(4,Math.round(x.c/D.list[0].c*100))}%"></i></span><strong>${x.pct}%</strong></li>`).join('')}</ul>`;
+  else { const R=24, C=2*Math.PI*R; let off=0;
+    const segs=D.list.map((x,i)=>{ const len=C*x.c/D.tot, s=`<circle cx="32" cy="32" r="${R}" class="xm${i}" stroke-dasharray="${len.toFixed(2)} ${C.toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}"/>`; off+=len; return s; }).join('');
+    chart=`<div class="xm-donut"><svg viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(-90 32 32)" fill="none" stroke-width="12">${segs}</g></svg><ul>${D.list.map((x,i)=>`<li><i class="xm${i}" aria-hidden="true"></i><span>${esc(x.name)}</span><strong>${x.pct}%</strong></li>`).join('')}</ul></div>`; }
+  return `<div class="xh-mix${rem?'':' solo'}"><section class="panel xh-rep" aria-labelledby="xhRepT"><div class="xh-head"><h2 id="xhRepT">Répartition de tes révisions</h2>${XI.bars}</div>${chart}</section>${rem}</div>`;
+}
+function intPct(){ try{ const all=Object.values(INTQ), c=intCounts(all); return all.length?Math.round((c[2]+c[3])/all.length*100):0; }catch{ return 0; } }
+function dashGoal(){
+  const g=S.prefs.goal||'exam', ex=examDate(), dEx=daysUntil(ex.date), it=g==='internat';
+  const pct=it?intPct():progOf(modsOf(myLvl(),mySem()).flatMap(modChaps)).pct;
+  const sub=it?"Leçons de l'internat sues":(dEx>0?'Examens dans '+plural(dEx,'jour')+(ex.set?'':' (date estimée)'):'Programme du semestre appris');
+  return `<section class="panel xh-goal" aria-labelledby="xhGoalT">${XI.trophy}<div class="xh-goal-t"><small>Objectif majeur</small><h2 id="xhGoalT">${it?"Réussir le concours de l'internat":'Réussir mes examens du semestre'}</h2>
+    <div class="xh-pbar"><span aria-hidden="true"><i style="width:${pct}%"></i></span><strong>${pct}%</strong></div><small>${esc(sub)}</small>
+    <button class="xh-link" data-act="${it?'goto-int':'plan-open'}">${it?"Ouvrir l'Internat":'Voir mon plan'} →</button></div></section>`;
+}
+function goalSheet(){
+  const g=S.prefs.goal||'exam', ex=examDate();
+  return sheetTop('Mes objectifs')+`<section class="panel stack"><h3 style="margin:0">Objectif majeur</h3><p class="small muted" style="margin:0">Il s'affiche sur l'accueil avec ta progression.</p>
+   <div class="seg" role="group" aria-label="Objectif majeur"><button data-act="goal-set" data-g="exam" aria-pressed="${g==='exam'}">Examens du semestre</button><button data-act="goal-set" data-g="internat" aria-pressed="${g==='internat'}">Concours de l'internat</button></div></section>
+   <section class="panel stack"><h3 style="margin:0">Examens du semestre</h3><p style="margin:0">${esc(capFirst(fmtLong(ex.date)))}${ex.set?'':' · date estimée'} · ${progOf(modsOf(myLvl(),mySem()).flatMap(modChaps)).pct} % du programme appris</p><button class="btn btn-soft" data-act="plan-open">${ex.set?'Voir mon programme de révision':'Fixer la date et voir le programme'}</button></section>
+   <section class="panel stack"><h3 style="margin:0">Concours de l'internat</h3><p style="margin:0">${intPct()} % des leçons de l'internat sues</p><button class="btn btn-soft" data-act="goto-int">Ouvrir l'espace Internat</button></section>`;
+}
+function bellSync(){ const b=$('#abBell'), n=rapDueList().length; if(!b) return; const s=$('#abBellN'); if(s){ s.hidden=!n; s.textContent=n>9?'9+':n; } b.setAttribute('aria-label', n?plural(n,'rappel')+" aujourd'hui":"Aucun rappel aujourd'hui"); }
 function dashExam(){
   const ex=examDate(), dEx=daysUntil(ex.date), dSem=daysUntil(semStart()), pr=progOf(modsOf(myLvl(),mySem()).flatMap(modChaps));
   return `<section class="panel d-exam dash-exam">
