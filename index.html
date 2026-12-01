@@ -609,8 +609,16 @@ button.kpi:disabled{opacity:1;cursor:default}
 .xh-remb small{font-size:.75rem;color:var(--muted)}
 .xh-remb strong{font-size:.9375rem;line-height:1.3}
 .xh-remb svg{width:16px;height:16px;flex:none}
-.xh-goal{display:flex;align-items:center;gap:12px}
-.xh-goal>svg{width:42px;height:42px;flex:none;color:#F59E0B}
+.xh-goal{display:flex;flex-direction:column;gap:12px}
+.xg-top{display:flex;align-items:center;gap:12px}
+.xg-top>svg{width:42px;height:42px;flex:none;color:#F59E0B}
+.xg-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.xg-steps li{display:flex;align-items:flex-start;gap:10px}
+.xg-n{width:26px;height:26px;flex:none;border-radius:50%;display:grid;place-items:center;font-size:.8125rem;font-weight:800;background:var(--surface2);color:var(--fg)}
+.xg-steps li.cur .xg-n{background:var(--accent);color:var(--accent-ink)}
+.xg-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.xg-h{font-size:.9375rem;line-height:1.3}
+.xh-lazy{margin:0;font-size:.8125rem;opacity:.85}
 .xh-goal-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
 .xh-goal-t small{font-size:.75rem;color:var(--muted)}
 .xh-goal-t h2{margin:0;font-size:1rem;font-weight:800;line-height:1.25}
@@ -670,7 +678,7 @@ button.kpi:disabled{opacity:1;cursor:default}
 [data-skin="neon"][data-dk="0"] .xt{border-color:transparent}
 [data-skin="neon"][data-dk="0"] .xt1{background:#E0E7FF}[data-skin="neon"][data-dk="0"] .xt2{background:#E0F2FE}[data-skin="neon"][data-dk="0"] .xt3{background:#CCFBF1}[data-skin="neon"][data-dk="0"] .xt4{background:#FEF3C7}
 [data-skin="neon"][data-dk="0"] .xt2 svg{color:#0369A1}[data-skin="neon"][data-dk="0"] .xt3 svg{color:#0F766E}[data-skin="neon"][data-dk="0"] .xt4 svg{color:#B45309}
-[data-skin="neon"][data-dk="0"] .xh-goal>svg{color:#B45309}
+[data-skin="neon"][data-dk="0"] .xg-top>svg{color:#B45309}
 [data-skin="neon"][data-dk="0"] .xh-pbar i{background:#D97706}
 
 /* ---------- Sahel nuit (maquette B) ---------- */
@@ -700,7 +708,7 @@ button.kpi:disabled{opacity:1;cursor:default}
 [data-skin="sahel"][data-dk="1"] .xh-rem .xh-head>svg{color:#EA7A5C}
 [data-skin="sahel"][data-dk="1"] .xh-remb{background:rgba(234,122,92,.14);border-color:rgba(234,122,92,.35)}
 [data-skin="sahel"][data-dk="1"] .xh-goal{background:#13302B;border-color:rgba(46,196,160,.35)}
-[data-skin="sahel"][data-dk="1"] .xh-goal>svg{color:#F4B740}
+[data-skin="sahel"][data-dk="1"] .xg-top>svg{color:#F4B740}
 [data-skin="sahel"][data-dk="1"] .xh-goal-t small{color:#9FE3D1}
 [data-skin="sahel"][data-dk="1"] .xh-pbar span{background:rgba(15,20,32,.7)}
 /* Internat */
@@ -1390,7 +1398,7 @@ const FONTS = {
  jakarta:{name:'Moderne', css:"'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"},
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
-const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et rappel à venir', goal:'Objectif majeur', today:'Révisions du jour', countdown:'Prochain examen', rappels:'Rappels du jour', learn:'Leçons à apprendre', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', eng:'Anglais médical', cas:'Cas cliniques', img:"Analyse d'images", exo:'Exercices de calcul', edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
+const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et rappel à venir', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', rappels:'Rappels du jour', learn:'Leçons à apprendre', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', eng:'Anglais médical', cas:'Cas cliniques', img:"Analyse d'images", exo:'Exercices de calcul', edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
 const DEFAULT_PREFS = {t:0, name:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4,
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
@@ -1725,7 +1733,7 @@ function nextSrs(srs, g, fuzz=true){
 }
 const isLearning = c => c.srs.state==='learning'||c.srs.state==='relearning';
 // Cartes prêtes : elles restent en attente tant que la leçon n'est pas marquée « Appris »
-const isHeld = c => !!c.ready && statusOf(c.chap)<2;
+const isHeld = c => !c.tmp && !!c.chap && !!CH[c.chap] && statusOf(c.chap)<2 && (!!c.ready || !c.srs || c.srs.state==='new'); // leçon pas encore « Appris » : ses nouvelles cartes attendent
 const isLive = c => !c.tmp && !c.suspended && !isHeld(c);
 
 // ---------- Portée & files ----------
@@ -1956,7 +1964,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 67; // à changer avec VERSION dans sw.js
+const APP_VER = 68; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2374,7 +2382,8 @@ function chapterSheet(id){
   return sheetTop(s.name+' · '+c.n+'/'+s.all.length)+`
    <h2 style="font-size:1.5rem">${esc(c.title)}</h2>
    <div class="seg" role="group" aria-label="Où en es-tu ?">${STATUS.map((l,i)=>`<button data-act="set-status" data-id="${id}" data-s="${i}" aria-pressed="${st===i}">${l}</button>`).join('')}</div>
-   <button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}" ${cards.length?'':'disabled'}>${cards.length?'Réviser cette leçon · '+plural(cards.length,'carte'):'Pas encore de carte à réviser'}</button>
+   ${(()=>{ const held=cards.filter(isHeld).length, live=cards.length-held;
+     return `<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}" ${live?'':'disabled'}>${live?'Réviser cette leçon · '+plural(live,'carte'):'Pas encore de carte à réviser'}</button>${held?`<p class="small muted" style="margin:0">${plural(held,'carte en attente','cartes en attente')} : ${held>1?'elles entreront':'elle entrera'} dans tes révisions quand tu marqueras cette leçon « Appris ».</p>`:''}`; })()}
    ${rapChapPanel(id)}
    <section class="panel"><div class="section-title"><h3>Mes notes</h3><div class="row" style="gap:4px"><button class="btn btn-ghost" data-act="imp-lesson" data-id="${id}">Importer</button><button class="btn btn-ghost" data-act="note-edit" data-id="${id}">${note?'Modifier':'Écrire'}</button></div></div>
      <div id="noteView" class="rt${long?' note-clip':''}">${note?md(note):'<p class="muted small">Écris ou colle ici ton résumé et les points clés du cours.</p>'}</div>
@@ -2724,7 +2733,7 @@ function startSession(mode, scope, opt){
   } else {
     if(mode==='hard') cards=cards.filter(isHard);
     if(mode==='recent'){ const lim=t-7*DAY; cards=cards.filter(c=>(c.created||0)>lim); }
-    if(mode==='list'){ const ids=new Set(opt.ids||[]); cards=cards.filter(c=>ids.has(c.id)); }
+    if(mode==='list'){ const ids=new Set(opt.ids||[]); cards=Object.values(S.cards).filter(c=>ids.has(c.id)&&!c.tmp&&!c.suspended&&inScope(c,scope)); } // liste choisie : même les cartes en attente (rien n'est programmé)
     queue=byLvl(shuffle(cards.slice())).map(x=>x.id);
     SESS={mode, scope, queue, later:[], done:0, ok:0, start:t, shown:0, total:queue.length, missed:[], seen:new Set()};
   }
@@ -2892,13 +2901,13 @@ function saveGenerated(){ // les cartes de Claude vont directement dans la leço
   toast(ids.length?plural(ids.length,'carte')+' ajoutée'+(ids.length>1?'s':'')+' à la leçon':'Aucune carte à ajouter.', 3200); rerender();
 }
 function savedPanel(){
-  const sv=UI.gen.saved, cs=sv.ids.map(id=>S.cards[id]).filter(Boolean), ch=CH[sv.chap];
+  const sv=UI.gen.saved, cs=sv.ids.map(id=>S.cards[id]).filter(Boolean), ch=CH[sv.chap], wait=cs.some(isHeld);
   if(!cs.length) return '';
   return `<section class="panel stack" id="genResults"><span class="tag-hl">Enregistré</span>
     <h2 style="margin:0">${plural(cs.length,'carte')} ajoutée${cs.length>1?'s':''}${ch?' à « '+esc(ch.title)+' »':''}</h2>
-    <p class="small muted" style="margin:0">Faites à partir de la leçon et rangées dans celle-ci, elles arrivent dans tes révisions. Pour en corriger une, ouvre la leçon puis la carte.</p>
+    <p class="small muted" style="margin:0">${wait?'Rangées dans la leçon, elles attendent : elles entreront dans tes révisions quand tu marqueras la leçon « Appris ». En attendant, tu peux les parcourir sans rien programmer.':'Faites à partir de la leçon et rangées dans celle-ci, elles arrivent dans tes révisions.'} Pour en corriger une, ouvre la leçon puis la carte.</p>
     ${genSavedList(cs)}
-    <div class="row"><button class="btn btn-primary" style="flex:1" data-act="gen-review">Les réviser maintenant</button>${ch?`<button class="btn btn-soft" style="flex:1" data-act="chap" data-id="${sv.chap}">Ouvrir la leçon</button>`:''}</div>
+    <div class="row"><button class="btn btn-primary" style="flex:1" data-act="gen-review">${wait?'Les parcourir maintenant':'Les réviser maintenant'}</button>${ch?`<button class="btn btn-soft" style="flex:1" data-act="chap" data-id="${sv.chap}">Ouvrir la leçon</button>`:''}</div>
     <button class="btn-link" data-act="gen-undo">Annuler cet ajout</button></section>`;
 }
 function objGroups(cards){ // regroupe les cartes par objectif du cours (champ « obj » écrit par Claude)
@@ -7621,7 +7630,7 @@ function planBuild(){
   const L=planChaps(), K=L.length;
   if(!learn.length && K){ learn=days.length>1?days.slice(0,-1):days; catchup=true; } // déjà en période de révision : rattrapage
   const rate=learn.length?K/learn.length:0, cut=j=>Math.min(K, Math.ceil(j*rate-1e-9));
-  learn.forEach((x,j)=>{ x.ch=L.slice(cut(j), cut(j+1)); });
+  // les leçons pas encore faites ne sont placées à aucune date : on les apprend dans l'ordre des cours
   const bday=rest>=0?(rest+6)%7:6; // examen blanc de la semaine : la veille du jour de repos, sinon le samedi
   days.forEach(x=>{ if(!x.rev&&!x.rest&&x.wd===bday) x.blanc=true; });
   const rv=days.filter(x=>x.rev), mods=modsOf(myLvl(),mySem()).filter(m=>modChaps(m).length), weak=planWeak();
@@ -7665,12 +7674,12 @@ function planSheet(){
     </div>
     <label class="field">Jour de repos<select data-input="plan-pref" data-k="planRest"><option value="-1">Aucun</option>${[1,2,3,4,5,6,0].map(i=>`<option value="${i}" ${planRest()===i?'selected':''}>${WDL[i]}</option>`).join('')}</select></label>
    </section>`;
-  const top=sheetTop('Programme de révision')+`<p class="small muted">Calculé jusqu'à ton examen avec les leçons de ton année (${esc(LV[myLvl()].id)} · S${semNo(myLvl(),mySem())}) pas encore « Appris ». Il se recalcule chaque jour : si tu prends de l'avance ou du retard, la suite s'ajuste.</p>`;
+  const top=sheetTop('Programme de révision')+`<p class="small muted">Calculé jusqu'à ton examen (${esc(LV[myLvl()].id)} · S${semNo(myLvl(),mySem())}). Les leçons pas encore faites ne sont placées à aucune date : tu les apprends dans l'ordre de tes cours. Dès que tu marques une leçon « Appris », ses cartes et ses rappels entrent dans ton programme.</p>`;
   if(P.over) return top+`<div class="notice">Cette date d'examen est passée. Indique la date de ton prochain examen pour recalculer le programme.</div>`+set;
   const revDate=P.days[P.revFrom]?P.days[P.revFrom].d:null;
   const sum=`<section class="panel stack">
     <div class="stat-grid"><div><b>J-${P.N}</b><span>${esc(fmtShort(P.ex.date))}</span></div><div><b>${P.K}</b><span>${P.K>1?'leçons':'leçon'} à apprendre</span></div><div><b>${P.K?(P.perWeek<1?'< 1':Math.round(P.perWeek)):'–'}</b><span>par semaine</span></div></div>
-    ${P.K?`<p style="margin:0">${P.catchup?`<strong>Période de révision commencée</strong> : les ${plural(P.K,'leçon')} pas encore apprises sont réparties sur les jours qui restent.`:`Pour finir avant la révision générale${revDate?' du '+esc(fmtShort(revDate)):''}, prévois environ <strong>${fmtMin(P.need)} par jour</strong>${P.revMin?' (leçons + '+fmtMin(P.revMin)+' de cartes)':''}.`}</p>`
+    ${P.K?`<p style="margin:0">${P.catchup?`<strong>Période de révision commencée</strong> : il te reste ${plural(P.K,'leçon')} à apprendre, dans l'ordre de tes cours.`:`Pour finir avant la révision générale${revDate?' du '+esc(fmtShort(revDate)):''}, prévois environ <strong>${fmtMin(P.need)} par jour</strong>${P.revMin?' (leçons + '+fmtMin(P.revMin)+' de cartes)':''}.`}</p>`
       :`<p style="margin:0">Toutes les leçons de ton année sont marquées « Appris ». Le programme passe en révision : cartes, modules à revoir et examens blancs.</p>`}
     ${P.K&&!P.catchup?(P.need<=P.budget*1.05?`<p class="small" style="margin:0;color:var(--good)"><strong>Ça rentre dans tes ${fmtMin(P.budget)} par jour.</strong></p>`
       :`<p class="small" style="margin:0;color:var(--hard)"><strong>Il manque environ ${fmtMin(P.need-P.budget)} par jour.</strong> ${P.finish?'Avec '+fmtMin(P.budget)+' par jour, tu finirais vers le '+esc(planDateTxt(P.finish))+', après le début des révisions.':'Tes cartes du jour prennent déjà presque tout ton temps.'} Augmente ton temps, enlève le jour de repos, ou masque dans Cours une matière que tu ne passes pas.</p>`):''}
@@ -7679,11 +7688,11 @@ function planSheet(){
   // jours regroupés par semaine (lundi → dimanche)
   const weeks=[]; for(const x of P.days){ const mon=new Date(x.d); mon.setDate(x.d.getDate()-((x.wd+6)%7)); const k=dayKey(mon.getTime()+CUT); let w=weeks[weeks.length-1]; if(!w||w.k!==k) weeks.push(w={k, mon, days:[]}); w.days.push(x); }
   const d0=P.days[0].d;
-  const wk=weeks.map((w,j)=>{ const n=w.days.reduce((a,x)=>a+x.ch.length,0), rv=w.days.some(x=>x.rev);
+  const wk=weeks.map((w,j)=>{ const rv=w.days.some(x=>x.rev);
     const body=w.days.map(x=>`<div class="pl-day ${x.i===0?'pl-now':''} ${x.rest?'rest':''} ${x.rev?'rev':''}"><div class="pl-date"><b>${planDayLabel(x)}</b><span>J-${P.N-x.i}</span></div><div class="pl-items">${planChipsHTML(x,P)}</div></div>`).join('');
-    const head=`${planWeekLabel(w.mon,d0)} <span class="small muted">· ${n?plural(n,'leçon'):''}${n&&rv?' · ':''}${rv?'révision générale':''}</span>`;
+    const head=`${planWeekLabel(w.mon,d0)}${rv?' <span class="small muted">· révision générale</span>':''}`;
     return j<2?`<h3 class="syn-sys">${head}</h3><section class="panel pl-week">${body}</section>`:`<details class="pl-wk"><summary class="syn-sys">${head}</summary><section class="panel pl-week">${body}</section></details>`; }).join('');
-  return top+sum+set+weak+wk+`<p class="small muted">Chaque jour : tes cartes prévues d'abord, puis les leçons du jour. Ouvre une leçon pour l'apprendre et marque-la « Appris » : ses cartes entrent alors dans tes révisions.</p>`;
+  return top+sum+set+weak+wk+`<p class="small muted">Chaque jour : tes rappels et tes cartes prévues. Les leçons pas encore faites n'ont pas de date : apprends-les dans l'ordre de tes cours, puis marque-les « Appris » ; leurs cartes et leurs rappels commencent alors.</p>`;
 }
 function planHomeHTML(){
   const P=planBuild();
@@ -7696,7 +7705,7 @@ function planHomeHTML(){
     const more=x.ch.length-5;
     out.push(`<div class="plan">${x.ch.slice(0,5).map(c=>{ const ok=planDone(c), m=MODS[c.mod]; return `<button class="plan-row ${ok?'pl-ok':''}" data-act="chap" data-id="${c.id}"><span class="pr-name">${esc(c.title)}</span><span class="pr-n">${ok?'✓':''}</span><span class="pr-sub">${m?esc(m.short)+' · ':''}${ok?'apprise':STATUS[statusOf(c.id)].toLowerCase()}</span></button>`; }).join('')}${more>0?`<button class="btn btn-line" data-act="plan-open">Voir les ${x.ch.length} leçons du jour</button>`:''}</div>`);
     out.push(`<p class="small muted" style="margin:0">${done===x.ch.length?"Leçons du jour faites. Bravo !":done?done+' sur '+x.ch.length+' faite'+(done>1?'s':'')+'.':'Ouvre chaque leçon, apprends-la, puis marque-la « Appris ».'}</p>`); }
-  else if(!x.rest&&!x.rev&&P.K) out.push(`<p style="margin:0">Pas de nouvelle leçon aujourd'hui : consolide avec tes cartes du jour.</p>`);
+  else if(!x.rest&&!x.rev&&P.K) out.push(`<p style="margin:0">Apprends tes leçons dans l'ordre de tes cours, puis marque-les « Appris » : leurs cartes et leurs rappels commencent alors.</p>`);
   if(x.focus) out.push(`<button class="btn btn-soft" data-act="start" data-mode="cram" data-scope="m:${x.focus.id}">Revoir toute la matière : ${esc(x.focus.short)}</button>`);
   for(const w of x.weak) out.push(`<button class="btn btn-line" data-act="chap" data-id="${w.ch}">À retravailler : ${esc(CH[w.ch].title)}</button>`);
   if(x.blanc) out.push(`<button class="btn btn-line" data-act="plan-blanc" data-n="${x.rev?40:20}">${x.rev?'Examen blanc':'Examen blanc de la semaine'}</button>`);
@@ -7869,13 +7878,11 @@ const XI = {
   check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   chev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>'
 };
-function xhTasks(){ // programme du jour : rappels dus, cartes du jour, leçons prévues par le programme d'examen, puis ce qui est déjà fait
+function xhTasks(){ // programme du jour : rappels dus, cartes du jour, puis ce qui est déjà fait (aucune leçon imposée)
   const t0=dayStart(now()), out=[], seen=new Set();
   for(const id of rapDueList()){ const r=rapOf(id); seen.add(id); out.push({kind:'rap', id, n:r.n+1, title:CH[id].title, sub:'Rappel '+(r.n+1)+' · environ 15 min', act:`data-act="rap-open" data-id="${id}"`, done:false}); }
   const c=counts('all'), n=c.rev+c.lrn+c.nw, td=S.stats.days[dayKey()]||{};
   if(n){ const mins=Math.max(1,Math.round(n*avgSec()/60)); out.push({kind:'cards', title:'Cartes du jour', sub:plural(n,'carte')+' · environ '+plural(mins,'minute'), act:'data-act="start" data-mode="srs" data-scope="all"', done:false}); }
-  try{ const P=planBuild(), x=!P.over&&P.days&&P.days[0]; if(x&&x.ch) for(const ch of x.ch.slice(0,4)){ if(seen.has(ch.id)) continue; seen.add(ch.id); const ok=planDone(ch);
-    out.push({kind:'plan', id:ch.id, title:ch.title, sub:"Programme d'examen · "+(ok?'leçon apprise':'leçon à apprendre'), act:`data-act="chap" data-id="${ch.id}"`, done:ok}); } }catch{}
   for(const id of Object.keys(S.progress)){ if(seen.has(id)||!CH[id]) continue; const r=rapOf(id), h=r&&r.hist&&r.hist[r.hist.length-1];
     if(h&&h.t>=t0){ seen.add(id); out.push({kind:'rap', id, title:CH[id].title, sub:'Rappel '+h.n+' fait'+(h.sc!=null?' · '+h.sc+' %':''), act:`data-act="chap" data-id="${id}"`, done:true}); } }
   if(!n && td.r) out.push({kind:'cards', title:'Cartes du jour', sub:plural(td.r,'carte révisée','cartes révisées'), act:'data-act="tab" data-tab="rev"', done:true});
@@ -7885,7 +7892,7 @@ function dashHero(){
   const p=S.prefs, h=new Date().getHours(), hello=(h<5||h>=18)?'Bonsoir':'Bonjour';
   const books=modsOf(myLvl(),mySem()).slice(0,3).map(m=>m.short||m.name); const dflt=['Médecine','Sémiologie','Physiopathologie'];
   while(books.length<3) books.push(dflt[books.length]);
-  return `<section class="xh-hero" aria-label="Bienvenue"><div class="xh-hero-t"><h1>${hello}${p.name?' '+esc(p.name):''} !</h1><p>Chaque révision aujourd'hui te rapproche de ton rêve</p><span class="xh-date">${XI.cal}${esc(capFirst(fmtLong(new Date())))}</span></div>
+  return `<section class="xh-hero" aria-label="Bienvenue"><div class="xh-hero-t"><h1>${hello}${p.name?' '+esc(p.name):''} !</h1><p>Chaque révision aujourd'hui te rapproche de l'internat</p><span class="xh-date">${XI.cal}${esc(capFirst(fmtLong(new Date())))}</span></div>
     <div class="xh-books" aria-hidden="true">${books.map((b,i)=>`<span class="xb${i}">${esc(b)}</span>`).join('')}</div></section>`;
 }
 function dashNext(){
@@ -7896,7 +7903,8 @@ function dashNext(){
   const r=x.kind==='rap'?rapOf(x.id):null, ms=r?(String(r.ms||'').trim().split('\n')[0]||RAP_MISSION[Math.min(r.n,RAP_MISSION.length-1)]):'';
   return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><p class="xh-eyebrow">Ta prochaine action · 1 sur ${todo.length}</p>
     <h2 id="xhNextT">${r?'Rappel '+(r.n+1)+' · ':''}${esc(x.title)}</h2><p class="xh-sub">${esc(r?'Exercice, correction, relecture · environ 15 min':x.sub)}</p>${ms?`<p class="xh-mission"><strong>Ta mission :</strong> ${esc(ms)}</p>`:''}
-    <div class="xh-row"><button class="btn xh-go" ${x.act}>${XI.play}Commencer</button><button class="btn xh-alt" data-act="xh-day">Voir la journée</button></div></section>`;
+    <div class="xh-row"><button class="btn xh-go" ${x.act}>${XI.play}Commencer</button>${(()=>{ const c=counts('all'); return c.rev+c.lrn+c.nw?'<button class="btn xh-alt" data-act="start" data-mode="srs" data-scope="all" data-min="5">Juste 5 min</button>':'<button class="btn xh-alt" data-act="xh-day">Voir la journée</button>'; })()}</div>
+    <p class="xh-lazy">Pas envie ? Commence par 5 minutes : le plus dur, c'est de commencer.</p></section>`;
 }
 function dashGlobal(){
   const pr=progOf(modsOf(myLvl(),mySem()).flatMap(modChaps)), rap=rapDueList().length, s=streak(), R=40, C=2*Math.PI*R;
@@ -7907,7 +7915,7 @@ function dashGlobal(){
 }
 function dashTiles(){
   const c=counts('all'), n=c.rev+c.lrn+c.nw, t=(k,ic,lab,act)=>`<button class="xt ${k}" ${act}>${ic}<span>${lab}</span></button>`;
-  return `<nav class="xh-tiles" aria-label="Raccourcis">${t('xt1',XI.play,'Réviser maintenant',n?'data-act="start" data-mode="srs" data-scope="all"':'data-act="tab" data-tab="rev"')}${t('xt2',XI.cal,'Mon planning','data-act="plan-open"')}${t('xt3',XI.bars,'Mes statistiques','data-act="tab" data-tab="me"')}${t('xt4',XI.target,'Mes objectifs','data-act="goal-open"')}</nav>`;
+  return `<nav class="xh-tiles" aria-label="Raccourcis">${t('xt1',XI.play,'Réviser maintenant',n?'data-act="start" data-mode="srs" data-scope="all"':'data-act="tab" data-tab="rev"')}${t('xt2',XI.cal,'Mon planning','data-act="plan-open"')}${t('xt3',XI.bars,'Mes statistiques','data-act="tab" data-tab="me"')}${t('xt4',XI.target,'Ma mission','data-act="goal-open"')}</nav>`;
 }
 function dashDay(){
   const T=xhTasks(), done=T.filter(x=>x.done).length;
@@ -7939,20 +7947,25 @@ function dashMix(){
   return `<div class="xh-mix${rem?'':' solo'}"><section class="panel xh-rep" aria-labelledby="xhRepT"><div class="xh-head"><h2 id="xhRepT">Répartition de tes révisions</h2>${XI.bars}</div>${chart}</section>${rem}</div>`;
 }
 function intPct(){ try{ const all=Object.values(INTQ), c=intCounts(all); return all.length?Math.round((c[2]+c[3])/all.length*100):0; }catch{ return 0; } }
+function yearNext(){ const L=LV[myLvl()], nx=L&&LEVELS[L.i+1]; return nx?'Passer en '+nx.an+' du premier coup':'Valider mon année du premier coup'; }
+function missionSteps(){ // les étapes vers l'internat
+  const ex=examDate(), dEx=daysUntil(ex.date);
+  return [
+    {t:'Réussir mon semestre '+semNo(myLvl(),mySem()), pct:progOf(modsOf(myLvl(),mySem()).flatMap(modChaps)).pct, sub:dEx>0?'Examens dans '+plural(dEx,'jour')+(ex.set?'':' (date estimée)'):'Programme du semestre appris', act:'plan-open', lab:'Mon programme'},
+    {t:yearNext(), pct:progOf(modsOf(myLvl(),0).flatMap(modChaps)).pct, sub:"Programme de l'année appris", act:'tab" data-tab="prog', lab:'Mes cours'},
+    {t:"Réussir le concours de l'internat", pct:intPct(), sub:"Leçons de l'internat sues", act:'goto-int', lab:"L'Internat"}];
+}
 function dashGoal(){
-  const g=S.prefs.goal||'exam', ex=examDate(), dEx=daysUntil(ex.date), it=g==='internat';
-  const pct=it?intPct():progOf(modsOf(myLvl(),mySem()).flatMap(modChaps)).pct;
-  const sub=it?"Leçons de l'internat sues":(dEx>0?'Examens dans '+plural(dEx,'jour')+(ex.set?'':' (date estimée)'):'Programme du semestre appris');
-  return `<section class="panel xh-goal" aria-labelledby="xhGoalT">${XI.trophy}<div class="xh-goal-t"><small>Objectif majeur</small><h2 id="xhGoalT">${it?"Réussir le concours de l'internat":'Réussir mes examens du semestre'}</h2>
-    <div class="xh-pbar"><span aria-hidden="true"><i style="width:${pct}%"></i></span><strong>${pct}%</strong></div><small>${esc(sub)}</small>
-    <button class="xh-link" data-act="${it?'goto-int':'plan-open'}">${it?"Ouvrir l'Internat":'Voir mon plan'} →</button></div></section>`;
+  const st=missionSteps();
+  return `<section class="panel xh-goal" aria-labelledby="xhGoalT"><div class="xg-top">${XI.trophy}<div class="xh-goal-t"><small>Ta mission ultime</small><h2 id="xhGoalT">Réussir le concours de l'internat</h2></div></div>
+   <ol class="xg-steps">${st.map((x,i)=>`<li class="${i===0?'cur':''}"><span class="xg-n" aria-hidden="true">${i+1}</span><span class="xg-t"><strong class="xg-h">${esc(x.t)}</strong><span class="xh-pbar"><span aria-hidden="true"><i style="width:${x.pct}%"></i></span><strong>${x.pct}%</strong></span><small>${esc(x.sub)}</small></span></li>`).join('')}</ol>
+   <button class="xh-link" data-act="goal-open">Voir mes étapes →</button></section>`;
 }
 function goalSheet(){
-  const g=S.prefs.goal||'exam', ex=examDate();
-  return sheetTop('Mes objectifs')+`<section class="panel stack"><h3 style="margin:0">Objectif majeur</h3><p class="small muted" style="margin:0">Il s'affiche sur l'accueil avec ta progression.</p>
-   <div class="seg" role="group" aria-label="Objectif majeur"><button data-act="goal-set" data-g="exam" aria-pressed="${g==='exam'}">Examens du semestre</button><button data-act="goal-set" data-g="internat" aria-pressed="${g==='internat'}">Concours de l'internat</button></div></section>
-   <section class="panel stack"><h3 style="margin:0">Examens du semestre</h3><p style="margin:0">${esc(capFirst(fmtLong(ex.date)))}${ex.set?'':' · date estimée'} · ${progOf(modsOf(myLvl(),mySem()).flatMap(modChaps)).pct} % du programme appris</p><button class="btn btn-soft" data-act="plan-open">${ex.set?'Voir mon programme de révision':'Fixer la date et voir le programme'}</button></section>
-   <section class="panel stack"><h3 style="margin:0">Concours de l'internat</h3><p style="margin:0">${intPct()} % des leçons de l'internat sues</p><button class="btn btn-soft" data-act="goto-int">Ouvrir l'espace Internat</button></section>`;
+  const st=missionSteps();
+  return sheetTop('Ma mission')+`<section class="panel stack"><p class="eyebrow" style="margin:0">Mission ultime</p><h3 style="margin:0">Réussir le concours de l'internat</h3>
+   <p class="small muted" style="margin:0">On y va étape par étape : chaque semestre réussi, puis chaque année passée du premier coup, te rapproche de l'internat.</p></section>
+   ${st.map((x,i)=>`<section class="panel stack"><p class="eyebrow" style="margin:0">Étape ${i+1}${i===0?' · en cours':''}</p><h3 style="margin:0">${esc(x.t)}</h3><div class="xh-pbar"><span aria-hidden="true"><i style="width:${x.pct}%"></i></span><strong>${x.pct}%</strong></div><p class="small muted" style="margin:0">${esc(x.sub)}</p><button class="btn btn-soft" data-act="${x.act}">${x.lab}</button></section>`).join('')}`;
 }
 function bellSync(){ const b=$('#abBell'), n=rapDueList().length; if(!b) return; const s=$('#abBellN'); if(s){ s.hidden=!n; s.textContent=n>9?'9+':n; } b.setAttribute('aria-label', n?plural(n,'rappel')+" aujourd'hui":"Aucun rappel aujourd'hui"); }
 function dashExam(){
