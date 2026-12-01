@@ -420,6 +420,7 @@ button.kpi:disabled{opacity:1;cursor:default}
 .rap-steps{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
 .rap-self summary{cursor:pointer;color:var(--link)}
 .redo-sample{border-left:3px solid var(--line);padding-left:10px}
+.rap-objs li.ko strong{color:var(--bad)}
 .clist .lvl-h{margin:10px 0 2px;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .clist .lvl-h:first-child{margin-top:0}
 .lvl-tag{display:inline-grid;place-items:center;width:1.5em;height:1.5em;margin-right:6px;border-radius:50%;background:var(--surface2);font-size:.75em;font-weight:700;vertical-align:.1em}
@@ -1564,7 +1565,7 @@ function scopeLabel(scope){
   if(k==='y') return 'Syndromes · '+(SYN_SYS[v]||'');
   if(k==='m') return MODS[v]?MODS[v].name:'Module';
   if(k==='s') return SUBS[v]?SUBS[v].name:'Matière';
-  if(k==='c') return CH[v]?CH[v].title:'Chapitre';
+  if(k==='c') return CH[v]?CH[v].title:'Leçon';
   return '';
 }
 function liveCards(scope){ return Object.values(S.cards).filter(c=>isLive(c) && inScope(c,scope)); }
@@ -1587,9 +1588,9 @@ function todayPlan(scope){
   const t=now(), end=dayStart(t)+DAY, c=counts(scope), dk=dayKey(); const cards=liveCards(scope);
   return { lrn:cards.filter(x=>isLearning(x)&&x.srs.due<=end),
     rev:cards.filter(x=>x.srs.state==='review'&&x.srs.due<end).sort((a,b)=>a.srs.due-b.srs.due).slice(0,c.rev),
-    nw:cards.filter(x=>x.srs.state==='new'&&x.later!==dk).sort((a,b)=>(a.created||0)-(b.created||0)).slice(0,c.nw) };
+    nw:(open=>cards.filter(x=>x.srs.state==='new'&&x.later!==dk&&open(x)).sort((a,b)=>lvlOf(a)-lvlOf(b)||(a.created||0)-(b.created||0)).slice(0,c.nw))(lvlGate(cards)) };
 }
-function cardGroup(c){ const ch=CH[c.chap]; if(ch) return {k:'c:'+c.chap, name:ch.title, sub:SUBS[ch.sub].name}; if(c.syn) return {k:'syn', name:'Fiches syndromes'}; if(c.tri) return {k:'tri', name:'Triades'}; if(c.exa) return {k:'exa', name:'Examen clinique'}; if(c.eng) return {k:'eng', name:'Anglais médical'}; if(c.sch) return {k:'sch', name:"Analyse d'images"}; if(c.exam) return {k:'exam', name:'Annales'}; return {k:'', name:'Sans chapitre'}; }
+function cardGroup(c){ const ch=CH[c.chap]; if(ch) return {k:'c:'+c.chap, name:ch.title, sub:SUBS[ch.sub].name}; if(c.syn) return {k:'syn', name:'Fiches syndromes'}; if(c.tri) return {k:'tri', name:'Triades'}; if(c.exa) return {k:'exa', name:'Examen clinique'}; if(c.eng) return {k:'eng', name:'Anglais médical'}; if(c.sch) return {k:'sch', name:"Analyse d'images"}; if(c.exam) return {k:'exam', name:'Annales'}; return {k:'', name:'Sans leçon'}; }
 function planGroups(p){
   const g={}; const add=(c,f)=>{ const o=cardGroup(c); const key=o.k+'|'+o.name; const x=g[key]||(g[key]={k:o.k, name:o.name, sub:o.sub||'', rev:0, lrn:0, nw:0}); x[f]++; };
   p.rev.forEach(c=>add(c,'rev')); p.lrn.forEach(c=>add(c,'lrn')); p.nw.forEach(c=>add(c,'nw'));
@@ -1694,7 +1695,7 @@ function weakSpot(){
 }
 function ensureHome(){
   const h=Array.isArray(S.prefs.home)?S.prefs.home:[];
-  for(const k of Object.keys(HOME_SECTIONS)){ if(!h.some(r=>r[0]===k)){ const i=h.findIndex(r=>r[0]==='today'); h.splice(k==='rappels'||k==='learn'?Math.max(i,h.findIndex(r=>r[0]==='countdown'))+1:k==='tri'?Math.max(i,h.findIndex(r=>r[0]==='syn'))+1:k==='exa'?Math.max(i,h.findIndex(r=>r[0]==='tri'))+1:k==='eng'?Math.max(i,h.findIndex(r=>r[0]==='exa'))+1:k==='cas'?Math.max(i,h.findIndex(r=>r[0]==='eng'))+1:k==='img'?Math.max(i,h.findIndex(r=>r[0]==='cas'))+1:k==='exo'?Math.max(i,h.findIndex(r=>r[0]==='img'))+1:k==='syn'||k==='exams'?i+1:k==='internat'?Math.max(i,h.findIndex(r=>r[0]==='exams'))+1:h.length, 0, [k,1]); } }
+  for(const k of Object.keys(HOME_SECTIONS)){ if(!h.some(r=>r[0]===k)){ const i=h.findIndex(r=>r[0]==='today'); h.splice(k==='rappels'?Math.max(i,h.findIndex(r=>r[0]==='countdown'))+1:k==='learn'?Math.max(i,h.findIndex(r=>r[0]==='countdown'),h.findIndex(r=>r[0]==='rappels'))+1:k==='tri'?Math.max(i,h.findIndex(r=>r[0]==='syn'))+1:k==='exa'?Math.max(i,h.findIndex(r=>r[0]==='tri'))+1:k==='eng'?Math.max(i,h.findIndex(r=>r[0]==='exa'))+1:k==='cas'?Math.max(i,h.findIndex(r=>r[0]==='eng'))+1:k==='img'?Math.max(i,h.findIndex(r=>r[0]==='cas'))+1:k==='exo'?Math.max(i,h.findIndex(r=>r[0]==='img'))+1:k==='syn'||k==='exams'?i+1:k==='internat'?Math.max(i,h.findIndex(r=>r[0]==='exams'))+1:h.length, 0, [k,1]); } }
   if(!S.prefs.planV){ const j=h.findIndex(r=>r[0]==='plan'); if(j>=0){ const [row]=h.splice(j,1); h.splice(h.findIndex(r=>r[0]==='today')+1,0,row); } S.prefs.planV=1; }
   if((S.prefs.homeV||0)<2){ // une fois : l'accueil prend la forme du tableau de bord des maquettes
     const vis={}; h.forEach(r=>{ vis[r[0]]=r[1]; });
@@ -1756,7 +1757,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 65; // à changer avec VERSION dans sw.js
+const APP_VER = 66; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2022,7 +2023,7 @@ function homeSection(k){
   if(k==='today'){
     const c=counts('all'); const total=Object.keys(S.cards).length;
     if(!total) return `<section class="today"><p class="eyebrow">Pour commencer</p><h2>Ouvre tes cours</h2>
-      <p>Tes matières, tes chapitres et l'espace Internat sont dans l'onglet Cours.</p>
+      <p>Tes matières, tes leçons et l'espace Internat sont dans l'onglet Cours.</p>
       <button class="btn btn-primary btn-lg" data-act="tab" data-tab="prog">Voir mes cours</button>${readyProposeHTML()}</section>`;
     const n=c.rev+c.lrn+c.nw; const mins=Math.max(1,Math.round(n*avgSec()/60));
     const q=S.prefs.quick||10; const w=weakSpot(); const recent=recentCards('all').length;
@@ -2116,7 +2117,7 @@ function homeSection(k){
     const before=daysUntil(semStart())>0;
     return `<section class="panel"><div class="section-title"><h3>Cours du jour</h3><button class="btn btn-ghost" data-act="week">La semaine</button></div>
       ${before?`<p class="small muted" style="margin-bottom:8px">Les cours commencent le ${esc(fmtLong(semStart()))}. Voici le programme d'un ${esc(fmtD(d,{weekday:'long'}))}.</p>`:''}
-      ${rows||'<p class="muted">Pas de cours aujourd\'hui. Bonne journée pour rattraper un chapitre.</p>'}</section>`;
+      ${rows||'<p class="muted">Pas de cours aujourd\'hui. Bonne journée pour rattraper une leçon.</p>'}</section>`;
   }
   if(k==='progress'){
     let rows='';
@@ -2125,7 +2126,7 @@ function homeSection(k){
       const st=[0,0,0,0]; chs.forEach(c=>st[statusOf(c.id)]++);
       const nc=Object.values(S.cards).filter(c=>CH[c.chap]&&CH[c.chap].mod===m.id).length;
       const w=i=>n?(st[i]/n*100):0;
-      rows+=`<button class="mod-prog" data-act="goto-mod" data-mod="${m.id}"><span class="spread"><strong>${esc(m.short)}</strong><span class="small muted">${n?`${st[2]+st[3]}/${n} appris`:'Pas de chapitre'} · ${plural(nc,'carte')}${m.credits?' · '+m.credits+' cr.':''}</span></span>
+      rows+=`<button class="mod-prog" data-act="goto-mod" data-mod="${m.id}"><span class="spread"><strong>${esc(m.short)}</strong><span class="small muted">${n?`${st[2]+st[3]}/${n} appris`:'Pas de leçon'} · ${plural(nc,'carte')}${m.credits?' · '+m.credits+' cr.':''}</span></span>
         <span class="bar" role="img" aria-label="${st[3]} maîtrisés, ${st[2]} appris, ${st[1]} vus sur ${n}">${st[3]?`<i class="b3" style="width:${w(3)}%"></i>`:''}${st[2]?`<i class="b2" style="width:${w(2)}%"></i>`:''}${st[1]?`<i class="b1" style="width:${w(1)}%"></i>`:''}</span></button>`;
     }
     return `<section class="panel"><div class="section-title"><h3>Progression par matière</h3><span class="small muted">${LV[myLvl()].id} · S${semNo(myLvl(),mySem())}</span></div>${rows}
@@ -2165,7 +2166,7 @@ function weekSheet(){
 
 // ---------- Vue : Programme ----------
 function chapterSheet(id){
-  const c=CH[id]; if(!c) return sheetTop('Chapitre')+'<p>Chapitre introuvable.</p>';
+  const c=CH[id]; if(!c) return sheetTop('Leçon')+'<p>Leçon introuvable.</p>';
   const s=SUBS[c.sub], st=statusOf(id), note=(S.notes[id]||{}).text||'';
   const cards=Object.values(S.cards).filter(x=>x.chap===id).sort((a,b)=>((a.lvl||4)-(b.lvl||4))||((a.created||0)-(b.created||0)));
   const cnt=counts('c:'+id), long=noteLong(note);
@@ -2173,7 +2174,7 @@ function chapterSheet(id){
   return sheetTop(s.name+' · '+c.n+'/'+s.all.length)+`
    <h2 style="font-size:1.5rem">${esc(c.title)}</h2>
    <div class="seg" role="group" aria-label="Où en es-tu ?">${STATUS.map((l,i)=>`<button data-act="set-status" data-id="${id}" data-s="${i}" aria-pressed="${st===i}">${l}</button>`).join('')}</div>
-   <button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}" ${cards.length?'':'disabled'}>${cards.length?'Réviser ce chapitre · '+plural(cards.length,'carte'):'Pas encore de carte à réviser'}</button>
+   <button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}" ${cards.length?'':'disabled'}>${cards.length?'Réviser cette leçon · '+plural(cards.length,'carte'):'Pas encore de carte à réviser'}</button>
    ${rapChapPanel(id)}
    <section class="panel"><div class="section-title"><h3>Mes notes</h3><div class="row" style="gap:4px"><button class="btn btn-ghost" data-act="imp-lesson" data-id="${id}">Importer</button><button class="btn btn-ghost" data-act="note-edit" data-id="${id}">${note?'Modifier':'Écrire'}</button></div></div>
      <div id="noteView" class="rt${long?' note-clip':''}">${note?md(note):'<p class="muted small">Écris ou colle ici ton résumé et les points clés du cours.</p>'}</div>
@@ -2185,7 +2186,7 @@ function chapterSheet(id){
      <div class="row" style="margin-top:10px"><button class="btn btn-soft" style="flex:1" data-act="ant-open" data-id="${id}">Me tester (sans enregistrer)</button><button class="btn btn-soft" style="flex:1" data-act="gen-for" data-id="${id}">Préparer des cartes</button></div>
    </section>
    <section class="panel" id="chapCards"><div class="section-title"><h3>Cartes${cards.length?' <span class="small muted">· '+cards.length+'</span>':''}</h3><div class="row" style="gap:4px">${cards.length?`<button class="btn btn-ghost" data-act="share-chap" data-id="${id}">Partager</button>`:''}<button class="btn btn-ghost" data-act="edit-card" data-chap="${id}">${I.plus} Ajouter</button></div></div>
-     ${cards.length?`<div class="clist">${cardListGrouped(allCards?cards:cards.slice(0,CARDS_SHOW), cards.some(x=>x.lvl))}</div>${cards.length>CARDS_SHOW+2?`<button class="btn btn-ghost" style="width:100%;margin-top:8px" data-act="chap-cards" data-id="${id}">${allCards?'Réduire la liste':'Voir les '+cards.length+' cartes'}</button>`:''}`:'<p class="muted small">Pas encore de carte pour ce chapitre.</p>'}
+     ${cards.length?`<div class="clist">${cardListGrouped(allCards?cards:cards.slice(0,CARDS_SHOW), cards.some(x=>x.lvl))}</div>${cards.length>CARDS_SHOW+2?`<button class="btn btn-ghost" style="width:100%;margin-top:8px" data-act="chap-cards" data-id="${id}">${allCards?'Réduire la liste':'Voir les '+cards.length+' cartes'}</button>`:''}`:'<p class="muted small">Pas encore de carte pour cette leçon.</p>'}
      ${cards.some(redoPending)?`<button class="btn btn-soft" style="width:100%;margin-top:8px" data-act="redo-open" data-id="${id}">Refaire ces cartes avec les nouvelles règles (${cards.filter(redoPending).length})</button>`:''}
    </section>
    ${readyPanel(id)}
@@ -2193,7 +2194,7 @@ function chapterSheet(id){
    ${trainChapPanel(id)}
    ${intChapPanel(id)}
    ${docsSection(id)}
-   ${c.custom?`<button class="btn danger" data-act="del-chap" data-id="${id}">Supprimer ce chapitre</button>`:''}`;
+   ${c.custom?`<button class="btn danger" data-act="del-chap" data-id="${id}">Supprimer cette leçon</button>`:''}`;
 }
 const CARDS_SHOW=6;
 function noteLong(t){ return !!t && (t.length>1200 || t.split('\n').length>18); }
@@ -2218,7 +2219,7 @@ function cardRow(c){
 
 // ---------- Vue : Réviser ----------
 function scopeOptions(sel, withNone){
-  let o=withNone?`<option value="" ${!sel?'selected':''}>Sans chapitre</option>`:`<option value="all" ${sel==='all'?'selected':''}>Tout le programme</option>`;
+  let o=withNone?`<option value="" ${!sel?'selected':''}>Sans leçon</option>`:`<option value="all" ${sel==='all'?'selected':''}>Tout le programme</option>`;
   for(const m of myScopeMods()){
     o+=`<optgroup label="${esc(m.name)}${m.lvl!==myLvl()?' ('+m.lvl+')':''}">`;
     if(!withNone) o+=`<option value="m:${m.id}" ${sel==='m:'+m.id?'selected':''}>${esc(m.name)} (tout)</option>`;
@@ -2290,7 +2291,7 @@ function handPanel(){
    <div class="menu">${kinds.map(([k,ic,t,d])=>`<button data-act="edit-card" data-type="${k}">${ic}<span><span class="t">${t}</span><span class="d">${d}</span></span>${I.chev}</button>`).join('')}</div></section>
    <section class="panel stack"><h3>Coller plusieurs cartes</h3>
    <p class="small muted">Une carte par ligne : <strong>question :: réponse :: astuce</strong> (l'astuce est facultative).</p>
-   <label class="field">Chapitre<select id="impChap" data-input="imp-chap">${scopeOptions(UI.impChap||'',true)}</select></label>
+   <label class="field">Leçon<select id="impChap" data-input="imp-chap">${scopeOptions(UI.impChap||'',true)}</select></label>
    <label class="field">Cartes<textarea id="impText" data-input="imp-text" placeholder="Vecteur du paludisme ? :: Anophèle femelle :: Seule la femelle pique">${esc(UI.impText||'')}</textarea></label>
    <button class="btn btn-primary" data-act="imp-go">Ajouter ces cartes</button></section>`;
 }
@@ -2298,10 +2299,10 @@ function aiPanel(){
   const g=UI.gen; const hasNotes=g.chap&&S.notes[g.chap]&&S.notes[g.chap].text;
   const canLoad=g.chap&&READY[g.chap];
   let html=`<section class="panel stack">
-   <label class="field">Chapitre<select id="genChap" data-input="gen-chap">${scopeOptions(g.chap,true)}</select></label>
-   <label class="field">Ton cours <span class="field-hint">Les cartes viennent uniquement de ce texte. Colle un passage de ton polycopié ou de tes notes${canLoad||hasNotes?', ou reprends ce que XamXam a déjà pour ce chapitre':''}.</span><textarea id="genText" data-input="gen-text" placeholder="Colle ici le texte de ton cours…">${esc(g.text)}</textarea></label>
-   ${canLoad||hasNotes?`<div class="row">${canLoad?'<button class="btn btn-soft" data-act="gen-load-chap">Charger la leçon de ce chapitre</button>':''}${hasNotes?'<button class="btn btn-ghost" data-act="gen-use-notes">Utiliser mes notes de ce chapitre</button>':''}</div>`:''}`;
-  html+=`<p class="small muted" style="margin:0"><strong>Nombre de cartes :</strong> selon les objectifs du cours. Claude relève les objectifs de la leçon et fait, pour chacun, les cartes qu'il faut.</p>
+   <label class="field">Leçon<select id="genChap" data-input="gen-chap">${scopeOptions(g.chap,true)}</select></label>
+   <label class="field">Ton cours <span class="field-hint">Les cartes viennent uniquement de ce texte. Colle un passage de ton polycopié ou de tes notes${canLoad||hasNotes?', ou reprends ce que XamXam a déjà pour cette leçon':''}.</span><textarea id="genText" data-input="gen-text" placeholder="Colle ici le texte de ton cours…">${esc(g.text)}</textarea></label>
+   ${canLoad||hasNotes?`<div class="row">${canLoad?'<button class="btn btn-soft" data-act="gen-load-chap">Charger le cours de cette leçon</button>':''}${hasNotes?'<button class="btn btn-ghost" data-act="gen-use-notes">Utiliser mes notes de cette leçon</button>':''}</div>`:''}`;
+  html+=`<p class="small muted" style="margin:0"><strong>Nombre de cartes :</strong> selon les objectifs du cours. Claude relève les objectifs de la leçon et fait, pour chacun, les cartes qu'il faut, rangées en trois lectures : en gros, en profondeur, plus en profondeur.</p>
    <div class="field"><span>Types</span><div class="chips">${[['qa','Question / réponse'],['cloze','Texte à trous'],['qcm','QCM']].map(([k,l])=>`<button class="chip" data-act="gen-type" data-t="${k}" aria-pressed="${g.types.includes(k)}">${l}</button>`).join('')}</div></div>
    <div class="field"><span>Niveau</span><div class="seg" role="group" aria-label="Niveau"><button data-act="gen-level" data-l="l3" aria-pressed="${g.level==='l3'}">Examen L3</button><button data-act="gen-level" data-l="internat" aria-pressed="${g.level==='internat'}">Internat</button></div></div>
    <label class="row" style="justify-content:space-between;font-weight:700"><span>Astuce ou mini-histoire pour retenir</span><input type="checkbox" class="toggle" id="genHint" data-input="gen-hint" ${g.hint?'checked':''}></label>`;
@@ -2464,7 +2465,7 @@ function editorSheet(){
   const types=[['qa','Question / réponse'],['cloze','Texte à trous'],['qcm','QCM']];
   const ph={qa:'Ex. Décris le signe de Babinski.', cloze:'Ex. Le signe de {{Babinski}} traduit une atteinte {{pyramidale}}.', qcm:'Ex. Parmi ces signes, lesquels sont méningés ?'}[c.type];
   return sheetTop(isNew?'Nouvelle carte':'Modifier la carte')+`
-   <label class="field">Chapitre<select id="edChap" data-input="ed" data-f="chap">${scopeOptions(c.chap,true)}</select></label>
+   <label class="field">Leçon<select id="edChap" data-input="ed" data-f="chap">${scopeOptions(c.chap,true)}</select></label>
    <div class="seg" role="group" aria-label="Type">${types.map(([k,l])=>`<button data-act="ed-type" data-t="${k}" aria-pressed="${c.type===k}">${l}</button>`).join('')}</div>
    <div class="field"><span>Niveau de lecture <span class="field-hint">Du général au détail : les révisions commencent par la lecture 1.</span></span><div class="seg" role="group" aria-label="Niveau de lecture">${[[1,'1 · En gros'],[2,'2 · Profond'],[3,'3 · Plus profond']].map(([v,l])=>`<button data-act="ed-lvl" data-v="${v}" aria-pressed="${c.lvl===v}">${l}</button>`).join('')}</div></div>
    <label class="field">${c.type==='cloze'?'Texte (mets les mots à cacher entre {{ }})':'Question'}<textarea id="edFront" data-input="ed" data-f="front" placeholder="${esc(ph)}">${esc(c.front)}</textarea></label>
@@ -2582,7 +2583,7 @@ function paintSession(anim){
    <p class="sess-where">${esc(where)}</p>
    <div class="sess-grid"><div class="sess-main">
    <article class="flash ${cur.revealed?'rev':''} ${anim&&S.prefs.anim!=='none'?'anim-'+S.prefs.anim:''}" id="flash">
-     <div class="spread"><p class="eyebrow">${ch?esc(SUBS[ch.sub].name)+' · '+esc(ch.title):(c.syn&&SYN_BY[c.syn]?'Syndromes · '+esc(SYN_SYS[SYN_BY[c.syn].sys]):c.tri&&TRI_BY[c.tri]?'Triades · '+esc(TRI_SYS[TRI_BY[c.tri].sys]):c.exa&&EXA_BY[c.exa]?'Examen clinique · '+esc(EXA_SYS[EXA_BY[c.exa].sys]):c.eng&&ENG_BY[c.eng]?'Anglais médical · '+esc(ENG_BY[c.eng].n):c.sch&&SCH_BY[c.sch]?"Analyse d'images · "+esc(SCH_BY[c.sch].n):'Sans chapitre')}</p><span class="fl-kind">${kind}</span>${c.lvl&&LVL_NAME[c.lvl]?'<span class="badge lvl">'+LVL_NAME[c.lvl]+'</span>':''}${cur.disc?'<span class="badge new">Nouvelle · à découvrir</span>':''}${c.example?'<span class="badge ex">Exemple</span>':''}${c.exam?'<span class="badge">'+esc(annLabel(c.exam))+'</span>':''}</div>
+     <div class="spread"><p class="eyebrow">${ch?esc(SUBS[ch.sub].name)+' · '+esc(ch.title):(c.syn&&SYN_BY[c.syn]?'Syndromes · '+esc(SYN_SYS[SYN_BY[c.syn].sys]):c.tri&&TRI_BY[c.tri]?'Triades · '+esc(TRI_SYS[TRI_BY[c.tri].sys]):c.exa&&EXA_BY[c.exa]?'Examen clinique · '+esc(EXA_SYS[EXA_BY[c.exa].sys]):c.eng&&ENG_BY[c.eng]?'Anglais médical · '+esc(ENG_BY[c.eng].n):c.sch&&SCH_BY[c.sch]?"Analyse d'images · "+esc(SCH_BY[c.sch].n):'Sans leçon')}</p><span class="fl-kind">${kind}</span>${c.lvl&&LVL_NAME[c.lvl]?'<span class="badge lvl">'+LVL_NAME[c.lvl]+'</span>':''}${cur.disc?'<span class="badge new">Nouvelle · à découvrir</span>':''}${c.example?'<span class="badge ex">Exemple</span>':''}${c.exam?'<span class="badge">'+esc(annLabel(c.exam))+'</span>':''}</div>
      ${img('front')}${front}${back}
    </article>
    ${cur.revealed?`<div class="tools">${AI.sample?`<button class="btn btn-ghost" data-act="explain">${I.spark} Expliquer</button>`:''}${c.tmp?'<span class="small muted" style="align-self:center">Carte temporaire : elle ne sera pas enregistrée.</span>':`<button class="btn btn-ghost" data-act="sess-edit">${I.pen} Modifier</button>${c.srs.state==='new'&&s.mode==='srs'?'<button class="btn btn-ghost" data-act="sess-later">Pas aujourd\'hui</button>':''}<button class="btn btn-ghost" data-act="sess-suspend">Retirer de mes révisions</button>`}</div>`:''}
@@ -2668,7 +2669,7 @@ async function generate(){
   const g=UI.gen; if(g.busy) return;
   if(!g.types.length){ toast('Choisis au moins un type de carte.'); return; }
   if(!g.chap){ toast('Choisis d\'abord la leçon : les cartes y seront rangées.'); return; }
-  if(!g.text.trim()){ toast('Colle d\'abord le texte de ton cours, ou charge la leçon du chapitre.'); return; }
+  if(!g.text.trim()){ toast('Colle d\'abord le texte de ton cours, ou charge le cours de la leçon.'); return; }
   const prompt=buildCardPrompt(g);
   g.busy=true; g.err=''; g.results=null; g.saved=null; rerender();
   aiCtl=new AbortController();
@@ -2695,7 +2696,7 @@ function savedPanel(){
   if(!cs.length) return '';
   return `<section class="panel stack" id="genResults"><span class="tag-hl">Enregistré</span>
     <h2 style="margin:0">${plural(cs.length,'carte')} ajoutée${cs.length>1?'s':''}${ch?' à « '+esc(ch.title)+' »':''}</h2>
-    <p class="small muted" style="margin:0">Faites à partir de la leçon et rangées dans ce chapitre, elles arrivent dans tes révisions. Pour en corriger une, ouvre la leçon puis la carte.</p>
+    <p class="small muted" style="margin:0">Faites à partir de la leçon et rangées dans celle-ci, elles arrivent dans tes révisions. Pour en corriger une, ouvre la leçon puis la carte.</p>
     ${genSavedList(cs)}
     <div class="row"><button class="btn btn-primary" style="flex:1" data-act="gen-review">Les réviser maintenant</button>${ch?`<button class="btn btn-soft" style="flex:1" data-act="chap" data-id="${sv.chap}">Ouvrir la leçon</button>`:''}</div>
     <button class="btn-link" data-act="gen-undo">Annuler cet ajout</button></section>`;
@@ -2792,7 +2793,7 @@ async function redoRunBatch(chapId){ // quand Claude est joignable depuis la pag
 function redoCurrent(){ const R=UI.redo, chs=redoChaps(R.mod), todo=chs.filter(x=>x.left && !R.skip.includes(x.id)); return {chs, cur:chs.find(x=>x.id===R.chap && x.left)||todo[0]||null}; }
 function redoSheet(){
   const R=UI.redo, mods=redoMods();
-  let html=sheetTop('Refaire mes cartes')+`<div class="notice">Claude réécrit tes cartes avec les nouvelles règles : questions qui suivent les objectifs, réponses complètes, ordonnées et classées. <strong>Tes jours de révision ne changent pas</strong> : chaque carte garde son historique.</div>`;
+  let html=sheetTop('Refaire mes cartes')+`<div class="notice">Claude réécrit tes cartes avec les nouvelles règles : questions qui suivent les objectifs, réponses complètes, ordonnées et classées, et un niveau de lecture pour chacune (en gros, en profondeur, plus en profondeur). <strong>Tes jours de révision ne changent pas</strong> : chaque carte garde son historique.</div>`;
   if(!mods.length) return html+'<p class="muted">Pas encore de carte rangée dans une leçon.</p>';
   if(!R.mod || !mods.some(m=>m.id===R.mod)) R.mod=(mods.find(m=>m.left)||mods[0]).id;
   html+=`<label class="field">Matière<select data-input="redo-mod">${mods.map(m=>`<option value="${m.id}" ${m.id===R.mod?'selected':''}>${esc(m.name)} · ${m.left?m.left+' à refaire sur '+m.n:'tout est refait'}</option>`).join('')}</select></label>`;
@@ -3118,8 +3119,8 @@ function docImportPanel(){
   let html=`<section class="panel stack">
    ${modMode?`<h3>Le sujet</h3><p class="small muted">Ajoute le sujet (fichier ou photos) : les questions sont repérées, avec le corrigé s'il y en a un.</p>`:`<h3>Leçon ou épreuve d'examen</h3>
    <div class="seg" role="group" aria-label="Type de document"><button data-act="imp-kind" data-k="lesson" aria-pressed="${!exam}">Leçon</button><button data-act="imp-kind" data-k="exam" aria-pressed="${exam}">Annale d'examen</button></div>
-   <p class="small muted">${exam?"Une épreuve des années passées : les QCM et les questions deviennent des cartes à réviser, avec le corrigé s'il est dans le document.":"Ton cours (polycopié, diapos du prof, résumé) : son texte est rangé dans les notes du chapitre."}</p>
-   <label class="field">Chapitre${exam?' <span class="field-hint">Facultatif.</span>':''}<select data-input="imp2-chap">${scopeOptions(m.chap||'',true)}</select></label>
+   <p class="small muted">${exam?"Une épreuve des années passées : les QCM et les questions deviennent des cartes à réviser, avec le corrigé s'il est dans le document.":"Ton cours (polycopié, diapos du prof, résumé) : son texte est rangé dans les notes de la leçon."}</p>
+   <label class="field">Leçon${exam?' <span class="field-hint">Facultatif.</span>':''}<select data-input="imp2-chap">${scopeOptions(m.chap||'',true)}</select></label>
    ${exam?`<label class="field">Année ou session <span class="field-hint">Ex. 2023, 2022 rattrapage…</span><input type="text" data-input="imp2-year" value="${esc(m.year)}" placeholder="2023"></label>`:''}`}
    <div class="row"><button class="btn btn-soft" style="flex:1" data-act="imp-file" ${m.busy?'disabled':''}>${I.plus} Fichier</button><button class="btn btn-soft" style="flex:1" data-act="imp-photo" ${m.busy?'disabled':''}>${I.img} Photos</button></div>
    <p class="small muted">PDF, Word (.docx), PowerPoint (.pptx) ou texte. Pour un sujet sur papier : prends-le en photo, page par page.</p>`;
@@ -4829,7 +4830,7 @@ document.addEventListener('click', e=>{
     case 'mod-unhide': S.prefs.hide=hiddenMods().filter(x=>x!==d.id); savePrefs(); rerender(); break;
     case 'mod-del': armConfirm(a,'Confirmer : supprimer la matière',()=>{ const id=d.id; const subs=new Set(MODS[id].allSubs.map(s=>s.id));
       orphanCards(ch=>ch.mod===id); removeCustom(c=>c.id===id || (c.kind==='sub'&&c.mod===id) || (!c.kind&&subs.has(c.sub)));
-      saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Matière supprimée (ses cartes sont gardées sans chapitre)'); }); break;
+      saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Matière supprimée (ses cartes sont gardées sans leçon)'); }); break;
     case 'sub-del': armConfirm(a,'Confirmer : supprimer la sous-matière',()=>{ const id=d.id;
       orphanCards(ch=>ch.sub===id); removeCustom(c=>c.id===id || (!c.kind&&c.sub===id));
       saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Sous-matière supprimée'); }); break;
@@ -4942,10 +4943,10 @@ document.addEventListener('click', async e=>{
     case 'progf': UI.progFilter=d.f; rerender(); break;
     case 'chap': UI.chapId=d.id; lsSet('xamxam.lastChap', d.id); openSheet(()=>chapterSheet(UI.chapId)); break;
     case 'add-chap': UI.addSub=d.sub; openSheet(addChapSheet); break;
-    case 'add-chap-go': { const t=($('#newChapTitle')||{}).value||''; if(!t.trim()){ toast('Écris le titre du chapitre.'); break; }
-      S.custom.push({id:uid('x'), sub:UI.addSub, title:t.trim(), created:now(), t:now()}); saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Chapitre ajouté'); break; }
+    case 'add-chap-go': { const t=($('#newChapTitle')||{}).value||''; if(!t.trim()){ toast('Écris le titre de la leçon.'); break; }
+      S.custom.push({id:uid('x'), sub:UI.addSub, title:t.trim(), created:now(), t:now()}); saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Leçon ajoutée'); break; }
     case 'del-chap': armConfirm(a,'Confirmer la suppression',()=>{ const c=S.custom.find(x=>x.id===d.id); if(c){ c.del=true; c.t=now(); }
-      Object.values(S.cards).filter(x=>x.chap===d.id).forEach(x=>{ x.chap=''; saveCard(x); }); saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Chapitre supprimé (ses cartes sont gardées sans chapitre)'); }); break;
+      Object.values(S.cards).filter(x=>x.chap===d.id).forEach(x=>{ x.chap=''; saveCard(x); }); saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Leçon supprimée (ses cartes sont gardées sans leçon)'); }); break;
     case 'learn-done': { if(!CH[d.id]) break; setStatus(d.id, 2); rapStart(d.id); updateDueDot(); rerender(); toast('« '+CH[d.id].title+' » : découverte faite. 1er rappel '+rapWhen(rapOf(d.id).due)+'.', 3200); break; }
     case 'redo-open': { const R=UI.redo=UI.redo||{}; Object.assign(R, {paste:'', err:'', last:null, busy:false, skip:[], prog:''}); if(d.id&&CH[d.id]){ R.mod=CH[d.id].mod; R.chap=d.id; } else R.chap=null; openSheet(redoSheet); break; }
     case 'redo-pick': UI.redo.chap=d.id; UI.redo.skip=UI.redo.skip.filter(x=>x!==d.id); UI.redo.err=''; paintSheet(); break;
@@ -4977,7 +4978,8 @@ document.addEventListener('click', async e=>{
       if(UI.sheetStack[UI.sheetStack.length-1]!==rapSheet) UI.sheetStack.push(rapSheet); paintSheet(); break; }
     case 'rap-done': { const R=UI.rap; if(!R||!CH[R.id]) break; const r=rapOf(R.id)||{n:0, hist:[], ms:''}, n=r.n+1, ms=String(R.ms||'').trim(), sc=R.sc!=null?R.sc:null, due=rapNext(n, sc);
       rapSet(R.id, {n, hist:(r.hist||[]).concat([{t:now(), n, sc, ms}]).slice(-24), ms, due}); UI.rap=null;
-      UI.sheetStack=UI.sheetStack.filter(f=>f!==rapSheet); paintSheet(); rerender(); toast('Rappel '+n+' fait. Prochain rappel '+rapWhen(due)+'.', 3600); break; }
+      UI.sheetStack=UI.sheetStack.filter(f=>f!==rapSheet); paintSheet(); rerender(); const left=rapDueList().length;
+      toast('Rappel '+n+' fait. Prochain rappel '+rapWhen(due)+'.'+(left?' Encore '+plural(left,'rappel')+" aujourd'hui.":'')+(rapMastered(R.id)?' Tu peux marquer cette leçon « Maîtrisé ».':''), 4200); break; }
     case 'learn-all': UI.learnAll=!UI.learnAll; rerender(); break;
     case 'set-status': { const old=statusOf(d.id), s=+d.s; setStatus(d.id, s);
       if(s===2 && old<2 && !(rapOf(d.id)&&rapOf(d.id).due)){ rapStart(d.id); toast('Découverte faite : 1er rappel '+rapWhen(rapOf(d.id).due)+'.', 3200); }
@@ -5043,7 +5045,7 @@ document.addEventListener('click', async e=>{
     case 'gen-photo-clear': UI.gen.photos.forEach(p=>URL.revokeObjectURL(p.url)); UI.gen.photos=[]; rerender(); break;
     case 'gen-go': generate(); break;
     case 'gen-stop': if(aiCtl) aiCtl.abort(); break;
-    case 'gen-copy': if(!UI.gen.chap){ toast('Choisis d\'abord la leçon : les cartes y seront rangées.'); break; } if(!UI.gen.text.trim()){ toast('Colle d\'abord le texte de ton cours, ou charge la leçon du chapitre.'); break; } await copyText(buildCardPrompt(UI.gen)); break;
+    case 'gen-copy': if(!UI.gen.chap){ toast('Choisis d\'abord la leçon : les cartes y seront rangées.'); break; } if(!UI.gen.text.trim()){ toast('Colle d\'abord le texte de ton cours, ou charge le cours de la leçon.'); break; } await copyText(buildCardPrompt(UI.gen)); break;
     case 'gen-load-chap': { const id=UI.gen.chap; if(!id) break; const txt=await chapCourseText(id); if(!txt){ toast('Impossible de charger cette leçon. Vérifie ta connexion.'); break; } UI.gen.text=txt; rerender(); toast('Leçon chargée : relis le texte, puis lance la création.'); break; }
     case 'gen-parse': { if(!UI.gen.chap){ toast('Choisis d\'abord la leçon : les cartes y seront rangées.'); break; } const res=parseLoose(UI.gen.paste); if(!res.length){ UI.gen.err="Je n'ai trouvé aucune carte dans ce texte. Colle toute la réponse de l'IA."; rerender(); } else { UI.gen.err=''; UI.gen.results=res; UI.gen.paste=''; saveGenerated(); } break; }
     case 'gen-review': { const ids=((UI.gen.saved||{}).ids||[]).filter(id=>S.cards[id]); if(!ids.length) break; if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list','all',{ids}); break; }
@@ -5058,7 +5060,7 @@ document.addEventListener('click', async e=>{
     case 'imp-photo': UI.fileFor='ocr'; $('#fileImg').multiple=true; $('#fileImg').click(); break;
     case 'imp-ocr-pdf': runOcr('pdf'); break;
     case 'imp-lesson': UI.imp.kind='lesson'; UI.imp.chap=d.id; UI.newTab='import'; UI.tab='new'; UI.sheetStack=[]; paintSheet(); window.scrollTo(0,0); render(); break;
-    case 'imp-lesson-save': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; } if(!m.chap){ toast('Choisis le chapitre de cette leçon.'); break; }
+    case 'imp-lesson-save': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; } if(!m.chap){ toast('Choisis la leçon du programme à laquelle ce cours correspond.'); break; }
       const old=(S.notes[m.chap]||{}).text||''; saveNote(m.chap, (old?old.trim()+'\n\n':'')+'## '+(m.file?m.file.replace(/\.[a-z0-9]+$/i,''):'Leçon importée')+'\n\n'+m.text.trim());
       if(statusOf(m.chap)===0) setStatus(m.chap,1); toast('Leçon rangée dans les notes de « '+CH[m.chap].title+' »', 3600); resetImpDoc(); rerender(); break; }
     case 'imp-lesson-cards': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; }
@@ -6863,7 +6865,7 @@ function blSheet(){
   const past=Object.values(S.exams).filter(e=>e.kind==='blanc').sort((a,b)=>(b.created||0)-(a.created||0));
   const live=past.find(e=>exrLive(e.id));
   return sheetTop('Examen blanc')+`
-   <p>Un sujet tiré de tes cartes, en conditions d'examen : questions à rédiger, corrigées point par point, et QCM. Ensuite, note sur 20, résultats par chapitre, et tes erreurs reviennent dans tes révisions.</p>
+   <p>Un sujet tiré de tes cartes, en conditions d'examen : questions à rédiger, corrigées point par point, et QCM. Ensuite, note sur 20, résultats par leçon, et tes erreurs reviennent dans tes révisions.</p>
    ${live?`<button class="btn btn-primary btn-lg" data-act="bl-resume" data-id="${live.id}">Reprendre l'examen en cours</button>`:''}
    <section class="panel stack">
     <label class="field">Sur quoi<select data-input="bl-scope">${scopeOptions(u.scope)}</select></label>
@@ -6898,19 +6900,19 @@ function exrAutoHTML(k){ const a=qAuto(k); if(!a||a.empty||!a.els.length) return
 function exrByChap(){ const g={}; exrItems().forEach((r,k)=>{ const p=qPts(k); if(p===null) return; const key=r.chap||''; if(!g[key]) g[key]=[0,0]; g[key][0]+=p; g[key][1]++; }); return g; }
 function exrChapHTML(){ const e=S.exams[EXR.examId]; if(!e||e.kind!=='blanc') return '';
   const rows=Object.entries(exrByChap()).map(([ch,[p,n]])=>({ch, p:p/n, n})).sort((a,b)=>a.p-b.p); if(rows.length<2) return '';
-  return `<section class="panel stack" style="gap:10px"><h3 style="margin:0">Par chapitre</h3>${rows.map(r=>`<div class="chbar"><span>${esc(CH[r.ch]?CH[r.ch].title:'Autres cartes')} <span class="muted">· ${r.n}</span></span><span class="track"><i style="width:${Math.round(r.p*100)}%;background:${r.p>=0.7?'var(--good)':r.p>=0.5?'var(--hard)':'var(--bad)'}"></i></span><b>${Math.round(r.p*100)} %</b></div>`).join('')}
+  return `<section class="panel stack" style="gap:10px"><h3 style="margin:0">Par leçon</h3>${rows.map(r=>`<div class="chbar"><span>${esc(CH[r.ch]?CH[r.ch].title:'Autres cartes')} <span class="muted">· ${r.n}</span></span><span class="track"><i style="width:${Math.round(r.p*100)}%;background:${r.p>=0.7?'var(--good)':r.p>=0.5?'var(--hard)':'var(--bad)'}"></i></span><b>${Math.round(r.p*100)} %</b></div>`).join('')}
     <p class="small muted">Vert : 70 % et plus · ocre : 50 à 69 % · rouge : moins de 50 %.</p></section>`; }
 function blRequeue(e, idx){ let n=0; for(const i of idx){ const r=e.items[i]; const c=r&&r.card&&S.cards[r.card]; if(!c) continue; c.srs=nextSrs(c.srs,1); c.suspended=false; saveCard(c); n++; }
   updateDueDot(); toast(n?plural(n,'carte')+' remise'+(n>1?'s':'')+' à revoir aujourd\'hui':'Ces cartes ne sont plus dans tes révisions.', 3600); }
 function blStatsHTML(){
   const at=[]; for(const e of Object.values(S.exams)) if(e.kind==='blanc') for(const a of (e.attempts||[])) if(a.total) at.push(a);
-  if(!at.length) return `<section class="panel stack"><h3>Examens blancs</h3><p class="small">Passe un examen blanc tiré de tes cartes : note sur 20, résultats par chapitre, et tes erreurs reviennent dans tes révisions.</p><button class="btn btn-soft" data-act="bl-open">Faire un examen blanc</button></section>`;
+  if(!at.length) return `<section class="panel stack"><h3>Examens blancs</h3><p class="small">Passe un examen blanc tiré de tes cartes : note sur 20, résultats par leçon, et tes erreurs reviennent dans tes révisions.</p><button class="btn btn-soft" data-act="bl-open">Faire un examen blanc</button></section>`;
   at.sort((a,b)=>a.t-b.t);
   const g={}; for(const a of at) for(const [ch,[p,n]] of Object.entries(a.byChap||{})){ if(!g[ch]) g[ch]=[0,0]; g[ch][0]+=p; g[ch][1]+=n; }
   const weak=Object.entries(g).filter(([ch,[p,n]])=>n>=2&&CH[ch]&&p/n<0.7).map(([ch,[p,n]])=>({ch,p:p/n})).sort((a,b)=>a.p-b.p).slice(0,5);
   return `<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Examens blancs</h3><button class="btn btn-ghost" data-act="bl-open">${I.plus} Nouveau</button></div>
    <div class="fbars">${at.slice(-8).map(a=>`<span class="muted">${esc(fmtD(new Date(a.t),{day:'numeric',month:'short'}))}</span><span class="track"><i style="width:${Math.round(a.score/a.total*100)}%"></i></span><b class="mono">${fmt20(a.score/a.total)}</b>`).join('')}</div>
-   ${weak.length?`<h3 style="margin:6px 0 0;font-size:0.9375rem">Chapitres à retravailler</h3><div class="menu">${weak.map(w=>`<button data-act="chap" data-id="${w.ch}">${I.book}<span><span class="t">${esc(CH[w.ch].title)}</span><span class="d">${Math.round(w.p*100)} % de réussite en examen blanc</span></span>${I.chev}</button>`).join('')}</div>`:''}</section>`;
+   ${weak.length?`<h3 style="margin:6px 0 0;font-size:0.9375rem">Leçons à retravailler</h3><div class="menu">${weak.map(w=>`<button data-act="chap" data-id="${w.ch}">${I.book}<span><span class="t">${esc(CH[w.ch].title)}</span><span class="d">${Math.round(w.p*100)} % de réussite en examen blanc</span></span>${I.chev}</button>`).join('')}</div>`:''}</section>`;
 }
 
 // ---------- Anglais médical ----------
@@ -7468,7 +7470,7 @@ function planSheet(){
     ${P.K&&!P.catchup?(P.need<=P.budget*1.05?`<p class="small" style="margin:0;color:var(--good)"><strong>Ça rentre dans tes ${fmtMin(P.budget)} par jour.</strong></p>`
       :`<p class="small" style="margin:0;color:var(--hard)"><strong>Il manque environ ${fmtMin(P.need-P.budget)} par jour.</strong> ${P.finish?'Avec '+fmtMin(P.budget)+' par jour, tu finirais vers le '+esc(planDateTxt(P.finish))+', après le début des révisions.':'Tes cartes du jour prennent déjà presque tout ton temps.'} Augmente ton temps, enlève le jour de repos, ou masque dans Cours une matière que tu ne passes pas.</p>`):''}
    </section>`;
-  const weak=P.weak.length?`<section class="panel stack"><h3 style="margin:0">À retravailler</h3><div class="menu">${P.weak.map(w=>`<button data-act="chap" data-id="${w.ch}">${I.book}<span><span class="t">${esc(CH[w.ch].title)}</span><span class="d">${esc(w.why.join(' · '))}</span></span>${I.chev}</button>`).join('')}</div><p class="small muted" style="margin:0">Ces chapitres sont placés pendant la révision générale.</p></section>`:'';
+  const weak=P.weak.length?`<section class="panel stack"><h3 style="margin:0">À retravailler</h3><div class="menu">${P.weak.map(w=>`<button data-act="chap" data-id="${w.ch}">${I.book}<span><span class="t">${esc(CH[w.ch].title)}</span><span class="d">${esc(w.why.join(' · '))}</span></span>${I.chev}</button>`).join('')}</div><p class="small muted" style="margin:0">Ces leçons sont placées pendant la révision générale.</p></section>`:'';
   // jours regroupés par semaine (lundi → dimanche)
   const weeks=[]; for(const x of P.days){ const mon=new Date(x.d); mon.setDate(x.d.getDate()-((x.wd+6)%7)); const k=dayKey(mon.getTime()+CUT); let w=weeks[weeks.length-1]; if(!w||w.k!==k) weeks.push(w={k, mon, days:[]}); w.days.push(x); }
   const d0=P.days[0].d;
@@ -7507,7 +7509,7 @@ function dashToday(){
   const c=counts('all'); const total=Object.keys(S.cards).length;
   const art=`<img class="dh-art" src="${ILL('stetho')}" alt="" aria-hidden="true">`;
   if(!total) return `<section class="panel d-hero dash-hero"><div class="dh-main"><span class="tag-hl">Pour commencer</span><strong class="dh-big">Ouvre tes cours</strong>
-    <p class="muted">Tes matières, tes chapitres et l'espace Internat sont dans l'onglet Cours.</p>
+    <p class="muted">Tes matières, tes leçons et l'espace Internat sont dans l'onglet Cours.</p>
     <div class="dh-btns"><button class="btn btn-primary" data-act="tab" data-tab="prog">Voir mes cours</button></div>${readyProposeHTML()}</div>${art}</section>`;
   const n=c.rev+c.lrn+c.nw, mins=Math.max(1,Math.round(n*avgSec()/60)), q=S.prefs.quick||10, recent=recentCards('all').length;
   const gs=planGroups(todayPlan('all')), names=gs.slice(0,3).map(g=>g.name).join(', ')+(gs.length>3?'…':'');
@@ -7565,6 +7567,7 @@ function rapRecord(id, sc, cnt, missed){ // résultat de l'exercice d'un rappel 
   if(!UI.rap||UI.rap.id!==id) UI.rap={id, ms:''};
   UI.rap.sc=sc; UI.rap.cnt=cnt; UI.rap.missed=(missed||[]).filter(Boolean).map(c=>({front:c.front, back:c.back||'', obj:c.obj||''}));
 }
+const rapMastered = id => { const r=rapOf(id), h=((r&&r.hist)||[]).filter(x=>x.sc!=null); return statusOf(id)===2 && r && r.n>=4 && h.length>=2 && h.slice(-2).every(x=>x.sc>=80); }; // deux derniers rappels réussis, à partir du 4e
 const rapScores = r => ((r&&r.hist)||[]).filter(h=>h.sc!=null).map(h=>'R'+h.n+' '+h.sc+' %').join(' → ');
 function dashRappels(){
   const ids=rapDueList(), show=UI.rapAll?ids:ids.slice(0,5), t0=dayStart(now());
@@ -7577,6 +7580,7 @@ function dashRappels(){
     const ms=String(r.ms||'').trim().split('\n')[0]||RAP_MISSION[Math.min(r.n, RAP_MISSION.length-1)];
     return `<div class="learn-row"><button class="rs-row" data-act="rap-open" data-id="${id}"><span class="rs-t"><strong>${esc(c.title)}</strong><span class="small muted">${esc(meta)}</span><span class="small rap-ms">Mission : ${esc(ms)}</span></span>${I.chev}</button></div>`; }).join('');
   return `<section class="panel stack"><div class="stack" style="gap:4px">${head}<p class="small muted" style="margin:0">Pour chaque leçon : exercice d'abord, puis correction, relecture ciblée et missions pour la prochaine fois.</p></div>
+    <button class="btn btn-primary" data-act="rap-open" data-id="${ids[0]}">${ids.length>1?'Commencer les rappels':'Faire ce rappel'}</button>
     <div class="learn-list">${rows}</div>
     ${ids.length>5?`<button class="btn btn-ghost" data-act="rap-all">${UI.rapAll?'Réduire la liste':'Voir les '+ids.length+' rappels'}</button>`:''}${how}</section>`;
 }
@@ -7590,6 +7594,8 @@ function rapSheet(){
      ${scores?`<p class="small muted" style="margin:0">Tes rappels : ${esc(scores)}</p>`:''}</div>
    <section class="panel stack rap-mission"><p class="eyebrow" style="margin:0">Ta mission</p><p style="margin:0"><strong>${esc(mission||def)}</strong></p>
      <p class="small muted" style="margin:0">${mission?'Notée à la fin du rappel '+r.n+'.':'Mission conseillée pour le rappel '+k+'.'}</p></section>
+   ${(()=>{ const og=objGroups(Object.values(S.cards).filter(x=>x.chap===id && redoEligible(x))), miss=new Set(objs.map(fold)); if(!og.length) return '';
+      return `<section class="panel stack"><h3 style="margin:0">Objectifs de la leçon</h3><ol class="obj-groups rap-objs">${og.map(g=>{ const ko=sc!=null && miss.has(fold(g.t)); return `<li${ko?' class="ko"':''}><strong>${esc(g.t)}</strong> <span class="small muted">· ${plural(g.cards.length,'carte')}${ko?' · <span class="t-bad">à revoir</span>':''}</span></li>`; }).join('')}</ol></section>`; })()}
    <section class="panel stack"><h3 style="margin:0">1. Exercice : teste-toi d'abord</h3>
      <p class="small muted" style="margin:0">Sans relire avant : apprendre, c'est restituer. Des erreurs aux premiers rappels, c'est normal : elles montrent quoi travailler.</p>
      <p class="small" style="margin:0">${mx===1?'Rappel 1 : les cartes de la lecture 1, en gros.':mx===2?'Rappel 2 : lectures 1 et 2, en gros puis en profondeur.':'Toutes les lectures, du général au détail.'}</p>
@@ -7619,6 +7625,7 @@ function rapMethodSheet(){
     <ol class="rap-steps">
      <li><strong>Découverte.</strong> Comprends les grands concepts de la leçon, sans viser tout le détail ni empiler les sources. Puis marque-la « Appris ».</li>
      <li><strong>Rappels programmés.</strong> XamXam les place demain, puis dans 3, 7, 14 et 30 jours, avant l'examen si tu as fixé sa date. Sous 50 %, le rappel suivant revient au bout de 2 jours.</li>
+     <li><strong>Du général au détail.</strong> Rappel 1 : les cartes de la lecture 1, en gros. Rappel 2 : lectures 1 et 2. Ensuite : toutes, de la plus générale à la plus détaillée.</li>
      <li><strong>Exercice, correction, relecture.</strong> À chaque rappel, teste-toi d'abord, regarde tes erreurs, puis relis seulement ce qui t'a manqué.</li>
      <li><strong>Missions.</strong> Note ce qui t'a bloqué : c'est ta mission du rappel suivant. Tu progresses brique par brique.</li></ol></section>
    <section class="panel stack"><h3 style="margin:0">Six règles</h3>
@@ -7639,7 +7646,8 @@ function rapChapPanel(id){
   return `<section class="panel stack"><div class="section-title" style="margin:0"><h3>Rappels</h3><button class="btn-link" data-act="rap-method">La méthode</button></div>
     <p style="margin:0"><strong>Rappel ${r.n+1}</strong> · ${now0?"à faire aujourd'hui":esc(rapWhen(r.due))}${r.n?' · '+plural(r.n,'rappel fait','rappels faits'):''}</p>
     ${ms?`<p class="small" style="margin:0">Mission : ${esc(ms)}</p>`:''}${sc?`<p class="small muted" style="margin:0">Scores : ${esc(sc)}</p>`:''}
-    <button class="btn ${now0?'btn-primary':'btn-soft'}" data-act="rap-open" data-id="${id}">${now0?'Faire le rappel':'Faire le rappel maintenant'}</button></section>`;
+    <button class="btn ${now0?'btn-primary':'btn-soft'}" data-act="rap-open" data-id="${id}">${now0?'Faire le rappel':'Faire le rappel maintenant'}</button>
+    ${rapMastered(id)?`<p class="small" style="margin:0">Tes derniers rappels sont réussis à 80 % ou plus.</p><button class="btn btn-soft" data-act="set-status" data-id="${id}" data-s="3">Marquer « Maîtrisé »</button>`:''}</section>`;
 }
 function dashExam(){
   const ex=examDate(), dEx=daysUntil(ex.date), dSem=daysUntil(semStart()), pr=progOf(modsOf(myLvl(),mySem()).flatMap(modChaps));
@@ -7680,7 +7688,7 @@ function dashWeak(){
   const g={}; for(const e of Object.values(S.exams)) if(e.kind==='blanc') for(const a of (e.attempts||[])) for(const [ch,[p,n]] of Object.entries(a.byChap||{})){ if(!g[ch]) g[ch]=[0,0]; g[ch][0]+=p; g[ch][1]+=n; }
   const W=planWeak().slice(0,4);
   const head=`<h3 style="margin:0">Points faibles à travailler</h3>`;
-  if(!W.length) return `<section class="panel stack d-half">${head}<p class="small muted" style="margin:0">Rien à signaler pour l'instant. Les chapitres que tu rates souvent, en révision ou en examen blanc, apparaîtront ici avec un bouton pour t'entraîner.</p></section>`;
+  if(!W.length) return `<section class="panel stack d-half">${head}<p class="small muted" style="margin:0">Rien à signaler pour l'instant. Les leçons que tu rates souvent, en révision ou en examen blanc, apparaîtront ici avec un bouton pour t'entraîner.</p></section>`;
   return `<section class="panel stack d-half">${head}<div class="wk-list">${W.map(w=>{ const b=g[w.ch]?g[w.ch][0]/g[w.ch][1]:null, r=chapRate(w.ch,b), pct=r==null?0:Math.round(r*100), ch=CH[w.ch];
     return `<div class="wk-row"><span class="wk-main"><button class="wk-name" data-act="chap" data-id="${w.ch}">${esc(ch.title)}</button><span class="bar-bad"><i style="width:${pct}%"></i></span><span class="small muted">${r==null?esc(w.why.join(' · ')):pct+' % de réussite'} · ${esc(MODS[ch.mod]?MODS[ch.mod].short:'')}</span></span>
       <button class="btn btn-line btn-sm" data-act="start" data-mode="cram" data-scope="c:${w.ch}">S'entraîner</button></div>`; }).join('')}</div></section>`;
@@ -7698,7 +7706,7 @@ function viewExam(){
   return `<header class="stack" style="gap:4px"><p class="eyebrow">Examens blancs, annales et programme</p><h1>Examens</h1></header>
    <div class="dash">${dashExam()}
    <section class="panel stack d-hero"><span class="tag-hl">Examen blanc</span><strong class="dh-big" style="font-size:1.6rem">En conditions d'examen</strong>
-     <p class="muted" style="margin:0">Un sujet tiré de tes cartes : chronomètre, questions à rédiger corrigées point par point, QCM, note sur 20 et résultats par chapitre.</p>
+     <p class="muted" style="margin:0">Un sujet tiré de tes cartes : chronomètre, questions à rédiger corrigées point par point, QCM, note sur 20 et résultats par leçon.</p>
      <div class="dh-btns"><button class="btn btn-primary" data-act="bl-open">Nouvel examen blanc</button><button class="btn btn-soft" data-act="plan-open">Mon programme</button></div></section>
    ${hasBl?blStatsHTML():''}
    ${homeSection('exams')}
@@ -7727,9 +7735,9 @@ async function antOpen(id){
     if(ANT.chap===id && !ANT.text.trim()) ANT.text=t; if(UI.sheetStack[UI.sheetStack.length-1]===antSheet) paintSheet(true); }
 }
 function antSheet(){
-  const ch=CH[ANT.chap]; if(!ch) return sheetTop('Me tester')+'<p>Chapitre introuvable.</p>';
+  const ch=CH[ANT.chap]; if(!ch) return sheetTop('Me tester')+'<p>Leçon introuvable.</p>';
   return sheetTop('Me tester sur cette leçon')+`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(SUBS[ch.sub]?SUBS[ch.sub].name:'')}</p><h2>${esc(ch.title)}</h2></div>
-   <div class="notice">Tu viens d'apprendre la leçon ? Teste-toi tout de suite. Claude prépare des cartes à partir des <strong>objectifs et des données de ton cours</strong>, sans rien y ajouter. <strong>Rien n'est enregistré</strong> : ni cartes, ni statistiques.</div>
+   <div class="notice">Tu viens d'apprendre la leçon ? Teste-toi tout de suite. Claude prépare des cartes à partir des <strong>objectifs et des données de ton cours</strong>, sans rien y ajouter. <strong>Rien n'est enregistré</strong> : ni cartes, ni statistiques.${ANT.rap&&ANT.rap===ANT.chap?' Pour ce rappel, ton score sera noté dans le rappel.':''}</div>
    <section class="panel stack">
      <label class="field">Ton cours <span class="field-hint">${ANT.loading?'Chargement de la leçon…':'Le cours que XamXam a pour cette leçon (années précédentes) et tes notes. Tu peux le remplacer par le cours de ton prof.'}</span><textarea data-input="ant-text" rows="7" placeholder="Colle ici le texte de ton cours…">${esc(ANT.text)}</textarea></label>
      <p class="small muted" style="margin:0"><strong>Nombre de cartes :</strong> autant que les objectifs du cours en demandent.</p>
@@ -7769,7 +7777,7 @@ function antDone(){
   $('#sessIn').innerHTML=`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Fermer">${I.x}</button><div class="sess-bar"><i style="width:100%"></i></div></div>
    <div class="done"><h1>Entraînement terminé</h1>
    <div class="count-grid"><div class="count"><span class="eyebrow">Cartes</span><span class="num">${s.done}</span></div><div class="count"><span class="eyebrow">Réussite</span><span class="num">${pct}<small>%</small></span></div></div>
-   <p class="muted">Rien n'a été enregistré : ni cartes, ni statistiques. Pour garder des cartes dans tes révisions, utilise « Préparer des cartes » sur la leçon.</p>
+   ${inRap?'<p class="muted">Ton score est noté dans le rappel. Les cartes de ce test ne sont pas gardées.</p>':'<p class="muted">Rien n\'a été enregistré : ni cartes, ni statistiques. Pour garder des cartes dans tes révisions, utilise « Préparer des cartes » sur la leçon.</p>'}
    ${objDoneHTML(oAll, oMiss)}
    ${inRap?'<button class="btn btn-primary btn-lg" data-act="rap-back">Continuer le rappel : correction et relecture</button>':''}
    ${missed.length?`<button class="btn ${inRap?'':'btn-primary btn-lg'}" data-act="ant-missed">Refaire ${missed.length>1?'les '+missed.length+' cartes ratées':'la carte ratée'}</button>`:''}
