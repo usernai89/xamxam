@@ -619,6 +619,7 @@ button.kpi:disabled{opacity:1;cursor:default}
 .xg-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
 .xg-h{font-size:.9375rem;line-height:1.3}
 .xh-lazy{margin:0;font-size:.8125rem;opacity:.85}
+.rap-cor{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:12px;background:var(--surface2)}
 .xh-goal-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
 .xh-goal-t small{font-size:.75rem;color:var(--muted)}
 .xh-goal-t h2{margin:0;font-size:1rem;font-weight:800;line-height:1.25}
@@ -1964,7 +1965,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 69; // à changer avec VERSION dans sw.js
+const APP_VER = 70; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2019,17 +2020,42 @@ const AI_JSON="Si ta réponse est limitée en longueur, écris moins d'élément
 const LVL_NAME={1:'Lecture 1 · en gros', 2:'Lecture 2 · en profondeur', 3:'Lecture 3 · plus en profondeur'};
 const lvlOf = c => (c && [1,2,3].includes(c.lvl)) ? c.lvl : 2; // carte sans niveau : rangée au milieu
 const byLvl = list => list.map((c,i)=>[c,i]).sort((a,b)=>lvlOf(a[0])-lvlOf(b[0]) || a[1]-b[1]).map(x=>x[0]); // du général au détail, ordre gardé
-function lvlGate(cards){ // une nouvelle carte d'un niveau n'arrive qu'une fois découvertes celles des niveaux plus généraux de la même leçon, et pas avant le rappel qui ouvre ce niveau
-  const min={}, has={}, cap={}; for(const c of cards) if(c && c.chap){ if([1,2,3].includes(c.lvl)) has[c.chap]=1; if(c.srs && c.srs.state==='new' && c.lvl) min[c.chap]=Math.min(min[c.chap]||9, c.lvl); }
+function lvlGate(cards){ // une nouvelle carte d'un niveau (connu ou estimé) n'arrive qu'une fois découvertes celles des niveaux plus généraux de la même leçon, et pas avant le rappel qui ouvre ce niveau
+  const by={}, est=new Map(), min={}, cap={};
+  for(const c of cards) if(c && c.chap) (by[c.chap]=by[c.chap]||[]).push(c);
+  for(const l of Object.values(by)) if(l.some(c=>![1,2,3].includes(c.lvl))) lvlEst(l).forEach((v,k)=>est.set(k,v));
+  const L=c=>[1,2,3].includes(c.lvl)?c.lvl:(est.get(c.id)||0);
+  for(const c of cards) if(c && c.chap && c.srs && c.srs.state==='new'){ const l=L(c); if(l) min[c.chap]=Math.min(min[c.chap]||9, l); }
   const capOf=ch=>ch in cap?cap[ch]:(cap[ch]=rapCap(ch));
-  return c => { if(!c.chap) return true; const L=[1,2,3].includes(c.lvl)?c.lvl:(has[c.chap]?2:0); return (!c.lvl || c.lvl<=(min[c.chap]||9)) && (!L || L<=capOf(c.chap)); };
+  return c => { if(!c.chap) return true; const l=L(c); return !l || (l<=(min[c.chap]||9) && l<=capOf(c.chap)); };
 }
 const rapCap = ch => (statusOf(ch)===2 && rapOf(ch)) ? rapMaxLvl(ch) : 3; // lecture ouverte par les rappels faits : 1 avant le rappel 1, 2 après, 3 après le rappel 2
-function rapPick(id){ // cartes d'un rappel : la profondeur suit le rappel (1 : en gros ; 2 : + en profondeur ; ensuite tout), jamais tout d'un coup
-  const all=liveCards('c:'+id), mx=rapMaxLvl(id), lv=all.filter(c=>[1,2,3].includes(c.lvl)), none=all.length-lv.length;
-  if(!lv.length) return {cards:mx>=3?byLvl(all):[], mx, none, n:all.length}; // aucune carte n'a de niveau : il faut d'abord les classer
-  const cap=Math.max(mx, Math.min(...lv.map(c=>c.lvl))); // carte sans niveau : au milieu (lecture 2)
-  return {cards:byLvl(all.filter(c=>lvlOf(c)<=cap)), mx, none, n:all.length};
+// ---------- Niveau estimé d'une carte sans niveau de lecture ----------
+const LV1_RX=/(d[ée]fini[rst]?\b|d[ée]finition|qu['’]est[- ]ce qu|signes? (majeurs?|cardinaux|principaux)|principaux signes|id[ée]e (principale|g[ée]n[ée]rale)|plan g[ée]n[ée]ral)/i;
+const LV3_RX=/(diagnostics? diff[ée]rentiels?|exceptions?|formes? (particuli[èe]res?|rares?|atypiques?)|pi[èe]ges?|chiffres?|pourcentages?|\d+\s?%|valeurs? (normales?|pr[ée]cises?|exactes?)|complications? rares?|causes? rares?)/i;
+const kwLvl = c => { const q=plain(c.front); return LV1_RX.test(q)?1:LV3_RX.test(q)?3:0; };
+const objKey = c => { const o=String((c&&c.obj)||'').trim(), num=(o.match(/^(\d+)\s*[.)\-:]/)||[])[1]; return o?(num?'#'+num:fold(o)):''; };
+function lvlEst(list){ // cartes sans niveau d'une leçon : dans chaque objectif, la 1re = en gros, puis en profondeur, puis le détail ; sans objectif, réparties sur toute la leçon
+  const out=new Map(), groups=new Map();
+  for(const c of list.slice().sort((a,b)=>(a.created||0)-(b.created||0))){ if([1,2,3].includes(c.lvl)) continue; const k=objKey(c); if(!groups.has(k)) groups.set(k,[]); groups.get(k).push(c); }
+  for(const [k,g] of groups) g.forEach((c,i)=>out.set(c.id, kwLvl(c) || (k ? (i===0?1:i<=Math.ceil((g.length-1)/2)?2:3) : [1,2,3][i%3])));
+  return out;
+}
+const serieN = () => Math.max(5, Math.min(100, +S.prefs.serie || 20)); // cartes par série dans les révisions du jour
+const RAP_MAX=[8,12,15]; // cartes au plus dans un rappel : 1er, 2e, ensuite
+function rapPick(id){ // cartes d'un rappel : peu, ciblées, du général au détail ; la profondeur suit le rappel (1 : en gros ; 2 : + en profondeur ; ensuite tout)
+  const all=liveCards('c:'+id), mx=rapMaxLvl(id), est=lvlEst(all), L=c=>[1,2,3].includes(c.lvl)?c.lvl:(est.get(c.id)||2), none=all.filter(c=>![1,2,3].includes(c.lvl)).length;
+  let pool=all.filter(c=>L(c)<=mx);
+  if(!pool.length && all.length){ const m=Math.min(...all.map(L)); pool=all.filter(c=>L(c)===m); }
+  const hard=c=>mx>1 && c.srs && c.srs.state!=='new' && (c.srs.lastGrade===1 || c.srs.lapses>0);
+  const pick=[], seen=new Set(), take=c=>{ if(!seen.has(c.id)){ seen.add(c.id); pick.push(c); } };
+  pool.filter(hard).sort((a,b)=>L(a)-L(b)).forEach(take); // ciblé : d'abord ce que tu as raté
+  for(const lv of [1,2,3]){ // puis un tour de chaque objectif, niveau par niveau
+    const g=new Map(); pool.filter(c=>L(c)===lv && !seen.has(c.id)).sort((a,b)=>(a.created||0)-(b.created||0)).forEach(c=>{ const k=objKey(c); if(!g.has(k)) g.set(k,[]); g.get(k).push(c); });
+    const qs=[...g.values()]; for(let i=0; qs.some(q=>i<q.length); i++) qs.forEach(q=>{ if(i<q.length) take(q[i]); });
+  }
+  const cards=pick.slice(0, RAP_MAX[Math.min(mx,3)-1]).sort((a,b)=>L(a)-L(b));
+  return {cards, mx, none, n:all.length, hard:cards.filter(hard).length};
 }
 function rapLabel(id){ const k=((rapOf(id)||{}).n||0)+1, mx=rapMaxLvl(id); return 'Rappel '+k+' · '+(mx===1?'en gros':mx===2?'lectures 1 et 2':'toutes les lectures'); }
 // ---------- Classer les cartes par niveau de lecture, sans les réécrire ----------
@@ -2516,7 +2542,7 @@ function viewRev(){
     <p class="small muted">${desc}</p>
     <label class="field">Quoi réviser<select id="revScope" data-input="rev-scope">${scopeOptions(r.scope)}</select></label>
     ${r.mode==='srs'?`<p style="margin:0"><strong>${plural(n,'carte')} à faire aujourd'hui</strong>${n?' · environ '+plural(Math.max(1,Math.round(n*avgSec()/60)),'minute'):''}</p><div class="sess-counts" aria-label="À faire"><span class="c-rev">${cnt.rev} à revoir</span><span class="c-lrn">${cnt.lrn} en cours</span><span class="c-new">${cnt.nw} nouvelles</span></div>${n?dayPlanHTML(99, r.scope):''}`:`<p class="small"><strong>${plural(n,'carte')}</strong> dans cette sélection</p>`}
-    <button class="btn btn-primary btn-lg" data-act="start" data-mode="${r.mode}" data-scope="${esc(r.scope)}" ${n?'':'disabled'}>${n?'Commencer':'Rien à réviser ici'}</button>
+    ${r.mode==='srs'&&n>serieN()?`<p class="small muted" style="margin:0">Par séries de ${serieN()} cartes : tu peux t'arrêter après chaque série.</p>`:''}<button class="btn btn-primary btn-lg" data-act="start" data-mode="${r.mode}" data-scope="${esc(r.scope)}" ${n?'':'disabled'}>${n?(r.mode==='srs'&&n>serieN()?'Commencer · série de '+serieN():'Commencer'):'Rien à réviser ici'}</button>
     ${r.mode==='srs'&&n>8?`<button class="btn" data-act="start" data-mode="srs" data-scope="${esc(r.scope)}" data-min="${q}">Séance express · ${q} min</button>`:''}
     ${pool.length?`<button class="btn btn-line" data-act="aud-start" data-scope="${esc(r.scope)}">${I.ear} Écouter ces cartes (mains libres)</button>`:''}
     <div class="row" style="flex-wrap:nowrap"><button class="btn btn-line" style="flex:1" data-act="bl-open">${I.exam} Examen blanc</button><button class="btn btn-line" style="flex:1" data-act="plan-open">${I.clock} Mon programme</button></div>
@@ -2629,6 +2655,7 @@ function viewMe(){
    <button class="btn btn-line" data-act="plan-open">${I.clock} Mon programme de révision</button>
    <div class="count-grid"><label class="field">Nouvelles cartes / jour<input type="number" id="pNew" min="0" max="500" data-input="pref" data-k="newPerDay" value="${p.newPerDay}"></label>
    <label class="field">Révisions max / jour<input type="number" id="pMax" min="10" max="5000" data-input="pref" data-k="maxRev" value="${p.maxRev}"></label></div>
+   <label class="field">Cartes par série <span class="field-hint">Les révisions du jour arrivent par petites séries : tu peux t'arrêter après chacune.</span><input type="number" id="pSerie" min="5" max="100" data-input="pref" data-k="serie" value="${serieN()}"></label>
    <label class="field">Durée de la séance express (minutes)<input type="number" id="pQuick" min="3" max="60" data-input="pref" data-k="quick" value="${p.quick||10}"></label>
    <label class="row" style="justify-content:space-between;font-weight:700;flex-wrap:nowrap"><span>Faire revenir chaque carte avant l'examen<span class="field-hint" style="display:block">Les intervalles ne dépassent jamais la date d'examen.</span></span><input type="checkbox" class="toggle" id="pCap" data-input="pref-bool" data-k="capExam" ${p.capExam?'checked':''}></label>
   </section>
@@ -2782,13 +2809,15 @@ function startSession(mode, scope, opt){
     const mixed=[]; for(const lv of [1,2,3]){ const rv=rev.filter(x=>lvlOf(x)===lv), nv=nw.filter(x=>lvlOf(x)===lv); const step=nv.length?Math.max(1,Math.floor(rv.length/nv.length)):0; let ni=0;
       rv.forEach((r,i)=>{ mixed.push(r); if(step && (i+1)%step===0 && ni<nv.length) mixed.push(nv[ni++]); }); while(ni<nv.length) mixed.push(nv[ni++]); }
     queue=lrn.filter(x=>x.srs.due<=t).concat(opt.minutes?byLvl(rev.concat(nw)):mixed);
-    SESS={mode, scope, queue:queue.map(x=>x.id), later:lrn.filter(x=>x.srs.due>t).map(x=>x.id), done:0, ok:0, start:t, shown:0, total:queue.length+lrn.filter(x=>x.srs.due>t).length, missed:[]};
+    const SER=serieN(); let later=lrn.filter(x=>x.srs.due>t).map(x=>x.id), serie=false;
+    if(!opt.minutes && queue.length>SER){ queue=queue.slice(0,SER); later=[]; serie=true; } // par séries : jamais tout d'un coup
+    SESS={mode, scope, queue:queue.map(x=>x.id), later, done:0, ok:0, start:t, shown:0, total:queue.length+later.length, missed:[]}; if(serie) SESS.serie=SER;
     if(opt.minutes){ SESS.limit=opt.minutes*MIN; SESS.minutes=opt.minutes; }
   } else {
     if(mode==='hard') cards=cards.filter(isHard);
     if(mode==='recent'){ const lim=t-7*DAY; cards=cards.filter(c=>(c.created||0)>lim); }
     if(mode==='list'){ const ids=new Set(opt.ids||[]); cards=Object.values(S.cards).filter(c=>ids.has(c.id)&&!c.tmp&&!c.suspended&&inScope(c,scope)); } // liste choisie : même les cartes en attente (rien n'est programmé)
-    queue=byLvl(shuffle(cards.slice())).map(x=>x.id);
+    queue=(mode==='list'&&opt.ordered)?(ok=>(opt.ids||[]).filter(id=>ok.has(id)))(new Set(cards.map(c=>c.id))):byLvl(shuffle(cards.slice())).map(x=>x.id); // rappel : l'ordre choisi (général → détail)
     SESS={mode, scope, queue, later:[], done:0, ok:0, start:t, shown:0, total:queue.length, missed:[], seen:new Set()}; if(opt.rap) SESS.rap=opt.rap;
   }
   if(!SESS.queue.length && !SESS.later.length){ toast('Rien à réviser dans cette sélection.'); SESS=null; return; }
@@ -2896,16 +2925,16 @@ function sessionDone(){
   if(s.rap) rapRecord(s.rap, pct, s.done, missed.map(id=>S.cards[id]));
   const c=counts(s.scope); const left=s.mode==='srs'?c.rev+c.lrn+c.nw:0;
   const a=dayStart()+DAY, tomorrow=Object.values(S.cards).filter(x=>isLive(x)&&x.srs.state!=='new'&&x.srs.due>=a&&x.srs.due<a+DAY).length;
-  const more=s.timeUp&&left>0;
+  const more=(s.timeUp||s.serie)&&left>0;
   $('#sessIn').innerHTML=`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Fermer">${I.x}</button><div class="sess-bar"><i style="width:100%"></i></div></div>
    <div class="done"><svg viewBox="0 0 24 24" style="width:56px;height:56px;align-self:center;color:var(--good)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
-   <h1>${s.timeUp?`${s.minutes} minutes : c'est fait`:'Session terminée'}</h1>
+   <h1>${s.timeUp?`${s.minutes} minutes : c'est fait`:s.serie?'Série terminée':'Session terminée'}</h1>
    <div class="count-grid"><div class="count"><span class="eyebrow">Cartes</span><span class="num">${s.done}</span></div><div class="count"><span class="eyebrow">Réussite</span><span class="num">${pct}<small>%</small></span></div></div>
-   <p class="muted">${plural(mins,'minute')} · série de ${plural(streak(),'jour')} · demain : ${plural(tomorrow,'carte')}</p>
+   <p class="muted">${plural(mins,'minute')} · ${plural(streak(),'jour')} de suite · demain : ${plural(tomorrow,'carte')}</p>
    ${s.rap?'<button class="btn btn-primary btn-lg" data-act="rap-back">Continuer le rappel : correction et relecture</button>':''}
    ${more?`<p>Il reste ${plural(left,'carte')} pour aujourd'hui. Tu peux t'arrêter ici : ce que tu as fait compte.</p>
      <button class="btn btn-primary btn-lg" data-act="sess-close">Terminer</button>
-     <button class="btn" data-act="start" data-mode="srs" data-scope="${esc(s.scope)}" data-min="${s.minutes}">Encore ${s.minutes} minutes</button>`
+     ${s.timeUp?`<button class="btn" data-act="start" data-mode="srs" data-scope="${esc(s.scope)}" data-min="${s.minutes}">Encore ${s.minutes} minutes</button>`:`<button class="btn" data-act="start" data-mode="srs" data-scope="${esc(s.scope)}">Encore une série (${plural(Math.min(left, serieN()),'carte')})</button>`}`
    :`<button class="btn ${s.rap?'':'btn-primary btn-lg'}" data-act="sess-close">Terminer</button>`}
    ${missed.length?`<button class="btn" data-act="start-missed">Revoir ${missed.length>1?'les '+missed.length+' cartes ratées':'la carte ratée'}</button>`:''}
    ${s.mode==='srs'&&!more?`<button class="btn" data-act="start" data-mode="cram" data-scope="${esc(s.scope)}">Bachoter cette sélection</button>`:''}
@@ -5250,7 +5279,8 @@ document.addEventListener('click', async e=>{
     case 'rap-score': if(UI.rap){ UI.rap.sc=+d.v; UI.rap.cnt=null; UI.rap.missed=[]; paintSheet(true); } break;
     case 'rap-ms-add': if(UI.rap){ const cur=String(UI.rap.ms||'').trim(); UI.rap.ms=(cur?cur+'\n':'')+d.t; paintSheet(true); } break;
     case 'rap-cards': { const id=UI.rap&&UI.rap.id; if(!id) break; const P=rapPick(id); if(!P.cards.length){ toast(P.n?"Classe d'abord tes cartes par niveau de lecture : ce rappel ne garde que les grandes lignes.":'Pas encore de carte à réviser dans cette leçon.', 3600); break; }
-      const st=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+id, {ids:P.cards.map(c=>c.id), rap:id}); if(SESS){ SESS.rap=id; SESS.rapStack=st; } break; }
+      const st=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+id, {ids:P.cards.map(c=>c.id), rap:id, ordered:true}); if(SESS){ SESS.rap=id; SESS.rapStack=st; } break; }
+    case 'rap-cor': { const R=UI.rap; if(!R) break; const n=(R.missed||[]).length, i=+d.i; if(i>=n){ R.cdone=true; R.ci=0; } else { R.cdone=false; R.ci=Math.max(0,i); } paintSheet(true); break; }
     case 'rap-test': { const id=UI.rap&&UI.rap.id; if(!id) break; ANT.rap=id; antOpen(id); break; }
     case 'rap-back': { const tmp=SESS&&SESS.tmp, st=SESS&&SESS.rapStack; closeSession(); if(tmp) UI.sheetStack=UI.sheetStack.filter(f=>f!==antSheet); else if(st) UI.sheetStack=st;
       if(UI.sheetStack[UI.sheetStack.length-1]!==rapSheet) UI.sheetStack.push(rapSheet); paintSheet(); break; }
@@ -7844,7 +7874,7 @@ function rapMigrate(){ // une fois : les leçons déjà « Appris » reçoivent 
 }
 function rapRecord(id, sc, cnt, missed){ // résultat de l'exercice d'un rappel (séance de cartes ou test)
   if(!UI.rap||UI.rap.id!==id) UI.rap={id, ms:''};
-  UI.rap.sc=sc; UI.rap.cnt=cnt; UI.rap.missed=(missed||[]).filter(Boolean).map(c=>({front:c.front, back:c.back||'', obj:c.obj||''}));
+  UI.rap.sc=sc; UI.rap.cnt=cnt; UI.rap.ci=0; UI.rap.cdone=false; UI.rap.missed=(missed||[]).filter(Boolean).map(c=>({front:c.front, back:c.back||'', obj:c.obj||''}));
 }
 const rapMastered = id => { const r=rapOf(id), h=((r&&r.hist)||[]).filter(x=>x.sc!=null); return statusOf(id)===2 && r && r.n>=4 && h.length>=2 && h.slice(-2).every(x=>x.sc>=80); }; // deux derniers rappels réussis, à partir du 4e
 const rapScores = r => ((r&&r.hist)||[]).filter(h=>h.sc!=null).map(h=>'R'+h.n+' '+h.sc+' %').join(' → ');
@@ -7877,15 +7907,19 @@ function rapSheet(){
       return `<section class="panel stack"><h3 style="margin:0">Objectifs de la leçon</h3><ol class="obj-groups rap-objs">${og.map(g=>{ const ko=sc!=null && miss.has(fold(g.t)); return `<li${ko?' class="ko"':''}><strong>${esc(g.t)}</strong> <span class="small muted">· ${plural(g.cards.length,'carte')}${ko?' · <span class="t-bad">à revoir</span>':''}</span></li>`; }).join('')}</ol></section>`; })()}
    <section class="panel stack"><h3 style="margin:0">1. Exercice : teste-toi d'abord</h3>
      <p class="small muted" style="margin:0">Sans relire avant : apprendre, c'est restituer. Des erreurs aux premiers rappels, c'est normal : elles montrent quoi travailler.</p>
-     <p class="small" style="margin:0">${mx===1?'Rappel 1 : seulement les cartes de la lecture 1, en gros. Les détails viendront aux rappels suivants.':mx===2?'Rappel 2 : lectures 1 et 2, en gros puis en profondeur. Les détails (lecture 3) viendront au rappel 3.':'Toutes les lectures, du général au détail.'}</p>
-     ${P.none&&mx<3?`<div class="notice"><p style="margin:0 0 8px">${P.none===P.n?`Les cartes de cette leçon n'ont pas encore de niveau de lecture : je ne peux pas garder seulement ${mx===1?'les grandes lignes':'les lectures 1 et 2'}. Classe-les d'abord : un copier-coller avec Claude, sans rien changer à tes cartes ni à tes dates de révision.`:`${plural(P.none,"carte n'a","cartes n'ont")} pas encore de niveau de lecture : ${mx===1?(P.none>1?'elles attendent':'elle attend')+' le rappel 2':(P.none>1?'elles sont comptées':'elle est comptée')+' en lecture 2'}. Classe-les pour les ranger au bon niveau.`}</p><button class="btn ${mine?'btn-line':'btn-primary'}" data-act="cls-open" data-id="${id}">Classer mes cartes par niveau</button></div>`:''}
+     ${mine?`<p class="small" style="margin:0"><strong>Rappel ${k} : ${plural(mine,'carte')}${P.n>mine?' sur '+P.n:''}</strong>${mx===1?', les grandes lignes de chaque objectif. Les détails viendront aux rappels suivants.':mx===2?(P.hard?' : tes erreurs d\'abord, puis':',')+' les lectures 1 et 2. Les détails viendront au rappel 3.':(P.hard?' : tes erreurs d\'abord, puis':',')+' un tour de chaque objectif, du général au détail.'}</p>`:''}
+     ${P.none&&mx<3?`<p class="small muted" style="margin:0">${plural(P.none,'carte sans niveau de lecture','cartes sans niveau de lecture')} : niveau estimé par l'appli. <button class="btn-link" data-act="cls-open" data-id="${id}">Les classer avec Claude (facultatif)</button></p>`:''}
      <div class="row">${mine?`<button class="btn ${sc==null?'btn-primary':'btn-soft'}" style="flex:1" data-act="rap-cards">Mes cartes (${mine})</button>`:''}<button class="btn btn-soft" style="flex:1" data-act="rap-test">Me tester (Claude)</button></div>
      <details class="rap-self"${sc!=null&&R.cnt==null?' open':''}><summary class="small">Feuille blanche ou QCM sur papier : je note mon score</summary>
        <div class="chips" style="margin-top:8px">${[20,40,60,80,100].map(v=>`<button class="chip" data-act="rap-score" data-v="${v}" aria-pressed="${sc===v&&R.cnt==null}">${v} %</button>`).join('')}</div></details>
      ${sc!=null?`<p style="margin:0"><strong>Score : ${sc} %</strong>${R.cnt?' sur '+plural(R.cnt,'carte'):''}</p>`:''}
    </section>
    <section class="panel stack"><h3 style="margin:0">2. Correction</h3>
-     ${missed.length?`<p class="small muted" style="margin:0">Ce que tu as raté, avec la réponse :</p><ol class="rap-miss">${missed.map(m=>`<li><strong>${esc(plain(m.front).slice(0,200))}</strong><div class="rt small">${md(m.back)}</div></li>`).join('')}</ol>`
+     ${missed.length?(()=>{ const i=Math.max(0, Math.min(R.ci||0, missed.length-1)), m=missed[i];
+       return R.cdone?`<p style="margin:0"><strong>Correction faite : ${plural(missed.length,'erreur revue','erreurs revues')}.</strong></p><button class="btn btn-soft" data-act="rap-cor" data-i="0">Revoir mes erreurs</button>`
+        :`<p class="small muted" style="margin:0">Une erreur à la fois : lis la bonne réponse et comprends-la avant de passer à la suivante.</p>
+          <div class="rap-cor"><p class="eyebrow" style="margin:0">Erreur ${i+1} sur ${missed.length}</p><p style="margin:0"><strong>${esc(plain(m.front).slice(0,300))}</strong></p><div class="rt small">${md(m.back)}</div></div>
+          <div class="row"><button class="btn btn-ghost" data-act="rap-cor" data-i="${i-1}" ${i?'':'disabled'}>Précédente</button><button class="btn btn-primary" style="flex:1" data-act="rap-cor" data-i="${i+1}">${i+1<missed.length?'Compris · suivante':'Compris · terminé'}</button></div>`; })()
        :`<p class="small muted" style="margin:0">${sc!=null?(R.cnt?'Aucune erreur. Bravo !':"Repère dans ta correction ce qui t'a manqué."):"Après l'exercice, tes erreurs et leurs réponses s'affichent ici."}</p>`}
    </section>
    <section class="panel stack"><h3 style="margin:0">3. Relecture ciblée</h3>
@@ -7905,7 +7939,7 @@ function rapMethodSheet(){
     <ol class="rap-steps">
      <li><strong>Découverte.</strong> Comprends les grands concepts de la leçon, sans viser tout le détail ni empiler les sources. Puis marque-la « Appris ».</li>
      <li><strong>Rappels programmés.</strong> XamXam les place demain, puis dans 3, 7, 14 et 30 jours, avant l'examen si tu as fixé sa date. Sous 50 %, le rappel suivant revient au bout de 2 jours.</li>
-     <li><strong>Du général au détail.</strong> Rappel 1 : seulement les cartes de la lecture 1, en gros. Rappel 2 : lectures 1 et 2. Ensuite : toutes, de la plus générale à la plus détaillée. Dans tes révisions du jour aussi, les nouvelles cartes de lecture 2 arrivent après le rappel 1, et celles de lecture 3 après le rappel 2.</li>
+     <li><strong>Peu de cartes, du général au détail.</strong> Rappel 1 : 8 cartes au plus, les grandes lignes de chaque objectif (lecture 1). Rappel 2 : 12 au plus, tes erreurs d'abord, lectures 1 et 2. Ensuite : 15 au plus, tes erreurs d'abord, du général au détail. Dans tes révisions du jour aussi, les nouvelles cartes de lecture 2 arrivent après le rappel 1, et celles de lecture 3 après le rappel 2.</li>
      <li><strong>Exercice, correction, relecture.</strong> À chaque rappel, teste-toi d'abord, regarde tes erreurs, puis relis seulement ce qui t'a manqué.</li>
      <li><strong>Missions.</strong> Note ce qui t'a bloqué : c'est ta mission du rappel suivant. Tu progresses brique par brique.</li></ol></section>
    <section class="panel stack"><h3 style="margin:0">Six règles</h3>
@@ -7948,7 +7982,7 @@ function xhTasks(){ // programme du jour : rappels dus, cartes du jour, puis ce 
   const t0=dayStart(now()), out=[], seen=new Set();
   for(const id of rapDueList()){ const r=rapOf(id); seen.add(id); out.push({kind:'rap', id, n:r.n+1, title:CH[id].title, sub:'Rappel '+(r.n+1)+' · environ 15 min', act:`data-act="rap-open" data-id="${id}"`, done:false}); }
   const c=counts('all'), n=c.rev+c.lrn+c.nw, td=S.stats.days[dayKey()]||{};
-  if(n){ const mins=Math.max(1,Math.round(n*avgSec()/60)); out.push({kind:'cards', title:'Cartes du jour', sub:plural(n,'carte')+' · environ '+plural(mins,'minute'), act:'data-act="start" data-mode="srs" data-scope="all"', done:false}); }
+  if(n){ const ser=Math.min(n, serieN()), mins=Math.max(1,Math.round(ser*avgSec()/60)); out.push({kind:'cards', title:'Cartes du jour', sub:(n>ser?'Série de '+ser+' cartes (sur '+n+')':plural(n,'carte'))+' · environ '+plural(mins,'minute'), act:'data-act="start" data-mode="srs" data-scope="all"', done:false}); }
   for(const id of Object.keys(S.progress)){ if(seen.has(id)||!CH[id]) continue; const r=rapOf(id), h=r&&r.hist&&r.hist[r.hist.length-1];
     if(h&&h.t>=t0){ seen.add(id); out.push({kind:'rap', id, title:CH[id].title, sub:'Rappel '+h.n+' fait'+(h.sc!=null?' · '+h.sc+' %':''), act:`data-act="chap" data-id="${id}"`, done:true}); } }
   if(!n && td.r) out.push({kind:'cards', title:'Cartes du jour', sub:plural(td.r,'carte révisée','cartes révisées'), act:'data-act="tab" data-tab="rev"', done:true});
