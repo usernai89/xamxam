@@ -1964,7 +1964,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 68; // à changer avec VERSION dans sw.js
+const APP_VER = 69; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2019,16 +2019,71 @@ const AI_JSON="Si ta réponse est limitée en longueur, écris moins d'élément
 const LVL_NAME={1:'Lecture 1 · en gros', 2:'Lecture 2 · en profondeur', 3:'Lecture 3 · plus en profondeur'};
 const lvlOf = c => (c && [1,2,3].includes(c.lvl)) ? c.lvl : 2; // carte sans niveau : rangée au milieu
 const byLvl = list => list.map((c,i)=>[c,i]).sort((a,b)=>lvlOf(a[0])-lvlOf(b[0]) || a[1]-b[1]).map(x=>x[0]); // du général au détail, ordre gardé
-function lvlGate(cards){ // une nouvelle carte d'un niveau n'arrive qu'une fois découvertes celles des niveaux plus généraux de la même leçon
-  const min={}; for(const c of cards) if(c && c.srs && c.srs.state==='new' && c.lvl && c.chap) min[c.chap]=Math.min(min[c.chap]||9, c.lvl);
-  return c => !c.lvl || !c.chap || c.lvl<=(min[c.chap]||9);
+function lvlGate(cards){ // une nouvelle carte d'un niveau n'arrive qu'une fois découvertes celles des niveaux plus généraux de la même leçon, et pas avant le rappel qui ouvre ce niveau
+  const min={}, has={}, cap={}; for(const c of cards) if(c && c.chap){ if([1,2,3].includes(c.lvl)) has[c.chap]=1; if(c.srs && c.srs.state==='new' && c.lvl) min[c.chap]=Math.min(min[c.chap]||9, c.lvl); }
+  const capOf=ch=>ch in cap?cap[ch]:(cap[ch]=rapCap(ch));
+  return c => { if(!c.chap) return true; const L=[1,2,3].includes(c.lvl)?c.lvl:(has[c.chap]?2:0); return (!c.lvl || c.lvl<=(min[c.chap]||9)) && (!L || L<=capOf(c.chap)); };
+}
+const rapCap = ch => (statusOf(ch)===2 && rapOf(ch)) ? rapMaxLvl(ch) : 3; // lecture ouverte par les rappels faits : 1 avant le rappel 1, 2 après, 3 après le rappel 2
+function rapPick(id){ // cartes d'un rappel : la profondeur suit le rappel (1 : en gros ; 2 : + en profondeur ; ensuite tout), jamais tout d'un coup
+  const all=liveCards('c:'+id), mx=rapMaxLvl(id), lv=all.filter(c=>[1,2,3].includes(c.lvl)), none=all.length-lv.length;
+  if(!lv.length) return {cards:mx>=3?byLvl(all):[], mx, none, n:all.length}; // aucune carte n'a de niveau : il faut d'abord les classer
+  const cap=Math.max(mx, Math.min(...lv.map(c=>c.lvl))); // carte sans niveau : au milieu (lecture 2)
+  return {cards:byLvl(all.filter(c=>lvlOf(c)<=cap)), mx, none, n:all.length};
+}
+function rapLabel(id){ const k=((rapOf(id)||{}).n||0)+1, mx=rapMaxLvl(id); return 'Rappel '+k+' · '+(mx===1?'en gros':mx===2?'lectures 1 et 2':'toutes les lectures'); }
+// ---------- Classer les cartes par niveau de lecture, sans les réécrire ----------
+const CLS_MAX=80;
+const clsTodo = id => Object.values(S.cards).filter(c=>c.chap===id && redoEligible(c) && ![1,2,3].includes(c.lvl)).sort((a,b)=>(a.created||0)-(b.created||0));
+function clsPrompt(id){
+  const ctx=chapCtx(id), cards=clsTodo(id).slice(0,CLS_MAX).map(c=>{ const o={id:c.id, q:plain(c.front).slice(0,300), r:plain(c.back).slice(0,500)}; if(c.obj) o.obj=c.obj; return o; });
+  return `${AI_GO}
+
+Tu es un enseignant de médecine. Voici les flashcards d'un étudiant en médecine sur une leçon. Donne à CHACUNE son niveau de lecture "lvl" (1, 2 ou 3). Ne modifie pas les cartes et ne les réécris pas.
+
+Module : ${ctx.mod}${ctx.sub?' › '+ctx.sub:''}
+Leçon : ${ctx.title}
+
+${LVL_DEF}
+
+Les ${cards.length} cartes ("q" = question, "r" = réponse${cards.some(c=>c.obj)?', "obj" = objectif du cours':''}) :
+${JSON.stringify(cards)}
+
+Réponds uniquement avec un tableau JSON, une entrée par carte, avec exactement le même "id" : [{"id":"…","lvl":1}]. Pas de commentaire avant ni après le tableau.`;
+}
+function clsParse(id, text){ // accepte la réponse même tronquée ou entourée de texte
+  const ok=new Set(clsTodo(id).map(c=>c.id)), out=[];
+  for(const m of String(text||'').matchAll(/\{[^{}]*\}/g)){ const o=m[0], i=(o.match(/"id"\s*:\s*"([^"]+)"/)||[])[1], l=+((o.match(/"lvl"\s*:\s*"?([123])/)||[])[1]||0); if(i && ok.has(i) && l){ out.push([i,l]); ok.delete(i); } }
+  return out;
+}
+function clsApply(pairs){ let n=0; for(const [i,l] of pairs){ const c=S.cards[i]; if(!c) continue; c.lvl=l; saveCard(c); n++; } return n; }
+function clsDone(){ const U=UI.cls; if(U && CH[U.id] && clsTodo(U.id).length){ paintSheet(true); return; } if(UI.sheetStack[UI.sheetStack.length-1]===clsSheet) UI.sheetStack.pop(); paintSheet(); rerender(); }
+function clsSheet(){
+  const U=UI.cls||{}, id=U.id, ch=CH[id], top=sheetTop('Classer mes cartes'); if(!ch) return top+'<p>Leçon introuvable.</p>';
+  const todo=clsTodo(id), n=Math.min(todo.length, CLS_MAX);
+  const h=top+`<div class="stack" style="gap:4px"><p class="eyebrow">Niveaux de lecture</p><h2 style="margin:0">${esc(ch.title)}</h2></div>
+   <section class="panel stack"><p style="margin:0">Claude donne à chaque carte son niveau : <strong>1 en gros</strong>, <strong>2 en profondeur</strong>, <strong>3 plus en profondeur</strong>. Il ne change ni tes questions, ni tes réponses, ni tes dates de révision.</p>
+   <p class="small muted" style="margin:0">Ensuite, le rappel 1 ne garde que la lecture 1, le rappel 2 ajoute la lecture 2, et les détails arrivent au rappel 3.</p></section>`;
+  if(!todo.length) return h+`<section class="panel stack"><p style="margin:0"><strong>Toutes les cartes de cette leçon ont leur niveau.</strong></p><button class="btn btn-primary" data-act="sheet-back">Revenir</button></section>`;
+  return h+`<section class="panel stack"><p class="small muted" style="margin:0">${plural(todo.length,'carte sans niveau','cartes sans niveau')}${todo.length>n?' : '+n+' maintenant, la suite ensuite':''}.</p>
+   ${AI.sample?(U.busy?`<button class="btn btn-primary btn-lg" disabled>Claude classe tes cartes…</button>`:`<button class="btn btn-primary btn-lg" data-act="cls-go">${n>1?'Classer ces '+n+' cartes':'Classer cette carte'}</button>`)
+    :`<p class="small" style="margin:0">1. Copie la consigne. 2. Colle-la dans Claude. 3. Colle sa réponse ici, puis applique.</p>
+     <button class="btn btn-soft" data-act="cls-copy">Copier la consigne (${plural(n,'carte')})</button>${PWA?aiLinks():''}
+     <label class="field">Réponse de Claude<textarea id="clsPaste" data-input="cls-paste" rows="5" placeholder="[{&quot;id&quot;:&quot;…&quot;,&quot;lvl&quot;:1}, …]">${esc(U.paste||'')}</textarea></label>
+     <button class="btn btn-primary" data-act="cls-parse">Appliquer à mes cartes</button>`}
+   ${U.err?`<div class="notice warn">${esc(U.err)}</div>`:''}</section>`;
 }
 function cardListGrouped(list, grouped){ // liste des cartes d'une leçon, rangée par niveau de lecture
   if(!grouped) return list.map(cardRow).join('');
-  let prev=null, out=''; for(const c of list){ const k=c.lvl||4; if(k!==prev){ out+=`<p class="lvl-h">${k===4?'Sans niveau de lecture':LVL_NAME[k]}</p>`; prev=k; } out+=cardRow(c); }
+  const cap=list[0]&&list[0].chap?rapCap(list[0].chap):3, nw=new Set(list.filter(c=>c.srs&&c.srs.state==='new'&&!c.suspended).map(c=>c.lvl||4));
+  let prev=null, out=''; for(const c of list){ const k=c.lvl||4; if(k!==prev){ out+=`<p class="lvl-h">${k===4?'Sans niveau de lecture':LVL_NAME[k]+(k>cap&&nw.has(k)?' · après le rappel '+(k-1):'')}</p>`; prev=k; } out+=cardRow(c); }
   return out;
 }
 const rapMaxLvl = id => Math.min(3, ((rapOf(id)||{}).n||0)+1); // rappel 1 : en gros ; rappel 2 : + en profondeur ; ensuite tout
+const LVL_DEF=`Niveaux de lecture ("lvl"), du général au détail, comme trois lectures successives de la leçon :
+- 1 = première lecture, en gros : les grandes lignes, ce qui est marquant (la définition, l'idée principale, les signes majeurs, le plan général). Chaque objectif a au moins une carte de niveau 1.
+- 2 = deuxième lecture, en profondeur : les caractéristiques, le mécanisme, les étapes, les valeurs principales.
+- 3 = troisième lecture, plus en profondeur : les détails, les exceptions, les formes particulières, les chiffres précis, les diagnostics différentiels, les pièges.`;
 function cardRules(o){ // règles des questions et des réponses : création des cartes et réécriture (o.redo)
   return `Les questions :
 - Elles suivent les objectifs : reprends leur verbe (définir, décrire, citer, expliquer, classer…) et leur sujet. Rien en dehors des objectifs, pas de question sur un détail isolé.
@@ -2038,10 +2093,7 @@ ${o.redo?"":"- Si un objectif porte sur plusieurs éléments (plusieurs douleurs
 - QCM : 4 ou 5 propositions dans "choices", une ou plusieurs justes ; "answer" = liste des indices (à partir de 0) de TOUTES les bonnes propositions ; "back" explique pourquoi, avec ce que dit la leçon.
 - ${o.hint?'"hint" : une astuce pour retenir ce que dit la leçon (moyen mnémotechnique, analogie ou mini-histoire de 1 à 2 phrases, en tutoyant ; exemples du quotidien sénégalais bienvenus), sans ajouter de connaissance médicale absente de la leçon.':'"hint" : chaîne vide.'}
 
-Niveaux de lecture ("lvl"), du général au détail, comme trois lectures successives de la leçon :
-- 1 = première lecture, en gros : les grandes lignes, ce qui est marquant (la définition, l'idée principale, les signes majeurs, le plan général). Chaque objectif a au moins une carte de niveau 1.
-- 2 = deuxième lecture, en profondeur : les caractéristiques, le mécanisme, les étapes, les valeurs principales.
-- 3 = troisième lecture, plus en profondeur : les détails, les exceptions, les formes particulières, les chiffres précis, les diagnostics différentiels, les pièges.
+${LVL_DEF}
 
 Les réponses ("back") : complètes, ordonnées, rangées, classées. JAMAIS un bloc de texte.
 - Complètes : tout ce que la leçon dit pour répondre à la question, sans rien couper ni trop résumer.
@@ -2396,6 +2448,7 @@ function chapterSheet(id){
    </section>
    <section class="panel" id="chapCards"><div class="section-title"><h3>Cartes${cards.length?' <span class="small muted">· '+cards.length+'</span>':''}</h3><div class="row" style="gap:4px">${cards.length?`<button class="btn btn-ghost" data-act="share-chap" data-id="${id}">Partager</button>`:''}<button class="btn btn-ghost" data-act="edit-card" data-chap="${id}">${I.plus} Ajouter</button></div></div>
      ${cards.length?`<div class="clist">${cardListGrouped(allCards?cards:cards.slice(0,CARDS_SHOW), cards.some(x=>x.lvl))}</div>${cards.length>CARDS_SHOW+2?`<button class="btn btn-ghost" style="width:100%;margin-top:8px" data-act="chap-cards" data-id="${id}">${allCards?'Réduire la liste':'Voir les '+cards.length+' cartes'}</button>`:''}`:'<p class="muted small">Pas encore de carte pour cette leçon.</p>'}
+     ${(()=>{ const nl=clsTodo(id).length; return nl?`<button class="btn btn-soft" style="width:100%;margin-top:8px" data-act="cls-open" data-id="${id}">Classer par niveau de lecture (${plural(nl,'carte')})</button>`:''; })()}
      ${cards.some(redoPending)?`<button class="btn btn-soft" style="width:100%;margin-top:8px" data-act="redo-open" data-id="${id}">Refaire ces cartes avec les nouvelles règles (${cards.filter(redoPending).length})</button>`:''}
    </section>
    ${readyPanel(id)}
@@ -2419,6 +2472,7 @@ function cardRow(c){
   const s=c.srs; let when;
   if(c.suspended) when='Suspendue';
   else if(isHeld(c)) when='En attente : leçon pas encore apprise';
+  else if(s.state==='new' && [2,3].includes(c.lvl) && c.lvl>rapCap(c.chap)) when='Lecture '+c.lvl+' : arrive après le rappel '+(c.lvl-1);
   else if(s.state==='new') when='Nouvelle';
   else if(isLearning(c)) when='En apprentissage';
   else when='Revient le '+fmtShort(new Date(s.due));
@@ -2735,7 +2789,7 @@ function startSession(mode, scope, opt){
     if(mode==='recent'){ const lim=t-7*DAY; cards=cards.filter(c=>(c.created||0)>lim); }
     if(mode==='list'){ const ids=new Set(opt.ids||[]); cards=Object.values(S.cards).filter(c=>ids.has(c.id)&&!c.tmp&&!c.suspended&&inScope(c,scope)); } // liste choisie : même les cartes en attente (rien n'est programmé)
     queue=byLvl(shuffle(cards.slice())).map(x=>x.id);
-    SESS={mode, scope, queue, later:[], done:0, ok:0, start:t, shown:0, total:queue.length, missed:[], seen:new Set()};
+    SESS={mode, scope, queue, later:[], done:0, ok:0, start:t, shown:0, total:queue.length, missed:[], seen:new Set()}; if(opt.rap) SESS.rap=opt.rap;
   }
   if(!SESS.queue.length && !SESS.later.length){ toast('Rien à réviser dans cette sélection.'); SESS=null; return; }
   $('#session').hidden=false; document.body.style.overflow='hidden'; histSync();
@@ -2786,7 +2840,7 @@ function paintSession(anim){
     ? (c.type==='qcm'?`<button class="btn btn-primary btn-lg" data-act="reveal">Valider mes réponses</button>`:`<button class="btn btn-primary btn-lg" data-act="reveal">${am?'Voir la correction':'Afficher la réponse'}</button>`)
     : ansSugg(gradeButtons(c), cur);
   const tot=Math.max(s.done+1, s.done+(s.mode==='srs'?r.nw+r.lrn+r.rev:r.n));
-  const where=[s.tmp?'Test de la leçon, rien n\'est enregistré':({srs:'Révisions du jour', recent:'Cartes de la semaine', cram:'Bachotage', hard:'Cartes difficiles', list:'Révision ciblée'}[s.mode]||'Révision'), s.scope&&s.scope!=='all'?scopeLabel(s.scope):'', 'carte '+(s.done+1)+' sur '+tot].filter(Boolean).join(' · ');
+  const where=[s.tmp?'Test de la leçon, rien n\'est enregistré':s.rap?rapLabel(s.rap):({srs:'Révisions du jour', recent:'Cartes de la semaine', cram:'Bachotage', hard:'Cartes difficiles', list:'Révision ciblée'}[s.mode]||'Révision'), s.scope&&s.scope!=='all'?scopeLabel(s.scope):'', 'carte '+(s.done+1)+' sur '+tot].filter(Boolean).join(' · ');
   const kind=c.type==='qcm'?'QCM':c.type==='cloze'?'Texte à trous':c.img?'Image à identifier':am?'Question à rédiger':'Question';
   $('#sessIn').innerHTML=`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Quitter la révision">${I.x}</button><div class="sess-bar"><i style="width:${prog}%"></i></div>${counter}${s.undo?'<button class="icon-btn" data-act="sess-undo" aria-label="Annuler la dernière note" title="Annuler la dernière note" style="font-size:1.25rem">↶</button>':''}</div>
    <p class="sess-where">${esc(where)}</p>
@@ -2908,6 +2962,7 @@ function savedPanel(){
     <p class="small muted" style="margin:0">${wait?'Rangées dans la leçon, elles attendent : elles entreront dans tes révisions quand tu marqueras la leçon « Appris ». En attendant, tu peux les parcourir sans rien programmer.':'Faites à partir de la leçon et rangées dans celle-ci, elles arrivent dans tes révisions.'} Pour en corriger une, ouvre la leçon puis la carte.</p>
     ${genSavedList(cs)}
     <div class="row"><button class="btn btn-primary" style="flex:1" data-act="gen-review">${wait?'Les parcourir maintenant':'Les réviser maintenant'}</button>${ch?`<button class="btn btn-soft" style="flex:1" data-act="chap" data-id="${sv.chap}">Ouvrir la leçon</button>`:''}</div>
+    ${ch&&cs.some(c=>![1,2,3].includes(c.lvl))?`<button class="btn btn-soft" data-act="cls-open" data-id="${sv.chap}">Classer par niveau de lecture</button>`:''}
     <button class="btn-link" data-act="gen-undo">Annuler cet ajout</button></section>`;
 }
 function objGroups(cards){ // regroupe les cartes par objectif du cours (champ « obj » écrit par Claude)
@@ -5165,6 +5220,15 @@ document.addEventListener('click', async e=>{
     case 'redo-open': { const R=UI.redo=UI.redo||{}; Object.assign(R, {paste:'', err:'', last:null, busy:false, skip:[], prog:''}); if(d.id&&CH[d.id]){ R.mod=CH[d.id].mod; R.chap=d.id; } else R.chap=null; openSheet(redoSheet); break; }
     case 'redo-pick': UI.redo.chap=d.id; UI.redo.skip=UI.redo.skip.filter(x=>x!==d.id); UI.redo.err=''; paintSheet(); break;
     case 'redo-skip': UI.redo.skip.push(d.id); UI.redo.chap=null; UI.redo.paste=''; UI.redo.err=''; paintSheet(); break;
+    case 'cls-open': { UI.cls={id:d.id, paste:'', err:'', busy:false}; openSheet(clsSheet); break; }
+    case 'cls-copy': { const U=UI.cls; if(!U||!CH[U.id]) break; await copyText(clsPrompt(U.id)); toast('Consigne copiée : colle-la dans Claude, puis colle sa réponse ici.', 3600); break; }
+    case 'cls-parse': { const U=UI.cls; if(!U||!CH[U.id]) break; const pr=clsParse(U.id, U.paste);
+      if(!pr.length){ U.err="Je n'ai trouvé aucun niveau dans ce texte. Colle toute la réponse de Claude : elle doit garder les « id » des cartes."; paintSheet(true); break; }
+      const n=clsApply(pr); U.paste=''; U.err=''; toast(plural(n,'carte classée','cartes classées')+'. Tes dates de révision ne changent pas.', 3200); clsDone(); break; }
+    case 'cls-go': { const U=UI.cls; if(!U||U.busy||!AI.sample||!CH[U.id]) break; U.busy=true; U.err=''; paintSheet(true); let n=0;
+      try{ aiCtl=new AbortController(); const r=await AI.sample.json(clsPrompt(U.id), {signal:aiCtl.signal, modelTier:'default'}); n=clsApply(clsParse(U.id, JSON.stringify(r))); }
+      catch(e){ if(e&&e.code==='invalid_json'&&e.text) n=clsApply(clsParse(U.id, e.text)); else U.err=aiErr(e); }
+      U.busy=false; if(!n&&!U.err) U.err='Aucun niveau reçu. Réessaie.'; if(n) toast(plural(n,'carte classée','cartes classées')+'.', 2600); if(U.err) paintSheet(true); else clsDone(); break; }
     case 'redo-copy': { const {cur}=redoCurrent(); if(!cur) break; UI.redo.chap=cur.id; await copyText(await buildRedoPrompt(cur.id, redoBatch(cur.id))); toast('Consigne copiée : colle-la dans Claude, puis colle sa réponse ici.', 3600); break; }
     case 'redo-parse': { const R=UI.redo, {cur}=redoCurrent(); if(!cur) break; const res=parseLoose(R.paste);
       if(!res.length){ R.err="Je n'ai trouvé aucune carte dans ce texte. Colle toute la réponse de Claude."; paintSheet(true); break; }
@@ -5185,8 +5249,8 @@ document.addEventListener('click', async e=>{
     case 'rap-plan': { rapStart(d.id); paintSheet(true); rerender(); toast('Rappels programmés : le premier '+rapWhen(rapOf(d.id).due)+'.', 3200); break; }
     case 'rap-score': if(UI.rap){ UI.rap.sc=+d.v; UI.rap.cnt=null; UI.rap.missed=[]; paintSheet(true); } break;
     case 'rap-ms-add': if(UI.rap){ const cur=String(UI.rap.ms||'').trim(); UI.rap.ms=(cur?cur+'\n':'')+d.t; paintSheet(true); } break;
-    case 'rap-cards': { const id=UI.rap&&UI.rap.id; if(!id) break; if(!liveCards('c:'+id).length){ toast('Pas encore de carte à réviser dans cette leçon.'); break; }
-      const st=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } const mx=rapMaxLvl(id), all=liveCards('c:'+id), pick=all.filter(c=>(c.lvl||0)<=mx); startSession('list', 'c:'+id, {ids:(pick.length?pick:all).map(c=>c.id)}); if(SESS){ SESS.rap=id; SESS.rapStack=st; } break; }
+    case 'rap-cards': { const id=UI.rap&&UI.rap.id; if(!id) break; const P=rapPick(id); if(!P.cards.length){ toast(P.n?"Classe d'abord tes cartes par niveau de lecture : ce rappel ne garde que les grandes lignes.":'Pas encore de carte à réviser dans cette leçon.', 3600); break; }
+      const st=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+id, {ids:P.cards.map(c=>c.id), rap:id}); if(SESS){ SESS.rap=id; SESS.rapStack=st; } break; }
     case 'rap-test': { const id=UI.rap&&UI.rap.id; if(!id) break; ANT.rap=id; antOpen(id); break; }
     case 'rap-back': { const tmp=SESS&&SESS.tmp, st=SESS&&SESS.rapStack; closeSession(); if(tmp) UI.sheetStack=UI.sheetStack.filter(f=>f!==antSheet); else if(st) UI.sheetStack=st;
       if(UI.sheetStack[UI.sheetStack.length-1]!==rapSheet) UI.sheetStack.push(rapSheet); paintSheet(); break; }
@@ -5367,6 +5431,7 @@ document.addEventListener('input', e=>{
     case 'note': saveNote(d.id, el.value); break;
     case 'rap-ms': if(UI.rap) UI.rap.ms=el.value; break;
     case 'redo-paste': if(UI.redo) UI.redo.paste=el.value; break;
+    case 'cls-paste': if(UI.cls) UI.cls.paste=el.value; break;
     case 'redo-mod': if(UI.redo){ UI.redo.mod=el.value; UI.redo.chap=null; UI.redo.last=null; UI.redo.err=''; UI.redo.paste=''; paintSheet(); } break;
     case 'gen-focus': UI.gen.focus=el.value; break;
     case 'gen-text': UI.gen.text=el.value; break;
@@ -7800,7 +7865,7 @@ function dashRappels(){
 }
 function rapSheet(){
   const R=UI.rap, id=R&&R.id, c=CH[id]; if(!c) return sheetTop('Rappel')+'<p>Leçon introuvable.</p>';
-  const r=rapOf(id)||{n:0, hist:[], ms:''}, k=r.n+1, note=(S.notes[id]||{}).text||'', mx=rapMaxLvl(id), mAll=liveCards('c:'+id), mPick=mAll.filter(c=>(c.lvl||0)<=mx), mine=(mPick.length?mPick:mAll).length, sc=R.sc;
+  const r=rapOf(id)||{n:0, hist:[], ms:''}, k=r.n+1, note=(S.notes[id]||{}).text||'', mx=rapMaxLvl(id), P=rapPick(id), mine=P.cards.length, sc=R.sc;
   const mission=String(r.ms||'').trim(), def=RAP_MISSION[Math.min(r.n, RAP_MISSION.length-1)], scores=rapScores(r);
   const missed=R.missed||[], objs=[...new Set(missed.map(m=>String(m.obj||'').replace(/^\d+\s*[.)\-:]\s*/,'').trim()).filter(Boolean))];
   const sugg=objs.map(o=>'Revoir : '+o).concat([RAP_MISSION[Math.min(k, RAP_MISSION.length-1)]]).filter(t=>!String(R.ms||'').includes(t));
@@ -7812,7 +7877,8 @@ function rapSheet(){
       return `<section class="panel stack"><h3 style="margin:0">Objectifs de la leçon</h3><ol class="obj-groups rap-objs">${og.map(g=>{ const ko=sc!=null && miss.has(fold(g.t)); return `<li${ko?' class="ko"':''}><strong>${esc(g.t)}</strong> <span class="small muted">· ${plural(g.cards.length,'carte')}${ko?' · <span class="t-bad">à revoir</span>':''}</span></li>`; }).join('')}</ol></section>`; })()}
    <section class="panel stack"><h3 style="margin:0">1. Exercice : teste-toi d'abord</h3>
      <p class="small muted" style="margin:0">Sans relire avant : apprendre, c'est restituer. Des erreurs aux premiers rappels, c'est normal : elles montrent quoi travailler.</p>
-     <p class="small" style="margin:0">${mx===1?'Rappel 1 : les cartes de la lecture 1, en gros.':mx===2?'Rappel 2 : lectures 1 et 2, en gros puis en profondeur.':'Toutes les lectures, du général au détail.'}</p>
+     <p class="small" style="margin:0">${mx===1?'Rappel 1 : seulement les cartes de la lecture 1, en gros. Les détails viendront aux rappels suivants.':mx===2?'Rappel 2 : lectures 1 et 2, en gros puis en profondeur. Les détails (lecture 3) viendront au rappel 3.':'Toutes les lectures, du général au détail.'}</p>
+     ${P.none&&mx<3?`<div class="notice"><p style="margin:0 0 8px">${P.none===P.n?`Les cartes de cette leçon n'ont pas encore de niveau de lecture : je ne peux pas garder seulement ${mx===1?'les grandes lignes':'les lectures 1 et 2'}. Classe-les d'abord : un copier-coller avec Claude, sans rien changer à tes cartes ni à tes dates de révision.`:`${plural(P.none,"carte n'a","cartes n'ont")} pas encore de niveau de lecture : ${mx===1?(P.none>1?'elles attendent':'elle attend')+' le rappel 2':(P.none>1?'elles sont comptées':'elle est comptée')+' en lecture 2'}. Classe-les pour les ranger au bon niveau.`}</p><button class="btn ${mine?'btn-line':'btn-primary'}" data-act="cls-open" data-id="${id}">Classer mes cartes par niveau</button></div>`:''}
      <div class="row">${mine?`<button class="btn ${sc==null?'btn-primary':'btn-soft'}" style="flex:1" data-act="rap-cards">Mes cartes (${mine})</button>`:''}<button class="btn btn-soft" style="flex:1" data-act="rap-test">Me tester (Claude)</button></div>
      <details class="rap-self"${sc!=null&&R.cnt==null?' open':''}><summary class="small">Feuille blanche ou QCM sur papier : je note mon score</summary>
        <div class="chips" style="margin-top:8px">${[20,40,60,80,100].map(v=>`<button class="chip" data-act="rap-score" data-v="${v}" aria-pressed="${sc===v&&R.cnt==null}">${v} %</button>`).join('')}</div></details>
@@ -7839,7 +7905,7 @@ function rapMethodSheet(){
     <ol class="rap-steps">
      <li><strong>Découverte.</strong> Comprends les grands concepts de la leçon, sans viser tout le détail ni empiler les sources. Puis marque-la « Appris ».</li>
      <li><strong>Rappels programmés.</strong> XamXam les place demain, puis dans 3, 7, 14 et 30 jours, avant l'examen si tu as fixé sa date. Sous 50 %, le rappel suivant revient au bout de 2 jours.</li>
-     <li><strong>Du général au détail.</strong> Rappel 1 : les cartes de la lecture 1, en gros. Rappel 2 : lectures 1 et 2. Ensuite : toutes, de la plus générale à la plus détaillée.</li>
+     <li><strong>Du général au détail.</strong> Rappel 1 : seulement les cartes de la lecture 1, en gros. Rappel 2 : lectures 1 et 2. Ensuite : toutes, de la plus générale à la plus détaillée. Dans tes révisions du jour aussi, les nouvelles cartes de lecture 2 arrivent après le rappel 1, et celles de lecture 3 après le rappel 2.</li>
      <li><strong>Exercice, correction, relecture.</strong> À chaque rappel, teste-toi d'abord, regarde tes erreurs, puis relis seulement ce qui t'a manqué.</li>
      <li><strong>Missions.</strong> Note ce qui t'a bloqué : c'est ta mission du rappel suivant. Tu progresses brique par brique.</li></ol></section>
    <section class="panel stack"><h3 style="margin:0">Six règles</h3>
