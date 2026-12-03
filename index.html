@@ -621,6 +621,21 @@ button.kpi:disabled{opacity:1;cursor:default}
 .xh-lazy{margin:0;font-size:.8125rem;opacity:.85}
 .rap-cor{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:12px;background:var(--surface2)}
 .flow-card{border:2px solid var(--accent)}
+.xh-hero.xh-hero-s{min-height:0;padding:2px 2px 0;background:none!important;border:0!important;box-shadow:none!important}
+.xh-hero.xh-hero-s::before,.xh-hero.xh-hero-s::after{display:none}
+.xh-hero-s .xh-hero-t{max-width:none;gap:6px}
+.xh-hero-s h1{margin:0;font-size:1.5rem}
+.xh-nh{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.xh-nh h2{margin:0;font-size:1.25rem}
+.xh-meta{font-size:.8125rem;font-weight:700;opacity:.85;white-space:nowrap}
+.xh-goal-s{gap:10px}
+.xh-goal-s .xg-top{gap:10px}
+.xh-goal-s .xg-top>svg{width:26px;height:26px}
+.xh-goal-s .xg-top h2{flex:1;margin:0;font-size:1.0625rem}
+.xh-goal-s .xh-link{padding:0}
+.xg-mini{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.xg-mini li{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:10px;align-items:center;font-size:.875rem}
+.xg-mini li.cur .xg-l{font-weight:800}
 .xh-plan{margin:2px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:2px;font-size:.875rem;opacity:.9}
 .xh-plan li.cur{font-weight:700;opacity:1}
 .fiche-l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
@@ -1923,6 +1938,9 @@ function ensureHome(){
   if((S.prefs.homeV||0)<3){ // une fois : l'accueil « tableau de bord » des maquettes A, B et C
     const on=['hero','next','glob','tiles','day','learn','mix','goal','resume','weak','train'];
     h.length=0; on.forEach(k=>h.push([k,1])); for(const k of Object.keys(HOME_SECTIONS)) if(!on.includes(k)) h.push([k,0]); S.prefs.homeV=3; }
+  if((S.prefs.homeV||0)<4){ // une fois : accueil allégé ; les autres blocs restent activables dans Moi → Ma page d'accueil
+    const on=['hero','next','learn','goal'];
+    h.length=0; on.forEach(k=>h.push([k,1])); for(const k of Object.keys(HOME_SECTIONS)) if(!on.includes(k)) h.push([k,0]); S.prefs.homeV=4; }
   S.prefs.home=h.filter(r=>HOME_SECTIONS[r[0]]);
 }
 function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
@@ -1980,7 +1998,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 71; // à changer avec VERSION dans sw.js
+const APP_VER = 72; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2539,7 +2557,7 @@ function chapterSheet(id){
    <div class="seg" role="group" aria-label="Où en es-tu ?">${STATUS.map((l,i)=>`<button data-act="set-status" data-id="${id}" data-s="${i}" aria-pressed="${st===i}">${l}</button>`).join('')}</div>
    ${(()=>{ const held=cards.filter(isHeld).length, live=cards.length-held;
      return `<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}" ${live?'':'disabled'}>${live?'Réviser cette leçon · '+plural(live,'carte'):'Pas encore de carte à réviser'}</button>${held?`<p class="small muted" style="margin:0">${plural(held,'carte en attente','cartes en attente')} : ${held>1?'elles entreront':'elle entrera'} dans tes révisions quand tu marqueras cette leçon « Appris ».</p>`:''}`; })()}
-   ${cards.some(x=>!x.tmp)?`<button class="btn btn-soft" data-act="fiche-open" data-id="${id}">Ma fiche de révision · lecture 1, 2, 3</button>`:''}
+   ${cards.some(x=>!x.tmp)?`<button class="btn btn-soft" data-act="fiche-open" data-id="${id}">Ma fiche · lecture 1, 2, 3</button>`:''}
    ${rapChapPanel(id)}
    <section class="panel"><div class="section-title"><h3>Mes notes</h3><div class="row" style="gap:4px"><button class="btn btn-ghost" data-act="imp-lesson" data-id="${id}">Importer</button><button class="btn btn-ghost" data-act="note-edit" data-id="${id}">${note?'Modifier':'Écrire'}</button></div></div>
      <div id="noteView" class="rt${long?' note-clip':''}">${note?md(note):'<p class="muted small">Écris ou colle ici ton résumé et les points clés du cours.</p>'}</div>
@@ -2547,7 +2565,7 @@ function chapterSheet(id){
      <textarea id="noteEdit" data-input="note" data-id="${id}" hidden placeholder="## Définition&#10;- …&#10;**Mot-clé** …" style="min-height:220px${long?';height:60vh':''}">${esc(note)}</textarea>
    </section>
    <section class="panel"><div class="section-title"><h3>Avec Claude</h3><span class="small muted">facultatif</span></div>
-     <p class="small muted" id="lessonHelp">Tu viens d'apprendre la leçon ? <strong>Teste-toi</strong> avec des cartes tirées de ton cours, sans rien enregistrer. Pour garder des cartes dans tes révisions : <strong>Préparer des cartes</strong>, elles sont rangées dans la leçon.</p>
+     <p class="small muted" id="lessonHelp">Des cartes tirées de ton cours : pour te tester, ou à garder dans la leçon.</p>
      <div class="row" style="margin-top:10px"><button class="btn btn-soft" style="flex:1" data-act="ant-open" data-id="${id}">Me tester (sans enregistrer)</button><button class="btn btn-soft" style="flex:1" data-act="gen-for" data-id="${id}">Préparer des cartes</button></div>
    </section>
    <section class="panel" id="chapCards"><div class="section-title"><h3>Cartes${cards.length?' <span class="small muted">· '+cards.length+'</span>':''}</h3><div class="row" style="gap:4px">${cards.length?`<button class="btn btn-ghost" data-act="share-chap" data-id="${id}">Partager</button>`:''}<button class="btn btn-ghost" data-act="edit-card" data-chap="${id}">${I.plus} Ajouter</button></div></div>
@@ -7926,15 +7944,14 @@ function learnList(){ // leçons marquées « Vu en cours » et pas encore « Ap
 }
 function seenAgo(t){ if(!t) return ''; const d=Math.round((new Date().setHours(0,0,0,0)-new Date(t).setHours(0,0,0,0))/DAY); return d<=0?"vue aujourd'hui":d===1?'vue hier':'vue il y a '+d+' jours'; }
 function dashLearn(){
-  const ids=learnList(), show=UI.learnAll?ids:ids.slice(0,5);
-  const head=`<h3 style="margin:0">À apprendre${ids.length?` <span class="small muted">· ${plural(ids.length,'leçon')}</span>`:''}</h3>`;
-  if(!ids.length) return `<section class="panel stack d-half">${head}<p class="small muted" style="margin:0">Aucune leçon en attente. Quand tu marques une leçon « Vu en cours », elle s'affiche ici jusqu'à ce que tu la marques « Appris ».</p></section>`;
-  const rows=show.map(id=>{ const c=CH[id], m=MODS[c.mod], n=Object.values(S.cards).filter(x=>x.chap===id && !x.tmp).length;
-    const meta=[m?(m.short||m.name):'', seenAgo((S.progress[id]||{}).t), n?plural(n,'carte'):''].filter(Boolean).join(' · ');
+  const ids=learnList(); if(!ids.length) return '';
+  const show=UI.learnAll?ids:ids.slice(0,3);
+  const rows=show.map(id=>{ const c=CH[id], m=MODS[c.mod];
+    const meta=[m?(m.short||m.name):'', seenAgo((S.progress[id]||{}).t)].filter(Boolean).join(' · ');
     return `<div class="learn-row"><button class="rs-row" data-act="chap" data-id="${id}"><span class="rs-t"><strong>${esc(c.title)}</strong><span class="small muted">${esc(meta)}</span></span>${I.chev}</button><button class="btn btn-soft btn-sm" data-act="learn-done" data-id="${id}" aria-label="Marquer « ${esc(c.title)} » comme apprise">Appris</button></div>`; }).join('');
-  return `<section class="panel stack d-half"><div class="stack" style="gap:4px">${head}<p class="small muted" style="margin:0">Vues en cours, pas encore apprises${ids.length>1?" : les plus anciennes d'abord":''}. Pour la découverte, vise les grands concepts, pas tout le détail ; touche « Appris » quand c'est fait et XamXam programme tes rappels.</p></div>
+  return `<section class="panel stack d-half"><h3 style="margin:0">À apprendre <span class="small muted">· ${plural(ids.length,'leçon')}</span></h3>
     <div class="learn-list">${rows}</div>
-    ${ids.length>5?`<button class="btn btn-ghost" data-act="learn-all">${UI.learnAll?'Réduire la liste':'Voir les '+ids.length+' leçons'}</button>`:''}</section>`;
+    ${ids.length>3?`<button class="btn btn-ghost" data-act="learn-all">${UI.learnAll?'Réduire':'Voir les '+ids.length+' leçons'}</button>`:''}</section>`;
 }
 // ---------- Rappels de leçon : découverte, puis rappels espacés (Exercice → Correction → Relecture → missions) ----------
 const RAP_INT=[1,3,7,14,30]; // jours avant les rappels 1 à 5 ; ensuite tous les 30 jours
@@ -8075,21 +8092,16 @@ function xhTasks(){ // programme du jour : rappels dus, cartes du jour, puis ce 
   return out.filter(x=>!x.done).concat(out.filter(x=>x.done));
 }
 function dashHero(){
-  const p=S.prefs, h=new Date().getHours(), hello=(h<5||h>=18)?'Bonsoir':'Bonjour';
-  const books=modsOf(myLvl(),mySem()).slice(0,3).map(m=>m.short||m.name); const dflt=['Médecine','Sémiologie','Physiopathologie'];
-  while(books.length<3) books.push(dflt[books.length]);
-  return `<section class="xh-hero" aria-label="Bienvenue"><div class="xh-hero-t"><h1>${hello}${p.name?' '+esc(p.name):''} !</h1><p>Chaque révision aujourd'hui te rapproche de l'internat</p><span class="xh-date">${XI.cal}${esc(capFirst(fmtLong(new Date())))}</span></div>
-    <div class="xh-books" aria-hidden="true">${books.map((b,i)=>`<span class="xb${i}">${esc(b)}</span>`).join('')}</div></section>`;
+  const p=S.prefs, h=new Date().getHours(), hello=(h<5||h>=18)?'Bonsoir':'Bonjour', s=streak();
+  return `<section class="xh-hero xh-hero-s" aria-label="Bienvenue"><div class="xh-hero-t"><h1>${hello}${p.name?' '+esc(p.name):''} !</h1><span class="xh-date">${XI.cal}${esc(capFirst(fmtLong(new Date())))}${s?` · ${plural(s,'jour')} de suite`:''}</span></div></section>`;
 }
 function dashNext(){
-  const steps=flowSteps(), x=steps[0];
-  if(!x) return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><p class="xh-eyebrow">Ta journée</p><h2 id="xhNextT">Tout est fait pour aujourd'hui</h2><p class="xh-sub">Tu peux t'entraîner : examen blanc ou cas cliniques.</p><div class="xh-row"><button class="btn xh-go" data-act="bl-open">Examen blanc</button><button class="btn xh-alt" data-act="cas-open">Cas cliniques</button></div></section>`;
-  const mins=steps.reduce((a,s)=>a+s.m,0), r=x.k==='rap'?rapOf(x.id):null, ms=r?(String(r.ms||'').trim().split('\n')[0]||RAP_MISSION[Math.min(r.n,RAP_MISSION.length-1)]):'';
-  return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><p class="xh-eyebrow">Ta journée en un bouton · ${plural(steps.length,'étape')} · environ ${fmtMin(mins)}</p>
-    <h2 id="xhNextT">${esc(x.t)}</h2><p class="xh-sub">${x.k==='rap'?'Exercice, correction, relecture · environ 15 min':x.k==='cards'?'Tes cartes du jour, du général au détail':"Vue en cours, pas encore apprise : les grandes lignes d'abord"}</p>${ms?`<p class="xh-mission"><strong>Ta mission :</strong> ${esc(ms)}</p>`:''}
-    ${steps.length>1?`<ol class="xh-plan">${steps.slice(0,5).map((s,i)=>`<li class="${i?'':'cur'}">${esc(s.t)}</li>`).join('')}${steps.length>5?`<li>… et ${steps.length-5} de plus</li>`:''}</ol>`:''}
-    <div class="xh-row"><button class="btn xh-go" data-act="flow-start">${XI.play}Lancer ma journée</button>${(()=>{ const c=counts('all'); return c.rev+c.lrn+c.nw?'<button class="btn xh-alt" data-act="start" data-mode="srs" data-scope="all" data-min="5">Juste 5 min</button>':'<button class="btn xh-alt" data-act="xh-day">Voir la journée</button>'; })()}</div>
-    <p class="xh-lazy">Tu fais une étape, la suivante arrive toute seule. Pas envie ? Commence par 5 minutes : le plus dur, c'est de commencer.</p></section>`;
+  const steps=flowSteps(), c=counts('all'), five=c.rev+c.lrn+c.nw?'<button class="btn xh-alt" data-act="start" data-mode="srs" data-scope="all" data-min="5">Juste 5 min</button>':'';
+  if(!steps.length) return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><div class="xh-nh"><h2 id="xhNextT">Ta journée</h2><span class="xh-meta">tout est fait</span></div><div class="xh-row"><button class="btn xh-go" data-act="bl-open">Examen blanc</button><button class="btn xh-alt" data-act="cas-open">Cas cliniques</button></div></section>`;
+  const mins=steps.reduce((a,s)=>a+s.m,0);
+  return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><div class="xh-nh"><h2 id="xhNextT">Ta journée</h2><span class="xh-meta">${plural(steps.length,'étape')} · ${fmtMin(mins)}</span></div>
+    <ol class="xh-plan">${steps.slice(0,5).map((s,i)=>`<li class="${i?'':'cur'}">${esc(s.t)}</li>`).join('')}${steps.length>5?`<li>… et ${steps.length-5} de plus</li>`:''}</ol>
+    <div class="xh-row"><button class="btn xh-go" data-act="flow-start">${XI.play}Lancer ma journée</button>${five}</div></section>`;
 }
 function dashGlobal(){
   const pr=progOf(modsOf(myLvl(),mySem()).flatMap(modChaps)), rap=rapDueList().length, s=streak(), R=40, C=2*Math.PI*R;
@@ -8141,10 +8153,9 @@ function missionSteps(){ // les étapes vers l'internat
     {t:"Réussir le concours de l'internat", pct:intPct(), sub:"Leçons de l'internat sues", act:'goto-int', lab:"L'Internat"}];
 }
 function dashGoal(){
-  const st=missionSteps();
-  return `<section class="panel xh-goal" aria-labelledby="xhGoalT"><div class="xg-top">${XI.trophy}<div class="xh-goal-t"><small>Ta mission ultime</small><h2 id="xhGoalT">Réussir le concours de l'internat</h2></div></div>
-   <ol class="xg-steps">${st.map((x,i)=>`<li class="${i===0?'cur':''}"><span class="xg-n" aria-hidden="true">${i+1}</span><span class="xg-t"><strong class="xg-h">${esc(x.t)}</strong><span class="xh-pbar"><span aria-hidden="true"><i style="width:${x.pct}%"></i></span><strong>${x.pct}%</strong></span><small>${esc(x.sub)}</small></span></li>`).join('')}</ol>
-   <button class="xh-link" data-act="goal-open">Voir mes étapes →</button></section>`;
+  const st=missionSteps(), L=LV[myLvl()], nx=L&&LEVELS[L.i+1], short=['Semestre '+semNo(myLvl(),mySem()), nx?nx.an:'Mon année', 'Internat'];
+  return `<section class="panel xh-goal xh-goal-s" aria-labelledby="xhGoalT"><div class="xg-top">${XI.trophy}<h2 id="xhGoalT">Mission internat</h2><button class="xh-link" data-act="goal-open">Détails →</button></div>
+   <ul class="xg-mini">${st.map((x,i)=>`<li${i===0?' class="cur"':''}><span class="xg-l">${esc(short[i])}</span><span class="xh-pbar"><span aria-hidden="true"><i style="width:${x.pct}%"></i></span><strong>${x.pct}%</strong></span></li>`).join('')}</ul></section>`;
 }
 function goalSheet(){
   const st=missionSteps();
