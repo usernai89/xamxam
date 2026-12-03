@@ -620,6 +620,21 @@ button.kpi:disabled{opacity:1;cursor:default}
 .xg-h{font-size:.9375rem;line-height:1.3}
 .xh-lazy{margin:0;font-size:.8125rem;opacity:.85}
 .rap-cor{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:12px;background:var(--surface2)}
+.flow-card{border:2px solid var(--accent)}
+.xh-plan{margin:2px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:2px;font-size:.875rem;opacity:.9}
+.xh-plan li.cur{font-weight:700;opacity:1}
+.fiche-l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.fiche-it{padding-bottom:12px;border-bottom:1px solid var(--line)}
+.fiche-it:last-child{border-bottom:0;padding-bottom:0}
+.fiche-q{display:flex;gap:8px;align-items:flex-start}
+.fiche-q .lvl-tag{flex:none;margin-top:2px}
+.fiche-q .rt p{margin:0}
+.fiche-a{margin:6px 0 0 calc(1.5em + 8px)}
+.fiche-qcm{margin:6px 0 0;padding-left:calc(1.5em + 8px);list-style:none}
+.fiche-qcm li{opacity:.65}
+.fiche-qcm li.ok{opacity:1;font-weight:700}
+.fiche-qcm li.ok::before{content:"✓ ";color:var(--good)}
+.fiche-h{margin:0;font-size:1rem}
 .xh-goal-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
 .xh-goal-t small{font-size:.75rem;color:var(--muted)}
 .xh-goal-t h2{margin:0;font-size:1rem;font-weight:800;line-height:1.25}
@@ -1965,7 +1980,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 70; // à changer avec VERSION dans sw.js
+const APP_VER = 71; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2099,6 +2114,67 @@ function clsSheet(){
      <button class="btn btn-primary" data-act="cls-parse">Appliquer à mes cartes</button>`}
    ${U.err?`<div class="notice warn">${esc(U.err)}</div>`:''}</section>`;
 }
+// ---------- Ma fiche : la leçon relue à partir de tes cartes, par objectif, du général au détail ----------
+const FICHE_LV = {1:'Lecture 1 · en gros', 2:'Lecture 2 · en profondeur', 3:'Lecture 3 · tout'};
+function ficheCards(id){ const all=Object.values(S.cards).filter(c=>c.chap===id && !c.tmp && !c.suspended), est=lvlEst(all); return {all, L:c=>[1,2,3].includes(c.lvl)?c.lvl:(est.get(c.id)||2)}; }
+const objNum = c => +((String((c&&c.obj)||'').match(/^\s*(\d+)/)||[])[1]||999);
+function ficheOrder(list, L){ return list.slice().sort((a,b)=>objNum(a)-objNum(b)||L(a)-L(b)||(a.created||0)-(b.created||0)); }
+function ficheItem(c, L){
+  const q=c.type==='cloze'?`<div class="rt">${clozeBack(c.front)}</div>`:`<strong>${esc(plain(c.front))}</strong>`;
+  const ch=c.type==='qcm'&&(c.choices||[]).length?`<ul class="fiche-qcm">${c.choices.map((x,i)=>`<li class="${(c.answer||[]).includes(i)?'ok':''}">${esc(plain(x))}</li>`).join('')}</ul>`:'';
+  const a=String(c.back||'').trim()?`<div class="rt fiche-a">${md(c.back)}</div>`:'';
+  return `<li class="fiche-it"><div class="fiche-q"><span class="lvl-tag" title="${esc(LVL_NAME[L(c)]||'')}">${L(c)}</span>${q}</div>${ch}${a}</li>`;
+}
+function ficheSheet(){
+  const F=UI.fiche||{}, id=F.id, c=CH[id], top=sheetTop('Ma fiche'); if(!c) return top+'<p>Leçon introuvable.</p>';
+  const lv=[1,2,3].includes(F.lv)?F.lv:1, {all, L}=ficheCards(id);
+  const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2></div>`;
+  if(!all.length) return top+head+`<section class="panel stack"><p style="margin:0">Ta fiche se fait avec tes cartes : cette leçon n'en a pas encore.</p><button class="btn btn-primary" data-act="gen-for" data-id="${id}">Préparer des cartes</button></section>`;
+  const shown=ficheOrder(all.filter(x=>L(x)<=lv), L), more=all.filter(x=>L(x)===lv+1).length;
+  const words=shown.reduce((a,x)=>a+(plain(x.front)+' '+plain(x.back)).split(/\s+/).filter(Boolean).length,0), mins=Math.max(1,Math.round(words/170));
+  const groups=[]; for(const x of shown){ const o=String(x.obj||'').trim(), k=objNum(x)<999?'#'+objNum(x):o?fold(o):'~'; let g=groups.find(y=>y.k===k); if(!g) groups.push(g={k, t:o.replace(/^\s*\d+\s*[.)\-:]\s*/,'').trim(), cards:[]}); g.cards.push(x); }
+  return top+head+`<div class="seg" role="group" aria-label="Lecture">${[1,2,3].map(k=>`<button data-act="fiche-lv" data-lv="${k}" aria-pressed="${lv===k}">${k===1?'1 · En gros':k===2?'2 · Profond':'3 · Tout'}</button>`).join('')}</div>
+   <p class="small muted" style="margin:0">${esc(FICHE_LV[lv])} : ${plural(shown.length,'carte')} · environ ${plural(mins,'minute')} de lecture.${more?` La lecture ${lv+1} ajoute ${plural(more,'carte')}.`:''}</p>
+   ${groups.map(g=>`<section class="panel stack fiche-g">${g.t||groups.length>1?`<h3 class="fiche-h">${esc(g.t||'Autres points')}</h3>`:''}<ol class="fiche-l">${g.cards.map(x=>ficheItem(x,L)).join('')}</ol></section>`).join('')}
+   <div class="row">${lv<3?`<button class="btn btn-primary" style="flex:1" data-act="fiche-lv" data-lv="${lv+1}">Lecture ${lv+1} →</button>`:''}<button class="btn btn-soft" style="flex:1" data-act="fiche-test">Me tester sur cette lecture</button></div>`;
+}
+// ---------- Ma journée en un bouton : rappels, puis une série de cartes, puis une leçon à découvrir ----------
+function flowNext(){ const F=UI.flow||{}, rap=rapDueList()[0]; if(rap) return {k:'rap', id:rap};
+  const c=counts('all'), n=c.rev+c.lrn+c.nw; if(!F.cardsDone && n) return {k:'cards', n};
+  const L=learnList()[0]; if(!F.learnDone && L) return {k:'learn', id:L};
+  return {k:'end'}; }
+function flowLabel(x){ return x.k==='rap'?'Rappel '+(((rapOf(x.id)||{}).n||0)+1)+' · '+CH[x.id].title : x.k==='cards'?(x.n>serieN()?'Une série de '+serieN()+' cartes':plural(x.n,'carte')+' du jour') : x.k==='learn'?'Découvrir · '+CH[x.id].title : ''; }
+function flowSteps(){ const out=rapDueList().map(id=>({k:'rap', id, m:15}));
+  const c=counts('all'), n=c.rev+c.lrn+c.nw; if(n) out.push({k:'cards', n, m:Math.max(1,Math.round(Math.min(n,serieN())*avgSec()/60))});
+  const L=learnList()[0]; if(L) out.push({k:'learn', id:L, m:20});
+  return out.map(x=>Object.assign(x,{t:flowLabel(x)})); }
+function flowRestTxt(){ const F=UI.flow||{}, raps=rapDueList().length, c=counts('all'), cards=!F.cardsDone&&(c.rev+c.lrn+c.nw)>0, L=!F.learnDone&&learnList().length>0;
+  const parts=[raps?plural(raps,'rappel'):'', cards?'une série de cartes':'', L?'une leçon à découvrir':''].filter(Boolean);
+  return parts.length?'Encore : '+(parts.length>1?parts.slice(0,-1).join(', ')+' et '+parts[parts.length-1]:parts[0])+'.':''; }
+function flowGo(){
+  const F=UI.flow||(UI.flow={on:true}), x=flowNext(); F.msg='';
+  if(SESS) closeSession();
+  UI.sheetStack=[]; paintSheet();
+  if(x.k==='rap'){ UI.rap={id:x.id, sc:null, cnt:null, missed:[], ms:''}; openSheet(rapSheet); }
+  else if(x.k==='cards'){ F.cardsDone=true; rerender(); startSession('srs','all'); }
+  else if(x.k==='learn'){ F.learnDone=true; F.learnId=x.id; UI.chapId=x.id; openSheet(()=>chapterSheet(UI.chapId)); }
+  else openSheet(flowEndSheet);
+}
+function flowNextSheet(){ const x=flowNext(), F=UI.flow||{};
+  return sheetTop('Ma journée')+`<section class="panel stack flow-card"><p class="eyebrow">${esc(F.msg||'Étape faite')} ✓</p><h2 style="margin:0">${x.k==='end'?"Tout est fait pour aujourd'hui":'Suivant : '+esc(flowLabel(x))}</h2>
+   ${x.k==='end'?'':`<p class="small muted" style="margin:0">${esc(flowRestTxt())}</p>`}
+   <button class="btn btn-primary btn-lg" data-act="flow-next">${x.k==='end'?'Voir ma journée':'Continuer'}</button><button class="btn btn-ghost" data-act="flow-stop">Je m'arrête là</button></section>`; }
+function flowEndSheet(){ const td=S.stats.days[dayKey()]||{}, t0=dayStart(now());
+  const raps=Object.keys(S.progress).filter(id=>{ const r=rapOf(id), h=r&&r.hist&&r.hist[r.hist.length-1]; return h&&h.t>=t0; }).length;
+  return sheetTop('Ma journée')+`<section class="panel stack flow-card" style="text-align:center"><p class="eyebrow">Ta journée</p><h2 style="margin:0">C'est fait. Bravo !</h2>
+   <p style="margin:0">${[raps?plural(raps,'rappel fait','rappels faits'):'', td.r?plural(td.r,'carte révisée','cartes révisées'):'', UI.flow&&UI.flow.learned?'1 leçon apprise':''].filter(Boolean).join(' · ')||'Rien en retard aujourd\'hui.'}</p>
+   <p class="small muted" style="margin:0">Série : ${plural(streak(),'jour')} de suite. Demain, ta journée t'attend ici.</p>
+   <button class="btn btn-primary btn-lg" data-act="flow-stop">Fermer</button></section>`; }
+function flowDoneHTML(s){ if(!(UI.flow&&UI.flow.on) || s.rap || s.tmp) return ''; const x=flowNext();
+  return `<section class="panel stack flow-card"><p class="eyebrow">Ta journée · ${x.k==='end'?'dernière étape faite':'étape suivante'}</p><h2 style="margin:0">${x.k==='end'?"Tout est fait pour aujourd'hui":esc(flowLabel(x))}</h2><button class="btn btn-primary btn-lg" data-act="flow-next">${x.k==='end'?'Terminer ma journée':'Continuer ma journée'}</button><button class="btn btn-ghost" data-act="flow-stop">Je m'arrête là</button></section>`; }
+function flowBanner(id){ if(!(UI.flow&&UI.flow.on&&UI.flow.learnId===id)) return ''; const st=statusOf(id), has=Object.values(S.cards).some(c=>c.chap===id&&!c.tmp);
+  return `<section class="panel stack flow-card"><p class="eyebrow">Ta journée · découvrir cette leçon</p>${st>=2?'<p style="margin:0"><strong>Leçon apprise ✓</strong> Ses cartes et ses rappels commencent.</p>':`<ol class="small" style="margin:0;padding-left:18px"><li>Lis les grandes lignes : ${has?'ta fiche en lecture 1, ou tes notes':'tes notes'}.</li><li>Marque la leçon « Appris » quand c'est fait.</li></ol>`}
+   <div class="row">${st<2&&has?`<button class="btn btn-soft" style="flex:1" data-act="fiche-open" data-id="${id}">Ma fiche · lecture 1</button>`:''}<button class="btn ${st>=2?'btn-primary':''}" style="flex:1" data-act="flow-next">Continuer ma journée</button></div></section>`; }
 function cardListGrouped(list, grouped){ // liste des cartes d'une leçon, rangée par niveau de lecture
   if(!grouped) return list.map(cardRow).join('');
   const cap=list[0]&&list[0].chap?rapCap(list[0].chap):3, nw=new Set(list.filter(c=>c.srs&&c.srs.state==='new'&&!c.suspended).map(c=>c.lvl||4));
@@ -2459,9 +2535,11 @@ function chapterSheet(id){
   const allCards=UI.chapAll===id || cards.length<=CARDS_SHOW+2;
   return sheetTop(s.name+' · '+c.n+'/'+s.all.length)+`
    <h2 style="font-size:1.5rem">${esc(c.title)}</h2>
+   ${flowBanner(id)}
    <div class="seg" role="group" aria-label="Où en es-tu ?">${STATUS.map((l,i)=>`<button data-act="set-status" data-id="${id}" data-s="${i}" aria-pressed="${st===i}">${l}</button>`).join('')}</div>
    ${(()=>{ const held=cards.filter(isHeld).length, live=cards.length-held;
      return `<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}" ${live?'':'disabled'}>${live?'Réviser cette leçon · '+plural(live,'carte'):'Pas encore de carte à réviser'}</button>${held?`<p class="small muted" style="margin:0">${plural(held,'carte en attente','cartes en attente')} : ${held>1?'elles entreront':'elle entrera'} dans tes révisions quand tu marqueras cette leçon « Appris ».</p>`:''}`; })()}
+   ${cards.some(x=>!x.tmp)?`<button class="btn btn-soft" data-act="fiche-open" data-id="${id}">Ma fiche de révision · lecture 1, 2, 3</button>`:''}
    ${rapChapPanel(id)}
    <section class="panel"><div class="section-title"><h3>Mes notes</h3><div class="row" style="gap:4px"><button class="btn btn-ghost" data-act="imp-lesson" data-id="${id}">Importer</button><button class="btn btn-ghost" data-act="note-edit" data-id="${id}">${note?'Modifier':'Écrire'}</button></div></div>
      <div id="noteView" class="rt${long?' note-clip':''}">${note?md(note):'<p class="muted small">Écris ou colle ici ton résumé et les points clés du cours.</p>'}</div>
@@ -2926,11 +3004,12 @@ function sessionDone(){
   const c=counts(s.scope); const left=s.mode==='srs'?c.rev+c.lrn+c.nw:0;
   const a=dayStart()+DAY, tomorrow=Object.values(S.cards).filter(x=>isLive(x)&&x.srs.state!=='new'&&x.srs.due>=a&&x.srs.due<a+DAY).length;
   const more=(s.timeUp||s.serie)&&left>0;
-  $('#sessIn').innerHTML=`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Fermer">${I.x}</button><div class="sess-bar"><i style="width:100%"></i></div></div>
+  const FL=flowDoneHTML(s); $('#sessIn').innerHTML=(h=>FL?h.replace(/btn btn-primary btn-lg/g,'btn').replace('<!--flow-->',FL):h)(`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Fermer">${I.x}</button><div class="sess-bar"><i style="width:100%"></i></div></div>
    <div class="done"><svg viewBox="0 0 24 24" style="width:56px;height:56px;align-self:center;color:var(--good)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
    <h1>${s.timeUp?`${s.minutes} minutes : c'est fait`:s.serie?'Série terminée':'Session terminée'}</h1>
    <div class="count-grid"><div class="count"><span class="eyebrow">Cartes</span><span class="num">${s.done}</span></div><div class="count"><span class="eyebrow">Réussite</span><span class="num">${pct}<small>%</small></span></div></div>
    <p class="muted">${plural(mins,'minute')} · ${plural(streak(),'jour')} de suite · demain : ${plural(tomorrow,'carte')}</p>
+   <!--flow-->
    ${s.rap?'<button class="btn btn-primary btn-lg" data-act="rap-back">Continuer le rappel : correction et relecture</button>':''}
    ${more?`<p>Il reste ${plural(left,'carte')} pour aujourd'hui. Tu peux t'arrêter ici : ce que tu as fait compte.</p>
      <button class="btn btn-primary btn-lg" data-act="sess-close">Terminer</button>
@@ -2938,7 +3017,7 @@ function sessionDone(){
    :`<button class="btn ${s.rap?'':'btn-primary btn-lg'}" data-act="sess-close">Terminer</button>`}
    ${missed.length?`<button class="btn" data-act="start-missed">Revoir ${missed.length>1?'les '+missed.length+' cartes ratées':'la carte ratée'}</button>`:''}
    ${s.mode==='srs'&&!more?`<button class="btn" data-act="start" data-mode="cram" data-scope="${esc(s.scope)}">Bachoter cette sélection</button>`:''}
-   </div>`;
+   </div>`);
   SESS.cur=null; SESS.finished=true;
 }
 function closeSession(){ recStop(); const tmp=SESS&&SESS.tmp, stack=SESS&&SESS.stack; $('#session').hidden=true; document.body.style.overflow=''; SESS=null; if(tmp) antPurge(); flushAll(); rerender(); histSync(); if(tmp&&stack&&stack.length){ UI.sheetStack=stack; paintSheet(true); } }
@@ -5272,6 +5351,13 @@ document.addEventListener('click', async e=>{
       R.busy=false; R.prog=''; paintSheet(true); if(tot) toast(plural(tot,'carte refaite','cartes refaites')+'.', 3200); break; }
     case 'redo-stop': UI.redo.stop=true; try{ aiCtl&&aiCtl.abort(); }catch{} break;
     case 'redo-undo': { const n=redoUndo(); paintSheet(true); if(n) toast(plural(n,'carte remise','cartes remises')+' comme avant.'); break; }
+    case 'flow-start': UI.flow={on:true, cardsDone:false, learnDone:false, learnId:null, learned:false, msg:''}; flowGo(); break;
+    case 'flow-next': flowGo(); break;
+    case 'flow-stop': { UI.flow=null; if(SESS) closeSession(); UI.sheetStack=[]; paintSheet(); rerender(); break; }
+    case 'fiche-open': UI.fiche={id:d.id, lv:[1,2,3].includes(+d.lv)?+d.lv:1}; openSheet(ficheSheet); break;
+    case 'fiche-lv': if(UI.fiche){ UI.fiche.lv=+d.lv; paintSheet(); } break;
+    case 'fiche-test': { const F=UI.fiche; if(!F||!CH[F.id]) break; const {all, L}=ficheCards(F.id), ids=ficheOrder(all.filter(c=>L(c)<=F.lv), L).map(c=>c.id); if(!ids.length) break;
+      UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+F.id, {ids, ordered:true}); break; }
     case 'rap-open': { if(!CH[d.id]) break; if(!UI.rap||UI.rap.id!==d.id) UI.rap={id:d.id, sc:null, cnt:null, missed:[], ms:''}; openSheet(rapSheet); break; }
     case 'rap-all': UI.rapAll=!UI.rapAll; rerender(); break;
     case 'rap-method': openSheet(rapMethodSheet); break;
@@ -5287,9 +5373,9 @@ document.addEventListener('click', async e=>{
     case 'rap-done': { const R=UI.rap; if(!R||!CH[R.id]) break; const r=rapOf(R.id)||{n:0, hist:[], ms:''}, n=r.n+1, ms=String(R.ms||'').trim(), sc=R.sc!=null?R.sc:null, due=rapNext(n, sc);
       rapSet(R.id, {n, hist:(r.hist||[]).concat([{t:now(), n, sc, ms}]).slice(-24), ms, due}); UI.rap=null;
       UI.sheetStack=UI.sheetStack.filter(f=>f!==rapSheet); paintSheet(); rerender(); const left=rapDueList().length;
-      toast('Rappel '+n+' fait. Prochain rappel '+rapWhen(due)+'.'+(left?' Encore '+plural(left,'rappel')+" aujourd'hui.":'')+(rapMastered(R.id)?' Tu peux marquer cette leçon « Maîtrisé ».':''), 4200); break; }
+      toast('Rappel '+n+' fait. Prochain rappel '+rapWhen(due).replace(/\.$/,'')+'.'+(left?' Encore '+plural(left,'rappel')+" aujourd'hui.":'')+(rapMastered(R.id)?' Tu peux marquer cette leçon « Maîtrisé ».':''), 4200); if(UI.flow&&UI.flow.on){ UI.flow.msg='Rappel '+n+' fait'; openSheet(flowNextSheet); } break; }
     case 'learn-all': UI.learnAll=!UI.learnAll; rerender(); break;
-    case 'set-status': { const old=statusOf(d.id), s=+d.s; setStatus(d.id, s);
+    case 'set-status': { const old=statusOf(d.id), s=+d.s; setStatus(d.id, s); if(UI.flow&&UI.flow.learnId===d.id&&s>=2) UI.flow.learned=true;
       if(s===2 && old<2 && !(rapOf(d.id)&&rapOf(d.id).due)){ rapStart(d.id); toast('Découverte faite : 1er rappel '+rapWhen(rapOf(d.id).due)+'.', 3200); }
       updateDueDot(); paintSheet(true); rerender(); break; }
     case 'note-edit': { const v=$('#noteView'), ta=$('#noteEdit'), mo=$('#noteMore'); if(ta.hidden){ ta.hidden=false; v.hidden=true; if(mo) mo.hidden=true; a.textContent='Terminé'; ta.focus(); } else paintSheet(true); break; }
@@ -7924,7 +8010,7 @@ function rapSheet(){
    </section>
    <section class="panel stack"><h3 style="margin:0">3. Relecture ciblée</h3>
      <p class="small muted" style="margin:0">Relis ta leçon en t'arrêtant sur ce qui t'a manqué${objs.length?' : '+esc(objs.join(' ; ')):''}. Inutile de tout relire en détail.</p>
-     ${note?`<button class="btn btn-soft" data-act="note-read" data-id="${id}">Relire ma leçon</button>`:`<button class="btn btn-soft" data-act="chap" data-id="${id}">Ouvrir la leçon</button>`}
+     ${note?`<button class="btn btn-soft" data-act="note-read" data-id="${id}">Relire ma leçon</button>`:`<button class="btn btn-soft" data-act="chap" data-id="${id}">Ouvrir la leçon</button>`}${P.n?`<button class="btn btn-soft" data-act="fiche-open" data-id="${id}" data-lv="${mx}">Relire ma fiche · lecture ${mx}</button>`:''}
    </section>
    <section class="panel stack"><h3 style="margin:0">4. Missions pour le prochain rappel</h3>
      <p class="small muted" style="margin:0">Note ce qui t'a bloqué : ce sera ta mission la prochaine fois.</p>
@@ -7996,15 +8082,14 @@ function dashHero(){
     <div class="xh-books" aria-hidden="true">${books.map((b,i)=>`<span class="xb${i}">${esc(b)}</span>`).join('')}</div></section>`;
 }
 function dashNext(){
-  const todo=xhTasks().filter(x=>!x.done), x=todo[0];
-  if(!x){ const L=learnList()[0];
-    return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><p class="xh-eyebrow">Ta prochaine action</p>${L?`<h2 id="xhNextT">Découverte : ${esc(CH[L].title)}</h2><p class="xh-sub">Vue en cours, pas encore apprise : vise les grands concepts.</p><div class="xh-row"><button class="btn xh-go" data-act="chap" data-id="${L}">${XI.play}Ouvrir la leçon</button></div>`
-      :`<h2 id="xhNextT">Tout est fait pour aujourd'hui</h2><p class="xh-sub">Tu peux t'entraîner : examen blanc ou cas cliniques.</p><div class="xh-row"><button class="btn xh-go" data-act="bl-open">Examen blanc</button><button class="btn xh-alt" data-act="cas-open">Cas cliniques</button></div>`}</section>`; }
-  const r=x.kind==='rap'?rapOf(x.id):null, ms=r?(String(r.ms||'').trim().split('\n')[0]||RAP_MISSION[Math.min(r.n,RAP_MISSION.length-1)]):'';
-  return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><p class="xh-eyebrow">Ta prochaine action · 1 sur ${todo.length}</p>
-    <h2 id="xhNextT">${r?'Rappel '+(r.n+1)+' · ':''}${esc(x.title)}</h2><p class="xh-sub">${esc(r?'Exercice, correction, relecture · environ 15 min':x.sub)}</p>${ms?`<p class="xh-mission"><strong>Ta mission :</strong> ${esc(ms)}</p>`:''}
-    <div class="xh-row"><button class="btn xh-go" ${x.act}>${XI.play}Commencer</button>${(()=>{ const c=counts('all'); return c.rev+c.lrn+c.nw?'<button class="btn xh-alt" data-act="start" data-mode="srs" data-scope="all" data-min="5">Juste 5 min</button>':'<button class="btn xh-alt" data-act="xh-day">Voir la journée</button>'; })()}</div>
-    <p class="xh-lazy">Pas envie ? Commence par 5 minutes : le plus dur, c'est de commencer.</p></section>`;
+  const steps=flowSteps(), x=steps[0];
+  if(!x) return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><p class="xh-eyebrow">Ta journée</p><h2 id="xhNextT">Tout est fait pour aujourd'hui</h2><p class="xh-sub">Tu peux t'entraîner : examen blanc ou cas cliniques.</p><div class="xh-row"><button class="btn xh-go" data-act="bl-open">Examen blanc</button><button class="btn xh-alt" data-act="cas-open">Cas cliniques</button></div></section>`;
+  const mins=steps.reduce((a,s)=>a+s.m,0), r=x.k==='rap'?rapOf(x.id):null, ms=r?(String(r.ms||'').trim().split('\n')[0]||RAP_MISSION[Math.min(r.n,RAP_MISSION.length-1)]):'';
+  return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><p class="xh-eyebrow">Ta journée en un bouton · ${plural(steps.length,'étape')} · environ ${fmtMin(mins)}</p>
+    <h2 id="xhNextT">${esc(x.t)}</h2><p class="xh-sub">${x.k==='rap'?'Exercice, correction, relecture · environ 15 min':x.k==='cards'?'Tes cartes du jour, du général au détail':"Vue en cours, pas encore apprise : les grandes lignes d'abord"}</p>${ms?`<p class="xh-mission"><strong>Ta mission :</strong> ${esc(ms)}</p>`:''}
+    ${steps.length>1?`<ol class="xh-plan">${steps.slice(0,5).map((s,i)=>`<li class="${i?'':'cur'}">${esc(s.t)}</li>`).join('')}${steps.length>5?`<li>… et ${steps.length-5} de plus</li>`:''}</ol>`:''}
+    <div class="xh-row"><button class="btn xh-go" data-act="flow-start">${XI.play}Lancer ma journée</button>${(()=>{ const c=counts('all'); return c.rev+c.lrn+c.nw?'<button class="btn xh-alt" data-act="start" data-mode="srs" data-scope="all" data-min="5">Juste 5 min</button>':'<button class="btn xh-alt" data-act="xh-day">Voir la journée</button>'; })()}</div>
+    <p class="xh-lazy">Tu fais une étape, la suivante arrive toute seule. Pas envie ? Commence par 5 minutes : le plus dur, c'est de commencer.</p></section>`;
 }
 function dashGlobal(){
   const pr=progOf(modsOf(myLvl(),mySem()).flatMap(modChaps)), rap=rapDueList().length, s=streak(), R=40, C=2*Math.PI*R;
