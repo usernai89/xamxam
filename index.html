@@ -620,7 +620,11 @@ button.kpi:disabled{opacity:1;cursor:default}
 .xg-h{font-size:.9375rem;line-height:1.3}
 .xh-lazy{margin:0;font-size:.8125rem;opacity:.85}
 .rap-cor{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:12px;background:var(--surface2)}
-.flow-card{border:2px solid var(--accent)}
+.flow-card{border:2px solid var(--accent)!important}
+.hard-rules{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.hard-res.ok{border:2px solid var(--good)!important}
+.hard-res.ko{border:2px solid var(--bad)!important}
+.hard-hero{border:2px solid var(--bad)!important}
 .xh-hero.xh-hero-s{min-height:0;padding:2px 2px 0;background:none!important;border:0!important;box-shadow:none!important}
 .xh-hero.xh-hero-s::before,.xh-hero.xh-hero-s::after{display:none}
 .xh-hero-s .xh-hero-t{max-width:none;gap:6px}
@@ -1998,7 +2002,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 72; // à changer avec VERSION dans sw.js
+const APP_VER = 73; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3730,7 +3734,7 @@ function exrLoad(){ try{ const d=JSON.parse(lsGet(EXR_KEY)||'null'); if(!d) retu
 function exrStart(id, only){
   const e=S.exams[id]; if(!e||!e.items.length) return;
   const part=!!(only&&only.length); const idx=part?only.slice():e.items.map((_,i)=>i);
-  EXR={examId:id, idx, partial:part, i:0, picks:idx.map(()=>[]), texts:idx.map(()=>''), self:idx.map(()=>null), done:false, elapsed:0, limit:part?0:(+e.dur||0)};
+  EXR={examId:id, idx, partial:part, i:0, picks:idx.map(()=>[]), texts:idx.map(()=>''), self:idx.map(()=>null), done:false, elapsed:0, limit:part?0:(+e.dur||0), hard:!part&&!!e.hard, t0:now()};
   exrSave(); exrOpen();
 }
 function exrOpen(){ if(UI.sheetStack[UI.sheetStack.length-1]!==examRunSheet) UI.sheetStack.push(examRunSheet); paintSheet(); exrRun(); }
@@ -3741,7 +3745,8 @@ function exrRun(){ // le temps ne compte que lorsque l'examen est à l'écran
   exrTimer=setInterval(()=>{
     if(!EXR||EXR.done||UI.sheetStack[UI.sheetStack.length-1]!==examRunSheet){ clearInterval(exrTimer); exrSave(); return; }
     const t=now(), d=t-last; last=t;
-    if(document.visibilityState==='visible' && d<3000) EXR.elapsed+=d;
+    if(EXR.hard) EXR.elapsed=t-EXR.t0; // mode corsé : le chrono tourne même hors de l'appli
+    else if(document.visibilityState==='visible' && d<3000) EXR.elapsed+=d;
     const el=$('#exrClock'); if(el){ el.textContent=exrClock(); el.classList.toggle('low', exrLow()); }
     if(++n%5===0) exrSave();
     if(EXR.limit && EXR.elapsed>=EXR.limit*MIN){ toast('Temps écoulé : voici la correction.', 4000); exrFinish(); }
@@ -3755,7 +3760,7 @@ function examRunSheet(){
   const grid=id=>`<div class="qnav"${id?' id="qnav"':''} role="group" aria-label="Aller à une question">${items.map((_,j)=>`<button data-act="exr-go" data-j="${j}" class="${j===i?'cur':exrAnswered(j)?'ans':''}${fl[j]?' flag':''}" aria-label="Question ${j+1}${exrAnswered(j)?', répondue':''}${fl[j]?', marquée':''}">${j+1}</button>`).join('')}</div>
     <p class="small muted" style="margin:0">${plural(done,'répondue','répondues')}${nfl?' · '+plural(nfl,'marquée','marquées')+' (cadre jaune)':''} · ${n-done} sans réponse</p>`;
   return `<div class="layer-top"><button class="icon-btn" data-act="sheet-back" aria-label="Quitter l'examen">${I.x}</button><div class="sess-bar"><i style="width:${done/n*100}%"></i></div></div>
-   <div class="exr-head"><div class="stack" style="gap:2px;min-width:0"><p class="eyebrow">${esc(e.title)}${EXR.partial?' · mes erreurs':''} · mode examen</p><h2 style="margin:0">Question ${i+1} sur ${n}</h2></div>
+   <div class="exr-head"><div class="stack" style="gap:2px;min-width:0"><p class="eyebrow">${esc(e.title)}${EXR.partial?' · mes erreurs':''} · ${EXR.hard?'mode corsé':'mode examen'}</p><h2 style="margin:0">Question ${i+1} sur ${n}</h2></div>
     <div class="exr-timer${exrLow()?' low':''}" role="timer">${I.clock}<span><strong class="clock${exrLow()?' low':''}" id="exrClock" aria-label="${EXR.limit?'Temps restant':'Temps écoulé'}">${exrClock()}</strong><span class="small muted">${EXR.limit?'restantes sur '+lim:'écoulées'}</span></span></div></div>
    <div class="exr-grid"><div class="exr-main">
    <article class="flash"><div class="spread"><span class="fl-kind">${r.num?'Q'+esc(r.num)+' · ':''}${r.type==='qcm'?'QCM · une ou plusieurs réponses':'Question à rédiger'}</span>${fl[i]?'<span class="badge new">Marquée</span>':''}</div>
@@ -3763,21 +3768,21 @@ function examRunSheet(){
     ${r.type==='qcm'?`<div class="qcm">${r.choices.map((x,j)=>`<button data-act="exr-pick" data-j="${j}" aria-pressed="${EXR.picks[i].includes(j)}"><span class="k">${String.fromCharCode(65+j)}</span><span>${esc(x)}</span></button>`).join('')}</div>`
       :`<label class="field">Ta réponse<textarea data-input="exr-text" placeholder="Écris ta réponse…">${esc(EXR.texts[i])}</textarea></label>`}
    </article>
-   <div class="row exr-btns" style="flex-wrap:nowrap"><button class="btn" style="flex:1" data-act="exr-nav" data-d="-1" ${i?'':'disabled'}>Précédente</button>
-    <button class="btn ${fl[i]?'btn-soft':'btn-line'}" data-act="exr-flag" aria-pressed="${!!fl[i]}">${fl[i]?'Marquée':'Marquer'}</button>
+   <div class="row exr-btns" style="flex-wrap:nowrap">${EXR.hard?'':`<button class="btn" style="flex:1" data-act="exr-nav" data-d="-1" ${i?'':'disabled'}>Précédente</button>
+    <button class="btn ${fl[i]?'btn-soft':'btn-line'}" data-act="exr-flag" aria-pressed="${!!fl[i]}">${fl[i]?'Marquée':'Marquer'}</button>`}
     ${i<n-1?`<button class="btn btn-primary" style="flex:1" data-act="exr-nav" data-d="1">Suivante</button>`:`<button class="btn btn-primary" style="flex:1" data-act="exr-finish">Terminer et corriger</button>`}</div>
    ${i<n-1?`<button class="btn btn-ghost" data-act="exr-finish">Terminer l'épreuve maintenant</button>`:''}
-   <div class="exr-grid-m">${grid(true)}</div>
-   </div><aside class="exr-aside panel stack"><h3 style="margin:0">Les ${n} questions</h3>${grid(false)}
-    <p class="small muted" style="margin:0">Mode examen : aucune correction avant la fin.${EXR.limit?' À zéro, tes réponses sont envoyées.':''}</p></aside></div>`;
+   <div class="exr-grid-m">${EXR.hard?`<p class="small muted" style="margin:0">Mode corsé : pas de retour en arrière, et le chrono tourne même si tu quittes l'appli.</p>`:grid(true)}</div>
+   </div><aside class="exr-aside panel stack"><h3 style="margin:0">Les ${n} questions</h3>${EXR.hard?`<p class="small" style="margin:0">${plural(done,'répondue','répondues')} sur ${n}</p>`:grid(false)}
+    <p class="small muted" style="margin:0">${EXR.hard?"Mode corsé : pas de retour en arrière, pas de pause.":'Mode examen : aucune correction avant la fin.'}${EXR.limit?' À zéro, tes réponses sont envoyées.':''}</p></aside></div>`;
 }
 function qState(k){ // juste / faux / null (pas encore de corrigé)
   const r=exrItems()[k];
   if(r.type==='qcm'){ if(!r.answer.length) return null; const p=EXR.picks[k]; return p.length===r.answer.length && p.every(x=>r.answer.includes(x)); }
   if(EXR.self[k]===true||EXR.self[k]===false) return EXR.self[k];
-  const a=qAuto(k); return a&&a.frac!=null?a.frac>=0.5:null;
+  const a=qAuto(k); return a&&a.frac!=null?a.frac>=(EXR.hard?0.85:0.5):null;
 }
-function exrScore(){ let s=0, t=0; EXR.idx.forEach((_,k)=>{ const p=qPts(k); if(p===null) return; t++; s+=p; }); return {s:Math.round(s*100)/100,t}; }
+function exrScore(){ let s=0, t=0; EXR.idx.forEach((_,k)=>{ const p=qPts(k); if(p===null) return; t++; s+=p; }); return {s:Math.round((EXR.hard?Math.max(0,s):s)*100)/100,t}; }
 function exrWrong(){ return EXR.idx.filter((_,k)=>qState(k)===false); }
 function exrFinish(){
   clearInterval(exrTimer);
@@ -3798,6 +3803,7 @@ function examResultSheet(){
     ${pending&&t?'<p class="small" style="margin:0;color:var(--hard)"><strong>Note provisoire</strong> : elle ne compte que les questions déjà corrigées.</p>':''}
     <p class="score">${t?String(Math.round(s/t*200)/10).replace('.',','):'—'}<small>/20</small></p>
     <p class="small">${fmtPts(s)} point${s>1?'s':''} sur ${t} question${t>1?'s':''} corrigée${t>1?'s':''}${pending?` · <strong style="color:var(--hard)">${pending} à vérifier</strong>`:''} · ${fmtDur(EXR.attempt.ms)}</p></section>
+   ${EXR.hard&&t?(()=>{ const g=Math.round(s/t*200)/10, ok=g>=HARD_BAR; return `<section class="panel stack hard-res ${ok?'ok':'ko'}"><p class="eyebrow">Mode corsé · barre à ${HARD_BAR}/20</p><h3 style="margin:0">${ok?"Réussi : l'épreuve te paraîtra facile.":'Pas encore : il manque '+fmtPts(Math.round((HARD_BAR-g)*10)/10)+' point'+(HARD_BAR-g>1?'s':'')+' sur 20.'}</h3><p class="small muted" style="margin:0">QCM faux à −0,5 · rédaction comptée seulement si elle est complète · ${HARD_SEC} s par question. À l'examen, tu auras plus de temps et pas de points en moins.</p></section>`; })():''}
    ${exrChapHTML()}
    ${exrAiPanelHTML()}
    ${pending?`<div class="notice">${plural(pending,'question')} à vérifier : touche chaque élément pour dire si tu l'avais${exrAiItems().items.length?', ou fais corriger par Claude':''}. Pour un QCM sans corrigé, touche les bonnes propositions.</div>`:''}
@@ -5250,7 +5256,8 @@ document.addEventListener('click', async e=>{
       const ok=recStart(ansLang(c), t=>{ cur.text=(pre?pre+' ':'')+t; const el=$('#ansText'); if(el) el.value=cur.text; }, ()=>{ if(SESS&&SESS.cur===cur&&cur.rec){ cur.rec=false; paintSession(); } });
       if(ok){ cur.rec=true; paintSession(); } else toast('La dictée ne démarre pas sur ce téléphone : utilise le micro du clavier.'); break; }
     case 'say': if(!sayText(d.t, d.l)) toast("La lecture à voix haute n'est pas disponible ici."); break;
-    case 'bl-open': openSheet(blSheet); break;
+    case 'bl-open': UI.bl.hard=false; openSheet(blSheet); break;
+    case 'bl-hard-open': UI.bl.hard=true; if(UI.bl.n<40) UI.bl.n=40; openSheet(blSheet); break;
     case 'plan-open': openSheet(planSheet); break;
     case 'exo-open': openSheet(exoSheet); break;
     case 'ant-open': ANT.rap=null; antOpen(d.id); break;
@@ -5502,8 +5509,8 @@ document.addEventListener('click', async e=>{
     case 'exr-resume': { if(d.id) UI.examId=d.id; else if(EXR) UI.examId=EXR.examId;
       if(exrLive(UI.examId)) exrOpen(); else { EXR=null; exrSave(); toast("Cet examen a changé depuis : recommence-le."); if(UI.sheetStack.length) paintSheet(true); else rerender(); } break; }
     case 'exr-pick': { const p=EXR.picks[EXR.i], j=+d.j; EXR.picks[EXR.i]=p.includes(j)?p.filter(x=>x!==j):p.concat(j).sort((x,y)=>x-y); exrSave(); paintSheet(true); break; }
-    case 'exr-nav': EXR.i=Math.max(0, Math.min(EXR.idx.length-1, EXR.i+(+d.d))); exrSave(); paintSheet(); break;
-    case 'exr-go': EXR.i=Math.max(0, Math.min(EXR.idx.length-1, +d.j)); exrSave(); paintSheet(); break;
+    case 'exr-nav': if(EXR.hard && +d.d<0) break; EXR.i=Math.max(0, Math.min(EXR.idx.length-1, EXR.i+(+d.d))); exrSave(); paintSheet(); break;
+    case 'exr-go': if(EXR.hard && +d.j<EXR.i) break; EXR.i=Math.max(0, Math.min(EXR.idx.length-1, +d.j)); exrSave(); paintSheet(); break;
     case 'exr-flag': { EXR.flag=EXR.flag||[]; EXR.flag[EXR.i]=!EXR.flag[EXR.i]; exrSave(); paintSheet(true); break; }
     case 'exr-finish': { const left=EXR.idx.filter((_,j)=>!exrAnswered(j)).length;
       if(left) armConfirm(a, left+' sans réponse · terminer quand même ?', exrFinish); else exrFinish(); break; }
@@ -5610,6 +5617,7 @@ document.addEventListener('change', async e=>{
     case 'ans-text': if(SESS&&SESS.cur) SESS.cur.text=el.value; break;
     case 'bl-scope': UI.bl.scope=el.value; paintSheet(true); break;
     case 'bl-n': UI.bl.n=+el.value; paintSheet(true); break;
+    case 'bl-hard': UI.bl.hard=el.checked; if(UI.bl.hard&&UI.bl.n<40) UI.bl.n=40; paintSheet(true); break;
     case 'bl-dur': UI.bl.dur=+el.value; break;
     case 'bl-in-open': UI.bl.open=el.checked; paintSheet(true); break;
     case 'bl-in-qcm': UI.bl.qcm=el.checked; paintSheet(true); break;
@@ -7254,7 +7262,10 @@ function ansResHTML(c, cur){ const r=cur.res; const n=r.els.length, got=r.els.re
 function ansSugg(html, cur){ const g=cur&&cur.res&&cur.res.g; return g?html.replace('class="grade g'+g+'"','class="grade g'+g+' sugg"'):html; }
 
 // ---------- Examen blanc : un sujet tiré de mes cartes, passé avec le moteur d'examen ----------
-UI.bl={scope:'all', n:20, dur:30, open:true, qcm:true};
+UI.bl={scope:'all', n:20, dur:30, open:true, qcm:true, hard:false};
+const HARD_BAR=14, HARD_SEC=45; // mode corsé : barre de réussite sur 20, secondes par question
+const hardDur = n => Math.max(5, Math.round(n*HARD_SEC/60));
+const HARD_RULES = ['Plus de questions, moins de temps : '+HARD_SEC+' secondes par question.', 'Tes cartes ratées et les détails (lecture 3) d\'abord, toutes les matières mélangées.', 'QCM : tout ou rien, et −0,5 point si c\'est faux.', 'Rédaction : le point seulement si la réponse est complète.', 'Pas de retour en arrière, pas de pause : le chrono tourne même si tu quittes l\'appli.', 'Barre de réussite : '+HARD_BAR+'/20.'];
 function blPool(){ const u=UI.bl; return liveCards(u.scope).filter(c=>(u.open && ((c.type==='qa' && String(c.back||'').trim()) || (c.type==='cloze' && /\{\{.+?\}\}/.test(c.front))))
   || (u.qcm && c.type==='qcm' && (c.answer||[]).length && (c.choices||[]).length)); }
 function blItem(c){
@@ -7266,30 +7277,36 @@ function blItem(c){
 function blStart(){
   const u=UI.bl; const pool=blPool(); if(!pool.length){ toast('Aucune question possible dans cette sélection.'); return; }
   const hard=shuffle(pool.filter(isHard)), rest=shuffle(pool.filter(c=>!isHard(c)));
-  const nh=Math.min(hard.length, Math.round(u.n*0.4));
-  const pick=shuffle(hard.slice(0,nh).concat(rest.slice(0,u.n-nh)).concat(hard.slice(nh)).slice(0,u.n));
+  let pick;
+  if(u.hard){ // mode corsé : d'abord ce que tu rates, puis les détails (lecture 3), puis le reste ; toutes les matières mélangées
+    const by={}, est=new Map(); pool.forEach(c=>(by[c.chap]=by[c.chap]||[]).push(c)); Object.values(by).forEach(l=>lvlEst(l).forEach((v,k)=>est.set(k,v)));
+    const L=c=>[1,2,3].includes(c.lvl)?c.lvl:(est.get(c.id)||2), det=rest.filter(c=>L(c)===3), oth=rest.filter(c=>L(c)!==3);
+    pick=shuffle(hard.concat(det, oth).slice(0,u.n)); }
+  else { const nh=Math.min(hard.length, Math.round(u.n*0.4)); pick=shuffle(hard.slice(0,nh).concat(rest.slice(0,u.n-nh)).concat(hard.slice(nh)).slice(0,u.n)); }
   const d=new Date(); const id=uid('e');
-  S.exams[id]={id, kind:'blanc', mod:'', scope:u.scope, title:'Examen blanc · '+scopeLabel(u.scope), date:d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()),
-    dur:+u.dur||0, files:[], items:pick.map(blItem), attempts:[], created:now(), t:now()};
+  S.exams[id]={id, kind:'blanc', mod:'', scope:u.scope, title:(u.hard?'Entraînement corsé · ':'Examen blanc · ')+scopeLabel(u.scope), date:d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()),
+    dur:u.hard?hardDur(pick.length):(+u.dur||0), hard:!!u.hard, files:[], items:pick.map(blItem), attempts:[], created:now(), t:now()};
   saveExams(); exrStart(id);
 }
 function blSheet(){
   const u=UI.bl; const pool=blPool(); const nOpen=pool.filter(c=>c.type!=='qcm').length, nQ=pool.length-nOpen, k=Math.min(u.n,pool.length);
   const past=Object.values(S.exams).filter(e=>e.kind==='blanc').sort((a,b)=>(b.created||0)-(a.created||0));
   const live=past.find(e=>exrLive(e.id));
-  return sheetTop('Examen blanc')+`
-   <p>Un sujet tiré de tes cartes, en conditions d'examen : questions à rédiger, corrigées point par point, et QCM. Ensuite, note sur 20, résultats par leçon, et tes erreurs reviennent dans tes révisions.</p>
+  return sheetTop(u.hard?'Entraînement corsé':'Examen blanc')+`
+   ${u.hard?`<p><strong>Plus dur que l'examen :</strong> si tu tiens ${HARD_BAR}/20 ici, l'épreuve te paraîtra facile.</p><ul class="small hard-rules">${HARD_RULES.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`
+     :`<p>Un sujet tiré de tes cartes, en conditions d'examen : questions à rédiger, corrigées point par point, et QCM. Ensuite, note sur 20, résultats par leçon, et tes erreurs reviennent dans tes révisions.</p>`}
    ${live?`<button class="btn btn-primary btn-lg" data-act="bl-resume" data-id="${live.id}">Reprendre l'examen en cours</button>`:''}
    <section class="panel stack">
+    <label class="row" style="gap:10px;flex-wrap:nowrap"><input type="checkbox" data-input="bl-hard" ${u.hard?'checked':''} style="width:20px;height:20px;accent-color:var(--fg)"><span><strong>Mode corsé</strong> <span class="muted">· plus dur que l'examen</span></span></label>
     <label class="field">Sur quoi<select data-input="bl-scope">${scopeOptions(u.scope)}</select></label>
     <div class="count-grid">
      <label class="field">Questions<select data-input="bl-n">${[10,20,30,40,60].map(n=>`<option value="${n}" ${u.n===n?'selected':''}>${n}</option>`).join('')}</select></label>
-     <label class="field">Durée<select data-input="bl-dur">${DURS.map(([v,l])=>`<option value="${v}" ${u.dur===v?'selected':''}>${l}</option>`).join('')}</select></label>
+     ${u.hard?`<div class="field"><span>Chrono</span><strong style="padding:10px 0">${hardDur(k)} min</strong></div>`:`<label class="field">Durée<select data-input="bl-dur">${DURS.map(([v,l])=>`<option value="${v}" ${u.dur===v?'selected':''}>${l}</option>`).join('')}</select></label>`}
     </div>
     <label class="row" style="gap:10px;flex-wrap:nowrap"><input type="checkbox" data-input="bl-in-open" ${u.open?'checked':''} style="width:20px;height:20px;accent-color:var(--fg)"><span>Questions à rédiger <span class="muted">(${nOpen} possibles)</span></span></label>
     <label class="row" style="gap:10px;flex-wrap:nowrap"><input type="checkbox" data-input="bl-in-qcm" ${u.qcm?'checked':''} style="width:20px;height:20px;accent-color:var(--fg)"><span>QCM <span class="muted">(${nQ} possibles)</span></span></label>
     <p class="small muted">${pool.length?plural(k,'question')+' tirée'+(k>1?'s':'')+' au hasard parmi '+pool.length+', avec plus de place pour celles que tu rates souvent. Seules les cartes de tes révisions comptent.':'Aucune carte utilisable ici : crée des cartes à partir de tes cours, ou choisis une autre sélection.'}</p>
-    <button class="btn btn-primary btn-lg" data-act="bl-go" ${pool.length?'':'disabled'}>Commencer l'examen blanc</button>
+    <button class="btn btn-primary btn-lg" data-act="bl-go" ${pool.length?'':'disabled'}>${u.hard?"Commencer l'entraînement corsé":"Commencer l'examen blanc"}</button>
    </section>
    ${past.length?`<section class="panel"><div class="section-title"><h3>Mes examens blancs</h3></div><div class="menu">${past.slice(0,8).map(e=>{ const a=(e.attempts||[]).slice(-1)[0];
      return `<button data-act="exam-open" data-id="${e.id}">${I.exam}<span><span class="t">${esc(e.title)}</span><span class="d">${fmtExamDate(e.date)} · ${plural(e.items.length,'question')}${exrLive(e.id)?' · en cours':a&&a.total?' · '+fmt20(a.score/a.total):''}</span></span>${I.chev}</button>`; }).join('')}</div></section>`:''}`;
@@ -7303,14 +7320,14 @@ function qAuto(k){ // correction d'une question rédigée : Claude, puis l'étud
 }
 function qPts(k){
   const r=exrItems()[k];
-  if(r.type==='qcm'){ const st=qState(k); return st===null?null:(st?1:0); }
+  if(r.type==='qcm'){ const st=qState(k); return st===null?null:st?1:(EXR.hard&&EXR.picks[k].length?-0.5:0); } // mode corsé : QCM faux = −0,5
   if(EXR.self[k]===true||EXR.self[k]===false) return EXR.self[k]?1:0;
-  const a=qAuto(k); return a&&a.frac!=null?Math.round(a.frac*100)/100:null;
+  const a=qAuto(k); return a&&a.frac!=null?(EXR.hard?(a.frac>=0.85?1:0):Math.round(a.frac*100)/100):null;
 }
 function exrAutoHTML(k){ const a=qAuto(k); if(!a||a.empty||!a.els.length) return '';
   const self=EXR.self[k]===true||EXR.self[k]===false;
   return elsToggleHTML(a.els,'exr-el',k)+`<p class="small muted">${elsNote(a)}${self?' Ta correction « J\'avais juste / faux » compte à la place.':''}</p>`; }
-function exrByChap(){ const g={}; exrItems().forEach((r,k)=>{ const p=qPts(k); if(p===null) return; const key=r.chap||''; if(!g[key]) g[key]=[0,0]; g[key][0]+=p; g[key][1]++; }); return g; }
+function exrByChap(){ const g={}; exrItems().forEach((r,k)=>{ const p=qPts(k); if(p===null) return; const key=r.chap||''; if(!g[key]) g[key]=[0,0]; g[key][0]+=p; g[key][1]++; }); if(EXR&&EXR.hard) for(const k in g) g[k][0]=Math.max(0,g[k][0]); return g; }
 function exrChapHTML(){ const e=S.exams[EXR.examId]; if(!e||e.kind!=='blanc') return '';
   const rows=Object.entries(exrByChap()).map(([ch,[p,n]])=>({ch, p:p/n, n})).sort((a,b)=>a.p-b.p); if(rows.length<2) return '';
   return `<section class="panel stack" style="gap:10px"><h3 style="margin:0">Par leçon</h3>${rows.map(r=>`<div class="chbar"><span>${esc(CH[r.ch]?CH[r.ch].title:'Autres cartes')} <span class="muted">· ${r.n}</span></span><span class="track"><i style="width:${Math.round(r.p*100)}%;background:${r.p>=0.7?'var(--good)':r.p>=0.5?'var(--hard)':'var(--bad)'}"></i></span><b>${Math.round(r.p*100)} %</b></div>`).join('')}
@@ -8097,7 +8114,7 @@ function dashHero(){
 }
 function dashNext(){
   const steps=flowSteps(), c=counts('all'), five=c.rev+c.lrn+c.nw?'<button class="btn xh-alt" data-act="start" data-mode="srs" data-scope="all" data-min="5">Juste 5 min</button>':'';
-  if(!steps.length) return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><div class="xh-nh"><h2 id="xhNextT">Ta journée</h2><span class="xh-meta">tout est fait</span></div><div class="xh-row"><button class="btn xh-go" data-act="bl-open">Examen blanc</button><button class="btn xh-alt" data-act="cas-open">Cas cliniques</button></div></section>`;
+  if(!steps.length) return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><div class="xh-nh"><h2 id="xhNextT">Ta journée</h2><span class="xh-meta">tout est fait</span></div><div class="xh-row"><button class="btn xh-go" data-act="bl-hard-open">Entraînement corsé</button><button class="btn xh-alt" data-act="bl-open">Examen blanc</button></div></section>`;
   const mins=steps.reduce((a,s)=>a+s.m,0);
   return `<section class="panel xh-next d-half" aria-labelledby="xhNextT"><div class="xh-nh"><h2 id="xhNextT">Ta journée</h2><span class="xh-meta">${plural(steps.length,'étape')} · ${fmtMin(mins)}</span></div>
     <ol class="xh-plan">${steps.slice(0,5).map((s,i)=>`<li class="${i?'':'cur'}">${esc(s.t)}</li>`).join('')}${steps.length>5?`<li>… et ${steps.length-5} de plus</li>`:''}</ol>
@@ -8223,6 +8240,9 @@ function viewExam(){
    <section class="panel stack d-hero"><span class="tag-hl">Examen blanc</span><strong class="dh-big" style="font-size:1.6rem">En conditions d'examen</strong>
      <p class="muted" style="margin:0">Un sujet tiré de tes cartes : chronomètre, questions à rédiger corrigées point par point, QCM, note sur 20 et résultats par leçon.</p>
      <div class="dh-btns"><button class="btn btn-primary" data-act="bl-open">Nouvel examen blanc</button><button class="btn btn-soft" data-act="plan-open">Mon programme</button></div></section>
+   <section class="panel stack d-hero hard-hero"><span class="tag-hl">Mode corsé</span><strong class="dh-big" style="font-size:1.6rem">Plus dur que l'examen</strong>
+     <p class="muted" style="margin:0">${HARD_SEC} secondes par question, tes points faibles et les détails d'abord, QCM faux à −0,5, pas de retour en arrière. Si tu tiens ${HARD_BAR}/20 ici, l'épreuve sera du gâteau.</p>
+     <div class="dh-btns"><button class="btn btn-primary" data-act="bl-hard-open">Lancer l'entraînement corsé</button></div></section>
    ${hasBl?blStatsHTML():''}
    ${homeSection('exams')}
    <section class="panel stack"><h3 style="margin:0">S'entraîner autrement</h3>${trainTiles(['cas','exo','sch','exa'])}</section></div>`;
