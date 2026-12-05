@@ -624,6 +624,9 @@ button.kpi:disabled{opacity:1;cursor:default}
 .verdict{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px;border-radius:12px;text-align:center}
 .verdict strong{font-size:1.25rem}
 .verdict span{font-size:.875rem;color:var(--fg)}
+.auto-bar{display:block;width:120px;height:4px;margin:6px auto 2px;border-radius:999px;background:color-mix(in srgb,var(--good) 25%,transparent);overflow:hidden}
+.auto-bar i{display:block;height:100%;width:100%;background:var(--good);transform-origin:left;animation:autobar 2s linear forwards}
+@keyframes autobar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .verdict.ok{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--good)}
 .verdict.ko{background:color-mix(in srgb,var(--bad) 16%,transparent);color:var(--bad)}
 .hard-rules{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
@@ -2007,7 +2010,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 74; // à changer avec VERSION dans sw.js
+const APP_VER = 75; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2990,6 +2993,7 @@ function paintSession(anim){
    ${cur.revealed?`<div class="tools">${AI.sample?`<button class="btn btn-ghost" data-act="explain">${I.spark} Expliquer</button>`:''}${c.tmp?'<span class="small muted" style="align-self:center">Carte temporaire : elle ne sera pas enregistrée.</span>':`<button class="btn btn-ghost" data-act="sess-edit">${I.pen} Modifier</button>${c.srs.state==='new'&&s.mode==='srs'?'<button class="btn btn-ghost" data-act="sess-later">Pas aujourd\'hui</button>':''}<button class="btn btn-ghost" data-act="sess-suspend">Retirer de mes révisions</button>`}</div>`:''}
    ${(!cur.revealed&&!cur.disc&&(c.type==='qa'||c.type==='cloze'))?ansModesHTML():''}<div class="sess-actions">${actions}</div></div>${sessAsideHTML(r)}</div>`;
   $('#session').scrollTop=keepY;
+  if(vd) autoNext(c, cur, vd);
   if(am==='voice' && !cur.revealed && !cur.spoke){ cur.spoke=true; sayText(ansQuestion(c), 'fr-FR'); }
 }
 function discButtons(c){
@@ -3008,14 +3012,22 @@ const autoOn = () => String(S.prefs.autoGrade==null?'1':S.prefs.autoGrade)!=='0'
 function autoVerdict(c, cur){
   if(!c || !autoOn() || !cur.revealed || cur.disc || cur.manual) return null;
   if(c.type==='qcm'){ if(!(c.answer||[]).length) return null; const p=[...cur.picked]; const ok=p.length===c.answer.length && p.every(x=>c.answer.includes(x)); return {ok, g:ok?3:1}; }
-  const r=cur.res; if(!r || r.frac==null) return null; // réponse dans la tête, ou éléments encore à vérifier
-  const ok=r.frac>=0.85; return {ok, g:ok?3:1};
+  const r=cur.res; if(!r) return null; // réponse dans la tête : c'est toi qui dis si tu savais
+  const f=r.frac!=null?r.frac:r.els.reduce((a,e)=>a+(e.v||0),0)/Math.max(1,r.els.length); // élément non trouvé = absent
+  const ok=f>=0.85; return {ok, g:ok?3:1};
 }
+const AUTO_MS=2000; // carte juste : la suivante arrive toute seule
+function autoNext(c, cur, v){
+  if(!v || !v.ok || cur.stay || cur.manual || cur.aiBusy || cur.autoT) return;
+  cur.autoT=setTimeout(()=>{ cur.autoT=null; if(!SESS || SESS.cur!==cur || cur.stay || cur.manual) return; const v2=autoVerdict(S.cards[cur.id], cur); if(v2 && v2.ok) grade(v2.g); }, AUTO_MS);
+}
+const autoStop = cur => { if(cur){ cur.stay=true; if(cur.autoT){ clearTimeout(cur.autoT); cur.autoT=null; } } };
 const needCheck = (c, cur) => !!c && autoOn() && cur.revealed && !cur.disc && !cur.manual && !!cur.res && cur.res.frac==null;
 function verdictHTML(c, v){
   const iv=SESS.mode==='srs'?fmtIvl(nextSrs(c.srs, v.g, false).due-now()):'';
-  return `<div class="verdict ${v.ok?'ok':'ko'}" role="status"><strong>${v.ok?'✓ Bon':'✗ Pas encore'}</strong><span>${v.ok?'Classée « Bien »':'Classée « À revoir »'}${iv?' · revient dans '+iv:''}</span></div>
-    <button class="btn btn-primary btn-lg" data-act="grade" data-g="${v.g}">Suivante</button><button class="btn-link" data-act="grade-manual">Pas d'accord ? Choisir moi-même</button>`;
+  const cur=SESS.cur, auto=v.ok && !cur.stay && !cur.aiBusy;
+  return `<div class="verdict ${v.ok?'ok':'ko'}" role="status"><strong>${v.ok?'✓ Bon':'✗ Pas encore'}</strong><span>${v.ok?'Classée « Bien »':'Classée « À revoir »'}${iv?' · revient dans '+iv:''}</span>${auto?'<span class="auto-bar" aria-hidden="true"><i></i></span><span class="small">Carte suivante dans 2 secondes</span>':v.ok?'':'<span class="small">Lis la correction, puis « Suivante ».</span>'}</div>
+    <button class="btn btn-primary btn-lg" data-act="grade" data-g="${v.g}">Suivante</button>${auto?'<button class="btn-link" data-act="auto-stay">Rester sur cette carte</button>':''}<button class="btn-link" data-act="grade-manual">Pas d'accord ? Choisir moi-même</button>`;
 }
 function reveal(){
   const cur=SESS.cur; if(cur.revealed) return; const c=S.cards[cur.id];
@@ -5272,8 +5284,9 @@ document.addEventListener('click', async e=>{
     case 'syn-open': openSheet(synSheet); break;
     case 'tri-open': openSheet(triSheet); break;
     case 'ans-validate': { const cur=SESS&&SESS.cur; if(!cur||!cur.res) break; cur.own=cur.own||[]; cur.res.els.forEach((e,i)=>{ if(e.v==null) cur.own[i]=0; }); cur.res=combineEls(cur.base, cur.ai, cur.own); paintSession(); break; }
-    case 'grade-manual': { const cur=SESS&&SESS.cur; if(cur){ cur.manual=true; paintSession(); } break; }
-    case 'ans-el': { const cur=SESS&&SESS.cur; if(!cur||!cur.res||!cur.res.els[+d.i]) break; (cur.own=cur.own||[])[+d.i]=elNext(cur.res.els[+d.i].v); cur.res=combineEls(cur.base, cur.ai, cur.own); paintSession(); break; }
+    case 'grade-manual': { const cur=SESS&&SESS.cur; if(cur){ autoStop(cur); cur.manual=true; paintSession(); } break; }
+    case 'auto-stay': { const cur=SESS&&SESS.cur; if(cur){ autoStop(cur); paintSession(); } break; }
+    case 'ans-el': { const cur=SESS&&SESS.cur; if(!cur||!cur.res||!cur.res.els[+d.i]) break; autoStop(cur); (cur.own=cur.own||[])[+d.i]=elNext(cur.res.els[+d.i].v); cur.res=combineEls(cur.base, cur.ai, cur.own); paintSession(); break; }
     case 'ans-mode': { S.prefs.ans=d.m; savePrefs(); const live=SESS&&SESS.cur&&!$('#session').hidden; if(live){ if(SESS.cur.rec){ recStop(); SESS.cur.rec=false; } SESS.cur.spoke=false; paintSession(); } else rerender(); break; }
     case 'ans-mic': { const cur=SESS&&SESS.cur; if(!cur) break; const c=S.cards[cur.id]; if(!c) break;
       if(cur.rec){ recStop(); cur.rec=false; paintSession(); break; }
@@ -5473,13 +5486,13 @@ document.addEventListener('click', async e=>{
     case 'qcm-pick': { const cur=SESS.cur; const i=+d.i; if(cur.picked.has(i)) cur.picked.delete(i); else cur.picked.add(i); a.setAttribute('aria-pressed', cur.picked.has(i)); break; }
     case 'grade': grade(+d.g); break;
     case 'sess-close': closeSession(); break;
-    case 'sess-edit': { const id=SESS.cur.id; openEditor(id); break; }
+    case 'sess-edit': { autoStop(SESS.cur); const id=SESS.cur.id; openEditor(id); break; }
     case 'sess-undo': { const s=SESS, u=s&&s.undo; if(!u) break; const c=S.cards[u.id]; if(c){ c.srs=u.srs; saveCard(c,{fast:true}); }
       s.queue=u.queue; s.later=u.later; s.done=u.done; s.ok=u.ok; s.missed=u.missed; if(u.day) S.stats.days[dayKey()]=u.day; else delete S.stats.days[dayKey()]; saveLocal();
       s.cur=u.cur; s.cur.revealed=true; s.undo=null; updateDueDot(); paintSession(); toast('Note annulée : choisis à nouveau'); break; }
     case 'sess-suspend': { SESS.undo=null; const c=S.cards[SESS.cur.id]; if(c){ c.suspended=true; saveCard(c); SESS.later=SESS.later.filter(x=>x!==c.id); } updateDueDot(); toast('Carte retirée de tes révisions. Tu peux la réactiver en la modifiant dans Mes cartes.', 3600); nextCard(); break; }
     case 'sess-later': { SESS.undo=null; const c=S.cards[SESS.cur.id]; if(c){ c.later=dayKey(); saveCard(c); } updateDueDot(); toast('Elle reviendra un autre jour.'); nextCard(); break; }
-    case 'explain': { UI.explainCard=S.cards[SESS.cur.id]; openSheet(explainSheet); streamTo($('#explainOut'), buildExplainPrompt(UI.explainCard)); break; }
+    case 'explain': { autoStop(SESS&&SESS.cur); UI.explainCard=S.cards[SESS.cur.id]; openSheet(explainSheet); streamTo($('#explainOut'), buildExplainPrompt(UI.explainCard)); break; }
     case 'new-tab': UI.newTab=d.t; rerender(); break;
     case 'gen-src': UI.gen.source=d.s; rerender(); break;
     case 'gen-type': { const t=UI.gen.types; const i=t.indexOf(d.t); if(i>=0) t.splice(i,1); else t.push(d.t); rerender(); break; }
@@ -7280,10 +7293,10 @@ function ansBoxHTML(c, cur, am){
     <label class="field">Ta réponse${c.eng?' en anglais':''}<textarea id="ansText" data-input="ans-text" rows="3" ${c.eng?'lang="en" autocapitalize="off" spellcheck="false"':''} placeholder="${am==='voice'?'Touche « Parler » et réponds à voix haute…':'Écris ta réponse…'}">${esc(cur.text||'')}</textarea></label>${mic}</div>`;
 }
 function ansResHTML(c, cur){ const r=cur.res; const n=r.els.length, got=r.els.reduce((a,e)=>a+(e.v||0),0);
-  const lab=r.frac==null?'À vérifier':r.alt?(r.frac?'Juste':'À revoir'):fmtPts(got)+' / '+n+' élément'+(n>1?'s':'');
+  const lab=r.frac==null?(autoOn()&&!cur.manual?fmtPts(got)+' / '+n+' élément'+(n>1?'s':''):'À vérifier'):r.alt?(r.frac?'Juste':'À revoir'):fmtPts(got)+' / '+n+' élément'+(n>1?'s':'');
   return `<div class="ans-res"><div class="spread"><p class="eyebrow">Ta réponse</p><span class="ans-score ${r.frac==null?'unk':r.frac>=0.85?'ok':r.frac>=0.5?'mid':'ko'}">${lab}</span></div>
     <p class="ans-you">${esc(cur.text)}</p>${elsToggleHTML(r.els,'ans-el',0)}
-    <p class="small muted">${cur.aiBusy?'Claude corrige ta réponse…':elsNote(r)}${r.g&&(!autoOn()||cur.manual)?' La note conseillée est encadrée.':''}</p></div>`; }
+    <p class="small muted">${cur.aiBusy?'Claude corrige ta réponse…':(r.unk&&autoOn()&&!cur.manual?'En gris : pas trouvé dans ta réponse, compté absent. Touche ceux que tu avais dit autrement.':elsNote(r))}${r.g&&(!autoOn()||cur.manual)?' La note conseillée est encadrée.':''}</p></div>`; }
 function ansSugg(html, cur){ const g=cur&&cur.res&&cur.res.g; return g?html.replace('class="grade g'+g+'"','class="grade g'+g+' sugg"'):html; }
 
 // ---------- Examen blanc : un sujet tiré de mes cartes, passé avec le moteur d'examen ----------
