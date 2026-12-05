@@ -621,6 +621,11 @@ button.kpi:disabled{opacity:1;cursor:default}
 .xh-lazy{margin:0;font-size:.8125rem;opacity:.85}
 .rap-cor{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:12px;background:var(--surface2)}
 .flow-card{border:2px solid var(--accent)!important}
+.verdict{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px;border-radius:12px;text-align:center}
+.verdict strong{font-size:1.25rem}
+.verdict span{font-size:.875rem;color:var(--fg)}
+.verdict.ok{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--good)}
+.verdict.ko{background:color-mix(in srgb,var(--bad) 16%,transparent);color:var(--bad)}
 .hard-rules{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
 .hard-res.ok{border:2px solid var(--good)!important}
 .hard-res.ko{border:2px solid var(--bad)!important}
@@ -1434,7 +1439,7 @@ const FONTS = {
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
 const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et rappel à venir', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', rappels:'Rappels du jour', learn:'Leçons à apprendre', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', eng:'Anglais médical', cas:'Cas cliniques', img:"Analyse d'images", exo:'Exercices de calcul', edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
-const DEFAULT_PREFS = {t:0, name:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4,
+const DEFAULT_PREFS = {t:0, name:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
 
@@ -2002,7 +2007,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 73; // à changer avec VERSION dans sw.js
+const APP_VER = 74; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2801,6 +2806,7 @@ function appearancePanel(){
    <div class="field"><span>Espacement</span>${seg('density',[['tight','Compact'],['normal','Normal'],['airy','Très aéré']])}</div>
    <div class="field"><span>Animation des cartes</span>${seg('anim',[['flip','Retourner'],['fade','Fondu'],['none','Aucune']])}</div>
    <div class="field"><span>Boutons de réponse</span>${seg('buttons',[['4','4 boutons'],['2','2 boutons']])}</div>
+   <div class="field"><span>Après la correction <span class="field-hint">QCM et réponses écrites ou à l'oral</span></span>${seg('autoGrade',[['1','XamXam classe la carte'],['0','Je choisis moi-même']])}</div>
    <div class="preview-card"><p class="eyebrow" style="margin-bottom:6px">Aperçu</p><div class="flash" style="min-height:0"><div class="front">Quel est le vecteur du paludisme ?</div><div class="divider"></div><div class="rt">L'anophèle <strong>femelle</strong>.</div><div class="hintbox"><p class="eyebrow">Pour retenir</p><p>Seule la femelle pique : elle a besoin de sang pour ses œufs.</p></div></div></div>
   </section>`;
 }
@@ -2965,8 +2971,11 @@ function paintSession(anim){
     const inner=`${cur.res?ansResHTML(c,cur):''}${img('back')}${c.back?`<div class="rt">${md(c.back)}</div>`:''}${c.say?`<button class="btn btn-ghost" style="align-self:flex-start" data-act="say" data-l="en-US" data-t="${esc(c.say)}">${I.ear} Écouter en anglais</button>`:''}${c.hint?`<div class="hintbox"><p class="eyebrow">Pour retenir</p><div class="rt">${md(c.hint)}</div></div>`:''}`;
     back=qa+(inner?`<div class="fl-back"><p class="fl-lab">${c.type==='qcm'?'Explication':'Réponse'}</p>${inner}</div>`:'');
   }
+  const vd=autoVerdict(c, cur);
   const actions = cur.disc ? discButtons(c) : !cur.revealed
     ? (c.type==='qcm'?`<button class="btn btn-primary btn-lg" data-act="reveal">Valider mes réponses</button>`:`<button class="btn btn-primary btn-lg" data-act="reveal">${am?'Voir la correction':'Afficher la réponse'}</button>`)
+    : vd ? verdictHTML(c, vd)
+    : needCheck(c, cur) ? `<p class="small muted" style="margin:0;text-align:center">${cur.aiBusy?'Claude corrige ta réponse…':'Touche les éléments en gris pour dire si tu les avais, puis valide : XamXam classe la carte.'}</p><button class="btn btn-primary btn-lg" data-act="ans-validate">Valider ma correction</button><button class="btn-link" data-act="grade-manual">Choisir moi-même</button>`
     : ansSugg(gradeButtons(c), cur);
   const tot=Math.max(s.done+1, s.done+(s.mode==='srs'?r.nw+r.lrn+r.rev:r.n));
   const where=[s.tmp?'Test de la leçon, rien n\'est enregistré':s.rap?rapLabel(s.rap):({srs:'Révisions du jour', recent:'Cartes de la semaine', cram:'Bachotage', hard:'Cartes difficiles', list:'Révision ciblée'}[s.mode]||'Révision'), s.scope&&s.scope!=='all'?scopeLabel(s.scope):'', 'carte '+(s.done+1)+' sur '+tot].filter(Boolean).join(' · ');
@@ -2993,6 +3002,20 @@ function gradeButtons(c){
   const t=now(); const iv=g=>{ const n=nextSrs(c.srs,g,false); return fmtIvl(n.due-t); };
   if(String(S.prefs.buttons)==='2') return `<div class="grades two"><button class="grade g1" data-act="grade" data-g="1">Raté<small>${iv(1)}</small></button><button class="grade g3" data-act="grade" data-g="3">Réussi<small>${iv(3)}</small></button></div>`;
   return `<div class="grades"><button class="grade g1" data-act="grade" data-g="1">À revoir<small>${iv(1)}</small></button><button class="grade g2" data-act="grade" data-g="2">Difficile<small>${iv(2)}</small></button><button class="grade g3" data-act="grade" data-g="3">Bien<small>${iv(3)}</small></button><button class="grade g4" data-act="grade" data-g="4">Facile<small>${iv(4)}</small></button></div>`;
+}
+// ---------- Après la correction, XamXam classe la carte : bon (« Bien ») ou pas encore (« À revoir ») ----------
+const autoOn = () => String(S.prefs.autoGrade==null?'1':S.prefs.autoGrade)!=='0';
+function autoVerdict(c, cur){
+  if(!c || !autoOn() || !cur.revealed || cur.disc || cur.manual) return null;
+  if(c.type==='qcm'){ if(!(c.answer||[]).length) return null; const p=[...cur.picked]; const ok=p.length===c.answer.length && p.every(x=>c.answer.includes(x)); return {ok, g:ok?3:1}; }
+  const r=cur.res; if(!r || r.frac==null) return null; // réponse dans la tête, ou éléments encore à vérifier
+  const ok=r.frac>=0.85; return {ok, g:ok?3:1};
+}
+const needCheck = (c, cur) => !!c && autoOn() && cur.revealed && !cur.disc && !cur.manual && !!cur.res && cur.res.frac==null;
+function verdictHTML(c, v){
+  const iv=SESS.mode==='srs'?fmtIvl(nextSrs(c.srs, v.g, false).due-now()):'';
+  return `<div class="verdict ${v.ok?'ok':'ko'}" role="status"><strong>${v.ok?'✓ Bon':'✗ Pas encore'}</strong><span>${v.ok?'Classée « Bien »':'Classée « À revoir »'}${iv?' · revient dans '+iv:''}</span></div>
+    <button class="btn btn-primary btn-lg" data-act="grade" data-g="${v.g}">Suivante</button><button class="btn-link" data-act="grade-manual">Pas d'accord ? Choisir moi-même</button>`;
 }
 function reveal(){
   const cur=SESS.cur; if(cur.revealed) return; const c=S.cards[cur.id];
@@ -5248,6 +5271,8 @@ document.addEventListener('click', async e=>{
   switch(act){
     case 'syn-open': openSheet(synSheet); break;
     case 'tri-open': openSheet(triSheet); break;
+    case 'ans-validate': { const cur=SESS&&SESS.cur; if(!cur||!cur.res) break; cur.own=cur.own||[]; cur.res.els.forEach((e,i)=>{ if(e.v==null) cur.own[i]=0; }); cur.res=combineEls(cur.base, cur.ai, cur.own); paintSession(); break; }
+    case 'grade-manual': { const cur=SESS&&SESS.cur; if(cur){ cur.manual=true; paintSession(); } break; }
     case 'ans-el': { const cur=SESS&&SESS.cur; if(!cur||!cur.res||!cur.res.els[+d.i]) break; (cur.own=cur.own||[])[+d.i]=elNext(cur.res.els[+d.i].v); cur.res=combineEls(cur.base, cur.ai, cur.own); paintSession(); break; }
     case 'ans-mode': { S.prefs.ans=d.m; savePrefs(); const live=SESS&&SESS.cur&&!$('#session').hidden; if(live){ if(SESS.cur.rec){ recStop(); SESS.cur.rec=false; } SESS.cur.spoke=false; paintSession(); } else rerender(); break; }
     case 'ans-mic': { const cur=SESS&&SESS.cur; if(!cur) break; const c=S.cards[cur.id]; if(!c) break;
@@ -5647,7 +5672,7 @@ document.addEventListener('keydown', e=>{
   if(e.key==='Escape' && !e.target.closest('input,textarea,select')){ if(UI.sheetStack.length){ closeSheet(); return; } if(!$('#session').hidden){ closeSession(); return; } }
   if(!SESS||!SESS.cur||$('#session').hidden||!$('#sheet').hidden) return;
   if(e.target.closest('input,textarea,select')) return;
-  if(e.key===' '||e.key==='Enter'){ if(!SESS.cur.revealed){ e.preventDefault(); reveal(); } else { e.preventDefault(); grade(3); } }
+  if(e.key===' '||e.key==='Enter'){ if(!SESS.cur.revealed){ e.preventDefault(); reveal(); } else { e.preventDefault(); const c0=S.cards[SESS.cur.id], v=autoVerdict(c0, SESS.cur); if(v) grade(v.g); else if(needCheck(c0, SESS.cur)){ const b=document.querySelector('[data-act="ans-validate"]'); if(b) b.click(); } else grade(3); } }
   else if(SESS.cur.revealed && ['1','2','3','4'].includes(e.key)){ const g=+e.key; if(SESS.mode!=='srs'&&(g===2||g===4)) return; grade(g); }
 });
 document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='hidden'){ writeLocal(); flushAll(); if(EXR) exrSave(); } });
@@ -7258,7 +7283,7 @@ function ansResHTML(c, cur){ const r=cur.res; const n=r.els.length, got=r.els.re
   const lab=r.frac==null?'À vérifier':r.alt?(r.frac?'Juste':'À revoir'):fmtPts(got)+' / '+n+' élément'+(n>1?'s':'');
   return `<div class="ans-res"><div class="spread"><p class="eyebrow">Ta réponse</p><span class="ans-score ${r.frac==null?'unk':r.frac>=0.85?'ok':r.frac>=0.5?'mid':'ko'}">${lab}</span></div>
     <p class="ans-you">${esc(cur.text)}</p>${elsToggleHTML(r.els,'ans-el',0)}
-    <p class="small muted">${cur.aiBusy?'Claude corrige ta réponse…':elsNote(r)}${r.g?' La note conseillée est encadrée.':''}</p></div>`; }
+    <p class="small muted">${cur.aiBusy?'Claude corrige ta réponse…':elsNote(r)}${r.g&&(!autoOn()||cur.manual)?' La note conseillée est encadrée.':''}</p></div>`; }
 function ansSugg(html, cur){ const g=cur&&cur.res&&cur.res.g; return g?html.replace('class="grade g'+g+'"','class="grade g'+g+' sugg"'):html; }
 
 // ---------- Examen blanc : un sujet tiré de mes cartes, passé avec le moteur d'examen ----------
