@@ -621,6 +621,8 @@ button.kpi:disabled{opacity:1;cursor:default}
 .xh-lazy{margin:0;font-size:.8125rem;opacity:.85}
 .rap-cor{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:12px;background:var(--surface2)}
 .flow-card{border:2px solid var(--accent)!important}
+.upd-bar{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:14px;background:var(--surface);border:2px solid var(--accent);box-shadow:0 8px 24px rgba(0,0,0,.25);font-weight:700;font-size:.9375rem}
+@media (min-width:900px){.upd-bar{left:auto;right:24px;bottom:24px;max-width:420px}}
 .qcm-hidden{display:flex;flex-direction:column;gap:8px;margin-top:12px;padding:12px 14px;border-radius:12px;border:1px dashed var(--line2);background:var(--surface2)}
 .qcm-you{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--surface2)}
 .qcm-you .eyebrow{display:block;margin-bottom:2px}
@@ -2013,7 +2015,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 76; // à changer avec VERSION dans sw.js
+const APP_VER = 77; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3912,6 +3914,28 @@ function examToCards(e, only){
 // rangé dans un gist secret du compte GitHub de l'étudiant. La clé (jeton « gist ») reste sur l'appareil.
 // Les fichiers (PDF, photos…) ne sont pas synchronisés : seulement le texte (cartes, notes, examens, résultats).
 let SWREG=null; function swUpdate(){ try{ if(SWREG) SWREG.update().catch(()=>{}); }catch{} }
+// ---------- Mise à jour : comparer avec la version en ligne et la prendre tout de suite ----------
+const UPD={latest:0, checking:false, last:0};
+const appBusy = () => !!SESS || UI.sheetStack.length>0 || (typeof EXR!=='undefined'&&EXR&&!EXR.done) || (typeof ITR!=='undefined'&&!!ITR);
+async function verCheck(auto){
+  if(UPD.checking || navigator.onLine===false || (auto && now()-UPD.last<2*MIN)) return;
+  UPD.checking=true; UPD.last=now();
+  try{ const r=await fetch('sw.js?nc='+now(), {cache:'no-store'}); const m=(await r.text()).match(/xamxam-v(\d+)/); UPD.latest=m?+m[1]:0; }
+  catch{ UPD.checking=false; if(!auto) toast('Pas de connexion : la mise à jour se fera dès que tu seras en ligne.', 3600); return; }
+  UPD.checking=false;
+  if(UPD.latest<=APP_VER){ if(!auto) toast('XamXam est à jour : version '+APP_VER+'.', 3000); return; }
+  const [lv, lt]=String(lsGet('xamxam.upd')||'').split(':'); // une seule tentative automatique par version toutes les 10 minutes
+  if(auto && (+lv===UPD.latest && now()-(+lt||0)<10*MIN || appBusy())){ updBar(); return; }
+  lsSet('xamxam.upd', UPD.latest+':'+now()); hardUpdate();
+}
+async function hardUpdate(){
+  toast('Mise à jour de XamXam vers la version '+UPD.latest+'…', 3000);
+  try{ if(SWREG) await SWREG.update(); }catch{}
+  try{ for(const k of await caches.keys()) if(/^xamxam-v\d+$/.test(k)) await caches.delete(k); }catch{}
+  setTimeout(()=>location.reload(), 400);
+}
+function updBar(){ if(!UPD.latest || $('#updBar')) return; const d=document.createElement('div'); d.id='updBar'; d.className='upd-bar'; d.setAttribute('role','status');
+  d.innerHTML=`<span>Nouvelle version de XamXam : ${UPD.latest}</span><button class="btn btn-primary btn-sm" data-act="upd-now">Mettre à jour</button>`; document.body.appendChild(d); }
 const GS={ token:lsGet('xamxam.gh')||'', gist:lsGet('xamxam.gist')||'', login:lsGet('xamxam.ghlogin')||'', last:+(lsGet('xamxam.synced')||0), busy:false, err:'', timer:null, applying:false };
 const GS_FILE='xamxam-sync.json';
 async function gfetch(url, opt){ const ctl=new AbortController(); const to=setTimeout(()=>ctl.abort(), 30000); try{ return await fetch(url, {...opt, signal:ctl.signal}); } finally{ clearTimeout(to); } }
@@ -3985,7 +4009,7 @@ async function gsSync(manual){
     const g=await gh('GET','/gists/'+GS.gist); const f=g.files&&g.files[GS_FILE];
     let text=f?(f.truncated?await (await gfetch(f.raw_url,{cache:'no-store'})).text():f.content):''; GS.ver=(g.history&&g.history[0]&&g.history[0].version)||GS.ver;
     let changed=false;
-    if(text){ const d=JSON.parse(text); if(d&&d.app==='xamxam'){ GS.otherVer=+d.appv||0; if(GS.otherVer>APP_VER) swUpdate(); GS.applying=true; changed=applyRemote(d); writeLocal(); GS.applying=false; } }
+    if(text){ const d=JSON.parse(text); if(d&&d.app==='xamxam'){ GS.otherVer=+d.appv||0; if(GS.otherVer>APP_VER){ swUpdate(); verCheck(true); } GS.applying=true; changed=applyRemote(d); writeLocal(); GS.applying=false; } }
     try{ if(await gsFiles()) changed=true; }catch{}
     const mine=JSON.stringify(syncSnapshot());
     if(mine!==text){ const res=await gh('PATCH','/gists/'+GS.gist,{files:{[GS_FILE]:{content:mine}}}); GS.ver=(res.history&&res.history[0]&&res.history[0].version)||GS.ver; clearTimeout(GS.verify); GS.verify=setTimeout(gsCheck, 4000); }
@@ -4028,7 +4052,8 @@ function ago(t){ const m=Math.round((now()-t)/MIN); if(m<1) return "à l'instant
 function gsPanel(){
   const on=GS.token&&GS.gist;
   return `<section class="panel stack" id="gsPanel"><h3>Synchroniser mes appareils</h3>
-   <p class="small muted">Version de XamXam sur cet appareil : <strong>v${APP_VER}</strong>. Elle se met à jour toute seule.</p>
+   <p class="small muted">Version de XamXam sur cet appareil : <strong>v${APP_VER}</strong>. Elle se met à jour toute seule dès que tu l'ouvres avec internet.</p>
+   <button class="btn btn-soft" data-act="upd-check">Rechercher une mise à jour</button>
    ${on?`<p class="small">Relié au compte GitHub <strong>${esc(GS.login||'?')}</strong>. ${GS.busy?'Synchronisation…':GS.last?'Dernière synchronisation : '+ago(GS.last)+'.':''}</p>
      <p class="small muted">Tes cartes, le statut de tes leçons, tes notes, tes documents (PDF, photos, fichiers), tes examens et tes réglages sont mis en commun avec tes autres appareils dès qu'il y a internet. Les documents de plus de 5 Mo restent sur l'appareil où tu les as ajoutés.</p>
      <div class="row"><button class="btn btn-soft" style="flex:1" data-act="gs-now" ${GS.busy?'disabled':''}>Synchroniser maintenant</button><button class="btn" style="flex:1" data-act="gs-off">Déconnecter</button></div>`
@@ -4048,7 +4073,7 @@ function gsPanel(){
 function gsMini(){ if(!PWA) return '';
   if(!GS.token||!GS.gist) return `<button class="btn btn-ghost gs-mini" id="gsMini" data-act="tab" data-tab="me">Relier ton téléphone et ton ordinateur (Moi → Synchroniser)</button>`;
   if(GS.err) return `<button class="btn btn-ghost gs-mini warn" id="gsMini" data-act="gs-now">Synchronisation en échec · toucher pour réessayer</button>`;
-  const old=GS.otherVer&&GS.otherVer<APP_VER?` · un autre appareil a encore la v${GS.otherVer}`:'';
+  const old=GS.otherVer&&GS.otherVer<APP_VER?` · ton autre appareil était en v${GS.otherVer} à sa dernière synchro : ouvre XamXam dessus pour le mettre à jour`:'';
   return `<button class="btn btn-ghost gs-mini" id="gsMini" data-act="gs-now">v${APP_VER} · ${GS.busy?'Synchronisation…':GS.last?'Synchronisé '+ago(GS.last):'Synchroniser maintenant'}${old}</button>`; }
 function gsPaint(){ const el=$('#gsPanel'); if(el) el.outerHTML=gsPanel(); const m=$('#gsMini'); if(m) m.outerHTML=gsMini(); }
 
@@ -5499,6 +5524,8 @@ document.addEventListener('click', async e=>{
     case 'lesson-cards': genFromLesson(d.id, null, UI.lastLesson||''); break;
     case 'gen-for': genFromLesson(d.id); break;
     case 'edit-card': openEditor(d.id||null, d.chap||(UI.tab==='rev'&&UI.rev.scope.startsWith('c:')?UI.rev.scope.slice(2):''), d.type); break;
+    case 'upd-check': verCheck(false); break;
+    case 'upd-now': { const b=$('#updBar'); if(b) b.remove(); hardUpdate(); break; }
     case 'sheet-back': audStop(); closeSheet(); break;
     case 'ready-add': try{ const n=await readyAdd(d.id); toast(n?n+' cartes ajoutées. Elles arrivent peu à peu dans tes révisions du jour.':'Déjà dans tes révisions', 4000); }catch{ toast('Pas de connexion : réessaie avec internet.'); } paintSheet(true); rerender(); break;
     case 'ready-learned': { if(statusOf(d.id)<2) setStatus(d.id,2); let n=0; try{ n=await readyAdd(d.id); }catch{ toast('Leçon marquée « Appris ». Pas de connexion : ajoute ses cartes plus tard.', 4000); updateDueDot(); paintSheet(true); rerender(); break; }
@@ -8515,13 +8542,14 @@ if(PWA){
   if('serviceWorker' in navigator){
     const hadCtrl=!!navigator.serviceWorker.controller; let reloaded=false;
     navigator.serviceWorker.register('sw.js').then(reg=>{ SWREG=reg; setInterval(swUpdate, 15*MIN); }).catch(()=>{});
+    setTimeout(()=>verCheck(true), 4000); setInterval(()=>verCheck(true), 30*MIN);
     navigator.serviceWorker.addEventListener('controllerchange', ()=>{
       if(!hadCtrl||reloaded) return;
       const busy=()=>!!SESS || UI.sheetStack.length>0 || (typeof EXR!=='undefined'&&EXR&&!EXR.done) || (typeof ITR!=='undefined'&&!!ITR);
       const go=()=>{ if(reloaded) return; reloaded=true; location.reload(); };
       if(!busy()) go(); else { toast('Nouvelle version de XamXam : elle s\'installe dès que tu reviens à l\'accueil.', 4500); const iv=setInterval(()=>{ if(!busy()){ clearInterval(iv); go(); } }, 3000); }
     });
-    document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible') swUpdate(); });
+    document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible'){ swUpdate(); verCheck(true); } });
   }
   // L'accueil se rafraîchit tout seul (nouveau jour, cartes qui deviennent à revoir)
   setInterval(()=>{ if(document.visibilityState!=='visible' || SESS || UI.sheetStack.length) return; if(UI.tab==='home') render(); }, 3*MIN);
