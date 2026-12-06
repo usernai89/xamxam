@@ -1447,7 +1447,7 @@ const FONTS = {
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
 const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et rappel à venir', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', rappels:'Rappels du jour', learn:'Leçons à apprendre', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', eng:'Anglais médical', cas:'Cas cliniques', img:"Analyse d'images", exo:'Exercices de calcul', edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
-const DEFAULT_PREFS = {t:0, name:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', qcmRecall:'1',
+const DEFAULT_PREFS = {t:0, name:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
 
@@ -2015,7 +2015,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 77; // à changer avec VERSION dans sw.js
+const APP_VER = 78; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2096,7 +2096,6 @@ const RAP_MAX=[8,12,15]; // cartes au plus dans un rappel : 1er, 2e, ensuite
 function rapPick(id){ // cartes d'un rappel : peu, ciblées, du général au détail ; la profondeur suit le rappel (1 : en gros ; 2 : + en profondeur ; ensuite tout)
   const all=liveCards('c:'+id), mx=rapMaxLvl(id), est=lvlEst(all), L=c=>[1,2,3].includes(c.lvl)?c.lvl:(est.get(c.id)||2), none=all.filter(c=>![1,2,3].includes(c.lvl)).length;
   let pool=all.filter(c=>L(c)<=mx);
-  if(mx===1){ const o=pool.filter(c=>c.type!=='qcm'); if(o.length) pool=o; } // rappel 1 : de mémoire, sans QCM
   if(!pool.length && all.length){ const m=Math.min(...all.map(L)); pool=all.filter(c=>L(c)===m); }
   const hard=c=>mx>1 && c.srs && c.srs.state!=='new' && (c.srs.lastGrade===1 || c.srs.lapses>0);
   const pick=[], seen=new Set(), take=c=>{ if(!seen.has(c.id)){ seen.add(c.id); pick.push(c); } };
@@ -2105,7 +2104,7 @@ function rapPick(id){ // cartes d'un rappel : peu, ciblées, du général au dé
     const g=new Map(); pool.filter(c=>L(c)===lv && !seen.has(c.id)).sort((a,b)=>(a.created||0)-(b.created||0)).forEach(c=>{ const k=objKey(c); if(!g.has(k)) g.set(k,[]); g.get(k).push(c); });
     const qs=[...g.values()]; for(let i=0; qs.some(q=>i<q.length); i++) qs.forEach(q=>{ if(i<q.length) take(q[i]); });
   }
-  const cards=pick.slice(0, RAP_MAX[Math.min(mx,3)-1]).sort((a,b)=>L(a)-L(b)).sort((a,b)=>(a.type==='qcm')-(b.type==='qcm')); // questions ouvertes d'abord, QCM à la fin
+  const cards=pick.slice(0, RAP_MAX[Math.min(mx,3)-1]).sort((a,b)=>L(a)-L(b));
   return {cards, mx, none, n:all.length, hard:cards.filter(hard).length};
 }
 function rapLabel(id){ const k=((rapOf(id)||{}).n||0)+1, mx=rapMaxLvl(id); return 'Rappel '+k+' · '+(mx===1?'en gros':mx===2?'lectures 1 et 2':'toutes les lectures'); }
@@ -2210,9 +2209,9 @@ function flowDoneHTML(s){ if(!(UI.flow&&UI.flow.on) || s.rap || s.tmp) return ''
   return `<section class="panel stack flow-card"><p class="eyebrow">Ta journée · ${x.k==='end'?'dernière étape faite':'étape suivante'}</p><h2 style="margin:0">${x.k==='end'?"Tout est fait pour aujourd'hui":esc(flowLabel(x))}</h2><button class="btn btn-primary btn-lg" data-act="flow-next">${x.k==='end'?'Terminer ma journée':'Continuer ma journée'}</button><button class="btn btn-ghost" data-act="flow-stop">Je m'arrête là</button></section>`; }
 function flowBanner(id){ if(!(UI.flow&&UI.flow.on&&UI.flow.learnId===id)) return ''; const st=statusOf(id), has=Object.values(S.cards).some(c=>c.chap===id&&!c.tmp);
   return `<section class="panel stack flow-card"><p class="eyebrow">Ta journée · découvrir cette leçon</p>${st>=2?'<p style="margin:0"><strong>Leçon apprise ✓</strong> Ses cartes et ses rappels commencent.</p>':`<ol class="small" style="margin:0;padding-left:18px"><li>Lis les grandes lignes : ${has?'ta fiche en lecture 1, ou tes notes':'tes notes'}.</li><li>Marque la leçon « Appris » quand c'est fait.</li></ol>`}
-   <div class="row">${st<2&&has?`<button class="btn btn-soft" style="flex:1" data-act="fiche-open" data-id="${id}">Ma fiche · lecture 1</button>`:''}${st>=2&&has?`<button class="btn btn-soft" style="flex:1" data-act="fb-open" data-id="${id}" data-lv="1">Feuille blanche</button>`:''}<button class="btn ${st>=2?'btn-primary':''}" style="flex:1" data-act="flow-next">Continuer ma journée</button></div></section>`; }
+   <div class="row">${st<2&&has?`<button class="btn btn-soft" style="flex:1" data-act="fiche-open" data-id="${id}">Ma fiche · lecture 1</button>`:''}${st>=2?`<button class="btn btn-soft" style="flex:1" data-act="qnow-open" data-id="${id}">QCM maintenant</button>`:''}<button class="btn ${st>=2?'btn-primary':''}" style="flex:1" data-act="flow-next">Continuer ma journée</button></div></section>`; }
 // ---------- De mémoire d'abord : le QCM fait reconnaître, la feuille blanche oblige à retrouver ----------
-const qcmRecallOn = () => String(S.prefs.qcmRecall==null?'1':S.prefs.qcmRecall)!=='0';
+const qcmRecallOn = () => String(S.prefs.qcmRecall==null?'0':S.prefs.qcmRecall)==='1'; // facultatif (Moi) : par défaut, les propositions tout de suite
 function qcmHiddenHTML(cur){
   return `<div class="qcm-hidden"><p class="eyebrow" style="margin:0">De mémoire d'abord</p><p style="margin:0">Réponds sans voir les propositions : dans ta tête, ou écris-le. Ensuite seulement, coche.</p>
     <textarea id="qcmRecall" data-input="qcm-recall" rows="2" placeholder="Ta réponse de mémoire (facultatif)">${esc(cur.recall||'')}</textarea></div>`;
@@ -2237,9 +2236,23 @@ function fbSheet(){
   return top+head+`<section class="panel stack" style="text-align:center;gap:6px"><p class="eyebrow">Ton rappel de mémoire</p><p class="score">${R.pct}<small> %</small></p><p class="small" style="margin:0">${fmtPts(R.got)} élément${R.got>1?'s':''} retrouvé${R.got>1?'s':''} sur ${R.tot}, sans rien regarder.</p></section>
    ${miss.length?`<section class="panel stack"><h3 style="margin:0">Ce qui t'a échappé · ${plural(miss.length,'carte')}</h3><ol class="fiche-l">${miss.map(x=>`<li class="fiche-it"><div class="fiche-q"><strong>${esc(plain(x.c.front))}</strong></div><ul class="ans-els">${x.els.map(e=>`<li class="${e.v===1?'ok':e.v?'mid':'ko'}"><span>${e.v===1?'Trouvé':e.v?'En partie':'Oublié'}</span>${esc(e.t)}</li>`).join('')}</ul></li>`).join('')}</ol></section>`
      :'<section class="panel"><p style="margin:0"><strong>Tout y est.</strong> Bravo !</p></section>'}
-   <section class="panel stack"><p class="small muted" style="margin:0">Relis ce qui t'a échappé. Les QCM viennent après : ils servent à repérer les pièges, pas à apprendre.</p>
+   <section class="panel stack"><p class="small muted" style="margin:0">Relis ce qui t'a échappé.</p>
    ${F.rap?`<button class="btn btn-primary btn-lg" data-act="fb-done">Garder ce score pour le rappel</button>`:`<button class="btn btn-primary btn-lg" data-act="sheet-back">Terminé</button>`}
    <button class="btn btn-ghost" data-act="fb-again">Recommencer la feuille blanche</button></section>`;
+}
+// ---------- Juste après avoir appris la leçon : les QCM tout de suite, c'est là que ça fixe le mieux ----------
+const lessonQcms = id => Object.values(S.cards).filter(c=>c.chap===id && c.type==='qcm' && !c.tmp && !c.suspended && (c.answer||[]).length && (c.choices||[]).length);
+const learnedToday = id => statusOf(id)===2 && ((S.progress[id]||{}).t||0)>=dayStart(now()) && !((rapOf(id)||{}).n);
+function qnowHTML(id){
+  const n=lessonQcms(id).length;
+  return `<section class="panel stack qnow"><p style="margin:0"><strong>Tu viens d'apprendre cette leçon :</strong> fais les QCM tout de suite. C'est maintenant que ça fixe le mieux, bien plus que le lendemain.</p>
+    ${n?`<button class="btn btn-primary btn-lg" data-act="qnow-go" data-id="${id}">QCM maintenant · ${plural(n,'question')}</button>`:''}
+    <button class="btn ${n?'btn-soft':'btn-primary btn-lg'}" data-act="qnow-ai" data-id="${id}">${n?'Plus de QCM avec Claude (sans enregistrer)':'QCM maintenant, préparés par Claude'}</button></section>`;
+}
+function qnowSheet(){
+  const id=UI.qnow, c=CH[id]; if(!c) return sheetTop('QCM')+'<p>Leçon introuvable.</p>';
+  const r=rapOf(id);
+  return sheetTop('Leçon apprise')+`<div class="stack" style="gap:4px"><p class="eyebrow">Découverte faite ✓${r&&r.due?' · 1er rappel '+esc(rapWhen(r.due)):''}</p><h2 style="margin:0">${esc(c.title)}</h2></div>${qnowHTML(id)}<button class="btn btn-ghost" data-act="sheet-back">Plus tard</button>`;
 }
 function cardListGrouped(list, grouped){ // liste des cartes d'une leçon, rangée par niveau de lecture
   if(!grouped) return list.map(cardRow).join('');
@@ -2605,7 +2618,7 @@ function chapterSheet(id){
    <div class="seg" role="group" aria-label="Où en es-tu ?">${STATUS.map((l,i)=>`<button data-act="set-status" data-id="${id}" data-s="${i}" aria-pressed="${st===i}">${l}</button>`).join('')}</div>
    ${(()=>{ const held=cards.filter(isHeld).length, live=cards.length-held;
      return `<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}" ${live?'':'disabled'}>${live?'Réviser cette leçon · '+plural(live,'carte'):'Pas encore de carte à réviser'}</button>${held?`<p class="small muted" style="margin:0">${plural(held,'carte en attente','cartes en attente')} : ${held>1?'elles entreront':'elle entrera'} dans tes révisions quand tu marqueras cette leçon « Appris ».</p>`:''}`; })()}
-   ${statusOf(id)===2&&rapOf(id)&&!rapOf(id).n&&cards.some(x=>!x.tmp)?`<section class="panel stack fb-hint"><p style="margin:0"><strong>Ancre ta leçon :</strong> écris de mémoire ce que tu retiens, avant tout QCM.</p><button class="btn btn-soft" data-act="fb-open" data-id="${id}" data-lv="1">Feuille blanche · 5 min</button></section>`:''}
+   ${learnedToday(id)?qnowHTML(id):''}
    ${cards.some(x=>!x.tmp)?`<button class="btn btn-soft" data-act="fiche-open" data-id="${id}">Ma fiche · lecture 1, 2, 3</button>`:''}
    ${rapChapPanel(id)}
    <section class="panel"><div class="section-title"><h3>Mes notes</h3><div class="row" style="gap:4px"><button class="btn btn-ghost" data-act="imp-lesson" data-id="${id}">Importer</button><button class="btn btn-ghost" data-act="note-edit" data-id="${id}">${note?'Modifier':'Écrire'}</button></div></div>
@@ -2847,7 +2860,7 @@ function appearancePanel(){
    <div class="field"><span>Animation des cartes</span>${seg('anim',[['flip','Retourner'],['fade','Fondu'],['none','Aucune']])}</div>
    <div class="field"><span>Boutons de réponse</span>${seg('buttons',[['4','4 boutons'],['2','2 boutons']])}</div>
    <div class="field"><span>Après la correction <span class="field-hint">QCM et réponses écrites ou à l'oral</span></span>${seg('autoGrade',[['1','XamXam classe la carte'],['0','Je choisis moi-même']])}</div>
-   <div class="field"><span>QCM <span class="field-hint">répondre de mémoire avant de voir les propositions</span></span>${seg('qcmRecall',[['1','De mémoire d\'abord'],['0','Propositions tout de suite']])}</div>
+   <div class="field"><span>QCM <span class="field-hint">répondre de mémoire avant de voir les propositions</span></span>${seg('qcmRecall',[['0','Propositions tout de suite'],['1','De mémoire d\'abord']])}</div>
    <div class="preview-card"><p class="eyebrow" style="margin-bottom:6px">Aperçu</p><div class="flash" style="min-height:0"><div class="front">Quel est le vecteur du paludisme ?</div><div class="divider"></div><div class="rt">L'anophèle <strong>femelle</strong>.</div><div class="hintbox"><p class="eyebrow">Pour retenir</p><p>Seule la femelle pique : elle a besoin de sang pour ses œufs.</p></div></div></div>
   </section>`;
 }
@@ -2965,7 +2978,7 @@ function startSession(mode, scope, opt){
     if(mode==='recent'){ const lim=t-7*DAY; cards=cards.filter(c=>(c.created||0)>lim); }
     if(mode==='list'){ const ids=new Set(opt.ids||[]); cards=Object.values(S.cards).filter(c=>ids.has(c.id)&&!c.tmp&&!c.suspended&&inScope(c,scope)); } // liste choisie : même les cartes en attente (rien n'est programmé)
     queue=(mode==='list'&&opt.ordered)?(ok=>(opt.ids||[]).filter(id=>ok.has(id)))(new Set(cards.map(c=>c.id))):byLvl(shuffle(cards.slice())).map(x=>x.id); // rappel : l'ordre choisi (général → détail)
-    SESS={mode, scope, queue, later:[], done:0, ok:0, start:t, shown:0, total:queue.length, missed:[], seen:new Set()}; if(opt.rap) SESS.rap=opt.rap;
+    SESS={mode, scope, queue, later:[], done:0, ok:0, start:t, shown:0, total:queue.length, missed:[], seen:new Set()}; if(opt.rap) SESS.rap=opt.rap; if(opt.qnow) SESS.qnow=true;
   }
   if(!SESS.queue.length && !SESS.later.length){ toast('Rien à réviser dans cette sélection.'); SESS=null; return; }
   $('#session').hidden=false; document.body.style.overflow='hidden'; histSync();
@@ -3020,7 +3033,7 @@ function paintSession(anim){
     : needCheck(c, cur) ? `<p class="small muted" style="margin:0;text-align:center">${cur.aiBusy?'Claude corrige ta réponse…':'Touche les éléments en gris pour dire si tu les avais, puis valide : XamXam classe la carte.'}</p><button class="btn btn-primary btn-lg" data-act="ans-validate">Valider ma correction</button><button class="btn-link" data-act="grade-manual">Choisir moi-même</button>`
     : ansSugg(gradeButtons(c), cur);
   const tot=Math.max(s.done+1, s.done+(s.mode==='srs'?r.nw+r.lrn+r.rev:r.n));
-  const where=[s.tmp?'Test de la leçon, rien n\'est enregistré':s.rap?rapLabel(s.rap):({srs:'Révisions du jour', recent:'Cartes de la semaine', cram:'Bachotage', hard:'Cartes difficiles', list:'Révision ciblée'}[s.mode]||'Révision'), s.scope&&s.scope!=='all'?scopeLabel(s.scope):'', 'carte '+(s.done+1)+' sur '+tot].filter(Boolean).join(' · ');
+  const where=[s.tmp?'Test de la leçon, rien n\'est enregistré':s.rap?rapLabel(s.rap):s.qnow?'QCM juste après la leçon':({srs:'Révisions du jour', recent:'Cartes de la semaine', cram:'Bachotage', hard:'Cartes difficiles', list:'Révision ciblée'}[s.mode]||'Révision'), s.scope&&s.scope!=='all'?scopeLabel(s.scope):'', 'carte '+(s.done+1)+' sur '+tot].filter(Boolean).join(' · ');
   const kind=c.type==='qcm'?'QCM':c.type==='cloze'?'Texte à trous':c.img?'Image à identifier':am?'Question à rédiger':'Question';
   $('#sessIn').innerHTML=`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Quitter la révision">${I.x}</button><div class="sess-bar"><i style="width:${prog}%"></i></div>${counter}${s.undo?'<button class="icon-btn" data-act="sess-undo" aria-label="Annuler la dernière note" title="Annuler la dernière note" style="font-size:1.25rem">↶</button>':''}</div>
    <p class="sess-where">${esc(where)}</p>
@@ -5360,7 +5373,7 @@ document.addEventListener('click', async e=>{
     case 'bl-hard-open': UI.bl.hard=true; if(UI.bl.n<40) UI.bl.n=40; openSheet(blSheet); break;
     case 'plan-open': openSheet(planSheet); break;
     case 'exo-open': openSheet(exoSheet); break;
-    case 'ant-open': ANT.rap=null; antOpen(d.id); break;
+    case 'ant-open': ANT.rap=null; antMode(false); antOpen(d.id); break;
     case 'ant-go': antGo(); break;
     case 'ant-copy': if(!ANT.text.trim()){ toast('Colle d\'abord le texte de ton cours.'); break; } await copyText(antPrompt()); toast('Consigne copiée : colle-la dans Claude, puis colle sa réponse ici.', 3600); break;
     case 'ant-parse': { const res=parseLoose(ANT.paste); if(!res.length){ toast("Je n'ai trouvé aucune carte dans ce texte. Colle toute la réponse de l'IA."); break; } ANT.cards=res; ANT.cardsFor=ANT.chap; ANT.paste=''; antStart(res); break; }
@@ -5444,7 +5457,7 @@ document.addEventListener('click', async e=>{
       S.custom.push({id:uid('x'), sub:UI.addSub, title:t.trim(), created:now(), t:now()}); saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Leçon ajoutée'); break; }
     case 'del-chap': armConfirm(a,'Confirmer la suppression',()=>{ const c=S.custom.find(x=>x.id===d.id); if(c){ c.del=true; c.t=now(); }
       Object.values(S.cards).filter(x=>x.chap===d.id).forEach(x=>{ x.chap=''; saveCard(x); }); saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Leçon supprimée (ses cartes sont gardées sans leçon)'); }); break;
-    case 'learn-done': { if(!CH[d.id]) break; setStatus(d.id, 2); rapStart(d.id); updateDueDot(); rerender(); toast('« '+CH[d.id].title+' » : découverte faite. 1er rappel '+rapWhen(rapOf(d.id).due)+'.', 3200); break; }
+    case 'learn-done': { if(!CH[d.id]) break; setStatus(d.id, 2); rapStart(d.id); updateDueDot(); rerender(); UI.qnow=d.id; openSheet(qnowSheet); break; }
     case 'goal-open': openSheet(goalSheet); break;
     case 'goal-set': S.prefs.goal=d.g; savePrefs(); paintSheet(true); rerender(); break;
     case 'xh-day': { const el=$('#xhDay'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); break; }
@@ -5497,7 +5510,10 @@ document.addEventListener('click', async e=>{
     case 'fb-again': if(UI.fb){ UI.fb.res=null; UI.fb.text=''; paintSheet(); } break;
     case 'fb-done': { const F=UI.fb; if(!F||!F.res) break; const miss=F.res.items.filter(x=>x.frac<0.85).map(x=>x.c); UI.rap=UI.rap&&UI.rap.id===F.id?UI.rap:{id:F.id, ms:''}; rapRecord(F.id, F.res.pct, F.res.items.length, miss);
       if(UI.sheetStack[UI.sheetStack.length-1]===fbSheet) UI.sheetStack.pop(); if(UI.sheetStack[UI.sheetStack.length-1]!==rapSheet) UI.sheetStack.push(rapSheet); paintSheet(); toast('Score de la feuille blanche : '+F.res.pct+' %.', 2600); break; }
-    case 'rap-test': { const id=UI.rap&&UI.rap.id; if(!id) break; ANT.rap=id; antOpen(id); break; }
+    case 'qnow-open': UI.qnow=d.id; openSheet(qnowSheet); break;
+    case 'qnow-go': { const ids=lessonQcms(d.id).map(c=>c.id); if(!ids.length) break; UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+d.id, {ids, qnow:true}); break; }
+    case 'qnow-ai': ANT.rap=null; antMode(true); antOpen(d.id); break;
+    case 'rap-test': { const id=UI.rap&&UI.rap.id; if(!id) break; ANT.rap=id; antMode(false); antOpen(id); break; }
     case 'rap-back': { const tmp=SESS&&SESS.tmp, st=SESS&&SESS.rapStack; closeSession(); if(tmp) UI.sheetStack=UI.sheetStack.filter(f=>f!==antSheet); else if(st) UI.sheetStack=st;
       if(UI.sheetStack[UI.sheetStack.length-1]!==rapSheet) UI.sheetStack.push(rapSheet); paintSheet(); break; }
     case 'rap-done': { const R=UI.rap; if(!R||!CH[R.id]) break; const r=rapOf(R.id)||{n:0, hist:[], ms:''}, n=r.n+1, ms=String(R.ms||'').trim(), sc=R.sc!=null?R.sc:null, due=rapNext(n, sc);
@@ -5506,7 +5522,7 @@ document.addEventListener('click', async e=>{
       toast('Rappel '+n+' fait. Prochain rappel '+rapWhen(due).replace(/\.$/,'')+'.'+(left?' Encore '+plural(left,'rappel')+" aujourd'hui.":'')+(rapMastered(R.id)?' Tu peux marquer cette leçon « Maîtrisé ».':''), 4200); if(UI.flow&&UI.flow.on){ UI.flow.msg='Rappel '+n+' fait'; openSheet(flowNextSheet); } break; }
     case 'learn-all': UI.learnAll=!UI.learnAll; rerender(); break;
     case 'set-status': { const old=statusOf(d.id), s=+d.s; setStatus(d.id, s); if(UI.flow&&UI.flow.learnId===d.id&&s>=2) UI.flow.learned=true;
-      if(s===2 && old<2 && !(rapOf(d.id)&&rapOf(d.id).due)){ rapStart(d.id); toast('Découverte faite : 1er rappel '+rapWhen(rapOf(d.id).due)+'.', 3200); }
+      if(s===2 && old<2 && !(rapOf(d.id)&&rapOf(d.id).due)){ rapStart(d.id); UI.qnow=d.id; UI.sheetStack.push(qnowSheet); } // juste après avoir appris : les QCM tout de suite
       updateDueDot(); paintSheet(true); rerender(); break; }
     case 'note-edit': { const v=$('#noteView'), ta=$('#noteEdit'), mo=$('#noteMore'); if(ta.hidden){ ta.hidden=false; v.hidden=true; if(mo) mo.hidden=true; a.textContent='Terminé'; ta.focus(); } else paintSheet(true); break; }
     case 'note-read': UI.chapId=d.id; openSheet(noteReadSheet); break;
@@ -8139,9 +8155,8 @@ function rapSheet(){
      <p class="small muted" style="margin:0">Sans relire avant : apprendre, c'est restituer. Des erreurs aux premiers rappels, c'est normal : elles montrent quoi travailler.</p>
      ${mine?`<p class="small" style="margin:0"><strong>Rappel ${k} : ${plural(mine,'carte')}${P.n>mine?' sur '+P.n:''}</strong>${mx===1?', les grandes lignes de chaque objectif. Les détails viendront aux rappels suivants.':mx===2?(P.hard?' : tes erreurs d\'abord, puis':',')+' les lectures 1 et 2. Les détails viendront au rappel 3.':(P.hard?' : tes erreurs d\'abord, puis':',')+' un tour de chaque objectif, du général au détail.'}</p>`:''}
      ${P.none&&mx<3?`<p class="small muted" style="margin:0">${plural(P.none,'carte sans niveau de lecture','cartes sans niveau de lecture')} : niveau estimé par l'appli. <button class="btn-link" data-act="cls-open" data-id="${id}">Les classer avec Claude (facultatif)</button></p>`:''}
-     ${P.n?`<button class="btn ${sc==null?'btn-primary':'btn-soft'} btn-lg" data-act="fb-open" data-id="${id}" data-lv="${mx}" data-rap="1">Feuille blanche · 5 min</button><p class="small muted" style="margin:0">De mémoire d'abord. Ensuite tes cartes : questions ouvertes, les QCM à la fin.</p>`:''}
-     <div class="row">${mine?`<button class="btn btn-soft" style="flex:1" data-act="rap-cards">Mes cartes (${mine})</button>`:''}<button class="btn btn-soft" style="flex:1" data-act="rap-test">Me tester (Claude)</button></div>
-     <details class="rap-self"${sc!=null&&R.cnt==null?' open':''}><summary class="small">Sur papier (feuille ou QCM) : je note mon score</summary>
+     <div class="row">${mine?`<button class="btn ${sc==null?'btn-primary':'btn-soft'}" style="flex:1" data-act="rap-cards">Mes cartes (${mine})</button>`:''}<button class="btn btn-soft" style="flex:1" data-act="rap-test">Me tester (Claude)</button></div>
+     <details class="rap-self"${sc!=null&&R.cnt==null?' open':''}><summary class="small">Feuille blanche ou QCM sur papier : je note mon score</summary>
        <div class="chips" style="margin-top:8px">${[20,40,60,80,100].map(v=>`<button class="chip" data-act="rap-score" data-v="${v}" aria-pressed="${sc===v&&R.cnt==null}">${v} %</button>`).join('')}</div></details>
      ${sc!=null?`<p style="margin:0"><strong>Score : ${sc} %</strong>${R.cnt?' sur '+plural(R.cnt,'carte'):''}</p>`:''}
    </section>
@@ -8170,7 +8185,7 @@ function rapMethodSheet(){
     <ol class="rap-steps">
      <li><strong>Découverte.</strong> Comprends les grands concepts de la leçon, sans viser tout le détail ni empiler les sources. Puis marque-la « Appris ».</li>
      <li><strong>Rappels programmés.</strong> XamXam les place demain, puis dans 3, 7, 14 et 30 jours, avant l'examen si tu as fixé sa date. Sous 50 %, le rappel suivant revient au bout de 2 jours.</li>
-     <li><strong>De mémoire d'abord, QCM ensuite.</strong> Le QCM te fait reconnaître la réponse ; la feuille blanche et les questions ouvertes t'obligent à la retrouver, et c'est ça qui fixe. Les QCM viennent après, pour les pièges.</li>
+     <li><strong>QCM juste après avoir appris.</strong> Dès que tu termines une leçon, fais ses QCM tout de suite : tu vois ce qui est fixé et tu lèves les ambiguïtés pendant que c'est frais. Le lendemain, c'est plus dur.</li>
      <li><strong>Peu de cartes, du général au détail.</strong> Rappel 1 : 8 cartes au plus, les grandes lignes de chaque objectif (lecture 1). Rappel 2 : 12 au plus, tes erreurs d'abord, lectures 1 et 2. Ensuite : 15 au plus, tes erreurs d'abord, du général au détail. Dans tes révisions du jour aussi, les nouvelles cartes de lecture 2 arrivent après le rappel 1, et celles de lecture 3 après le rappel 2.</li>
      <li><strong>Exercice, correction, relecture.</strong> À chaque rappel, teste-toi d'abord, regarde tes erreurs, puis relis seulement ce qui t'a manqué.</li>
      <li><strong>Missions.</strong> Note ce qui t'a bloqué : c'est ta mission du rappel suivant. Tu progresses brique par brique.</li></ol></section>
@@ -8374,7 +8389,8 @@ function sessAsideHTML(r){
 // Les cartes du test sont « temporaires » (tmp) : jamais sauvegardées, ni synchronisées, ni comptées dans les statistiques.
 const ANT={chap:'', text:'', loading:false, cards:[], cardsFor:'', paste:'', busy:false};
 function antPurge(){ for(const [k,c] of Object.entries(S.cards)) if(c&&c.tmp) delete S.cards[k]; }
-const antPrompt = () => buildCardPrompt({chap:ANT.chap, text:ANT.text, types:['qa','cloze','qcm'], level:'l3', hint:false, maxLvl:ANT.rap&&ANT.rap===ANT.chap?rapMaxLvl(ANT.chap):0});
+const antPrompt = () => buildCardPrompt({chap:ANT.chap, text:ANT.text, types:ANT.qcmOnly?['qcm']:['qa','cloze','qcm'], level:'l3', hint:false, maxLvl:ANT.rap&&ANT.rap===ANT.chap?rapMaxLvl(ANT.chap):0});
+function antMode(q){ if(!!ANT.qcmOnly!==q) ANT.cards=[]; ANT.qcmOnly=q; } // QCM seulement (juste après la leçon) ou cartes variées
 async function antOpen(id){
   if(ANT.chap!==id){ ANT.chap=id; ANT.cards=[]; ANT.cardsFor=id; ANT.text=''; } ANT.paste='';
   openSheet(antSheet);
@@ -8383,13 +8399,14 @@ async function antOpen(id){
 }
 function antSheet(){
   const ch=CH[ANT.chap]; if(!ch) return sheetTop('Me tester')+'<p>Leçon introuvable.</p>';
-  return sheetTop('Me tester sur cette leçon')+`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(SUBS[ch.sub]?SUBS[ch.sub].name:'')}</p><h2>${esc(ch.title)}</h2></div>
-   <div class="notice">Tu viens d'apprendre la leçon ? Teste-toi tout de suite. Claude prépare des cartes à partir des <strong>objectifs et des données de ton cours</strong>, sans rien y ajouter. <strong>Rien n'est enregistré</strong> : ni cartes, ni statistiques.${ANT.rap&&ANT.rap===ANT.chap?' Pour ce rappel, ton score sera noté dans le rappel.':''}</div>
+  const Q=!!ANT.qcmOnly;
+  return sheetTop(Q?'QCM sur cette leçon':'Me tester sur cette leçon')+`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(SUBS[ch.sub]?SUBS[ch.sub].name:'')}</p><h2>${esc(ch.title)}</h2></div>
+   <div class="notice">Tu viens d'apprendre la leçon ? Teste-toi tout de suite. Claude prépare des ${Q?'QCM':'cartes'} à partir des <strong>objectifs et des données de ton cours</strong>, sans rien y ajouter. <strong>Rien n'est enregistré</strong> : ni cartes, ni statistiques.${ANT.rap&&ANT.rap===ANT.chap?' Pour ce rappel, ton score sera noté dans le rappel.':''}</div>
    <section class="panel stack">
      <label class="field">Ton cours <span class="field-hint">${ANT.loading?'Chargement de la leçon…':'Le cours que XamXam a pour cette leçon (années précédentes) et tes notes. Tu peux le remplacer par le cours de ton prof.'}</span><textarea data-input="ant-text" rows="7" placeholder="Colle ici le texte de ton cours…">${esc(ANT.text)}</textarea></label>
-     <p class="small muted" style="margin:0"><strong>Nombre de cartes :</strong> autant que les objectifs du cours en demandent.</p>
+     <p class="small muted" style="margin:0"><strong>Nombre de ${Q?'QCM':'cartes'} :</strong> autant que les objectifs du cours en demandent.</p>
      ${ANT.cards.length?`<button class="btn btn-soft" data-act="ant-replay">Refaire le même test (${ANT.cards.length} cartes)</button>`:''}
-     ${AI.sample?`<button class="btn btn-primary btn-lg" data-act="ant-go" ${ANT.busy||ANT.loading?'disabled':''}>${ANT.busy?'Claude prépare le test…':ANT.cards.length?'Nouveau test':'Me tester maintenant'}</button>`
+     ${AI.sample?`<button class="btn btn-primary btn-lg" data-act="ant-go" ${ANT.busy||ANT.loading?'disabled':''}>${ANT.busy?'Claude prépare le test…':ANT.cards.length?'Nouveau test':Q?'QCM maintenant':'Me tester maintenant'}</button>`
        :`<button class="btn btn-soft" data-act="ant-copy">Copier la consigne</button>
          <label class="field">Réponse de l'IA<textarea data-input="ant-paste" placeholder="[{&quot;type&quot;:&quot;qa&quot;, …}]">${esc(ANT.paste)}</textarea></label>
          <button class="btn btn-primary" data-act="ant-parse">Commencer le test</button>`}
@@ -8413,7 +8430,7 @@ function antStart(list){ // séance avec des cartes temporaires
   for(const r of list){ const c=newCard({chap:ANT.chap, type:r.type, front:r.front, back:r.back||'', hint:r.hint||'', obj:r.obj||'', lvl:r.lvl||0, choices:r.choices||[], answer:r.answer||[], tmp:true}); S.cards[c.id]=c; ids.push(c.id); }
   if(!ids.length) return;
   UI.sheetStack=[]; paintSheet(); if(SESS){ SESS=null; }
-  SESS={mode:'list', scope:'all', tmp:true, stack, queue:byLvl(shuffle(ids.map(id=>S.cards[id]))).sort((a,b)=>(a.type==='qcm')-(b.type==='qcm')).map(c=>c.id), later:[], done:0, ok:0, start:now(), shown:0, total:ids.length, missed:[], seen:new Set()};
+  SESS={mode:'list', scope:'all', tmp:true, stack, queue:byLvl(shuffle(ids.map(id=>S.cards[id]))).map(c=>c.id), later:[], done:0, ok:0, start:now(), shown:0, total:ids.length, missed:[], seen:new Set()};
   $('#session').hidden=false; document.body.style.overflow='hidden'; histSync(); nextCard();
 }
 function antDone(){
@@ -8531,7 +8548,7 @@ async function casAiGrade(k){
   if(UI.sheetStack[UI.sheetStack.length-1]===casRunSheet) paintSheet(true);
 }
 // ---------- Démarrage ----------
-loadLocal(); exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); applyTheme(); updateDueDot(); render();
+loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); applyTheme(); updateDueDot(); render();
 cloudInit(); aiInit();
 if(PWA){ handleSharedLaunch(); setTimeout(()=>gsSync(false), 1500); window.addEventListener('online', ()=>gsSync(false));
   document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible'){ if(now()-GS.last>2*MIN) gsSync(false); else gsCheck(); } else if(document.visibilityState==='hidden'){ clearTimeout(GS.timer); gsSync(false); } });
