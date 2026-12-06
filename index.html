@@ -468,6 +468,7 @@ button.kpi:disabled{opacity:1;cursor:default}
 .fl-lab{margin:0;font-size:.8125rem;font-weight:700;color:var(--muted)}
 .fl-back .hintbox{background:var(--surface)}
 .qcm-ans{padding:12px 14px;border-radius:14px;background:var(--easy-soft);color:var(--fg);font-size:.9375rem}
+.qcm-ans ul{margin:4px 0 0;padding-left:18px}.qcm-ans li{margin:2px 0;font-weight:600}
 .qcm button{grid-template-columns:30px 1fr auto;border-width:2px;border-color:var(--line);border-radius:14px}
 .qcm button .k{width:30px;height:30px;border-radius:9px}
 .qk-lab{align-self:start;padding-top:5px;font-size:.75rem;font-weight:700;white-space:nowrap}
@@ -1879,17 +1880,18 @@ function forecastHTML(){
 // ---------- Écoute mains libres : les cartes lues à voix haute ----------
 const AUD={ids:[], i:0, phase:'q', on:false, timer:null, rate:1, pause:5, wl:null};
 const audStrip = s => String(s||'').replace(/!\[[^\]]*\]\([^)]*\)/g,'').replace(/[*_=#>`]/g,'').replace(/^\s*-\s+/gm,'').replace(/\n+/g,'. ').replace(/\s+/g,' ').trim();
-function audText(c, side){
+function audText(c, side){ const qo=c.type==='qcm'?qcmOrd(c, AUD.ord):[];
   const cz=(s,show)=>String(s||'').replace(/\{\{(?:c\d+::)?(.*?)(?:::(.*?))?\}\}/g,(m,a)=>show?a:' blanc ');
-  if(side==='q') return audStrip(c.type==='cloze'?cz(c.front,false):c.front)+(c.type==='qcm'?'. '+c.choices.map((x,i)=>String.fromCharCode(65+i)+' : '+x).join('. '):'');
+  if(side==='q') return audStrip(c.type==='cloze'?cz(c.front,false):c.front)+(c.type==='qcm'?'. '+qo.map((i,p)=>String.fromCharCode(65+p)+' : '+qcmShow(c.choices[i], qo)).join('. '):'');
   if(c.type==='cloze') return audStrip(cz(c.front,true)+'. '+(c.back||''));
-  if(c.type==='qcm') return audStrip((c.answer||[]).map(i=>String.fromCharCode(65+i)+' : '+c.choices[i]).join('. ')+'. '+(c.back||''));
+  if(c.type==='qcm') return audStrip(qo.filter(i=>(c.answer||[]).includes(i)).map(i=>qcmShow(c.choices[i], qo)).join('. ')+'. '+qcmRelabel(c.back||'', qo));
   return audStrip(c.back);
 }
 function audVoice(){ try{ const vs=speechSynthesis.getVoices(); return vs.find(v=>/^fr/i.test(v.lang)&&/google|natural|premium|enhanced/i.test(v.name))||vs.find(v=>/^fr/i.test(v.lang))||null; }catch{ return null; } }
 function audSay(txt, then){ try{ speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(txt||'…'); u.lang='fr-FR'; const v=audVoice(); if(v) u.voice=v; u.rate=AUD.rate; u.onend=()=>{ if(AUD.on&&then) then(); }; u.onerror=()=>{ if(AUD.on&&then) then(); }; speechSynthesis.speak(u); }catch{ if(then) then(); } }
 async function audWake(on){ try{ if(on&&'wakeLock' in navigator&&!AUD.wl) AUD.wl=await navigator.wakeLock.request('screen'); else if(!on&&AUD.wl){ await AUD.wl.release(); AUD.wl=null; } }catch{} }
 function audStep(){ clearTimeout(AUD.timer); if(!AUD.on) return; const c=S.cards[AUD.ids[AUD.i]]; if(!c){ audNext(); return; } paintSheet(true);
+  if(AUD.phase==='q'){ AUD.ord=c.type==='qcm'?qcmNext(c, c.id):null; } else if(c.type==='qcm' && !AUD.ord) AUD.ord=qcmNext(c, c.id);
   if(AUD.phase==='q') audSay(audText(c,'q'), ()=>{ AUD.timer=setTimeout(()=>{ AUD.phase='a'; audStep(); }, AUD.pause*1000); });
   else audSay('Réponse. '+audText(c,'a'), ()=>{ AUD.timer=setTimeout(audNext, 1800); }); }
 function audNext(){ if(AUD.i>=AUD.ids.length-1){ AUD.on=false; audSay("C'est fini. Bravo !"); audWake(false); paintSheet(true); return; } AUD.i++; AUD.phase='q'; audStep(); }
@@ -1905,7 +1907,7 @@ function audSheet(){
   const c=S.cards[AUD.ids[AUD.i]]; const ch=c&&CH[c.chap];
   return sheetTop('Écoute mains libres')+`<p class="small muted">Tes cartes du jour lues à voix haute : la question, un temps pour répondre dans ta tête, puis la réponse. Idéal dans le car rapide, en marchant ou en cuisinant. Rien n'est noté : ton planning ne change pas.</p>
    <section class="panel stack"><p class="eyebrow">${AUD.i+1} sur ${AUD.ids.length}${ch?' · '+esc(ch.title):''}${AUD.on?' · lecture en cours':' · en pause'}</p>
-   ${c?`<div class="rt">${c.type==='cloze'?clozeFront(c.front):md(c.front)}</div>${AUD.phase==='a'?`<div class="divider"></div><div class="rt">${c.type==='cloze'?clozeBack(c.front):''}${c.back?md(c.back):''}</div>`:''}`:''}</section>
+   ${c?`<div class="rt">${c.type==='cloze'?clozeFront(c.front):md(c.front)}</div>${AUD.phase==='a'?`<div class="divider"></div><div class="rt">${c.type==='cloze'?clozeBack(c.front):''}${c.back?md(c.type==='qcm'?qcmRelabel(c.back, AUD.ord):c.back):''}</div>`:''}`:''}</section>
    <div class="row" style="flex-wrap:nowrap"><button class="btn" style="flex:1" data-act="aud-prev" ${AUD.i?'':'disabled'}>Précédente</button><button class="btn btn-primary" style="flex:1" data-act="aud-toggle">${AUD.on?'Pause':'Reprendre'}</button><button class="btn" style="flex:1" data-act="aud-next" ${AUD.i<AUD.ids.length-1?'':'disabled'}>Suivante</button></div>
    <label class="field">Temps pour répondre : ${AUD.pause} s<input type="range" min="2" max="15" value="${AUD.pause}" data-input="aud-pause"></label>
    <label class="field">Vitesse de lecture<select data-input="aud-rate">${[0.8,0.9,1,1.15,1.3].map(r=>`<option value="${r}" ${AUD.rate===r?'selected':''}>${r===1?'Normale':r<1?'Plus lente':'Plus rapide'} (${r})</option>`).join('')}</select></label>
@@ -2015,7 +2017,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 78; // à changer avec VERSION dans sw.js
+const APP_VER = 79; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2254,6 +2256,42 @@ function qnowSheet(){
   const r=rapOf(id);
   return sheetTop('Leçon apprise')+`<div class="stack" style="gap:4px"><p class="eyebrow">Découverte faite ✓${r&&r.due?' · 1er rappel '+esc(rapWhen(r.due)):''}</p><h2 style="margin:0">${esc(c.title)}</h2></div>${qnowHTML(id)}<button class="btn btn-ghost" data-act="sheet-back">Plus tard</button>`;
 }
+// ---------- QCM : propositions mélangées à chaque passage ----------
+// Sinon on retient la place des bonnes réponses (« A, B, D », le dessin vert et rouge) au lieu de ce qu'elles disent.
+const QORD=new Map(); // dernier ordre montré, par carte ou question (tant que l'appli est ouverte)
+const QPIN=/^\s*(?:(?:toutes?|tous)\s+(?:les|ces)\s+(?:réponses|propositions|items|affirmations)|aucune\b|les deux\b|tout est\b|(?:vrai|faux|oui|non)\s*[.!]?\s*$)|ci-dessus|précédentes/i;
+const qcmLetterOnly = t => { const s=String(t||''); return /\b[A-F]\b/.test(s) && !s.replace(/\b[A-F]\b/g,'').replace(/\b(?:et|ou|sont|est|seules?|seulement|uniquement|justes?|vraies?|exactes?|correctes?|fausses?|les|la|propositions?|réponses?|items?|sauf|toutes?)\b/gi,'').replace(/[\s,;+&/.:()!-]/g,''); }; // « A et C », « A, B et D sont justes »
+const qcmPinned = t => QPIN.test(String(t||'')) || qcmLetterOnly(t);
+const qcmComb = (n, k) => { let r=1; for(let i=1;i<=k;i++) r=r*(n-k+i)/i; return Math.round(r); };
+function qcmOrder(c, prev){ // ordre d'affichage (indices d'origine) ; « Toutes », « Aucune », « A et C »… restent à leur place
+  const ch=c.choices||[], n=ch.length, id=[...Array(n).keys()], free=id.filter(i=>!qcmPinned(ch[i]));
+  if(free.length<2) return id;
+  const ans=new Set(c.answer||[]), shape=o=>o.map(i=>ans.has(i)?1:0).join(''), before=prev&&prev.length===n?prev:id;
+  const mix=()=>{ const sh=shuffle(free.slice()); let j=0; return id.map(i=>free.includes(i)?sh[j++]:i); };
+  if(qcmComb(free.length, free.filter(i=>ans.has(i)).length)<4) return mix(); // peu de dessins possibles : vraiment au hasard
+  for(let t=0; t<40; t++){ const o=mix(); if(shape(o)!==shape(before)) return o; } // jamais le même dessin de bonnes réponses que la fois d'avant
+  return mix();
+}
+function qcmNext(c, key){ const o=qcmOrder(c, QORD.get(key)); QORD.set(key, o); return o; }
+const qcmOrd = (c, o) => { const n=(c.choices||[]).length; return Array.isArray(o)&&o.length===n?o:[...Array(n).keys()]; };
+function qcmMapL(s, ord){ // A, B… d'origine → lettres affichées
+  const n=(ord||[]).length, pos=[]; (ord||[]).forEach((o,p)=>{ pos[o]=p; });
+  return String(s||'').replace(/\b[A-F]\b/g, m=>{ const k=m.charCodeAt(0)-65; return k<n&&pos[k]!=null?String.fromCharCode(65+pos[k]):m; });
+}
+const qcmShow = (x, ord) => qcmLetterOnly(x)?qcmMapL(x, ord):String(x||'');
+function qcmRelabel(t, ord){ // les lettres citées dans l'explication (« A : vrai », « B et D sont fausses ») suivent le mélange
+  const s=String(t||''); if(!s || !Array.isArray(ord) || ord.every((o,p)=>o===p) || !/\b[A-F]\b/.test(s)) return s;
+  const n=ord.length, pos=[]; ord.forEach((o,p)=>{ pos[o]=p; });
+  const P=x=>x.replace(/\b[A-F]\b/g, m=>{ const k=m.charCodeAt(0)-65; return k<n&&pos[k]!=null?String.fromCharCode(0xE000+pos[k]):m; }); // marque provisoire : une lettre n'est changée qu'une fois
+  const PL=x=>{ const y=P(x); if(!/^[A-F](?:\s*(?:,|et)\s*[A-F])+$/.test(x) || /[A-F]/.test(y)) return y; return joinFr([...y].filter(ch=>ch>='\uE000'&&ch<='\uE005').sort()); }; // « A et C » : dans l'ordre
+  const L='[A-F](?:\\s*(?:,|et|ou|&|\\+|/)\\s*[A-F])*', V='(?:justes?|vraies?|exactes?|correctes?|fausses?|inexactes?|incorrectes?)';
+  return s
+    .replace(/^([ \t]*(?:[-*•][ \t]+)?(?:\*\*)?)([A-F])(?=(?:\*\*)?(?:[ \t]*[):–—]|[ \t]+-[ \t]|\.(?:\*\*)?(?:[ \t]+(?![a-zà-ÿ])|$)))/gm, (m,a,x)=>a+P(x)) // « A) », « B : », « C. Vrai »… en début de ligne (pas « E. coli »)
+    .replace(new RegExp('((?:[Pp]ropositions?|[Rr]éponses?|[Ii]tems?|[Cc]hoix|[Ll]ettres?)(?:\\s+'+V+'|\\s+attendues?)?\\s*:?\\s*)('+L+')\\b','g'), (m,a,x)=>a+PL(x))
+    .replace(new RegExp('\\b('+L+')((?:\\*\\*)?\\s+(?:sont|est)\\s+'+V+'\\b)','g'), (m,x,b)=>PL(x)+b)
+    .replace(/((?:[Rr]éponses?|[Cc]orrigé)(?:\s+(?:justes|exactes|attendues?))?\s*[:=]\s*)([A-F]{2,6})\b/g, (m,a,x)=>{ const k=[...x].map(ch=>ch.charCodeAt(0)-65); if(k.some((v,i)=>v>=n||(i&&v<=k[i-1]))) return m; return a+k.map(v=>String.fromCharCode(0xE000+pos[v])).sort().join(''); }) // « Réponse : ACD »
+    .replace(/[-]/g, m=>String.fromCharCode(65+m.charCodeAt(0)-0xE000));
+}
 function cardListGrouped(list, grouped){ // liste des cartes d'une leçon, rangée par niveau de lecture
   if(!grouped) return list.map(cardRow).join('');
   const cap=list[0]&&list[0].chap?rapCap(list[0].chap):3, nw=new Set(list.filter(c=>c.srs&&c.srs.state==='new'&&!c.suspended).map(c=>c.lvl||4));
@@ -2271,7 +2309,7 @@ function cardRules(o){ // règles des questions et des réponses : création des
 - Une question précise par carte, jamais de question à réponse oui/non.
 - Objectif « Définir … » : la carte demande la définition, et la réponse donne la définition COMPLÈTE de la leçon, mot pour mot, sans en couper une partie.
 ${o.redo?"":"- Si un objectif porte sur plusieurs éléments (plusieurs douleurs, plusieurs signes, plusieurs syndromes…), fais une carte par élément, chacune complète.\n"}${o.redo?"- Avant tout, faire comprendre : si la leçon explique le pourquoi de la carte, la réponse le donne, sur une ligne « **Pourquoi** : … ». La compréhension mène à la mémorisation.\n":"- Avant tout, faire comprendre : quand la leçon explique un mécanisme ou une logique, au moins une carte de l\'objectif demande le pourquoi (« Pourquoi… ? », « Explique… »). La compréhension mène à la mémorisation.\n"}- Texte à trous : dans "front", entoure 1 ou 2 mots-clés avec {{ et }} ; "back" donne une courte explication tirée de la leçon.
-- QCM : 4 ou 5 propositions dans "choices", une ou plusieurs justes ; "answer" = liste des indices (à partir de 0) de TOUTES les bonnes propositions ; "back" explique pourquoi, avec ce que dit la leçon.
+- QCM : 4 ou 5 propositions dans "choices", une ou plusieurs justes ; "answer" = liste des indices (à partir de 0) de TOUTES les bonnes propositions ; "back" explique pourquoi, avec ce que dit la leçon, en citant les propositions par leur contenu, jamais par leur lettre (elles sont mélangées à chaque passage).
 - ${o.hint?'"hint" : une astuce pour retenir ce que dit la leçon (moyen mnémotechnique, analogie ou mini-histoire de 1 à 2 phrases, en tutoyant ; exemples du quotidien sénégalais bienvenus), sans ajouter de connaissance médicale absente de la leçon.':'"hint" : chaîne vide.'}
 
 ${LVL_DEF}
@@ -2343,7 +2381,7 @@ function buildExplainPrompt(c){
   if(c.type==='cloze') a='Mots cachés : '+(c.front.match(/\{\{(.+?)\}\}/g)||[]).map(x=>x.slice(2,-2)).join(', ')+'. '+a;
   return `Un étudiant en L3 de médecine (Dakar) révise cette flashcard et ne comprend pas bien la réponse.
 Question : ${q}
-${c.type==='qcm'?'Propositions : '+c.choices.map((x,i)=>String.fromCharCode(65+i)+') '+x).join(' ; ')+'\n':''}Réponse : ${a}
+${c.type==='qcm'?'Propositions : '+c.choices.map((x,i)=>String.fromCharCode(65+i)+') '+x).join(' ; ')+"\n(L'étudiant voit ces propositions dans un autre ordre, qui change à chaque fois : dans ton explication, cite-les par leur contenu, jamais par leur lettre.)\n":''}Réponse : ${a}
 
 Explique en 120 à 200 mots, en le tutoyant : pourquoi c'est la bonne réponse (le mécanisme), puis une façon simple de s'en souvenir. Markdown simple (**gras**, "- "). Si la carte contient une erreur ou une imprécision, signale-la clairement dès la première ligne.`;
 }
@@ -2998,7 +3036,7 @@ function nextCard(){
   while(id && !S.cards[id]){ id=s.queue.shift()||null; }
   if(!id){ sessionDone(); return; }
   const cc=S.cards[id]; const disc=s.mode==='srs' && cc.srs.state==='new';
-  s.cur={id, revealed:disc, disc, picked:new Set(), t0:now(), hideQ:cc.type==='qcm' && !disc && qcmRecallOn()};
+  s.cur={id, revealed:disc, disc, picked:new Set(), t0:now(), hideQ:cc.type==='qcm' && !disc && qcmRecallOn(), ord:cc.type==='qcm'?qcmNext(cc, id):null};
   paintSession();
 }
 function remaining(){ const s=SESS; if(s.mode!=='srs') return {n:s.queue.length+(s.cur?1:0)};
@@ -3017,13 +3055,15 @@ function paintSession(anim){
   else front=`<div class="front rt">${md(c.front)}</div>`;
   if(c.type==='qcm' && cur.hideQ) front+=qcmHiddenHTML(cur);
   else if(c.type==='qcm'){
-    front+=`${qcmYouHTML(cur)}<div class="qcm">${c.choices.map((x,i)=>{ let cls='', lab=''; if(cur.revealed){ const good=c.answer.includes(i), p=cur.picked.has(i); cls=good&&p?'ok':(!good&&p?'ko':(good?'ok miss':'')); lab=good&&p?'Bonne réponse':good?'À cocher':p?'Erreur':''; }
-      return `<button class="${cls}" data-act="qcm-pick" data-i="${i}" aria-pressed="${cur.picked.has(i)}" ${cur.revealed?'disabled':''}><span class="k">${String.fromCharCode(65+i)}</span><span>${esc(x)}</span>${lab?`<span class="qk-lab">${lab}</span>`:''}</button>`; }).join('')}</div>`;
+    const qo=qcmOrd(c, cur.ord);
+    front+=`${qcmYouHTML(cur)}<div class="qcm">${qo.map((i,p)=>{ const x=qcmShow(c.choices[i], qo); let cls='', lab=''; if(cur.revealed){ const good=c.answer.includes(i), p=cur.picked.has(i); cls=good&&p?'ok':(!good&&p?'ko':(good?'ok miss':'')); lab=good&&p?'Bonne réponse':good?'À cocher':p?'Erreur':''; }
+      return `<button class="${cls}" data-act="qcm-pick" data-i="${i}" aria-pressed="${cur.picked.has(i)}" ${cur.revealed?'disabled':''}><span class="k">${String.fromCharCode(65+p)}</span><span>${esc(x)}</span>${lab?`<span class="qk-lab">${lab}</span>`:''}</button>`; }).join('')}</div>`;
   }
   if(am && !cur.revealed) front+=ansBoxHTML(c, cur, am);
   if(cur.revealed){
-    const qa=c.type==='qcm'&&(c.answer||[]).length?`<div class="qcm-ans"><strong>Réponse attendue : ${joinFr(c.answer.slice().sort((a,b)=>a-b).map(i=>String.fromCharCode(65+i)))}</strong></div>`:'';
-    const inner=`${cur.res?ansResHTML(c,cur):''}${img('back')}${c.back?`<div class="rt">${md(c.back)}</div>`:''}${c.say?`<button class="btn btn-ghost" style="align-self:flex-start" data-act="say" data-l="en-US" data-t="${esc(c.say)}">${I.ear} Écouter en anglais</button>`:''}${c.hint?`<div class="hintbox"><p class="eyebrow">Pour retenir</p><div class="rt">${md(c.hint)}</div></div>`:''}`;
+    const qo=c.type==='qcm'?qcmOrd(c, cur.ord):[];
+    const qa=c.type==='qcm'&&(c.answer||[]).length?`<div class="qcm-ans"><p class="eyebrow" style="margin:0">${c.answer.length>1?'Les bonnes réponses':'La bonne réponse'}</p><ul>${qo.filter(i=>c.answer.includes(i)).map(i=>`<li>${esc(qcmShow(c.choices[i], qo))}</li>`).join('')}</ul></div>`:'';
+    const inner=`${cur.res?ansResHTML(c,cur):''}${img('back')}${c.back?`<div class="rt">${md(c.type==='qcm'?qcmRelabel(c.back, cur.ord):c.back)}</div>`:''}${c.say?`<button class="btn btn-ghost" style="align-self:flex-start" data-act="say" data-l="en-US" data-t="${esc(c.say)}">${I.ear} Écouter en anglais</button>`:''}${c.hint?`<div class="hintbox"><p class="eyebrow">Pour retenir</p><div class="rt">${md(c.hint)}</div></div>`:''}`;
     back=qa+(inner?`<div class="fl-back"><p class="fl-lab">${c.type==='qcm'?'Explication':'Réponse'}</p>${inner}</div>`:'');
   }
   const vd=autoVerdict(c, cur);
@@ -3821,7 +3861,8 @@ function exrLoad(){ try{ const d=JSON.parse(lsGet(EXR_KEY)||'null'); if(!d) retu
 function exrStart(id, only){
   const e=S.exams[id]; if(!e||!e.items.length) return;
   const part=!!(only&&only.length); const idx=part?only.slice():e.items.map((_,i)=>i);
-  EXR={examId:id, idx, partial:part, i:0, picks:idx.map(()=>[]), texts:idx.map(()=>''), self:idx.map(()=>null), done:false, elapsed:0, limit:part?0:(+e.dur||0), hard:!part&&!!e.hard, t0:now()};
+  EXR={examId:id, idx, partial:part, i:0, picks:idx.map(()=>[]), texts:idx.map(()=>''), self:idx.map(()=>null), done:false, elapsed:0, limit:part?0:(+e.dur||0), hard:!part&&!!e.hard, t0:now(),
+    ord:idx.map(i=>{ const r=e.items[i]; return r&&r.type==='qcm'?qcmNext(r, r.card||('x:'+id+':'+i)):null; })}; // propositions mélangées à chaque passage
   exrSave(); exrOpen();
 }
 function exrOpen(){ if(UI.sheetStack[UI.sheetStack.length-1]!==examRunSheet) UI.sheetStack.push(examRunSheet); paintSheet(); exrRun(); }
@@ -3839,6 +3880,7 @@ function exrRun(){ // le temps ne compte que lorsque l'examen est à l'écran
     if(EXR.limit && EXR.elapsed>=EXR.limit*MIN){ toast('Temps écoulé : voici la correction.', 4000); exrFinish(); }
   }, 1000);
 }
+const exrOrd = k => qcmOrd(exrItems()[k], EXR.ord&&EXR.ord[k]);
 function exrAnswered(j){ return EXR.picks[j].length>0 || !!EXR.texts[j].trim(); }
 function examRunSheet(){
   const e=S.exams[EXR.examId], items=exrItems(), n=items.length, i=EXR.i, r=items[i];
@@ -3852,7 +3894,7 @@ function examRunSheet(){
    <div class="exr-grid"><div class="exr-main">
    <article class="flash"><div class="spread"><span class="fl-kind">${r.num?'Q'+esc(r.num)+' · ':''}${r.type==='qcm'?'QCM · une ou plusieurs réponses':'Question à rédiger'}</span>${fl[i]?'<span class="badge new">Marquée</span>':''}</div>
     <div class="front rt">${md(r.front)}</div>
-    ${r.type==='qcm'?`<div class="qcm">${r.choices.map((x,j)=>`<button data-act="exr-pick" data-j="${j}" aria-pressed="${EXR.picks[i].includes(j)}"><span class="k">${String.fromCharCode(65+j)}</span><span>${esc(x)}</span></button>`).join('')}</div>`
+    ${r.type==='qcm'?`<div class="qcm">${exrOrd(i).map((j,p)=>`<button data-act="exr-pick" data-j="${j}" aria-pressed="${EXR.picks[i].includes(j)}"><span class="k">${String.fromCharCode(65+p)}</span><span>${esc(qcmShow(r.choices[j], exrOrd(i)))}</span></button>`).join('')}</div>`
       :`<label class="field">Ta réponse<textarea data-input="exr-text" placeholder="Écris ta réponse…">${esc(EXR.texts[i])}</textarea></label>`}
    </article>
    <div class="row exr-btns" style="flex-wrap:nowrap">${EXR.hard?'':`<button class="btn" style="flex:1" data-act="exr-nav" data-d="-1" ${i?'':'disabled'}>Précédente</button>
@@ -3898,13 +3940,13 @@ function examResultSheet(){
    ${items.map((r,k)=>{ const st=qState(k); const p=EXR.picks[k];
      return `<div class="gen-card"><div class="spread"><span class="badge">${r.num?'Q'+esc(r.num):'Q'+(EXR.idx[k]+1)}</span><span class="verdict ${st===true?'ok':st===false?'ko':'todo'}">${st===true?'Juste':st===false?'Faux':'À vérifier'}</span></div>
       <div class="rt">${md(r.front)}</div>
-      ${r.type==='qcm'?`<div class="qcm">${r.choices.map((x,i)=>{ const good=r.answer.includes(i), pk=p.includes(i); const cls=!r.answer.length?'':(good&&pk?'ok':(!good&&pk?'ko':(good?'ok miss':'')));
-          return `<button class="${cls}" data-act="exr-key" data-q="${k}" data-j="${i}" aria-pressed="${pk}"><span class="k">${String.fromCharCode(65+i)}</span><span>${esc(x)}${pk?' <span class="small muted">· ton choix</span>':''}</span></button>`; }).join('')}</div>
-          <p class="small muted">${r.answer.length?'Bonnes réponses : '+r.answer.map(i=>String.fromCharCode(65+i)).join(', ')+'. Le corrigé se trompe ? Touche une proposition pour le changer.':'Touche les bonnes réponses.'}</p>`
+      ${r.type==='qcm'?`<div class="qcm">${exrOrd(k).map((i,q)=>{ const x=qcmShow(r.choices[i], exrOrd(k)), good=r.answer.includes(i), pk=p.includes(i); const cls=!r.answer.length?'':(good&&pk?'ok':(!good&&pk?'ko':(good?'ok miss':'')));
+          return `<button class="${cls}" data-act="exr-key" data-q="${k}" data-j="${i}" aria-pressed="${pk}"><span class="k">${String.fromCharCode(65+q)}</span><span>${esc(x)}${pk?' <span class="small muted">· ton choix</span>':''}</span></button>`; }).join('')}</div>
+          <p class="small muted">${r.answer.length?'Les bonnes réponses sont en vert. Le corrigé se trompe ? Touche une proposition pour le changer.':'Touche les bonnes réponses.'}</p>`
         :`<p class="small"><strong>Ta réponse :</strong> ${EXR.texts[k].trim()?esc(EXR.texts[k]):'<span class="muted">(vide)</span>'}</p>${exrAutoHTML(k)}
           ${r.back?`<div class="hintbox"><p class="eyebrow">Réponse attendue</p><div class="rt">${md(r.back)}</div></div>`:'<p class="small muted">Pas de réponse attendue dans le sujet.</p>'}
           <div class="row" style="flex-wrap:nowrap"><button class="btn ${EXR.self[k]===true?'btn-primary':''}" style="flex:1" data-act="exr-self" data-q="${k}" data-v="1">J'avais juste</button><button class="btn ${EXR.self[k]===false?'btn-primary':''}" style="flex:1" data-act="exr-self" data-q="${k}" data-v="0">J'avais faux</button></div>`}
-      ${r.type==='qcm'&&r.back?`<div class="rt small">${md(r.back)}</div>`:''}
+      ${r.type==='qcm'&&r.back?`<div class="rt small">${md(qcmRelabel(r.back, exrOrd(k)))}</div>`:''}
      </div>`; }).join('')}
    <button class="btn btn-primary btn-lg" data-act="exr-close">Terminer</button>
    <button class="btn" data-act="exr-start">Refaire tout l'examen</button>`;
