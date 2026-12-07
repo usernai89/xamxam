@@ -2017,7 +2017,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 79; // à changer avec VERSION dans sw.js
+const APP_VER = 80; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2299,16 +2299,17 @@ function cardListGrouped(list, grouped){ // liste des cartes d'une leçon, rang�
   return out;
 }
 const rapMaxLvl = id => Math.min(3, ((rapOf(id)||{}).n||0)+1); // rappel 1 : en gros ; rappel 2 : + en profondeur ; ensuite tout
-const LVL_DEF=`Niveaux de lecture ("lvl"), du général au détail, comme trois lectures successives de la leçon :
-- 1 = première lecture, en gros : les grandes lignes, ce qui est marquant (la définition, l'idée principale, les signes majeurs, le plan général). Chaque objectif a au moins une carte de niveau 1.
-- 2 = deuxième lecture, en profondeur : les caractéristiques, le mécanisme, les étapes, les valeurs principales.
-- 3 = troisième lecture, plus en profondeur : les détails, les exceptions, les formes particulières, les chiffres précis, les diagnostics différentiels, les pièges.`;
+const LVL_DEF=`Niveaux de lecture ("lvl"), du général au détail, selon ce que demande la carte :
+- 1 = l'essentiel, en gros : la définition, l'idée principale, les signes majeurs, le plan général.
+- 2 = en profondeur : les caractéristiques, le mécanisme, les étapes, les valeurs principales.
+- 3 = plus en profondeur : les détails, les exceptions, les formes particulières, les chiffres précis, les diagnostics différentiels, les pièges.`;
 function cardRules(o){ // règles des questions et des réponses : création des cartes et réécriture (o.redo)
   return `Les questions :
-- Elles suivent les objectifs : reprends leur verbe (définir, décrire, citer, expliquer, classer…) et leur sujet. Rien en dehors des objectifs, pas de question sur un détail isolé.
+${o.redo?"- Elles suivent les objectifs : reprends leur verbe (définir, décrire, citer, expliquer, classer…) et leur sujet. Rien en dehors des objectifs, pas de question sur un détail isolé.":"- Chaque question pose directement un objectif du cours, avec son verbe (définir, décrire, citer, expliquer, classer…) et son sujet. Rien en dehors des objectifs : pas de question sur un détail isolé ni sur une étape intermédiaire."}
 - Une question précise par carte, jamais de question à réponse oui/non.
 - Objectif « Définir … » : la carte demande la définition, et la réponse donne la définition COMPLÈTE de la leçon, mot pour mot, sans en couper une partie.
-${o.redo?"":"- Si un objectif porte sur plusieurs éléments (plusieurs douleurs, plusieurs signes, plusieurs syndromes…), fais une carte par élément, chacune complète.\n"}${o.redo?"- Avant tout, faire comprendre : si la leçon explique le pourquoi de la carte, la réponse le donne, sur une ligne « **Pourquoi** : … ». La compréhension mène à la mémorisation.\n":"- Avant tout, faire comprendre : quand la leçon explique un mécanisme ou une logique, au moins une carte de l\'objectif demande le pourquoi (« Pourquoi… ? », « Explique… »). La compréhension mène à la mémorisation.\n"}- Texte à trous : dans "front", entoure 1 ou 2 mots-clés avec {{ et }} ; "back" donne une courte explication tirée de la leçon.
+${o.redo?"":"- Un objectif qui porte sur plusieurs entités distinctes, chacune avec sa propre description (plusieurs douleurs, plusieurs syndromes, plusieurs maladies…), donne une carte par entité, chacune complète. Ce qui appartient à une même entité (les signes d'un syndrome, les causes d'une maladie…) reste dans une seule carte.\n"}- Avant tout, faire comprendre : si la leçon explique le pourquoi, la réponse le donne, sur une ligne « **Pourquoi** : … ». La compréhension mène à la mémorisation.
+- Texte à trous : dans "front", entoure 1 ou 2 mots-clés avec {{ et }} ; "back" donne une courte explication tirée de la leçon.
 - QCM : 4 ou 5 propositions dans "choices", une ou plusieurs justes ; "answer" = liste des indices (à partir de 0) de TOUTES les bonnes propositions ; "back" explique pourquoi, avec ce que dit la leçon, en citant les propositions par leur contenu, jamais par leur lettre (elles sont mélangées à chaque passage).
 - ${o.hint?'"hint" : une astuce pour retenir ce que dit la leçon (moyen mnémotechnique, analogie ou mini-histoire de 1 à 2 phrases, en tutoyant ; exemples du quotidien sénégalais bienvenus), sans ajouter de connaissance médicale absente de la leçon.':'"hint" : chaîne vide.'}
 
@@ -2344,19 +2345,23 @@ Voici la leçon (le cours de l'étudiant) :
 ${String(o.text||'').trim().slice(0,30000)}
 """
 
-Le nombre de cartes n'est pas fixé à l'avance : il dépend seulement des objectifs du cours. Niveau : ${o.level==='internat'?"concours de l'internat (les détails, les diagnostics différentiels et les pièges que contient la leçon)":"examen (l'essentiel de la leçon, solide et précis)"}. Types à utiliser, en les mélangeant : ${types}.
+Le nombre de cartes dépend seulement des objectifs du cours. Niveau : ${o.level==='internat'?"concours de l'internat (les détails, les diagnostics différentiels et les pièges que contient la leçon)":"examen (l'essentiel de la leçon, solide et précis)"}. Types à utiliser, en les mélangeant : ${types}.
 
-Méthode, dans cet ordre :
-1. Lis la leçon et relève ses objectifs de cours : ceux qui sont écrits (« Objectifs », « À la fin de ce cours, l'étudiant doit… ») ou, s'il n'y en a pas, ceux qui découlent de ses titres et de ses parties.
-2. Pour chaque objectif, dans l'ordre du cours, écris toutes les cartes nécessaires pour l'atteindre, et seulement celles-là : une carte par notion à retenir (définition, classification, signe, mécanisme, valeur, étiologie, conduite à tenir). Un objectif simple donne 1 ou 2 cartes, un objectif riche en donne davantage. Tous les objectifs sont couverts ; pas de doublon, pas de carte de remplissage, rien en dehors des objectifs. Reprends les définitions, les classifications, les chiffres et les formulations de la leçon mot pour mot, ou de très près si une reformulation est nécessaire. Ne contredis jamais la leçon et n'en change pas les valeurs.
-3. Utilise SEULEMENT ce qui est écrit dans la leçon : aucune notion, aucun chiffre, aucun nom, aucun exemple ni aucune recommandation qui n'y figure pas, même si tu le sais exact. Chaque réponse doit pouvoir se retrouver dans la leçon. Si la leçon ne traite pas un objectif, ne l'invente pas : passe-le.
-4. Dans chaque carte, "obj" rappelle l'objectif qu'elle sert : son numéro puis quelques mots, par exemple « 2. Décrire les signes du syndrome pyramidal ». Toutes les cartes d'un même objectif portent exactement le même "obj".
-5. Donne à chaque carte son niveau de lecture "lvl" (1, 2 ou 3, expliqué plus bas) et range le tableau du général au détail : d'abord toutes les cartes de niveau 1, dans l'ordre des objectifs, puis celles de niveau 2, puis celles de niveau 3.${o.maxLvl&&o.maxLvl<3?'\nPour ce test, écris seulement des cartes de niveau '+(o.maxLvl===1?'1 (en gros).':'1 et 2.'):''}
+Les cartes répondent DIRECTEMENT aux objectifs du cours, sans étape intermédiaire :
+- Les objectifs sont ceux qui sont écrits dans la leçon (« Objectifs », « À la fin de ce cours, l'étudiant doit… ») ou, s'il n'y en a pas, ceux qui découlent de ses titres et de ses parties.
+- Une carte par objectif, dans l'ordre du cours : sa question est l'objectif lui-même, posé comme une question (« Décrire les signes du syndrome pyramidal » devient « Décris les signes du syndrome pyramidal. »), et sa réponse donne tout ce que la leçon dit pour atteindre cet objectif. Seule exception, expliquée plus bas : un objectif qui couvre plusieurs entités distinctes donne une carte par entité.
+- Pas de carte intermédiaire : pas de carte « en gros » avant la vraie réponse, pas de carte sur une partie de l'objectif, pas de carte « Pourquoi ? » à part (le pourquoi va dans la réponse).
+- Tous les objectifs sont couverts, sans doublon. Si la leçon ne traite pas un objectif, ne l'invente pas : passe-le.
+- Utilise SEULEMENT ce qui est écrit dans la leçon : aucune notion, aucun chiffre, aucun nom, aucun exemple ni aucune recommandation qui n'y figure pas, même si tu le sais exact. Chaque réponse doit pouvoir se retrouver dans la leçon. Reprends les définitions, les classifications, les chiffres et les formulations de la leçon mot pour mot, ou de très près si une reformulation est nécessaire. Ne contredis jamais la leçon et n'en change pas les valeurs.
+- "obj" = le numéro de l'objectif puis ses mots, par exemple « 2. Décrire les signes du syndrome pyramidal » ; le même texte pour toutes les cartes d'un même objectif.
+- "lvl" = le niveau de lecture de la carte, expliqué plus bas. Il sert seulement à ranger les révisions : n'écris aucune carte en plus pour un niveau.${o.maxLvl&&o.maxLvl<3?'\nPour ce test, écris seulement les cartes de niveau '+(o.maxLvl===1?'1 (l\'essentiel).':'1 et 2.'):''}
+
+N'écris aucune étape de travail : pas de liste des objectifs, pas de plan, pas d'analyse, pas de commentaire. Donne directement le tableau JSON des cartes.
 
 ${cardRules(o)}
 
 Réponds uniquement avec un tableau JSON, sans texte autour ni balises de code, de cette forme. ${AI_JSON}
-[{"obj":"1. …","lvl":1,"type":"qa","front":"…","back":"**…** : …\\n\\n**Rubrique** : …\\n**Rubrique** :\\n- …\\n- …","hint":"…"},{"obj":"1. …","lvl":2,"type":"cloze","front":"… {{mot-clé}} …","back":"…","hint":"…"},{"obj":"2. …","lvl":3,"type":"qcm","front":"…","choices":["…","…","…","…"],"answer":[0,2],"back":"A. Vrai : …\\nB. Faux : …\\nC. Vrai : …\\nD. Faux : …","hint":"…"}]`;
+[{"obj":"1. …","lvl":1,"type":"qa","front":"…","back":"**…** : …\\n\\n**Rubrique** : …\\n**Rubrique** :\\n- …\\n- …","hint":"…"},{"obj":"2. …","lvl":2,"type":"cloze","front":"… {{mot-clé}} …","back":"…","hint":"…"},{"obj":"3. …","lvl":3,"type":"qcm","front":"…","choices":["…","…","…","…"],"answer":[0,2],"back":"A. Vrai : …\\nB. Faux : …\\nC. Vrai : …\\nD. Faux : …","hint":"…"}]`;
 }
 function buildLessonPrompt(chapId){
   const ctx=chapCtx(chapId); const notes=(S.notes[chapId]||{}).text||'';
@@ -3277,7 +3282,7 @@ ${text.slice(0,30000)}
 Ses ${batch.length} cartes actuelles :
 ${JSON.stringify(cards)}
 
-Méthode :
+Méthode (n'écris pas ces étapes dans ta réponse, donne directement le tableau JSON) :
 1. Relève les objectifs de la leçon : ceux qui sont écrits (« Objectifs », « À la fin de ce cours, l'étudiant doit… ») ou, s'il n'y en a pas, ceux qui découlent de ses titres et de ses parties.
 2. Rattache chaque carte à l'objectif qu'elle sert : "obj" = son numéro puis quelques mots, le même texte pour toutes les cartes d'un même objectif.
 3. Réécris la question pour qu'elle suive cet objectif, et la réponse pour qu'elle soit complète, ordonnée, rangée et classée, avec SEULEMENT ce que dit la leçon : aucune notion, aucun chiffre, aucun nom qui n'y figure pas. Ne contredis jamais la leçon et n'en change pas les valeurs.
