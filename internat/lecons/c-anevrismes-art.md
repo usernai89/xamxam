@@ -60,7 +60,7 @@ L’anévrysme non compliqué n’est pas douloureux, le malade a juste une sens
   - **Signe de De Bakey** : le tranchant de la main de l’examinateur peut occuper l’espace entre le rebord costal gauche et le pôle supérieur de la masse
 - **Auscultation** : souffle systolique abdominal péri-ombilical, il disparait lors de la compression en amont, et exagéré par la compression en aval
 
-M.Seye.408 1 ==L’examen est complet== : examen cardiaque, palpation des pouls et auscultation des trajets artériels, recherche de troubles trophiques et d’autres localisations de l’anévrysme
+==L’examen est complet== : examen cardiaque, palpation des pouls et auscultation des trajets artériels, recherche de troubles trophiques et d’autres localisations de l’anévrysme
 
 #### 2. Signes paracliniques
 - **Biologie** : recherche étiologique
@@ -96,8 +96,6 @@ M.Seye.408 1 ==L’examen est complet== : examen cardiaque, palpation des pouls 
 #### 1. Formes topographiques
 - **Anévrisme Artère poplitée**
   - 2éme localisation la plus fréquente
-
-M.Seye.408 2
 
   - Asymptomatique dans 30 à 40% des cas
   - Dans 60 à 70% des cas on a symptômes ischémiques : douleurs vagues du mollet, claudication intermittente, lourdeur, gêne à la marche voire impotence fonctionnelle
@@ -135,8 +133,6 @@ M.Seye.408 2
 - **Selon la localisation**
   - Devant anévrysme de l’aorte abdominale non rompu : ==masse gastrique, pancréatique==…
 
-M.Seye.408 3
-
   - Devant anévrysme de l’aorte abdominale rompu : **IDM abdominale, infarctus mésentérique, pancréatite aiguë, colique néphrétique**
   - Devant anévrysme de l’artère poplitée : masse non vasculaire : ==abcès, kyste, lipome==
 - **Pour toute autre localisation**
@@ -173,8 +169,6 @@ M.Seye.408 3
     - Mise à plat – greffe par laparotomie et clampage aortique : commence par une endoanévrysmorraphie oblitérante (EARO), ensuite pontage (greffe)
     - Exclusion (par ligature) + pontage
 
-M.Seye.408 4
-
     - Résection-pontage
     - Endoanévrysmorraphie reconstitutive (EARR)
 
@@ -189,7 +183,5 @@ M.Seye.408 4
 - Suites opératoires compliquées
   - **Précoces** : H intra ou rétropéritonéales, IRA, ischémie voire nécrose colique, ischémie aiguë des membres inférieurs
   - **Tardives** : anévrysmes ou sténoses anastomotiques, fistule prothéto-digestive, thromboses et infections de prothèse ; risque d’endofuites nécessitant un suivi régulier, long et continu par angio-TDM
-
-M.Seye.408 5
 
 *Lire : KB ECN, cours fac 2019 ou 2021*

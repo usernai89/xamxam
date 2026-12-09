@@ -67,8 +67,6 @@ progressif avec des signes divers peu spécifiques
     - Syndrome myogène +++ avec déficit moteur proximal, myalgies, crampes avec parfois une pseudo-hypertrophie musculaire
     - Syndrome neurogène périphérique plus rare
 
-M.Seye.408 1
-
   - **Infiltration muqueuse** : larynx (raucité de la voix), langue (macroglossie avec des ronflements nocturnes), trompe d'Eustache (hypoacousie)
 - **Goitre** : diffus, indolore, très ferme (consistance d'un ==pneu à caoutchouc==), évoluant spontanément au cours des années vers la régression et l'atrophie de la glande
 
@@ -102,8 +100,6 @@ M.Seye.408 1
 #### 1. Formes étiologiques
 - **Autres thyroïdites**
   - **Auto-immunes** : ==Anti-TPO (+)==
-
-M.Seye.408 2
 
     - **Thyroïdite du post partum** : survient en post-partum et qui peut récidiver après chaque grossesse. Syndrome de thyrotoxicose suivi d'une hypothyroïdie transitoire, ou définitive avec un petit goitre ferme et homogène
     - **Thyroïdite atrophique** : femme ménopausée +++
@@ -145,8 +141,6 @@ rare, de pronostic très sévère
   - Signes neurologiques : hypotonie, retard de développement psychomoteur
   - Signes cutanés : myxœdème, teint cireux, ictère néonatal prolongé
 
-M.Seye.408 3
-
   - Signes radiologiques : âge osseux < âge statural < âge chronologique
 - **Hypothyroïdie de la femme enceinte** : hantise d'une hypothyroïdie néonatale
 - **Hypothyroïdie de l'homme et du grand enfant** : pas de particularité sémiologique
@@ -182,7 +176,7 @@ M.Seye.408 3
 
 ### 3. Indications
 
-**Principes du traitement** : éducation du patient, traitement et surveillance régulière à vie, ECG avant traitement (bilan pré thérapeutique) et à toute modification de posologie M.Seye.408 4
+**Principes du traitement** : éducation du patient, traitement et surveillance régulière à vie, ECG avant traitement (bilan pré thérapeutique) et à toute modification de posologie
 
 - **Adulte jeune sans terrain ou risque coronarien** : HS en ambulatoire : forte dose de L-T4 : 50 ug au début puis augmenter progressivement la dose de 12,5 ug/ semaine (jusqu’à TSH normale), doser TSHus 2 mois plus tard
 - **Sujet âgé ou coronarien**
@@ -201,4 +195,3 @@ M.Seye.408 3
 - **Hypothyroïdie primitive** : dosage de TSH au-delà de 2 mois après toute modification de dose, ensuite contrôle TSH tous les 6 mois ou tous les ans
 - ==Hypothyroïdie centrale== (secondaire) : dosage T4L le matin avant prise du médicament
 
-M.Seye.408 5

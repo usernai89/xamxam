@@ -49,8 +49,6 @@ Il s’agit en général d’une femme non mariée, célibataire, ayant pratiqu�
   - Remplissage vasculaire avec des macromolécules
   - Bilan biologique d’urgence : NFS, GSRh, bilan d’hémostase (TP-TCA), glycémie, urée-créatininémie, ionogramme sanguin
 
-M.Seye.408 1
-
   - Transfusion sanguine iso groupe iso-Rh
 
 ##### 1.3. Signes physiques
@@ -96,8 +94,6 @@ l’évolution ne se conçoit que sous traitement
     - **Intra-péritonéale** : réalise un tableau de péritonite aiguë généralisée avec douleurs abdominales intenses et diffuses, contracture abdominale TRIDIP réalisant le ventre de bois, à l’ASP : grisaille diffuse, pneumopéritoine
     - **Sous-péritonéales** : douleur pelvienne, défense abdominale
 
-M.Seye.408 2
-
   - **Lésions cervico-vaginales** : donnant des hémorragies +/- abondantes ; l’examen au spéculum objective l’origine vaginale ou cervicale du saignement et montre les lésions
 - **Choc vagal** : perte de connaissance, convulsions, hypotonie musculaire secondaire à la douleur occasionnée par la pénétration utérine de l’objet utilisé. Le malade « pousse un cri, convulse, et succombe en quelques instants »
 - **Embolies gazeuses** : le tableau clinique associe
@@ -132,8 +128,6 @@ M.Seye.408 2
   - **Thrombophlébite pelvienne** : de diagnostic souvent difficile
   - **Tétanos**
 
-M.Seye.408 3
-
 ##### 1.3. Complications tardives
 - Douleurs pelviennes chroniques : pesanteur pelvienne - dyspareunie
 - Troubles menstruels : dysménorrhées de tout type
@@ -153,4 +147,4 @@ M.Seye.408 3
 
 #### 3. Complications des avortements thérapeutiques
 
-rares en dehors d’une expulsion incomplète du produit de conception M.Seye.408 4
+rares en dehors d’une expulsion incomplète du produit de conception

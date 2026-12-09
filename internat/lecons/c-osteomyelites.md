@@ -57,8 +57,6 @@ Infection aiguë de la métaphyse de l’os secondaire à une dissémination par
     - **Palpation** : réveille la douleur, mobilité articulaire conservée (pas d’atteinte articulaire)
   - **Examen locorégional** : pas d’adénopathie satellite
 
-M.Seye.408 1
-
   - **Examen clinique complet** : palpation métaphyse des os longs, examen autres appareils, recherche de porte d’entrée
 
 ##### 1.2. Signes paracliniques
@@ -97,8 +95,6 @@ L’abcès sous périosté est une complication précoce de l’ostéomyélite a
 - Non ou mal traitée, elle se fait vers les complications
   - **Complications aiguës**
 
-M.Seye.408 2
-
     - **Septicopyohémie** : avec localisations pleuro-pulmonaire, péritonéale, péricardique, rénale…
     - ==Choc septique== pouvant évoluer rapidement vers le ==décès== en l’absence de PEC
   - **Complications chroniques**
@@ -128,8 +124,6 @@ M.Seye.408 2
 ### 1. Diagnostic positif
 - **Clinique** : survenue brutale chez l’enfant d’une fièvre et douleur osseuse siégeant le plus souvent au niveau des métaphyses les plus fertiles « proche du genou et loin du coude »
 - **Paraclinique**
-
-M.Seye.408 3
 
   - **Biologie** : SIBNS, hémoculture permet d’isoler le germe
   - **Imagerie** : radiographie, échographie + ponction métaphysaire
@@ -170,8 +164,6 @@ M.Seye.408 3
       - Si Staphylococcus aureus méthy-S : pénicilline M (oxacilline/ cloxacilline) IV + aminoside (gentamicine)
       - Si Staphylococcus aureus méthy-R : vancomycine + gentamicine
 
-M.Seye.408 4
-
       - Autres : céfamandole, amoxicilline + acide clavulanique
   - **Mesures adjuvantes** : antalgique et antipyrétique (paracétamol)
 - **Orthopédiques** : immobilisation par plâtre non circulaire ou attelle, traction
@@ -186,7 +178,5 @@ M.Seye.408 4
   - **Traitement de la porte d’entrée**
 - **Abcès sous-périosté** : drainage, ATB adaptée et prolongée
 - **Ostéomyélite chronique** : séquestrectomie, ATB adaptée et prolongée
-
-M.Seye.408 5
 
 *Lire : KB ECN, Orthopédie Pierre et Marie Curie, cours fac*

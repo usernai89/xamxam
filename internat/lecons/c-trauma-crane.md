@@ -62,8 +62,6 @@ patient ou entourage, et médecins urgentistes du SAMU
     - Troubles de la conscience avec notion d’intervalle libre +++ : perte de conscience, conscience retrouvée, nouvelle perte de conscience pouvant aller jusqu’au coma
     - Notions de : convulsions, flou visuel, vomissements
 
-M.Seye.408 1
-
 ##### 1.2. Examen physique
 - **Examen neurologique**
   - **Conscience** : score de Glasgow, apprécier la profondeur en cas de coma
@@ -99,8 +97,6 @@ M.Seye.408 1
   - ==Engagement cérébral== (temporal +++)
     - Troubles de la vigilance
     - Paralysie du III homolatéral (mydriase homolatérale)
-
-M.Seye.408 2
 
     - Troubles du tonus musculaire controlatéraux : hypotonie ou hypertonie
   - **Infectieuses**
@@ -142,8 +138,6 @@ M.Seye.408 2
   - Épanchement de sang entre la dure-mère et l’arachnoïde, à partir d’un saignement cortical artériel ou veineux, lésions parenchymateuses sous-jacentes souvent associées
   - Les troubles de la conscience sont fréquents, précoce avec un intervalle libre très court simulant un coma d’emblée, associée à des SLN
 
-M.Seye.408 3
-
   - TDM : ==lame hyperdense en croissant==
 - **Hémorragie sous-arachnoïdienne traumatique**
   - **Clinique** : céphalées brutales, très intenses, tenaces, rebelles aux antalgiques, phonophobie, photophobie, vomissements, syndrome méningé franc apyrétique
@@ -183,8 +177,6 @@ M.Seye.408 3
 ### 1. Traitement curatif
 
 #### 1.1. Buts
-
-M.Seye.408 4
 
 - Assurer un état hémodynamique stable
 - Améliorer la perfusion cérébrale
@@ -226,8 +218,6 @@ M.Seye.408 4
   - Hémostase des vaisseaux méningés
   - Suspensions durales en périphérie
 
-M.Seye.408 5
-
   - Repose du volet et fermeture environ 1H par un neurochirurgien sur drain
   - Si conditions défavorables : trou de trépan côté de la mydriase
 - **Plaie cranio-cérébrale** : parage
@@ -250,4 +240,3 @@ M.Seye.408 5
   - Obligation de port de ceinture de sécurité et de disposer d’airbags dans les voitures
   - Système de secours rapide
 
-M.Seye.408 6

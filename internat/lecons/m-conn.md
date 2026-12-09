@@ -1,29 +1,29 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M3 EMN HYPERALDOSTERONISME PRIMAIRE OU SYNDROME DE CONN » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M3 EMN HYPERALDOSTERONISME PRIMAIRE OU SYNDROME DE CONN » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
   1. Définition
   2. Intérêt
 II. SIGNES
-  A. TDD : Adénome de CONN isolé dans sa forme classique
+  A. TDD : Adénome de Conn dans sa forme classique
     1. Signes cliniques
     2. Signes paracliniques
     3. Évolution
   B. Formes cliniques
     1. Formes symptomatiques
     2. Formes étiologiques
-    3. Formes familiales : à envisager si
+    3. Formes familiales : à évoquer si
     4. Formes associées
 III. DIAGNOSTIC
   1. Diagnostic positif
   2. Diagnostic différentiel
-  3. Diagnostic étiologique : formes étiologiques
+  3. Diagnostic étiologique
 IV. TRAITEMENT
   1. Buts
   2. Moyens
     2.1. Moyens médicaux
-    2.2. Moyens chirurgicaux : surrénalectomie coelioscopique
+    2.2. Moyens chirurgicaux
   3. Indications
 
 @@lecon
@@ -31,132 +31,134 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-Ensemble des signes cliniques et biologiques traduisant une hypersécrétion autonome d’aldostérone par la zone glomérulée de la corticosurrénale, indépendante de la rénine, et due le plus souvent à une tumeur ou hyperplasie de la zone glomérulée
+Ensemble des signes cliniques et biologiques dus à une ==sécrétion autonome d'aldostérone== par la zone glomérulée de la corticosurrénale, ==indépendante de la rénine== (qui est freinée), due le plus souvent à un ==adénome== ou à une ==hyperplasie bilatérale== de la glomérulée.
 
 ### 2. Intérêt
-- **Épidémiologique** : 1ère cause d’HTA secondaire d’origine endocrinienne, plus fréquent chez la femme (30-50 ans)
-- **Diagnostique** : rapport aldostérone/ rénine plasmatique
-- **Pronostique** : complications graves pouvant mettre en jeu le PV (troubles du rythme), et le PF (rétinopathie)
-- **Thérapeutique** : antialdostérones ± chirurgie
+- **Épidémiologique** : ==première cause d'HTA secondaire== (5 à 10 % des hypertendus, davantage dans les HTA résistantes) ; adulte de 30 à 50 ans
+- **Diagnostique** : dépistage par le ==rapport aldostérone/rénine== ; l'hypokaliémie manque souvent
+- **Pronostique** : risque cardiovasculaire plus élevé que dans l'HTA essentielle (fibrillation atriale, AVC, hypertrophie ventriculaire gauche), troubles du rythme liés à l'hypokaliémie
+- **Thérapeutique** : forme curable : ==surrénalectomie== (adénome) ; sinon ==antialdostérones==
 
 ## II. SIGNES
 
-### A. TDD : Adénome de CONN isolé dans sa forme classique
+### A. TDD : Adénome de Conn dans sa forme classique
 
 #### 1. Signes cliniques
 
 ##### 1.1. Signes fonctionnels
-- **Signes neuromusculaires** : fatigabilité musculaire, myalgies, crampes, paresthésies prédominantes aux extrémités
-- **Signes digestifs** : Constipation voire syndrome sub-occlusif
-- ==Syndrome polyuro polydipsique== avec des urines pâles de faible densité
+- **Neuromusculaires** (hypokaliémie) : fatigabilité musculaire, myalgies, crampes, paresthésies des extrémités
+- **Digestifs** : constipation, voire syndrome subocclusif
+- ==Syndrome polyuro-polydipsique== : urines pâles, peu concentrées (néphropathie hypokaliémique)
 
-##### 1.2. Signes généraux : HTA
+##### 1.2. Signe majeur : l'HTA
 
-type variable, en règle modérée, et généralement résistante
+En règle modérée, souvent ==résistante== au traitement (persistante malgré 3 antihypertenseurs dont un diurétique).
 
 ##### 1.3. Signes physiques
-- ==Faiblesse musculaire== prédominante aux MI mise en évidence par le signe du tabouret
-- **Pseudo-paralysies paroxystiques**
-- **Tétanie** : crises de tétanie ou signes chroniques d’hyperexcitabilité pouvant être mis en évidence par les manœuvres de Trousseau et Chvostek
-- **Arythmie cardiaque**
+- ==Faiblesse musculaire== prédominant aux membres inférieurs (signe du tabouret)
+- Pseudo-paralysies paroxystiques
+- **Tétanie** (alcalose) : crises, ou signes de Trousseau et de Chvostek
+- Troubles du rythme cardiaque
 
 #### 2. Signes paracliniques
 
 ##### 2.1. Biologie
-- **Ionogramme et gazométrie**
-  - Hypokaliémie avec kaliurèse inadaptée (normale ou élevée)
-  - Natrémie normale ou normale haute
-  - Alcalose métabolique
-- **Intolérance au glucose voire diabète**
-- **Exploration du SRAA**
-  - Taux de rénine ou activité rénine plasmatique effondré, quelles que soient l’heure et la position
-  - Aldostérone plasmatique et aldostérone libre urinaire augmentée
-  - Rapport aldostérone/ rénine augmenté
-- **Tests dynamiques** : test de freination d’aldostérone → absence de freination d’aldostérone
+- **Ionogramme et gaz du sang** (après arrêt des diurétiques)
+  - ==Hypokaliémie== (inconstante : absente dans plus de la moitié des cas) avec ==kaliurèse inadaptée== (> 30 mmol/24 h)
+  - Natrémie normale ou haute
+  - ==Alcalose métabolique==
+- **Intolérance au glucose**, voire diabète
+- **Exploration du système rénine-angiotensine-aldostérone**
+  - Rénine (ou activité rénine plasmatique) ==effondrée==, quelles que soient l'heure et la position
+  - Aldostérone plasmatique et urinaire élevées
+  - ==Rapport aldostérone/rénine élevé== : examen de dépistage, dans des conditions précises (kaliémie corrigée, prélèvement le matin après 2 heures en position debout ou assise, arrêt des diurétiques et antialdostérones 6 semaines, des IEC, ARA2 et bêtabloquants 2 semaines, remplacés par un inhibiteur calcique ou un alphabloquant)
+- **Tests de confirmation** si besoin : ==charge en sodium== (perfusion de sérum salé) ou test au captopril : l'aldostérone ne se freine pas
 
-##### 2.2. Imagerie
-- ==ECG== (signes électriques d’hypokaliémie) : ondes T aplaties voire inversées, sous décalage de ST, apparition d’onde U, torsades de pointe
-- **TDM des surrénales** : examen morphologique de 1ère intention : met en évidence l’adénome sous forme d’un nodule hypodense unilatéral de 10-20 mm de diamètre
-- **IRM des surrénales** : n’apporte généralement pas plus que la TDM
-- **Scintigraphie à l’iodocholestérol** : mauvaise sensibilité, peu utilisée
+##### 2.2. Imagerie et ECG
+- ==ECG== (hypokaliémie) : ondes T aplaties voire négatives, sous-décalage de ST, ondes U, allongement du QT, extrasystoles, torsades de pointes
+- ==TDM des surrénales== : examen morphologique de première intention : adénome = nodule unilatéral hypodense (< 10 UH), de 10 à 20 mm
+- **IRM** : n'apporte pas plus que la TDM
+- **Scintigraphie à l'iodocholestérol** : peu utilisée
 
-##### 2.3. Cathétérisme sélectif des veines surrénaliennes
-- À faire chez sujets > 35 ans, et chez les sujets < 35 ans avec une imagerie non contributive
-- Précise le caractère unilatéral ou non de l’hypersécrétion d’aldostérone, et précise le côté
+##### 2.3. Cathétérisme des veines surrénaliennes
+- Indiqué chez le malade candidat à la chirurgie, surtout après 35 ans (les incidentalomes non sécrétants deviennent fréquents)
+- Montre si la sécrétion est ==unilatérale== (latéralisée) et de quel côté
 
 #### 3. Évolution
-- **Favorable** : si diagnostic et PEC précoces et adéquates
-- **Défavorable** : marquée par des complications
-  - **Complications liées à l’hypokaliémie**
-    - Digestive : Iléus paralytique → tableau d’OIA
-    - Musculaire : paralysie flasque débutant aux MI, pouvant évoluer vers les muscles respiratoires
-    - Cardiaques : TDR (tachycardie ventriculaire, fibrillation ventriculaire) mettant en jeu le PV
-  - **Complications de l’HTA** : néphroangiosclérose → IRAF, rétinopathie
+- **Favorable** : si diagnostic et traitement précoces
+- **Défavorable** : complications
+  - **De l'hypokaliémie**
+    - Digestives : iléus paralytique
+    - Musculaires : paralysie flasque ascendante, pouvant atteindre les muscles respiratoires
+    - Cardiaques : ==troubles du rythme== ventriculaires (torsades de pointes, fibrillation ventriculaire), mortels
+    - Rénales : néphropathie hypokaliémique
+  - **De l'HTA et de l'excès d'aldostérone** : AVC, fibrillation atriale, insuffisance cardiaque, néphroangiosclérose, rétinopathie
 
 ### B. Formes cliniques
 
 #### 1. Formes symptomatiques
-- **HAP sans HTA** : surtout chez la femme, se retrouve lorsque l’hyperproduction d’aldostérone est modérée ou récente, et une qualité des mécanismes compensateurs
-- **HAP sans hypokaliémie** : l’hypokaliémie est alors masquée par un régime sans sel
+- **Sans hypokaliémie** : la plus fréquente aujourd'hui ; hypokaliémie aussi masquée par un régime pauvre en sel
+- **Sans HTA** : rare ; sécrétion modérée ou récente
 
 #### 2. Formes étiologiques
-- **Hyperplasie bilatérale de la glomérulée (hyperaldostéronisme idiopathique)** : habituellement stimulable par orthostatisme, et freinée lors des tests dynamiques, cause inconnue
-- **Carcinome cortico-surrénalien** : exceptionnel, tumeur généralement volumineuse avec des calcifications au scanner
+- **Hyperplasie bilatérale de la glomérulée (hyperaldostéronisme idiopathique)** : la cause la plus fréquente ; sécrétion stimulée par l'orthostatisme ; traitement médical
+- **Corticosurrénalome malin** : exceptionnel ; tumeur volumineuse (> 4 cm), hétérogène, calcifiée au scanner
 
-#### 3. Formes familiales : à envisager si
-- Histoire familiale d’HAP
-- Survenue précoce (< 20 ans)
-- Forme sévère d’HAP : HTA maligne, hypokaliémie profonde
-- Amélioration du tableau par les glucocorticoïdes
+#### 3. Formes familiales : à évoquer si
+- Antécédents familiaux d'hyperaldostéronisme ou d'AVC jeune
+- Début précoce (< 20 ans)
+- Forme sévère : HTA maligne, hypokaliémie profonde
+- Amélioration par les glucocorticoïdes (hyperaldostéronisme familial de type 1, freinable par la dexaméthasone)
 
 #### 4. Formes associées
-- HAP + syndrome neurologique complexe avec crises épileptiques (PASNA)
-- HAP + NEM1
+- Hyperaldostéronisme primaire + crises épileptiques et troubles neurologiques (syndrome PASNA)
+- Hyperaldostéronisme primaire + NEM1
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
-- **Contexte évocateur** : HTA sujet jeune, résistante + hypokaliémie
-- **Diagnostic fonctionnel** : ↑ aldostérone avec rénine basse, RAR > au seuil diagnostique à 2 reprises + aldostérone > 550 pmol/L
-- **Diagnostic de la latéralisation** : scanner surrénalien, ± cathétérisme sélectif des veines surrénaliennes
+- **Qui dépister** : HTA sévère ou résistante, HTA avec ==hypokaliémie== (spontanée ou sous diurétique), HTA du sujet jeune, HTA avec incidentalome surrénalien, HTA avec fibrillation atriale ou AVC jeune
+- **Diagnostic biologique** : ==aldostérone élevée avec rénine basse==, rapport aldostérone/rénine élevé à 2 reprises ; aldostérone > 550 pmol/L (200 pg/mL) : diagnostic confirmé
+- **Diagnostic de latéralisation** : TDM des surrénales ± cathétérisme des veines surrénaliennes
 
 ### 2. Diagnostic différentiel
 
-se fera essentiellement avec les autres causes d’HTA avec hypokaliémie
+Avec les autres causes d'HTA avec hypokaliémie :
 
-- Sténose de l’artère rénale
-- Tumeurs à rénine
-- Syndrome de Cushing
-- Corticothérapie
-- Tumeurs à DOC
-- Blocs enzymatiques : déficit en 17 hydroxylase, 11 hydroxylase
-- Intoxication à la glycérrhizine
+- **Hyperaldostéronismes secondaires (rénine élevée)** : sténose de l'artère rénale, HTA maligne, tumeur à rénine, traitement diurétique
+- **Pseudo-hyperaldostéronismes (rénine et aldostérone basses)** : syndrome de Cushing, tumeur à DOC, blocs enzymatiques (déficits en 11β-hydroxylase et en 17α-hydroxylase), syndrome de Liddle, consommation de ==réglisse== (glycyrrhizine)
+- **Hypokaliémies sans HTA** : vomissements, diarrhées, syndromes de Bartter et de Gitelman
 
-### 3. Diagnostic étiologique : formes étiologiques
+### 3. Diagnostic étiologique
+
+Voir formes étiologiques : ==adénome== (souvent unilatéral, latéralisé) ou ==hyperplasie bilatérale==.
 
 ## IV. TRAITEMENT
 
 ### 1. Buts
-- Contrôler la TA
+- Contrôler la pression artérielle
 - Normaliser la kaliémie
-- Enlever la lésion surrénalienne si possible
+- Supprimer l'hypersécrétion (surrénalectomie si elle est unilatérale)
+- Réduire le risque cardiovasculaire
 
 ### 2. Moyens
 
 #### 2.1. Moyens médicaux
 - **Diurétiques épargneurs de potassium**
   - **Antialdostérones**
-    - ==Spironolactone== (Aldactone) : 200-400 mg/ j
-    - **Eplérénone** : 2nde intention (moins efficace/ mieux toléré que la spironolactone)
+    - ==Spironolactone== (Aldactone) : 25 à 50 mg/j au début, jusqu'à 100 à 200 mg/j ; effets antiandrogènes (gynécomastie, troubles des règles)
+    - **Éplérénone** : seconde intention ; mieux tolérée, moins puissante
   - **Amiloride**
-- **Antihypertenseurs** : inhibiteurs calciques, IEC
+- **Autres antihypertenseurs** : inhibiteurs calciques
+- **Potassium** si besoin
 
-**NB** : ==Éviter les médicaments hypokaliémants== ==(diurétiques thiazidiques, de l’anse, insuline, laxatifs)==
+**NB** : ==Éviter les médicaments hypokaliémiants== : diurétiques thiazidiques et de l'anse, laxatifs ; corriger la kaliémie avant toute anesthésie.
 
-#### 2.2. Moyens chirurgicaux : surrénalectomie coelioscopique
+#### 2.2. Moyens chirurgicaux
 
-est actuellement le traitement chirurgical de référence (si sécrétion surrénalienne unilatérale)
+==Surrénalectomie unilatérale par cœlioscopie== : traitement de référence d'une sécrétion unilatérale.
 
 ### 3. Indications
-- **Adénome de Conn** : surrénalectomie totale unilatérale après 2 mois de traitement par la spironolactone (==si adénome unilatéral==)
-- **Hyperplasie bilatérale** : traitement médical (spironolactone ++) à vie
+- **Adénome de Conn latéralisé** : ==surrénalectomie unilatérale cœlioscopique== après 4 à 8 semaines de spironolactone (normalisation de la kaliémie) ; l'hypokaliémie guérit presque toujours, l'HTA est guérie ou améliorée
+- **Hyperplasie bilatérale**, ou malade non opérable : ==traitement médical à vie== (spironolactone ++)
+- **Hyperaldostéronisme familial de type 1** : glucocorticoïdes à faible dose

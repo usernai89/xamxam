@@ -69,8 +69,6 @@ Passage permanent ou intermittent d’un viscère abdominal (habituellement une 
 
 ##### 2.2. Examens confirmant la HH par glissement
 
-M.Seye.408 1
-
 - **FOGD**
   - Ascension de la ligne « z »
   - Signe du rouleau : poche conique, tapissée de muqueuse gastrique entre la ligne « z » et le hiatus, roulant autour de l’anneau diaphragmatique à la faveur de mouvements respiratoires
@@ -113,8 +111,6 @@ M.Seye.408 1
   - Signes ORL : angine, dysphonie, paresthésie à la déglutition de salive
   - Signes respiratoires : toux, dyspnée
 
-M.Seye.408 2
-
   - Signes cardiaques : douleur pseudo-angineuse
 
 #### 2. Formes anatomiques des HH
@@ -156,8 +152,6 @@ M.Seye.408 2
 ### 1. Diagnostic positif
 - **HH type I symptomatique** : RGO (pyrosis, régurgitations), GOGD, PH-métrie
 - **HH type II** : signes de compression post-prandiaux : TOGD/ TDM
-
-M.Seye.408 3
 
 ### 2. Diagnostic différentiel
 - ==HH type I symptomatique== (diagnostic différentiel du RGO)
@@ -203,8 +197,6 @@ M.Seye.408 3
   - Hydroxyde d’aluminium, et de magnésium : Maalox : 1 stick x 3 /j en post-prandial
   - Alginate et bicarbonate de sodium : Gaviscon : 1 sct x 3/j en post-prandial
 
-M.Seye.408 4
-
 - **Anti-H2 (antihistaminiques)**
   - Cimétidine : 800 mg x2/j
   - Ranitidine : 150 mg x 2/j
@@ -244,4 +236,3 @@ M.Seye.408 4
 - Échec du traitement/ récidives
 - Gas bloat syndrome (complication de la fundoplicature : Nissen ++/ Toupet ±)
 
-M.Seye.408 5

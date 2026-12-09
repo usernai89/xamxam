@@ -66,8 +66,6 @@ Patient reçu, aux urgences, au décours d’un traumatisme, l’interrogatoire 
   - Varice battante (maitre symptôme+++)
   - Cicatrice sur le trajet des vaisseaux fémoraux
 
-M.Seye.408 1
-
   - Tuméfaction du triangle de Scarpa
 - **Palpation**
   - **Thrill** : frémissement vibratoire ==continu== (systolo-diastolique) ==à renforcement systolique==, recueilli par la main bien à plat sur l’axe vasculaire, ==irradiant le long des vaisseaux==
@@ -108,8 +106,6 @@ M.Seye.408 1
   - **Locorégionales** : signes d’hypertension veineuse
     - **Troubles trophiques** : œdème, ulcération
     - ==Rupture de varices==
-
-M.Seye.408 2
 
     - ==Thrombose==
   - **Générales** : ==insuffisance cardiaque globale à haut débit== pouvant évoluer secondairement vers une IC à bas débit.
@@ -152,8 +148,6 @@ M.Seye.408 2
 
 ### 2. Moyens
 
-M.Seye.408 3
-
 - **Médicaux**
   - **Moyens de réanimation** : règle des 4 voies, solutés de remplissage, sang et ses dérivés
   - **Moyens adjuvants** : antalgiques, ATB, SAT/VAT, ATC
@@ -180,7 +174,5 @@ M.Seye.408 3
 ### 4. Résultats
 - En général satisfaisants avec régression de l’insuffisance cardiaque
 - Complications possibles : hémorragies, thromboses, ICC, séquelles
-
-M.Seye.408 4
 
 *Lire : Cours Pr S Ba : 2020*

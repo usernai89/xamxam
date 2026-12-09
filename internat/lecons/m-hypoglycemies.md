@@ -64,8 +64,6 @@ Il s’agit le plus souvent d’un malade admis aux urgences pour altération br
 - ==Interrogatoire== de l’entourage ou des témoins
   - Recherche de facteurs déclenchants, d’ATCD d’épisodes similaires, lister les médicaments pris, rechercher des signes évocateurs d’hypoglycémie ayant précédé le tableau
 
-M.Seye.408 1
-
   - Rechercher des signes orientant vers une hypoglycémie organique : malaises survenant à distance des repas, aggravation à l’effort physique, aggravation des épisodes dans le temps
 - **Examen physique** : souvent normal, sauf en cas de métastases où il peut y avoir une hépatomégalie
 
@@ -102,7 +100,7 @@ NB : interrompre l’épreuve en cas de malaise sévère
 
 ##### 4.2. Modalités évolutives
 
-l’évolution ne se conçoit que sous traitement M.Seye.408 2
+l’évolution ne se conçoit que sous traitement
 
 - **Favorable** : disparition rapide des symptômes après resucrage
 - **Défavorable** : décès, séquelles neurologiques
@@ -145,8 +143,6 @@ l’évolution ne se conçoit que sous traitement M.Seye.408 2
 
 ### 1. Diagnostic positif : Triade de Whipple
 - Signes ou symptômes compatibles avec une hypoglycémie
-
-M.Seye.408 3
 
 - Glycémie veineuse < 0,5 g/L (0,6 g/L chez le diabétique)
 - Disparition des symptômes et signes après correction de l’hypoglycémie
@@ -191,8 +187,6 @@ M.Seye.408 3
 - Chirurgie
 - Radiothérapie
 
-M.Seye.408 4
-
 - Chimiothérapie systémique, chimio-embolisation hépatique
 - Thérapies ciblées
 
@@ -214,4 +208,3 @@ M.Seye.408 4
   - Hypoglycémies iatrogènes : arrêt traitement
   - Hypoglycémie chez le diabétique : planifier les efforts adapter le traitement par rapport aux besoins
 
-M.Seye.408 5

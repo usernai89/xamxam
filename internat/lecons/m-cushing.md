@@ -1,19 +1,19 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M3 EMN HYPERCORTISOLISME » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M3 EMN HYPERCORTISOLISME » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
   1. Définition
   2. Intérêt
 II. SIGNES
-  A. TDD : Maladie de cushing isolée de la femme jeune
+  A. TDD : Maladie de Cushing isolée de la femme jeune
     1. Signes cliniques
     2. Signes paracliniques
     3. Évolution
-  B. FORMES CLINIQUES
+  B. Formes cliniques
     1. Formes symptomatiques
     2. Formes selon le terrain
-    3. Formes associées à d’autres sécrétions corticosurrénaliennes
+    3. Formes associées à d'autres sécrétions corticosurrénaliennes
     4. Formes étiologiques
 III. DIAGNOSTIC
   1. Diagnostic positif
@@ -28,165 +28,160 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-L'hypercorticisme glucocorticoïde ou hypercortisolisme ou syndrome de cushing est l'ensemble des manifestations cliniques et paracliniques liés à une exposition chronique à un excès endogène de glucocorticoïdes
+L'hypercortisolisme (ou syndrome de Cushing) est l'ensemble des manifestations cliniques et paracliniques dues à une ==exposition chronique à un excès de glucocorticoïdes==. On parle ici de l'hypercortisolisme ==endogène== ; la cause la plus fréquente en pratique reste la ==corticothérapie== (iatrogène).
 
 ### 2. Intérêt
-- **Épidémiologique** : rare, plus fréquente chez la femme
-- **Diagnostique** : dosages hormonaux, étiologies multiples dominées par la maladie de Cushing
-- **Pronostic** : gravité liée à l'HTA et à la susceptibilité aux infections
-- **Thérapeutique** : traitement étiologique ++
+- **Épidémiologique** : rare ; plus fréquent chez la femme (20 à 50 ans)
+- **Diagnostique** : dosages hormonaux en deux temps (affirmer l'hypercortisolisme, puis trouver sa cause) ; cause dominée par la ==maladie de Cushing== (adénome hypophysaire corticotrope, 70 % des cas)
+- **Pronostique** : morbi-mortalité liée aux complications cardiovasculaires (HTA, diabète), ==thrombo-emboliques==, infectieuses, osseuses
+- **Thérapeutique** : traitement étiologique +++ ; anticortisoliques
 
 ## II. SIGNES
 
-### A. TDD : Maladie de cushing isolée de la femme jeune
+### A. TDD : Maladie de Cushing isolée de la femme jeune
 
 #### 1. Signes cliniques
 
-Le tableau est dominé par les modifications physionomiques caractéristiques
+Le tableau est dominé par les ==modifications morphologiques==.
 
-- **Signes en rapport avec le métabolisme lipidique**
-  - **Obésité fascio-tronculaire** : prise de poids inexpliqué, avec mobilisation des graisses vers l'extrémité supérieure du corps (face et tronc) donnant un visage arrondi avec des joues rondes et soufflées. Il existe une bosse de graisse au niveau de la région inter-scapulaire appelée BUFFALO-NECK ou bosse de bison. Il s’agit d’une obésité modérée, de type androïde (D bi-acromial > D bi trochantérien avec fesses plates hanches étroites)
-  - **Signes cutanés** : vergetures larges > 5 mm de couleur pourpre, siègent au niveau de l’abdomen, de la racine des membres, aux seins avec une disposition radiaire, le tout sur une peau fragile avec tendance aux hémorragies cutanées à type de purpura ecchymotique
-- **Signe en rapport avec le métabolisme protidique : amyotrophie** : prédomine aux membres inférieurs qui apparaissent grêles → asthénie et fatigabilité anormale lors de la montée d’escaliers avec un signe du tabouret positif
-- **Signe en rapport avec le métabolisme glucidique : polyuro-polydipsie** avec polyphagie qui traduit un diabète patent
-- **Signes en rapport avec le métabolisme osseux** : douleurs lombaire ou pelvienne de type mécanique liées à l’ostéoporose avec parfois des fractures pathologiques
-- **Signes en rapport avec le métabolisme hydrominéral : HTA** : souvent modérée parfois résistante
+- **Métabolisme lipidique**
+  - ==Obésité facio-tronculaire== : prise de poids, graisse redistribuée à la face et au tronc ; visage arrondi, bouffi, érythrosique (« ==faciès lunaire== ») ; comblement des creux sus-claviculaires ; bosse graisseuse de la nuque (« ==bosse de bison== ») ; membres grêles
+  - **Signes cutanés** : ==vergetures larges et pourpres== (abdomen, racines des membres, seins) ; peau fine et fragile, ecchymoses faciles ; retard de cicatrisation
+- **Métabolisme protidique** : ==amyotrophie== proximale, surtout aux membres inférieurs : difficulté à monter les escaliers, ==signe du tabouret==
+- **Métabolisme glucidique** : syndrome polyuro-polydipsique (diabète)
+- **Os** : douleurs rachidiennes mécaniques (==ostéoporose==), fractures vertébrales ou costales
+- **Métabolisme hydrominéral** : ==HTA==, souvent modérée, parfois résistante ; œdèmes
 - **Autres signes**
-  - **Troubles gonadiques et phanériens** : aménorrhée et signes de virilisme (acné
-
-M.Seye.408 1 accompagnée de séborrhée frontale, hirsutisme, hypertrophie clitoridienne)
-
-  - **Troubles psychiatriques** : dépression, irritabilité, agressivité
-  - **Troubles de l’immunité** : tendance aux infections bactériennes, mycosiques…
+  - **Gonades et phanères** : troubles des règles (aménorrhée) ; hyperandrogénie (acné, séborrhée, hirsutisme)
+  - **Troubles psychiatriques** : dépression, irritabilité, insomnie, voire psychose
+  - **Immunité** : infections bactériennes et mycosiques fréquentes
 
 #### 2. Signes paracliniques
 
 ##### 2.1. Biologie
 - **Signes non spécifiques**
-
-− GAJ > 1,26 g/L : diabète ou intolérance au glucose
-
-− Hyperlipidémie avec surtout hypertriglycéridémie
-
-− Hypokaliémie inconstante, alcalose métabolique
-
-− Hypercalciurie avec calcémie et phosphorémie normale
-
-− Hyperleucocytose à PNN, lymphopénie, éosinopénie ; polyglobulie
-
-- **Signes spécifiques**
-  - **Dosages statiques**
-    - Cortisol : cortisol salivaire nocturne et CLU des 24h : augmentés ; avec abolition du rythme nycthéméral
-    - ACTH augmentée ou normal
-  - **Dosages dynamiques**
-    - **Tests de freinage**
-      - **Test de freinage minute (ou freinage court ou freinage rapide)** : administration de 1mg de Dexaméthasone per os à minuit et dosage cortisolémie à 8h, résultat = absence de freinage (test négatif)
-      - **Test de freinage faible (freinage standard)** : administration de de 0,5 mg per os de DXM chaque 6h pendant 2j ; résultat = absence de freinage (test négatif)
-      - **Test de freinage fort (ou freinage renforcé)** : administration de 2mg per os toutes les 06h pendant 2 j ou de 8mg per os en une seule prise à minuit ou encore de 4 à 7mg en IV de DXM ; ensuite évaluer la réponse sur la cortisolurie à J2, ou sur le cortisol plasmatique et éventuellement salivaire enfin de test. Résultat = freinage (test positif)
-    - **Tests de stimulation**
-      - **Test de stimulation à la CRF** : réponse positive
-      - **Test de stimulation à la desmopressine** : réponse positive
+  - Glycémie à jeun ≥ 1,26 g/L (diabète) ou intolérance au glucose
+  - Dyslipidémie (hypertriglycéridémie)
+  - Hypokaliémie inconstante, alcalose métabolique
+  - Hypercalciurie, avec calcémie et phosphorémie normales
+  - Hyperleucocytose à PNN, lymphopénie, éosinopénie ; polyglobulie
+- **Affirmer l'hypercortisolisme** (au moins 2 tests de première intention)
+  - ==Cortisol libre urinaire== des 24 heures (CLU) élevé (2 ou 3 recueils)
+  - ==Cortisol salivaire de minuit== élevé : perte du ==rythme nycthéméral==
+  - ==Freinage minute== : 1 mg de dexaméthasone à minuit, cortisol à 8 heures > 50 nmol/L : ==absence de freinage==
+  - Freinage faible (0,5 mg toutes les 6 heures pendant 2 jours) : absence de freinage
+- **Trouver la cause**
+  - ==ACTH plasmatique== (8 heures) : normale ou élevée (ACTH-dépendant) ; effondrée (ACTH-indépendant, surrénalien)
+  - **Freinage fort** (2 mg toutes les 6 heures pendant 2 jours, ou 8 mg en une prise) : ==freinage dans la maladie de Cushing== (baisse du cortisol de plus de 50 %), pas dans la sécrétion ectopique
+  - **Tests de stimulation** : la ==CRH== et la desmopressine stimulent l'ACTH et le cortisol dans la maladie de Cushing
 
 ##### 2.2. Imagerie
-- **IRM hypophysaire : systématique devant tout syndrome de Cushing ACTH dépendant** : montre l’adénome hypophysaire sous la forme d’une image focalisée intrasellaire en hypo, iso ou hypersignal en pondération T1 et T2 ; précise la taille, ses rapports avec les sinus caverneux, et son caractère éventuellement invasif
-- **Cathétérisme des sinus pétreux** : non systématique, réalisé en cas d'incertitude étiologique persistante après tests dynamiques, IRM hypophysaire, TDM CTAP ; il montre une
-
-M.Seye.408 2 concentration d'ACTH du sang du sinus pétreux supérieur au sang périphérique (dans la MC)
+- ==IRM hypophysaire== : systématique dans un Cushing ACTH-dépendant ; microadénome (souvent < 6 mm, visible dans seulement 60 % des cas), en hyposignal T1 ne prenant pas le contraste au temps précoce ; taille, rapports avec les sinus caverneux, invasion
+- **Cathétérisme des sinus pétreux inférieurs** : si doute après les tests et l'IRM ; dans la maladie de Cushing, ACTH des sinus pétreux plus élevée qu'en périphérie (gradient ≥ 2, ou ≥ 3 après stimulation)
+- **Bilan des complications** : densitométrie osseuse, ECG, échocardiographie
 
 #### 3. Évolution
 
 ##### 3.1. Éléments de surveillance
-
-− Clinique : signes cliniques, constantes
-
-− Paraclinique : NFS, GAJ, IS, ECG
+- **Clinique** : signes cliniques, poids, TA
+- **Paraclinique** : glycémie, kaliémie, CLU, cortisol salivaire, ECG
 
 ##### 3.2. Modalités évolutives
-- Sous traitement : évolution favorable avec régression du syndrome dysmorphique, et disparition des troubles métaboliques associés
-- Sans traitement : évolution défavorable avec HTA sévère, diabète déséquilibré, et troubles psychiatriques majeurs
+- **Sous traitement** : régression du syndrome dysmorphique en quelques mois ; disparition des troubles métaboliques ; l'ostéoporose et l'HTA peuvent persister
+- **Sans traitement** : HTA sévère, diabète déséquilibré, ==thromboses==, infections graves, fractures, troubles psychiatriques majeurs ; mortalité cardiovasculaire élevée
 
-### B. FORMES CLINIQUES
+### B. Formes cliniques
 
 #### 1. Formes symptomatiques
-- **Formes pauci-symptomatiques** : ostéoporose sans étiologie évidente/ troubles psychiatriques/ HTA/ Diabète
-- **Formes hypercataboliques** : hypersécrétion intense de cortisol d’installation rapide et sont caractéristiques des étiologies néoplasiques : amyotrophie + diabète sucré + HTA + ostéoporose
+- **Formes pauci-symptomatiques** : ostéoporose inexpliquée, HTA ou diabète du sujet jeune, troubles psychiatriques
+- **Formes hypercataboliques** : hypercortisolisme intense et rapide (causes malignes) : amyotrophie majeure, diabète, HTA, hypokaliémie profonde, infections
 
 #### 2. Formes selon le terrain
-- **Chez l'homme** : baisse de la libido + manifestations du syndrome de cushing
-- **Femme enceinte** : rare (du fait de l'infertilité induite par l'hypercortisolisme), risque de prématurité, avortement spontané, RCIU
+- **Chez l'homme** : baisse de la libido, troubles de l'érection
+- **Femme enceinte** : rare (infertilité) ; prématurité, avortement, retard de croissance intra-utérin
 - **Enfant**
-  - Cassure de la courbe de croissance avec prise pondérale paradoxale
-  - Retard pubertaire contrastant avec une pilosité pubienne développée
-  - Pseudo-puberté précoce avec acné et virilisme pilaire
+  - ==Ralentissement de la croissance== avec prise de poids (signe majeur)
+  - Retard pubertaire, ou pseudo-puberté précoce (acné, pilosité) si hyperandrogénie
 
-#### 3. Formes associées à d’autres sécrétions corticosurrénaliennes
-
-− Syndrome de Cushing + syndrome de Conn
-
-− Syndrome de Cushing + hyperandrogénie
+#### 3. Formes associées à d'autres sécrétions corticosurrénaliennes
+- Syndrome de Cushing + hyperaldostéronisme
+- Syndrome de Cushing + hyperandrogénie (corticosurrénalome)
 
 #### 4. Formes étiologiques
 
-##### 4.1. Autre syndrome de Cushing ACTH dépendant : sécrétion ectopique d'ACTH paranéoplasique
-- **Clinique** : syndrome de Cushing sévère et rapidement évolutif + hyperandrogénie, mélanodermie, AEG, signes en rapport avec la tumeur primitive
-- **Biologie** : CLU et cortisol salivaire↑, abolition cycle cortisol, freinage faible : absence de réponse, ACTH normal ou augmenté, test de freinage fort : réponse négative
-- **Imagerie** : TDM CTAP multibarettes, scintigraphie à l’octréotide
-- **Étiologies** : tumeurs endocrine bronchiques, thymiques, pancréatiques ou duodénales parfois CMT et les phéochromocytomes
+##### 4.1. Autre syndrome de Cushing ACTH-dépendant : sécrétion ectopique d'ACTH (paranéoplasique)
+- **Clinique** : Cushing sévère et rapide, ==mélanodermie==, hypokaliémie profonde, altération de l'état général, signes de la tumeur
+- **Biologie** : CLU et cortisol salivaire très élevés, ACTH élevée ; ==pas de freinage fort==, pas de réponse à la CRH
+- **Imagerie** : TDM thoraco-abdomino-pelvienne, TEP au 68Ga-DOTATOC (ou scintigraphie à l'octréotide)
+- **Étiologies** : tumeurs neuroendocrines bronchiques (carcinoïdes), cancer bronchique à petites cellules, tumeurs du thymus, du pancréas ; cancer médullaire de la thyroïde, phéochromocytome
 
-M.Seye.408 3
-
-##### 4.2. Syndromes de Cushing ACTH indépendant
-- **Biologie** : CLU et cortisol salivaire↑, abolition cycle cortisol, freinage faible : absence de réponse, ACTH ↓
-- **Imagerie** : échographie abdominale, TDM /IRM abdominale, scintigraphie à l’iodocholestérol, TEP au 18F-FDG
+##### 4.2. Syndromes de Cushing ACTH-indépendants (surrénaliens)
+- **Biologie** : CLU et cortisol salivaire élevés, absence de freinage, ==ACTH effondrée==
+- **Imagerie** : ==TDM des surrénales==, IRM ; TEP au 18F-FDG si suspicion de malignité
 - **Étiologies**
-  - **Adénome surrénalien** : pas d’hyperandrogénie, pas de signes tumoraux, EG conservé
-  - **Corticosurrénalome malin** : syndrome de Cushing + hyperandrogénie + syndrome tumoral abdominal + AEG
-  - **Hyperplasie macronodulaire des surrénales** : diagnostiquée généralement chez la femme > 50 ans
-  - **Hyperplasie micronodulaire** : évolue dans le cadre du syndrome de Carney transmis sur le mode autosomique dominant
+  - ==Adénome surrénalien== : Cushing pur, sans hyperandrogénie ; nodule < 4 cm, hypodense
+  - ==Corticosurrénalome malin== : Cushing + ==hyperandrogénie== (virilisation) + masse abdominale + altération de l'état général ; tumeur > 4 à 6 cm, hétérogène
+  - Hyperplasie macronodulaire bilatérale des surrénales : surtout après 50 ans
+  - Hyperplasie micronodulaire pigmentée : sujet jeune, complexe de Carney (autosomique dominant)
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
-- **Clinique** : signes cliniques évocateurs du syndrome de Cushing
-- **Paraclinique** : CLU des 24H, et cortisol salivaire augmentés, abolition du rythme nycthéméral, test de freinage minute et faible (-)
+- **Clinique** : signes spécifiques (vergetures pourpres, amyotrophie, ecchymoses, faciès lunaire)
+- **Paraclinique** : 2 tests positifs parmi CLU élevé, cortisol salivaire de minuit élevé, freinage minute sans freinage
+- **Étiologie** : ACTH, freinage fort, IRM hypophysaire ou TDM surrénalienne, ± cathétérisme des sinus pétreux
 
 ### 2. Diagnostic différentiel
-- **Pseudo-syndrome de cushing** : symptômes compatibles avec le syndrome de Cushing + anomalies biologiques d’hypercortisolisme en dehors de tout syndrome de Cushing « organique » : causes : alcoolisme, maladies psychiatriques, stress
-- **Hypercorticisme iatrogène** : recherche la prise de médicaments et de préparations pouvant contenir des corticoïdes quelle que soit la voie d’administration
+- ==Hypercorticisme iatrogène== : rechercher toute prise de corticoïdes, quelle que soit la voie (orale, injections, crèmes dépigmentantes, collyres, inhalateurs), y compris les préparations traditionnelles ; ACTH et cortisol alors bas
+- ==Pseudo-syndrome de Cushing== : anomalies biologiques d'hypercortisolisme sans tumeur : alcoolisme, dépression, obésité sévère, stress, diabète déséquilibré ; elles disparaissent quand la cause est traitée
+- **Obésité simple** : vergetures blanches ou rosées et fines, pas d'amyotrophie, freinage normal
 
 ## IV. TRAITEMENT
 
 ### 1. Buts
-- Contrôle de l'hypersécrétion
-- Rétablissement d’une fonction corticotrope normale
-- Traiter les complications
-- Traitement l’étiologie
+- Normaliser la sécrétion de cortisol
+- Traiter la cause
+- Traiter les complications (HTA, diabète, ostéoporose, thromboses)
+- Préserver ou rétablir une fonction corticotrope normale
 
 ### 2. Moyens
-- **Mesures hygiéno-diététiques**
-  - Réduire la consommation d'aliments hypercaloriques et riches en sucres rapides
-  - Activité physique régulière
-- **Médicamenteux**
-  - **Médicaments à action surrénalienne**
-    - **OP'DDD** : ortho para dichlorodiphénil dichloroéthane (mitotane) : action anticortisolique et anti-tumoral
-
-M.Seye.408 4
-
-    - **Autres** : Kétoconazole (antimycosique ayant action anticortisolique à fortes doses), Métyrapone (Métopirone), Etomidate
-  - **Substances agissant au niveau de la sécrétion d’ACTH** : plusieurs substances (valproate de sodium, analogues dopaminergiques…) mais efficacité non démontrée
+- **Mesures hygiéno-diététiques** : alimentation pauvre en sucres rapides et en sel, activité physique
+- **Médicaments**
+  - **==Anticortisoliques== (inhibiteurs de la synthèse du cortisol)**
+    - ==Mitotane== (op'DDD) : anticortisolique et cytotoxique pour la surrénale
+    - ==Kétoconazole==, ==métyrapone== (Métopirone), osilodrostat ; étomidate IV dans les formes graves
+  - **Agissant sur l'adénome corticotrope** : pasiréotide (analogue de la somatostatine), cabergoline (efficacité partielle)
+  - **Antagoniste du récepteur des glucocorticoïdes** : mifépristone
+  - **Hydrocortisone** : substitution après chirurgie (insuffisance corticotrope transitoire)
+  - **Traitement des complications** : antihypertenseurs, antidiabétiques, bisphosphonates, anticoagulation préventive, prévention de la pneumocystose (formes sévères)
 - **Chirurgie**
-  - Surrénalectomie totale uni ou bilatérale
-  - Chirurgie hypophysaire : Adénectomie ou hémi-hypophysectomie par voie transphénoïdale
-  - Ablation chirurgicale des tumeurs dans le cadre des Cushing paranéoplasique
-- **Physiques** : radiothérapie : hypophysaire ou stéréotaxique
+  - ==Adénomectomie hypophysaire par voie transsphénoïdale==
+  - ==Surrénalectomie== uni- ou bilatérale, par cœlioscopie
+  - Exérèse de la tumeur ectopique
+- **Radiothérapie** hypophysaire (conventionnelle ou stéréotaxique)
 
 ### 3. Indications
-- **Maladie de cushing** : si adénome visualisé : chirurgie hypophysaire, en l’absence d’adénome traitement médicamenteux, si échec : surrénalectomie bilatérale
-- **Hypercorticisme paranéoplasique** : exérèse tumeur + traitement palliatif anticortisolique
-- **Adénome bénin surrénale** : surrénalectomie unilatérale
+- **Maladie de Cushing** : ==chirurgie transsphénoïdale== en première intention (rémission dans 70 à 90 % des microadénomes) ; hydrocortisone après l'intervention ; en cas d'échec ou de récidive : nouvelle chirurgie, anticortisoliques, radiothérapie, puis surrénalectomie bilatérale (risque de ==syndrome de Nelson==)
+- **Sécrétion ectopique d'ACTH** : exérèse de la tumeur ; sinon anticortisoliques, voire surrénalectomie bilatérale
+- **Adénome surrénalien** : surrénalectomie unilatérale cœlioscopique, puis hydrocortisone jusqu'à la récupération de la surrénale controlatérale
 - **Corticosurrénalome malin**
-  - Si pas de métastases : surrénalectomie +OP’DDD
-  - Si métastases : OP’DDD
-- **Hyperplasie nodulaire** : surrénalectomie bilatérale parfois complétée d’une radiothérapie hypophysaire
+  - Localisé : surrénalectomie élargie + mitotane adjuvant
+  - Métastatique : mitotane ± chimiothérapie
+- **Hyperplasies bilatérales** : surrénalectomie (unilatérale ou bilatérale) ou anticortisoliques
 
-M.Seye.408 5
+@@explications
+## L'idée en mots simples
+Le cortisol en excès détruit les protéines et déplace les graisses. Le malade grossit du visage et du ventre, mais ses bras et ses jambes fondent, sa peau s'amincit et ses os se fragilisent.
+
+## Pour retenir
+- Le contraste : gros tronc, membres maigres.
+- Les signes qui ne trompent pas : vergetures larges et pourpres, bleus faciles, muscles qui fondent.
+- ACTH basse : la surrénale. ACTH haute : l'hypophyse ou une tumeur ailleurs.
+
+## Les pièges
+- La première cause est le traitement par corticoïdes : toujours demander les médicaments pris.
+- Une obésité simple peut y ressembler, mais elle ne donne ni fonte musculaire ni peau fragile.
+- Les seuils des tests de freinage sont à vérifier dans ton cours.
+
+## Lien avec ton cours de L3
+Chapitre « Hypercorticismes ».

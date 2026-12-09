@@ -70,8 +70,6 @@ Néoformations malignes primitives développées aux dépens du parenchyme réna
     - ==Auscultation== recherche un souffle
   - **Miction** : recherche hématurie
 
-M.Seye.408 1
-
   - **Examen des cordons spermatiques** : recherche de varicocèle
   - **Touchers pelviens**
 - **Examen des aires ganglionnaires**
@@ -107,8 +105,6 @@ M.Seye.408 1
 #### 3. Évolution
 
 ##### 3.1. Éléments de surveillance
-
-M.Seye.408 2
 
 - **Clinique** : hématurie, douleur
 - **Paraclinique** : fonction rénale, VS, échographie, TDM
@@ -147,8 +143,6 @@ M.Seye.408 2
 - **Autres cancers épithéliaux** : carcinome tubulo-papillaire, carcinome à cellules chromophobes, carcinome des tubes collecteurs (carcinome de Bellini)
 - **Cancers non épithéliaux** : sarcomes primitifs, lymphomes, carcinomes à petites cellules
 
-M.Seye.408 3
-
 #### 3. Formes selon le terrain
 - **Chez l’enfant**
   - **Néphroblastome ou tumeur de Wilms**
@@ -184,8 +178,6 @@ M.Seye.408 3
 #### 2.3. Chez l’enfant : éliminer également
 - Avant 1an : néphrome mésoblastique ou tumeur de Bolande
 - Neuroblastome : tumeur de la médullosurrénale solide mal limitée et bosselée, le dosage des métanéphrines urinaires et écho posent le diagnostic
-
-M.Seye.408 4
 
 ### 3. Diagnostic étiologique (facteurs étiologiques)
 - Tabac : augmentation risque relatif à 35%
@@ -226,8 +218,6 @@ embolisation sélective des vaisseaux tumoraux
   - Néphrectomie élargie : ablation en monobloc de rein et sa loge après ligature première du pédicule rénal
   - Chirurgie des métastases ; thrombectomie, cavectomie
 
-M.Seye.408 5
-
 #### 2.5. Psychothérapie de soutien
 
 ### 3. Indications
@@ -240,7 +230,5 @@ se décident en RCP
   - **Cancer métastatique** : anti-angiogéniques seuls ou associés à une immunothérapie, embolisation et chirurgie des métastases
 - **Cas particulier du Néphroblastome** : chimiothérapie préopératoire, néphrectomie puis chimiothérapie postopératoire
 - **Tumeur sur rein unique ou tumeurs bilatérales** : traitement conservateur
-
-M.Seye.408 6
 
 *Lire : KB ECN, Cours fac 2020*

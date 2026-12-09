@@ -50,7 +50,7 @@ Augmentation anormale du volume d'un ou de plusieurs ganglions lymphatiques de l
     - Autres chaines : ==prétragiennes, sus claviculaires, occipitales, parotidiennes==
   - **Résultats** : préciser leur siège précis, leur taille précise en cm (micro ou macro ADP), le nombre, la consistance, la sensibilité, la mobilité par rapport à la peau et aux plans profonds, l’aspect de la peau en regard, le caractère compressif ou non, et la tendance à la fistulisation
 
-**Ces résultats sont consignés sur un schéma signé et daté** M.Seye.408 1
+**Ces résultats sont consignés sur un schéma signé et daté**
 
 ### 3. Examens complémentaires
 
@@ -90,8 +90,6 @@ La gravité est essentiellement liée au caractère compressif des adénopathies
 #### 1.2. Examen physique
 - Caractères du ganglion
 - Recherche systématique d’autres ADP dans les autres aires ganglionnaires et d’une hépatosplénomégalie
-
-M.Seye.408 2
 
 - Examen ORL complet
 - Recherche d’une porte d’entrée
@@ -140,8 +138,6 @@ orientés par la clinique
     - Interrogatoire : notion de comportement sexuel à risque
     - Examen : ADP de petites tailles, multiples, bilatérales et symétriques, indolores
 
-M.Seye.408 3
-
   - ==Mononucléose infectieuse== (==EBV==) : fièvre, angine, asthénie et ADP cervicales pouvant persister au décours de la guérison de l'angine
   - **Autres** : ==CMV, VZV, HSV, Rubéole==
 - **Parasitaires**
@@ -163,4 +159,3 @@ M.Seye.408 3
   - Biopsie + anapath → granulome épithélioïde giganto-cellulaire sans nécrose caséeuse
 - **Autres** : ==LED, PR, Syndrome de Gougerot-Sjögren, Maladie de Still==
 
-M.Seye.408 4
