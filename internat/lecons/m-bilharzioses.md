@@ -1,5 +1,5 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M3 I BILHARZIOSES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M3 I BILHARZIOSES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
@@ -8,13 +8,14 @@ I. INTRODUCTION
 II. SIGNES
   A. TDD : Bilharziose vésicale à Schistosoma haematobium
     1. Phase initiale ou phase de pénétration cutanée
-    2. Phase d’invasion ou toxémique ou de dissémination larvaire
-    3. Phase d’état ou phase de focalisation viscérale
+    2. Phase d'invasion, toxémique, ou de dissémination larvaire
+    3. Phase d'état ou de focalisation viscérale
     4. Évolution
   B. Formes cliniques
-    1. Autres bilharzioses uro-génitales à Schistosoma haematobium (Sh)
+    1. Autres bilharzioses uro-génitales à S. haematobium
     2. Formes étiologiques
-    3. Formes associées
+    3. Formes ectopiques
+    4. Formes associées
 III. DIAGNOSTIC
   1. Diagnostic positif
   2. Diagnostic différentiel
@@ -31,172 +32,193 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-Parasitoses dues à des plathelminthes hématophages, du genre Schistosoma, vivant dans le système circulatoire sanguin, transmises à l’homme par voie transcutanée, par l’intermédiaire de mollusques d’eau douce ; 6 espèces sont pathogènes pour l’homme
+Parasitoses dues à des ==trématodes== (vers plats) hématophages du genre ==Schistosoma==, qui vivent dans le ==système veineux== (plexus vésicaux, veines mésentériques), transmises à l'homme par ==voie transcutanée== lors d'un contact avec l'==eau douce==, par l'intermédiaire de ==mollusques==. Six espèces sont pathogènes pour l'homme :
 
-- Schistosoma haematobium → bilharziose uro-génitale
-- Schistosoma mansoni → bilharziose intestinale
-- Schistosoma intercalatum et guineensis → bilharziose rectale
-- Schistosoma japonicum et Schistosoma mekongi → bilharziose hépatosplénique
+- Schistosoma haematobium → bilharziose ==uro-génitale==
+- Schistosoma mansoni → bilharziose ==intestinale et hépatosplénique==
+- Schistosoma intercalatum et S. guineensis → bilharziose rectale
+- Schistosoma japonicum et S. mekongi → bilharziose artério-veineuse, hépatosplénique (Asie)
 
 ### 2. Intérêt
-- **Épidémiologique** : PSP par sa fréquence surtout dans les pays tropicaux (2ème endémie parasitaire), et sa morbi-mortalité
-- **Diagnostique** : nouvelles techniques de détection des Ag bilharziens
-- **Pronostique** : PF (séquelles urogénitales et hépatospléniques), et PV (complications viscérales)
-- **Thérapeutique** : problème de chimiorésistance au praziquantel, programmes de lutte, vaccin en cours d’essai
+- **Épidémiologique** : 2e endémie parasitaire mondiale après le paludisme (plus de 250 millions de personnes à traiter, 90 % en Afrique) ; au Sénégal, foyers de la ==vallée du fleuve== (Richard-Toll, lac de Guiers) depuis les barrages
+- **Diagnostique** : œufs dans les urines ou les selles ; nouvelles techniques de détection des antigènes circulants (CCA urinaire)
+- **Pronostique** : pronostic fonctionnel (séquelles urogénitales, fibrose hépatique) et vital (hypertension portale, cancer de la vessie, insuffisance rénale)
+- **Thérapeutique** : le ==praziquantel== en une prise ; ==chimiothérapie préventive de masse== ; vaccins à l'essai
 
 ## II. SIGNES
 
 ### A. TDD : Bilharziose vésicale à Schistosoma haematobium
 
 #### 1. Phase initiale ou phase de pénétration cutanée
-- Silencieuse et passe inaperçue/ ou
-- **Dermatite cercarienne** : dans l’heure qui suit le bain infestant : macules érythémateuses, prurigineuses, devenant papuleuses vers H10
+- Le plus souvent silencieuse, ou
+- ==Dermatite cercarienne== : dans l'heure qui suit le bain infestant, macules érythémateuses prurigineuses, devenant papuleuses, qui disparaissent en quelques jours
 
-#### 2. Phase d’invasion ou toxémique ou de dissémination larvaire
-- **Clinique** : associe des manifestation *allergiques*, *algiques…*
-  - **Signes fonctionnels** : céphalées, arthralgies, myalgies, ==prurit==, ==urticaire==, toux, dyspnée
+#### 2. Phase d'invasion, toxémique, ou de dissémination larvaire
+
+==Syndrome de Katayama== : 2 à 8 semaines après le bain, plus bruyant chez le sujet non immun (voyageur).
+
+- **Clinique** : manifestations allergiques et algiques
+  - **Signes fonctionnels** : céphalées, arthralgies, myalgies, ==prurit==, ==urticaire==, toux, dyspnée asthmatiforme
   - **Signes généraux** : ==fièvre==, asthénie, anorexie, sueurs
   - **Signes physiques** : hépatosplénomégalie, œdèmes fugaces
 - **Biologie**
-  - **NFS** : ==hyperéosinophilie==
-  - **Recherche d’œufs dans les urines** : ==négative==
-  - **Sérologie** : ==positive==
+  - **NFS** : ==hyperéosinophilie== (souvent très élevée)
+  - **Recherche d'œufs dans les urines** : ==négative== (vers encore immatures)
+  - **Sérologie** : se positive en quelques semaines ; la refaire si négative
 
-#### 3. Phase d’état ou phase de focalisation viscérale
+#### 3. Phase d'état ou de focalisation viscérale
 - **Clinique**
-  - **Hématurie macroscopique** : maitre symptôme +++, indolore, d’évolution capricieuse (intermittente et récidivante), et d’abondance variable (discrète et terminale, ou abondante et totale avec des caillots)
-  - **Signes associés** : dysurie, pollakiurie, douleurs sus pubiennes ou brûlures mictionnelles → impression d’urines chaudes
+  - ==Hématurie terminale==, maître symptôme : indolore, capricieuse (intermittente et récidivante), d'abondance variable (discrète et terminale, ou totale avec caillots)
+  - **Signes associés** : dysurie, pollakiurie, douleurs sus-pubiennes, brûlures mictionnelles (« urines chaudes »)
 - **Paraclinique**
   - **Biologie**
-    - **NFS** : hyperéosinophilie
-    - **BU & HLM** : hématurie
+    - **NFS** : hyperéosinophilie (modérée)
+    - **BU, compte d'Addis** : hématurie, leucocyturie
     - **Parasitologie**
-      - **Directe** : met en évidence des œufs de S. haematobium dans les urines
-      - **Indirecte** : recherche d’antigènes et d’anticorps : IFI, HA
-  - **Imagerie médicale**
-    - **ASP** : calcifications vésicales diffuses → classique aspect de « ==vessie porcelaine== »
-    - **Échographie abdomino-pelvienne**
-      - Paroi vésicale épaissie et irrégulière
-      - Bilharziomes
-      - Retentissement sur le haut appareil urinaire
-    - **Cystoscopie** : 3 stades évolutifs
-      - **Primaire** : semis de grains de sucre semoule : fines granulations réfringentes
-      - **Secondaire** : « grains d’acnés » nodules ± ulcérés
-      - **Tertiaire** : « tumeur framboisée » : papillome bilharzien saignant au contact
-    - **TDM, UIV** : retentissement sur le haut appareil urinaire
+      - **Directe** : ==œufs à éperon terminal== dans les ==urines de fin de miction== (recueillies entre 10 h et 14 h, après un effort ; filtration ou sédimentation) ; biopsie rectale ou vésicale
+      - **Indirecte** : sérologie (ELISA, hémagglutination, immunofluorescence) ; antigènes circulants
+  - **Imagerie**
+    - **ASP** : calcifications de la paroi vésicale (« ==vessie porcelaine== »)
+    - **Échographie** : paroi vésicale épaissie et irrégulière, bilharziomes, retentissement sur le haut appareil (urétéro-hydronéphrose)
+    - **Cystoscopie** : 3 stades
+      - **Primaire** : fines granulations jaunâtres en « grains de semoule »
+      - **Secondaire** : nodules, parfois ulcérés
+      - **Tertiaire** : papillomes bilharziens, saignant au contact ; biopsie
+    - **Uro-TDM** : retentissement sur le haut appareil urinaire
 
 #### 4. Évolution
 
 ##### 4.1. Éléments de surveillance
-- **Cliniques** : hématurie, dysurie, autres signes
-- **Paracliniques** : échographie, parasitologie
+- **Clinique** : hématurie, signes urinaires
+- **Paraclinique** : examen des urines à 3 mois, échographie
 
 ##### 4.2. Modalités évolutives
-- **Sous traitement précoce** : l’évolution se fait en règle vers la guérison sans séquelle
-- **En l’absence de traitement ou si traitement tardif**
-  - L’évolution spontanée vers la guérison est possible
-  - Cependant l’évolution peut se faire vers la chronicité au fur et à mesure des réinfestations massives et répétées, exposant à des complications
-    - Cystite suppurée
+- **Sous traitement précoce** : guérison sans séquelle
+- **Sans traitement ou traitement tardif**
+  - Guérison spontanée possible
+  - Mais chronicité au fil des réinfestations, avec complications :
+    - Cystite surinfectée
     - Lithiase vésicale
-    - Séquelles : fibrose vésicale, petite vessie…
-    - Insuffisance rénale
-    - Cancérisation de la vessie : épithélioma épidermoïde spino-cellulaire
-    - Atteintes extra-vésicales et leurs complications : *cf. formes cliniques*
+    - Fibrose vésicale (petite vessie), sténoses urétérales, urétéro-hydronéphrose
+    - ==Insuffisance rénale chronique==
+    - ==Cancer de la vessie== (carcinome épidermoïde)
+    - Atteintes extravésicales (voir formes cliniques)
 
 ### B. Formes cliniques
 
-#### 1. Autres bilharzioses uro-génitales à Schistosoma haematobium (Sh)
+#### 1. Autres bilharzioses uro-génitales à S. haematobium
 - **Urétérale** : sténose urétérale, urétéro-hydronéphrose
-- **Rénale** : glomérulonéphrite → IRC
-- **Urétrale** : écoulements riches en œufs, urétrorragies, rétrécissement urétral, fistules périnéales, urétrite
+- **Rénale** : glomérulonéphrite, évolution vers l'IRC
+- **Urétrale** : rétrécissement, fistules périnéales
 - **Génitale**
-  - **Chez l’homme** : épididymite chronique indolente, fistulisation fréquente, hémospermie
-  - **Chez la femme** : vaginite ou cervicite chronique, annexite responsable de stérilité, de grossesses ectopiques, et d’accouchements prématurés
+  - **Chez l'homme** : épididymite chronique, prostatite, hémospermie
+  - **Chez la femme** : ==bilharziose génitale féminine== (vulve, vagin, col : « grains de sable » ; annexite) : stérilité, grossesse extra-utérine, risque accru d'==infection par le VIH==
 
 #### 2. Formes étiologiques
 
-##### 2.1. Bilharziose intestinale à S. mansoni (Sm)
-- Phase de pénétration et phase d’invasion bruyantes (fièvre de Safari)
-- Phase d’état : diarrhée faite de selles liquides ou dysentériques
-- Paraclinique : rectosigmoïdoscopie + biopsie, recherche d’œufs dans les selles
+##### 2.1. Bilharziose intestinale et hépatosplénique à S. mansoni
+- Phases de pénétration et d'invasion parfois bruyantes
+- **Intestinale** : douleurs abdominales, diarrhée, parfois dysenterie, polypes coliques
+- **Hépatosplénique** : ==fibrose périportale== (de Symmers) → ==hypertension portale== (splénomégalie, varices œsophagiennes, hémorragies digestives), avec une fonction hépatique longtemps conservée
+- **Paraclinique** : ==œufs à éperon latéral== dans les selles (Kato-Katz), biopsie rectale ; échographie (fibrose périportale)
 
-##### 2.2. Bilharziose rectale à S. intercalatum (Si)
-- Phase de pénétration et phase d’invasion sont en général silencieuses
-- Phase d’état : rectite avec diarrhée glairo-sanglante
-- Paraclinique : rectosigmoïdoscopie + biopsie, recherche d’œufs dans les selles
+##### 2.2. Bilharziose rectale à S. intercalatum
+- Phases de pénétration et d'invasion en général silencieuses
+- Phase d'état : rectite avec diarrhée glairo-sanglante
+- Paraclinique : rectoscopie + biopsie ; œufs à éperon terminal dans les selles
 
-##### 2.3. Bilharziose hépatosplénique à S. japonicum (Sj) et mekongi (Sk)
-- Phase de pénétration et phase toxémique bruyantes (fièvre de Katayama)
-- Phase d’état : forme bénigne ou forme grave avec atteinte hépato-splénique redoutable
-- Paraclinique : recherche d’œufs dans les selles
+##### 2.3. Bilharziose à S. japonicum et S. mekongi (Asie)
+- Phase d'invasion bruyante (fièvre de Katayama)
+- Phase d'état : atteinte hépatosplénique et intestinale sévère ; localisations cérébrales
+- Paraclinique : œufs dans les selles
 
-#### 3. Formes associées
-- **Bilharziose + salmonellose** : vers adultes → portage chronique des salmonelles
+#### 3. Formes ectopiques
+- **Neurologiques** : myélite, myéloradiculite (S. mansoni, S. haematobium)
+- **Pulmonaires** : hypertension artérielle pulmonaire, cœur pulmonaire
+
+#### 4. Formes associées
+- **Bilharziose + salmonellose** : salmonellose septicémique prolongée (les salmonelles se logent dans les vers)
+- **Bilharziose + hépatites B ou C** : aggravation de l'atteinte hépatique
 - **Bilharziose + autres parasitoses** : paludisme, autres helminthiases
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
-- **Arguments épidémiologiques** : séjour en zone d’endémie, baignade en eau douce
-- **Arguments cliniques** : en fonction de l’espèce
+- **Arguments épidémiologiques** : séjour en zone d'endémie, ==contact avec l'eau douce== (baignade, lessive, riziculture, pêche)
+- **Arguments cliniques** selon l'espèce
   - S. haematobium : hématurie terminale
-  - S. mansoni, intercalatum, guineensis : syndrome dysentérique
-  - S. japonicum, mekongi : hépato-splénomégalie
+  - S. mansoni, S. intercalatum, S. guineensis : troubles intestinaux, hépatosplénomégalie
+  - S. japonicum, S. mekongi : hépatosplénomégalie
 - **Arguments paracliniques**
-  - **Présomptifs** : hyperéosinophilie, calcifications
-  - **Certitude** : diagnostic parasitologique
-    - **Diagnostic direct** : mise en évidence du parasite
-      - Examen direct entre lame et lamelle : urines, selles
-      - Biopsie + histologie montre des œufs centrés par un granulome
-    - **Diagnostic indirect** : réactions immunologiques (Vogel-Minning, HA, IFI, ELISA)
+  - **De présomption** : hyperéosinophilie, calcifications, aspect échographique
+  - **De certitude** : diagnostic parasitologique
+    - **Direct** : ==œufs== dans les urines ou les selles (examen entre lame et lamelle, techniques de concentration) ; biopsie : œufs entourés d'un ==granulome==
+    - **Indirect** : sérologie (ELISA, hémagglutination, immunofluorescence, western blot), antigènes circulants (CCA urinaire)
 
 ### 2. Diagnostic différentiel
-- **Bilharziose uro-génitale** : tumeur vésicale, tuberculose urogénitale, lithiase urinaire
-- **Bilharziose intestinale** : dysenterie amibienne, Shigellose, rectocolite hémorragique
+- **Bilharziose uro-génitale** : tumeur de la vessie, ==tuberculose urogénitale==, lithiase urinaire, cystite bactérienne
+- **Bilharziose intestinale** : amibiase, shigellose, rectocolite hémorragique
+- **Hypertension portale** : cirrhose (alcool, hépatites B et C)
 
 ### 3. Diagnostic étiologique
-- **Agents pathogènes**
-  - Phylum : Plathelminthes (vers plats)
-  - Classe : trématodes
-  - Famille : Shistosomatidae
-  - Genre : Schistosoma
-  - Complexes d’espèces : 6 pathogènes pour l’homme : *cf. définition*
-- **Transmission** : pénétration transcutanée de furocercaires au cours d’une baignade en eau douce
-- **Terrain** : enfants d’âge scolaire, femmes (travaux domestiques), travailleurs agricoles
+- **Agent pathogène**
+  - Embranchement : Plathelminthes ; classe : Trématodes
+  - Famille : Schistosomatidae ; genre : Schistosoma
+  - Sexes séparés : le mâle porte la femelle dans son canal gynécophore
+- **Cycle et transmission**
+  - Les œufs émis avec les urines ou les selles éclosent dans l'eau douce (miracidium)
+  - Hôte intermédiaire : ==mollusque== (Bulinus pour S. haematobium, Biomphalaria pour S. mansoni)
+  - ==Furcocercaires== libérées dans l'eau, qui ==pénètrent la peau== lors des contacts avec l'eau
+- **Terrain** : ==enfants d'âge scolaire==, femmes (travaux domestiques), agriculteurs, pêcheurs, riziculteurs
 
 ## IV. TRAITEMENT
 
 ### 1. Traitement curatif
 
 #### 1.1. Buts
-- Éliminer le parasite de l’organisme malade
-- Éviter/ traiter les complications
+- Tuer les vers adultes et arrêter la ponte
+- Prévenir et traiter les complications
 
 #### 1.2. Moyens
-- **Moyens étiologiques : Antibilharziens actuels**
-  - ==Praziquantel== (Biltricide®) +++ actif sur les vers adultes de toutes les espèces : 40- 60 mg/kg en 1 ou 2 prises orales en un seul jour
-  - **Autres** : Oxamniquine, Métronifonate, Niridazole
-- **Dérivés de l’artémisinine** : Artéméther et Artésunate
+- **Antibilharzien**
+  - ==Praziquantel== (Biltricide) : actif sur les vers adultes de toutes les espèces ; ==40 mg/kg en une prise== (60 mg/kg en 2 prises pour S. japonicum et S. mekongi) ; inactif sur les formes jeunes (schistosomules)
+  - Anciens médicaments abandonnés : oxamniquine (S. mansoni), métrifonate (S. haematobium), niridazole (toxique)
+  - Dérivés de l'artémisinine : actifs sur les formes jeunes ; non recommandés en routine (à préserver pour le paludisme)
 - **Adjuvants**
-  - **Médicaux** : antihistaminiques, antipyrétiques, corticoïdes, antibiotiques, anticonvulsivants, diurétiques, bêta-bloquants, sang et dérivés, EER
-  - **Instrumentaux** : ligature, sclérothérapie, électrocoagulation
-  - **Chirurgicaux** : chirurgie plastique, chirurgie digestive, chirurgie urologique
+  - **Médicaux** : ==corticoïdes== (phase d'invasion, formes neurologiques), antihistaminiques, antipyrétiques, antibiotiques, bêtabloquants (hypertension portale), transfusion, épuration extrarénale
+  - **Endoscopiques** : ligature élastique ou sclérothérapie des varices œsophagiennes, résection des papillomes
+  - **Chirurgicaux** : urologique (sténoses, cancer), digestive (hypertension portale)
 
 #### 1.3. Indications
-- Bilharziose à S. haematobium
-  - Praziquantel + contrôle des urines dans 3 mois
-  - Si échec : association Praziquantel-Artésunate
-- Bilharziose à S. mansoni : Oxamniquine ou Praziquantel
-- Bilharziose à S. japonicum et mekongi : Praziquantel
-- Formes compliquées/ séquelles : Praziquantel + adjuvants/ traitement chirurgical
-- Insuffisance rénale : Épuration extra rénale
+- **Phase d'invasion** : corticoïdes ; praziquantel à refaire 6 à 8 semaines plus tard (vers devenus adultes)
+- **Bilharziose à S. haematobium** : praziquantel 40 mg/kg ; contrôle des urines à 3 mois, nouvelle cure si œufs persistants
+- **Bilharziose à S. mansoni et S. intercalatum** : praziquantel 40 mg/kg
+- **Bilharziose à S. japonicum et S. mekongi** : praziquantel 60 mg/kg
+- **Formes compliquées, séquelles** : praziquantel + traitement de la complication (endoscopique, chirurgical)
+- **Insuffisance rénale terminale** : épuration extrarénale
 
 ### 2. Traitement préventif
 - **Prophylaxie individuelle**
-  - Hygiène fécale et urinaire : éviter de se baigner dans les eaux douces, conseiller le port de bottes et gants dans les rizières
-  - Vaccins : en cours d’essai
-- **Prophylaxie générale**
-  - Lutte contre les mollusques : méthodes biologiques et chimiques
-  - Chimiothérapie de masse : avec Oxamniquine et Praziquantel
+  - Éviter les contacts avec l'eau douce en zone d'endémie (baignade, lessive) ; bottes et gants dans les rizières
+  - Ne pas uriner ni déféquer dans l'eau
+  - Pas de vaccin disponible (essais en cours)
+- **Prophylaxie collective**
+  - ==Chimiothérapie préventive de masse== par praziquantel : enfants d'âge scolaire et populations exposées, chaque année dans les zones les plus touchées ; forme pédiatrique (arpraziquantel) pour les moins de 6 ans
+  - Lutte contre les mollusques : molluscicides (niclosamide), aménagement des berges
+  - Accès à l'eau potable, latrines, éducation sanitaire
 
 *Lire : Cours parasito 2019 L3, EMC, Internat : Ndongo, AB Diallo*
+
+@@explications
+## L'idée en mots simples
+- Bilharziose : en se baignant dans un marigot, des larves traversent la peau. Les vers pondent des œufs qui abîment la vessie (sang à la fin des urines) ou le foie (grosse rate, varices).
+- Rougeole : fièvre, nez qui coule, yeux rouges, puis boutons qui descendent de la tête aux pieds. Elle tue par les poumons et la malnutrition.
+- Variole : disparue grâce au vaccin ; à connaître pour ne pas la confondre avec la varicelle.
+
+## À retenir
+- Hématurie terminale chez un enfant du fleuve = bilharziose : praziquantel.
+- Signe de Koplik = rougeole ; vitamine A à tout enfant atteint.
+- Varicelle : boutons d'âges différents, sur le tronc. Variole : tous au même stade, sur le visage et les extrémités.
+
+## Lien avec tes cours
+M2 S10 · Urologie : « Bilharziose urogénitale » ; M1 S8 · Maladies infectieuses et tropicales : « Rougeole », « Varicelle et zona » ; L3 S6 · Virologie : « Virus de la rougeole ».

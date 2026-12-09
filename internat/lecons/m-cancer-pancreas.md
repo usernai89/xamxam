@@ -1,5 +1,5 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M1 D CANCER PRIMITIF DU PANCREAS » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M1 D CANCER PRIMITIF DU PANCREAS » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
@@ -10,20 +10,21 @@ II. SIGNES
     1. Signes cliniques
     2. Signes paracliniques
     3. Évolution
-    4. Bilan d’extension
+    4. Bilan d'extension
   B. Formes cliniques
     1. Formes topographiques
-    2. Formes histopathologiques
+    2. Formes histologiques
 III. DIAGNOSTIC
   1. Diagnostic positif
   2. Diagnostic différentiel
-  3. Diagnostic étiologique : facteurs étiologiques
+  3. Diagnostic étiologique : facteurs de risque
 IV. TRAITEMENT
   1. Buts
   2. Moyens
     2.1. Moyens médicaux
-    2.2. Moyens instrumentaux
-    2.3. Moyens chirurgicaux
+    2.2. Moyens physiques
+    2.3. Moyens instrumentaux
+    2.4. Moyens chirurgicaux
   3. Indications
   4. Résultats
 
@@ -32,13 +33,13 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-Néoformations malignes primitives développées aux dépens du pancréas
+Tumeurs malignes primitives développées aux dépens du pancréas ; il s'agit surtout de l'==adénocarcinome canalaire== du pancréas exocrine (90 % des cas).
 
 ### 2. Intérêt
-- **Épidémiologique** : incidence en hausse, touche avec prédilection le sujet âgé (> 60 ans), prédominance masculine
-- **Diagnostique** : polymorphisme clinique, découverte souvent tardive ; type histologique dominant = ADK +++
-- **Pronostique** : cancer de mauvais pronostic
-- **Thérapeutique** : RCP, traitement essentiellement chirurgical
+- **Épidémiologique** : incidence en hausse ; sujet de plus de 60 ans, prédominance masculine ; l'un des cancers les plus meurtriers
+- **Diagnostique** : clinique selon le siège ; découverte souvent tardive ; ==TDM== et ==écho-endoscopie== (biopsie)
+- **Pronostique** : très mauvais : survie à 5 ans d'environ 10 % ; seuls 15 à 20 % des malades sont opérables
+- **Thérapeutique** : décision en RCP ; seule la ==chirurgie suivie de chimiothérapie== peut guérir
 
 ## II. SIGNES
 
@@ -47,171 +48,181 @@ Néoformations malignes primitives développées aux dépens du pancréas
 #### 1. Signes cliniques
 
 ##### 1.1. Signes fonctionnels
-- **Ictère** : précédé d’un prurit d’installation précoce (10-20 j avant) ; cholestatique d’installation progressive, sans rémission, indolore et non fébrile, associé à des urines mousseuses foncées et des selles décolorées, d’aspect blanc mastic, graisseuses souvent diarrhéiques.
-- **Troubles digestifs vagues** : inappétence, nausées, vomissements, douleurs abdominales vagues
+- ==Ictère cholestatique== : précédé d'un ==prurit== (10 à 20 jours avant) ; d'installation progressive, sans rémission, indolore et sans fièvre ; urines foncées mousseuses, ==selles décolorées== (blanc mastic), graisseuses, souvent diarrhéiques
+- **Troubles digestifs** : inappétence, nausées, vomissements, douleurs abdominales vagues ; douleur épigastrique à irradiation dorsale (signe d'extension)
 
 ##### 1.2. Signes généraux
 
-AEG (asthénie, anorexie, amaigrissement massif à chiffrer) ; fièvre au long cours possible dans le cadre d’un syndrome paranéoplasique
+==Altération de l'état général== (asthénie, anorexie, amaigrissement important, à chiffrer) ; parfois fièvre au long cours.
 
 ##### 1.3. Signes physiques
 
-syndrome de cholestase clinique
+Syndrome de cholestase :
 
-- **Inspection** : ictère cutanéomuqueux franc avec des lésions de grattage, ± xanthomes, xanthélasmas, xanthopsie
+- **Inspection** : ictère cutanéo-muqueux franc, lésions de grattage, parfois xanthomes, xanthélasmas
 - **Palpation**
-  - **Technique de Mondor** : l’examen se fait chez un patient dévêtu jusqu’à la ceinture, en décubitus dorsal, tête à plat, membres inférieurs semi-fléchis, bras le long du corps, abdomen respire bien, muscles bien relâchés. L’examinateur, les mains réchauffées, se place à droite du patient
+  - **Technique** : patient dévêtu jusqu'à la ceinture, en décubitus dorsal, tête à plat, membres inférieurs semi-fléchis, bras le long du corps, muscles relâchés ; examinateur à droite, mains réchauffées
   - **Résultats**
-    - **Gros foie de cholestase** : ferme, indolore, surface régulière, bord inférieur mousse
-    - **Grosse vésicule** : (signe de Bard et Pic) sous forme d’une masse, arrondie, rénitente au bord inférieur du foie, mobile avec les mouvements respiratoires, dont la présence signe la nature néoplasique de l’ictère (LOI DE COURVOISIER-TERRIER)
-- **TR** : ramène un doigtier souillé de selles décolorées d’aspect blanc mastic
-- **Examen complet des autres appareils** : rechercher signes d’extension, surtout ADP sus claviculaire gauche (ganglion de Troisier)
+    - Gros foie de cholestase : ferme, indolore, lisse, bord inférieur mousse
+    - ==Grosse vésicule== palpable : masse arrondie, rénitente, sous le bord inférieur du foie, mobile avec la respiration ; ictère + grosse vésicule évoquent un ==obstacle tumoral== (==loi de Courvoisier-Terrier==)
+- **TR** : selles décolorées blanc mastic
+- **Examen complet** : signes d'extension, surtout ==ganglion de Troisier== (sus-claviculaire gauche), ascite, nodule ombilical
 
 #### 2. Signes paracliniques
 
 ##### 2.1. Biologie
-- **Explorations fonctionnelles hépatiques**
-  - Cytolyse
-  - Syndrome de cholestase : hyper bilirubinémie à prédominance conjuguée, ↑PAL, ↑GGT, TP bas corrigé par l’injection de la vitamine K (test de Köhler +)
-- **Marqueurs tumoraux** : ACE, et CA 19-9 dont l‘élévation est spécifique de 70% au cancer du pancréas ; ces marqueurs sont surtout utiles pour la surveillance
+- **Bilan hépatique** : cholestase (bilirubine conjuguée, PAL, γGT augmentées), cytolyse modérée ; TP bas corrigé par la vitamine K (==test de Koller== positif)
+- **Marqueur tumoral** : ==CA 19-9==, élevé dans environ 80 % des cas, mais non spécifique (il augmente aussi dans toute cholestase) : il ne fait pas le diagnostic ; il sert au pronostic et à la surveillance ; ACE
 - **Autres**
-  - **GAJ** : apparition ou aggravation d’un diabète
-  - **Albumine** : évaluation de l’état nutritionnel
+  - Glycémie : apparition ou aggravation récente d'un ==diabète==
+  - Albumine : état nutritionnel
 
 ##### 2.2. Imagerie
-- **Échographie abdominale** : examen de première intention
-  - **Signes directs** : masse céphalo-pancréatique hypoéchogène, mal limitée
-  - **Signes indirects** : dilatation des VBIH &VBEH, grosse VB, dilatation du canal de Wirsung
-- **TDM abdominale** : examen de référence+++ (> échographie)
-  - Masse céphalo-pancréatique spontanément hypodense, mal limitée, se rehaussant peu ou pas après injection du PDC
-  - Retrouve les signes indirects de l’échographie
-  - Évalue les rapports vasculaires, et la résécabilité
-- **IRM** : alternative à la TDM, permet de voir les lésions hépatiques plus petites
-- **Écho-endoscopie**
-  - Surtout utile au diagnostic des petites tumeurs (< 2cm)
-  - Juge l’envahissement vasculaire et/ ou ganglionnaire avec une meilleure sensibilité que la TDM
-  - Permet d’obtenir l’histologie par cytoponction
-- **CPRE**
+- **Échographie abdominale** : première intention
+  - **Signes directs** : masse céphalique hypoéchogène, mal limitée
+  - **Signes indirects** : dilatation des voies biliaires intra- et extrahépatiques, grosse vésicule, dilatation du canal de Wirsung
+- ==TDM thoraco-abdomino-pelvienne== avec injection : examen de référence
+  - Masse hypodense, mal limitée, peu rehaussée
+  - Signes indirects (dilatation biliaire et du Wirsung)
+  - Rapports avec les vaisseaux (artère mésentérique supérieure, tronc cœliaque, veine porte) : ==résécabilité== ; métastases
+- **IRM** : alternative ; meilleure pour les petites métastases hépatiques
+- ==Écho-endoscopie== : petites tumeurs (< 2 cm), envahissement vasculaire et ganglionnaire ; permet la ==ponction-biopsie== pour l'histologie
+- **CPRE** : sert surtout au drainage (prothèse biliaire), pas au diagnostic
 
 ##### 2.3. Histologie
 
-confirme le diagnostic et précise le type histologique : adénocarcinome canalaire (TDD)
+Confirme le diagnostic et précise le type : adénocarcinome canalaire. Indispensable avant une chimiothérapie ; pas toujours exigée avant une chirurgie d'emblée d'une tumeur typique résécable.
 
 #### 3. Évolution
 
 ##### 3.1. Éléments de surveillance
-- **Clinique** : ictère, prurit, constantes, examen complet
-- **Paraclinique** : NFS, bilirubine, écho, TDM
+- **Clinique** : ictère, prurit, douleur, poids, constantes, examen complet
+- **Paraclinique** : bilirubine, CA 19-9, TDM
 
 ##### 3.2. Modalités évolutives
-- **Favorable** : si diagnostic précoce et chirurgie curative
-- **Défavorable** : cancer de mauvais pronostic qui évolue le plus souvent vers l’extension et les complications
-  - Hémorragies
-  - Surinfection avec tableau septique
-  - Dénutrition sévère
-  - Compression (duodénum…) ; envahissement des vaisseaux mésentériques ; envahissement du plexus cœliaque avec douleur épigastrique de type solaire, intense, à irradiations transfixiantes, calmées par la position en chien de fusil
-  - Carcinose péritonéale
-  - Métastases : hépatiques +++, pulmonaires, osseuses, cérébrales…
+- **Favorable** : rare, si diagnostic précoce et chirurgie complète
+- **Défavorable** : extension et complications
+  - Angiocholite (surtout après prothèse)
+  - Sténose duodénale (vomissements)
+  - Envahissement du ==plexus cœliaque== : douleur épigastrique solaire, intense, transfixiante, calmée par la position en chien de fusil
+  - ==Thromboses veineuses== (syndrome de Trousseau)
+  - Dénutrition sévère, cachexie
+  - Hémorragie digestive
+  - Carcinose péritonéale (ascite)
+  - Métastases : ==hépatiques== +++, pulmonaires, osseuses
 
-#### 4. Bilan d’extension
-- **Clinique**
-  - Examen abdominal : recherche hépatomégalie tumorale, nodule de sœur Mary Joseph, ascite
-  - Examen spléno-ganglionnaire : recherche d’un envahissement ganglionnaire à la palpation des aires ganglionnaires surtout sus claviculaire gauche
-  - Examen complet de tous les appareils
-- **Paraclinique** : radio thorax, échographie abdominale, TDM thoraco-abdomino-pelvien, TDM cérébrale, IRM, scintigraphie osseuse, PET scan
-
-**Terminer par la classification TNM et la classification en stades**
+#### 4. Bilan d'extension
+- **Clinique** : hépatomégalie tumorale, nodule ombilical (sœur Marie-Joseph), ascite, ganglion de Troisier
+- **Paraclinique** : ==TDM thoraco-abdomino-pelvienne== ; IRM hépatique, écho-endoscopie ; TEP-scan selon les cas
+- **Classifications** : TNM, et surtout ==résécabilité== : tumeur résécable, ==borderline==, localement avancée, métastatique
 
 ### B. Formes cliniques
 
 #### 1. Formes topographiques
-- **Cancer du corps du pancréas** : réalise le syndrome pancréatico-solaire de Chauffard avec la douleur de type solaire +++, et une masse épigastrique profonde et fixe
-- **Cancer de la queue du pancréas** : syndrome de masse sous costale gauche
+- **Cancer du corps** : ==syndrome pancréatico-solaire== (de Chauffard) : douleur solaire intense, masse épigastrique profonde et fixe
+- **Cancer de la queue** : masse de l'hypochondre gauche, souvent découverte tardivement, métastatique
 
-#### 2. Formes histopathologiques
-- **Autres types de cancers exocrines** : cystadénocarcinome mucineux, carcinome anaplasique, cancers épidermoïdes, sarcomes, lymphomes…
-- **Cancer du pancréas endocrine** : Insulinome, Glucagonome, VIPome
+#### 2. Formes histologiques
+- **Autres cancers exocrines** : cystadénocarcinome mucineux, carcinome anaplasique, carcinome à cellules acineuses, lymphome
+- **==Tumeurs neuroendocrines==** : insulinome (triade de Whipple), gastrinome (syndrome de Zollinger-Ellison), glucagonome (érythème nécrolytique migrateur, diabète), VIPome (diarrhée hydrique abondante) ; meilleur pronostic
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
 
-le diagnostic est histologique
+Le diagnostic est histologique.
 
 - **Suspecté devant**
-  - **Clinique** : selon la localisation
-    - Cancer tête pancréas : syndrome pancréatico-biliaire (ictère)
-    - Cancer corps pancréas : syndrome pancréatico-solaire (douleur)
-    - Cancer queue pancréas : syndrome de masse sous-costale gauche (tumeur)
-    - Cancers endocriniens : triade de Whipple, AEG, érythème nécrotique migrateur, diarrhée abondante
-  - **Paraclinique** : écho, TDM, écho-endoscopie
-- ==Histologie== confirme le diagnostic et précise type histologique
+  - **Clinique** selon le siège
+    - Tête : syndrome pancréatico-biliaire (ictère, grosse vésicule)
+    - Corps : syndrome pancréatico-solaire (douleur)
+    - Queue : masse sous-costale gauche
+    - Tumeurs endocrines : hypoglycémies, ulcères multiples, érythème migrateur, diarrhée
+  - **Paraclinique** : échographie, TDM, écho-endoscopie
+- ==Histologie== (biopsie sous écho-endoscopie) : confirmation et type
 
 ### 2. Diagnostic différentiel
-- **Pancréatite chronique** : clinique + IDM recadre le diagnostic
-- **Lithiase du bas cholédoque** : triade de Charcot avec colique hépatique, fièvre, et ictère fluctuant, l’échographie visualise l’obstacle
-- **Ampullome de Vater** : ictère + méléna/ échographie/ endoscopie + biopsie +++
-- **Tumeur bénigne** : adénome, cystadénome : histologie fait le diagnostic
-- **Métastases pancréatiques d’un autre cancer** : sein, rein, poumon, …
+- **Pancréatite chronique** : alcool, calcifications ; parfois difficile : écho-endoscopie et biopsie
+- **==Pancréatite auto-immune==** : IgG4 élevées, aspect « en saucisse », sensible aux corticoïdes
+- **Lithiase de la voie biliaire principale** : triade de Charcot (douleur, fièvre, puis ictère, en 48 heures), ictère fluctuant ; échographie, bili-IRM
+- ==Ampullome vatérien== : ictère + méléna (« ictère argenté ») ; duodénoscopie et biopsie
+- **Cholangiocarcinome du bas cholédoque** : imagerie, biopsie
+- **Tumeurs kystiques bénignes ou précancéreuses** : cystadénome séreux, TIPMP
+- **Métastases pancréatiques** : rein, poumon, sein
 
-### 3. Diagnostic étiologique : facteurs étiologiques
+### 3. Diagnostic étiologique : facteurs de risque
+- **Facteurs exogènes** : ==tabac== (principal facteur évitable), obésité, alcool (par la pancréatite chronique)
 - **Facteurs endogènes**
-  - Génétiques : formes familiales : gène BRCA2, syndrome HNPCC
-  - Lésions précancéreuses : (TIPMP, cystadénome mucineux)
-  - Pancréatite chronique
-  - Diabète
-- **Facteurs exogènes** : tabagisme ++, alcool
+  - ==Pancréatite chronique==
+  - ==Diabète== (un diabète récent peut aussi être un signe révélateur)
+  - Lésions précancéreuses : ==TIPMP== (tumeur intracanalaire papillaire et mucineuse), cystadénome mucineux
+  - Prédisposition génétique : formes familiales, mutations BRCA1, BRCA2, PALB2, syndrome de Lynch, syndrome de Peutz-Jeghers, pancréatite héréditaire
 
-**NB** : effet protecteur des fruits et légumes
+**NB** : effet protecteur des fruits et légumes.
 
 ## IV. TRAITEMENT
 
 ### 1. Buts
-- Enlever la tumeur
-- Assurer le contrôle locorégional de la maladie
-- Allonger la survie et améliorer la qualité de vie
+- Enlever la tumeur quand c'est possible
+- Contrôler la maladie et ses complications
+- Prolonger la survie et améliorer la qualité de vie
 
 ### 2. Moyens
 
 #### 2.1. Moyens médicaux
-- **Moyens non spécifiques** : ATG palier III (morphiniques), antihistaminiques, vit K, produits sanguins et de renutrition, psychothérapie de soutien
-- **Moyen spécifique : Chimiothérapie** : améliore de manière modeste la survie des cancers non résécables mais améliore nettement la qualité de vie : Gemcitabine +++ : (gemzar) = molécule de référence, 5FU + acide folinique
+- **Non spécifiques** : antalgiques de palier III (morphine), antiprurigineux, vitamine K, renutrition, ==extraits pancréatiques== (insuffisance exocrine), anticoagulants, soutien psychologique
+- **==Chimiothérapie==**
+  - ==FOLFIRINOX== (5-FU, acide folinique, irinotécan, oxaliplatine) : malade en bon état général
+  - Gemcitabine + nab-paclitaxel ; gemcitabine seule (état général altéré)
+  - Olaparib en entretien si mutation BRCA
 
-2.2. ==Moyens physiques== : Radiothérapie
+#### 2.2. Moyens physiques
 
-#### 2.2. Moyens instrumentaux
+Radiothérapie, associée ou non à la chimiothérapie ; radiothérapie antalgique.
+
+#### 2.3. Moyens instrumentaux
 - **Endoscopiques**
-  - Endoprothèse biliaire, duodénale
-  - Neurolyse chimique du plexus cœliaque sous écho-endoscopie
-- **Radiologique** : Alcoolisation splanchnique (visée antalgique)
-- **Radiothérapie palliative antalgique**
+  - ==Prothèse biliaire== (métallique), prothèse duodénale
+  - Neurolyse du plexus cœliaque sous écho-endoscopie
+- **Radiologiques** : drainage biliaire percutané, alcoolisation splanchnique
 
-#### 2.3. Moyens chirurgicaux
+#### 2.4. Moyens chirurgicaux
 - **Bilan préthérapeutique**
-  - **Bilan d’opérabilité** : état nutritionnel (% d’amaigrissement, protidémie, albuminémie), état respiratoire (Gaz du sang, EFR), état cardiaque (ECG, écho-cœur), état de coagulation (TP, TCA, Facteur V, plaquettes), VPA
-  - **Bilan de résécabilité** : les contre-indications absolues à la résection à visée curative sont : la présence de métastases, la carcinose péritonéale, l’envahissement artériel, l’envahissement ganglionnaire à distance de la tumeur, cependant l’envahissement veineux et discuté au cas par cas
+  - **Bilan d'opérabilité** : état nutritionnel (perte de poids, albuminémie), cardiaque, respiratoire, hémostase, anesthésique
+  - **Bilan de résécabilité** : contre-indications à l'exérèse : ==métastases==, carcinose péritonéale, envahissement artériel important (artère mésentérique supérieure, tronc cœliaque) ; l'envahissement veineux (veine porte) se discute au cas par cas
 - **Gestes**
-  - **Chirurgie curative** : DPC ou intervention de Whipple pour cancer de la tête, SPG pour cancer du corps, et de la queue
-  - **Chirurgie palliative** : Double dérivation bilio-digestive, splanchnicectomie chirurgicale
+  - **Chirurgie curative** : ==duodénopancréatectomie céphalique== (DPC, intervention de Whipple) pour la tête ; ==splénopancréatectomie gauche== pour le corps et la queue
+  - **Chirurgie palliative** : double dérivation bilio-digestive et gastro-jéjunale (si prothèses impossibles), splanchnicectomie
 
 ### 3. Indications
 
-**Le choix thérapeutique se fait en réunion de concertation pluridisciplinaire**
+**Le choix se fait en réunion de concertation pluridisciplinaire (RCP).**
 
-- **Cancers du pancréas résécables non métastatiques** : chirurgie d’exérèse seule : DPC ou SPG puis histologie de contrôle
-  - Si résection R0 : chimio adjuvante par Gemcitabine
-  - Si résection R1 ou R2 : chimio adjuvante seule ou radio-chimio à base de 5 FU
-- **Cancer non résécable non métastatique** : Endoprothèse biliaire d’abord, puis
-  - Si malade opérable : Radio chimiothérapie puis réévaluer les possibilités chirurgicales
-  - Malade inopérable : Traitement symptomatique ou chimiothérapie
-- **Cancers du pancréas métastatiques**
-  - Dérivation endoscopique biliaire et duodénale
-  - Chimiothérapie si patient jeune et en bon état général
-  - Radiothérapie ou Alcoolisation antalgique, neurolyse chimique si douleur non mal contrôlée
+- **Cancer résécable** : chirurgie d'exérèse (DPC ou splénopancréatectomie gauche), puis ==chimiothérapie adjuvante de 6 mois== par FOLFIRINOX modifié (gemcitabine-capécitabine ou gemcitabine si mauvais état général) ; drainage biliaire préopératoire seulement si angiocholite, ictère très intense ou chimiothérapie première
+- **Cancer borderline ou localement avancé** : ==chimiothérapie première== (FOLFIRINOX) ± radiochimiothérapie, puis réévaluation chirurgicale ; prothèse biliaire si ictère
+- **Cancer métastatique**
+  - Prothèses biliaire et duodénale endoscopiques
+  - Chimiothérapie (FOLFIRINOX ou gemcitabine + nab-paclitaxel) si bon état général ; sinon soins de support
+  - Douleur : morphine, neurolyse cœliaque, radiothérapie antalgique
 
 ### 4. Résultats
-- EDS : ictère, CA 19-9, TDM
-- Mortalité élevée
-- Morbidité : fistule pancréatique, gastroparésie, ulcère de stress, hémorragies per et post-opératoires ; au long cours : insuffisance pancréatique exocrine
+- Surveillance : clinique, CA 19-9, TDM tous les 3 à 6 mois
+- Mortalité opératoire faible dans les centres experts (< 5 %) ; survie à 5 ans d'environ 20 à 30 % après exérèse et chimiothérapie adjuvante
+- Morbidité de la DPC : ==fistule pancréatique==, gastroparésie, hémorragies ; à long terme, insuffisance pancréatique exocrine et diabète
 
 *Lire : KB ECN, Cours : FMPO : 2018 & 2019*
+
+@@explications
+## L'idée en mots simples
+La tête du pancréas entoure le canal de la bile. Une tumeur à cet endroit écrase le canal : la bile reflue, le malade jaunit de plus en plus, sans fièvre et souvent sans douleur, se gratte et maigrit.
+
+## Lithiase ou cancer ?
+Calcul : douleur, puis fièvre, puis jaunisse qui varie. Cancer : jaunisse qui fonce régulièrement, sans fièvre, avec une grosse vésicule palpable.
+
+## Les pièges
+- Un diabète qui apparaît après 60 ans avec amaigrissement fait penser au pancréas.
+- Une douleur dans le dos soulagée penché en avant n'est pas toujours rhumatismale.
+- Le CA 19-9 ne fait pas le diagnostic : il monte dans toute cholestase.
+
+## Lien avec tes cours
+M1 S7 · Chirurgie digestive : « Cancer du pancréas exocrine » ; M1 S7 · Hépato-gastro-entérologie : « Diagnostic d'un ictère » ; L3 S5 · Sémiologie digestive : « Sémiologie des ictères ».
