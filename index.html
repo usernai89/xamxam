@@ -485,6 +485,9 @@ button.kpi:disabled{opacity:1;cursor:default}
 }
 .gen-saved{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:6px;font-size:.9375rem}
 .obj-groups{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:12px}
+.ok-txt{color:var(--good)}
+.obj-todo{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:3px;font-size:.875rem}
+.gen-objs details{margin-top:4px}.gen-objs summary{cursor:pointer;color:var(--fg);font-weight:600}.gen-objs ol{margin:6px 0 0;padding-left:1.3em;display:flex;flex-direction:column;gap:3px}
 .obj-groups ul{margin:6px 0 0;padding-left:1.1em;display:flex;flex-direction:column;gap:4px;font-size:.9375rem}
 .obj-miss{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
 .ans-els li{align-items:center}
@@ -2017,7 +2020,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 80; // à changer avec VERSION dans sw.js
+const APP_VER = 81; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2328,11 +2331,103 @@ ${AI_PLANS}
 
 Exemple de "back" bien rangé, pour une douleur : "**Douleur …** : …\\n\\n**Siège** : …\\n**Irradiation** : …\\n**Type** : …\\n**Facteurs déclenchants ou aggravants** : …\\n**Signes accompagnateurs** :\\n- …\\n- …".`;
 }
+// ---------- Objectifs du cours relevés par XamXam : la consigne les donne tels quels, l'IA n'a pas à les chercher ----------
+const OBJ_PED=new Set('definir citer decrire enumerer connaitre comparer identifier opposer expliquer classer classifier reconnaitre preciser caracteriser interpreter differencier savoir schematiser distinguer lister nommer enoncer rappeler situer localiser annoter representer dessiner analyser argumenter justifier hierarchiser discuter rediger demontrer illustrer resumer specifier formuler comprendre maitriser indiquer montrer delimiter'.split(' '));
+const OBJ_NOTV=new Set('chapitre titre partie cancer fievre premier premiere dernier derniere entre contre autre notre votre leur membre nombre centre lettre ordre cadre ulcere livre libre propre pauvre sucre filtre metre litre fibre cuivre poivre vitre spectre registre ministre sinistre chez assez'.split(' '));
+function lessonObjs(text){ // les objectifs écrits dans le cours : sous « Objectifs » ou « À la fin de ce cours… », en lignes « Objectif : … », ou liste de verbes numérotée en tête du cours
+  const lines=String(text||'').replace(/\r/g,'').replace(/[\ufb00-\ufb04]/g,c=>['ff','fi','fl','ffi','ffl'][c.charCodeAt(0)-0xfb00]).split('\n').map(l=>l.replace(/[\s\u00a0]+/g,' ').trim());
+  const QUAL=String.raw`(?:p[ée]dagogiques?|sp[ée]cifiques?|g[ée]n[ée]ra(?:l|le|les|ux)|interm[ée]diaires?|termina(?:l|le|les|ux)|op[ée]rationnel(?:le)?s?|institutionnel(?:le)?s?|[ée]ducationnel(?:le)?s?|d['’]apprentissage|d['’]enseignement|du (?:cours|chapitre|module)|de (?:la |ce |cette |l['’])?(?:le[çc]on|cours|chapitre|enseignement|module|s[ée]ance|th[èe]me|ed|td|tp))`;
+  const MK=String.raw`(?:\d{1,2}(?:\.\d{1,2})?\s*[.)°\/\-–]|[a-hA-H]\s*[.)\-–]|[IVX]{1,4}\s*[.)\-–]|[-•*–—·▪●○◦►▶➢➤✓✔❖◆■□▫‣⁃∙⇒→>«ª§Øü¤\ue000-\uf8ff]|[oqvn](?=\s))`;
+  const MARK=new RegExp('^(?:'+MK+'\\s*)+');
+  const HEAD=new RegExp(String.raw`^(?:${MK}\s*)*(?:les\s+)?objecti(?:fs?)?(?:\s+${QUAL})*(?:\s+(?:sont|seront|vis[ée]s|[àa] atteindre))?\s*[:.]?$`,'i');
+  const INLINE=new RegExp(String.raw`^(?:${MK}\s*)*(?:les\s+)?objectifs?((?:\s+${QUAL})*)\s*(?:n[°o]?\s*)?(\d{1,2})?(?:\s+(?:sont|seront|vis[ée]s|[àa] atteindre))?\s*[:.)\-–]\s*(.+)$`,'i');
+  const INTRO=/^(?:[àa] la fin|[àa] l['’]issue|au terme|apr[èe]s (?:ce|cette|cet)|l['’][ée]tudiant|vous (?:devez|devrez|serez|saurez)|[êe]tre capable)\b/i;
+  const SKIP=/^(?:pas d['’]objectifs?|support tr[èe]s court)/i;
+  const COURSEW=/cours|enseignement|le[çc]on|chapitre|module|s[ée]ance|apprentissage|[ée]tudiante?|capable|formation|\b(?:ED|TD|TP)\b/i;
+  const STOPW=/^(?:plan|sommaire|introduction|g[ée]n[ée]ralit[ée]s|d[ée]finitions?|rappels?|pr[ée]requis|conclusion|r[ée]f[ée]rences|bibliographie|int[ée]r[êe]ts?|historique|[ée]pid[ée]miologie|physiopathologie|diagnostic|traitement|annexes?)\b/i;
+  const clean=t=>String(t||'').replace(/^(?:[êe]tre capable d[e'’]\s*)/i,'').replace(/[\s;,.:]+$/,'').trim();
+  const w1=t=>clean(t).split(/[\s,(:'’]/)[0]||'';
+  const verbish=t=>{ const r=w1(t), w=fold(r); return w.length>3 && /^[a-zœæ-]+(?:er|ir|re|oir|ez)$/.test(w) && r!==r.toUpperCase() && !OBJ_NOTV.has(w); };
+  const ped=t=>OBJ_PED.has(fold(w1(t)));
+  const caps=t=>t.length>3 && t===t.toUpperCase() && /[A-Z]/.test(fold(t).toUpperCase());
+  const isHead=t=>caps(t) || (/^[A-ZÀ-Ý]/.test(t) && STOPW.test(t) && t.split(' ').length<=4); // titre : « PLAN », « Introduction », « Rappels anatomiques »
+  const last=()=>cur.items[cur.items.length-1]||'';
+  const cut=()=>{ const w=fold(last().split(' ').pop()); return /^(?:du|de|des|la|le|les|et|a|au|aux|en|pour|par|sur|dans|chez|un|une|avec|selon|sans|entre|ou|son|sa|ses|leur|leurs|ce|cet|cette|ces)$/.test(w) || /^(?:d|l|qu)['’]/.test(w); }; // ligne coupée au milieu d'une expression
+  const glue=(t,sub)=>{ const i=cur.items.length-1; if(sub && !cut()){ cur.items[i]=clean(cur.items[i])+(cur.sub===i?', ':' : ')+clean(t); cur.sub=i; } else cur.items[i]+=' '+clean(t); open=!/[.;!?]$/.test(t); gap=false; };
+  const blocks=[]; let cur=null, gap=false, open=false, nonEmpty=0, none=false;
+  const begin=(kind,strong,gen)=>{ cur={kind, strong, gen, items:[], marked:null, verb:null, prev:null}; blocks.push(cur); gap=false; open=false; };
+  const end=()=>{ cur=null; gap=false; open=false; };
+  const push=(t,mk)=>{ t=clean(t); if(t.length<4 || !/\S\s+\S/.test(t) || SKIP.test(t)) return false; cur.items.push(t); if(cur.marked===null){ cur.marked=!!mk; cur.verb=verbish(t); } open=!/[.;!?]$/.test(t); gap=false; return true; };
+  const isGen=q=>/g[ée]n[ée]ra/i.test(q||'');
+  const numOf=mk=>{ const m=String(mk||'').match(/^\s*(?:[-•*–]\s*)*(\d{1,2})|^\s*([a-hA-H])\s*[.)\-–]/); return m?(m[1]?+m[1]:m[2].toLowerCase().charCodeAt(0)-96):null; };
+  for(const raw of lines){
+    const l=raw; if(l) nonEmpty++;
+    const im=l.match(INLINE);
+    if(im && !/^objectifs?\s*[:.]?$/i.test(l.replace(MARK,''))){ // « Objectif 2 : Citer… », « Objectif général : … », « Objectifs : à la fin de ce cours… »
+      const rest=im[3].trim(), gen=isGen(im[1]), strong=!!im[2] || !!(im[1]||'').trim();
+      if(SKIP.test(rest)){ none=true; end(); continue; } // « Pas d'objectifs écrits dans le support » : XamXam l'a déjà vérifié
+      if(INTRO.test(rest) || !rest.replace(/[\s:.]/g,'')){ begin('head', true, gen); continue; }
+      if(!cur || cur.kind!=='inline' || cur.gen!==gen) begin('inline', strong, gen); else if(strong) cur.strong=true;
+      for(const part of rest.split(/\s*;\s*/)) push(part, true);
+      continue;
+    }
+    if(HEAD.test(l)){ const q=(l.match(new RegExp(QUAL,'i'))||[''])[0]; begin('head', !!q, isGen(q)); continue; }
+    if(INTRO.test(l.replace(MARK,'')) && COURSEW.test(l)){ if(cur && cur.kind==='head' && !cur.items.length){ cur.strong=true; continue; } begin('head', true, false); continue; }
+    if(!cur){ // liste numérotée de verbes en tête du cours, sans titre « Objectifs »
+      const mk=l.match(MARK);
+      if(mk && nonEmpty<=45 && !blocks.length && !none && ped(l.slice(mk[0].length))){ begin('implicit', false, false); push(l.slice(mk[0].length), mk[0]); cur.prev=numOf(mk[0]); }
+      continue;
+    }
+    if(!l){ if(cur.items.length) gap=true; continue; }
+    if(l.length<=2 || /^\d{1,3}$/.test(l)){ open=false; continue; } // débris d'extraction (« s » de « Objectif / s », numéro de page)
+    if(/^[\[=]/.test(l) || /^[\d\s\/.\-–:]+$/.test(l)){ end(); continue; } // [diapo 6], date : fin de la diapo des objectifs
+    const mk=l.match(MARK), body=mk?l.slice(mk[0].length).trim():l;
+    if(!body) continue;
+    const sh=body.match(new RegExp('^('+QUAL+')\\s*:?\\s*(.*)$','i')); // « Général : … », « Spécifiques : »
+    if(sh && !verbish(body)){ const g=isGen(sh[1]); begin('head', true, g); if(sh[2] && verbish(sh[2])) push(sh[2], mk?mk[0]:''); continue; }
+    if(mk){
+      if(open && cur.verb && !gap && /^[a-zà-ÿœæ]/.test(body) && !verbish(body)){ glue(body, true); continue; } // « - plante. » : suite d'un objectif coupé (diapo), ou sous-liste « - diarrhée sécrétoire »
+      const n=numOf(mk[0]);
+      if(n!==null && cur.prev!==null && n<cur.prev){ end(); continue; } // la numérotation repart : c'est le plan
+      const follows=n!==null && cur.prev!==null && n===cur.prev+1;
+      const ok = verbish(body) || (!isHead(body) && body.length>12 && (follows || (!cur.items.length || cur.verb===false) && !gap && body.length>25));
+      if(ok){ push(body, mk[0]); cur.marked=true; if(n!==null) cur.prev=n; continue; }
+      end(); continue;
+    }
+    if(cur.marked){ // liste à puces : une ligne sans puce ne peut être que la suite de l'objectif coupé en fin de ligne
+      if(open && !isHead(l) && (!gap || /^[a-zà-ÿœæ(]/.test(l))){ glue(l); continue; }
+      end(); continue;
+    }
+    if(verbish(body) && !caps(body)){ push(body, ''); continue; }
+    if(open && !isHead(l) && (/^[a-zà-ÿœæ(]/.test(l) || !gap && cut())){ glue(l); continue; } // objectif coupé en fin de ligne
+    end();
+  }
+  const okBlock=b=>{ const n=b.items.length; if(!n) return false; const p=b.items.filter(ped).length;
+    if(b.kind==='implicit') return n>=2 && p>=Math.ceil(n/2);
+    return b.strong || p>=Math.max(1, Math.ceil(n/3)); };
+  const good=blocks.filter(okBlock), spec=good.filter(b=>!b.gen), use=spec.length?spec:good;
+  const out=[], seen=new Set();
+  for(const b of use) for(let t of b.items){ t=clean(t).replace(/\s+([,.])/g,'$1').replace(/\s{2,}/g,' '); t=t.charAt(0).toUpperCase()+t.slice(1); const k=fold(t).replace(/[^a-z0-9]/g,''); if(!k || seen.has(k)) continue; seen.add(k); out.push(t.slice(0,220)); }
+  return out.slice(0,30);
+}
+function objCover(objs, cards){ // chaque objectif a-t-il au moins une carte ? (le texte de « obj » d'abord, sinon son numéro)
+  const key=t=>fold(String(t||'').replace(/^\s*(?:objectif\s*)?\d{1,2}\s*[.)\-:–]\s*/i,'')).replace(/[^a-z0-9]/g,'');
+  const ks=objs.map(key), has=new Set();
+  for(const c of cards){ const o=String((c&&c.obj)||'').trim(); if(!o) continue;
+    const ko=key(o); let best=-1, bl=0, tie=false;
+    ks.forEach((k,i)=>{ let n=0; while(n<k.length && n<ko.length && k[n]===ko[n]) n++; if(n>bl){ best=i; bl=n; tie=false; } else if(n===bl && n>0) tie=true; });
+    let i=(!tie && bl>=12 && bl>=0.7*Math.min(ko.length, ks[best].length)) ? best : -1;
+    if(i<0){ const num=+((o.match(/^\s*(?:objectif\s*)?(\d{1,2})\s*[.)\-:–]/i)||[])[1]||0); if(num>=1 && num<=objs.length) i=num-1; }
+    if(i>=0) has.add(i); }
+  return objs.map((t,i)=>({n:i+1, t, ok:has.has(i)}));
+}
+const chapCardsAll = id => Object.values(S.cards).filter(c=>c.chap===id && !c.tmp);
 function buildCardPrompt(o){
   const ctx=chapCtx(o.chap);
   const typesTxt={qa:'question / réponse', cloze:'texte à trous', qcm:'QCM à réponses multiples (style examen)'};
   const types=o.types.map(t=>typesTxt[t]).join(', ');
   const lv=(()=>{ try{ const l=LEVELS.find(x=>x.id===myLvl()); return l?l.name+' ('+l.an+')':'L3'; }catch{ return 'L3'; } })();
+  const objs=o.objs||lessonObjs(o.text), only=(o.only||[]).filter(n=>n>=1&&n<=objs.length);
   return `${AI_GO}
 
 Tu es un enseignant de médecine qui prépare des flashcards pour un étudiant en ${lv} de la Faculté de médecine de l'UCAD à Dakar (Sénégal). Les cartes se font UNIQUEMENT à partir de son cours, donné ci-dessous.
@@ -2348,12 +2443,13 @@ ${String(o.text||'').trim().slice(0,30000)}
 Le nombre de cartes dépend seulement des objectifs du cours. Niveau : ${o.level==='internat'?"concours de l'internat (les détails, les diagnostics différentiels et les pièges que contient la leçon)":"examen (l'essentiel de la leçon, solide et précis)"}. Types à utiliser, en les mélangeant : ${types}.
 
 Les cartes répondent DIRECTEMENT aux objectifs du cours, sans étape intermédiaire :
-- Les objectifs sont ceux qui sont écrits dans la leçon (« Objectifs », « À la fin de ce cours, l'étudiant doit… ») ou, s'il n'y en a pas, ceux qui découlent de ses titres et de ses parties.
+${objs.length?`- Les objectifs de ce cours, relevés dans la leçon : fais les cartes de ces objectifs, dans cet ordre, sans en chercher d'autres.
+${objs.map((t,i)=>'  '+(i+1)+'. '+t).join('\n')}${only.length?`\n- Les autres objectifs ont déjà leurs cartes : fais SEULEMENT celles ${only.length>1?'des objectifs':"de l'objectif"} ${joinFr(only.map(String))}.`:''}`:"- Les objectifs sont ceux qui sont écrits dans la leçon (« Objectifs », « À la fin de ce cours, l'étudiant doit… ») ou, s'il n'y en a pas, ceux qui découlent de ses titres et de ses parties."}
 - Une carte par objectif, dans l'ordre du cours : sa question est l'objectif lui-même, posé comme une question (« Décrire les signes du syndrome pyramidal » devient « Décris les signes du syndrome pyramidal. »), et sa réponse donne tout ce que la leçon dit pour atteindre cet objectif. Seule exception, expliquée plus bas : un objectif qui couvre plusieurs entités distinctes donne une carte par entité.
 - Pas de carte intermédiaire : pas de carte « en gros » avant la vraie réponse, pas de carte sur une partie de l'objectif, pas de carte « Pourquoi ? » à part (le pourquoi va dans la réponse).
-- Tous les objectifs sont couverts, sans doublon. Si la leçon ne traite pas un objectif, ne l'invente pas : passe-le.
+- ${only.length?'Chacun de ces objectifs a sa carte':'Tous les objectifs sont couverts'}, sans doublon. Si la leçon ne traite pas un objectif, ne l'invente pas : passe-le.
 - Utilise SEULEMENT ce qui est écrit dans la leçon : aucune notion, aucun chiffre, aucun nom, aucun exemple ni aucune recommandation qui n'y figure pas, même si tu le sais exact. Chaque réponse doit pouvoir se retrouver dans la leçon. Reprends les définitions, les classifications, les chiffres et les formulations de la leçon mot pour mot, ou de très près si une reformulation est nécessaire. Ne contredis jamais la leçon et n'en change pas les valeurs.
-- "obj" = le numéro de l'objectif puis ses mots, par exemple « 2. Décrire les signes du syndrome pyramidal » ; le même texte pour toutes les cartes d'un même objectif.
+- "obj" = le numéro de l'objectif puis ses mots, ${objs.length?'exactement comme dans la liste ci-dessus':'par exemple « 2. Décrire les signes du syndrome pyramidal »'} ; le même texte pour toutes les cartes d'un même objectif.
 - "lvl" = le niveau de lecture de la carte, expliqué plus bas. Il sert seulement à ranger les révisions : n'écris aucune carte en plus pour un niveau.${o.maxLvl&&o.maxLvl<3?'\nPour ce test, écris seulement les cartes de niveau '+(o.maxLvl===1?'1 (l\'essentiel).':'1 et 2.'):''}
 
 N'écris aucune étape de travail : pas de liste des objectifs, pas de plan, pas d'analyse, pas de commentaire. Donne directement le tableau JSON des cartes.
@@ -2785,6 +2881,12 @@ function handPanel(){
    <label class="field">Cartes<textarea id="impText" data-input="imp-text" placeholder="Vecteur du paludisme ? :: Anophèle femelle :: Seule la femelle pique">${esc(UI.impText||'')}</textarea></label>
    <button class="btn btn-primary" data-act="imp-go">Ajouter ces cartes</button></section>`;
 }
+function genObjsHTML(){ // ce que la consigne va demander : une carte par objectif relevé
+  const t=String(UI.gen.text||'').trim(); if(!t) return '<strong>Nombre de cartes :</strong> une par objectif du cours, qui y répond directement.';
+  const o=lessonObjs(t);
+  return o.length?`<strong>${plural(o.length,'objectif')} relevé${o.length>1?'s':''} dans ton cours</strong> : une carte par objectif, qui y répond directement.<details><summary>Voir les objectifs</summary><ol>${o.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></details>`
+    :"<strong>Pas d'objectifs écrits dans ce texte</strong> : ils seront tirés des titres du cours, une carte par objectif.";
+}
 function aiPanel(){
   const g=UI.gen; const hasNotes=g.chap&&S.notes[g.chap]&&S.notes[g.chap].text;
   const canLoad=g.chap&&READY[g.chap];
@@ -2792,7 +2894,7 @@ function aiPanel(){
    <label class="field">Leçon<select id="genChap" data-input="gen-chap">${scopeOptions(g.chap,true)}</select></label>
    <label class="field">Ton cours <span class="field-hint">Les cartes viennent uniquement de ce texte. Colle un passage de ton polycopié ou de tes notes${canLoad||hasNotes?', ou reprends ce que XamXam a déjà pour cette leçon':''}.</span><textarea id="genText" data-input="gen-text" placeholder="Colle ici le texte de ton cours…">${esc(g.text)}</textarea></label>
    ${canLoad||hasNotes?`<div class="row">${canLoad?'<button class="btn btn-soft" data-act="gen-load-chap">Charger le cours de cette leçon</button>':''}${hasNotes?'<button class="btn btn-ghost" data-act="gen-use-notes">Utiliser mes notes de cette leçon</button>':''}</div>`:''}`;
-  html+=`<p class="small muted" style="margin:0"><strong>Nombre de cartes :</strong> selon les objectifs du cours. Claude relève les objectifs de la leçon et fait, pour chacun, les cartes qu'il faut, rangées en trois lectures : en gros, en profondeur, plus en profondeur.</p>
+  html+=`<div class="small muted gen-objs" id="genObjs">${genObjsHTML()}</div>
    <div class="field"><span>Types</span><div class="chips">${[['qa','Question / réponse'],['cloze','Texte à trous'],['qcm','QCM']].map(([k,l])=>`<button class="chip" data-act="gen-type" data-t="${k}" aria-pressed="${g.types.includes(k)}">${l}</button>`).join('')}</div></div>
    <div class="field"><span>Niveau</span><div class="seg" role="group" aria-label="Niveau"><button data-act="gen-level" data-l="l3" aria-pressed="${g.level==='l3'}">Examen L3</button><button data-act="gen-level" data-l="internat" aria-pressed="${g.level==='internat'}">Internat</button></div></div>
    <label class="row" style="justify-content:space-between;font-weight:700"><span>Astuce ou mini-histoire pour retenir</span><input type="checkbox" class="toggle" id="genHint" data-input="gen-hint" ${g.hint?'checked':''}></label>`;
@@ -3195,7 +3297,7 @@ async function generate(){
   if(!g.types.length){ toast('Choisis au moins un type de carte.'); return; }
   if(!g.chap){ toast('Choisis d\'abord la leçon : les cartes y seront rangées.'); return; }
   if(!g.text.trim()){ toast('Colle d\'abord le texte de ton cours, ou charge le cours de la leçon.'); return; }
-  const prompt=buildCardPrompt(g);
+  const prompt=buildCardPrompt(g); g.only=null;
   g.busy=true; g.err=''; g.results=null; g.saved=null; rerender();
   aiCtl=new AbortController();
   try{
@@ -3213,7 +3315,7 @@ function saveGenerated(){ // les cartes de Claude vont directement dans la leço
   const base=now(); let k=0; // créées du général au détail : les nouvelles cartes arrivent dans cet ordre
   for(const r of byLvl((g.results||[]).filter(r=>!r.off))){ const c=newCard({chap:g.chap, type:r.type, front:r.front, back:r.back, hint:r.hint||'', obj:r.obj||'', lvl:r.lvl||0, redo:REDO_V, created:base+(k++)*10, choices:r.choices||[], answer:r.answer||[]}); saveCard(c); ids.push(c.id); }
   if(g.chap && statusOf(g.chap)===0) setStatus(g.chap,1);
-  g.results=null; g.saved=ids.length?{ids, chap:g.chap}:null; updateDueDot();
+  g.results=null; g.saved=ids.length?{ids, chap:g.chap, text:g.text, objs:lessonObjs(g.text)}:null; updateDueDot();
   toast(ids.length?plural(ids.length,'carte')+' ajoutée'+(ids.length>1?'s':'')+' à la leçon':'Aucune carte à ajouter.', 3200); rerender();
 }
 function savedPanel(){
@@ -3222,10 +3324,19 @@ function savedPanel(){
   return `<section class="panel stack" id="genResults"><span class="tag-hl">Enregistré</span>
     <h2 style="margin:0">${plural(cs.length,'carte')} ajoutée${cs.length>1?'s':''}${ch?' à « '+esc(ch.title)+' »':''}</h2>
     <p class="small muted" style="margin:0">${wait?'Rangées dans la leçon, elles attendent : elles entreront dans tes révisions quand tu marqueras la leçon « Appris ». En attendant, tu peux les parcourir sans rien programmer.':'Faites à partir de la leçon et rangées dans celle-ci, elles arrivent dans tes révisions.'} Pour en corriger une, ouvre la leçon puis la carte.</p>
+    ${genCoverHTML(sv)}
     ${genSavedList(cs)}
     <div class="row"><button class="btn btn-primary" style="flex:1" data-act="gen-review">${wait?'Les parcourir maintenant':'Les réviser maintenant'}</button>${ch?`<button class="btn btn-soft" style="flex:1" data-act="chap" data-id="${sv.chap}">Ouvrir la leçon</button>`:''}</div>
     ${ch&&cs.some(c=>![1,2,3].includes(c.lvl))?`<button class="btn btn-soft" data-act="cls-open" data-id="${sv.chap}">Classer par niveau de lecture</button>`:''}
     <button class="btn-link" data-act="gen-undo">Annuler cet ajout</button></section>`;
+}
+function genCoverHTML(sv){ // les objectifs relevés ont-ils tous leur carte dans la leçon ?
+  const objs=(sv&&sv.objs)||[]; if(!objs.length) return '';
+  const cov=objCover(objs, chapCardsAll(sv.chap)), miss=cov.filter(o=>!o.ok);
+  if(!miss.length) return `<p class="small ok-txt" style="margin:0">${objs.length>1?`Les ${objs.length} objectifs du cours ont leur carte.`:"L'objectif du cours a sa carte."}</p>`;
+  return `<div class="notice warn stack" style="gap:6px"><strong>${miss.length===1?"1 objectif n'a pas encore de carte":miss.length+" objectifs n'ont pas encore de carte"} (sur ${objs.length})</strong>
+    <ul class="obj-todo">${miss.map(o=>`<li>${o.n}. ${esc(o.t)}</li>`).join('')}</ul>
+    <button class="btn btn-soft" data-act="gen-fill">${AI.sample?'Compléter avec Claude':'Copier la consigne pour '+(miss.length>1?'ces objectifs':'cet objectif')}</button>${AI.sample?'':'<p class="small" style="margin:0">Colle sa réponse dans «\u00a0Réponse de l\'IA\u00a0», plus haut : les cartes s\'ajoutent à la leçon.</p>'}</div>`;
 }
 function objGroups(cards){ // regroupe les cartes par objectif du cours (champ « obj » écrit par Claude)
   const m=new Map();
@@ -5634,6 +5745,11 @@ document.addEventListener('click', async e=>{
     case 'gen-photo': UI.fileFor='gen'; $('#fileImg').multiple=true; $('#fileImg').click(); break;
     case 'gen-photo-clear': UI.gen.photos.forEach(p=>URL.revokeObjectURL(p.url)); UI.gen.photos=[]; rerender(); break;
     case 'gen-go': generate(); break;
+    case 'gen-fill': { const sv=UI.gen.saved; if(!sv||!sv.objs||!sv.objs.length) break; const miss=objCover(sv.objs, chapCardsAll(sv.chap)).filter(o=>!o.ok).map(o=>o.n); if(!miss.length) break;
+      UI.gen.chap=sv.chap; UI.gen.text=sv.text;
+      if(AI.sample){ UI.gen.only=miss; generate(); UI.gen.only=null; }
+      else { await copyText(buildCardPrompt({...UI.gen, objs:sv.objs, only:miss})); rerender(); toast('Consigne copiée : colle-la dans ton IA, puis sa réponse dans «\u00a0Réponse de l\'IA\u00a0».', 4800); const pa=$('#genPaste'); if(pa) pa.scrollIntoView({behavior:'smooth', block:'center'}); }
+      break; }
     case 'gen-stop': if(aiCtl) aiCtl.abort(); break;
     case 'gen-copy': if(!UI.gen.chap){ toast('Choisis d\'abord la leçon : les cartes y seront rangées.'); break; } if(!UI.gen.text.trim()){ toast('Colle d\'abord le texte de ton cours, ou charge le cours de la leçon.'); break; } await copyText(buildCardPrompt(UI.gen)); break;
     case 'gen-load-chap': { const id=UI.gen.chap; if(!id) break; const txt=await chapCourseText(id); if(!txt){ toast('Impossible de charger cette leçon. Vérifie ta connexion.'); break; } UI.gen.text=txt; rerender(); toast('Leçon chargée : relis le texte, puis lance la création.'); break; }
@@ -5748,7 +5864,7 @@ document.addEventListener('input', e=>{
     case 'qcm-recall': if(SESS&&SESS.cur) SESS.cur.recall=el.value; break;
     case 'redo-mod': if(UI.redo){ UI.redo.mod=el.value; UI.redo.chap=null; UI.redo.last=null; UI.redo.err=''; UI.redo.paste=''; paintSheet(); } break;
     case 'gen-focus': UI.gen.focus=el.value; break;
-    case 'gen-text': UI.gen.text=el.value; break;
+    case 'gen-text': { UI.gen.text=el.value; const go=$('#genObjs'); if(go){ const op=!!(go.querySelector('details')||{}).open; go.innerHTML=genObjsHTML(); const d=go.querySelector('details'); if(op&&d) d.open=true; } break; }
     case 'gen-paste': UI.gen.paste=el.value; break;
     case 'gen-edit': UI.gen.results[+d.i][d.f]=el.value; break;
     case 'imp-text': UI.impText=el.value; break;
@@ -8451,7 +8567,7 @@ function antSheet(){
    <div class="notice">Tu viens d'apprendre la leçon ? Teste-toi tout de suite. Claude prépare des ${Q?'QCM':'cartes'} à partir des <strong>objectifs et des données de ton cours</strong>, sans rien y ajouter. <strong>Rien n'est enregistré</strong> : ni cartes, ni statistiques.${ANT.rap&&ANT.rap===ANT.chap?' Pour ce rappel, ton score sera noté dans le rappel.':''}</div>
    <section class="panel stack">
      <label class="field">Ton cours <span class="field-hint">${ANT.loading?'Chargement de la leçon…':'Le cours que XamXam a pour cette leçon (années précédentes) et tes notes. Tu peux le remplacer par le cours de ton prof.'}</span><textarea data-input="ant-text" rows="7" placeholder="Colle ici le texte de ton cours…">${esc(ANT.text)}</textarea></label>
-     <p class="small muted" style="margin:0"><strong>Nombre de ${Q?'QCM':'cartes'} :</strong> autant que les objectifs du cours en demandent.</p>
+     <p class="small muted" style="margin:0"><strong>Nombre de ${Q?'QCM':'cartes'} :</strong> ${(n=>`${Q?'un QCM':'une carte'} par objectif du cours${n?` (${plural(n,'objectif')} relevé${n>1?'s':''})`:''}.`)(lessonObjs(ANT.text).length)}</p>
      ${ANT.cards.length?`<button class="btn btn-soft" data-act="ant-replay">Refaire le même test (${ANT.cards.length} cartes)</button>`:''}
      ${AI.sample?`<button class="btn btn-primary btn-lg" data-act="ant-go" ${ANT.busy||ANT.loading?'disabled':''}>${ANT.busy?'Claude prépare le test…':ANT.cards.length?'Nouveau test':Q?'QCM maintenant':'Me tester maintenant'}</button>`
        :`<button class="btn btn-soft" data-act="ant-copy">Copier la consigne</button>
