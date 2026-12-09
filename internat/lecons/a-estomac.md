@@ -1,5 +1,5 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « A3 ESTOMAC ET SES VAISSEAUX » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « A3 ESTOMAC ET SES VAISSEAUX » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
@@ -16,167 +16,201 @@ II. ANATOMIE DESCRIPTIVE
 III. RAPPORTS
   1. Rapports péritonéaux
   2. Rapports avec les organes voisins et la paroi
-IV. VAISSEAUX DE L’ESTOMAC ET NERFS
-  1. Les artères
-    1.1. Le cercle de la petite courbure
+IV. VAISSEAUX ET NERFS
+  1. Artères
+    1.1. Cercle de la petite courbure
     1.2. Cercle de la grande courbure
     1.3. Système du fundus
-  2. Les veines
-  3. Les lymphatiques
-  4. Les nerfs
-V. EXPLORATIONS
+  2. Veines
+  3. Lymphatiques
+  4. Nerfs
+V. EXPLORATION
 
 @@lecon
 ## I. INTRODUCTION
 
 ### 1. Définition
 
-L'estomac est le segment le plus dilaté du tube digestif, il est intercalé entre l’œsophage et le duodénum
+L'estomac est le ==segment le plus dilaté du tube digestif==, intercalé entre l'==œsophage== et le ==duodénum==.
 
 ### 2. Intérêt
-- **Physiologique** : rôle de réservoir et digestion des aliments (mécanique et chimique)
-- **Anatomo-chirurgical** : vascularisation riche+++, interventions nombreuses : gastrectomies, gastroplasties, gastrostomies …
-- **Pathologique** : inflammatoires, tumorales, compressives …
-- **Exploration** : FOGD, TOGD, TDM
+- **Physiologique** : ==réservoir== ; digestion mécanique (brassage) et chimique (acide chlorhydrique, pepsine) ; facteur intrinsèque (absorption de la vitamine B12)
+- **Anatomo-chirurgical** : ==vascularisation très riche== ; nombreuses interventions : gastrectomies, gastroplastie, gastrostomie, sleeve
+- **Pathologique** : ulcère, gastrites, cancers, sténose du pylore, hernie hiatale
+- **Exploration** : ==FOGD== (fibroscopie œso-gastro-duodénale), TOGD, scanner
 
 ## II. ANATOMIE DESCRIPTIVE
 
 ### 1. Situation
 
-L’estomac est un organe thoraco-abdominal sus mésocolique qui occupe la plus grande partie de la loge sous-phrénique gauche entre le diaphragme en haut, la région cœliaque en dedans, le colon transverse en bas ; ses 2/3 sup sont dans l’HG, et son 1/3 inf dans l’épigastre, il est presque entièrement situé à gauche de la ligne médiane
+Organe de l'==étage sus-mésocolique==, abdominal mais en grande partie caché sous le gril costal gauche ; il occupe la plus grande partie de la ==loge sous-phrénique gauche== : entre le diaphragme en haut, la région cœliaque en dedans et le côlon transverse en bas.
+- Projection : ses 2/3 supérieurs dans l'==hypocondre gauche==, son 1/3 inférieur dans l'==épigastre== ; presque entièrement à gauche de la ligne médiane
 
-**AC** : *masse palpable dans les tumeurs de l’antre*
+**AC** : *masse épigastrique palpable dans les tumeurs de l'antre.*
 
 ### 2. Configuration externe
 
 #### 2.1. Morphologie
-- Variable, mais classiquement en forme d’un J avec 2 portions : supérieure verticale (fundus et corps), inférieure horizontale (antre)
+- Forme de ==J== en 2 portions : verticale (fundus ou grosse tubérosité, et corps) et horizontale (antre, puis canal pylorique)
 
-**AC** : *fundus = poche à air gastrique radiologique*
+**AC** : *le fundus correspond à la poche à air gastrique sur les radiographies.*
 
-- L’estomac décrit : ==2 faces== (antérieure et postérieure), ==2 bords== (droit = petite courbure avec 2 segments : vertical et horizontal séparés par l’incisure angulaire ; gauche = grande courbure avec 3 segments : vertical, moyen, inférieur), ==2 orifices== (orifice supérieur = cardia à hauteur de T11, orifice inférieur = pylore à hauteur de L1)
+- **2 faces** : antérieure et postérieure
+- **2 bords**
+  - Droit : la ==petite courbure==, avec un segment vertical et un segment horizontal séparés par l'==incisure angulaire==
+  - Gauche : la ==grande courbure==, qui commence à l'==angle de His== (entre l'œsophage et le fundus)
+- **2 orifices**
+  - Supérieur : le ==cardia==, en regard de T11, à gauche
+  - Inférieur : le ==pylore==, en regard de L1, à droite de la ligne médiane
 
-**AC** : *grande courbure (gastroplastie) ; cardia ascensionné dans les hernies hiatales par glissement*
+**AC** : *la grande courbure sert à confectionner la gastroplastie ; le cardia remonte dans le thorax dans la hernie hiatale par glissement.*
 
 #### 2.2. Dimensions moyennes
 
-Variables selon l’état de réplétion : L ~ 20 cm, l ~ 12cm, e ~ 8 cm, GC ~ 40 cm, PC ~ 15cm, capacité ~ 1,5 L
+Variables selon la réplétion : longueur 20 à 25 cm, largeur 12 cm, épaisseur 8 cm ; grande courbure 40 cm, petite courbure 15 cm ; capacité ==1,2 à 1,5 L==.
 
 ### 3. Configuration interne
 
-étudiée par la fibroscopie
-
-- Muqueuse rouge, épaisse, plissée avec de gros plis parallèles à la direction globale de l’organe
-- Replis muqueux : valvule cardio-tubérositaire de Gubarow au niveau du cardia (sa fermeture empêche le RGO), valvule pylorique au niveau du pylore (permet le passage intermittent des aliments dans le duodénum)
+Étudiée par la fibroscopie.
+- Muqueuse rouge, épaisse, avec de gros ==plis== parallèles au grand axe de l'organe
+- Replis muqueux
+  - ==Valvule de Gubaroff== (cardio-tubérositaire) au cardia : avec l'angle de His, elle s'oppose au reflux gastro-œsophagien
+  - ==Valvule pylorique== : passage intermittent des aliments dans le duodénum
 
 ### 4. Structure
 
-Il existe 4 tuniques de dehors en dedans on a
+4 tuniques, de dehors en dedans :
+- **Séreuse** : le péritoine viscéral
+- **Musculeuse** : puissante, faite de ==3 couches== : longitudinale externe, circulaire moyenne, oblique interne ; la couche circulaire s'épaissit au pylore (==sphincter pylorique==)
 
-- **Séreuse** : c’est le péritoine viscéral
-- **Musculeuse** : puissante et épaisse, elle comporte trois types de fibres musculaires : externes longitudinales, moyennes circulaires, internes obliques
+**AC** : *l'estomac est le seul segment du tube digestif à 3 couches musculaires (brassage). L'hypertrophie de la couche circulaire du pylore donne la sténose hypertrophique du pylore du nourrisson, traitée par pylorotomie extramuqueuse.*
 
-**AC** : *seule portion du tube digestif avec 3 couches musculaires : rôle important dans la digestion mécanique & Épaississement de la couche circulaire au pylore entraine une sténose traitée par pylorotomie extra-muqueuse*
+- **Sous-muqueuse** : lâche, contient vaisseaux et nerfs (plexus de Meissner)
+- **Muqueuse** : sécrétoire
+  - Glandes fundiques (fundus et corps) : cellules pariétales (==acide chlorhydrique==, ==facteur intrinsèque==) et principales (pepsinogène)
+  - Glandes antrales (pyloriques) : mucus alcalin, ==cellules G== (gastrine)
 
-- ==Sous muqueuse== (lâche) contenant les vasa vasorum et nerfs
-- ==Muqueuse== sécrétoire : acide (fundus et corps) ; alcaline (pylorique)
-
-**AC** : *déséquilibre = inflammation, ulcère*
+**AC** : *un déséquilibre entre l'agression acide et la protection de la muqueuse donne gastrites et ulcères.*
 
 ### 5. Fixité
 
-L’estomac est ± fixé par : sa continuité avec l’œsophage ; le ligament gastro-phrénique ; les épiploons ; les faux vasculaires
+Fixité relative, assurée par :
+- La continuité avec l'œsophage (le plus solide) et avec le duodénum
+- Le ==ligament gastrophrénique==
+- Les épiploons : ==petit omentum==, ==grand omentum== (ligament gastrocolique), ligament gastrosplénique
+- Les faux vasculaires : faux de l'artère gastrique gauche et de l'artère hépatique commune
 
-**AC** : *la fixité de l’estomac est relative : volvulus gastrique possible*
+**AC** : *cette fixité relative permet le volvulus gastrique.*
 
 ## III. RAPPORTS
 
 ### 1. Rapports péritonéaux
 
-L’estomac est péritonisé sauf à sa partie postéro-supérieure
-
-- **Le ligament gastro-phrénique** : fixe le versant supérieur du fundus au diaphragme
-- **Le petit omentum (épiploon)** : formé des ligaments hépato duodénal et hépato gastrique, présente 3 parties (pars vasculosa, flaccida et condensa), et contient les rameaux hépato-gastriques du nerf vague
-- **La lame antérieure du grand omentum** : s’unit à la lame postérieure pour former le ligament gastrocolique, contient le cercle vasculaire de la grande courbure
-- **Les « faux » vasculaires** : faux de l’artère gastrique gauche, faux de l’artère hépatique
-- **La bourse omentale (l’arrière cavité des épiploons)** : située directement en arrière de l’estomac
+L'estomac est entièrement péritonisé, sauf une petite zone postérosupérieure près du cardia.
+- **Ligament gastrophrénique** : fixe le fundus au diaphragme
+- **Petit omentum** (petit épiploon) : ligaments hépatogastrique et hépatoduodénal ; 3 parties (pars condensa, flaccida, vasculosa) ; contient le cercle artériel de la petite courbure et les rameaux hépatiques du nerf vague
+- **Grand omentum** : sa lame antérieure, accolée à la postérieure, forme le ==ligament gastrocolique== ; contient le cercle artériel de la grande courbure
+- **Ligament gastrosplénique** : contient les vaisseaux gastriques courts
+- **Faux vasculaires** : faux de l'artère gastrique gauche, faux de l'artère hépatique
+- **Bourse omentale** (arrière-cavité des épiploons) : directement en arrière de l'estomac, qui la sépare du pancréas
 
 ### 2. Rapports avec les organes voisins et la paroi
-- **En haut** : il répond au lobe gauche du foie, et par l’intermédiaire du diaphragme au récessus pleural costo-diaphragmatique et base du poumon gauche, péricarde
-- **En bas** : angle duodéno-jéjunal, anses grêles, colon et mésocolon transverse
-- **En dehors** : rate, coupole diaphragmatique gauche
-- **En dedans** : de haut en bas : foie et vésicule biliaire, région cœliaque, bloc duodéno-pancréatique
-- **En avant** : lobe gauche du foie, rebord chondrocostale gauche, paroi abdominale gauche
-- **En arrière** : corps et queue du pancréas, rate plus à gauche, aorte abdominale et VCI, rein et surrénale gauche, rachis
+- **En haut** : lobe gauche du foie ; par l'intermédiaire du diaphragme : récessus pleural costodiaphragmatique et base du poumon gauche, cœur et péricarde
+- **En bas** : côlon et mésocôlon transverse, angle duodénojéjunal, anses grêles
+- **En dehors** : ==rate==, coupole diaphragmatique gauche
+- **En dedans**, de haut en bas : foie, région cœliaque, bloc duodéno-pancréatique
+- **En avant** : lobe gauche du foie, rebord chondrocostal gauche, paroi abdominale antérieure (==espace de Traube== : zone de sonorité de la grosse tubérosité)
+- **En arrière**, à travers la bourse omentale : corps et queue du ==pancréas==, rate, rein et surrénale gauches, aorte et pilier gauche du diaphragme
 
-## IV. VAISSEAUX DE L’ESTOMAC ET NERFS
+**AC** : *l'ulcère de la face postérieure peut pénétrer dans le pancréas ; le cancer gastrique envahit le pancréas, la rate, le côlon transverse.*
 
-### 1. Les artères
+## IV. VAISSEAUX ET NERFS
 
-#### 1.1. Le cercle de la petite courbure
-- **L'artère gastrique gauche**
-  - **Origine** : tronc cœliaque
-  - **Trajet** : se porte en haut et à gauche avec 3 segments (pariétal, intra-ligamentaire, et viscéral)
-  - **Terminaison** : dans le petit omentum en 2 branches : antérieure et postérieure
-  - **Branches collatérales** : rameaux cardio-œso-tubérositaires antérieurs, rameau hépatique, rameau gastrique
-- **L’artère gastrique droite**
-  - **Origine** : artère hépatique propre
-  - **Trajet** : se porte en bas et à gauche, 2 segments : fixe vertical et mobile transversal
-  - **Terminaison** : en 2 branches : antérieure et postérieure qui vont s’anastomoser et avec les branches correspondantes nées de la gastrique gauche
-  - **Branches collatérales** : rameau duodénal, rameau hépatique, rameau pylorique
+### 1. Artères
+
+Toutes viennent du ==tronc cœliaque== et forment 2 cercles et un système fundique.
+
+#### 1.1. Cercle de la petite courbure
+- **Artère gastrique gauche** (coronaire stomachique)
+  - Origine : ==tronc cœliaque==
+  - Trajet : en haut et à gauche, en 3 segments (pariétal, dans sa faux, au contact de l'estomac)
+  - Terminaison : le long de la petite courbure, en 2 branches antérieure et postérieure
+  - Collatérales : rameaux cardio-œso-tubérositaires antérieurs ; parfois une artère hépatique gauche
+- **Artère gastrique droite** (pylorique)
+  - Origine : ==artère hépatique propre==
+  - Trajet : en bas puis à gauche le long de la petite courbure
+  - Terminaison : 2 branches antérieure et postérieure qui s'anastomosent avec celles de la gastrique gauche
+  - Collatérales : rameaux duodénaux et pyloriques
 
 #### 1.2. Cercle de la grande courbure
-- **Artère gastro-épiploïque gauche**
-  - **Origine** : artère splénique
-  - **Trajet** : se porte en bas longeant la grande courbure avec 2 segments : latéro-gastrique et infra-gastrique
-  - **Terminaison** : se termine en s’anastomosant avec son homologue droite
-  - **Branches collatérales** : gastrique ascendant, grand rameau gastro-épiploïque gauche
-- **Artère gastro-épiploïque droite**
-  - **Origine** : artère gastroduodénale
-  - **Trajet** : longe la grande courbure de l'estomac, avec ses 2 segments : infra-gastrique et infra-duodénal, s’anastomose avec son homologue gauche formant le cercle artériel de la grande courbure
-  - **Branches collatérales** : rameaux pyloriques inférieurs, grand arc épiploïque de BAKROW
+- **Artère gastro-omentale (gastro-épiploïque) gauche**
+  - Origine : ==artère splénique==
+  - Trajet : dans le ligament gastrosplénique puis le long de la grande courbure
+  - Terminaison : s'anastomose avec la droite
+  - Collatérales : rameaux gastriques ascendants, rameaux omentaux
+- **Artère gastro-omentale (gastro-épiploïque) droite**
+  - Origine : ==artère gastroduodénale==
+  - Trajet : sous le pylore puis le long de la grande courbure
+  - Terminaison : s'anastomose avec la gauche : ==cercle de la grande courbure==
+  - Collatérales : rameaux pyloriques inférieurs, gastriques ascendants, omentaux (grand arc épiploïque de ==Barkow==)
 
 #### 1.3. Système du fundus
-- **Les artères cardio-œso-tubérositaires** : antérieure (née de l’artère gastrique gauche), postérieure (née de l'artère splénique)
-- **Artères gastriques courtes** : naissent de l'artère splénique ou de ses branches
+- **Artères gastriques courtes** (vasa brevia) : nées de l'artère splénique, dans le ligament gastrosplénique
+- **Artères cardio-œso-tubérositaires** : antérieure (de la gastrique gauche), postérieure (de la splénique)
+- Artère gastrique postérieure (de la splénique, inconstante)
 
 **AC**
 
-  - **Vascularisation artérielle très riche et anastomoses artérielles importantes permettent des tranches de sections bien vascularisées après chirurgie**
-  - ==Gastrectomies partielles pour cancer==
-  - ==Sleeve gastrectomy==
-  - ==Gastroplastie après Oesophagectomie==
+- *La richesse des anastomoses permet des tranches de section bien vascularisées : ==gastrectomies== partielles pour cancer, ==sleeve gastrectomy==.*
+- *==Gastroplastie== après œsophagectomie : le tube gastrique vit sur l'artère gastro-épiploïque droite, qu'il faut conserver.*
 
-### 2. Les veines
+### 2. Veines
 
-Les veines sont satellites des artères
+Satellites des artères, elles se drainent dans la ==veine porte== :
+- Directement : veines gastriques gauche (coronaire stomachique) et droite
+- Par la veine splénique : gastriques courtes, gastro-épiploïque gauche
+- Par la veine mésentérique supérieure : gastro-épiploïque droite
 
-- Cercle de la petite courbure : veines gastriques droite et gauche
-- Cercle de la grande courbure : veines gastro-épiploiques droite et gauche
-- Veines gastriques courtes
+**AC** : *les veines gastriques courtes et la coronaire stomachique (système porte) s'anastomosent avec les veines œsophagiennes (système cave) : dans l'==hypertension portale==, ces anastomoses donnent des ==varices cardio-œsophagiennes==, cause d'hémorragies digestives hautes.*
 
-**AC** : *les veines gastriques courtes tributaires du système porte peuvent s’anastomoser avec les veines œsophagiennes et phréniques inférieures qui sont tributaires du système cave. Ainsi peuvent se réaliser en cas d’HTP des varices cardio-œsophagiennes responsable d’hémorragies digestives hautes*
+### 3. Lymphatiques
 
-### 3. Les lymphatiques
+3 territoires (chaînes) :
+- Chaîne de l'artère gastrique gauche (petite courbure, la plus importante)
+- Chaîne de l'artère splénique (fundus, grande courbure gauche)
+- Chaîne de l'artère hépatique (antre, grande courbure droite)
 
-Les vaisseaux lymphatiques se disposent en 3 chaînes
+Tous rejoignent les ==nœuds cœliaques==, puis le conduit thoracique.
+- Classification japonaise : 16 groupes de nœuds ; ==curage D1, D2== (standard dans le cancer), D3
 
-- Chaîne de l’artère gastrique gauche
-- Chaîne de l’artère splénique
-- Chaîne de l’artère hépatique
+**AC** : *le drainage final par le conduit thoracique, qui se jette dans le confluent veineux jugulo-sous-clavier gauche, explique le ==ganglion de Troisier== (sus-claviculaire gauche) du cancer gastrique.*
 
-Le collecteur lymphatique final est situé si au niveau de la région cœliaque.
+### 4. Nerfs
+- **Parasympathique** : ==nerfs vagues== : tronc vagal antérieur (nerf vague gauche) et postérieur (nerf vague droit) ; nerfs de ==Latarjet== le long de la petite courbure, terminés en « patte d'oie » antrale ; stimulent la sécrétion et la motricité
+- **Sympathique** : plexus cœliaque (nerfs splanchniques) ; vasomotricité et ==nociception==
 
-16 groupes ganglionnaires avec 4 niveaux de curage ganglionnaire : D1, D2, D3, D4
+**AC** : *vagotomie autrefois dans l'ulcère ; la splanchnicectomie ou l'alcoolisation du plexus cœliaque soulagent les douleurs viscérales (cancer).*
 
-**AC** : *le drainage de ce lymphocentre par le conduit thoracique inférieur explique l’atteinte des nœuds sus claviculaires gauches dans le cancer gastrique (ganglions de Troisier)*
+## V. EXPLORATION
+- ==FOGD== avec biopsies : examen clé
+- TOGD (transit œso-gastro-duodénal)
+- Scanner, écho-endoscopie (bilan d'extension des cancers), IRM
+- Artériographie
 
-### 4. Les nerfs
-- Parasympathique : nerfs vagues gauche (antérieur) et droit (postérieur)
-- Sympathique : branches provenant des ganglions cœliaques ; rôle dans la nociception
+@@explications
+## L'idée en mots simples
+L'estomac est une poche en J sous les côtes gauches. Il reçoit le sang par deux arcs artériels, un sur chaque bord (petite et grande courbure). Derrière lui, séparé par une fente péritonéale, se trouve le pancréas.
 
-**AC** : *diminution ou perte importante des douleurs d’origine viscérale après splanchnectomie*
+## Le schéma à savoir dessiner
+Dessine le J, place le cardia en haut à gauche et le pylore en bas à droite, puis les deux cercles artériels : gastrique gauche + gastrique droite sur la petite courbure, gastro-omentales gauche + droite sur la grande, et les gastriques courtes au sommet.
 
-## V. EXPLORATIONS
+## Pourquoi un cancer de l'estomac peut donner un ganglion au cou
+Les lymphatiques de l'abdomen remontent par le canal thoracique, qui se jette à la base du cou à gauche. Un ganglion sus-claviculaire gauche (Troisier) chez un adulte qui maigrit doit faire chercher un cancer digestif.
 
-FOGD, TOGD, TDM, IRM, Artériographie
+## Les pièges
+- Toutes les artères de l'estomac viennent du tronc cœliaque, aucune de la mésentérique supérieure.
+- L'artère gastro-duodénale passe derrière le duodénum, pas derrière l'estomac.
+- Le pylore est à droite de la ligne médiane.
+
+## Lien avec tes cours
+L1 S1 · Anatomie : « Estomac et ses vaisseaux » ; M1 S7 · Chirurgie digestive : « Cancer de l'estomac », « Complications évolutives des ulcères gastro-duodénaux ».

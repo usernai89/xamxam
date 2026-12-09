@@ -1,12 +1,12 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « C1 D APPENDICITE AIGUE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « C1 D APPENDICITE AIGUE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
   1. Définition
   2. Intérêt
 II. SIGNES
-  A. TDD : Appendicite aiguë iliaque droite non compliquée de l’adulte jeune
+  A. TDD : Appendicite aiguë iliaque droite non compliquée de l'adulte jeune
     1. Signes cliniques
     2. Signes paracliniques
     3. Évolution
@@ -30,173 +30,175 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-Inflammation aiguë de l’appendice iléocæcal (appendice vermiforme)
+Inflammation aiguë de l'==appendice iléocæcal== (appendice vermiforme).
 
 ### 2. Intérêt
-- **Épidémiologique** : 1ère urgence chirurgicale
-- **Diagnostique** : essentiellement clinique, polymorphisme anatomoclinique
-- **Pronostique** : nombreuses complications pouvant engager le PV
-- **Thérapeutique** : traitement toujours chirurgical
+- **Épidémiologique** : ==première urgence chirurgicale== abdominale ; adulte jeune et enfant surtout
+- **Diagnostique** : essentiellement ==clinique== ; grand polymorphisme (formes topographiques et terrain) ; échographie et scanner aident dans les formes atypiques
+- **Pronostique** : complications graves (plastron, abcès, ==péritonite==) si le diagnostic est tardif
+- **Thérapeutique** : traitement ==chirurgical== de référence : ==appendicectomie==
 
 ## II. SIGNES
 
-### A. TDD : Appendicite aiguë iliaque droite non compliquée de l’adulte jeune
+### A. TDD : Appendicite aiguë iliaque droite non compliquée de l'adulte jeune
 
 #### 1. Signes cliniques
 - **Signes fonctionnels**
-  - Douleur +++ : est de début souvent brutal, quelquefois progressive, sans facteurs déclenchants, siégeant d’abord à l’épigastre puis à la FID, sans irradiation particulière, d’intensité souvent sévère à type de colique, lancinante et paroxystique
-  - Vomissements alimentaires puis bilieux, souvent remplacés par des nausées
-  - Troubles du transit : constipation ou diarrhée
+  - ==Douleur== +++ : début souvent brutal, parfois progressif, sans facteur déclenchant ; d'abord ==épigastrique== ou péri-ombilicale puis fixée en ==fosse iliaque droite== (FID) ; sans irradiation ; intense, continue, avec des paroxysmes
+  - ==Nausées==, vomissements alimentaires puis bilieux
+  - Troubles du transit : constipation le plus souvent, parfois diarrhée
 - **Signes généraux**
-  - Fièvre modérée à 38° - 38°5C, pouls accéléré en rapport avec élévation de la T°
-  - Faciès angoissé
-  - État général conservé
+  - ==Fièvre modérée== à 38-38,5 °C, pouls accéléré en rapport avec la fièvre
+  - Faciès angoissé, état général conservé
 - **Signes physiques**
-  - **Technique de Mondor** : l’examen se fait chez un patient dévêtu jusqu’à la ceinture, en décubitus dorsal, tête à plat, membres inférieurs semi-fléchis, bras le long du corps, abdomen respire bien, muscles bien relâchés. L’examinateur, les mains réchauffées, se place à droite du patient
-  - **Résultats**
-    - **Inspection**
-      - Langue est saburrale
-      - Abdomen respire normalement, patient évite les mouvements
-    - **Palpation** : temps essentiel +++
-      - Douleur provoquée au point de Mac Burney
-      - Défense localisée au niveau de la FID : sensation de résistance tonique de la paroi abdominale pouvant être vaincue par la palpation douce
-      - Hyperesthésie cutanée
-      - Abolition des RCA
+  - **Technique** : malade dévêtu, en décubitus dorsal, tête à plat, membres inférieurs demi-fléchis, bras le long du corps ; mains réchauffées ; examinateur à droite ; palper de la zone indolore vers la FID
+  - **Inspection** : langue saburrale ; abdomen qui respire normalement ; le malade évite de bouger
+  - **Palpation** : temps essentiel +++
+    - Douleur provoquée au ==point de McBurney== (union du tiers externe et des deux tiers internes de la ligne ombilic-épine iliaque antérosupérieure droite)
+    - ==Défense== de la FID : résistance de la paroi, qui peut être vaincue par une palpation douce
+    - ==Hyperesthésie cutanée== de la FID
+  - **Auscultation** : bruits intestinaux souvent diminués
+  - **Touchers pelviens** : douleur à droite dans le cul-de-sac de Douglas
 
-**NB** : *douleur au point de Mac Burney + défense + hyperesthésie cutanée = triade de Dieulafoy +++*
-
-    - **Touchers pelviens** : peuvent réveiller une douleur latéralisée dans le Douglas
+**NB** : douleur au point de McBurney + défense + hyperesthésie cutanée = ==triade de Dieulafoy== +++
 
 #### 2. Signes paracliniques
 
 ##### 2.1. Biologie
-
-SIBNS : hyperleucocytose à PNN, VS accélérée et CRP positive
+- ==Hyperleucocytose à PNN== (> 10 000/mm³), ==CRP== élevée
+- β-hCG chez toute femme en âge de procréer ; bandelette urinaire (élimine une cause urinaire)
 
 ##### 2.2. Imagerie
-- **Échographie abdominale** : examen de 1ère intention, mais opérateur dépendant (écho normale n’élimine pas le diagnostic)
-  - **Signes directs** : calibre > ==6 mm==, paroi épaissie > ==3 mm==
-  - **Signes indirects**
-    - Stercolithes éventuels
-    - Absence de péristaltisme
-    - Appendice incompressible
-    - Contours irréguliers hypoéchogènes
-- **Scanner abdominal** : examen de référence, montre les mêmes signes, mais est plus sensible
-- Autres : ==ASP== (peu utile au diagnostic, parfois anse sentinelle ou stercolithe), ==cœlioscopie== (visée diagnostique et thérapeutique)
+- **Échographie abdominale** : 1re intention (enfant, femme enceinte, sujet mince), mais opérateur-dépendante : une échographie normale n'élimine pas le diagnostic
+  - Appendice de ==diamètre > 6 mm==, paroi épaissie > 3 mm, ==incompressible==, aspect en cocarde
+  - Stercolithe, infiltration de la graisse, épanchement de voisinage, absence de péristaltisme
+- **Scanner abdominopelvien** : examen le plus fiable, en cas de doute chez l'adulte ; montre les mêmes signes et les complications
+- **Autres** : ASP peu utile (anse sentinelle, stercolithe) ; ==cœlioscopie== à visée diagnostique et thérapeutique
+- **Score d'Alvarado** (clinique + leucocytes) : ≥ 7, appendicite probable
 
 #### 3. Évolution
 
 ##### 3.1. Éléments de surveillance
-- **Cliniques** : SF, T°, pouls, état général, triade de Dieulafoy, examen abdomen et complet
-- **Paraclinique** : SIBNS, échographie abdominale
+- **Cliniques** : douleur, température, pouls, état général, triade de Dieulafoy, examen de l'abdomen
+- **Paracliniques** : NFS, CRP, échographie
 
 ##### 3.2. Modalités évolutives
-- **Sous traitement** : évolution favorable vers la guérison
+- **Sous traitement** : guérison
 - **Sans traitement**
-  - Évolution spontanée trompeuse vers la régression des symptômes
-  - Ailleurs, survenue de complications *cf. formes compliquées*
+  - Régression possible mais trompeuse (accalmie)
+  - Le plus souvent, complications : plastron, abcès, péritonite (cf. formes compliquées)
 
 ### B. Formes cliniques
 
 #### 1. Formes symptomatiques
-- **Formes frustes ou atténuées** : douleur modérée FID, nausées sans vomissements, ni de troubles du transit, fébricule
-  - **Examen**
-    - Signe de ==Blumberg== : décompression brutale de la FID
-    - Signe de ==Jacob== : décompression brutale de la FIG
-    - Signe de ==Rovsing== : compression brutale de la FIG
-  - ==Échographie et TDM== aident au diagnostic
-- **Formes toxiques** : apanage des enfants, contraste entre richesse SG (tachycardie, hypotension, voire CCV) et pauvreté SP
-- **Appendicite gangréneuse** : 3 temps : crise d’AA – accalmie – PAG
-- **Volvulus appendiculaire** : torsion de l’appendice autour de son méso avec douleur mécanique FID non fébrile, puis fièvre
+- **Formes frustes ou atténuées** : douleur modérée de la FID, nausées sans vomissements ni troubles du transit, fébricule
+  - Signes qui aident :
+    - Signe de ==Blumberg== : douleur à la décompression brutale de la FID
+    - Signe de ==Rovsing== : douleur de la FID quand on refoule le côlon gauche (compression de la FIG)
+    - Signe de ==Jacob== : douleur de la FID à la décompression brutale de la FIG
+  - Échographie et scanner font le diagnostic
+- **Formes toxiques (appendicite gangréneuse)** : surtout chez l'enfant ; contraste entre ==signes généraux graves== (tachycardie, hypotension, voire choc) et signes physiques pauvres ; évolution vers la péritonite putride
+- **Volvulus de l'appendice** : torsion autour de son méso : douleur mécanique de la FID, sans fièvre au début
 
 #### 2. Formes compliquées
-- **Plastron appendiculaire**
-  - **Clinique** : blindage et empâtement FID
-  - **Échographie/ TDM** : agglutination anses grêles et appendice dans un phénomène inflammatoire local
-- **Abcès appendiculaire**
-  - **Clinique** : douleur vive pulsatile FID, fièvre 39°C, faciès altéré, oligurie, TA basse, sueurs profuses
-  - **Paraclinique** : hyperleucocytose franche à PNN, écho/TDM → collection hétérogène péri-appendiculaire
-- **Péritonite aiguë généralisée**
-  - **Survenue** : d’emblée après crise appendiculaire (PAG en 1 temps), après plastron appendiculaire (PAG 2 temps), par rupture d’abcès appendiculaire (PAG 3 temps)
-  - **Tableau clinique** : douleur brutale en « coup de poignard » FID puis diffuse, contracture abdominale (TRIDIP) → « ventre de bois » + cri ombilic + cri Douglas
-- **Pyléphlébite** : thrombophlébite suppurée veine porte : fièvre + frisson + ictère
+- **==Plastron appendiculaire==** : agglutination des anses grêles, de l'épiploon et de l'appendice autour du foyer infectieux
+  - Clinique : masse de la FID mal limitée, dure, douloureuse : « blindage », empâtement ; fièvre
+  - Échographie, scanner : masse inflammatoire péri-appendiculaire, sans collection
+- **==Abcès appendiculaire==**
+  - Clinique : douleur pulsatile de la FID, fièvre à 39 °C, frissons, faciès altéré, masse fluctuante ; parfois sueurs, oligurie
+  - Paraclinique : hyperleucocytose franche, collection péri-appendiculaire à l'échographie ou au scanner
+- **==Péritonite aiguë généralisée==**
+  - Survenue : d'emblée (en 1 temps, perforation), après une ==accalmie trompeuse== (en 2 temps), par rupture d'un abcès (en 3 temps)
+  - Clinique : douleur brutale « en coup de poignard » de la FID puis diffuse ; ==contracture abdominale== (« ventre de bois »), cri de l'ombilic, ==cri du Douglas== au toucher rectal ; fièvre, altération de l'état général
+- **Pyléphlébite** : thrombophlébite suppurée de la veine porte : fièvre, frissons, ictère, abcès hépatiques
 
 #### 3. Formes topographiques
-- **Appendicite sous hépatique** : douleur HD + fièvre
-- **Appendice méso cœliaque** : tableau d’occlusion fébrile
-- **Appendicite rétro cæcale** : douleur postérieure (lombaire)
-- **Appendicite pelvienne** : douleur basse médiane (hypogastrique) + signes urinaires (pollakiurie+++)
+- **Sous-hépatique** : douleur de l'hypocondre droit + fièvre : simule une cholécystite
+- **Rétrocæcale** : douleur lombaire ou du flanc droit, ==psoïtis== (flessum de la hanche droite)
+- **Pelvienne** : douleur hypogastrique, ==signes urinaires== (pollakiurie, dysurie) et rectaux (ténesme, diarrhée) ; toucher rectal très douloureux
+- **Mésocœliaque** : tableau d'==occlusion fébrile== du grêle
+- **Appendicite à gauche** : situs inversus, cæcum mobile
 
 #### 4. Formes selon le terrain
-- **Nourrisson** : tableau de gastroentérite aiguë fébrile
-- **Enfant** : se rapproche de celle de l’adulte, mais fièvre plus élevée, rapide AEG
-- **Sujet âgé** : tableau pseudo-tumoral d’où l’intérêt de l’imagerie médicale, toujours réaliser un examen anapath de la pièce d’appendicectomie
+- **Nourrisson** : tableau de gastroentérite fébrile ; diagnostic tardif, péritonite fréquente
+- **Enfant** : proche de l'adulte, mais fièvre plus élevée et dégradation rapide ; diagnostic différentiel : ==adénolymphite mésentérique==
+- **Sujet âgé** : signes atténués, tableau ==pseudo-occlusif== ou ==pseudotumoral== : imagerie indispensable ; analyse anatomopathologique de la pièce (tumeur)
 - **Femme enceinte**
-  - T1 : tableau classique d’AA
-  - T2 : l’appendice se déplace vers l’épigastre ou l’HCD
-  - T3 : peut simuler le travail (faux travail de Mahon) ± signe d’Adler (persistance douleur FID quand la patiente passe du décubitus dorsal au décubitus latéral gauche)
+  - 1er trimestre : tableau classique
+  - 2e trimestre : l'appendice remonte vers le flanc et l'hypocondre droits
+  - 3e trimestre : peut simuler un faux travail ; ==signe d'Adler== : la douleur persiste quand la patiente passe du décubitus dorsal au décubitus latéral gauche (origine appendiculaire et non utérine)
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
-- **Clinique** : triade de Dieulafoy
-- **Paraclinique** : SIBNS, Échographie/ TDM abdominale
+- **Clinique** : douleur de la FID, fièvre modérée, ==triade de Dieulafoy==
+- **Paraclinique** : hyperleucocytose à PNN, CRP élevée ; échographie ou scanner en cas de doute
 
 ### 2. Diagnostic différentiel
-- Affections urinaires
-  - Pyélonéphrite : échographie rénale oriente le diagnostic ; ECBU le confirme
-  - Colique néphrétique : douleur lombaire frénétique
-- Affections digestives : urgences de Mondor
-  - Pancréatite aiguë
-  - Cholécystite aiguë
-  - OIA
-  - Perforation d’ulcère gastroduodénal
-  - Autres : maladies de Crohn, fièvre typhoïde
-- Affections gynécologiques
-  - GEU : écho + β-HCG posent diagnostic
-  - Salpingite : écho pose le diagnostic
-  - Torsion d’annexes : écho pose le diagnostic
+- **Causes urinaires** : pyélonéphrite aiguë droite (ECBU, échographie rénale), colique néphrétique droite (douleur lombaire « frénétique », hématurie)
+- **Causes digestives** (urgences de Mondor) : cholécystite aiguë, perforation d'ulcère gastroduodénal, pancréatite aiguë, occlusion intestinale ; diverticulite de Meckel, iléite terminale (maladie de Crohn), ==adénolymphite mésentérique== (enfant), fièvre typhoïde
+- **Causes gynécologiques** : ==grossesse extra-utérine== (β-hCG + échographie), salpingite, torsion ou rupture de kyste de l'ovaire (échographie pelvienne)
 
 ### 3. Diagnostic étiologique
-- **Infection bactérienne aiguë**
-- **Occlusion de la lumière appendiculaire** : hyperplasie lymphoïde, bride de Lane, stercolithe, parasitoses (paquet d’ascaris, oxyures) corps étranger, tumeur…
-- ==Hypertrophie de la paroi par maladie inflammatoire digestive== (maladie de Crohn)
+- **Mécanisme** : ==obstruction de la lumière== appendiculaire → pullulation microbienne → inflammation → ischémie → nécrose → perforation
+- **Causes de l'obstruction** : ==stercolithe==, hyperplasie lymphoïde (enfant), parasites (oxyures, paquet d'ascaris), corps étranger, bride (de Lane), tumeur (tumeur neuroendocrine, adénocarcinome chez le sujet âgé)
+- **Germes** : flore digestive aérobie et anaérobie (E. coli, Bacteroides fragilis)
+- Épaississement de la paroi au cours d'une maladie inflammatoire de l'intestin (maladie de Crohn)
 
 ## IV. TRAITEMENT
 
 ### 1. Buts
-- Juguler la douleur
-- Enlever l’appendice
-- Éviter / traiter les complications
+- Calmer la douleur
+- Enlever l'appendice
+- Prévenir et traiter les complications
 
 ### 2. Moyens
 - **Médicaux**
-  - **RAM** : 4 voies (VV de bon calibre, SU, SNG, oxygénothérapie)
-  - **Antalgiques** : paracétamol 60mg/kg/j réparties en 4 prises en IV puis PO
-  - **Antispasmodiques** : phloroglucinol (spasfon) : 1 amp x 3/j en IV ou IM
-  - **Antibiotiques** : dirigés contre la flore digestive anaérobie
-    - Métronidazole 30-40 mg/kg/j en IV puis PO
-    - Amoxicilline-acide clavulanique : 40-80 mg/kg/j en IV puis PO
+  - **Réanimation** (formes compliquées) : voie veineuse de bon calibre, remplissage ; sonde nasogastrique, sonde urinaire, oxygène si péritonite
+  - **Antalgiques** : paracétamol 60 mg/kg/j en 4 prises, IV puis per os
+  - **Antispasmodiques** : phloroglucinol (Spasfon®) 1 ampoule × 3/j en IV ou IM
+  - **Antibiotiques** actifs sur la flore digestive, y compris anaérobie
+    - ==Amoxicilline + acide clavulanique== : 80 mg/kg/j (enfant), 3 g/j (adulte), IV puis per os
+    - ou céphalosporine de 3e génération + ==métronidazole== (30 mg/kg/j)
+    - Antibioprophylaxie seule pour l'appendicite simple ; antibiothérapie curative de quelques jours si complication
 - **Chirurgicaux**
-  - **Voie d’abord** : laparotomie (incision de Mc Burney ++, médiane), cœlioscopie+++
-  - **Exploration** : diagnostic lésionnel peropératoire
-  - **Gestes** : appendicectomie, drainage + lavage péritonéal
-
-**NB** : **la pièce opératoire est systématiquement analysée en anatomie pathologique pour ne pas méconnaitre une tumeur appendiculaire**
+  - **Voie d'abord** : ==cœlioscopie== +++, ou incision de ==McBurney== ; laparotomie médiane si péritonite
+  - **Exploration** : bilan des lésions (appendice, péritoine, Meckel, annexes chez la femme)
+  - **Gestes** : ==appendicectomie== ; ==lavage== et drainage péritonéal si besoin ; drainage d'un abcès (chirurgical ou percutané sous échographie ou scanner)
+  - La pièce opératoire est toujours envoyée en ==anatomie pathologique== : ne pas méconnaître une tumeur de l'appendice
 
 ### 3. Indications
-- **Traitement médical toujours de mise**
-- **Traitement chirurgical**
-  - **Appendicite aiguë non compliquée** : **appendicectomie en urgence par cœlioscopie ou incision de Mc Burney**
-  - **Plastron** : **appendicectomie à froid 3 mois après le traitement médical**
-  - **Abcès** : drainage en urgence + ==appendicectomie par voie de Mc Burney==
-  - **Péritonite** : **appendicectomie en urgence avec lavage péritonéal par laparotomie médiane ou cœlioscopie**
+- Traitement médical toujours associé
+- **Appendicite aiguë non compliquée** : ==appendicectomie en urgence== par cœlioscopie ou par incision de McBurney
+- **Plastron** : traitement médical (antibiotiques, repos) puis ==appendicectomie à froid== 2 à 3 mois plus tard
+- **Abcès** : ==drainage== en urgence (percutané ou chirurgical) + antibiotiques ; appendicectomie dans le même temps si elle est facile, sinon à froid
+- **Péritonite** : réanimation, antibiotiques, appendicectomie en urgence avec ==lavage péritonéal== par laparotomie médiane ou cœlioscopie
+- **NB** : l'antibiothérapie seule est une option discutée pour l'appendicite simple de l'adulte, sans stercolithe, mais les récidives sont fréquentes
 
 ### 4. Résultats
-- EDS : constantes, examen clinique complet
-- Morbidité : cicatrice, séquelles de chirurgie
-- Mortalité : faible si diagnostic et traitement correct
+- **Surveillance** : constantes, douleur, reprise du transit, cicatrice
+- **Complications postopératoires** : abcès de paroi, abcès du Douglas, fistule stercorale, péritonite postopératoire ; plus tard, ==occlusion sur brides==, éventration
+- **Mortalité** : faible si le diagnostic et le traitement sont précoces ; plus élevée chez le sujet âgé et en cas de péritonite
 
-*Tout retard diagnostique nuit au pronostic, seule l’indication opératoire compte !*
+*Tout retard au diagnostic aggrave le pronostic : devant une douleur de la FID qui persiste, savoir opérer.*
 
-*Lire - Cours : Pr M. Cissé (2015), Pr M Seck (2018) - KB ECN +++*
+*Lire : cours du Pr M. Cissé (2015), du Pr M. Seck (2018), KB ECN.*
+
+@@explications
+## L'idée en mots simples
+L'appendice est un petit tuyau sans issue. Quand il se bouche (un petit caillou de selles, des ganglions gonflés, des vers), les microbes s'y multiplient, il gonfle et peut éclater : c'est la péritonite.
+
+## Le cas d'école
+Un jeune de 20 ans : douleur autour du nombril qui descend en bas à droite, nausées, 38 °C, défense à la palpation au point de McBurney, globules blancs augmentés. On opère.
+
+## Le piège des positions
+L'appendice peut être derrière le cæcum (douleur dans le dos), dans le pelvis (signes urinaires, toucher rectal douloureux) ou sous le foie (fausse cholécystite). Chez la femme enceinte, il remonte avec l'utérus.
+
+## Les pièges
+- Chez une femme jeune, fais toujours un test de grossesse (grossesse extra-utérine).
+- Un plastron ne s'opère pas en urgence : antibiotiques d'abord, appendicectomie plus tard.
+- Une accalmie de la douleur peut annoncer une perforation.
+- Chez le sujet âgé, l'appendicite peut cacher un cancer du cæcum.
+
+## Lien avec tes cours
+L3 S6 · Sémiologie chirurgicale : « Appendicites aiguës » ; M1 S7 · Chirurgie digestive : « Appendicites », « Péritonites aiguës généralisées » ; M2 S10 · Gynécologie : « Hémorragies du premier trimestre », « Douleurs pelviennes ».
