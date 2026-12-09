@@ -1,5 +1,5 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M3 I AMIBIASE INTESTINALE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M3 I AMIBIASE INTESTINALE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
@@ -7,9 +7,9 @@ I. INTRODUCTION
   2. Intérêt
 II. SIGNES
   A. TDD : Amibiase intestinale dans sa forme dysentérique aiguë
-    1. Incubation : silencieuse 3-6 semaines
+    1. Incubation
     2. Phase de début
-    3. Phase d’état
+    3. Phase d'état
     4. Évolution
   B. FORMES CLINIQUES
     1. Formes symptomatiques
@@ -33,162 +33,190 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-L’amibiase est définie comme étant « l’état dans lequel se trouve l’organisme lorsqu’il héberge Entamoeba histolytica avec ou sans manifestations cliniques » (OMS).
+L'amibiase est « l'état dans lequel se trouve l'organisme lorsqu'il héberge ==Entamoeba histolytica==, avec ou sans manifestations cliniques » (OMS).
 
-L’amibiase intestinale est la localisation intestinale de l’amibiase
+L'amibiase intestinale en est la localisation intestinale (côlon surtout).
 
 ### 2. Intérêt
-- **Épidémiologique** : PSP mondial par sa fréquence (3ème parasitose mondiale), et sa morbi-mortalité, maladie liée au péril fécale
-- **Diagnostique** : selles KAOP
-- **Pronostic** : gravité liée aux complications telles que l’amibiase colique suraigüe mais aussi des complications telles que l’hémorragie digestive et la péritonite qui constituent des urgences médico-chirurgicales
-- **Thérapeutique** : essentiellement préventif par la lutte contre le péril fécal
+- **Épidémiologique** : problème de santé publique mondial, l'une des premières causes de mortalité parasitaire (après le paludisme et la bilharziose) ; maladie du ==péril fécal==
+- **Diagnostique** : ==examen parasitologique des selles== (selles KAOP) ; la PCR distingue E. histolytica d'E. dispar, non pathogène
+- **Pronostique** : gravité des complications (colite fulminante, hémorragie digestive, péritonite) qui sont des urgences médico-chirurgicales ; ==abcès amibien du foie==
+- **Thérapeutique** : traitement efficace (==métronidazole== puis amoebicide de contact) ; prévention par la lutte contre le péril fécal
 
 ## II. SIGNES
 
 ### A. TDD : Amibiase intestinale dans sa forme dysentérique aiguë
 
-#### 1. Incubation : silencieuse 3-6 semaines
+#### 1. Incubation
+
+Silencieuse, de quelques jours à plusieurs mois (souvent 1 à 4 semaines).
 
 #### 2. Phase de début
 
-brutal avec des troubles digestifs vagues (douleurs abdominales, anorexie), asthénie, malaises
+Souvent progressive, parfois brutale : troubles digestifs vagues (douleurs abdominales, anorexie), asthénie, malaise.
 
-#### 3. Phase d’état
+#### 3. Phase d'état
 
 ##### 3.1. Signes cliniques
-- **Signes fonctionnels : syndrome dysentérique non fébrile**
-  - **Épreintes** : douleurs abdominales pouvant aller du simple endolorissement à de violentes coliques, débutant dans la région caecale, parcourant le cadre colique et se termine par une envie impérieuse d’aller à la selle
-  - **Ténesme** : contracture douloureuse du sphincter anal, avec sensation de tension vive au niveau de la région anale
-  - **Faux besoins** : provoqués par les épreintes et n’aboutissant tout au plus qu’à des évacuations de petite quantité
-  - ==Évacuations afécales==, glairo-sanglantes, peu abondantes, plusieurs fois par jour (crachats rectaux)
-- **Signes généraux** : EG conservé, fièvre (-)
-- **Signe physiques**
+- **Signes fonctionnels : ==syndrome dysentérique== non fébrile**
+  - ==Épreintes== : douleurs abdominales, du simple endolorissement aux violentes coliques, qui partent de la région cæcale, parcourent le cadre colique et se terminent par une envie impérieuse d'aller à la selle
+  - ==Ténesme== : contracture douloureuse du sphincter anal, avec sensation de tension vive de la région anale
+  - ==Faux besoins== : provoqués par les épreintes, n'aboutissant qu'à de petites évacuations
+  - ==Évacuations afécales==, glairo-sanglantes, peu abondantes, plusieurs fois par jour (« crachats rectaux »)
+- **Signes généraux** : état général conservé, fièvre absente ou modérée
+- **Signes physiques**
   - **Inspection** : abdomen ballonné
-  - ==Palpation== de l’abdomen chez un patient en décubitus dorsal dévêtu du haut avec jambes semi-fléchies retrouve une douleur abdominale diffuse prédominant aux fosses iliaques (colite bipolaire)
-  - ==Toucher rectal== fait chez un patient en position genu-pectoral retrouve un sphincter très tonique, le TR est douloureux et le doigtier revient souillé de matières glairo-sanglantes
-  - **Examen physique complet**
+  - ==Palpation== (patient en décubitus dorsal, dévêtu, jambes semi-fléchies) : douleur du cadre colique, prédominant aux deux fosses iliaques (cæcum et sigmoïde)
+  - ==Toucher rectal== (position genu-pectorale) : sphincter très tonique, TR douloureux, doigtier souillé de glaires sanglantes
+  - **Examen physique complet** : foie (abcès associé)
 
 ##### 3.2. Signes paracliniques
-- **Hémogramme-VS-CRP** : normaux
-- **Rectoscopie + biopsie et examen anapath** : muqueuse inflammatoire, œdématiée, avec des ulcérations en coup d’ongle, permet des biopsies dont l’examen anapath retrouve E. histolytica
-- **Examen parasitologique des selles (selles KAOP) : examen clé (certitude)**
-  - **Technique** : 3 prélèvements de selles fraichement émises : étude à l’état frais, ensuite coloration, et concentration
-  - **Résultats** : met en évidence Entamoeba histolytica dans sa forme hématophage
-- **Autres examens** : coproculture (systématique), sérologie amibienne (inutile)
+- **Examen parasitologique des selles (selles KAOP) : examen clé**
+  - **Technique** : selles fraîchement émises, examinées dans les minutes qui suivent (état frais), puis après coloration et concentration ; 3 examens à quelques jours d'intervalle
+  - **Résultat** : ==E. histolytica forme hématophage== (trophozoïtes mobiles contenant des hématies), preuve de l'amibiase-maladie ; les kystes seuls ne permettent pas de distinguer E. histolytica d'E. dispar
+- **PCR ou recherche d'antigènes** dans les selles : spécifiques d'E. histolytica
+- **Rectoscopie + biopsies** : muqueuse inflammatoire, œdématiée, avec des ==ulcérations en coup d'ongle== séparées par une muqueuse saine ; les biopsies montrent les amibes
+- **Hémogramme, CRP** : souvent normaux
+- **Autres examens** : ==coproculture== systématique (shigellose associée) ; sérologie amibienne peu utile dans la forme intestinale
 
 #### 4. Évolution
 
 ##### 4.1. Éléments de surveillance
-- **Clinique** : constantes, syndrome dysentérique, aspect selles et nombre, examen complet
-- **Paraclinique** : NFS, examen parasitologique des selles
+- **Clinique** : constantes, syndrome dysentérique, nombre et aspect des selles, foie, examen complet
+- **Paraclinique** : NFS, examen parasitologique des selles de contrôle
 
 ##### 4.2. Modalités évolutives
 - **Favorable** : si traitement précoce et adapté
-- **Défavorable** : si non ou mal traitée, évolue vers la chronicité et les complications
-  - ==Hémorragies digestives== abondantes : avec des signes de collapsus voire de choc
-  - **Péritonite par perforation intestinale** : douleur abdominale diffuse + contracture + cri de l’ombilic + cri du Douglas
+- **Défavorable** : sans traitement ou mal traitée : chronicité et complications
+  - ==Hémorragies digestives== abondantes, avec collapsus voire choc
+  - ==Péritonite== par perforation colique : douleur abdominale diffuse, contracture, cri de l'ombilic, cri du Douglas
   - **Localisations secondaires**
-    - ==Hépatique== réalisant un abcès amibien du foie avec une hépatomégalie douloureuse et fébrile et un liquide de ponction fait de pus bien lié, chocolat, et amicrobien avec une sérologie amibienne positive
-    - **Pulmonaire** : tableau de pleurésie
-    - **Autres** : cérébrales, spléniques, péritonéales
-  - ==Rechutes== (risque de chronicité) ; ==décès==
+    - ==Hépatique== : abcès amibien du foie (hépatomégalie douloureuse et fébrile ; pus chocolat, amicrobien ; sérologie amibienne positive)
+    - **Pleuro-pulmonaire** : le plus souvent par extension d'un abcès du foie
+    - **Autres** : cérébrale, splénique, péricardique
+  - ==Rechutes== (chronicité), ==décès==
 
 ### B. FORMES CLINIQUES
 
 #### 1. Formes symptomatiques
-- **Forme diarrhéique pure** : tableau de diarrhées aiguë ou subaiguë avec selles liquides, glaireuses, de nombre variable, pouvant associer des signes de déshydratation
-- **Forme pauci-symptomatique** : tableau clinique fruste
-- **Forme asymptomatique** : de diagnostic parasitologique
+- **Forme diarrhéique** : diarrhée aiguë ou subaiguë, selles liquides et glaireuses, parfois avec déshydratation
+- **Forme pauci-symptomatique** : tableau fruste
+- **Forme asymptomatique** (porteur de kystes) : diagnostic parasitologique
 
 #### 2. Formes évolutives
-- **Amibiase colique suraigüe ou maligne (forme fulminante)** :
-  - Forme rare, survenant habituellement sur terrain fragile, réalisant un tableau chirurgical, caractérisée par des lésions étendues à tout le colon à l’origine d’hémorragies et de perforation
-  - Tableau clinique associe : douleurs abdominales intenses, fièvre 40, signes de choc
+- **Amibiase colique suraiguë ou maligne (==colite fulminante==)**
+  - Rare ; terrain fragile : nourrisson, grossesse, malnutrition, ==corticothérapie== (à proscrire si une amibiase est suspectée)
+  - Lésions étendues à tout le côlon : hémorragies, perforations, mégacôlon toxique
+  - Douleurs abdominales intenses, fièvre à 40 °C, signes de choc : tableau chirurgical
 - **Amibiase colique chronique**
-  - **Clinique**
-    - Troubles digestifs à type de diarrhées matinales, et douleurs abdominales
-    - Signes généraux : asthénie, amaigrissement
-    - Troubles neurovégétatifs : irritabilité, insomnie…
-  - **Paraclinique**
-    - Lavement baryté : image de colite spasmodique avec aspect en piles d’assiettes
-    - Selles KAOP : met souvent en évidence des kystes d’amibes
+  - **Clinique** : diarrhées matinales, douleurs abdominales ; asthénie, amaigrissement ; irritabilité, insomnie
+  - **Paraclinique** : lavement baryté (image de colite spasmodique « en piles d'assiettes ») ; kystes d'amibes dans les selles
 - **Colite post-amibienne**
-  - Colite séquellaire pouvant être responsable d’une véritable infirmité
-  - Même tableau clinique que l’amibiase colique chronique
-  - Mais les selles KAOP répétés ne mettent pas en évidence des amibes
-- **Amoebome**
-  - Pseudotumeur du caecum ou du sigmoïde visualisé au lavement baryté
-  - Se complique souvent d’une occlusion intestinale
-  - Le traitement au métronidazole fait fondre la tumeur et constitue alors un argument diagnostique
+  - Colite séquellaire, parfois très invalidante
+  - Même tableau que l'amibiase colique chronique
+  - Mais les examens de selles répétés ne trouvent pas d'amibes
+- **==Amoebome==**
+  - Pseudotumeur inflammatoire du cæcum ou du sigmoïde (lavement baryté, coloscopie)
+  - Se complique souvent d'occlusion ; risque de confusion avec un cancer
+  - Il fond sous métronidazole, ce qui confirme le diagnostic
 
 #### 3. Formes associées
-- Dysenterie amoebo-bacillaire : (Amibiase + Shigellose)
+- Dysenterie amibo-bacillaire (amibiase + shigellose)
 - Amibiase + helminthiases
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
-- **Arguments épidémiologiques** : notion de séjour en zone d’endémie, hygiène précaire
+- **Arguments épidémiologiques** : séjour en zone d'endémie, hygiène précaire
 - **Arguments cliniques** : syndrome dysentérique non fébrile
-- **Arguments paracliniques** : Rectosigmoïdoscopie + examen anapath des prélèvements ; examen parasitologique des selles
+- **Arguments paracliniques** : ==amibes hématophages== dans les selles ; PCR ; rectoscopie avec biopsies
 
 ### 2. Diagnostic différentiel
 
 #### 2.1. Causes infectieuses
-- **Shigellose** : syndrome dysentérique fébrile avec nombreuses selles (> 20/ jour) ; la coproculture isole les espèces du genre Shigella
-- **Bilharziose intestinale** : syndrome dysentérique non fébrile précédé de prurit local et signes pulmonaires, selles KAOP montre des œufs de Schistosome
-- **Autres** : fièvre typhoïde 2ème septénaire, infection à Escherichia Coli entéro hémorragique, balantidiose
+- ==Shigellose== : syndrome dysentérique fébrile, selles très nombreuses ; la coproculture isole Shigella
+- **Bilharziose intestinale** : syndrome dysentérique non fébrile, après un bain en eau douce ; œufs de Schistosoma mansoni dans les selles ou la biopsie rectale
+- **Autres** : Campylobacter, salmonelles (typhoïde au 2e septénaire), Escherichia coli entérohémorragique, balantidiose
 
 #### 2.2. Causes non infectieuses
-- **MICI (rectocolite hémorragique, maladie de Crohn)** : diarrhées glairo sanglantes, coloscope confirme le diagnostic
-- **Cancer colorectal** : syndrome de Koenig ou syndrome rectal, endoscopie + biopsie et examen anapath permettent de poser le diagnostic
+- **MICI** (rectocolite hémorragique, maladie de Crohn) : diarrhée glairo-sanglante chronique ; coloscopie et biopsies
+- **Cancer colorectal** : syndrome de Kœnig, syndrome rectal ; coloscopie, biopsies et examen anatomopathologique
 
 ### 3. Diagnostic étiologique
-- **Germe** : Entamoeba histolytica
-  - Famille des amoebidae
-  - Genre : Entamoeba avec 3 formes : 1 forme kystique et 2 formes végétatives à savoir E. histolytica minuta (amibiase infestation) et E. histolytica histolytica qui est pathogène et hématophage (amibiase maladie)
-- **Transmission**
-  - Direct : mains sales ; pratiques sexuelles orales ou anales
-  - Indirect : eaux et aliments souillés par des excrétas porteurs de kystes, mouches
+- **Agent** : ==Entamoeba histolytica==, protozoaire de la famille des Entamoebidae
+  - **Kyste** (4 noyaux) : forme de résistance et de transmission
+  - **Trophozoïte** : classiquement forme minuta, non pathogène, et ==forme histolytica, hématophage et invasive== (amibiase-maladie)
+  - On sait aujourd'hui que la plupart des porteurs sains hébergent ==E. dispar==, identique au microscope mais non pathogène
+- **Transmission** : ==oro-fécale==
+  - Directe : mains sales ; rapports sexuels oro-anaux
+  - Indirecte : eau et aliments souillés par des kystes ; mouches
 - **Terrain**
-  - Sujet à hygiène défectueuse
-  - MSM
+  - Hygiène défectueuse, zones d'endémie
+  - HSH ; immunodépression, grossesse, corticothérapie (formes graves)
 
 ## IV. TRAITEMENT
 
 ### 1. Curatif
 
 #### 1.1. Buts
-- Éliminer la charge parasitaire
-- Éviter/ Traiter les complications
+- Éliminer les amibes (formes invasives et formes de la lumière intestinale)
+- Prévenir et traiter les complications
 
 #### 1.2. Moyens
 - **Médicaux**
-  - **Amoebicides tissulaires**
-    - Métronidazole (Flagyl) 40 mg/kg/jour enfant ou 2g/ j adulte pendant 10 j : PO, IV
-    - Autres : Ornidazole (Tibéral), Secnidazole (Flagentyl), Tinidazole (Fasigyne)
-  - **Amoebicides de contact** : Tiliquinol + Tibroquinol = Intertrix : 2gélules x 3/j (2g/j) pendant 10jrs
-  - **Adjuvants** : Antalgiques ; antispasmodique ; mesures de réanimation (cristalloïdes, colloïdes, oxygénothérapie)
-- **Instrumentaux / chirurgicaux**
-  - Ponction/ drainage d’abcès
-  - Lavage péritonéale
-  - Cure chirurgicale d’une perforation, exérèse d’un amoebome
+  - **Amoebicides tissulaires (diffusibles)**
+    - ==Métronidazole== (Flagyl) : 30 à 40 mg/kg/j chez l'enfant, 1,5 à 2 g/j chez l'adulte, en 3 prises, 7 à 10 jours, par voie orale (IV si vomissements ou forme grave)
+    - Autres nitro-imidazolés : ornidazole (Tibéral), secnidazole (Flagentyl), tinidazole (Fasigyne)
+  - **==Amoebicides de contact==** : tiliquinol-tilbroquinol (Intétrix) 4 gélules par jour en 2 prises pendant 10 jours ; paromomycine
+  - **Adjuvants** : antispasmodiques, antalgiques, réhydratation ; pas de ralentisseurs du transit ni de corticoïdes ; réanimation si forme grave
+- **Instrumentaux et chirurgicaux**
+  - Ponction-drainage d'un abcès
+  - Toilette péritonéale
+  - Chirurgie d'une perforation (colectomie), exérèse d'un amoebome compliqué
 
 #### 1.3. Indications
-- **Amibiase colique aiguë** : Amoebicide tissulaire + Amoebicide de contact pendant 10 jours + traitement symptomatique
-- **Amibiase colique chronique** : Amoebicide tissulaire pendant au moins 10 jours puis amoebicide de contact pendant 10jours + traitement symptomatique
-- **Amoebome** : Amoebicide de contact pendant au moins 10jours, si échec ou complication : chirurgie
-- **Colite post-amibienne** : Traitement symptomatique + régime + psychothérapie
-- ==Perforation, cholécystite, hémorragie== (transfusion, fer) : chirurgie
+- **Amibiase colique aiguë** : amoebicide tissulaire 7 à 10 jours, ==puis amoebicide de contact== 10 jours (qui élimine les formes de la lumière et prévient la rechute) + traitement symptomatique
+- **Amibiase colique chronique** : même schéma
+- **Porteur asymptomatique d'E. histolytica** : amoebicide de contact seul
+- **Amoebome** : amoebicide tissulaire puis de contact ; chirurgie si échec ou complication
+- **Colite post-amibienne** : traitement symptomatique, régime, prise en charge psychologique ; pas d'amoebicide
+- **Formes graves** (colite fulminante, perforation, hémorragie massive) : réanimation, métronidazole IV, antibiotiques actifs sur les germes digestifs, transfusion si besoin, ==chirurgie== en cas de perforation
 
 ### 2. Préventif
 - **Mesures collectives**
-  - Lutte contre le péril fécal
-  - Construction de latrines
+  - ==Lutte contre le péril fécal== : latrines, accès à l'eau potable, contrôle des aliments
   - Communication pour un changement de comportement
   - Amélioration des conditions de vie des populations
-  - Dépister et traiter les porteurs asymptomatiques
+  - Dépistage et traitement des porteurs (manipulateurs d'aliments)
 - **Mesures individuelles**
-  - Lavage des mains
-  - Désinfection des aliments à l’acide acétique
-  - Il n’y a pas de chimioprophylaxie
+  - ==Lavage des mains== au savon
+  - Eau bouillie ou filtrée, aliments cuits, crudités soigneusement lavées à l'eau potable, aliments protégés des mouches
+  - Pas de chimioprophylaxie ni de vaccin
+
+@@explications
+## L'idée en mots simples
+L'amibe vit dans le gros intestin. Tant qu'elle reste dans la lumière, elle ne donne aucun signe et la personne dissémine des kystes : c'est l'amibiase-infestation. Quand elle devient agressive, elle creuse la paroi et se nourrit de globules rouges : c'est l'amibiase-maladie.
+
+## Pourquoi les selles sont faites de glaires et de sang
+L'amibe creuse de petites ulcérations dans la muqueuse du côlon. Le côlon irrité fabrique du mucus et saigne. Il se contracte sans cesse : ce sont les épreintes et le ténesme, cette fausse envie d'aller à la selle.
+
+## Les deux tableaux à opposer
+| | Amibiase intestinale | Amibiase hépatique |
+| Fièvre | Absente | Présente |
+| Signe majeur | Selles glairo-sanglantes | Foie gros et douloureux |
+| Leucocytes | Normaux | Élevés |
+| Examen des selles | Positif | Souvent négatif |
+| Sérologie | Négative | Positive |
+
+## Pour retenir
+- Dysenterie amibienne : « ni fièvre, ni matières fécales ». Si le malade a de la fièvre, pense d'abord à une shigellose.
+- Triade de Fontan : gros foie, douleur, fièvre.
+- Traitement en deux temps : on traite d'abord les tissus, puis la lumière de l'intestin.
+
+## Les pièges
+- Les selles doivent être examinées tout de suite après l'émission : la forme végétative meurt vite à l'air.
+- Au laboratoire, Entamoeba histolytica ressemble à une amibe non pathogène, Entamoeba dispar : seule la présence de globules rouges dans l'amibe prouve qu'elle est pathogène.
+- Le pus « chocolat » de l'abcès ne contient pas de germe : ce n'est pas un abcès bactérien.
+
+## Lien avec ton cours de L3
+Chapitre « Amibiase » de parasitologie, et « Diarrhée, syndrome dysentérique, constipation » de sémiologie digestive.

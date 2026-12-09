@@ -1,5 +1,5 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M2 H ANEMIES HEMOLYTIQUES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M2 H ANEMIES HEMOLYTIQUES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
@@ -11,11 +11,11 @@ II. DIAGNOSTIC
     1.2. Examen clinique
     1.3. Examens complémentaires
   2. Diagnostic de gravité
-    2.1. Diagnostic de gravité de l’anémie hémolytique aiguë
-    2.2. Diagnostic de gravité de l’anémie hémolytique chronique
+    2.1. Diagnostic de gravité de l'anémie hémolytique aiguë
+    2.2. Diagnostic de gravité de l'anémie hémolytique chronique
   3. Diagnostic différentiel
-    3.1. Devant les signes d’anémie
-    3.2. Devant les signes d’ictère
+    3.1. Devant les signes d'anémie
+    3.2. Devant les signes d'ictère
   4. Diagnostic étiologique
     4.1. Enquête étiologique
     4.2. Les étiologies
@@ -25,164 +25,177 @@ II. DIAGNOSTIC
 
 ### 1. Définition
 
-Baisse du taux d’hémoglobine circulant en deçà des valeurs de référence (<13g/dl chez l’homme/ 12g/dl chez la femme/ 14g/dl Nné…), résultant d’un raccourcissement de la durée de vie des globules rouges, responsable de leur destruction excessive ou accélérée
+Anémie (hémoglobine < 13 g/dL chez l'homme, < 12 g/dL chez la femme, < 14 g/dL chez le nouveau-né) due à un ==raccourcissement de la durée de vie des hématies== (normalement 120 jours), détruites en excès ou trop tôt. C'est une anémie ==régénérative== (réticulocytes > 120 G/L).
 
 ### 2. Intérêt
-- **Épidémiologique** : fréquence élevée
-- **Diagnostique** : hémogramme + signes d’hémolyse ; ses étiologies multiples dominées dans nos régions par le paludisme et la drépanocytose
-- **Pronostique** : grave dans sa forme aiguë avec choc hémorragique : urgence médicale
+- **Épidémiologique** : fréquente dans nos régions, où dominent le ==paludisme==, la ==drépanocytose== et le ==déficit en G6PD==
+- **Diagnostique** : hémogramme avec réticulocytes + signes biologiques d'hémolyse ; étiologies multiples, orientées par le frottis et le test de Coombs
+- **Pronostique** : forme aiguë grave (anémie mal tolérée, état de choc, insuffisance rénale) : urgence médicale
+- **Thérapeutique** : traitement de la cause, transfusion si mauvaise tolérance ; prévention (dépistage néonatal de la drépanocytose, éviction des médicaments oxydants en cas de déficit en G6PD)
 
 ## II. DIAGNOSTIC
 
 ### 1. Diagnostic positif
 
 #### 1.1. Circonstances de découverte
-- Signes d’anémie hémolytique chronique : pâleur, céphalées, asthénie, subictère
-- Complications : choc hémorragique sur hémolyse aiguë
-- Fortuite : hémogramme…
+- Signes d'anémie hémolytique chronique : pâleur, céphalées, asthénie, subictère
+- Hémolyse aiguë : urines foncées, douleurs lombaires, état de choc
+- Fortuite : hémogramme
 
 #### 1.2. Examen clinique
 
-on distingue deux tableaux cliniques
+On distingue deux tableaux cliniques.
 
-- **Anémie hémolytique chronique** : tableau clinique d’installation progressive : hémolyse extravasculaire
+- **Anémie hémolytique chronique** : installation progressive ; hémolyse ==extravasculaire== (rate, foie)
   - **Interrogatoire**
-    - Signes d’anémie : céphalées, vertiges, acouphènes, lipothymie, précordialgies, dyspnée d’effort, palpitations, asthénie physique et psychique
-    - Signes d’hémolyse : urines foncées, non mousseuses, de volume normal ; selles non décolorées ; sans prurit
-  - **Examen général** : tachycardie
+    - Signes d'anémie : céphalées, vertiges, acouphènes, lipothymies, précordialgies, dyspnée d'effort, palpitations, asthénie physique et psychique
+    - Signes d'hémolyse : urines foncées, non mousseuses, de volume normal ; selles non décolorées ; pas de prurit
+  - **Examen général** : tachycardie, souffle systolique anorganique
   - **Examen physique**
-    - ==Inspection== à la lumière du jour frisant : pâleur cutanéo-muqueuse, ictère ou subictère cutanéomuqueux
+    - ==Inspection== à la lumière du jour : pâleur cutanéo-muqueuse, ictère ou subictère
     - ==Palpation== de la rate
-      - **Technique** : sujet en DLD, jambes semi-fléchies, bras gauche derrière la tête, ou à défaut en décubitus dorsal. L’examinateur, à droite du patient, place ses doigts en crochet sous le rebord chondro-costal gauche, et demande au patient d’inspirer profondément
-      - **Résultat** : splénomégalie : masse de l’hypochondre gauche superficielle, mobile avec la respiration, à bord antérieur crénelé qu’il faut mesurer en cm sous le grill costal, ou faire la classification de Hackett, et consigné les résultats sur un schéma daté et signé
+      - **Technique** : sujet en décubitus latéral droit, jambes semi-fléchies, bras gauche derrière la tête (à défaut, en décubitus dorsal). L'examinateur, à droite du patient, place ses doigts en crochet sous le rebord costal gauche et demande au patient d'inspirer profondément
+      - **Résultat** : ==splénomégalie== : masse de l'hypochondre gauche, superficielle, mobile avec la respiration, à bord antérieur crénelé ; la mesurer en cm sous le rebord costal (ou classification de Hackett) et la noter sur un schéma daté et signé
 
-→ ==Triade de Chauffard== : anémie + ictère hémolytique + splénomégalie : grande valeur sémiologique
+→ ==Triade de Chauffard== : anémie + ictère hémolytique + splénomégalie
 
-    - **Examen physique complet** : rechercher des signes en rapport avec l’étiologie
-- **Anémie hémolytique aiguë** : tableau clinique d’installation brutale : hémolyse intravasculaire : douleurs lombaires en barre, oppression thoracique, pâleur des muqueuses, ictère retardé, urines rouge porto ou coca cola
+    - **Examen complet** : signes de la cause
+- **Anémie hémolytique aiguë** : installation brutale ; hémolyse ==intravasculaire== : fièvre, frissons, douleurs lombaires en barre, oppression thoracique, pâleur, ictère retardé, ==urines rouge porto== ou « coca-cola » (hémoglobinurie)
 
 #### 1.3. Examens complémentaires
 - **Hémogramme**
-  - Numération : anémie normochrome normocytaire régénérative, GB et plaquettes variables
-  - Frottis sanguin : variable en fonction de l’étiologie
-- **Signes d’hémolyse**
-  - Hyperbilirubinémie à prédominance libre, retardée au cours de l‘AHA
-  - LDH ↑, fer sérique↑, ferritinémie↑, haptoglobine ↓
-  - Hémoglobinémie et hémoglobinurie au cours de l’anémie hémolytique aiguë
+  - Anémie normochrome, ==normocytaire== (ou macrocytaire si réticulocytose très forte), ==régénérative== : ==réticulocytes > 120 G/L== (régénération retardée de 3 à 5 jours dans les formes aiguës)
+  - Globules blancs et plaquettes variables
+  - ==Frottis sanguin== : oriente vers la cause (drépanocytes, sphérocytes, schizocytes, hématozoaires, corps de Heinz)
+- **Signes d'hémolyse**
+  - Hyperbilirubinémie ==libre== (non conjuguée), retardée dans les formes aiguës
+  - ==LDH== augmentées, ==haptoglobine== effondrée ; fer sérique et ferritine normaux ou augmentés
+  - Hémoglobinémie et hémoglobinurie dans l'hémolyse intravasculaire
 
 ### 2. Diagnostic de gravité
 
-#### 2.1. Diagnostic de gravité de l’anémie hémolytique aiguë
-- **Choc hémorragique**
-  - **Signes** : PAS < 80mmHg, pouls filant voire imprenable, polypnée superficielle, oligurie, troubles de la conscience : obnubilation voire coma, marbrures cutanées, teint livide, extrémités et sueurs froides
+#### 2.1. Diagnostic de gravité de l'anémie hémolytique aiguë
+- **Anémie aiguë mal tolérée, état de choc**
+  - **Signes** : angor, dyspnée, confusion ; PAS < 80 mmHg, pouls filant voire imprenable, polypnée superficielle, oligurie, obnubilation voire coma, marbrures, extrémités froides et sueurs
   - **CAT en urgence**
-    - Hospitalisation en unité de réanimation
+    - Hospitalisation, en réanimation si choc
     - Mise en condition : règle des 4 voies
-    - Remplissage vasculaire avec des macromolécules, dans l’attente d’une transfusion
-    - Oxygénothérapie : 4 à 6L/mn
-    - Explorations d’urgence : NFS, GsRh, IS, TP, TCA, INR, créatininémie, azotémie
-    - Transfusion iso-groupe iso-rhésus après résultat GsRh
+    - Remplissage vasculaire (cristalloïdes) en attendant la transfusion
+    - Oxygénothérapie : 4 à 6 L/min
+    - Bilan d'urgence : NFS, réticulocytes, groupe sanguin-rhésus, RAI, ionogramme, créatininémie, urée, TP, TCA
+    - ==Transfusion== de culots globulaires iso-groupe iso-rhésus, compatibilisés (phénotypés chez le drépanocytaire)
+    - Traitement de la cause (paludisme grave, arrêt du médicament en cause)
   - **Surveillance**
-    - Clinique : pancarte : FC, TA, conscience (Glasgow), FR, saturation, examen complet
-    - Paraclinique : NFS, Bilan rénal, Bilan hépatique
-- **IRAF / IR par nécrose tubulaire aiguë**
+    - Clinique : FC, TA, conscience (Glasgow), FR, saturation, diurèse
+    - Paraclinique : NFS, réticulocytes, bilan rénal, bilan hépatique
+- ==Insuffisance rénale aiguë== : fonctionnelle, ou nécrose tubulaire par hémoglobinurie
 
-#### 2.2. Diagnostic de gravité de l’anémie hémolytique chronique
-- Retentissement digestif : lithiase biliaire
-- Retentissement cardiaque : cœur anémique, ischémie myocardique
-- Retentissement neurologique : coma anoxique
+#### 2.2. Diagnostic de gravité de l'anémie hémolytique chronique
+- Retentissement digestif : ==lithiase biliaire== pigmentaire
+- Retentissement cardiaque : cœur anémique, insuffisance cardiaque, ischémie myocardique
+- Aggravation aiguë : ==érythroblastopénie== à parvovirus B19, carence en folates, séquestration splénique (drépanocytose)
 
 ### 3. Diagnostic différentiel
 
-#### 3.1. Devant les signes d’anémie
-- Anémie ferriprive (carence martiale) : pas d’ictère, signes associés au syndrome anémique (peau sèche, glossites…), anémie hypochrome microcytaire arégénérative, fer sérique et ferritinémie abaissés
-- Anémie inflammatoire : pas d’ictère, SIBNS
-- Anémie centrale : insuffisance médullaire
+#### 3.1. Devant les signes d'anémie
+- **Anémie par hémorragie aiguë** : l'autre anémie régénérative ; saignement visible, pas d'ictère
+- **Anémie ferriprive** : pas d'ictère ; peau sèche, ongles cassants, glossite ; anémie ==microcytaire hypochrome arégénérative==, ferritine basse
+- **Anémie inflammatoire** : pas d'ictère ; syndrome inflammatoire ; ferritine normale ou haute
+- **Anémie centrale** : arégénérative (insuffisance médullaire, carence en vitamine B12 ou en folates)
 
-#### 3.2. Devant les signes d’ictère
-- Ictère d’origine hépatique : triade de Caroli (hépatite aiguë), cytolyse, asthénie
-- Ictère cholestatique : ictère cutanéo-muqueux associée à un prurit, selles décolorées mastic, des urines foncées mousseuses de volume normal et un syndrome de cholestase biologique
-- Ictère à bilirubine libre non hémolytique : maladie de Gilbert, maladie de Crigler Najar
+#### 3.2. Devant les signes d'ictère
+- **Ictère d'origine hépatique** : hépatite aiguë (triade pré-ictérique de Caroli : céphalées, arthralgies, urticaire), cytolyse
+- **Ictère cholestatique** : prurit, selles décolorées mastic, urines foncées mousseuses, cholestase biologique (bilirubine conjuguée, PAL, GGT)
+- **Ictère à bilirubine libre non hémolytique** : maladie de Gilbert, maladie de Crigler-Najjar ; ni anémie ni réticulocytose
 
 ### 4. Diagnostic étiologique
 
 #### 4.1. Enquête étiologique
 - **Interrogatoire**
-  - État civil : âge, profession, origine géographique, mode de vie
-  - Antécédents personnels médicaux : polyarthrite, hémoglobinopathie ; notion récente de prise médicamenteuse, de toxiques, voyage, transfusion
-  - Antécédents familiaux : polyarthrite, d’auto-immunité
-  - Signes : Ancienneté des symptômes (date de début), mode d’installation, mode d’évolution, facteur déclenchant, signes associés à l’anémie
-- **Examen général**
-  - SRIS (syndrome de réponse inflammatoire systémique)
-  - Paramètres vitaux (les constantes)
-- **Examen physique**
-  - Signes morphologiques : ADP, hépato-splénomégalie…
-  - Examen de tous les appareils
+  - État civil : âge, origine géographique, profession, mode de vie
+  - Antécédents personnels : hémoglobinopathie connue, maladie auto-immune, prise récente de médicaments ou de toxiques, fèves, voyage, transfusion
+  - Antécédents familiaux : anémie, ictère, splénectomie, lithiase biliaire jeune, consanguinité
+  - Histoire : date de début, mode d'installation et d'évolution, facteur déclenchant, signes associés
+- **Examen général** : constantes, fièvre
+- **Examen physique** : adénopathies, hépato-splénomégalie, ulcères de jambe, déformations osseuses, examen de tous les appareils
 - **Examens paracliniques**
-  - **Biologie**
-    - Hémogramme : numération et frottis sanguin : schizocytes, drépanocytes….
-    - Bilan infectieux : GE, hémocultures
-    - Bilan d’auto-immunité : test à l’anti globuline (= test de Coombs), recherche d’agglutinines régulières, facteurs antinucléaires…
-  - **Examens morphologiques** : radiographie, TDM, IRM, selon l’orientation étiologique
+  - **Frottis sanguin** : drépanocytes, sphérocytes, schizocytes, corps de Heinz, Plasmodium
+  - **Goutte épaisse ou TDR** du paludisme ; hémocultures
+  - ==Test de Coombs direct== : sépare les causes immunologiques des autres
+  - Selon l'orientation : ==électrophorèse de l'hémoglobine==, dosage de la G6PD, test EMA (sphérocytose), cytométrie en flux (HPN), facteurs antinucléaires
+  - Imagerie selon l'orientation
 
 #### 4.2. Les étiologies
 
-##### 4.2.1. Causes corpusculaires
+##### 4.2.1. Causes corpusculaires (anomalie de l'hématie)
 
-(en général hémolyse chronique)
+Elles donnent en général une hémolyse chronique.
 
-###### 4.2.1.1. Congénitale (constitutionnelle)
+###### 4.2.1.1. Congénitales (constitutionnelles)
 - **Hémoglobinopathies**
-  - **Drépanocytose homozygote** : SS (syndrome drépanocytaire majeur)
-    - Définition : anomalie constitutionnelle qualitative de l’Hb, à transmission autosomique récessive, par mutation du gène de la chaine β de l’Hb induisant la synthèse d’une Hb anormale : l’Hb S
-    - Clinique : triade de Chauffard (phase inter-critique)
-    - Paraclinique
-      - Hémogramme : anémie normochrome normocytaire régénérative, drépanocytes, corps de Jolly
-      - Test d’Emmel : GR falciformes
-      - Électrophorèse HbS : 75-95 %
-    - Complications aiguës : CVO (syndrome pieds mains chez le NRS, abdomen chez l’enfant, douleurs osseuses chez le grand enfant et adulte), anémie aiguë, infections, AVC, priapisme, STA
-    - Complications chroniques : lithiase biliaire, ostéonécrose aseptique, ulcère de jambe, rétinopathie, néphropathie, cœur anémique
+  - **==Drépanocytose== homozygote SS** (syndrome drépanocytaire majeur)
+    - **Définition** : anomalie constitutionnelle qualitative de l'hémoglobine, autosomique récessive : mutation du gène de la chaîne β (β6 Glu → Val) donnant l'==hémoglobine S==, qui polymérise à l'état désoxygéné
+    - **Clinique** : triade de Chauffard en phase intercritique
+    - **Paraclinique**
+      - Hémogramme : anémie normochrome normocytaire régénérative ; drépanocytes, corps de Howell-Jolly (asplénie)
+      - Test de falciformation (Emmel) : hématies falciformes
+      - ==Électrophorèse de l'hémoglobine== : HbS 75 à 95 %, HbF variable, pas d'HbA
+    - **Complications aiguës** : ==crises vaso-occlusives== (syndrome pieds-mains du nourrisson, douleurs abdominales de l'enfant, douleurs osseuses du grand enfant et de l'adulte), anémie aiguë (séquestration splénique, érythroblastopénie), infections (pneumocoque, salmonelles), AVC, priapisme, ==syndrome thoracique aigu==
+    - **Complications chroniques** : lithiase biliaire, ostéonécrose aseptique (tête fémorale), ulcères de jambe, rétinopathie, néphropathie, cœur anémique
   - **Autres hémoglobinopathies**
-    - **Drépanocytoses** : SC, S β thalassémie, SD, SE
-    - **Thalassémies** : anomalies génétiques entrainant une diminution ou une absence des chaines alpha ou bêta de l’hémoglobine
+    - **Syndromes drépanocytaires majeurs** : SC, S-β-thalassémie, SD, SO Arab
+    - **==Thalassémies==** : défaut de synthèse des chaînes α ou β ; anémie microcytaire hypochrome ; électrophorèse (HbA2 augmentée dans la β-thalassémie mineure, HbF élevée dans la forme majeure)
 - **Enzymopathies**
-  - **Déficit en G6PD**
-    - Fréquente en Afrique mais également dans le pourtour méditerranéen
-    - Transmission récessive lié à l’X
-    - Biologie : baisse de l’activité enzymatique G6PD
-  - **Autres déficits** : Purivate kinase, glutathion synthétase
+  - **==Déficit en G6PD==**
+    - Fréquent en Afrique et autour de la Méditerranée ; transmission ==récessive liée à l'X== (garçons surtout)
+    - Crises hémolytiques aiguës après un ==stress oxydant== : fèves (favisme), médicaments (primaquine, dapsone, sulfamides, nitrofurantoïne, rasburicase), infections
+    - Biologie : corps de Heinz ; activité G6PD basse, à doser à distance de la crise (faussement normale pendant la réticulocytose)
+  - **Autres déficits** : pyruvate kinase, glutathion synthétase
 - **Membranopathies**
-  - **Microsphérocytose héréditaire ou maladie de Minkowski chauffard** : race blanche+++, hémolyse chronique, sphérocytes ; ektacytométrie permet le diagnostic de certitude
-  - **Autres** : elliptocytose héréditaire, stomatocytose héréditaire, acanthocytose héréditaire
+  - **==Sphérocytose héréditaire== (maladie de Minkowski-Chauffard)** : la plus fréquente chez les sujets d'origine européenne ; autosomique dominante le plus souvent ; hémolyse chronique, sphérocytes ; diagnostic par le ==test EMA== (cytométrie en flux) et l'ektacytométrie ; splénectomie dans les formes sévères
+  - **Autres** : elliptocytose, stomatocytose, acanthocytose héréditaires
 
 ###### 4.2.1.2. Acquise
 
-Hémoglobinurie paroxystique nocturne = maladie de Marchiafava-Micheli : membranopathie
+==Hémoglobinurie paroxystique nocturne== (maladie de Marchiafava-Micheli) : anomalie clonale acquise de la membrane (perte des protéines à ancre GPI, CD55 et CD59) ; hémolyse intravasculaire, thromboses, cytopénies ; diagnostic par ==cytométrie en flux==.
 
-##### 4.2.2. Causes extra corpusculaires
+##### 4.2.2. Causes extracorpusculaires
 
-(en général hémolyse aiguë)
+Elles donnent plus souvent une hémolyse aiguë.
 
-###### 4.2.2.1. Immunologique : test de Coombs (+)
-- **Immuno allergique** : β lactamines (pénicillines, céphalosporines), quinine, sulfamide, rifampicine…
-- **Allo immunisation**
-  - Post - transfusionnelle : notion de transfusion récente, incompatibilité entre antigène donneur et anticorps receveur
-  - Fœto-maternelles : incompatibilité du système Rh : enfant de Rh+ né d’une mère de Rh -
-- **Auto-immune** : anémie hémolytique auto-immune
-  - **A auto-anticorps chaud** : idiopathique, syndromes lymphoprolifératifs (LLC, LH, LNH), médicaments, MAI (LES, PR, SGS, sclérodermie)
-  - **A auto-anticorps froid** : maladie des agglutinines froides, post-infectieux
-  - **Biphasique** : idiopathique, post infectieux (EBV, VZV)
+###### 4.2.2.1. Immunologiques : test de Coombs positif
+- **Immuno-allergiques** : β-lactamines (pénicillines, céphalosporines), quinine, sulfamides, rifampicine
+- **Allo-immunes**
+  - Post-transfusionnelle : transfusion récente, anticorps du receveur contre un antigène du donneur (accident ABO grave)
+  - Fœto-maternelle : ==maladie hémolytique du nouveau-né== (incompatibilité Rhésus : enfant Rh+ d'une mère Rh− immunisée ; incompatibilité ABO)
+- **Auto-immunes** : ==anémie hémolytique auto-immune==
+  - **À anticorps chauds** : idiopathique, hémopathies lymphoïdes (LLC, lymphomes), maladies auto-immunes (lupus, PR, Sjögren, sclérodermie), médicaments
+  - **À anticorps froids** : maladie des agglutinines froides, post-infectieuse (Mycoplasma, EBV)
+  - **Biphasique** (Donath-Landsteiner) : idiopathique, post-infectieuse (EBV, VZV)
 
-###### 4.2.2.2. Non immunologique
+###### 4.2.2.2. Non immunologiques : test de Coombs négatif
 - **Infections**
-  - Parasitaires : plasmodium falciparum/ paludisme dans sa forme grave hémolytique Diagnostic GE ou TDR
-  - Bactérienne : Clostridium perfringens
-  - Virale : CMV
-- ==Toxiques== ==et toxinique== : saturnisme, médicaments (sulfamides…), toxiques professionnels, champignon, venins de serpent …
-- **Mécaniques** : présence de schizocytes au frottis sanguin
-  - Prothèse valvulaires cardiaques, altération des gros vaisseaux
-  - microangiopathies thrombotiques
-    - Purpura thrombotique thrombocytopénique (déficit ADAMS 13)
-    - Syndrome hémolytique urémique
+  - **Parasitaires** : ==paludisme== à Plasmodium falciparum (forme grave, hémolyse massive) : goutte épaisse ou TDR ; fièvre bilieuse hémoglobinurique
+  - **Bactériennes** : Clostridium perfringens (avortement septique), sepsis graves
+- ==Toxiques et toxines== : saturnisme (ponctuations basophiles), médicaments oxydants, toxiques professionnels, champignons, ==venins de serpents==, cuivre (maladie de Wilson)
+- **Mécaniques** : ==schizocytes== au frottis
+  - Prothèses valvulaires cardiaques, rétrécissement aortique serré
+  - ==Microangiopathies thrombotiques== : purpura thrombotique thrombocytopénique (déficit en ==ADAMTS13==), syndrome hémolytique et urémique (Escherichia coli producteur de shigatoxine chez l'enfant), HELLP syndrome, HTA maligne
+- **Autres** : ==hypersplénisme==, brûlures étendues
 
 *Lire : KB ECN, conférences internat 2019 SAT*
+
+@@explications
+## L'idée en mots simples
+Les globules rouges sont détruits trop vite. La moelle en fabrique davantage (beaucoup de réticulocytes), mais pas assez. L'hémoglobine détruite donne de la bilirubine : le malade est pâle et un peu jaune, avec une grosse rate.
+
+## La question clé
+Le défaut est-il dans le globule (héréditaire : hémoglobine, enzyme, membrane) ou hors du globule (anticorps, parasite, valve, toxique) ? Le test de Coombs repère les anticorps.
+
+## Les pièges
+- Urines rouge porto après un médicament ou des fèves chez un garçon : déficit en G6PD.
+- Dose la G6PD à distance de la crise (les jeunes globules en sont riches et faussent le résultat).
+- Donne de l'acide folique à tout hémolytique chronique.
+
+## Lien avec tes cours
+M1 S8 · Hématologie : « Hémoglobinopathies », « Enzymopathies », « Anémies par anomalie de la membrane », « Anémies d'origine immunologique » ; L3 S5 · Hématologie : « Hémolyse physiologique ».
