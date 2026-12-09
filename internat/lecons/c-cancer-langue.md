@@ -1,151 +1,169 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 PG CANCER DE LA LANGUE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Rappels anatomiques
-II- SIGNES
-  II.1- TDD : cancer du bord latéral de la langue mobile
-    II.1.1- Circonstances de découverte
-    II.1.2- Examen clinique
-    II.1.3- Paraclinique
-    II.1.4- Évolution
-    II.1.5- Bilan
-  II.2- Formes cliniques
-    II.2.1- Formes topographiques
-    II.2.2- Formes macroscopiques et histologiques
-    II.2.3- Formes selon le terrain
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel
-  III.3- Diagnostic étiologique : facteurs de risque
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Surveillance et pronostic
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : cancer portion latérale de la langue mobile chez un sujet de la cinquantaine
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+    4. Bilan d’extension
+  B. Formes cliniques
+    1. Formes topographiques
+    2. Formes selon le terrain
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique : facteurs étiologiques
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens
+    2.1. Bilan pré-thérapeutique
+    2.2. Méthodes thérapeutiques
+  3. Indications
+  4. Surveillance - Résultats
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Tumeur maligne== développée aux dépens de la ==muqueuse linguale== ; ==carcinome épidermoïde== dans plus de 90 % des cas.
-- ==Langue mobile== (deux tiers antérieurs, en avant du ==V lingual== : cavité buccale) ; ==base de langue== (tiers postérieur : oropharynx).
-### I.2- Intérêt
-- ==Le plus fréquent des cancers de la cavité buccale== ; homme de 50 à 70 ans, ==tabac-alcool==.
-- Diagnostic simple : ==biopsie== d'une ulcération qui ne guérit pas.
-- Cancer ==lymphophile== : atteinte ganglionnaire fréquente, parfois ==bilatérale==.
-- Traitement : ==chirurgie== + ==curage ganglionnaire== ± ==radiothérapie== ; séquelles sur la ==parole== et la ==déglutition== ; second cancer fréquent des voies aérodigestives.
-### I.3- Rappels anatomiques
-- Organe musculaire recouvert de muqueuse ; artère ==linguale== ; nerf ==hypoglosse== (motricité), nerf ==lingual== (sensibilité des deux tiers antérieurs).
-- Drainage lymphatique : ==sous-mental== (pointe), ==sous-mandibulaire==, ==jugulo-carotidien== (ganglion sous-digastrique) ; ==bilatéral== pour la pointe, la base et les lésions proches de la ligne médiane.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : cancer du bord latéral de la langue mobile
-#### II.1.1- Circonstances de découverte
-- ==Ulcération chronique== du bord de la langue ==qui ne cicatrise pas==.
-- ==Douleur== locale, ==otalgie réflexe==, gêne à la mastication et à la parole, ==saignement==, hypersialorrhée.
-- ==Adénopathie cervicale== révélatrice ; découverte lors d'un examen dentaire ; lésion sur ==leucoplasie== connue.
-#### II.1.2- Examen clinique
-##### II.1.2.1- Interrogatoire
-- Âge, sexe, ==tabac== (fumé, ==chiqué==, prisé), ==alcool==, ==hygiène bucco-dentaire==, prothèse mal adaptée, antécédents de ==leucoplasie== ou de lichen.
-- Ancienneté et évolution des signes, ==dysphagie==, ==odynophagie==, ==dysarthrie==, ==amaigrissement==.
-##### II.1.2.2- Examen général
-- ==État général== (indice OMS), ==état nutritionnel==, dépendance alcoolique, comorbidités (cirrhose, bronchopneumopathie).
-##### II.1.2.3- Examen physique
-- Inspection : ==ulcération== à bords irréguliers, ==surélevés==, éversés, fond bourgeonnant, ==saignant au contact== ; ou forme ==bourgeonnante== ou ==infiltrante==.
-- ==Palpation bidigitale== : ==induration== débordant la lésion (==signe majeur de malignité==), taille, extension (==plancher buccal==, base, gencive, ligne médiane), ==mobilité de la langue== (une fixité signe l'envahissement musculaire).
-- ==État dentaire== ; ==examen ORL complet== (nasofibroscopie) à la recherche d'un ==second cancer==.
-- ==Aires ganglionnaires== cervicales des deux côtés.
-#### II.1.3- Paraclinique
-- ==Biopsie== (examen clé) : ==carcinome épidermoïde==, degré de différenciation.
-- ==Panendoscopie des voies aérodigestives supérieures== sous anesthésie générale : localisations synchrones.
-- ==IRM== (extension locale, ==profondeur d'infiltration==, ligne médiane) et/ou ==scanner cervico-facial== (mandibule).
-- ==Panoramique dentaire== ; ==scanner thoracique== (métastases, second cancer bronchique) ; TEP-scanner (formes avancées).
-#### II.1.4- Évolution
-##### II.1.4.1- Éléments de surveillance
-- Lésion, ganglions, poids, douleur, état général.
-##### II.1.4.2- Modalités évolutives
-- Extension ==locale== (plancher, base, ==mandibule==, loge amygdalienne), ==ganglionnaire== (précoce, fréquente, bilatérale), ==métastatique== tardive (poumon, os, foie).
-- Complications : ==hémorragie== (artère linguale), surinfection, ==dénutrition==, douleurs, fistule cutanée, décès.
-- Après traitement : ==récidives== (surtout les 2 premières années) et ==seconds cancers== (voies aérodigestives, poumon, œsophage).
-#### II.1.5- Bilan
-##### II.1.5.1- Bilan de la maladie : bilan d'extension
-- ==Classification TNM== :
-  - ==T1== ≤ 2 cm et infiltration ≤ 5 mm ; ==T2== ≤ 4 cm avec infiltration ≤ 10 mm ; ==T3== > 4 cm ou infiltration > 10 mm ; ==T4== mandibule, peau, espaces profonds ;
-  - ==N1== ganglion unique homolatéral ≤ 3 cm ; ==N2== (3 à 6 cm, multiples, bilatéraux) ; ==N3== > 6 cm ou rupture capsulaire ; M.
-##### II.1.5.2- Bilan du malade : bilan préthérapeutique
-- État général, ==état nutritionnel== (albumine ; sonde ou ==gastrostomie==), comorbidités.
-- ==Remise en état dentaire== avant radiothérapie (extractions, gouttières fluorées).
-- ==Sevrage tabac-alcool== (prévenir le delirium tremens), soutien psychosocial.
+### 1. Définition
 
-### II.2- Formes cliniques
-#### II.2.1- Formes topographiques
-- ==Pointe== (drainage bilatéral), ==face ventrale== (plancher buccal), face dorsale (rare : penser à une autre cause).
-- ==Base de langue== (oropharynx) : ==silencieuse==, découverte tardive par une ==adénopathie==, une ==otalgie== ou une dysphagie ; liée au ==papillomavirus== chez certains ; traitée surtout par radiochimiothérapie.
-#### II.2.2- Formes macroscopiques et histologiques
-- Ulcéreuse, bourgeonnante, infiltrante, ==ulcéro-infiltrante== (la plus fréquente).
-- Carcinome ==verruqueux== (meilleur pronostic), adénocarcinome des glandes salivaires accessoires, sarcome, lymphome.
-#### II.2.3- Formes selon le terrain
-- ==Sujet jeune== sans facteur de risque, femme, sujet âgé, ==immunodéprimé== (VIH), lésion sur ==lichen== ou ==leucoplasie==.
+Néoformations malignes primitives développées aux dépens des structures de la langue
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- ==Biopsie== : carcinome épidermoïde.
-### III.2- Diagnostic différentiel
-- ==Ulcération traumatique== (dent cassée, prothèse) : doit guérir en 10 à 15 jours après suppression de la cause, sinon ==biopsie==.
-- ==Aphte== (douloureux, transitoire), ==chancre syphilitique== (induré, indolore, adénopathie : sérologie), ==gomme syphilitique==, ==tuberculose linguale== (ulcération douloureuse à bords décollés).
-- ==Lichen plan érosif==, ==leucoplasie==, ==candidose==, tumeurs bénignes (papillome, fibrome, granulome pyogénique), glossite (maladie de Biermer), ==maladie de Behçet==.
-### III.3- Diagnostic étiologique : facteurs de risque
-- ==Tabac== (fumé, chiqué) et ==alcool== (effet synergique).
-- ==Mauvaise hygiène bucco-dentaire==, ==traumatismes chroniques== (dents délabrées, prothèses).
-- ==Lésions précancéreuses== : ==leucoplasie==, ==érythroplasie== (très haut risque), lichen plan érosif, candidose chronique, glossite syphilitique.
-- ==Papillomavirus== (base de langue), carences (fer), ==immunodépression==.
+### 2. Intérêt
+- **Épidémiologique** : cancer fréquent de la cavité buccale, prédominance masculine, pic à 55ans
+- **Diagnostique** : diagnostic aisé, du fait de la situation de l’organe, carcinome épidermoïde +++
+- **Pronostique** : différencier cancer de la portion mobile facile à traiter et cancer de la base de mauvais pronostic
+- **Thérapeutique** : traitement essentiellement radio-chirurgical
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Guérir== (contrôle local et ganglionnaire), ==préserver les fonctions== (parole, déglutition), prévenir les récidives et ==seconds cancers==, pallier.
-### IV.2- Moyens
-#### IV.2.1- Chirurgie
-- ==Exérèse tumorale== avec ==marges saines== : ==glossectomie partielle==, hémiglossectomie, ==pelviglossectomie==, pelvi-glosso-mandibulectomie.
-- ==Évidement ganglionnaire cervical== (curage sélectif ou radical), uni- ou bilatéral, même sans adénopathie palpable (==métastases occultes== fréquentes).
-- ==Reconstruction== par ==lambeaux== ; trachéotomie temporaire ; ==gastrostomie==.
-#### IV.2.2- Radiothérapie
-- ==Externe== : 60 à 70 Gy sur la tumeur et les aires ganglionnaires, souvent ==postopératoire==.
-- ==Curiethérapie interstitielle== (petites tumeurs de la langue mobile).
-- Effets indésirables : ==mucite==, ==radiodermite==, ==xérostomie==, ==caries==, ==ostéoradionécrose mandibulaire== (d'où la remise en état dentaire), trismus, dysgueusie.
-#### IV.2.3- Chimiothérapie
-- ==Cisplatine== concomitant (==radiochimiothérapie==), ==5-fluorouracile + cisplatine==, docétaxel ; ==cétuximab== ; immunothérapie dans les récidives et formes métastatiques.
-#### IV.2.4- Soins de support
-- ==Nutrition== (sonde, gastrostomie), ==sevrage==, antalgiques, ==gouttières fluorées==, orthophonie, kinésithérapie, soutien psychologique.
-### IV.3- Indications
-- Décision en ==réunion de concertation pluridisciplinaire==.
-- ==T1-T2 N0== : ==chirurgie== (glossectomie partielle + curage sélectif) ou curiethérapie + curage ; ==radiothérapie complémentaire== si facteurs de risque histologiques.
-- ==T3-T4 opérables== : ==chirurgie== (exérèse + curage bilatéral + reconstruction) + ==radiothérapie== ou ==radiochimiothérapie== (marges envahies, rupture capsulaire).
-- Tumeur ==non résécable== ou malade inopérable : ==radiochimiothérapie concomitante==.
-- Récidive ou métastases : chimiothérapie ± thérapie ciblée ou immunothérapie, ==soins palliatifs==.
-### IV.4- Surveillance et pronostic
-- Examen de la bouche et des ganglions tous les 2 mois la première année, puis espacé jusqu'à 5 ans, puis chaque année ; ==nasofibroscopie== ; imagerie thoracique annuelle ; ==TSH== après radiothérapie cervicale ; ==soins dentaires à vie==.
-- Survie à 5 ans d'environ 80 % pour les petites tumeurs sans ganglion, faible pour les formes avancées ; l'==atteinte ganglionnaire== est le principal facteur pronostique.
-- Prévention : ==lutte contre le tabac et l'alcool==, hygiène bucco-dentaire, traitement des ==lésions précancéreuses==, examen de la bouche.
+## II. SIGNES
 
-## V- CONCLUSION
-- Le cancer de la langue est un carcinome épidermoïde lié au tabac et à l'alcool ; toute ulcération indurée qui ne guérit pas en 15 jours doit être biopsiée.
-- Lymphophile, il impose un traitement du cou ; chirurgie, radiothérapie et chimiothérapie sont combinées selon le stade, avec une surveillance prolongée à la recherche de seconds cancers.
+### A. TDD : cancer portion latérale de la langue mobile chez un sujet de la cinquantaine
 
-@@explications
-## L'idée en mots simples
-Une petite plaie au bord de la langue qui ne guérit pas, chez un homme qui fume et boit, est un cancer jusqu'à preuve du contraire. Le doigt sent souvent une zone dure autour de la plaie : c'est le signe qui doit inquiéter.
+#### 1. Signes cliniques
 
-## La règle des 15 jours
-Une plaie due à une dent cassée guérit en 10 à 15 jours quand on supprime la cause. Si elle ne guérit pas : biopsie.
+##### 1.1. Signes fonctionnels
+- Leucoplasie
+- Otalgie réflexe, glossodynie (douleur au niveau de la langue)
+- Ulcération linguale
+- Gêne à la déglutition, à la phonation
+- Ankyloglossie
+- Hémorragies spontanées ou provoquées
+- Hypersialorhée
+- Halitose
 
-## Pourquoi on traite le cou même sans ganglion palpable
-La langue envoie ses cellules cancéreuses très tôt vers les ganglions du cou, souvent de façon invisible. Le curage les retire et dit s'il faut compléter par une radiothérapie.
+##### 1.2. Signes généraux
 
-## Les pièges
-- Une otalgie chez un fumeur avec une oreille normale peut venir de la langue ou de la gorge.
-- Avant la radiothérapie, soigne les dents : sinon l'os de la mâchoire peut se nécroser.
-- Cherche toujours un second cancer (gorge, larynx, œsophage, poumon).
+EG initialement conservé puis rapidement altéré avec pli de dénutrition
 
-## Lien avec tes cours
-D1 S12 · Stomatologie et chirurgie maxillo-faciale : « Tumeurs maxillo-faciales » ; M1 S8 · Oncologie spéciale : « Cancers des voies aérodigestives supérieures » ; D1 S12 · ORL : « Diagnostic d'une dysphagie ».
+##### 1.3. Signes physiques
+- **Examen endo-buccal**
+  - **Technique** : malade détendu, examen minutieux, sous bon éclairage, l’examinateur est muni de 2 abaisse-langues : l’un refoulant la joue, et l’autre abaissant la langue
+  - **Résultats**
+    - **Inspection** : lésion ovalaire à grand axe antéropostérieur dont on précisera le siège marginal, la taille, les caractéristiques macroscopiques (ulcéro-bourgeonnant, ulcéro-infiltrant ; parfois ulcérée, infiltrant, ou bourgeonnante pure
+    - **Palpation** : temps capital, elle doit être bidigitale, et atraumatique, donne les caractères de la lésion : caractère hémorragique, induration, infiltration, mesure les dimensions précises de la lésion à noter sur schéma signé et daté
+- **Examen des aires ganglionnaires cervico-faciales**
+  - Malade torse nu, examen minutieux, méthodique et comparatif et explorera les aires ganglionnaires cervicales
+  - Précise les caractéristiques des ADP : nombre, siège, taille, mobilité, consistance, aspect de la peau en regard
+- ==Examen physique complet== de tous les appareils et systèmes
+
+#### 2. Signes paracliniques
+- **Biopsie** : pratiquée de façon large à la jonction zone saine - zone suspecte sous AL
+- **Histologie** : confirme le diagnostic, précise le type histologique et le degré de maturation de la lésion
+  - 95 % : carcinome épidermoïde (spinocellulaire ± différencié)
+  - Autres (rares) : carcinome adénoïde kystique, adénocarcinomes, sarcomes…
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : EG, constantes, examen locorégional et général
+- **Paraclinique** : Biologie, Radio thorax, TDM, échographie
+
+##### 3.2. Modalités évolutives
+- En l’absence de traitement : évolue vers l’extension
+- Sous traitement : 3 éventualités : guérison, récidive, poursuite évolutive
+
+#### 4. Bilan d’extension
+- **Clinique**
+  - Palpation : apprécie extension au-delà de la ligne médiane vers la base de la langue et vers le plancher buccal
+  - Examen des aires ganglionnaires cervico-faciales, sus-claviculaires
+  - Examen au nasofibroscope : explore oropharynx, pharyngo-larynx, apprécie l’extension et recherche une localisation secondaire synchrone
+  - Examen complet
+- **Paraclinique**
+  - Radiographie panoramique dentaire
+  - Panendoscopie : recherche localisation secondaire : oropharynx, rhinopharynx, bronches
+  - Radiographie du thorax/ échographie abdominale
+  - TDM thoraco-abdomino-pelvien/ IRM
+  - Scintigraphie osseuse
+
+**→ A l’issue faire la classification TNM**
+
+### B. Formes cliniques
+
+#### 1. Formes topographiques
+- **Autres formes de cancer de la portion mobile**
+  - **Face dorsale** : évolution particulièrement lente
+  - **Face ventrale** : mauvais pronostic, envahissement rapide du plancher buccal
+  - **Cancer de la pointe de la langue** : rare, envahissement ganglionnaire précoce
+- **Cancer de la base de la langue** : rare, mauvais pronostic, retard diagnostique : ADP cervicale +++, gêne pharyngée, sensation de corps étranger, dysphagie haute, otalgie unilatérale ; retard diagnostique +++
+- **Formes dites toto langue** : envahissement de toute la langue, pronostic mauvais
+
+#### 2. Formes selon le terrain
+- Sujet jeune : rares, de pronostic mauvais, immunodépression (VIH ou malnutrition)
+- Lésions précancéreuses : érythroplasie, leucoplasie, lichen plan, papillomatose buccale
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Clinique** : repose sur un faisceau d’arguments cliniques
+- **Paraclinique** : confirmé par la biopsie + histologie
+
+### 2. Diagnostic différentiel
+- **Tumeurs bénignes** : léiomyome, fibrome, neurinome
+- **Infections spécifiques** : tuberculose, syphilis
+- **Ulcérations d’origine traumatique**
+
+### 3. Diagnostic étiologique : facteurs étiologiques
+- Intoxication alcoolo-tabagique +++
+- Mauvais état (hygiène bucco-dentaire)
+- Lésions précancéreuses : leucoplasie, lichen plan, érythroplasie
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Guérir le malade
+- Éviter l’extension de la maladie
+- Prolonger survie, et améliorer qualité de vie
+
+### 2. Moyens
+
+#### 2.1. Bilan pré-thérapeutique
+- Bilan préopératoire standard : état civil, tares et ATCD, bilan nutritionnel, NFS, GsRh, TP, TCK, ECG
+- Bilan pré-chimiothérapie : NFS, ASAT, ALAT, Urée-créat, IS, (NFS, ECG)
+- Bilan stomatologique : examen clinique de l’organe dentaire, examen radiologique avec orthopantommogramme, détartrage, éradication de tout foyer infectieux dentaire
+
+#### 2.2. Méthodes thérapeutiques
+- **Chirurgie**
+  - Site tumoral : hémi-glossectomie, la glossectomie des ¾, la glossectomie totale + reconstruction
+  - Aires ganglionnaires : curage ganglionnaire radical ou conservateur
+    - Évidement ganglionnaire radical : exérèse des groupes ganglionnaires envahis avec sacrifice des éléments dits nobles (VJI, SCM, nerf spinal)
+    - Évidement fonctionnel ou conservateur : exérèse des groupes ganglionnaires envahis avec respect des éléments dits nobles
+- **Radiothérapie**
+  - Radiothérapie externe
+  - Radiothérapie interne (curiethérapie)
+- **Chimiothérapie** : polychimio : 5FU + Cisplatine en cures de 5 jours
+
+### 3. Indications
+- Stade I : chirurgie ou RTE sur le site, surveillance ganglionnaire
+- Stade II : Chirurgie +/- RTE sur le site, curage +/- RTE sur les aires ganglionnaires
+- Stade III : Chirurgie + RTE sur le site, curage + RTE sur les aires ganglionnaires
+- Stade IV : RTE+/- chimiothérapie : améliorer le confort
+
+### 4. Surveillance - Résultats
+- **Surveillance** : consultation chaque mois (la 1ère année), puis / 2 mois (la 2ème année), ensuite / 3 mois (la 3ème année), puis / 6 mois (la 4ème année)et chaque an à partir de la 5ème année ; Rx thorax + Panendoscopie et biopsie si signes d’appel
+- **Survie à 5 ans**
+  - Stade 1 et 2 ► 71%
+  - Stade 3 et 4 ► 31%

@@ -1,97 +1,135 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B1 C DEBIT CARDIAQUE ET SES FACTEURS D'ADAPTATION » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- MÉTHODES DE MESURE
-  II.1- Principe de Fick
-  II.2- Méthodes de dilution : Stewart-Hamilton, thermodilution
-  II.3- Autres méthodes : échocardiographie-Doppler
-III- VALEURS ET VARIATIONS
-  III.1- Valeurs normales
-  III.2- Variations physiologiques
-  III.3- Variations pathologiques
-IV- FACTEURS D'ADAPTATION
-  IV.1- Adaptation par la fréquence cardiaque
-  IV.2- Adaptation par le volume d'éjection systolique
-    IV.2.1- Contrôle intrinsèque : précharge, loi de Starling, postcharge
-    IV.2.2- Contrôle extrinsèque : contractilité
-  IV.3- Retour veineux
-V- APPLICATIONS
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. MÉTHODES DE MESURE
+  1. Principe de FICK
+    1.1. Mesure directe
+    1.2. Mesure indirecte
+  2. Méthode de Stewart Hamilton
+  3. Autres méthodes
+III. VARIATIONS PHYSIOLOGIQUES ET PATHOLOGIQUES
+  1. Valeurs basales
+  2. Variations physiologiques
+  3. Variations pathologiques (Applications)
+IV. FACTEURS D’ADAPTATION
+  1. Adaptation en fonction des variations de la FC
+    1.1 Régulation nerveuse
+    1.2. Régulation humorale
+  2. Adaptation en fonction des variations du VES
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Débit cardiaque== (Qc) : volume de sang ==éjecté par chaque ventricule== en une minute.
-- ==Qc = VES × Fc== (volume d'éjection systolique × fréquence cardiaque).
-### I.2- Intérêt
-- Détermine l'==apport d'oxygène== aux tissus.
-- S'adapte en permanence aux besoins (==exercice==) ; sa baisse définit l'==insuffisance cardiaque== et certains ==états de choc==.
+## I. INTRODUCTION
 
-## II- MÉTHODES DE MESURE
-### II.1- Principe de Fick
-- La quantité d'O2 consommée par l'organisme est égale à celle captée par le sang dans les poumons.
-- ==Qc = VO2 / (CaO2 − CvO2)== : consommation d'oxygène divisée par la différence artério-veineuse en O2.
-- Nécessite la mesure de VO2 (spirométrie), du contenu en O2 du sang artériel et du ==sang veineux mêlé== (artère pulmonaire, cathétérisme droit).
-- Méthode de référence, sujet au repos en état stable.
-### II.2- Méthodes de dilution
-- ==Stewart-Hamilton== : injection d'un indicateur (colorant : vert d'indocyanine) et étude de sa courbe de concentration en aval.
-- ==Thermodilution== : injection de sérum froid par la sonde de ==Swan-Ganz== ; la plus utilisée en réanimation.
-### II.3- Autres méthodes
-- ==Échocardiographie-Doppler== : VES = surface de la chambre de chasse × intégrale temps-vitesse.
-- Méthodes isotopiques, analyse du contour de l'onde de pouls.
+### 1. Définition
 
-## III- VALEURS ET VARIATIONS
-### III.1- Valeurs normales
-- Qc de repos : environ ==5 L/min== ; VES : environ 70 mL ; Fc : environ 70/min.
-- ==Index cardiaque== (Qc / surface corporelle) : environ ==3 L/min/m²==.
-### III.2- Variations physiologiques
-- ==Exercice musculaire== : jusqu'à 20 à 25 L/min (35 L chez l'athlète).
-- ==Orthostatisme== : baisse transitoire (le sang s'accumule dans les jambes).
-- Augmenté par la ==grossesse== (+30 à 50 %), la digestion, la chaleur, l'==émotion==, l'altitude.
-- Variable avec l'âge et le sexe.
-### III.3- Variations pathologiques
-- Diminué : ==insuffisance cardiaque==, ==choc hypovolémique== et cardiogénique, ==tamponnade==, troubles du rythme graves.
-- Augmenté (hyperdébit) : ==anémie==, ==hyperthyroïdie==, ==fistules artério-veineuses==, fièvre, béribéri, ==sepsis== à la phase initiale.
+Le débit cardiaque (Qc) est le volume de sang éjecté par chaque ventricule et par unité de temps ; il s’exprime en L/min : ==DC = FC x VES==
 
-## IV- FACTEURS D'ADAPTATION
-### IV.1- Adaptation par la fréquence cardiaque
-- Sous la commande du ==système nerveux végétatif== : le sympathique accélère, le vague ralentit.
-- Efficace jusqu'à environ ==170-180/min== : au-delà, la ==diastole est trop courte==, le remplissage baisse et le débit chute.
-### IV.2- Adaptation par le volume d'éjection systolique
-#### IV.2.1- Contrôle intrinsèque
-- ==Précharge== (étirement des fibres en fin de diastole, liée au ==retour veineux==) : ==loi de Frank-Starling== : plus le ventricule est rempli, plus il se contracte fort, dans les limites physiologiques.
-- ==Postcharge== (résistance à l'éjection : pression aortique) : quand elle augmente, le VES baisse.
-#### IV.2.2- Contrôle extrinsèque
-- ==Contractilité== (inotropisme) : augmentée par le ==sympathique== et les ==catécholamines==, le calcium, les digitaliques ; diminuée par l'hypoxie, l'acidose, certains médicaments.
-### IV.3- Retour veineux
-- Le cœur ne peut éjecter que ce qu'il reçoit : ==retour veineux = débit cardiaque== en régime stable.
-- Facteurs : ==volémie==, tonus veineux, ==pompe musculaire== des membres, ==pompe respiratoire== (aspiration thoracique), position.
+Les facteurs d’adaptation sont l’ensemble des mécanismes mis en jeu pour maintenir un débit cardiaque satisfaisant aux besoins métaboliques et fonctionnels de l’organisme
 
-## V- APPLICATIONS
-- ==Exercice== : hausse de la Fc, du VES et du retour veineux ; ==entraînement== : grand VES, bradycardie de repos.
-- ==Insuffisance cardiaque== : baisse de la contractilité, ==dilatation== (Starling dépassé) ; traitement : diurétiques (précharge), vasodilatateurs (postcharge), inotropes.
-- ==Choc hypovolémique== : baisse de la précharge ; traitement : ==remplissage vasculaire==.
-- Surveillance en réanimation : mesure du débit pour guider les traitements.
+### 2. Intérêt
+- **Physiologique** : apporte le sang oxygéné aux tissus, il est le même dans tous les points du système circulatoire, élément fondamental d’appréciation de performance cardiaque
+- **Pathologique** : insuffisance cardiaque
+- **Exploration** : Echodoppler cardiaque
+- **Thérapeutique** : plusieurs médicaments agissent sur la FC (β-bloquants) et la précharge
 
-## VI- CONCLUSION
-- Le débit cardiaque, produit de la fréquence par le volume d'éjection, s'adapte par la fréquence, la précharge (loi de Starling), la postcharge et la contractilité.
-- Il est la clé de la compréhension de l'insuffisance cardiaque et des états de choc.
+## II. MÉTHODES DE MESURE
 
-@@explications
-## L'idée en mots simples
-Le débit, c'est la quantité de sang que le cœur envoie chaque minute : nombre de battements multiplié par le volume de chaque battement. Pour augmenter son débit, le cœur peut battre plus vite, se remplir davantage ou se contracter plus fort.
+### 1. Principe de FICK
+- Basé sur l’équation de ==conservation de la matière== : la quantité d’un indicateur recueilli en aval d’un système d’échange est égale à la quantité trouvée en amont ± celle ajoutée ou soustraite durant la traversée du système
+- Alors la quantité d’une substance fixée par un organe par unité de temps est égale au produit Q (débit de sang) par la différence de concentration artério-veineuse de cette substance : ==Q = quantité/ (Ca-Cv)==
 
-## La loi de Starling en une image
-Un élastique plus étiré revient plus fort. Un ventricule mieux rempli éjecte plus. Mais un élastique trop étiré casse : c'est le cœur dilaté de l'insuffisance cardiaque.
+#### 1.1. Mesure directe
 
-## Les quatre leviers du volume d'éjection
-Précharge (remplissage), postcharge (résistance), contractilité (force), et le rythme qui laisse ou non le temps de se remplir.
+l’indicateur utilisé est l’O2
 
-## Les pièges
-- Une tachycardie très rapide fait baisser le débit, car la diastole devient trop courte.
-- Le principe de Fick utilise le sang veineux mêlé de l'artère pulmonaire, pas une veine du bras.
-- Une anémie augmente le débit cardiaque (hyperdébit), elle ne le diminue pas.
+La quantité d’O2 présente dans le sang artériel est égale à la somme de la quantité d’O2 du sang veineux mêlé et de la quantité d’O2 fournie aux capillaires pulmonaires par les alvéoles
 
-## Lien avec tes cours
-L2 S4 · Physiologie : « Physiologie cardiovasculaire » ; M1 S7 · Cardiologie : « Insuffisance cardiaque : physiopathologie » ; M1 S8 · Réanimation : « États de choc ».
+- Principe de Fick → ==Qc = VO2 / (CaO2 – CvO2)==
+- En pratique
+  - VO2 est mesurée au moyen d’un spiromètre de Bénédict
+  - Quantité d’O2 du sang veineux mêlé mesurée par cathétérisme droit
+  - Quantité d’O2 du sang artériel mesurée sur sang de ponction d’une artère périphérique
+
+#### 1.2. Mesure indirecte
+
+utilisation du CO2 comme indicateur (ne comporte que des mesures respiratoires, mais les résultats sont très approximatifs)
+
+### 2. Méthode de Stewart Hamilton
+
+mesure du Qc par dilution d’un indicateur
+
+- Cette méthode est basée sur le principe de ==conservation des masses==
+- Injection sur une veine périphérique, un indicateur qui va suivre la circulation de retour : cœur droit, artère pulmonaire, veine pulmonaire, oreillette gauche et aorte qui distribue l’indicateur à travers les artères. Ensuite grâce à un échantillon de sang pris dans une artère périphérique, on enregistre sa concentration et on calcule Q
+- L’indicateur est un colorant atoxique, ne diffusant pas hors des vaisseaux, on utilise en général le ==Vert d’indocyanine== ou le ==Bleu d’Evans==. On peut également utiliser d’autres indicateurs tels que la ==chaleur==, le ==Krypton 85 radioactif==
+
+### 3. Autres méthodes
+- L’échocardiographie-doppler
+- L’angiographie cardiaque
+- La sphygmographie
+- LA balistocardiographie
+
+## III. VARIATIONS PHYSIOLOGIQUES ET PATHOLOGIQUES
+
+### 1. Valeurs basales
+- ==Débit cardiaque Qc== = VES (80mL) x FC (65 bpm) ==~ 5-6 L/min== pour un adulte
+- **Index cardiaque** : C’est la valeur du Qc rapporté à la surface corporelle ==~3L/min/m2==
+- **Index systolique** : quotient de l’index cardiaque par la fréquence ==~ 50mL/m2==
+
+### 2. Variations physiologiques
+- **L’âge** : l’index cardiaque diminue avec l’âge (plus élevé chez l’enfant)
+- **Le sexe** : index cardiaque plus faible chez la femme mais s’élève pendant la grossesse
+- **Exercice musculaire** : augmente considérablement le Qc qui peut atteindre 20L/min
+- **La température** : ==altitude==, ==anxiété== et ==alimentation== entrainent une augmentation du Qc
+- **Orthostatisme** : diminue temporairement le Qc
+
+### 3. Variations pathologiques (Applications)
+
+L’insuffisance cardiaque s’accompagne en général d’une baisse du Qc ; cependant les anévrysmes artério-veineux, la maladie de Paget et l’hyperthyroïdie entrainent une insuffisance cardiaque avec un débit élevé
+
+## IV. FACTEURS D’ADAPTATION
+
+Qc = FC x VES : l’adaptation passe donc par ces deux facteurs
+
+### 1. Adaptation en fonction des variations de la FC
+
+La régulation du débit cardiaque est nerveuse (rapide) par le SNA (SN sympathique et SN parasympathique) ; et humorale (lente)
+
+#### 1.1 Régulation nerveuse
+- **La mise en jeu réflexe**
+  - **Par les barorécepteurs** : intervenant dans la régulation de la PA
+    - Situés au niveau de la crosse aortique et de la bifurcation carotidienne et sensibles aux variations de la PA, de l’ordre de 2mmHg ; ils sont stimulés en permanence
+    - Les influx sont transmis aux centres bulbaires par les nerfs de Cyon (crosse de l’aorte) qui empruntent le X et les nerfs de Hering (sinus carotidien) qui cheminent dans le IX
+    - Toute baisse de la PA entraine une diminution du tonus parasympathique et l’élévation a l’effet inverse
+    - Les modifications du tonus sympathique sont plus difficiles à mettre en évidence
+  - **Par les chémorécepteurs** : L’hypoxie, l’hypercapnie et la baisse du pH stimulent le sympathique
+  - **Autres réflexes**
+    - Le réflexe oculo-cardiaque : compression globe oculaire entraine bradycardie
+    - Le réflexe laryngé : arrêt cardiaque au cours de certaines intubations trachéales
+    - Le réflexe de Bainbridge augmente la fréquence cardiaque
+- **La mise en jeu centrale** : les centres CM et CA sont directement stimulés par l’acidose, l’hypoxie, l’hypercapnie et les variations thermiques
+- **La mise en jeu intercentrale : centres voisins**
+  - Cortex : émotions
+  - Centres : thermique, respiratoire, de la déglutition
+
+#### 1.2. Régulation humorale
+- ==L’adrénaline et la noradrénaline== sécrétées par la médullo-surrénale (lors de l’exercice par exemple) augmentent la fréquence et la contractilité du cœur
+- ==Les hormones thyroïdiennes== augmentent aussi la fréquence et la contractilité cardiaques
+
+### 2. Adaptation en fonction des variations du VES
+- C'est le volume de sang éjecté à chaque systole : ==VES = VTD – VTS==
+  - VTD = volume de sang contenu dans les ventricules en fin de diastole
+  - VTS = volume de sang contenu dans les ventricules en fin de systole
+  - ==Loi de Frank-Starling== : plus le VTD augmente plus le VES augmente
+- Le VES dépend de la
+  - **Précharge** : ensemble des forces qui favorisent le remplissage ventriculaire, dépend
+    - **Facteurs cardiaques** : la systole auriculaire (20% du VTD)
+    - **Facteurs extra-cardiaques** : retour veineux qui dépend du volume sanguin total, de la position du corps, de la pression intra-thoracique, du tonus veineux, et de la pompe musculaire
+  - **Contractilité myocardique** : vitesse de raccourcissement de la fibre myocardique au moment de la systole : ↑ contractilité (= inotropisme) → ↑ VES
+  - **Postcharge** : ensemble des forces qui s’opposent à l’éjection ventriculaire (tension que le ventricule doit vaincre pendant la contraction)
+    - Elle est représentée par la ==pression aortique systolique==, qui est fonction de ==l’élasticité des gros vaisseaux== et des ==résistances artérielles périphériques==
+    - Une force de contraction ventriculaire donnée éjectera un volume d’autant plus grand que l’opposition à cette éjection sera plus faible. Cette opposition appelée ==impédance d’entrée artérielle== détermine la post charge ventriculaire
+    - Les facteurs qui peuvent augmenter la postcharge comprennent ==l’hypertension== et le rétrécissement des artères par ==l’athérosclérose==

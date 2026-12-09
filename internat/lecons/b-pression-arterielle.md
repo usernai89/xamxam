@@ -1,118 +1,123 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B1 C PRESSION ARTERIELLE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- MÉTHODES DE MESURE
-  II.1- Méthode directe : cathétérisme
-  II.2- Méthodes indirectes : auscultatoire, automesure, MAPA
-  II.3- Résultats : valeurs normales, variations physiologiques
-III- FACTEURS DÉTERMINANTS
-  III.1- Débit cardiaque
-  III.2- Résistances vasculaires périphériques
-  III.3- Autres facteurs : volémie, élasticité artérielle
-IV- RÉGULATION
-  IV.1- Régulation nerveuse (court terme)
-  IV.2- Régulation hormonale (moyen et long terme)
-  IV.3- Régulation rénale de la volémie (long terme)
-V- APPLICATIONS PHYSIOPATHOLOGIQUES
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. MESURE DE LA PA
+  1. Méthodes de mesure
+    1.1. Méthodes directes (cathétérisme) : invasives
+    1.2. Méthodes indirectes (en clinique)
+  2. Résultats
+III. FACTEURS DÉTERMINANTS DE LA PA
+  1. Le débit cardiaque
+  2. Les résistances vasculaires
+IV. RÉGULATION DE LA PA
+  1. La régulation nerveuse
+  2. La régulation hormonale
+V. APPLICATIONS
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- Pression exercée par le sang sur la paroi des ==artères==, qui permet l'==écoulement du sang== vers les organes.
-- Variable au cours du cycle cardiaque, entre deux valeurs :
-  - ==pression artérielle systolique== (PAS) : maximale, pendant l'==éjection ventriculaire== ;
-  - ==pression artérielle diastolique== (PAD) : minimale, pendant la ==diastole==.
-- ==Pression artérielle moyenne== (PAM) ≈ PAD + 1/3 (PAS − PAD) : pression de ==perfusion des organes==.
-### I.2- Intérêt
-- Une des grandeurs les ==plus stables== de l'organisme : régulation étroite.
-- Mesurée chaque jour en clinique ; renseigne sur l'état ==cardio-vasculaire==.
-- Applications : ==hypertension artérielle==, ==états de choc==, hypotension orthostatique.
+## I. INTRODUCTION
 
-## II- MÉTHODES DE MESURE
-### II.1- Méthode directe : cathétérisme artériel
-- Méthode ==invasive== : cathéter relié à un capteur de pression (réanimation, bloc).
-- Courbe oscillant entre PAS et PAD ; mesure continue de la PAM.
-### II.2- Méthodes indirectes
-- ==Méthode auscultatoire de Korotkoff== (référence) :
-  - brassard gonflé au-dessus de la PAS sur l'==artère humérale==, puis dégonflé lentement ;
-  - apparition des bruits = ==PAS== ; disparition des bruits = ==PAD== ;
-  - conditions : sujet ==au repos== 5 à 10 min, assis ou couché, brassard adapté, mesure aux deux bras.
-- ==Automesure== à domicile ; ==mesure ambulatoire sur 24 h== (MAPA, Holter tensionnel) : HTA « ==blouse blanche== », profil « non dipper ».
-- Autres : méthode oscillométrique (appareils automatiques), Doppler.
-### II.3- Résultats
-- Adulte : PA normale < ==140/90 mmHg== au cabinet (optimale < 120/80).
-- Variations physiologiques :
-  - augmentée par l'==exercice musculaire==, l'émotion, la digestion, l'âge ;
-  - diminuée par le ==sommeil== et, brièvement, par l'==orthostatisme== ;
-  - plus basse chez l'enfant et au 2e trimestre de la grossesse.
+### 1. Définition
 
-## III- FACTEURS DÉTERMINANTS
-- Relation fondamentale : ==PA = Débit cardiaque × Résistances périphériques==.
-- Toute variation d'un facteur non compensée par l'autre modifie la PA.
-### III.1- Débit cardiaque
-- ==Qc = VES × Fc== (volume d'éjection systolique × fréquence cardiaque).
-- Fc : sous la dépendance du ==tissu nodal== et des deux tonus ==sympathique== et ==parasympathique==.
-- VES : dépend de la ==précharge== (retour veineux), de la ==postcharge== et de la ==contractilité== ; agit surtout sur la PAS.
-### III.2- Résistances vasculaires périphériques
-- Loi de ==Poiseuille== : R = 8ηL / πr⁴ ; le rayon est le seul facteur rapidement variable (la résistance varie comme la 4e puissance du rayon).
-- Siège : les ==artérioles== (vaisseaux résistifs) ; agissent surtout sur la PAD.
-- Tonus vasomoteur : ==vasoconstriction sympathique== permanente (récepteurs alpha) ; la vasodilatation est surtout passive (levée du tonus) ou locale (métabolites, NO).
-- Viscosité sanguine : intervient dans les ==polyglobulies== et l'anémie.
-### III.3- Autres facteurs
-- ==Volémie== : agit sur le retour veineux, donc le débit.
-- ==Élasticité des gros troncs== (aorte) : amortit l'onde systolique ; sa perte chez le sujet âgé augmente la PAS (HTA systolique).
+La pression artérielle est la pression dynamique qui règne dans les vaisseaux artériels et qui permet l’écoulement du sang du cœur vers la périphérie. Elle passe par deux valeurs extrêmes la maximale (pression artérielle systolique) et la minimale (pression artérielle diastolique)
 
-## IV- RÉGULATION
-### IV.1- Régulation nerveuse : rapide, en quelques secondes
-- Arc réflexe ==baroréflexe== :
-  - récepteurs : ==barorécepteurs== (tensorécepteurs) du ==sinus carotidien== et de la ==crosse aortique== ;
-  - voies afférentes : nerf de ==Hering== (vers le IX) et nerf de ==Cyon== (vers le X) ;
-  - centres bulbaires : centre ==cardio-modérateur== (noyau dorsal du vague) et centres ==vasomoteur== et ==cardio-accélérateur== (sympathiques) ;
-  - voies efférentes : ==nerf vague== et nerfs sympathiques.
-- Mise en jeu : une ==hausse de PA== stimule les barorécepteurs → renforcement du tonus vagal, inhibition du sympathique → ==bradycardie et vasodilatation== → baisse de la PA ; une baisse de PA donne l'inverse (==tachycardie, vasoconstriction==).
-- **AC :** le ==massage sinocarotidien== ralentit le cœur ; le baroréflexe se réajuste dans l'HTA chronique.
-- Autres réflexes : ==chémorécepteurs== (glomus carotidien : hypoxie, hypercapnie, acidose → hausse de PA), réflexe ==oculo-cardiaque== (bradycardie).
-- Mise en jeu centrale (hypoxie, hypercapnie) et intercentrale (==émotion==, centres respiratoires).
-### IV.2- Régulation hormonale : moyen et long terme
-- ==Système rénine-angiotensine-aldostérone== :
-  - rénine sécrétée par l'==appareil juxta-glomérulaire== en cas de baisse de pression dans l'artériole afférente, d'hyponatrémie ou de stimulation sympathique (bêta-1) ;
-  - angiotensinogène → angiotensine I → ==angiotensine II== (enzyme de conversion) : ==vasoconstriction== puissante, sécrétion d'==aldostérone== (rétention de sodium et d'eau), soif.
-  - **AC :** ==HTA rénovasculaire== par sténose de l'artère rénale ; ==IEC== et ==sartans== baissent la PA.
-- ==Catécholamines== (médullosurrénale) : vasoconstriction et stimulation cardiaque. **AC :** ==phéochromocytome==.
-- ==Hormone antidiurétique== (vasopressine) : réabsorption d'eau, vasoconstriction en cas d'hypovolémie.
-- ==Peptide natriurétique auriculaire== : natriurèse, vasodilatation, hypotenseur.
-- Facteurs locaux : ==monoxyde d'azote== (NO), endothéline, prostaglandines.
-### IV.3- Régulation rénale : long terme
-- Le rein ajuste la ==volémie== par l'excrétion du sodium et de l'eau (==natriurèse de pression==) : il fixe le niveau à long terme de la PA.
+### 2. Intérêt
+- **Physiologique** : renseigne sur l’état cardio-vasculaire, soumise à une régulation étroite
+- **Pathologique** : HTA/ hypotension
+- **Exploration** : prise de la tension artérielle
+- **Thérapeutique** : antihypertenseurs
 
-## V- APPLICATIONS PHYSIOPATHOLOGIQUES
-- ==Hypertension artérielle== : essentielle (95 %) ou secondaire (rénale, surrénale, coarctation).
-- ==Hypotension orthostatique== : défaillance du baroréflexe (neuropathie diabétique, sujet âgé, médicaments).
-- ==États de choc== : chute du débit (choc cardiogénique, hypovolémique) ou des résistances (choc septique, anaphylactique).
-- Bases des traitements : diurétiques, bêta-bloquants, IEC, inhibiteurs calciques, ==remplissage== et ==vasopresseurs== dans le choc.
+## II. MESURE DE LA PA
 
-## VI- CONCLUSION
-- PA = débit × résistances, maintenue constante par une ==régulation nerveuse rapide==, ==hormonale== et ==rénale== à long terme.
-- Sa mesure correcte et la connaissance de sa régulation fondent la prise en charge de l'HTA et des états de choc.
+### 1. Méthodes de mesure
 
-@@explications
-## L'idée en mots simples
-La pression dans les artères dépend de deux choses : la quantité de sang que le cœur pousse chaque minute (le débit) et la difficulté qu'a le sang à passer dans les petites artères (les résistances). L'organisme surveille cette pression en permanence et corrige toute variation.
+#### 1.1. Méthodes directes (cathétérisme) : invasives
+- **Technique** : une sonde radio-opaque munie d’un capteur de pression est introduite depuis une artère périphérique jusqu’à l’oreillette gauche, sa progression se fait sous surveillance radioscopique et sur des courbes de pression
+- **Résultats**
+  - La pression enregistrée est variable, la courbe oscille entre deux valeurs extrêmes : la PAD (~ 80 mmHg) et la PAM (~ 120 mmHg)
+  - On désigne par PAM (pression artérielle moyenne) la **valeur de pression nécessaire pour assurer le débit de perfusion** : PAM = PAD + (PAS - PAD) / 3
+  - PA différentielle = PAS - PAD
 
-## Retenir la régulation en trois vitesses
-- En secondes : les capteurs du cou et de la crosse de l'aorte (barorécepteurs) et le système nerveux.
-- En minutes à heures : les hormones (rénine-angiotensine-aldostérone, catécholamines, ADH).
-- En jours : le rein, qui garde ou élimine le sel et l'eau.
+#### 1.2. Méthodes indirectes (en clinique)
 
-## Schéma de l'arc baroréflexe
-Barorécepteurs (sinus carotidien, crosse) → nerfs de Hering et de Cyon → bulbe → vague (frein) et sympathique (accélérateur) → cœur et artérioles.
+##### 1.2.1. Méthode auscultatoire
+- **Principe**
+  - Elle consiste à appliquer sur le trajet de l’artère huméral une contre-pression au moyen d’un brassard gonflable
+  - Tant que celle-ci est supérieure à la pression vasculaire, le sang ne passe pas
+  - Le courant sanguin ne réapparaît que lorsque la contre-pression est inférieure à la pression maximale : le pouls devient audible à l’auscultation du fait des turbulences
+  - Le courant sanguin devient normal lorsque la contre-pression devient inférieure à la pression minimale : le pouls devient alors silencieux
+- **Conditions de mesure** : sujet au repos, en position assise ou couchée et à distance des repas
 
-## Les pièges
-- La PAS dépend surtout du volume d'éjection et de la rigidité de l'aorte ; la PAD dépend surtout des résistances.
-- Le diagnostic d'HTA repose sur plusieurs mesures, à plusieurs consultations.
-- L'angiotensine II agit deux fois : vasoconstriction directe et aldostérone.
+##### 1.2.2. Mesure ambulatoire de la pression artérielle ou Holter tensionnel : permet d’avoir
 
-## Lien avec tes cours
-L1 S2 · Biophysique : « Hémodynamique » ; L2 S4 · Physiologie : « Physiologie cardiovasculaire » ; L3 S5 · Sémiologie cardiaque : « Hypertension artérielle ».
+plus d’une centaine de mesures sur 24 heures, avec un triple intérêt : diagnostique (HTA blouse blanche), pronostique (HTA non dippers), et thérapeutique (efficacité traitement)
+
+##### 1.2.3. Autres méthodes
+
+palpatoire, pléthysmographie, vélocimétrie par effet Doppler
+
+### 2. Résultats
+- **Norme OMS chez le sujet de 18 ans ou plus**
+  - PA optimale : ==PAS < 120 et PAD < 80==
+  - PA normale : ==PAS < 130 et PAD < 85==
+  - PA normale haute : ==PAS 130-139 et PAD 85-89==
+- **Variations physiologiques** : la PA varie en fonction l’âge, l’émotion et la grossesse mais aussi avec l’exercice musculaire (↑ la PA), l’orthostatisme et le sommeil qui ↓ la PA
+
+## III. FACTEURS DÉTERMINANTS DE LA PA
+- Selon la loi de Poiseuille, la pression artérielle (P) est liée au débit cardiaque (Qc) et aux résistances périphériques (R) par la relation suivante : ==P = Qc x R==
+- Toute variation de l’un des facteurs (Qc ou R) peut, en l’absence d’une variation compensatrice de l’autre, entraîner une variation de la pression artérielle
+
+### 1. Le débit cardiaque
+
+C’est le volume de sang éjecté par chaque ventricule par unité de temps : ==Qc = VES x FC==
+
+- La FC dépend de l’activité du tissu nodal, qui est équilibrée par deux tonus permanents : le cardio-accélérateur sympathique et le cardio-modérateur parasympathique (dominant)
+- Le ==VES = VTD – VTS== ; il est fonction de la précharge, de la postcharge et de la contractilité myocardique
+
+### 2. Les résistances vasculaires
+
+D’après la loi de Poiseuille ==R = 8Ω.L / π.r4== avec r = rayon du Vx
+
+- L = la longueur du Vx : constante
+- Ω = la viscosité : ne varie que dans certaines pathologies (polyglobulies)
+- C’est le calibre qui fait varier la pression ; sa variation est assurée par les artérioles essentiellement (car elles ont une importante musculature lisse)
+
+## IV. RÉGULATION DE LA PA
+
+### 1. La régulation nerveuse
+- **La mise en jeu réflexe**
+  - **Par les barorécepteurs** : intervenant dans la régulation de la PA
+    - Situés au niveau de la crosse aortique et de la bifurcation carotidienne, sensibles aux variations de la PA, de l’ordre de 2mmHg ; ils sont stimulés en permanence
+    - Les influx sont transmis aux centres bulbaires par les nerfs de Cyon (crosse de l’aorte) qui empruntent le X et les nerfs de Hering (sinus carotidien) qui cheminent dans le IX
+    - Toute baisse de la PA entraine une diminution du tonus parasympathique et l’élévation a l’effet inverse
+    - Les modifications du tonus sympathique sont plus difficiles à mettre en évidence
+  - **Par les chémorécepteurs** : L’hypoxie, l’hypercapnie et la baisse du pH stimulent le sympathique
+  - **Autres réflexes**
+    - Le réflexe oculo-cardiaque : compression globe oculaire entraine bradycardie
+    - Le réflexe laryngé : arrêt cardiaque au cours de certaines intubations trachéales
+    - Le réflexe de Bainbridge augmente la fréquence cardiaque
+- **La mise en jeu centrale** : les centres CM et CA sont directement stimulés par l’acidose, l’hypoxie, l’hypercapnie et les variations thermiques
+- **La mise en jeu intercentrale : centres voisins**
+  - Cortex : émotions
+  - Centres : thermique, respiratoire, de la déglutition
+
+### 2. La régulation hormonale
+
+à moyen et long terme
+
+- **Le système rénine-angiotensine-aldostérone**
+  - La baisse de la PA (barorécepteurs de l’artériole afférente) et de Na+ (osmorécepteurs de la macula densa) dans l’AJG provoque la sécrétion de rénine qui attaque l’angiotensinogène hépatique donnant l’angiotensine I transformée en angiotensine II par l’enzyme de conversion pulmonaire
+  - L’angiotensine II entraine une vasoconstriction de l’AA et stimule la sécrétion de l'aldostérone avec réabsorption de Na et d’eau dans le TCD d’où augmentation PAS
+- **Les catécholamines** : il s’agit de l’adrénaline, de la noradrénaline libérées par la médullosurrénale ; elles sont hypertensives par leur effet inotrope et chronotrope positifs
+- **Peptide atrial natriurétique (PAN)** : sécrété par les myocytes auriculaires en cas d’augmentation de la volémie ou d’hypertension auriculaire, entraîne une vasodilatation et une excrétion hydrosodée (↓ volémie) ; ce qui concourt à la normalisation de la PAS
+- **L’hormone anti-diurétique (ADH)** : sécrétée par la neurohypophyse en cas d’hypovolémie ou d’hyperosmolarité, l’ADH entraîne une réabsorption d’eau pure au niveau du tube collecteur et une vasoconstriction (surtout peau et rein) : ↑ PAS
+- **Les facteurs endothéliaux** : l’endothéline est un puissant vasoconstricteur ; l’oxyde nitrique (NO) est vasodilatateur
+- **Les prostaglandines rénales** : les prostaglandines rénales I2, E2 et D2 ↓ la PAS ; elles sont naturellement vasodilatatrices et anti-ADH
+
+## V. APPLICATIONS
+- **Physiopathologiques** : HTA
+- **Thérapeutiques** : antihypertenseurs (diurétiques, IEC/ ARA II, IC, β-bloquants)

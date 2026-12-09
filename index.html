@@ -787,6 +787,11 @@ button.kpi:disabled{opacity:1;cursor:default}
 .fig{overflow-x:auto}
 .fig svg{display:block;width:100%;min-width:540px;height:auto}
 .lz li.li2{margin-left:1.25em;list-style-type:circle}
+.lz li.li3{margin-left:2.5em;list-style-type:square}
+.lz li.li4{margin-left:3.75em;list-style-type:disc}
+.lz .lz-h5{font-family:var(--font-body);font-size:0.8125rem;font-weight:600;margin:.5em 0 .15em;color:var(--muted)}
+.lz .lz-img{margin:.75em 0}
+.lz .lz-img img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line);background:#fff}
 .sch text{font-family:var(--font-body);font-size:13px;fill:var(--fg)}
 .sch .t{font-weight:700}
 .sch .s{font-size:11px;fill:var(--muted)}
@@ -2020,7 +2025,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 81; // à changer avec VERSION dans sw.js
+const APP_VER = 82; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -4629,37 +4634,41 @@ const INT=[
    ['c-fractures-ouvertes','Fractures ouvertes de membres','c-trauma',''],
    ['c-osteomyelites','Ostéomyélites aiguës','c-affection',''],
    ['c-anevrismes-av','Anévrismes artério-veineux','c-affection','cardio-1'],
-   ['c-tumeurs-os','Tumeurs primitives des os','c-tumeur','']
+   ['c-tumeurs-os','Cancers primitifs des os','c-tumeur','','Question du programme officiel : « Tumeurs primitives des os ».']
   ]],
   ['Tête, cou, thorax, rachis',[
    ['c-trauma-crane','Traumatismes crânio-cérébraux','c-trauma','neuro-4 neuro-6'],
-   ['c-adp-cervicales','Adénopathies cervicales','m-syndrome','hemsemio-1'],
+   ['c-adp-cervicales','Adénopathies cervicales chroniques','m-syndrome','hemsemio-1','Question du programme officiel : « Adénopathies cervicales ».'],
    ['c-cancer-langue','Cancer de la langue','c-tumeur',''],
-   ['c-cancer-thyroide','Tumeurs du corps thyroïde','c-tumeur',''],
-   ['c-cancer-sein','Tumeurs du sein','c-tumeur',''],
+   ['c-cancer-thyroide','Cancer de la thyroïde','c-tumeur','','Question du programme officiel : « Tumeurs du corps thyroïde ».'],
+   ['c-cancer-sein','Cancer du sein','c-tumeur','','Question du programme officiel : « Tumeurs du sein ».'],
    ['c-pott','Mal de Pott','c-affection','neuro-7'],
    ['c-trauma-rachis','Fractures du rachis','c-trauma','neuro-7'],
    ['c-trauma-thorax','Traumatismes du thorax','c-trauma',''],
-   ['c-hernies-diaph','Hernies diaphragmatiques','c-affection','']
+   ['c-hernies-diaph','Hernies hiatales','c-affection','','Question du programme officiel : « Hernies diaphragmatiques ».']
   ]],
   ['Abdomen',[
    ['c-contusions-abdo','Contusions de l\'abdomen','c-trauma',''],
    ['c-complications-ugd','Complications des ulcères gastro-duodénaux','c-urgence','dig-6'],
-   ['c-lithiase-biliaire','Lithiase biliaire','c-affection','dig-7'],
+   ['c-lithiase-biliaire','Lithiase de la voie biliaire principale','c-affection','dig-7','Question du programme officiel : « Lithiase biliaire ».'],
+   ['c-cholecystite','Cholécystite aiguë lithiasique','c-urgence','dig-7','Question du programme officiel : « Lithiase biliaire ».'],
    ['m-pancreatite','Pancréatites aiguës','c-urgence',''],
    ['c-occlusions','Occlusion intestinale aiguë','c-urgence','dig-2'],
+   ['c-volvulus','Volvulus du côlon pelvien','c-urgence','dig-2','Hors programme officiel : sujet ajouté par M. Seye.'],
    ['c-appendicite','Appendicite aiguë','c-urgence',''],
    ['c-cancer-colon','Cancer du côlon','c-tumeur',''],
    ['c-cancer-rectum','Cancer du rectum','c-tumeur','']
   ]],
   ['Appareil urinaire, appareil génital',[
-   ['c-tumeurs-rein','Tumeurs du rein','c-tumeur','nephro-3'],
+   ['c-tumeurs-rein','Cancer du rein','c-tumeur','nephro-3','Question du programme officiel : « Tumeurs du rein ».'],
    ['c-tb-urogenitale','Tuberculose uro-génitale','c-affection','nephro-3'],
    ['c-cancer-testicule','Cancer du testicule','c-tumeur',''],
    ['c-geu','Grossesse extra-utérine','c-urgence',''],
    ['c-fibromes','Fibromyomes utérins','c-tumeur',''],
-   ['c-cancers-uterus','Cancers de l\'utérus','c-tumeur',''],
-   ['c-tumeurs-ovaire','Tumeurs de l\'ovaire','c-tumeur',''],
+   ['c-cancers-uterus',"Cancer du col de l'utérus",'c-tumeur','',"Question du programme officiel : « Cancers de l'utérus »."],
+   ['c-cancer-corps-uterus',"Cancer du corps de l'utérus",'c-tumeur','',"Question du programme officiel : « Cancers de l'utérus »."],
+   ['c-tumeurs-ovaire',"Tumeurs kystiques de l'ovaire",'c-tumeur','',"Question du programme officiel : « Tumeurs de l'ovaire »."],
+   ['c-cancer-ovaire',"Tumeurs cancéreuses de l'ovaire",'c-tumeur','',"Question du programme officiel : « Tumeurs de l'ovaire »."],
    ['c-avortements','Complications des avortements','c-urgence','']
   ]],
   ['Bassin et membres',[
@@ -4670,7 +4679,8 @@ const INT=[
    ['c-trauma-jambe','Fractures de la jambe','c-trauma',''],
    ['c-cou-de-pied','Fractures du cou-de-pied','c-trauma',''],
    ['c-coxalgie','Coxalgie (tuberculose de la hanche)','c-affection',''],
-   ['c-trauma-epaule','Traumatismes de l\'épaule','c-trauma','']
+   ['c-trauma-epaule',"Luxations de l'épaule",'c-trauma','',"Question du programme officiel : « Traumatismes de l'épaule »."],
+   ['c-fractures-epaule',"Fractures de l'épaule",'c-trauma','',"Question du programme officiel : « Traumatismes de l'épaule »."]
   ]],
   ['Oral · Pathologie générale',[
    ['co-hemorragies-op','Syndromes hémorragiques pré- et postopératoires : diagnostic et traitement','c-urgence','hemato-11 hemato-18'],
@@ -4729,7 +4739,7 @@ const INT=[
    ['m-retrecissement-mitral','Rétrécissement mitral','m-maladie','cardio-3 cardio-4'],
    ['m-endocardites','Endocardites malignes lentes','m-maladie','cardio-4'],
    ['m-pericardites','Péricardites','m-maladie','cardio-5'],
-   ['m-coronaropathies','Insuffisance coronarienne','m-maladie','cardio-8 cardio-12 biochim-6'],
+   ['m-coronaropathies','Syndrome coronarien aigu','m-maladie','cardio-8 cardio-12 biochim-6','Question du programme officiel : « Insuffisance coronarienne ».'],
    ['m-ic','Insuffisance cardiaque','m-maladie','cardio-9 cardio-3 cardio-4'],
    ['m-hta','Hypertension artérielle','m-maladie','cardio-7'],
    ['m-thrombophlebites','Thrombophlébites des membres','m-maladie','cardio-1']
@@ -4737,51 +4747,60 @@ const INT=[
   ['Pathologie digestive',[
    ['m-ulceres','Ulcères gastro-duodénaux','m-maladie','dig-6'],
    ['m-hemorragies-dig','Hémorragies digestives','m-syndrome','dig-6'],
-   ['m-cancer-pancreas','Cancer du pancréas','m-maladie','dig-7'],
-   ['m-ictere','Ictères par rétention','m-syndrome','dig-7 biochim-4'],
+   ['m-cancer-pancreas','Cancer primitif du pancréas','m-maladie','dig-7'],
+   ['m-ictere','Ictères cholestatiques','m-syndrome','dig-7 biochim-4','Question du programme officiel : « Ictères par rétention ».'],
    ['m-hepatites','Hépatites virales','m-maladie','dig-7 biochim-4'],
    ['m-cirrhose','Cirrhoses','m-maladie','dig-3 dig-4 dig-5 biochim-4'],
-   ['m-cancer-foie','Cancers du foie','m-maladie','dig-5 biochim-5']
+   ['m-cancer-foie','Cancer primitif du foie','m-maladie','dig-5 biochim-5','Question du programme officiel : « Cancers du foie ».']
   ]],
   ['Maladies infectieuses',[
    ['m-raa','Rhumatisme articulaire aigu','m-maladie','cardio-4'],
    ['m-tetanos','Tétanos','m-maladie',''],
+   ['m-tetanos-nne','Tétanos néonatal','m-maladie','','Question du programme officiel : « Tétanos ».'],
    ['m-typhoide','Fièvre typhoïde','m-maladie','gen-1'],
-   ['m-amibiase','Dysenterie amibienne','m-maladie','parasito-22 dig-2'],
+   ['m-amibiase','Amibiase intestinale','m-maladie','parasito-22 dig-2','Question du programme officiel : « Dysenterie amibienne ».'],
    ['m-amibiase-hep','Amibiase hépatique','m-maladie','parasito-22 dig-5'],
    ['m-staph','Septicémies à staphylocoque','m-maladie',''],
    ['m-palu','Paludisme','m-maladie','parasito-5'],
+   ['m-palu-grave','Paludisme grave','m-maladie','parasito-5','Question du programme officiel : « Paludisme ».'],
    ['m-trypano','Trypanosomiase humaine','m-maladie','parasito-10'],
    ['m-filarioses','Filarioses','m-maladie','parasito-15 parasito-13 parasito-14'],
    ['m-fievre-jaune','Fièvre jaune','m-maladie',''],
    ['m-lepre','Lèpre','m-maladie',''],
    ['m-cholera','Choléra','m-maladie','dig-2 gen-3'],
-   ['m-bilharzioses','Bilharzioses, rougeole, variole','m-maladie','parasito-19']
+   ['m-bilharzioses','Bilharzioses','m-maladie','parasito-19','Question du programme officiel : « Bilharzioses, rougeole, variole ».'],
+   ['m-rougeole','Rougeole','m-maladie','','Question du programme officiel : « Bilharzioses, rougeole, variole ».'],
+   ['m-variole','Variole','m-maladie','','Question du programme officiel : « Bilharzioses, rougeole, variole ».']
   ]],
   ['Hématologie',[
    ['m-anemies-hemolytiques','Anémies hémolytiques','m-maladie','hemsemio-2 hemato-8 hemato-7'],
-   ['m-leucemies','Leucémies','m-maladie','hemato-2 hemato-17 hemato-16'],
+   ['m-ahai','Anémies hémolytiques auto-immunes','m-maladie','hemsemio-2 hemato-8 hemato-7','Question du programme officiel : « Anémies hémolytiques ».'],
+   ['m-leucemies','Leucémies aiguës','m-maladie','hemato-2 hemato-17 hemato-16','Question du programme officiel : « Leucémies ».'],
+   ['m-llc','Leucémie lymphoïde chronique','m-maladie','hemato-2 hemato-17 hemato-16','Question du programme officiel : « Leucémies ».'],
+   ['m-lmc','Leucémie myéloïde chronique','m-maladie','hemato-2 hemato-17 hemato-16','Question du programme officiel : « Leucémies ».'],
    ['m-hodgkin','Maladie de Hodgkin','m-maladie','hemsemio-1 hemsemio-3'],
    ['m-purpuras','Purpuras','m-syndrome','hemato-11 hemato-10 hemato-18'],
    ['m-splenomegalies','Splénomégalies','m-syndrome','hemsemio-3'],
    ['m-myelome','Myélome multiple (maladie de Kahler)','m-maladie','hemato-16 gen-2']
   ]],
   ['Néphrologie',[
-   ['m-ira','Insuffisance rénale aiguë','m-maladie','nephro-8 nephro-2 biochim-3','Question officielle : « Insuffisance rénale » (aiguë et chronique).'],
+   ['m-ira','Insuffisance rénale aiguë et anuries','m-maladie','nephro-8 nephro-2 biochim-3','Questions du programme officiel : « Insuffisance rénale » et « Anuries ».'],
    ['m-irc','Insuffisance rénale chronique','m-maladie','nephro-9 nephro-1 biochim-3','Question officielle : « Insuffisance rénale » (aiguë et chronique).'],
    ['m-gna','Glomérulonéphrites aiguës','m-maladie','nephro-5 nephro-3'],
    ['m-sn','Syndromes néphrotiques','m-maladie','nephro-5 nephro-3 nephro-4'],
-   ['m-anuries','Anuries','m-syndrome','nephro-2 nephro-8'],
+   ['m-anuries','Anuries','m-syndrome','nephro-2 nephro-8','Même sujet de M. Seye que « Insuffisance rénale aiguë et anuries ».'],
    ['m-lithiase-renale','Lithiase rénale','m-maladie','nephro-4']
   ]],
   ['Pathologie respiratoire',[
-   ['m-suppurations-pulm','Suppurations pulmonaires','m-maladie',''],
-   ['m-suppurations-bronch','Suppurations bronchiques chroniques','m-maladie',''],
+   ['m-suppurations-pulm','Abcès du poumon','m-maladie','','Question du programme officiel : « Suppurations pulmonaires ».'],
+   ['m-suppurations-bronch','Dilatation des bronches','m-maladie','','Question du programme officiel : « Suppurations bronchiques chroniques ».'],
+   ['m-bronchite','Bronchite chronique','m-maladie','','Hors programme officiel : sujet ajouté par M. Seye.'],
    ['m-oap','Œdème aigu du poumon','m-maladie','cardio-9'],
    ['m-embolie','Embolies pulmonaires','m-maladie','cardio-12 cardio-1'],
    ['m-primo-tb','Primo-infection tuberculeuse','m-maladie',''],
    ['m-miliaire','Tuberculose miliaire','m-maladie',''],
    ['m-asthme','Asthme','m-maladie',''],
+   ['m-asthme-grave','Asthme aigu grave','m-maladie','','Question du programme officiel : « Asthme ».'],
    ['m-pleuresies','Pleurésies séro-fibrineuses','m-maladie',''],
    ['m-tumeurs-poumon','Cancers broncho-pulmonaires','m-maladie',''],
    ['m-mediastin','Syndromes médiastinaux','m-syndrome','']
@@ -4791,21 +4810,25 @@ const INT=[
    ['m-hemiplegies','Hémiplégies','m-syndrome','neuro-2 neuro-1'],
    ['m-paraplegies','Paraplégies','m-syndrome','neuro-7 neuro-2'],
    ['m-polio','Poliomyélite antérieure aiguë','m-maladie',''],
-   ['m-meningites','Méningites','m-maladie','neuro-5'],
+   ['m-meningites','Méningites purulentes','m-maladie','neuro-5','Question du programme officiel : « Méningites ».'],
+   ['m-meningites-clair','Méningites à liquide clair','m-maladie','neuro-5','Question du programme officiel : « Méningites ».'],
    ['m-hemorragies-meningees','Hémorragies méningées','m-maladie','neuro-5'],
    ['m-comas','Comas non traumatiques','m-syndrome','neuro-6'],
    ['m-fosse-post','Tumeurs de la fosse postérieure','m-maladie','neuro-4 neuro-8']
   ]],
   ['Endocrinologie',[
    ['m-hyperthyroidie','Hyperthyroïdie','m-maladie','endoc-1'],
-   ['m-hypothyroidie','Insuffisance thyroïdienne','m-maladie','endoc-2'],
+   ['m-hypothyroidie','Hypothyroïdie','m-maladie','endoc-2','Question du programme officiel : « Insuffisance thyroïdienne ».'],
    ['m-hyperparathyroidie','Hyperparathyroïdie','m-maladie','endoc-5'],
    ['m-hypopituitarisme','Hypopituitarisme','m-maladie','endoc-7'],
    ['m-surrenale','Insuffisance surrénale lente','m-maladie','endoc-4'],
-   ['m-cushing','Hypercorticismes','m-maladie','endoc-3']
+   ['m-cushing','Hypercortisolisme','m-maladie','endoc-3','Question du programme officiel : « Hypercorticismes ».'],
+   ['m-conn','Hyperaldostéronisme primaire (syndrome de Conn)','m-maladie','','Hors programme officiel : sujet ajouté par M. Seye.']
   ]],
   ['Nutrition et métabolisme',[
-   ['m-diabete','Diabète','m-maladie','endoc-6'],
+   ['m-diabete','Diabète de type 1','m-maladie','endoc-6','Question du programme officiel : « Diabète ».'],
+   ['m-diabete-2','Diabète de type 2','m-maladie','','Question du programme officiel : « Diabète ».'],
+   ['m-acidocetose','Acidocétose diabétique','m-maladie','','Question du programme officiel : « Diabète ».'],
    ['m-goutte','Goutte','m-maladie','rhumato-3'],
    ['m-hypoglycemies','Hypoglycémies','m-syndrome','endoc-6']
   ]],
@@ -5007,7 +5030,9 @@ const INT=[
  ]}
 ];
 // Leçons rédigées (fichiers internat/lecons/<id>.md). Complété automatiquement à la publication.
-const INT_READY=['a-aorte','a-arteres-cerveau','a-axillaire','a-bronches','a-carotide-interne','a-coeur','a-colon','a-deferent','a-diaphragme','a-estomac','a-facial','a-femorale','a-genou','a-hanche','a-moteurs-oeil','a-oesophage','a-ovaires','a-pancreas','a-pedicule-hepatique','a-phrenique','a-plexus-brachial','a-poplitee','a-pyramidal','a-rate','a-rectum','a-recurrent','a-reins','a-sous-maxillaire','a-surrenales','a-uretere','a-uterus','a-ventricules','a-vertebrales','a-vessie','a-voies-optiques','b-absorption','b-acide-base','b-aldosterone','b-ammoniogenese','b-androgenes','b-auto-immunite','b-automatisme-cardiaque','b-calcium','b-carcinogenese','b-cetogenese','b-clearances','b-compartiments','b-concentration-urine','b-corticotrophine','b-cortisol','b-croissance-osseuse','b-debit-cardiaque','b-defense-cellulaire','b-defense-humorale','b-differenciation-sexuelle','b-digestion-gastrique','b-digestion-intestinale','b-filtration','b-glycemie','b-glycogenique','b-greffe','b-groupes','b-hematose','b-hemodynamique','b-hemoglobine','b-hemostase','b-hypothalamus','b-immunite-adaptative','b-immunite-innee','b-insuline','b-lymphe','b-menstruation','b-mitose','b-oestrogenes','b-pancreas-exocrine','b-potassium','b-pression-arterielle','b-progestatives','b-rayonnements','b-reticule','b-sodium','b-synthese-proteique','b-thyroidiennes','b-transmission','b-tubule','b-ventilation','b-vitamine-b1','b-vitamine-c','b-vitamine-d','c-adp-cervicales','c-anevrismes-art','c-anevrismes-av','c-appendicite','c-avortements','c-brulures','c-cancer-colon','c-cancer-langue','c-cancer-rectum','c-cancer-sein','c-cancer-testicule','c-cancer-thyroide','c-cancers-uterus','c-col-femoral','c-complications-ugd','c-contusions-abdo','c-cou-de-pied','c-coxalgie','c-elephantiasis','c-fibromes','c-fractures-ouvertes','c-geu','c-hernies-aine','c-hernies-diaph','c-lithiase-biliaire','c-mycetomes','c-occlusions','c-osteomyelites','c-plaies-vasc','c-pott','c-tb-urogenitale','c-trauma-bassin','c-trauma-crane','c-trauma-epaule','c-trauma-jambe','c-trauma-rachis','c-trauma-thorax','c-tumeurs-os','c-tumeurs-ovaire','c-tumeurs-rein','co-abces-sousphrenique','co-adenome-prostate','co-arret-peroperatoire','co-avant-bras','co-calcaneum','co-cancer-prostate','co-ce-voies-resp','co-choriocarcinome','co-clavicule','co-coude','co-deglutition-nne','co-delivrance','co-diaphyse-femorale','co-eclampsie','co-ecrasement','co-fractures-spont','co-hemorragies-op','co-hernie-crurale','co-hernies-ombilicales','co-hrp','co-incompatibilite','co-infarctus-mesentere','co-ischemie-aigue','co-luxation-hanche','co-menisques','co-occlusion-neonatale','co-panaris','co-placenta-praevia','co-plaies-abdomen','co-plaies-artic','co-plaies-coeur','co-plaies-nerfs','co-reanimation-nne','co-retention-urines','co-rotule','co-torsion-testicule','co-ulcere-phagedenique','m-amibiase','m-amibiase-hep','m-anemies','m-anemies-hemolytiques','m-anuries','m-asthme','m-bilharzioses','m-cancer-foie','m-cancer-pancreas','m-cholera','m-cirrhose','m-comas','m-coronaropathies','m-cushing','m-diabete','m-embolie','m-endocardites','m-fievre-jaune','m-filarioses','m-fosse-post','m-gna','m-goutte','m-hemiplegies','m-hemorragies-dig','m-hemorragies-meningees','m-hepatites','m-hodgkin','m-hta','m-hyperparathyroidie','m-hyperthyroidie','m-hypoglycemies','m-hypopituitarisme','m-hypothyroidie','m-ic','m-ictere','m-ira','m-irc','m-lepre','m-leucemies','m-lithiase-renale','m-lupus','m-mediastin','m-meningites','m-miliaire','m-myelome','m-oap','m-palu','m-pancreatite','m-paraplegies','m-pericardites','m-pleuresies','m-pneumonies','m-polio','m-polynevrites','m-pr','m-primo-tb','m-purpuras','m-raa','m-retrecissement-mitral','m-sarcoidose','m-sn','m-splenomegalies','m-staph','m-suppurations-bronch','m-suppurations-pulm','m-surrenale','m-tetanos','m-thrombophlebites','m-trypano','m-tuberculose','m-tumeurs-poumon','m-typhoide','m-ulceres','m-vih','mo-accidents-anticoag','mo-accidents-atb','mo-accidents-cortico','mo-accidents-transfusion','mo-aomi','mo-aplasies','mo-biermer','mo-cancer-estomac','mo-cancer-oesophage','mo-cancer-os-secondaire','mo-colique-nephretique','mo-coma-hepatique','mo-coqueluche','mo-delirium-tremens','mo-deshydratation-nrs','mo-diphterie','mo-emphyseme','mo-erytheme-noueux','mo-etat-de-mal','mo-hemochromatose','mo-hemophilies','mo-hemoptysie','mo-htic','mo-insuffisance-aortique','mo-intox-barbituriques','mo-intox-co','mo-ira-bpco','mo-isa','mo-leptospiroses','mo-mononucleose','mo-oreillons','mo-paralysie-faciale','mo-parkinson','mo-pleuresie-purulente','mo-pneumothorax','mo-polyglobulies','mo-rachitisme','mo-rch','mo-retrecissement-aortique','mo-rickettsioses','mo-rubeole','mo-scarlatine','mo-sciatique','mo-stenose-pylore','mo-stokes-adams','mo-syphilis','mo-tetanie-nrs','mo-varicelle','mo-zona'];
+const INT_READY=['a-aorte','a-arteres-cerveau','a-axillaire','a-bronches','a-carotide-interne','a-coeur','a-colon','a-deferent','a-diaphragme','a-estomac','a-facial','a-femorale','a-genou','a-hanche','a-moteurs-oeil','a-oesophage','a-ovaires','a-pancreas','a-pedicule-hepatique','a-phrenique','a-plexus-brachial','a-poplitee','a-pyramidal','a-rate','a-rectum','a-recurrent','a-reins','a-sous-maxillaire','a-surrenales','a-uretere','a-uterus','a-ventricules','a-vertebrales','a-vessie','a-voies-optiques','b-absorption','b-acide-base','b-aldosterone','b-ammoniogenese','b-androgenes','b-auto-immunite','b-automatisme-cardiaque','b-calcium','b-carcinogenese','b-cetogenese','b-clearances','b-compartiments','b-concentration-urine','b-corticotrophine','b-cortisol','b-croissance-osseuse','b-debit-cardiaque','b-defense-cellulaire','b-defense-humorale','b-differenciation-sexuelle','b-digestion-gastrique','b-digestion-intestinale','b-filtration','b-glycemie','b-glycogenique','b-greffe','b-groupes','b-hematose','b-hemodynamique','b-hemoglobine','b-hemostase','b-hypothalamus','b-immunite-adaptative','b-immunite-innee','b-insuline','b-lymphe','b-menstruation','b-mitose','b-oestrogenes','b-pancreas-exocrine','b-potassium','b-pression-arterielle','b-progestatives','b-rayonnements','b-reticule','b-sodium','b-synthese-proteique','b-thyroidiennes','b-transmission','b-tubule','b-ventilation','b-vitamine-b1','b-vitamine-c','b-vitamine-d','c-adp-cervicales','c-anevrismes-art','c-anevrismes-av','c-appendicite','c-avortements','c-brulures','c-cancer-colon','c-cancer-corps-uterus','c-cancer-langue','c-cancer-ovaire','c-cancer-rectum','c-cancer-sein','c-cancer-testicule','c-cancer-thyroide','c-cancers-uterus','c-cholecystite','c-col-femoral','c-complications-ugd','c-contusions-abdo','c-cou-de-pied','c-coxalgie','c-elephantiasis','c-fibromes','c-fractures-epaule','c-fractures-ouvertes','c-geu','c-hernies-aine','c-hernies-diaph','c-lithiase-biliaire','c-mycetomes','c-occlusions','c-osteomyelites','c-plaies-vasc','c-pott','c-tb-urogenitale','c-trauma-bassin','c-trauma-crane','c-trauma-epaule','c-trauma-jambe','c-trauma-rachis','c-trauma-thorax','c-tumeurs-os','c-tumeurs-ovaire','c-tumeurs-rein','c-volvulus','co-abces-sousphrenique','co-adenome-prostate','co-arret-peroperatoire','co-avant-bras','co-calcaneum','co-cancer-prostate','co-ce-voies-resp','co-choriocarcinome','co-clavicule','co-coude','co-deglutition-nne','co-delivrance','co-diaphyse-femorale','co-eclampsie','co-ecrasement','co-fractures-spont','co-hemorragies-op','co-hernie-crurale','co-hernies-ombilicales','co-hrp','co-incompatibilite','co-infarctus-mesentere','co-ischemie-aigue','co-luxation-hanche','co-menisques','co-occlusion-neonatale','co-panaris','co-placenta-praevia','co-plaies-abdomen','co-plaies-artic','co-plaies-coeur','co-plaies-nerfs','co-reanimation-nne','co-retention-urines','co-rotule','co-torsion-testicule','co-ulcere-phagedenique','m-acidocetose','m-ahai','m-amibiase','m-amibiase-hep','m-anemies','m-anemies-hemolytiques','m-anuries','m-asthme','m-asthme-grave','m-bilharzioses','m-bronchite','m-cancer-foie','m-cancer-pancreas','m-cholera','m-cirrhose','m-comas','m-conn','m-coronaropathies','m-cushing','m-diabete','m-diabete-2','m-embolie','m-endocardites','m-fievre-jaune','m-filarioses','m-fosse-post','m-gna','m-goutte','m-hemiplegies','m-hemorragies-dig','m-hemorragies-meningees','m-hepatites','m-hodgkin','m-hta','m-hyperparathyroidie','m-hyperthyroidie','m-hypoglycemies','m-hypopituitarisme','m-hypothyroidie','m-ic','m-ictere','m-ira','m-irc','m-lepre','m-leucemies','m-lithiase-renale','m-llc','m-lmc','m-lupus','m-mediastin','m-meningites','m-meningites-clair','m-miliaire','m-myelome','m-oap','m-palu','m-palu-grave','m-pancreatite','m-paraplegies','m-pericardites','m-pleuresies','m-pneumonies','m-polio','m-polynevrites','m-pr','m-primo-tb','m-purpuras','m-raa','m-retrecissement-mitral','m-rougeole','m-sarcoidose','m-sn','m-splenomegalies','m-staph','m-suppurations-bronch','m-suppurations-pulm','m-surrenale','m-tetanos','m-tetanos-nne','m-thrombophlebites','m-trypano','m-tuberculose','m-tumeurs-poumon','m-typhoide','m-ulceres','m-variole','m-vih','mo-accidents-anticoag','mo-accidents-atb','mo-accidents-cortico','mo-accidents-transfusion','mo-aomi','mo-aplasies','mo-biermer','mo-cancer-estomac','mo-cancer-oesophage','mo-cancer-os-secondaire','mo-colique-nephretique','mo-coma-hepatique','mo-coqueluche','mo-delirium-tremens','mo-deshydratation-nrs','mo-diphterie','mo-emphyseme','mo-erytheme-noueux','mo-etat-de-mal','mo-hemochromatose','mo-hemophilies','mo-hemoptysie','mo-htic','mo-insuffisance-aortique','mo-intox-barbituriques','mo-intox-co','mo-ira-bpco','mo-isa','mo-leptospiroses','mo-mononucleose','mo-oreillons','mo-paralysie-faciale','mo-parkinson','mo-pleuresie-purulente','mo-pneumothorax','mo-polyglobulies','mo-rachitisme','mo-rch','mo-retrecissement-aortique','mo-rickettsioses','mo-rubeole','mo-scarlatine','mo-sciatique','mo-stenose-pylore','mo-stokes-adams','mo-syphilis','mo-tetanie-nrs','mo-varicelle','mo-zona'];
+// Leçons qui reprennent les sujets de M. Seye (Santé militaire), mis en forme sans rien ajouter.
+const INT_SEYE=new Set(['a-aorte','a-arteres-cerveau','a-axillaire','a-bronches','a-carotide-interne','a-coeur','a-colon','a-deferent','a-diaphragme','a-estomac','a-facial','a-femorale','a-genou','a-hanche','a-moteurs-oeil','a-oesophage','a-ovaires','a-pancreas','a-pedicule-hepatique','a-phrenique','a-plexus-brachial','a-poplitee','a-pyramidal','a-rate','a-rectum','a-recurrent','a-reins','a-sous-maxillaire','a-surrenales','a-uretere','a-uterus','a-ventricules','a-vertebrales','a-vessie','a-voies-optiques','b-absorption','b-acide-base','b-aldosterone','b-ammoniogenese','b-androgenes','b-auto-immunite','b-automatisme-cardiaque','b-calcium','b-carcinogenese','b-cetogenese','b-clearances','b-compartiments','b-concentration-urine','b-corticotrophine','b-cortisol','b-croissance-osseuse','b-debit-cardiaque','b-defense-cellulaire','b-defense-humorale','b-differenciation-sexuelle','b-digestion-gastrique','b-digestion-intestinale','b-filtration','b-glycemie','b-glycogenique','b-greffe','b-groupes','b-hematose','b-hemodynamique','b-hemostase','b-hypothalamus','b-insuline','b-lymphe','b-menstruation','b-mitose','b-oestrogenes','b-pancreas-exocrine','b-potassium','b-pression-arterielle','b-progestatives','b-rayonnements','b-reticule','b-sodium','b-synthese-proteique','b-thyroidiennes','b-transmission','b-tubule','b-ventilation','b-vitamine-b1','b-vitamine-c','b-vitamine-d','c-adp-cervicales','c-anevrismes-art','c-anevrismes-av','c-appendicite','c-avortements','c-brulures','c-cancer-colon','c-cancer-corps-uterus','c-cancer-langue','c-cancer-ovaire','c-cancer-rectum','c-cancer-sein','c-cancer-testicule','c-cancer-thyroide','c-cancers-uterus','c-cholecystite','c-col-femoral','c-complications-ugd','c-contusions-abdo','c-cou-de-pied','c-coxalgie','c-elephantiasis','c-fibromes','c-fractures-epaule','c-fractures-ouvertes','c-geu','c-hernies-diaph','c-lithiase-biliaire','c-mycetomes','c-occlusions','c-osteomyelites','c-pott','c-tb-urogenitale','c-trauma-bassin','c-trauma-crane','c-trauma-epaule','c-trauma-jambe','c-trauma-rachis','c-trauma-thorax','c-tumeurs-os','c-tumeurs-ovaire','c-tumeurs-rein','c-volvulus','m-acidocetose','m-ahai','m-amibiase','m-amibiase-hep','m-anemies-hemolytiques','m-anuries','m-asthme','m-asthme-grave','m-bilharzioses','m-bronchite','m-cancer-foie','m-cancer-pancreas','m-cholera','m-cirrhose','m-comas','m-conn','m-coronaropathies','m-cushing','m-diabete','m-diabete-2','m-embolie','m-endocardites','m-fievre-jaune','m-filarioses','m-fosse-post','m-gna','m-goutte','m-hemiplegies','m-hemorragies-dig','m-hemorragies-meningees','m-hepatites','m-hodgkin','m-hta','m-hyperparathyroidie','m-hyperthyroidie','m-hypoglycemies','m-hypopituitarisme','m-hypothyroidie','m-ic','m-ictere','m-ira','m-irc','m-lepre','m-leucemies','m-lithiase-renale','m-llc','m-lmc','m-lupus','m-mediastin','m-meningites','m-meningites-clair','m-miliaire','m-myelome','m-oap','m-palu','m-palu-grave','m-pancreatite','m-paraplegies','m-pericardites','m-pleuresies','m-polio','m-polynevrites','m-pr','m-primo-tb','m-purpuras','m-raa','m-retrecissement-mitral','m-rougeole','m-sarcoidose','m-sn','m-splenomegalies','m-staph','m-suppurations-bronch','m-suppurations-pulm','m-surrenale','m-tetanos','m-tetanos-nne','m-thrombophlebites','m-trypano','m-tumeurs-poumon','m-typhoide','m-ulceres','m-variole']);
 const INTQ={}, L3INT={}, INTL={};
 const fold = s => String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 // Mots d'un intitulé : sans accents, sans petits mots, au singulier.
@@ -5047,17 +5072,17 @@ function intBar(c,n){ const w=i=>n?c[i]/n*100:0; return `<span class="bar" role=
 
 // --- Leçons rédigées : fichiers texte avec des repères @@plan, @@lecon, @@explications, @@schema, @@applications ---
 function parseLesson(text){
-  const out={plan:'',lecon:'',expl:'',apps:'',figs:[]}; let cur=null, fig=null;
+  const out={plan:'',lecon:'',expl:'',apps:'',source:'',figs:[]}; let cur=null, fig=null;
   for(const line of String(text||'').replace(/\r/g,'').split('\n')){
     if(/^\s*```/.test(line)) continue;
     const m=line.match(/^[\s>*#_`-]*@@\s*([A-Za-zÀ-ÿ]+)[*_`\s:]*(.*)$/);
     if(m){ const k=fold(m[1]); fig=null;
       if(k==='schema'||k==='figure'){ fig={title:m[2].trim(), svg:''}; out.figs.push(fig); cur='fig'; }
-      else cur={plan:'plan', lecon:'lecon', explications:'expl', explication:'expl', applications:'apps'}[k]||null;
+      else cur={plan:'plan', lecon:'lecon', explications:'expl', explication:'expl', applications:'apps', source:'source'}[k]||null;
       continue; }
     if(cur==='fig') fig.svg+=line+'\n'; else if(cur) out[cur]+=line+'\n';
   }
-  for(const k of ['plan','lecon','expl','apps']) out[k]=out[k].replace(/\s+$/,'').replace(/^\n+/,'');
+  for(const k of ['plan','lecon','expl','apps','source']) out[k]=out[k].replace(/\s+$/,'').replace(/^\n+/,'');
   return out;
 }
 async function loadLesson(id){
@@ -5075,24 +5100,26 @@ function intContent(id){
   const x=INTQ[id], own=S.internat.fiches[id]||{}, L=INTL[id]||{};
   return { plan: own.plan || L.plan || (PLANS[x.type]||PLANS['m-maladie']).p, planOwn:!!own.plan, planGen:!own.plan&&!L.plan,
     lecon: own.lecon || L.lecon || '', leconOwn:!!own.lecon, leconBase:!!L.lecon,
-    expl:L.expl||'', notes:own.expl||'', apps:L.apps||'', figs:L.figs||[],
+    expl:L.expl||'', notes:own.expl||'', apps:L.apps||'', figs:L.figs||[], source:L.source||'', seye:INT_SEYE.has(id),
     loading:INT_READY.includes(id)&&!INTL[id], offline:!!L.offline };
 }
 function keysOf(lecon){ const out=[], seen=new Set(); for(const m of String(lecon||'').matchAll(/==(.+?)==/g)){ const k=m[1].trim(), n=fold(k); if(k && !seen.has(n)){ seen.add(n); out.push(k); } } return out; }
 function planLines(text){ return String(text||'').split('\n').filter(l=>l.trim()).map(l=>({lvl:Math.min(3,Math.floor(l.match(/^\s*/)[0].replace(/\t/g,'  ').length/2)), t:l.trim()})); }
 function planHTML(text, upto){ const L=planLines(text), n=upto==null?L.length:Math.min(upto,L.length);
   return `<div class="plan">${L.slice(0,n).map(l=>`<div class="pl pl${l.lvl}">${inline(esc(l.t))}</div>`).join('')}${n<L.length?`<div class="pl plq">… encore ${plural(L.length-n,'ligne')}</div>`:''}</div>`; }
-// Comme md(), avec quatre niveaux de titres (## ### #### #####) et des tableaux simples (| a | b |).
+// Comme md(), avec cinq niveaux de titres (## à ######), des tableaux simples (| a | b |), des listes sur quatre niveaux
+// et les schémas des sujets (![légende](internat/img/….jpg), seulement depuis ce dossier).
 function mdLesson(text){
   const lines=esc(text||'').split('\n'); let html='', list=false, table=false;
   const close=()=>{ if(list){ html+='</ul>'; list=false; } if(table){ html+='</tbody></table></div>'; table=false; } };
   for(const raw of lines){ const l=raw.trim(); let m;
     if(!l){ close(); continue; }
-    if((m=l.match(/^(#{2,5})\s+(.*)/))){ close(); const lv=m[1].length-1; html+=`<h${Math.min(lv+2,6)} class="lz-h${lv}">${inline(m[2])}</h${Math.min(lv+2,6)}>`; continue; }
+    if((m=l.match(/^(#{2,6})\s+(.*)/))){ close(); const lv=m[1].length-1; html+=`<h${Math.min(lv+2,6)} class="lz-h${lv}">${inline(m[2])}</h${Math.min(lv+2,6)}>`; continue; }
     if(l.startsWith('|')){ const cells=l.replace(/^\||\|$/g,'').split('|').map(c=>c.trim()); if(/^[-: ]*$/.test(cells.join(''))) continue;
       if(!table){ close(); html+='<div class="tbl-mini"><table><thead><tr>'+cells.map(c=>'<th>'+inline(c)+'</th>').join('')+'</tr></thead><tbody>'; table=true; }
       else html+='<tr>'+cells.map(c=>'<td>'+inline(c)+'</td>').join('')+'</tr>'; continue; }
-    if((m=l.match(/^[-•]\s+(.*)/))){ if(!list){ close(); html+='<ul>'; list=true; } html+='<li'+(raw.match(/^\s*/)[0].length>=2?' class="li2"':'')+'>'+inline(m[1])+'</li>'; continue; }
+    if((m=l.match(/^!\[([^\]]*)\]\((internat\/img\/[\w.-]+\.(?:jpg|png|webp))\)$/))){ close(); html+=`<figure class="lz-img"><img src="${m[2]}" alt="${m[1]}" loading="lazy" decoding="async"></figure>`; continue; }
+    if((m=l.match(/^[-•]\s+(.*)/))){ if(!list){ close(); html+='<ul>'; list=true; } const ind=raw.match(/^\s*/)[0].length; html+='<li'+(ind>=6?' class="li4"':ind>=4?' class="li3"':ind>=2?' class="li2"':'')+'>'+inline(m[1])+'</li>'; continue; }
     close(); html+=(/^\*\*[^*]{1,60}\*\*\s*:/.test(l)?'<p class="kv-l">':'<p>')+inline(l)+'</p>';
   }
   close(); return html;
@@ -5118,7 +5145,7 @@ function viewInt(){
     let inner='', shown=0, lastG=null;
     for(const x of ep.all){ if(!match(x)) continue;
       if(x.g!==lastG){ inner+=`<div class="sub-h"><h3>${esc(x.g)}</h3></div>`; lastG=x.g; }
-      const st=intSt(x.id); const meta=[x.oral?'oral':'', intReady(x.id)?'leçon rédigée':'plan type', drv('int',x.id).length?'copie modèle':'', intSeen(x)?'vue en cours':(x.an?'dans tes cours ('+x.an+')':'')].filter(Boolean).join(' · ');
+      const st=intSt(x.id); const meta=[x.oral?'oral':'', INT_SEYE.has(x.id)?'sujet de M. Seye':intReady(x.id)?'leçon rédigée':'plan type', drv('int',x.id).length?'copie modèle':'', intSeen(x)?'vue en cours':(x.an?'dans tes cours ('+x.an+')':'')].filter(Boolean).join(' · ');
       inner+=`<button class="chap" data-act="int-open" data-id="${x.id}"><span class="chap-n">${pad(x.n)}</span><span class="chap-t">${esc(x.t)}<span class="chap-meta">${meta}</span></span><span class="pill s${st}">${INT_STATUS[st]}</span></button>`; shown++; }
     if(!shown && (q||f!=='all')) continue;
     if(!q && f==='all') inner+=`<button class="add-chap" data-act="int-add" data-ep="${ep.id}">+ Ajouter une question</button>`;
@@ -5128,7 +5155,7 @@ function viewInt(){
     html+=`<details class="mod" data-mod="int-${ep.id}" ${open?'open':''}><summary><span class="stack" style="gap:2px"><strong style="font-family:var(--font-display);font-size:1.0625rem">${esc(ep.name)}</strong><span class="small muted">coefficient ${ep.coef} · ${w} à l'écrit${o?' · '+o+' à l\'oral':''}${known?' · '+known+' sue'+(known>1?'s':''):''}</span></span>${I.chev}</summary>${inner}</details>`;
   }
   if(!total) html+=`<p class="muted">Aucune question ne correspond.</p>`;
-  html+=`<p class="small muted">Programme officiel du concours (écrit et oral), tiré du Drive de ta promo. Les leçons sont des modèles : en cas de différence, c'est le cours de tes professeurs qui fait foi.</p>`;
+  html+=`<p class="small muted">Programme officiel du concours (écrit et oral), tiré du Drive de ta promo. Les leçons d'écrit reprennent les sujets de M. Seye (Santé militaire), mis en forme sans rien ajouter. En cas de différence, c'est le cours de tes professeurs qui fait foi.</p>`;
   return html;
 }
 
@@ -5149,7 +5176,7 @@ function intSheet(){
   }
   else if(tab==='plan'){ const L=planLines(C.plan), rec=UI.intRecite;
     body=`<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Le plan</h3><button class="btn btn-ghost" data-act="int-edit" data-f="plan">Modifier</button></div>
-      <p class="small muted">À retenir en premier. ${C.planGen?`C'est le plan type « ${esc(pt.n||'')} », le même pour toutes les questions de cette famille.`:C.planOwn?'C\'est ton plan.':'C\'est le plan de cette leçon.'}</p>
+      <p class="small muted">À retenir en premier. ${C.planGen?`C'est le plan type « ${esc(pt.n||'')} », le même pour toutes les questions de cette famille.`:C.planOwn?'C\'est ton plan.':C.seye?'C\'est le plan du sujet de M. Seye.':'C\'est le plan de cette leçon.'}</p>
       ${planHTML(C.plan, rec)}
       ${rec==null?`<button class="btn btn-soft" data-act="int-recite">Réciter le plan</button>`
         :`<div class="row" style="flex-wrap:nowrap">${rec<L.length?`<button class="btn btn-primary" style="flex:1" data-act="int-next">Ligne suivante</button>`:''}<button class="btn" style="flex:1" data-act="int-recite-stop">${rec<L.length?'Tout afficher':'Terminé'}</button></div><p class="small muted">Dis la ligne suivante à voix haute, puis vérifie.</p>`}
@@ -5159,6 +5186,7 @@ function intSheet(){
     if(C.loading) body=`<section class="panel"><p class="muted">Chargement de la leçon…</p></section>`;
     else if(C.lecon) body=`<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Leçon type</h3><button class="btn btn-ghost" data-act="int-edit" data-f="lecon">Modifier</button></div>
       <p class="small muted">Ce qu'il faut savoir écrire le jour de l'épreuve. <span class="hl">${plural(keys.length,'mot-clé','mots-clés')}</span> à placer : ce sont eux qui rapportent les points.</p>
+      ${C.source&&!C.leconOwn?`<p class="small muted">${esc(C.source)}</p>`:''}
       <div class="rt lz">${mdLesson(C.lecon)}</div>
       ${C.leconOwn&&C.leconBase?`<button class="btn btn-ghost" data-act="int-reset" data-f="lecon">Revenir à la leçon d'origine</button>`:''}</section>`;
     else body=`<section class="panel stack"><h3 style="margin:0">Leçon type</h3>

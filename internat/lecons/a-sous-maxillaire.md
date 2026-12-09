@@ -1,87 +1,136 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A1 REGION SOUS MAXILLAIRE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- SITUATION ET LIMITES
-  II.1- Limites superficielles
-  II.2- Limites profondes : la loge sous-maxillaire
-III- CONSTITUTION : PLANS SUPERFICIELS
-IV- CONTENU
-  IV.1- Glande sous-maxillaire et conduit de Wharton
-  IV.2- Vaisseaux faciaux
-  IV.3- Nerfs : lingual, hypoglosse
-  IV.4- Nœuds lymphatiques
-V- RAPPORTS AVEC LES RÉGIONS VOISINES
-VI- APPLICATIONS CLINIQUES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  1 Situation
+  2. Forme
+  3. Les parois
+    3.1. La paroi inféro-externe
+    3.2. La paroi supéro-externe
+    3.3. La paroi interne
+  4. Bords
+  5. Extrémités
+    5.1. Extrémité antérieure
+    5.2. Extrémité postérieure
+III. CONTENU DE LA LOGE
+  1. La glande submandibulaire
+  2. Artères
+  3. Veines et lymphatiques
+  4. Nerfs
+IV. EXPLORATION
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-La région sous-maxillaire (==submandibulaire==) est une région paire de la partie haute et latérale du cou, ==sous le corps de la mandibule==, dans la région ==sus-hyoïdienne latérale==. Elle contient surtout la ==glande sous-maxillaire==, des vaisseaux (==artère et veine faciales==), des nerfs (==lingual==, ==hypoglosse==) et des ==nœuds lymphatiques==.
-### I.2- Intérêt
-- Anatomique : carrefour entre le cou, la face et le ==plancher de la bouche==.
-- Clinique : ==lithiase salivaire==, ==adénopathies==, ==cellulites d'origine dentaire==, chirurgie de la glande.
+## I. INTRODUCTION
 
-## II- SITUATION ET LIMITES
-### II.1- Limites superficielles
-Elles dessinent le ==triangle digastrique== :
-- en haut, le ==bord inférieur de la mandibule== ;
-- en avant et en bas, le ==ventre antérieur du digastrique== ;
-- en arrière, le ==ventre postérieur du digastrique== et le muscle stylo-hyoïdien ; une cloison fibreuse (==bandelette mandibulaire==) la sépare de la loge parotidienne.
-### II.2- Limites profondes : la loge sous-maxillaire
-Loge en forme de prisme triangulaire, à trois parois :
-- ==paroi supéro-latérale== : face médiale de la mandibule, sous la ligne mylo-hyoïdienne (fossette sous-maxillaire) ;
-- ==paroi médiale== : muscles ==mylo-hyoïdien== en avant et ==hyo-glosse== en arrière ;
-- ==paroi inféro-latérale== : la ==lame superficielle du fascia cervical==, qui se dédouble pour envelopper la glande.
+### 1. Définition
 
-## III- CONSTITUTION : PLANS SUPERFICIELS
-De la superficie à la profondeur : ==peau== ; tissu sous-cutané avec le ==platysma== (peaucier du cou), le ==rameau marginal de la mandibule== et le rameau cervical du nerf facial ; la lame superficielle du fascia cervical ; puis le contenu de la loge.
+Région sous-maxillaire = loge submandibulaire : c’est une région superficielle du cou, paire et symétrique appartenant à la région supra-hyoïdienne latérale
 
-## IV- CONTENU
-### IV.1- Glande sous-maxillaire et conduit de Wharton
-- Glande salivaire mixte d'environ 7 g, avec une partie superficielle et un ==prolongement profond== qui contourne le ==bord postérieur du mylo-hyoïdien==.
-- Son conduit excréteur, le ==conduit de Wharton== (5 cm), chemine en avant entre le mylo-hyoïdien et l'hyo-glosse, puis dans le plancher buccal, et s'ouvre à la ==caroncule sublinguale==, près du ==frein de la langue==.
-### IV.2- Vaisseaux faciaux
-- ==Artère faciale== (branche de la carotide externe) : elle passe sous le digastrique, creuse un sillon à la face profonde de la glande, puis contourne le bord inférieur de la mandibule ==en avant du masséter==, où son pouls est palpable.
-- ==Veine faciale== : superficielle, elle croise la face latérale de la glande et rejoint la veine jugulaire interne.
-### IV.3- Nerfs
-- ==Nerf lingual== (branche du V3) : il croise le conduit de Wharton en formant une anse ; il porte le ==ganglion sous-maxillaire==, relais parasympathique de la sécrétion salivaire (fibres de la ==corde du tympan==).
-- ==Nerf hypoglosse== (XII) : sur l'hyo-glosse, sous le conduit, avec sa veine satellite.
-- Nerf mylo-hyoïdien et artère sous-mentale.
-### IV.4- Nœuds lymphatiques
-Les ==nœuds sous-mandibulaires== (groupe Ib) entourent la glande et les vaisseaux faciaux. Ils drainent les ==lèvres==, les joues, le nez, les gencives, le ==plancher buccal== et la ==partie antérieure de la langue==.
+C’est un espace ostéo-fascio-musculaire incomplètement fermé, occupé par la glande submandibulaire
 
-## V- RAPPORTS AVEC LES RÉGIONS VOISINES
-- En avant : la région sous-mentale.
-- En arrière : la ==loge parotidienne==.
-- En haut et en dedans : la ==région sublinguale== (plancher buccal), avec laquelle elle communique le long du bord postérieur du mylo-hyoïdien ; c'est la voie de diffusion des infections.
-- En bas : la région carotidienne.
+### 2. Intérêt
+- **Physiologique** : contient la glande sous-maxillaire : production et sécrétion de salive
+- **Anatomo-chirurgical** : rapports vasculo-nerveux importants → abord chirurgical délicat
+- **Pathologique** : lithiase, infections, et tumeurs de la glande sous maxillaire ; syndrome sec (pathologies systémiques) ; traumatismes (fracture de la mandibule)
+- **Exploration** : Radiographie, Échographie, TDM, IRM
 
-## VI- APPLICATIONS CLINIQUES
-- ==Lithiase sous-maxillaire== (la plus fréquente des lithiases salivaires) : ==hernie et colique salivaires== au moment des repas, ==sous-maxillite== ; ==palpation bimanuelle== endo-buccale et cervicale, radiographie, échographie ; extraction par voie endo-buccale ou ==sous-maxillectomie==.
-- ==Tumeurs de la glande== : plus souvent malignes qu'à la parotide.
-- ==Adénopathies sous-mandibulaires== : infections dentaires, ==cancers de la cavité buccale== ; ==curage ganglionnaire==.
-- ==Cellulites cervico-faciales== d'origine dentaire (molaires inférieures), ==angine de Ludwig== (cellulite du plancher buccal), urgence.
-- Chirurgie : risque de lésion du ==rameau marginal du facial== (paralysie de la lèvre inférieure), du nerf lingual et de l'hypoglosse ; on incise à deux travers de doigt sous la mandibule.
+## II. ANATOMIE DESCRIPTIVE
 
-## VII- CONCLUSION
-Petite région du cou centrée sur la glande sous-maxillaire, elle est traversée par des éléments vasculo-nerveux importants qu'il faut connaître pour toute chirurgie et pour comprendre la diffusion des infections.
+### 1 Situation
 
-@@explications
-## L'idée en mots simples
-Sous la mâchoire, de chaque côté, il y a une glande salivaire dans une petite loge. Sa salive sort par un canal qui s'ouvre sous la langue. Un calcul peut boucher ce canal : la glande gonfle à chaque repas.
+Elle occupe la partie latérale de la région sus-hyoïdienne entre
 
-## Pourquoi les calculs sont fréquents ici
-La salive sous-maxillaire est épaisse, riche en calcium, et son canal remonte vers la bouche : elle stagne. D'où 80 % des lithiases salivaires.
+- En haut : la région mandibulaire
+- En bas : région infra hyoïdienne
+- En arrière : la région carotidienne et le trigone carotidien délimité par le SCM, le ventre postérieur du digastrique, et le muscle omohyoïdien
+- En avant : région supra-hyoïdienne médiane de Tillaux
 
-## Retenir le croisement du lingual
-Le nerf lingual passe d'abord en dehors du canal de Wharton, puis dessous, puis en dedans : il fait une boucle autour de lui. En chirurgie du canal, on le cherche avant de couper.
+### 2. Forme
 
-## Les pièges
-- Incision trop haute = rameau marginal du facial coupé = lèvre inférieure paralysée.
-- Une masse sous-mandibulaire chez un fumeur doit faire examiner toute la bouche à la recherche d'un cancer.
-- La région sous-maxillaire n'est pas la loge parotidienne : une bandelette fibreuse les sépare.
+De forme prismatique triangulaire, elle présente
 
-## Lien avec tes cours
-L1 S1 · Anatomie : « Anatomie topographique du cou » ; D1 S12 · Stomatologie : « Lithiase des glandes salivaires », « Cellulites cervico-faciales ».
+- 3 ==parois== : supéro-externe, inféro-externe, et interne
+- 3 ==bords== : inférieur, externe et supérieur
+- 2 ==extrémités== : antérieure et postérieure
+
+### 3. Les parois
+
+#### 3.1. La paroi inféro-externe
+
+de la superficie à la profondeur
+
+- **Peau**
+- **Tissu cellulaire sous-cutané** : système musculo-aponévrotique superficiel (SMAS) engainant le muscle peaucier du cou
+- ==Lame superficielle du fascia cervical== s’insérant en haut sur le corps de la mandibule, en bas sur l’os hyoïde, et en arrière sur le ligament stylo-hyoïdien
+
+**AC** : *c’est la voie d’abord chirurgicale de la glande submandibulaire*
+
+#### 3.2. La paroi supéro-externe
+
+Formée par la face médiale du corps de la mandibule qui présente la fossette submandibulaire en arrière de la quelle s’insère le muscle ptérygoïdien médial
+
+#### 3.3. La paroi interne
+
+Elle s’étend de la ligne mylohyoïdienne de la mandibule en haut, à l’os hyoïde en bas
+
+- **Plan superficiel**
+  - **En avant** : ==ventre antérieur du digastrique== doublé par le ==muscle mylo-hyoïdien==
+  - **En arrière** : ==ventre postérieur du digastrique== croisé par le ==muscle stylo-hyoïdien==
+- **Plan profond** : muscle hyoglosse, et une partie du muscle constricteur moyen du pharynx (sous le ventre postérieur du digastrique)
+
+### 4. Bords
+- **Bord inférieur** : correspond au dédoublement de l’aponévrose cervicale superficielle, il déborde en bas l’os hyoïde, en rapport avec les muscles sous hyoïdiens
+- **Bord externe** : correspond à l’insertion de l’aponévrose cervicale superficielle sur le bord libre de la mandibule
+- **Bord supérieur** : formé l’insertion du mylo-hyoïdien sur la mandibule
+
+### 5. Extrémités
+
+#### 5.1. Extrémité antérieure
+
+en arrière du ventre antérieur du muscle digastrique, correspond à l’union de l’aponévrose cervicale superficielle avec le revêtement du fascia mylo-hyoïdien
+
+#### 5.2. Extrémité postérieure
+
+Formée par le ligament mandibulo-stylo-hyoïdien, cloison intermaxillo-parotidienne qui sépare la loge submandibulaire de la région parotidienne en arrière
+
+**AC** : *il constitue un repère chirurgical important*
+
+## III. CONTENU DE LA LOGE
+
+### 1. La glande submandibulaire
+- C’est une des glandes salivaires principales, pesant ~ 7g, lobulée, épouse la forme de la loge, et présente 3 prolongements : antérieur (le plus important), postéro-inférieur, et postéro-supérieur
+- La glande se draine dans le canal submandibulaire (Wharton) ; qui nait de la partie antérieure de sa face profonde et va s’aboucher à l’ostium du canal submandibulaire, au sommet de la caroncule sublinguale, de part et d’autre du frein de la langue
+- Elle est en rapport avec les vaisseaux et nerfs de la loge
+
+**AC**
+
+  - *La glande submandibulaire est explorée par le palper bidigital*
+  - *La submandibulaire est la glande salivaire principale la plus touchée par une pathologie lithiasique*
+  - *Autres pathologies affectant la glande*
+    - ==Xérostomie médicamenteuse==
+    - ==Syndrome de Gougerot-Sjögren==
+    - ==Syndrome de Mikulicz==
+
+### 2. Artères
+- **Artère linguale**
+- ==Artère faciale== se dirige vers l’avant sous le muscle stylohyoïdien, donne des branches pour la glande submandibulaire, et une collatérale : ==artère submentale== pour la région submentale
+
+### 3. Veines et lymphatiques
+- ==Les veines== sont satellites des artères : veine faciale, veine submentale, veine linguale qui se drainent tous vers le tronc veineux thyro-linguo-facial
+- **Les lymphatiques** : nœuds submentonniers et submandibulaires, se drainant vers les ganglions pré-glandulaires, puis rétro-glandulaires, puis vers les ganglions jugulaires profonds de la chaine jugulaire interne
+
+### 4. Nerfs
+- ==Le nerf mandibulaire== (V3) du nerf V donne
+  - Le nerf alvéolaire inférieur qui donne le ==nerf mylohyoïdien== (innervant le muscle mylohyoïdien et le ventre antérieur du digastrique)
+  - ==Le nerf lingual==
+- **Le nerf XII**
+- **La corde du tympan**
+- **Le ganglion sous mandibulaire**
+
+## IV. EXPLORATION
+
+Échographie, Radiographie, TDM, IRM

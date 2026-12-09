@@ -1,92 +1,173 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M1 P PLEURESIES SEROFIBRINEUSES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie
-II- SIGNES
-  II.1- TDD : pleurésie séro-fibrineuse tuberculeuse de la grande cavité de l'adulte jeune
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel
-  III.3- Diagnostic étiologique
-IV- TRAITEMENT
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. DIAGNOSTIC
+  1. Diagnostic positif
+    1.1. CDD
+    1.2. Examen clinique
+    1.3. Examens complémentaires
+    1.4. Ponction pleurale exploratrice ou thoracentèse
+  2. Diagnostic de gravité
+    2.1. À court terme
+    2.2. À long terme
+  3. Diagnostic topographique
+  4. Diagnostic différentiel
+  5. Diagnostic étiologique
+    5.1. Enquête étiologique
+    5.2. Étiologies
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Pleurésie séro-fibrineuse== : épanchement liquidien de la cavité pleurale, ==clair, jaune citrin, riche en protéines== (==exsudat==) et en fibrine, non purulent.
-### I.2- Intérêt
-- Très fréquente ; en Afrique, la ==tuberculose== est la première cause chez le sujet jeune ; après 50 ans, penser au ==cancer==.
-- Le diagnostic positif est clinique et radiologique ; la ==ponction pleurale== distingue ==exsudat== et ==transsudat== ; la ==biopsie pleurale== donne souvent la cause.
-### I.3- Physiopathologie
-- ==Exsudat== : inflammation de la plèvre (augmentation de la perméabilité capillaire, blocage du drainage lymphatique).
-- ==Transsudat== : déséquilibre des pressions (hydrostatique augmentée : insuffisance cardiaque ; oncotique diminuée : cirrhose, syndrome néphrotique), plèvre saine.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : pleurésie tuberculeuse de la grande cavité
-- Début progressif (ou aigu) : ==douleur thoracique== latéro-thoracique, en ==point de côté==, augmentée par l'inspiration profonde et la toux ; ==toux sèche==, pénible, déclenchée par les ==changements de position== ; ==dyspnée== proportionnelle à l'abondance.
-- Signes généraux : ==fièvre==, asthénie, amaigrissement, sueurs nocturnes.
-- ==Syndrome d'épanchement pleural liquidien== :
-  - inspection : diminution de l'ampliation ;
-  - palpation : ==abolition des vibrations vocales== ;
-  - percussion : ==matité franche==, « de bois », déclive, à limite supérieure concave (courbe de Damoiseau) ;
-  - auscultation : ==abolition du murmure vésiculaire==, ==souffle pleurétique== à la limite supérieure, frottement au début.
-- ==Radiographie thoracique== de face et de profil : ==opacité dense, homogène==, effaçant la coupole, à ==limite supérieure concave en haut et en dedans== (==ligne de Damoiseau==), ==comblement du cul-de-sac== costo-diaphragmatique ; refoulement du médiastin si abondant ; cliché en décubitus latéral ou ==échographie pleurale== (petits épanchements, cloisonnement, repérage).
-- ==Ponction pleurale== (au bord supérieur de la côte inférieure, en pleine matité) : liquide ==jaune citrin== :
-  - ==exsudat== (==critères de Light== : protéines pleurales/sériques > 0,5 ; LDH pleurales/sériques > 0,6 ; ou protides > 30 g/L) ;
-  - cytologie : ==lymphocytaire== (> 80 %) ;
-  - ==adénosine désaminase== élevée ; BK rarement trouvé (direct, culture, ==GeneXpert==).
-- ==Biopsie pleurale== (à l'aiguille d'Abrams ou sous thoracoscopie) : ==granulome épithélioïde et gigantocellulaire avec nécrose caséeuse== : examen le plus rentable.
-- ==IDR== positive, recherche de BK dans les crachats, ==sérologie VIH==.
-- Évolution : sous traitement, résorption en quelques semaines ; séquelles : ==symphyse pleurale==, ==pachypleurite== (kinésithérapie) ; sans traitement, risque de tuberculose pulmonaire ultérieure.
+### 1. Définition
 
-### II.2- Formes cliniques
-- Selon l'abondance : minime, moyenne, ==grande abondance== (détresse, déviation médiastinale : évacuation urgente).
-- Topographiques : ==enkystées== (interlobaire, diaphragmatique, médiastinale, axillaire), bilatérales.
-- Selon le liquide : séro-hémorragique, chyleux.
-- Associées : pleuro-péricardite, polysérite.
+Présence anormale dans la cavité pleurale de collection liquidienne ==sérofibrineuse== : ==exsudative== (taux de protéines > 30g/l), et ==jaune citrin ++== (ou sérohématique en dehors d’un traumatisme ou manœuvre instrumentale)
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- Syndrome d'épanchement liquidien + radiographie ou échographie + ==ponction== ramenant un liquide clair.
-### III.2- Diagnostic différentiel
-- ==Pneumonie== (condensation : vibrations augmentées, souffle tubaire), ==atélectasie== (rétraction), ==pachypleurite==, paralysie phrénique ou ==hépatomégalie== (coupole haute), abcès sous-phrénique.
-- ==Transsudat== (liquide pauvre en protéines) : ==insuffisance cardiaque== (bilatéral), ==cirrhose==, ==syndrome néphrotique==, dénutrition.
-- Liquide purulent (==pleurésie purulente==), hémorragique (hémothorax).
-### III.3- Diagnostic étiologique
-- ==Tuberculose== (sujet jeune, lymphocytes, ADA, biopsie).
-- ==Cancers== : ==pleurésie métastatique== (poumon, ==sein==, ovaire, digestif, lymphome) : sujet âgé, liquide souvent ==hémorragique==, récidivant, cellules malignes ; ==mésothéliome== (amiante).
-- ==Infectieuses non tuberculeuses== : ==para-pneumoniques== (bactériennes), virales, parasitaires (amibienne).
-- ==Embolie pulmonaire== (épanchement peu abondant, douleur).
-- ==Maladies de système== : ==lupus==, ==polyarthrite rhumatoïde== (glucose bas).
-- Causes ==sous-diaphragmatiques== : pancréatite (amylase élevée), abcès hépatique ou sous-phrénique, ==syndrome de Demons-Meigs== ; médicaments ; post-infarctus, post-chirurgie cardiaque.
-- Aucune cause dans 10 à 15 % des cas : surveillance, thoracoscopie.
+### 2. Intérêt
+- **Épidémiologique** : affection fréquente
+- **Diagnostique** : diagnostic positif facile, étiologies multiples dominées par la tuberculose, les néoplasies, et maladies systémiques
+- **Pronostique** : peut engager le PV (DRA, choc), et le PF (pachypleurite avec risque insuffisance respiratoire chronique)
 
-## IV- TRAITEMENT
-- Buts : soulager, traiter la cause, prévenir les séquelles pleurales.
-- ==Ponctions évacuatrices== (prudentes : pas plus de 1 à 1,5 litre à la fois, arrêt si toux ou malaise) ; drainage si mal toléré.
-- ==Tuberculose== : ==antituberculeux 6 mois== (2 mois de RHZE puis 4 mois de RH) ; ==kinésithérapie respiratoire== précoce et prolongée ; corticoïdes discutés.
-- ==Pleurésie néoplasique== : traitement du cancer ; ==symphyse pleurale== (talcage sous thoracoscopie) ou cathéter pleural si récidives.
-- Para-pneumonique : antibiotiques ; embolie : anticoagulants ; maladies de système : corticoïdes.
-- Surveillance : clinique, radiographie.
+## II. DIAGNOSTIC
 
-## V- CONCLUSION
-- La pleurésie séro-fibrineuse se reconnaît à la matité avec abolition des vibrations et du murmure ; la ponction affirme l'exsudat.
-- Tuberculeuse avant tout chez le sujet jeune africain, néoplasique chez le sujet âgé : la biopsie pleurale tranche.
+### 1. Diagnostic positif
 
-@@explications
-## L'idée en mots simples
-De l'eau s'accumule entre le poumon et la paroi. Le poumon est repoussé, le malade est essoufflé, tousse quand il change de position. À l'examen, ce côté est mat comme du bois et silencieux.
+#### 1.1. CDD
+- **Devant SF** : toux, dyspnée, douleur thoracique
+- **Devant des complications** : DRA
+- **Fortuite** : radio thorax
 
-## La trilogie de l'examen
-Vibrations abolies + matité + murmure aboli = liquide. (Dans la pneumonie, les vibrations sont augmentées.)
+#### 1.2. Examen clinique
 
-## Les pièges
-- Liquide clair riche en protéines et en lymphocytes chez un jeune : tuberculose.
-- Liquide hémorragique qui revient toujours chez un sujet âgé : cancer.
-- On ne vide pas plus de 1 à 1,5 litre d'un coup (œdème de réexpansion).
+##### 1.2.1. Interrogatoire : signes fonctionnels
+- **Douleur** : brutale, à type de point de côté, siège basithoracique ou sous-mamelonnaire, irradiation postérieure ou épaule homolatéral, exacerbée par la toux, l’inspiration profonde et les changements de position (type pleural) ; initialement très intense inhibant la respiration, s’estompe ensuite progressivement pour être remplacée par la dyspnée
+- **Toux** : inconstante, sèche, quinteuse, douloureuse, déclenchée par les changements de position, majore la douleur
+- **Dyspnée** : à type de polypnée superficielle d’installation et d’aggravation progressive (sens inverse de la douleur), en fonction de la rapidité de constitution de l’épanchement, accentuée par l’effort, soulagé par le décubitus latéral du côté de l’épanchement
 
-## Lien avec tes cours
-M1 S7 · Pneumologie : « Pleurésies non purulentes », « Tuberculose : diagnostic », « Examens complémentaires en pneumologie ».
+##### 1.2.2. Examen physique
+- **Examen général** : étiologie dépendante (fièvre, AEG…)
+- **Examen pleuro-pulmonaire** : syndrome d’épanchement liquidien de la GCP
+  - **Inspection** : position antalgique, voussure hémithorax atteint selon l’abondance, diminution de l’ampliation thoracique voire immobilité de l’hémithorax
+  - **Palpation** : abolition des vibrations vocales sur toute la hauteur de l’épanchement
+  - **Percussion** : matité franche, hydrique, et déclive, à limite supérieure concave vers le haut : ==courbe parabolique de Damoiseau==
+  - **Auscultation**
+    - **Pleuro-pulmonaire** : diminution voire abolition du murmure vésiculaire dans la zone atteinte, ± souffle pleurétique, ± frottement pleural : bruit superficiel fin, sec, rythmé par la respiration, aboli en apnée, non modifié par la toux
+
+**Trépied pleurétique = diminution voire abolition VV + matité franche hydrique + diminution voire abolition MV**
+
+    - **Auscultation de la voix** : pectoriloquie, pectoriloquie aphone, ergophonie
+
+#### 1.3. Examens complémentaires
+- **Radio thorax**
+  - **Technique** : clichés de face et de profil, patient debout ou assis
+  - **Résultats** : opacité dense homogène, non systématisée, non rétractile d’un hémithorax, à limite supérieure concave en haut et en dedans : ==ligne bordante axillaire==. Le cliché de profil montre un comblement des culs de sac postérieurs
+- **Échographie thoracique** : image anéchogène affirmant le caractère liquidien de l’opacité, précise son siège, son caractère cloisonné ou non, l’existence d’une cloque et permet la ponction échoguidée
+- **TDM thoracique** : confirme l’épanchement, précise état des poumons et du médiastin
+
+#### 1.4. Ponction pleurale exploratrice ou thoracentèse
+- ==Systématique sauf contre-indication== (trouble important de l’hémostase, traitement anticoagulant ventilation mécanique, infection cutanée au point de ponction)
+- **Technique** : guidée par la clinique, la Radio ou l’écho ; le patient à califourchon sur une chaise ou dos bien courbé, piquer en pleine zone de matité (après désinfection de la zone de ponction et anesthésie locale) en rasant le bord supérieur de la côte sous-jacente ; recueil du liquide dans 3 tubes pour analyse cyto-bactério-biochimique ; enlever d’un coup sec en demandant au patient de tousser ; mettre un pansement ; patient au repos
+- **Résultats** : elle affirme l’épanchement et confirme sa nature sérofibrineuse
+  - **Macroscopie** : liquide clair, jaune citrin ± épais
+  - **Biochimie** : liquide riche en protéine (≥ 30g/l), riche en fibrine (test de Rivalta est positif) et riche en LDH > 200 UI/l
+  - ==Bactériologie et cytologie== sont indispensables pour la recherche étiologique
+
+**NB** : Critères de LIGHT : Protides pleurales / Protides plasmatiques > 0,5 ou LDH pleurales / LDH plasmatiques > 0,6 ou LDH pleurales > 200 UI/L
+
+### 2. Diagnostic de gravité
+
+#### 2.1. À court terme
+- **Signes de gravité** : PSF de grande abondance : urgence, mal tolérée
+  - **Respiratoires** : DRA avec dyspnée de repos à type de polypnée (> 25/ mn), signes de lutte, cyanose, SpO2 < 90%
+  - **Neurologiques** : malaise, agitation, confusion, obnubilation, coma
+  - **Cardio-vasculaires** : hypotension, tachycardie (> 120/mn) ou bradycardie (< 60/mn), marbrures, extrémités et sueurs froides
+  - **Signes de refoulement ou de compression d’organes de voisinage**
+    - Déplacement choc de pointe et foyers d’auscultation cardiaque
+    - TSVJ, dysphagie, dysphonie, hoquet, OMI
+
+**CAT urgence** : voie veineuse, oxygène au besoin, ponction pleurale évacuatrice avec atropine à côté, retrait de 800 cc si primo-infection
+
+#### 2.2. À long terme
+
+séquelles : pachypleurite (épaississement de la plèvre)
+
+### 3. Diagnostic topographique
+
+pleurésies cloisonnées, en général douleur limitée à une simple gêne, dyspnée modérée ; apport capital de la Radio ++
+
+- Pleurésie diaphragmatique
+- Pleurésie médiastinale
+- Pleurésie interlobaire ou scissurale
+- Pleurésies enkystées : axillaires, postérieures ou apicales
+- Formes bilatérales : mal tolérées
+
+### 4. Diagnostic différentiel
+- **Transsudats +++**
+  - Même tableau mais souvent bilatéral
+  - Ponction : liquide ==clair==, Rivalta négatif, taux de protides ˂ 30 g/L
+  - Étiologies : IC, néphropathies (syndrome néphrotique), ou IHC (cirrhose)
+- **Pleurésies purulentes**
+  - **Clinique** : syndrome infectieux, trépied pleurétique
+  - **Ponction** : liquide ==purulent==, riche en PNN altérés
+- ==Hémothorax== (notion de traumatisme, épanchement franchement hémorragique), ==épanchements== ==chyleux== : ponction pleurale recadre le diagnostic
+- **Condensations pulmonaires** : augmentation des VV, matité fixe élastique, diminution du MV + râles crépitants
+- **Péricardites abondantes** : qui réalisent le syndrome pseudo-pleurétique de PINS : matité basale gauche disparaissant en position genu-pectorale
+
+### 5. Diagnostic étiologique
+
+#### 5.1. Enquête étiologique
+- **Interrogatoire** : minutieux
+  - État civil : âge, sexe, profession
+  - ATCD : notion de contage tuberculeux, HTA, maladie systémique connue…
+  - Mode de vie : exposition professionnelle, et thérapeutique, notion d’éthylisme, de tabagisme
+  - Signes fonctionnels extra-respiratoires (douleurs), signes généraux (fièvre, AEG)
+- **Examen physique** : bruits de galop, hippocratisme digital récent, CVC, HMG, déformation articulaire, lésions cutanées ; examen complet
+- **Imagerie thoracique** : Radio thorax, Échographie thoracique, TDM thoracique
+- **Biologie (liquide pleural)** : cytologie, pH, INF γ, bilan lipidique, amylases, marqueurs immunologiques, acide hyaluronique ; bactériologie (recherche de BK, Gene Xpert, culture)
+- **Biopsie pleurale + histologie**
+
+#### 5.2. Étiologies
+
+##### 5.2.1. PSF infectieuses
+- **Pleurésie tuberculeuse** : secondaire à une PIT
+  - Signes évocateurs : absence de vaccination, notion de contage, AEG, fièvre vespéro-nocturne, toux, IDRT (+), SIBNS
+  - Ponction pleurale : liquide citrin riche en protéines, fortement lymphocytaire
+  - Recherche de BAAR dans le liquide de ponction (exceptionnel)
+  - Biopsie pleurale +++ : granulome épithélio-giganto-cellulaire avec nécrose caséeuse centrale
+- ==Pleurésie bactérienne parapneumonique== ==réactionnelle== (non purulente, non compliquée)
+- **Pleurésie d’origine virale** : diagnostic difficile
+  - Syndrome grippal précédant ou concomitant, leuconeutropénie ; ponction pleurale : formule panachée
+  - Agents en cause : tous les virus à tropisme respiratoire
+- **Pleurésies parasitaires** : amibiase, distomatose
+
+##### 5.2.2. PSF néoplasiques
+- **Métastases d’un cancer primitif**
+  - Caractères évocateurs
+    - Sujet âgé, installation insidieuse, AEG
+    - ↑ marqueurs tumoraux
+    - Radio : image en « lâcher de ballon »
+  - Diagnostic : ponction-biopsie pleurale et étude histologique
+  - Cancers responsables : broncho-pulmonaire, ADK mammaire, ovaire, prostate, thyroïde, hémopathies malignes +++ (lymphomes)
+- **Mésothélium pleural**
+  - Sujet âgé masculin avec notion d’exposition chronique à l’amiante
+  - Épanchement avec liquide citrin ou sérohématique riche en acide hyaluronique, ± présence de cellules mésothéliales malignes
+  - Plèvre festonnée, mamelonnée à la Radio thorax
+  - Biopsie pleurale : confirmation
+
+##### 5.2.3. Maladies systémiques
+- **LES** : tableau de polysérite, pleurésie sérofibrineuse volontiers récidivante, FAN positifs dans le liquide pleural
+- **PR** : pleurésie peut être révélatrice de la maladie, glycopleurie basse, nodules rhumatoïdes caractéristiques à la biopsie
+- **Sarcoïdose**
+- **Autres connectivites**
+
+##### 5.2.4. Autres causes
+- **Infarctus pulmonaire** : au décours d’une embolie pulmonaire cruorique
+- **Pleurésies d’origine sous-diaphragmatiques** : abcès du foie, abcès sous-phrénique, cancer du foie, cirrhose, cancer pancréas…
+- **Pleurésies cryptogénétiques** : 10% des pleurésies n’ont pas d’étiologie
+- **Autres causes** : irradiation thoracique, médicaments (bêta-bloquants, furantoine …)
+
+*Lire - Collège enseignants de pneumologie Déc. 2020 - Cours FMPO : 2018, 2019 - KB ECN 2011 +++ - Cours sémio 2ème année - Publication scientifique Pr S Ndongo (Google)*

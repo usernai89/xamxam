@@ -1,104 +1,224 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M1 C SYNDROME CORONARIEN AIGU » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Facteurs de risque
-  I.4- Physiopathologie
-II- SIGNES
-  II.1- TDD : infarctus du myocarde avec sus-décalage du segment ST, non compliqué
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution et complications
-  II.2- Formes cliniques : angor stable, syndrome coronarien aigu sans sus-décalage, formes atypiques
-III- DIAGNOSTIC
-  III.1- Positif
-  III.2- Différentiel
-  III.3- Étiologique
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : SCA antérieur étendu avec sus décalage persistant su segment ST
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes topographiques
+    3. SCA sans sus décalage persistant de ST
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens et méthodes
+    1.3. Indications
+  2. Prévention
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-Les coronaropathies regroupent les manifestations de l'==insuffisance coronaire== : ==déséquilibre entre les apports et les besoins en oxygène du myocarde==, dû le plus souvent à l'==athérosclérose coronaire==. On distingue l'==angor stable== et les ==syndromes coronariens aigus==, dont l'==infarctus du myocarde==, ==nécrose ischémique== du muscle cardiaque.
-### I.2- Intérêt
-- ==Première cause de mortalité== dans le monde ; en progression en Afrique.
-- L'infarctus est une ==urgence vitale== : chaque minute compte.
-- Prévention possible par le contrôle des facteurs de risque.
-### I.3- Facteurs de risque
-- Non modifiables : ==âge==, ==sexe masculin==, hérédité.
-- Modifiables : ==tabac==, ==hypertension artérielle==, ==diabète==, ==dyslipidémie==, obésité, sédentarité.
-### I.4- Physiopathologie
-- La ==plaque d'athérome== rétrécit l'artère : l'ischémie n'apparaît qu'à l'effort, c'est l'angor stable.
-- La ==rupture de la plaque== provoque un ==thrombus== : occlusif, il donne l'infarctus avec sus-décalage du segment ST ; non occlusif, le syndrome coronarien aigu sans sus-décalage.
-- Plus rarement : spasme coronaire.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : infarctus du myocarde avec sus-décalage du segment ST
-#### II.1.1- Clinique
-- ==Douleur thoracique== ==rétrosternale==, ==constrictive== (en étau), intense, ==irradiant== vers la mâchoire, les épaules et le bras gauche, ==prolongée== (plus de 20 minutes), survenant ==au repos==, ==résistante à la trinitrine==.
-- Signes associés : ==sueurs==, nausées, angoisse.
-- L'examen est souvent normal ; il recherche les signes de gravité : chute de la pression artérielle, signes d'insuffisance cardiaque, souffle.
-#### II.1.2- Paraclinique
-- ==Électrocardiogramme== en urgence : ==sus-décalage du segment ST== convexe vers le haut (==onde de Pardee==) dans au moins deux dérivations d'un même territoire, avec ==image en miroir== ; puis apparition d'une ==onde Q de nécrose==. Il précise le ==territoire== : antérieur, inférieur, latéral.
-- ==Troponine== élevée : elle confirme la nécrose, mais son dosage ne doit pas retarder le traitement.
-- Échocardiographie : trouble de la contraction segmentaire. ==Coronarographie== : siège de l'occlusion.
-#### II.1.3- Évolution et complications
-- Complications précoces : ==troubles du rythme ventriculaire== et ==mort subite==, ==troubles de la conduction==, ==insuffisance cardiaque==, ==choc cardiogénique==, complications mécaniques (rupture, insuffisance mitrale aiguë), péricardite.
-- Complications tardives : insuffisance cardiaque chronique, ==anévrisme ventriculaire==, récidive.
-### II.2- Formes cliniques
-- ==Angor stable== : douleur de même type, mais ==brève==, déclenchée par l'==effort==, cédant à l'arrêt de l'effort ou à la ==trinitrine== ; électrocardiogramme de repos souvent normal, d'où l'==épreuve d'effort==.
-- Syndrome coronarien aigu sans sus-décalage : angor de repos ou aggravé ; diagnostic par la troponine.
-- Formes atypiques ou ==indolores== : diabétique, sujet âgé, femme.
+### 1. Définition
 
-## III- DIAGNOSTIC
-### III.1- Positif
-Douleur typique, électrocardiogramme, troponine.
-### III.2- Différentiel
-Les autres urgences thoraciques : ==dissection aortique==, ==péricardite aiguë==, ==embolie pulmonaire==, pneumothorax ; douleurs digestives (ulcère, pancréatite) ; douleurs pariétales.
-### III.3- Étiologique
-Athérosclérose dans la grande majorité des cas ; recherche des facteurs de risque.
+Ensemble des manifestations cliniques, biologiques, et électriques qui résultent de l’occlusion brutale partielle ou complète d’une ou plusieurs artères coronaires pouvant aller jusqu’à la nécrose myocardique
 
-## IV- TRAITEMENT
-### IV.1- Buts
-==Rouvrir l'artère== le plus tôt possible, limiter la nécrose, prévenir les complications et la récidive.
-### IV.2- Moyens
-- Mesures générales : repos, surveillance en ==unité de soins intensifs==, oxygène si besoin, ==antalgique== (morphine).
-- Antithrombotiques : ==aspirine==, second antiagrégant plaquettaire, ==héparine==.
-- ==Reperfusion== : ==angioplastie coronaire== avec pose d'endoprothèse, ou ==thrombolyse== intraveineuse.
-- Médicaments au long cours : ==bêtabloquant==, ==statine==, ==inhibiteur de l'enzyme de conversion==, dérivés nitrés.
-- Chirurgie : ==pontage aorto-coronaire==.
-### IV.3- Indications
-- Infarctus avec sus-décalage : angioplastie en urgence si elle est accessible dans les délais ; sinon thrombolyse, dans les douze premières heures.
-- Après l'infarctus : bêtabloquant, antiagrégants, statine, inhibiteur de l'enzyme de conversion, correction des facteurs de risque, réadaptation.
-- Angor stable : trinitrine en cas de crise, traitement de fond anti-ischémique, aspirine, statine ; revascularisation selon les lésions.
-### IV.4- Prévention
-Arrêt du tabac, traitement de l'hypertension, du diabète et des dyslipidémies, activité physique, alimentation équilibrée.
+### 2. Intérêt
+- **Épidémiologique** : urgence cardiovasculaire majeure +++, PSP par sa fréquence et sa morbi-mortalité, atteint de plus en plus le sujet jeune
+- **Diagnostique** : douleur +, troponine ++, ECG +++ / athérosclérose = principale étiologie +++
+- **Pronostique** : grave pouvant mettre en jeu le PV par la mort subite, les complications hémodynamiques et les complications mécaniques
+- **Thérapeutique** : stratégies thérapeutiques en perpétuel développement, prévention +++ lutte contre les FDRCV
 
-## V- CONCLUSION
-Les coronaropathies sont dominées par l'infarctus du myocarde, urgence dont le pronostic dépend de la rapidité de la reperfusion. La prévention repose sur la lutte contre les facteurs de risque.
+## II. SIGNES
 
-@@explications
-## L'idée en mots simples
-Les artères coronaires nourrissent le cœur. Si l'une se rétrécit, le muscle manque d'oxygène à l'effort : il fait mal, puis la douleur passe au repos. Si elle se bouche d'un coup, le muscle meurt : c'est l'infarctus.
+### A. TDD : SCA antérieur étendu avec sus décalage persistant su segment ST
 
-## Les deux douleurs à opposer
-| | Angor stable | Infarctus |
-| Survenue | À l'effort | Au repos |
-| Durée | Quelques minutes | Plus de 20 minutes |
-| Trinitrine | Soulage | Ne soulage pas |
+#### 1. Signes cliniques
 
-## Pour retenir
-- Devant une douleur thoracique, quatre urgences : infarctus, dissection aortique, embolie pulmonaire, péricardite.
-- Le traitement d'après l'infarctus : bêtabloquant, antiagrégants, statine, inhibiteur de l'enzyme de conversion, contrôle des facteurs de risque.
+##### 1.1. Signes fonctionnels
 
-## Les pièges
-- N'attends pas la troponine pour traiter un sus-décalage du segment ST.
-- Le diabétique peut faire un infarctus sans douleur.
+**Douleur +++** : maitre symptôme : apparition brutale, spontanée au repos, siège : rétrosternale en pleine poitrine, irradiations très larges vers les MS, le cou, la mâchoire, l’épigastre ; intense, constrictive, résiste à la trinitrine et cède sous morphiniques, pouvant durer plusieurs heures voire jours, signes accompagnants : (nausées, vomissements, éructations, hoquet, sueurs, agitation)
 
-## Lien avec ton cours de L3
-Chapitres « Sémiologie du syndrome coronarien », « Douleurs thoraciques » et « Marqueurs cardiaques ».
+##### 1.2. Signes généraux
+- Chute tensionnelle retardée
+- Fièvre retardée
+
+##### 1.3. Signes physiques
+
+pauvres, parfois assourdissement des BDC, toutefois l’examen physique est complet
+
+#### 2. Signes paracliniques
+- **ECG +++** : en urgence ; 18 dérivations ; montre des lésions en antérieur étendu (V1 à V6, D1, AVL) présentes au moins dans 2 dérivations contiguës avec des images en miroir
+  - **Stade I (H1)** : onde T géante positive d’ischémie sous endocardique
+  - **Stade II (H24-H48)** : courant de lésion sous épicardique avec sus décalage du segment ST englobant l’onde T réalisant l’onde monophasique de PARDEE
+  - **Stade III (S1)** : la lésion sous épicardique diminue progressivement, onde T négative d’ischémie sous épicardique, apparition onde Q qui augmente progressivement en amplitude et durée
+  - **Stade IV (S3-S4)** : onde Q et ischémie sous-épicardique sont maximales, la lésion sous épicardique disparait
+- **Biologie**
+  - Marqueurs biochimiques : Troponine+++ I, T et C sont élevées (troponine ultrasensible, et non ultrasensible) ; myoglobine
+  - Dosages enzymatiques : CPK, transaminases, LDH augmentés
+  - Syndrome inflammatoire biologique non spécifique : hyperleucocytose, VS, CRP
+  - Hyperglycémie transitoire
+- **Autres examens**
+  - **Échocardiographie** : anomalies de la cinétique
+  - **Coronarographie** : intérêt diagnostique (cartographie des lésions : mono, bi, ou tritronculaire), thérapeutique (angioplastie/ pose de stent)
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- Clinique : douleur, constantes (TA, Pouls, T°, FR), auscultation cardiaque et pulmonaire 2 à 3 fois/j, examen complet
+- Paraclinique : ECG, échocardiographie, enzymes, hémogramme, glycémie
+
+##### 3.2. Modalités évolutives
+- Favorable : sous traitement précoce et adapté
+- Défavorable vers les complications
+  - **Complications aiguës** : dominées par le risque de mort subite++
+    - **Complications hémodynamiques**
+      - Insuffisance cardiaque aiguë par insuffisance ventriculaire gauche (avec OAP marqué) puis globale (IVG + IVD) : classification de Killip ++
+      - Collapsus et choc cardiogénique : plus rare et de mauvais pronostic
+      - Arrêt circulatoire
+      - Complications électriques
+      - Troubles du rythme auriculaires (fibrillation, flutter, tachycardie), ventriculaires (TV, FV), jonctionnels
+      - Troubles de la conduction (auriculo-ventriculaires, intra-ventriculaires)
+    - Complications mécaniques : CIV par rupture de septum interventriculaire ; dissociation électromécanique par rupture paroi libre du VG ; IM aiguë par rupture de cordage
+    - Complications thrombo-emboliques : embolies artérielles, phlébites
+    - Péricardites aiguës
+  - **Complications tardives**
+    - Insuffisance cardiaque chronique
+    - Anévrysme ventriculaire gauche
+    - Péricardite tardive (syndrome de Dressler)
+    - Syndrome épaule-main (douloureux du MS) : neuro-algodystrophie associant périarthrite scapulo-humérale à des troubles trophiques, et phénomènes vasomoteurs de la main
+    - Récidive d’IDM
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- ==Formes atypiques== (fréquentes) : forme indolore avec découverte systématique à l’ECG, ou par une complication, formes digestives
+- **Formes syncopales** : souvent dues à des TDR ou TDC
+
+#### 2. Formes topographiques
+- Antérieur : V1, V2
+- Septal : V3
+- Apical : V4
+- Inférieur : DII, DIII, AVF
+- Postérieur : V7, V8, V9
+- Latéral D1, AVL (= latéral haut), V5, V6 (= latéral bas)
+
+L’atteinte concerne généralement plusieurs territoires : antéro septal, antéro-septo-apical, antéro-septo-apico-latéral (antérieur étendu) …
+
+#### 3. SCA sans sus décalage persistant de ST
+- **Angor instable** : douleur angineuse non ou mal calmée par trinitrine, troponine normale
+  - ==Angor de novo== (apparition récente < 6 semaines)
+  - **Angor post infarctus** : 2 semaines après un IDM
+  - **Angor de Prinzmetal** : spasme coronaire ; sus décalage transitoire de ST pendant la crise
+  - **Angor aggravé ou crescendo**
+- **Infarctus sans onde Q** : douleur angineuse + élévation troponine sans sus décalage ST
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Clinique** : douleur angineuse résistante à la trinitrine
+- **Paraclinique** : ECG, troponine, dosages enzymatiques
+
+### 2. Diagnostic différentiel
+
+devant syndrome douloureux thoracique aigu, éliminer
+
+- **Angor stable** : douleur angineuse à l’effort, cédant à l’arrêt de l’effort et à la trinitrine
+- **Syndromes douloureux extra-coronariens**
+  - **Péricardite aiguë** : dyspnée + toux sèche + douleur précordiale calmée par l’antéflexion ; ECG et écho-cœur posent le diagnostic
+  - **Embolie pulmonaire** : contexte d’alitement prolongé, clinique : douleur basithoracique + dyspnée + toux sèche ou ramenant des crachats hémoptoïques ; PC : DD, Angio-TDM thoracique multibarettes, angiographie
+  - **Dissection de l’aorte** : douleur thoracique, asymétrie des pouls, souffle diastolique d’IAo ; artériographie pose le diagnostic
+- **Urgences de Mondor**
+  - **Pancréatite aiguë** : Douleur épigastrique intense transfixiante, lipasémie ˃ 3N, TDM posent diagnostic
+  - **Crise ulcéreuse hyperalgique** : syndrome ulcéreux, FOGD pose diagnostic
+
+### 3. Diagnostic étiologique
+- **Athérosclérose +++ 95% des cas**
+  - FDR non modifiables
+    - Âge ˃ 45 ans chez l’homme, ˃ 55 ans chez la femme
+    - Sexe masculin
+    - Hérédité : maladie coronarienne précoce chez parent 1er degré
+  - FDR modifiables : HTA, obésité, diabète, tabac, sédentarité, stress, dyslipidémie
+- **Autres causes**
+  - Coronarite ostiale syphilitique
+  - Anomalies congénitales des artères coronaires
+  - Dissection des coronaires : maladie de Marfan, maladie d’Ehlers Danlos
+  - Embolies coronaires
+  - Traumatisme
+  - Iatrogènes : après coronarographie ou post-opératoire
+  - Vascularites et connectivites : PAN, artérite temporale, maladie de Takayasu sclérodermie, PR, lupus, SAPL
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Reperméabiliser l’artère le plus rapidement possible +++
+- Soulager la douleur
+- Éviter et traiter les complications, éviter les récidives
+
+#### 1.2. Moyens et méthodes
+- **Mise en condition**
+  - Hospitalisation sans délais en USIC, oxygénothérapie, 2VVP, scope, SpO2
+  - Repos strict au lit
+- **Moyens médicaux de reperfusion** : Thrombolytiques : (dans les 12h)
+  - **Molécules** : ==Streptokinase== : ampoule 1,5 MUI à la PSE ou dans 250cc de SGI à faire passer en 1 à 2h ; ==Altéplase== ; ==Ténectéplase==
+  - **Surveillance du traitement** : dosage du fibrinogène, TCA du fait du risque hémorragique
+- **Autres moyens**
+  - **Anti-thrombotiques**
+    - **Antiagrégants plaquettaires** : aspirine, clopidogrel
+    - **Anticoagulants** : HNF, HBPM, AVK, nouveaux ATC injectables (bivaluridine, fondaparinux)
+  - **Bêta-bloquants** : Aténolol, Bisoprolol
+  - **IEC** : Captopril, Ramipril
+  - **Statines** : Pravastatine, Simvastatine
+  - Dérivés nitrées, inhibiteurs calciques, diurétiques
+  - Antalgiques majeurs (morphine : 4 à 8 mg en IV renouvelable), anxiolytiques, IPP
+- **Moyens instrumentaux** : ==angioplastie coronaire + pose de stent== : possible même après H12
+- **Moyens chirurgicaux** : pontage aorto-coronaire
+
+#### 1.3. Indications
+- **SCA ST +**
+  - Angioplastie primaire en 1ère intention si
+    - Délai entre diagnostic et traitement estimé < 120 mn
+    - CI, ou échec à la thrombolyse
+    - En cas d’arrêt cardio-respiratoire, et en cas de doute diagnostique
+  - Thrombolyse en 1ère intention si angioplastie non réalisable dans les 2h après le diagnostic
+  - Dans tous les cas
+    - Associer les autres moyens : mise en condition + morphine, AAP, ATC, BB, IEC, statines fortes doses, IPP, anxiolytiques, réadaptation cardiaque précoce…
+    - Coronarographie pour angioplastie avec mise en place d’un stent
+- **SCA ST –**
+  - Revascularisation myocardique par angioplastie ou pontage ; aucune indication à la thrombolyse
+  - Ordonnance de sortie
+    - Bêta-bloquants
+    - AAP : double anti agrégation plaquettaire : aspirine + clopidogrel
+    - Statines
+    - IEC
+    - Correction des FDRCV
+- **Traitement adéquat des complications**
+
+### 2. Prévention
+
+lutte contre les facteurs de risque cardio-vasculaire
+
+- Activité physique régulière
+- Contrôle HTA
+- Équilibre du diabète
+- Contrôle dyslipidémie
+- Arrêt du tabac, régime pauvre en graisse
+
+**NB**
+
+- Insuffisance coronarienne : incapacité aiguë ou chronique d’une ou de plusieurs artères coronaires à assurer un débit correspondant aux besoins du myocarde.
+- Angine de poitrine = angor : expression douloureuse d’une anoxie paroxystique due au déséquilibre entre la perfusion et les besoins en oxygène du myocarde (angor instable, angor stable)
+- IDM = nécrose de nature ischémique atteignant le plus souvent la paroi libre du ventricule gauche et dont la taille atteint au moins 2 cm2
+
+*Lire - Cours Pr S.A. Bâ : 2018, 2019 - KB ECN cardio 2018 ++++*

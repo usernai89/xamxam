@@ -1,93 +1,188 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 TOR MAL DE POTT » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie
-II- SIGNES
-  II.1- TDD : mal de Pott dorso-lombaire de l'adulte jeune à la phase d'état
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Mal de Pott lombaire de l’adulte jeune immunocompétent
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Bilan d’évolutivité
+    4. Évolution
+  B. Formes cliniques
+    1. Formes topographiques
+    2. Formes selon le terrain
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+  2. Traitement préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Mal de Pott== : ==spondylodiscite tuberculeuse== : atteinte du ==disque intervertébral== et des ==deux corps vertébraux adjacents== par le ==bacille de Koch==.
-### I.2- Intérêt
-- ==La plus fréquente des tuberculoses ostéo-articulaires== ; fréquent en Afrique (==VIH==).
-- Gravité : ==compression médullaire== (==paraplégie pottique==), ==déformations== (gibbosité).
-- Diagnostic : ==IRM==, preuve bactériologique ou histologique ; traitement ==antituberculeux== prolongé.
-### I.3- Physiopathologie
-- Dissémination ==hématogène== → ==corps vertébral== (partie antérieure) → ==disque== → vertèbre voisine ; ==caséum==, ==abcès froids== paravertébraux qui migrent (==psoas==), tassement antérieur → ==cyphose==.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : mal de Pott dorso-lombaire de l'adulte jeune
-#### II.1.1- Clinique
-- Signes fonctionnels : ==rachialgies== d'installation ==progressive==, d'abord mécaniques puis ==inflammatoires== (nocturnes), ==douleurs radiculaires== en ceinture.
-- Signes généraux : ==fébricule vespérale==, ==sueurs nocturnes==, ==amaigrissement==, asthénie.
-- Signes physiques :
-  - ==raideur rachidienne== segmentaire (l'enfant ramasse un objet en pliant les genoux), contracture paravertébrale ;
-  - ==douleur à la pression des épineuses== ; ==gibbosité== médiane, angulaire ;
-  - ==abcès froid== : tuméfaction fluctuante, sans signe inflammatoire (fosse iliaque, triangle de Scarpa, région lombaire) ;
-  - examen ==neurologique== : syndrome lésionnel et sous-lésionnel (déficit moteur, réflexes vifs, ==signe de Babinski==, niveau sensitif, ==troubles sphinctériens==).
-- Recherche d'un contage, d'une autre localisation (poumon, ganglions).
-#### II.1.2- Paraclinique
-- Biologie : ==VS== et CRP élevées, ==IDR à la tuberculine== positive, ==sérologie VIH==.
-- ==Radiographies== (signes tardifs) : ==pincement discal==, ==érosion des plateaux==, ==géodes en miroir==, ==tassement cunéiforme antérieur==, ==image en fuseau== paravertébrale (abcès).
-- ==IRM== (examen de choix, précoce) : atteinte disco-vertébrale, ==abcès==, ==épidurite==, ==compression médullaire== ; scanner : séquestres, guide la ponction.
-- Preuve : ==ponction-biopsie disco-vertébrale== ou ponction d'abcès : ==BAAR==, ==GeneXpert==, culture ; histologie : ==granulome avec nécrose caséeuse== ; radiographie du thorax, recherche de BK dans les crachats.
-#### II.1.3- Évolution
-- Sous traitement : guérison avec ==bloc vertébral== (fusion).
-- Sans traitement : extension, ==abcès== fistulisés, ==cyphose== majeure, ==paraplégie== (précoce par abcès ou épidurite : réversible ; tardive par déformation : fixée), insuffisance respiratoire, décès.
+### 1. Définition
 
-### II.2- Formes cliniques
-- Topographiques : ==dorsale== (la plus fréquente, risque médullaire), lombaire (abcès du psoas, ==psoïtis==), ==cervicale== et sous-occipitale (torticolis, abcès rétropharyngé, risque vital), atteinte de l'arc postérieur, formes ==multifocales==.
-- Selon le terrain : ==enfant== (déformations évolutives avec la croissance), ==VIH== (formes multifocales), sujet âgé.
-- Formes révélées par une ==compression médullaire== ou un abcès.
+C’est une spondylodiscite tuberculeuse : infection des corps vertébraux et des disques intervertébraux par le BK le plus souvent par dissémination hématogène
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- Rachialgies inflammatoires + signes généraux + ==atteinte disco-vertébrale== à l'imagerie + ==preuve bactériologique ou histologique== (ou forte présomption en zone d'endémie).
-### III.2- Diagnostic différentiel
-- ==Spondylodiscites à germes banals== (staphylocoque : début aigu, fièvre élevée), ==brucellose==, salmonelles (==drépanocytaire==).
-- ==Métastases vertébrales== et ==myélome== : ==disque respecté==.
-- ==Spondylarthrite ankylosante==, hernie discale, ostéoporose (tassement), maladie de Scheuermann.
+### 2. Intérêt
+- **Épidémiologique** : localisation la plus fréquente de la tuberculose ostéo-articulaire, en recrudescence avec l’avènement du VIH-SIDA
+- **Diagnostique** : diagnostic difficile, souvent tardif +++ ; apport imagerie (IRM)
+- **Pronostique** : ==urgence diagnostique et thérapeutique== grave par ses complications nerveuses et séquelles (déformations)
+- **Thérapeutique** : curatif par la chimiothérapie antituberculeuse, mais surtout préventive par la vaccination BCG et traitement correct des PIT
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Stériliser le foyer==, ==lever la compression médullaire==, prévenir et corriger les ==déformations==.
-### IV.2- Moyens
-- ==Antituberculeux== : 2 mois de rifampicine, isoniazide, pyrazinamide, éthambutol, puis rifampicine + isoniazide ; durée totale ==prolongée (9 à 12 mois)== pour l'atteinte ostéo-articulaire.
-- ==Immobilisation== : repos, ==corset== ; antalgiques ; ==rééducation== ; prévention des escarres et des thromboses chez le paraplégique ; traitement du VIH.
-- ==Chirurgie== : ==drainage des abcès==, ==décompression médullaire== (laminectomie ou abord antérieur avec curetage et ==greffe==), ==stabilisation== (ostéosynthèse), correction des cyphoses.
-### IV.3- Indications
-- Forme non compliquée : ==antituberculeux + corset==.
-- ==Troubles neurologiques== sévères ou s'aggravant, ==abcès volumineux==, ==instabilité== ou cyphose importante, échec du traitement médical : ==chirurgie== associée.
+## II. SIGNES
 
-## V- CONCLUSION
-- Le mal de Pott est une spondylodiscite tuberculeuse à évoquer devant toute rachialgie chronique fébrile en zone d'endémie.
-- L'IRM le montre tôt ; le traitement antituberculeux prolongé, associé au corset et parfois à la chirurgie, évite la paraplégie et la gibbosité.
+### A. TDD : Mal de Pott lombaire de l’adulte jeune immunocompétent
 
-@@explications
-## L'idée en mots simples
-Le bacille de la tuberculose ronge un disque et les deux vertèbres voisines. Les vertèbres s'écrasent vers l'avant (bosse dans le dos), du pus froid se collecte et peut comprimer la moelle : les jambes se paralysent.
+#### 1. Signes cliniques
+- **Signes fonctionnels**
+  - **Lombalgies**
+    - D’allure mécanique au début, avec douleurs impulsives (augmentées par hyperpression abdominale, toux, effort, défécation), calmées par le repos
+    - D’allure inflammatoire ensuite : avec douleurs permanentes, à recrudescence nocturne, d’aggravation progressive, majorée par la marche, peu ou pas soulagée par le repos et les AA habituels
+  - ==Impotence fonctionnelle== en fin de journée avec attitude guindée
+- **Signes généraux** : AEG, fébricule vespéro-nocturne
+- **Signes physiques**
+  - ==Raideur== ==rachidienne lombaire== avec contracture invincible des muscles paravertébraux limitant les mouvements
+  - ==Signe de la sonnette==, douleur exquise provoquée à la pression des apophyses épineuses lombaire
+  - **Abcès froids** : tuméfactions indolores, rénitentes, paraspinales le long de la gaine du psoas, pouvant migrer vers l’arcade crural des 2 côtés réalisant des masses collectées à la fosse iliaque, fermes, puis molles, tendant à la fistulisation
 
-## Le signe radiologique à retenir
-Infection = le disque est atteint (pincé). Cancer = le disque est respecté.
+#### 2. Signes paracliniques
 
-## Les pièges
-- Un abcès « froid » de l'aine sans fièvre peut venir de la colonne (il a coulé le long du psoas).
-- Une paraplégie récente sur mal de Pott peut régresser sous traitement : il faut agir vite.
-- Teste le VIH.
+##### 2.1. Biologie
+- **Orientation : SIBNS** : Hyperleucocytose avec hyperlymphocytose, VS accélérée, CRP +
+- **En rapport avec la tuberculose**
+  - ==IDRT== positive : induration > 8 mm/ ==détection INF== γ (TB SPOT, Quantiferon TB)
+  - **Bactériologie** : ponction abcès
+    - Examen direct avec coloration de Ziehl-Nielsen : rarement positif / mise en évidence bacilles acido-alcoolo-résistants (BAAR)
+    - Culture sur milieu de Löwenstein-Jensen
+    - PCR / GeneXpert : plus sensible
+- **Terrain** : SRV proposée au patient
 
-## Lien avec tes cours
-M1 S7 · Traumatologie-orthopédie : « Tuberculose ostéo-articulaire » ; M2 S9 · Neurochirurgie : « Compression médullaire lente et queue de cheval » ; M1 S7 · Pneumologie : « Tuberculose : traitement ».
+##### 2.2. Imagerie
+- **Radio standard du rachis (lombaire+++) face & profil** : à répéter car peut être normale au début
+  - Pincement discal
+  - Lésions destructrices : érosion sous chondrale de 2 corps vertébraux adjacents, géodes en miroir
+  - Épaississement des parties molles et images en fuseaux (abcès paravertébral)
+- **IRM** : plus performant, permet le diagnostic précoce, et diagnostic topographique précis
+  - Hyposignal en T1 et hypersignal en T2
+  - Selon l’ancienneté, on peut voir ou non un pincement discal, un élargissement de l’espace intervertébral est évocateur d’un abcès discal, recherche aussi une inflammation des parties molles, et des signes de compression radiculaire/ spinale
+- **Autres** : TDM (si IRM indisponible, permet aussi une ponction scanno-guidée), échographie (ponction échoguidée d’abcès), scintigraphie
+
+##### 2.3. Histologie
+
+après ponction biopsie vertébrale : granulome épithélioïde gigantocellulaire centré de nécrose caséeuse
+
+#### 3. Bilan d’évolutivité
+- **Clinique** : examen clinique complet : pleuro-pulmonaire, spléno-ganglionnaire, cardiaque, digestif, neurologique, locomoteur (coxalgie), urogénital à la recherche de signes évocateurs
+- **Paraclinique**
+  - **Radiographie thorax**
+  - ==FO== (tubercules de Bouchut), ==PL== (méningite lymphocytaire avec hypoglycorachie)
+  - ==Bilan== ==cardiaque==, ==rénal== (ECBU, UIV), ==hépatique==
+  - ==Échographie abdominale== (rein, foie)
+  - **Radio ostéo-articulaire**
+  - **PCR** : crachats, sang, liquide pleural, péritonéal, urines
+
+#### 4. Évolution
+
+##### 4.1. Éléments de surveillance
+- **Clinique** : constantes (poids et T° ++), SF, SP, examen neurologique
+- **Paraclinique** : NFS, VS, bactériologie si (+), hémocultures, Rx du rachis lombaire
+
+##### 4.2. Modalités évolutives
+- Sous traitement adéquat et précoce, évolution favorable
+- Ailleurs les complications sont possibles
+  - **Atteinte neurologique par compression radiculaire ou médullaire**
+    - SF : radiculalgies uni ou bilatérales (cruralgies, sciatalgies)
+    - Paralysies spasmodiques, ou flasques ; syndrome de la queue de cheval (paralysie flasque + anesthésie en selle + troubles sphinctériens)
+  - **Fistulisation des abcès** : avec possibilité de surinfections, ouverture au poumon et au médiastin, sepsis++ (hémocultures)
+  - **Séquelles** : douleurs résiduelles, déformations vertébrales +++ (gibbosité, cyphose…)
+
+### B. Formes cliniques
+
+#### 1. Formes topographiques
+- **Mal de Pott dorsal** : fréquent, dorsalgies irradiant en ceinture, déformations (poitrine de poulet et thorax en polichinelle), risque de paraplégies+++
+- **Mal de Pott cervical et sous-occipital** : rare, cervicalgies, ou cervico-brachialgies, attitude en torticolis, abcès au creux sus claviculaire
+- **Autres** : Mal de Pott dorso-lombaire, Mal de Pott lombo-sacrée, Mal de Pott à foyers multiples
+
+#### 2. Formes selon le terrain
+- **Enfant** : atteintes volontiers plurivertébrales, déformations +++
+- **Sujet âgé** : forme habituellement torpide, noyée dans un contexte d’arthrose et d’ostéoporose, AEG importante
+- **Sujet immunodéprimé** : évolution beaucoup plus rapide et tendance à la fistulisation, tuberculose multifocale, IDRT : anergie
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Épidémiologique** : terrain d’immunodépression++, absence de vaccination au BCG, notion de contage, ATCD tuberculose
+- **Clinique** : SG, SF et SP
+- **Paraclinique** : IDRT phlycténulaire, Rx- IRM, bactériologie, histologie
+
+### 2. Diagnostic différentiel
+- **Spondylodiscites infectieuses non tuberculeuses**
+  - À germes spécifiques : spondylodiscite typhique, brucellienne, syphilitique
+  - À germes non spécifiques : Staphylocoque, Streptocoque…
+  - Spondylodiscites : mycosiques, parasitaires, virales
+- **Spondylodiscites inflammatoires** : PR, discopathie microcristalline, spondylarthrite ankylosante
+- **Néoplasie vertébrale** : primitive ou métastatique (cancers ostéophiles : poumon, prostate, rein, sein, thyroïde…)
+
+### 3. Diagnostic étiologique
+- **Germe** : BK : BAAR
+- **Porte d’entrée** : secondaire à une localisation pulmonaire ou ganglionnaire, la diffusion se faisant par voie hématogène
+- **Terrain** : absence de vaccination, immunodépression, transplantés
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Stabiliser le foyer infectieux
+- Prévenir/ traiter les complications
+
+#### 1.2. Moyens
+
+##### 1.2.1. Moyens médicaux
+- **Chimiothérapie antituberculeuse** : après bilan pré-thérapeutique : fonctions rénale et hépatique, uricémie, examen ophtalmologique
+  - Isoniazide (H) : 5mg/kg/j : toxicité hépatique, risque de polynévrite
+  - Rifampicine (R) : 10 mg/kg/j : toxicité hépatique
+  - Éthambutol (E) : 15 mg/kg/j : risque de névrite optique rétrobulbaire
+  - Pyrazinamide (Z) : 30 mg/kg/j : toxicité hépatique
+
+Schéma thérapeutique : RHZE pendant 2 mois puis RH pendant 4 à 6 mois avec une surveillance rigoureuse de l’observance du traitement et de la survenue d’effets secondaires
+
+- **Moyens adjuvants** : repos avec régime hypocalorique et hydratation suffisante, vitaminothérapie B, antalgique
+
+##### 1.2.2. Orthopédiques
+
+lombostat, corset, minerve, coquille plâtrée
+
+##### 1.2.3. Chirurgie
+
+évacuation des abcès volumineux + biopsie ; ostéosynthèse de stabilisation, laminectomie
+
+##### 1.2.4. Kinésithérapie
+
+#### 1.3. Indications
+- Traitement médical toujours de mise : 2 RHZE puis 4 RH + adjuvants
+- Traitement orthopédique
+  - Pott dorsal ou lombaire : immobilisation par lombostat ou corset
+  - Pott cervical : minerve
+- Chirurgie : est indiquée
+  - Complications nerveuses invalidantes
+  - Abcès intarissables
+- La rééducation : essentielle
+  - Débuter après la phase inflammatoire ou après immobilisation dans les formes destructrices
+  - Réhabilitation socioprofessionnelle
+
+### 2. Traitement préventif
+- Prévention primaire : vaccination BCG
+- Prévention secondaire : traitement correct du foyer pulmonaire, dépistage sujets à risque
+- Prévention tertiaire : PEC des complications
+
+*Lire - KB ECN - Cours TOR FAC - Thèse Mal de Pott (net)*

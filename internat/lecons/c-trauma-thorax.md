@@ -1,96 +1,214 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 TOR TRAUMATISMES DU THORAX » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie
-II- SIGNES
-  II.1- TDD : traumatisme fermé du thorax avec hémopneumothorax
-    II.1.1- Bilan initial et gestes d'urgence
-    II.1.2- Clinique
-    II.1.3- Paraclinique
-    II.1.4- Évolution
-  II.2- Formes anatomo-cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Traumatisme fermé isolé du thorax chez un sujet jeune avec hémo- pneumothorax comme seule anomalie
+    1. Signes clinique
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Formes anatomiques
+    2. Formes associées
+    3. Formes selon le terrain : sujet âgé
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens
+  3. Indications
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Traumatismes du thorax== : lésions de la ==paroi== et/ou du ==contenu thoracique== (plèvre, poumon, cœur, gros vaisseaux, diaphragme) ; ==fermés== (contusions) ou ==ouverts== (plaies).
-### I.2- Intérêt
-- Fréquents (==accidents de la voie publique==, agressions par ==arme blanche==) ; un quart des décès par traumatisme.
-- Deux détresses : ==respiratoire== et ==circulatoire== ; la plupart se traitent par des gestes simples : ==oxygène==, ==analgésie==, ==drainage thoracique==.
-### I.3- Physiopathologie
-- ==Hypoxie== : douleur (hypoventilation, encombrement), ==volet costal== (respiration paradoxale), épanchements, ==contusion pulmonaire==.
-- ==Détresse circulatoire== : hémorragie (==hémothorax==), ==pneumothorax compressif==, ==tamponnade==.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : traumatisme fermé avec hémopneumothorax
-#### II.1.1- Bilan initial et gestes d'urgence
-- Recherche des détresses : ==polypnée==, cyanose, tirage, ==saturation== ; pouls, tension, signes de choc ; conscience.
-- Gestes : ==liberté des voies aériennes==, ==oxygène==, ==deux voies veineuses==, remplissage, antalgiques ; ==exsufflation à l'aiguille== d'un pneumothorax compressif ; pansement d'une plaie soufflante.
-#### II.1.2- Clinique
-- Signes fonctionnels : ==douleur thoracique== augmentée par la respiration et la toux, ==dyspnée==, hémoptysie.
-- Inspection : ecchymoses, ==respiration paradoxale==, asymétrie, plaie, ==turgescence des jugulaires==.
-- Palpation : ==douleur exquise costale==, ==emphysème sous-cutané== (crépitation neigeuse).
-- Percussion et auscultation : ==tympanisme== et silence (==pneumothorax==) ; ==matité== et abolition du murmure (==hémothorax==) ; bruits du cœur assourdis.
-- Lésions associées : crâne, ==abdomen== (rate, foie sous les côtes basses), rachis, membres.
-#### II.1.3- Paraclinique
-- ==Radiographie du thorax== : fractures de côtes, ==décollement pleural==, niveau liquide, opacités de contusion, ==élargissement du médiastin==, coupole.
-- ==Échographie== (FAST étendue) : épanchement pleural et ==péricardique==, pneumothorax.
-- ==Scanner thoracique injecté== (malade stable) : bilan complet (contusion, ==aorte==, diaphragme).
-- ==ECG==, ==troponine== (contusion myocardique), gaz du sang, numération, groupe sanguin.
-#### II.1.4- Évolution
-- Favorable après drainage ; complications : ==encombrement== et ==pneumopathie==, ==détresse respiratoire aiguë==, ==hémothorax caillotté==, ==pyothorax==, séquelles (pachypleurite, douleurs).
+### 1. Définition
 
-### II.2- Formes anatomo-cliniques
-- ==Fractures de côtes== : simples ; des ==1res côtes== (traumatisme violent : vaisseaux) ; des ==côtes basses== (rate, foie, rein).
-- ==Volet costal== (deux foyers sur au moins trois côtes) : ==respiration paradoxale==.
-- ==Pneumothorax compressif== : détresse, tympanisme, ==déviation trachéale==, jugulaires turgescentes : ==exsufflation immédiate==.
-- ==Hémothorax massif== (plus de 1 500 mL d'emblée) : choc ; ==thoracotomie==.
-- ==Contusion pulmonaire== : hypoxémie croissante, opacités alvéolaires.
-- ==Tamponnade== (plaie du cœur) : ==triade de Beck== (hypotension, jugulaires turgescentes, bruits assourdis).
-- ==Rupture de l'isthme aortique== (décélération) : médiastin élargi ; ==rupture trachéo-bronchique== (emphysème, bullage persistant) ; ==rupture du diaphragme== ; contusion myocardique.
-- ==Plaies thoraciques== : pénétrantes, ==soufflantes==, thoraco-abdominales, de l'==aire cardiaque==.
+Ensemble des lésions traumatiques de la cage thoracique et ou de son contenu par un agent vulnérant ou contondant, avec ou sans communication avec le milieu extérieur
 
-## III- DIAGNOSTIC
-- Positif : contexte + examen + ==radiographie== ou scanner.
-- De gravité : détresse respiratoire ou circulatoire, lésions associées, terrain (sujet âgé, insuffisant respiratoire).
-- Différentiel du choc : hémorragie abdominale, tamponnade, pneumothorax compressif, choc spinal.
+### 2. Intérêt
+- **Épidémiologique** : urgence médico-chirurgicale, fréquente liée surtout aux AVP/ contexte de polytraumatisme
+- **Pronostique** : grave pouvant engager le PV (lésion des organes nobles), ou PF (insuffisance respiratoire chronique)
+- **Thérapeutique** : drainage thoracique salvateur dans certains cas
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Rétablir la ventilation et l'hémodynamique==, ==évacuer les épanchements==, ==calmer la douleur==, traiter les lésions, prévenir les complications.
-### IV.2- Moyens
-- Médicaux : ==oxygène==, ==analgésie== (morphine, blocs intercostaux, péridurale), ==kinésithérapie respiratoire==, ventilation non invasive ou ==intubation==, remplissage, ==transfusion==, antibiotiques (plaies), prévention antitétanique.
-- ==Drainage thoracique== (4e-5e espace intercostal, ligne axillaire moyenne), ==péricardocentèse==.
-- Chirurgicaux : ==thoracotomie d'hémostase==, suture pulmonaire ou cardiaque, ostéosynthèse costale, réparation du diaphragme, ==endoprothèse aortique==.
-### IV.3- Indications
-- Fractures de côtes simples : ==antalgiques + kinésithérapie==.
-- Volet costal : analgésie, ventilation (stabilisation pneumatique) ± ostéosynthèse.
-- ==Pneumothorax et hémothorax== : ==drainage==.
-- ==Thoracotomie== : hémothorax de plus de ==1 500 mL== d'emblée ou débit supérieur à ==200-300 mL/heure==, tamponnade, plaie du cœur, bullage massif.
-- Rupture de l'isthme : endoprothèse ; rupture diaphragmatique : suture.
+## II. SIGNES
 
-## V- CONCLUSION
-- Les traumatismes du thorax tuent par hypoxie et hémorragie ; l'examen clinique et la radiographie suffisent souvent à poser les indications.
-- Oxygène, analgésie et drainage thoracique règlent la majorité des cas ; la thoracotomie est réservée aux hémorragies massives et aux lésions cardiaques ou vasculaires.
+### A. TDD : Traumatisme fermé isolé du thorax chez un sujet jeune avec hémo- pneumothorax comme seule anomalie
 
-@@explications
-## L'idée en mots simples
-Le thorax contient la pompe (cœur) et les soufflets (poumons). Après un choc, de l'air ou du sang peuvent remplir la plèvre et écraser le poumon ; parfois l'air sous pression écrase aussi le cœur. Un drain ou une aiguille sauvent alors la vie.
+#### 1. Signes clinique
+- Patient qui au décours d’un accident de la voie publique présente
+  - Syndrome de détresse respiratoire aiguë : polypnée ou bradypnée ou gasp, cyanose, signes de lutte ventilatoire (tirage sus-sternal et intercostale, balancement thoraco-abdominale, battement des ailes du nez) parole impossible
+  - État de choc : chute de la TA, tachycardie, pouls filant, marbrures, extrémités froides et cyanosées, oligurie, troubles de la conscience…
+- Devant ce tableau la prise en charge en urgence doit débuter
+  - Hospitaliser le patient
+  - Mise en condition : libération des VAS + oxygénation par voie nasale, VV de gros calibre, SU, SNG
+  - Remplissage vasculaire
+  - Bilan biologique d’urgence : NFS, GSRh, bilan hémostase (TP, TCK, plaquettes), IS, GDS, urée-créatininémie, bilan hépatique
+  - Transfusion iso-groupe iso-rhésus si nécessaire (après résultats groupage)
 
-## À ne pas attendre
-Détresse + un côté tympanique et silencieux + jugulaires gonflées = pneumothorax compressif : aiguille tout de suite, sans radio.
+Une fois le patient stabilisé on procède à l’examen clinique
 
-## Les pièges
-- Des côtes basses cassées font chercher une rate ou un foie rompus.
-- La douleur empêche de tousser : sans antalgiques, le blessé s'encombre et fait une pneumopathie.
-- Une plaie entre les mamelons est une plaie du cœur jusqu'à preuve du contraire.
+##### 1.1. Interrogatoire
+- **Traumatisme** : date, heure, lieu, circonstances et mécanismes
+- **Traumatisé**
+  - État civil, antécédents pathologiques médico-chirurgicaux (diabète…), mode de vie (tabagisme, éthylisme), statut vaccinal antitétanique, prise médicamenteuse (anticoagulant…), heure du dernier repas, ramassage, transport, soins reçus
+  - Signes fonctionnels : douleur thoracique, toux, hémoptysie, dyspnée
 
-## Lien avec tes cours
-L3 S6 · Sémiologie chirurgicale : « Traumatismes du thorax » ; M1 S8 · Urgences : « Traumatisme du thorax », « Détresse respiratoire aiguë : conduite à tenir ».
+##### 1.2. Examen physique
+- **Examen pleuro-pulmonaire** : bilatéral et comparatif
+  - Inspection : asymétrie du thorax, immobilité du thorax, éraflures, ecchymose, hématome…
+  - Palpation : douleur exquise, diminution des vibrations vocales
+  - Percussion : matité basale à limite supérieure nette surmontée d’un tympanisme
+  - Auscultation : abolition du murmure vésiculaire
+- **Examen physique complet** : élimine une lésion associée
+
+#### 2. Signes paracliniques
+
+##### 2.1. Imagerie
+- **Radio thoracique** : au lit du malade, clichés F/P
+  - Opacité basale à limite supérieure nette horizontale surmontée d’une hyperclarté périphérique avasculaire
+  - Recherche de lésions associées : pariétales, médiastinales
+- **TDM** : plus sensible que la Radio
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : constantes, conscience, douleur, examen clinique répété
+- **Paraclinique** : Radio thorax, NFS, IS, GDS
+
+##### 3.2. Modalités évolutives
+- **Évolution favorable** : sous traitement précoce et adapté
+- **Évolution défavorable** : survenue de complications
+  - **Immédiates**
+    - Décès par détresse respiratoire aiguë ou cardiovasculaire (choc hypovolémique)
+    - Épanchement pleural compressif du cœur avec gêne au retour veineux et de la contractilité cardiaque
+    - Coagulation d’épanchement pleural devenant impossible à drainer
+    - Infection
+  - **À distance** : insuffisance respiratoire chronique qui peut être minimisé par une kinésithérapie précoce
+
+### B. Formes cliniques
+
+#### 1. Formes anatomiques
+
+##### 1.1. Lésions pariétales
+- **Plaie de poitrine**
+  - Dans le cadre des traumatismes ouverts du thorax
+  - Mécanismes : armes blanches, armes à feu, effraction de la paroi par une ou des côtes brisées
+  - Clinique : pneumothorax suffocant
+- **Le volet costal**
+  - Fracture intéressant au moins 3 étages costaux superposés avec au moins 2 traits de fracture chacun, entrainant une désolidarisation d’un segment thoracique du reste de la cage
+  - Clinique : respiration paradoxale avec soulèvement du volet à l’expiration et enfoncement à l’inspiration, douleur, dyspnée
+  - Radiographie : précise le type, les traits de fracture, la variété anatomique (antérieur, latéral, postérieur), la fibroscopie bronchique est systématique si volet antérieur
+  - Évolution : le plus souvent favorable, mais possibilité de complications (hémothorax, pneumothorax suffocant, contusions pulmonaires, encombrement bronchique)
+- **Fracture simple de côte**
+  - Clinique : asymptomatique ou douleur vive exagérée par la toux, l’inspiration profonde et la palpation
+  - Radiographie : trait de fracture et complications pleurales
+  - Les fractures des premières côtes exposent à la détresse respiratoire et aux lésions vasculaires médiastinales
+  - Les fractures des cotes basses : Elles peuvent être associées à des lésions abdominales (lésions des parenchymes hépatique et splénique), ou diaphragmatiques
+- **Fracture sternale**
+  - Clinique : douleur en regard du sternum, dépression en marche d’escalier
+  - Radiographie : montre le trait de fracture.
+- **Rupture diaphragmatique** : communication entre le thorax et l’abdomen par rupture du diaphragme consécutive à une hyperpression abdominale
+  - Clinique : douleur thoracique, insuffisance respiratoire aiguë, bruits hydro-aériques thoraciques à l’auscultation par ascension des viscères abdominaux avec risque de strangulation
+  - Radiographie : niveaux hydro-aériques intra thoraciques
+
+##### 1.2. Lésions pleurales : Épanchements pleuraux
+- **Hémothorax**
+  - Clinique : abolition VV, matité hydrique déclive à concavité supérieure se prolongeant vers la ligne axillaire, abolition du MV
+  - Radiographie : opacité dense homogène à limite supérieure nette se prolongeant vers la ligne axillaire
+  - La ponction pleurale à l’aiguille fine confirme le diagnostic
+- **Pneumothorax**
+  - Douleur thoracique : uni ou bilatéral, dyspnée, toux, abolition des VV, tympanisme, et diminution voire abolition du MV
+  - Radiographie : hyperclarté périphérique avasculaire
+
+##### 1.3. Lésions viscérales
+- **Contusion pulmonaire**
+  - Clinique : syndrome de condensation pulmonaire associé à une hémoptysie
+  - Paraclinique : la radiographie est peu sensible, la TDM plus sensible montre la lésion
+- **Rupture trachéo-bronchique**
+  - Mécanisme : chocs violents antéropostérieurs avec enfoncement du sternum jusqu’au rachis, hyperextension du cou et de la tête avec traction violente sur la trachée et les traumatismes à glotte fermée
+  - Clinique : pneumothorax suffocant associé à un emphysème basi-cervical, parfois hémoptysie
+  - Fibroscopie bronchique : topographie et caractéristiques de la lésion
+- **Contusion cardiaque**
+  - Rare grave et rapidement mortel
+  - Réalise un tableau d’épanchement péricardique avec risque de tamponnade
+- **Rupture de l’isthme aortique**
+  - Mécanisme : décélération brutale, cœur et aorte ascendante sont projetés en avant alors que l’aorte descendante est fixée entrainant un cisaillement de l’artère au niveau de l’isthme
+  - Clinique : douleur thoracique, absence ou asymétrie des pouls fémoraux, HTA aux membres supérieurs, douleur, dyspnée, souffle d’insuffisance aortique
+  - Radiographie : élargissement médiastinal avec aspect flou du bouton aortique
+  - TDM+++ : hémo-médiastin, faux anévrisme
+- **Rupture du canal thoracique**
+  - Chylothorax
+  - Syndrome d’épanchement pleural
+  - Ponction ramène un liquide lactescent
+- **Rupture œsophagienne**
+  - Clinique : dysphagie, emphysème basi-cervical
+  - Radiographie : pneumo médiastin
+  - TOGD, FOGD : confirment le diagnostic
+
+#### 2. Formes associées
+- TCE : syndrome de détresse respiratoire, troubles de la conscience à type de confusion obnubilation coma. Pronostic très mauvais
+- Contusion abdominale : syndrome douloureux abdominal, syndrome de détresse respiratoire, parfois état de choc cardio-vasculaire
+- Polytraumatisme
+
+#### 3. Formes selon le terrain : sujet âgé
+
+Traumatisme basse énergie ; les lésions osseuses prédominent en raison d’une fragilité osseuse mais toujours plus graves
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- Notion de traumatisme
+- Clinique : syndrome de détresse cardio-circulatoire, syndrome de détresse respiratoire
+- Paraclinique : radiographie, TDM
+
+### 2. Diagnostic différentiel
+
+Ne se pose pas, le contexte traumatique et les examens radiologiques lèvent tout doute
+
+### 3. Diagnostic étiologique
+- Circonstances : AVP, accident de travail, accident sportif…
+- Mécanismes : choc direct (compression, écrasement), indirect (décélération, effet blast, effet de cisaillement), plaie par arme blanche ou arme à feu
+  - Sujet jeune : traumatisme haute énergie : lésions des tissus mous prédominent
+  - Sujet âgé : traumatisme basse énergie
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Maintenir le patient en vie
+- Réparer les lésions
+- Éviter et traiter les complications
+
+### 2. Moyens
+- Mesures de réanimation
+  - Position allongée, tête basse
+  - Ventilation mécanique, aspiration
+  - Assurer la liberté des plèvres
+  - RCP
+  - Perfusion macromolécules
+  - Transfusion sanguine iso Groupe iso Rhésus si nécessaire
+  - Hémostase des foyers hémorragies visibles
+
+Objectifs : FC < 100 bpm ; PAS > 30 mmHg ; Diurèse > 30 ml /H ; Hb > 8 g/dL
+
+- Antalgiques, antibiotiques
+- Instrumentaux : drainage thoracique ; ponction exsufflation à l’aiguille
+- Chirurgie : suture, decaillotage, ostéosynthèse, thoracotomie exploratrice, neurochirurgie, chirurgie digestive
+- Kinésithérapie
+
+### 3. Indications
+- **Pneumothorax** : ponction exsufflation, aspiration sous vide, drainage, mesures de réanimation
+- **Hémothorax** : ponction aiguille ou drainage. D’autres techniques sont utilisées c’est le cas de l’autotransfusion en cas d’hémorragie mal tolérée ou massive (> 500 cc à l’échographie) par des dispositifs comme pleur-evac ou constavac
+- **Volet costal** : fixation du volet par bandage traction ou ostéosynthèse costale
+- **Fracture simple de cote** : antalgique, surveillance
+- **Rupture trachéo-bronchique** : réparation chirurgicale
+- **Rupture canal thoracique** : drainage, si échec : ligature du canal thoracique
+- **Rupture diaphragmatique** : réintégration des viscères abdominaux, suture diaphragmatique
+- **Épanchement péricardique** : ponction péricardique
+- **Neurochirurgie** : si association à des lésions neurologiques
+
+*Lire : KB ECN +++*

@@ -1,97 +1,229 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 TOR FRACTURES DU RACHIS » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Rappels : stabilité du rachis
-II- SIGNES
-  II.1- TDD : fracture du rachis dorso-lombaire avec troubles neurologiques
-    II.1.1- Ramassage et bilan initial
-    II.1.2- Clinique
-    II.1.3- Paraclinique
-    II.1.4- Évolution
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Fracture isolée, non compliquée, du rachis cervical inférieur
+    1. Clinique
+    2. Paraclinique
+    3. Évolution
+  B. Formes cliniques
+    1. Formes topographiques
+    2. Formes compliquées
+    3. Formes associées
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens et méthodes
+  3. Indications
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Fractures du rachis== : solutions de continuité des vertèbres (et lésions disco-ligamentaires associées), avec ou sans atteinte de la ==moelle== et des racines.
-### I.2- Intérêt
-- Fréquentes : ==accidents de la voie publique==, ==chutes d'un lieu élevé== (arbres, échafaudages), plongeons.
-- Gravité ==neurologique== : ==paraplégie== et ==tétraplégie== définitives ; pronostic vital pour le rachis cervical haut.
-- Tout ==polytraumatisé== ou comateux est un traumatisé du rachis ==jusqu'à preuve du contraire== : le ==ramassage== conditionne le pronostic.
-### I.3- Rappels : stabilité du rachis
-- ==Trois colonnes de Denis== : antérieure, ==moyenne== (mur postérieur, clé de la stabilité), postérieure.
-- ==Segment mobile rachidien== (disque, ligaments, articulaires) : sa rupture rend la lésion ==instable==.
-- La moelle se termine en ==L1-L2== (cône terminal), puis ==queue de cheval==.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : fracture dorso-lombaire avec troubles neurologiques
-#### II.1.1- Ramassage et bilan initial
-- Respect de l'==axe tête-cou-tronc== : ==collier cervical==, relevage ==en monobloc==, ==matelas à dépression== ou plan dur.
-- Détresses vitales : respiratoire (lésion cervicale haute : diaphragme), circulatoire (==choc spinal== : hypotension avec bradycardie ; ou choc hémorragique).
-#### II.1.2- Clinique
-- Interrogatoire : mécanisme, ==douleur rachidienne==, paresthésies ou paralysie immédiate.
-- Examen du rachis (en monobloc) : ==douleur à la palpation des épineuses==, ==déformation== (cyphose, baïonnette), ecchymose, contracture.
-- Examen ==neurologique== complet, daté, répété :
-  - ==motricité== (cotation de 0 à 5), ==sensibilité== (niveau), réflexes ;
-  - ==périnée== : sensibilité, ==tonus anal==, réflexes sacrés, ==priapisme==, ==rétention d'urine== ;
-  - lésion ==complète== (aucune fonction sous la lésion) ou ==incomplète== (meilleur pronostic) : ==score ASIA== (A à E).
-- Lésions associées (crâne, thorax, abdomen, bassin, membres).
-#### II.1.3- Paraclinique
-- ==Scanner du rachis== (examen de référence en urgence) : ==tassement==, ==recul du mur postérieur==, fragments intracanalaires, luxation.
-- Radiographies de face et de profil si pas de scanner.
-- ==IRM== : moelle (contusion, compression, hématome), disques, ligaments ; indiquée devant un ==déficit sans lésion osseuse== évidente.
-#### II.1.4- Évolution
-- Fracture stable sans déficit : consolidation en 3 mois.
-- Complications : ==aggravation neurologique== (déplacement secondaire), ==escarres==, ==infections urinaires==, ==thrombose veineuse== et embolie pulmonaire, troubles respiratoires, rétractions, spasticité, douleurs ; ==cal vicieux== (cyphose), séquelles psychosociales.
+### 1. Définition
 
-### II.2- Formes cliniques
-- ==Rachis cervical== : fractures de l'==atlas== (Jefferson), de l'==odontoïde==, des pédicules de C2 ; ==luxations et fractures-luxations== du rachis cervical inférieur (==tétraplégie==) ; entorses graves.
-- Selon le type : ==tassement cunéiforme== (stable), ==fracture-éclatement== (burst, recul du mur postérieur), fracture de Chance (flexion-distraction), ==fracture-luxation== (très instable).
-- Neurologiques : ==syndrome de la queue de cheval==, du cône terminal, de Brown-Séquard, centromédullaire.
-- Terrain : ==ostéoporose== du sujet âgé (tassement pour un traumatisme minime), ==fracture pathologique== (métastase, mal de Pott), enfant.
+Solution de continuité osseuse intéressant le rachis
 
-## III- DIAGNOSTIC
-- Positif : contexte + ==douleur rachidienne== + imagerie.
-- De gravité : ==instabilité== (atteinte du mur postérieur et du segment mobile) et ==atteinte neurologique==.
-- Différentiel : contusion simple, fracture pathologique (métastase, myélome, Pott), tassement ostéoporotique.
-- Étiologique : accidents de la voie publique, chutes, sports, plongeon, agressions.
+### 2. Intérêt
+- **Épidémiologique** : ==urgence médico-chirurgicale== fréquente surtout chez l’adulte jeune de sexe M, contexte de polytraumatisme (TCE)
+- **Diagnostique** : progrès diagnostiques (TDM/IRM), causes dominantes AVP, AT, AS
+- **Pronostique** : grave pouvant engager le PV et le PF par ses complications surtout neurologiques +++
+- **Thérapeutique** : PEC délicate, le traitement est fonction de la stabilité de la lésion/ prévention +++
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Protéger et décomprimer la moelle==, ==réduire== et ==stabiliser== le rachis, prévenir les complications de décubitus, ==rééduquer==.
-### IV.2- Moyens
-- Médicaux : réanimation (==pression artérielle== maintenue, oxygène), antalgiques, ==anticoagulants== préventifs, ==sondage urinaire==, prévention des ==escarres== (retournements, matelas), protection gastrique.
-- Orthopédiques : repos, ==corset== ou minerve, ==traction== cervicale (réduction des luxations).
-- Chirurgicaux : ==réduction==, ==décompression== (laminectomie, ablation des fragments) et ==ostéosynthèse== avec ==arthrodèse==.
-- ==Rééducation== précoce, appareillage, réinsertion.
-### IV.3- Indications
-- Fracture ==stable sans déficit== : traitement ==fonctionnel ou orthopédique== (corset 3 mois).
-- Fracture ==instable== ou avec ==déficit neurologique== (surtout incomplet ou évolutif) : ==chirurgie== en urgence (décompression + fixation).
-- ==Luxation cervicale== : réduction urgente (traction ou chirurgie) puis fixation.
-- Paraplégie complète : fixation pour permettre le ==nursing== et la verticalisation précoces.
+## II. SIGNES
 
-## V- CONCLUSION
-- Les fractures du rachis menacent la moelle : immobiliser dès le ramassage, examiner la neurologie (y compris le périnée) et faire un scanner.
-- Les lésions instables ou avec déficit relèvent de la chirurgie ; la prévention des escarres et la rééducation conditionnent l'avenir du blessé.
+### A. TDD : Fracture isolée, non compliquée, du rachis cervical inférieur
 
-@@explications
-## L'idée en mots simples
-La colonne protège la moelle. Si elle casse et devient instable, le moindre mouvement peut écraser la moelle et paralyser définitivement. D'où la règle : on déplace le blessé d'un seul bloc.
+#### 1. Clinique
 
-## Stable ou instable ?
-Si le mur arrière du corps vertébral et les ligaments sont intacts : stable, corset. S'ils sont rompus : instable, il faut fixer.
+##### 1.1. Interrogatoire
+- **Traumatisme**
+  - Date, heure, et lieu de survenue
+  - Circonstances : AVP, chute d’un lieu élevé (AT, défenestration)
+  - Mécanisme : direct/ indirect
+- **Traumatisé**
+  - État civil, antécédents pathologiques médico-chirurgicaux (diabète…), mode de vie (tabagisme, éthylisme), statut vaccinal antitétanique, prise médicamenteuse (anticoagulant…), port ceinture de sécurité ++, heure du dernier repas, ramassage, transport, soins reçus
+  - **Signes fonctionnels** : douleurs rachidiennes immédiates ou secondaires, perception de craquement, raideur cervicale ou torticolis, sensation d’instabilité cervicale
 
-## Les pièges
-- N'oublie jamais d'examiner le périnée : une sensibilité conservée autour de l'anus signifie que la lésion est incomplète (espoir de récupération).
-- Hypotension avec pouls lent après un traumatisme du rachis : choc spinal, pas hémorragique.
-- Un comateux a une fracture du cou jusqu'à preuve du contraire.
+##### 1.2. Examen physique
+- **Examen général** : éliminer une urgence vitale : cardio-circulatoire, respiratoire (paralysie diaphragmatique ++ avec DRA nécessitant une intubation/ ventilation mécanique)
+- **Examen local du rachis**
+  - **Technique** : immobilisation stricte du patient en décubitus dorsal, rachis en rectitude, manipulations prudentes du bloc. L’examen est à débuter dès les gestes d’urgence effectués, les résultats consignés par écrit sur schéma signé et daté, il doit être répété. Toujours respecter l’axe rachidien : tête-cou-tronc
+  - **Résultats**
+    - **Inspection** : attitude guindée (torticolis), point d’impact de la face et du crâne (ecchymoses), déformation localisée (saillie d’une épineuse, cyphose)
+    - **Palpation** : des épineuses (déviation, douleur provoquée, saillie anormale), des muscles paravertébraux (contracture irréductible)
+- **Examen neurologique** : également consigné et répété au cours du temps
+  - **Sensibilité** : absence : 0, déficitaire : 1, normale : 2
+    - Sensibilité profonde
+    - Sensibilité superficielle : épicritique, algésique, thermique
+  - **Motricité** : cotation musculaire
+    - Contraction nulle : 0
+    - Ébauche de contraction (sans mouvement) : 1
+    - Contraction visible (en l’absence de pesanteur) : 2
+    - Contraction contre la pesanteur : 3
+    - Contraction contre résistance : 4
+    - Contraction normale : 5
+  - **Réflexes** : ROT, RCM, signe de Babinski, ==réflexe de Guillain== (mauvais pronostic)
+  - **Examen du périnée** : sensibilité péri-anale, tonus du sphincter, réflexe bulbo-caverneux ou clitorido-anal, troubles sphinctériens, priapisme
 
-## Lien avec tes cours
-M1 S7 · Traumatologie-orthopédie : « Traumatismes du rachis » ; L3 S6 · Sémiologie chirurgicale : « Rachis normal et traumatique » ; M2 S9 · Neurochirurgie : « Compression médullaire lente et queue de cheval ».
+**NB** : ==classification ASIA== : 5 grades d’état neurologique
+
+    - A = complète : aucune fonction motrice ni sensitive y compris au niveau sacré
+    - B = incomplète : fonction sensitive est seule présente (S4-S5 inclus)
+    - C = incomplète : fonction motrice préservée avec une cotation musculaire < 3
+    - D = incomplète : fonction motrice préservée avec une cotation musculaire ≥ 3
+    - E = normale : fonctions motrice et sensitive normales
+- **Examen complet** : recherche de lésions associées : neurologique, crânio-faciales, thoraciques, abdominales, bassin, MI et MS dans le cadre d’un polytraumatisme : (*absentes dans notre TDD*)
+
+#### 2. Paraclinique
+
+##### 2.1. Radiographie
+- **Technique** : face, face bouche ouverte, profil strict, et 2 obliques
+- **Analyse de la radio** : rigoureuse, minutieuse, exhaustive, 2 médecins au moins
+  - **Cliché de face**
+    - Hauteur et largeur des corps vertébraux, traits de fracture
+    - Intégrité des processus transverses
+  - **Cliché de profil**
+    - Alignement des bords antérieurs puis postérieurs des corps vertébraux : antélisthésis (déplacement antérieur), rétrolisthésis (déplacement postérieur)
+    - Hauteur des corps vertébraux et disques (fracture-tassement si hauteur des CV ↓)
+    - Alignement des processus épineux et écart interépineux
+
+→ ==Classification d’Argenson==
+
+  - A : ==compression==
+  - B : ==flexion-extension-distraction==
+  - C : ==rotation==
+
+##### 2.2. TDM - IRM
+- **TDM** : meilleure caractérisation des lésions osseuses
+- **IRM** : permet de mieux apprécier les lésions médullaires, surtout en l’absence de lésion osseuse, IRM > TDM pour les parties molles
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : constantes, examen loco-régional et nerveux régulier
+- **Paraclinique** : radio de contrôle J2, J7, J15, puis tous les mois
+
+##### 3.2. Modalités évolutives
+- Favorable si traitement précoce et adéquat : consolidation en 3-4 mois
+- Défavorable : survenue de complications *cf. formes cliniques*
+
+### B. Formes cliniques
+
+#### 1. Formes topographiques
+
+##### 1.1. Fractures du rachis cervical supérieur
+- **Atlas ou C1** : mécanisme : traumatisme en compression verticale, en général stables, radiographie bouche ouverte ++
+  - Fracture de Jefferson : fracture-séparation des masses latérales de l’atlas
+  - Fracture à 4 fragments : forme la plus caractéristique
+- **Axis ou C2**
+  - Fracture de l’apophyse odontoïde : douleurs sous occipitales/ dysphagie
+  - Fracture du pédicule de C2
+  - Fracture isthme ou arc postérieur
+
+##### 1.2. Fractures du rachis dorso-lombaire
+- **Clinique**
+  - **Inspection** : tuméfaction, ecchymose, déviation rachidienne, déformation visible (saillie d’une épineuse, cyphose)
+  - **Palpation** : point douloureux exquis à la palpation d’une épineuse, contracture des muscles paravertébraux, recul d’une épineuse ou écartement de 2 épineuses
+- **Paraclinique**
+  - Radiographie standard du rachis dorso-lombaire : montre le trait de fracture
+  - TDM/IRM
+
+#### 2. Formes compliquées
+
+##### 2.1. Complications aiguës
+- **Complications neurologiques**
+  - ==Syndrome radiculaire== (compression voire section d’une racine rachidienne)
+  - **Complication médullaire** : par ordre de gravité croissante, on distingue :
+    - Commotion médullaire : sidération médullaire
+    - Contusion médullaire : secondaire à une compression
+    - Section médullaire : évolue en 2 phases
+      - **Phase initiale** : choc spinal : associe en dessous du niveau lésionnel : paralysie flasque, anesthésie à tous les modes, aréflexie ostéo-tendineuse, rétention aiguë d’urines, atonie du sphincter anal, ± syndrome neurovégétatif
+      - **Phase secondaire** : automatisme médullaire : associe en dessous du niveau lésionnel : syndrome pyramidal avec paralysie spasmodique et ROT vifs, anesthésie à tous les modes, vessie automatique, récupération des réflexes, anal et bulbo-caverneux
+  - **En fonction du siège**
+    - Lésions au-dessus de C4 : tétraplégie avec paralysie diaphragmatique
+    - Lésions entre C4 et D1 : tétraplégie sans paralysie diaphragmatique
+    - Lésions entre D2-L2 : paraplégie
+    - Lésions en dessous de L2 : syndrome de la queue de cheval
+- **Troubles cardio-circulatoires** : paralysie vasomotrice avec hypotension relative, bradycardie sévère réflexe
+- **Troubles ventilatoires** : paralysie diaphragmatique si lésion au-dessus de C4
+- **Autres**
+  - **Digestives** : iléus fonctionnel, ulcère de stress
+  - **Urologiques** : rétention aiguë d’urines, incontinence urinaire
+
+##### 2.2. Complications secondaires
+- **Complications générales : complications de décubitus** : escarres, accidents thrombo-emboliques, troubles trophiques (raideur articulaire, ostéoporose), infections urinaires, pneumopathies de déglutition, OAP, atélectasie, troubles du transit, syndrome dépressif
+- **Complications locales**
+  - ==Déplacement secondaire== avec risque de lésion neurologique secondaire
+  - **Complications iatrogènes** : raideur rachidienne post-ostéosynthèse, débricolage, sepsis, hématome
+
+##### 2.3. Complications tardives
+- Pseudarthrose
+- Cals vicieux
+
+#### 3. Formes associées
+- **Associée à un traumatisme du thorax** : fractures de côtes ± lésions parenchymateuses et pleurales
+- **Associée à des lésions intra-abdominales** : fracture de la rate, du rein
+- **Polytraumatisme** : blessé grave présentant plusieurs lésions traumatiques dont une au moins met en jeu le pronostic vital à court terme. Nécessite une PEC pluridisciplinaire en urgence ; toujours privilégier les lésions neurologiques
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- Clinique : douleur, contracture, déformation
+- Paraclinique : Radio du rachis/ TDM/IRM
+
+### 2. Diagnostic différentiel
+- Entorses
+- Luxations
+
+Elles prédominent au rachis cervical inférieur, la paraclinique recadre le diagnostic +++
+
+### 3. Diagnostic étiologique
+- **Circonstances** : accident de la circulation, AS, AD, accident ludique, chute
+- **Mécanismes : (direct ou indirect)** : compression, distraction (extension ou flexion), rotation
+
+**NB** : classification d’Argenson
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Restaurer l’anatomie et la fonction du rachis
+- Éviter/ traiter les complications
+
+### 2. Moyens et méthodes
+- **Moyens médicaux**
+  - Réanimation
+  - Médicaments : antalgiques, ATC, myorelaxant, ATB, corticoïdes (synacthène 30mg/kg en bolus puis 5mg après 24h)
+- **Mesures associées**
+  - Matelas anti-escarres +++
+  - Nursing : alternating (toutes les 3h)
+  - Changement hebdomadaire sonde urinaire
+- **Méthodes orthopédiques**
+  - Réduction : traction provisoire par Étrier ou Halo
+  - Contention : collier mousse antalgique, collier cervical rigide, minerve plâtrée/ résine, Halo corset
+- **Traitement fonctionnel**
+  - Repos, physiothérapie
+  - Collier mousse antalgique
+  - Rééducation : mobilisation articulaire, contractions isométriques, kinésithérapie respiratoire
+- **Traitement chirurgical : 3 temps**
+  - ==Réduction== sanglante per-opératoire
+  - **Contention**
+    - Ostéosynthèse
+      - Postérieure par plaque vissée avec laminectomie
+      - Antérieure avec discectomie ou corporectomie
+    - Greffe osseuse (arthrodèse) après lever d’une éventuelle compression médullaire ou radiculaire
+  - **Immobilisation** : corset plâtré ou plexidur
+
+### 3. Indications
+- Dans tous les cas : mesures associées et traitement médical
+- Traitement fonctionnel : lésions stables sans troubles statiques, ni signes neurologiques, et en l’absence de rétrécissement du canal rachidien
+- Traitement orthopédique : lésions stables sans signes neurologiques avec troubles statiques modérés, et sténose canalaire minime
+- Traitement chirurgical : lésions instables, troubles statiques importants, sténose canalaire majeur, signes neurologiques associés
+
+*Lire : KB ECN, cours traumatologie fac 2018, Orthopédie université Pierre et Marie Curie, cours traumatismes du rachis cervical inférieur fac*

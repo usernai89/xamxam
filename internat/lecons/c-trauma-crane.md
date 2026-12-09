@@ -1,159 +1,253 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 TOR TRAUMATISMES CRANIO-CEREBRAUX » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie
-II- SIGNES
-  II.1- TDD : traumatisme crânio-encéphalique récent de l'adulte
-    II.1.1- Bilan initial et gestes d'urgence
-    II.1.2- Interrogatoire
-    II.1.3- Examen physique
-    II.1.4- Examens paracliniques
-    II.1.5- Évolution
-  II.2- Formes anatomo-cliniques
-    II.2.1- Lésions du scalp
-    II.2.2- Lésions osseuses et durales
-    II.2.3- Plaie crânio-cérébrale
-    II.2.4- Hématome extradural
-    II.2.5- Hématomes sous-duraux
-    II.2.6- Contusion cérébrale et lésions axonales diffuses
-    II.2.7- Fistules de liquide cérébro-spinal
-    II.2.8- Lésions vasculaires
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel
-  III.3- Diagnostic étiologique
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : HED temporo-pariétal par rupture de l’AMM chez un adulte jeune
+    1. Signes cliniques
+    2. Examens complémentaires
+    3. Évolution – Pronostic
+  B. Formes cliniques
+    1. Formes cliniques de l’HED
+    2. Autres formes anatomo-cliniques des TCE
+    3. Formes selon le terrain
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+  2. Traitement préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Traumatisme crânio-encéphalique== (TCE) : ensemble des lésions du ==scalp==, du ==crâne==, des ==méninges== et de l'==encéphale== provoquées par un traumatisme mécanique de la tête (==impact direct== ou ==accélération-décélération==).
-### I.2- Intérêt
-- Très fréquent : ==accidents de la voie publique== (deux-roues ==sans casque==, piétons), chutes, agressions.
-- ==Première cause de décès et de handicap== du sujet jeune.
-- Enjeu : prévenir les ==lésions secondaires== ; reconnaître l'==hématome extradural==, urgence neurochirurgicale curable.
-- Diagnostic : ==scanner cérébral==.
-### I.3- Physiopathologie
-- ==Lésions primaires== (immédiates) : fractures, contusions, ==lésions axonales diffuses==, hématomes.
-- ==Lésions secondaires== : ==œdème cérébral==, ==hypertension intracrânienne== (HTIC), ==ischémie==, ==engagement== ; aggravées par les ==agressions cérébrales secondaires d'origine systémique== : ==hypoxie==, ==hypotension==, hypercapnie, hyperthermie, anémie, hypo- ou hyperglycémie.
-- ==Pression de perfusion cérébrale== = pression artérielle moyenne − pression intracrânienne.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : TCE récent de l'adulte
-#### II.1.1- Bilan initial et gestes d'urgence
-- Rechercher une ==détresse vitale== : ==respiratoire== (obstruction, encombrement, inhalation), ==circulatoire== (un choc fait chercher une ==hémorragie extracrânienne==), ==neurologique== (Glasgow, pupilles).
-- **Gestes d'urgence :**
-  - ==libération des voies aériennes==, ==oxygène==, ==intubation si Glasgow ≤ 8== ;
-  - ==immobilisation du rachis cervical== (collier) ;
-  - ==voie veineuse==, ==sérum salé isotonique== (pas de soluté glucosé hypotonique) ;
-  - objectif de ==pression artérielle systolique ≥ 90 mmHg==, ==tête surélevée à 30°==, hémostase des plaies du scalp.
-#### II.1.2- Interrogatoire
-- Après stabilisation (malade ou témoins) : circonstances, heure, mécanisme, ==perte de connaissance initiale== et durée, ==intervalle libre==, ==amnésie==, convulsions, vomissements, céphalées ; antécédents (==anticoagulants==, alcool, épilepsie).
-#### II.1.3- Examen physique
-- ==Score de Glasgow== (yeux 4, verbal 5, moteur 6) : ==15 normal== ; 13 à 15 léger ; 9 à 12 modéré ; ==≤ 8 grave (coma)==.
-- ==Pupilles== : une ==mydriase unilatérale aréactive== signe un ==engagement temporal== : urgence absolue.
-- ==Signes de localisation== (hémiplégie), réflexes, raideur de la nuque ; ==triade de Cushing== (bradycardie, hypertension, troubles respiratoires : HTIC grave).
-- Local : ==plaies du scalp==, ==embarrure== palpable, ==otorragie== ou ==otorrhée== (fracture du rocher), ==rhinorrhée== de liquide clair (étage antérieur), ==ecchymose en lunettes==, ==ecchymose mastoïdienne==, paralysie faciale.
-- ==Examen général== du polytraumatisé : ==rachis cervical==, thorax, abdomen, bassin, membres.
-#### II.1.4- Examens paracliniques
-- ==Scanner cérébral sans injection== en urgence (avec fenêtres osseuses et rachis cervical) : ==hématomes==, ==contusions==, ==œdème== (sillons et citernes effacés), ==effet de masse==, ==déviation de la ligne médiane==, hémorragie méningée, ==embarrure==, ==pneumocéphalie==.
-- Radiographies du crâne : ==plus indiquées==.
-- ==IRM== secondairement (lésions axonales diffuses).
-- Biologie : groupe sanguin, numération, ==hémostase==, ionogramme, ==glycémie==, alcoolémie, gaz du sang.
-#### II.1.5- Évolution
-##### II.1.5.1- Éléments de surveillance
-- ==Glasgow==, ==pupilles==, signes de localisation, ==constantes== (pouls, tension, fréquence respiratoire, température, saturation), glycémie ; ==scanner de contrôle== si aggravation.
-##### II.1.5.2- Modalités évolutives
-- ==TCE léger== : guérison, parfois ==syndrome post-commotionnel== (céphalées, vertiges, troubles de la concentration, irritabilité).
-- Aggravation : hématome, œdème, ==HTIC==, ==engagement==, ==mort encéphalique==.
-- Complications : ==méningite== (fistule de liquide cérébro-spinal), abcès, ==épilepsie post-traumatique==, ==hydrocéphalie==, ==hématome sous-dural chronique==, séquelles neurologiques et cognitives, ==fistule carotido-caverneuse== (exophtalmie pulsatile).
+### 1. Définition
 
-### II.2- Formes anatomo-cliniques
-#### II.2.1- Lésions du scalp
-- ==Plaies== très hémorragiques (choc possible chez l'enfant), hématomes ; ==céphalhématome== du nouveau-né.
-#### II.2.2- Lésions osseuses et durales
-- ==Fractures linéaires== de la voûte ou de la ==base== (rocher, étage antérieur) ; ==embarrure== (enfoncement d'un fragment ; « en balle de ping-pong » chez le nourrisson) ; fracture ouverte ; ==brèche dure-mérienne==.
-#### II.2.3- Plaie crânio-cérébrale
-- Ouverture de la dure-mère avec issue de matière cérébrale : ==risque infectieux majeur== : ==parage chirurgical urgent==.
-#### II.2.4- Hématome extradural
-- Sang entre l'==os et la dure-mère==, par rupture de l'==artère méningée moyenne== (fracture temporale) ; adulte jeune.
-- Tableau classique : ==perte de connaissance initiale== → ==intervalle libre== → ==aggravation secondaire== (céphalées, vomissements, troubles de conscience, ==mydriase homolatérale==, ==hémiplégie controlatérale==).
-- Scanner : ==lentille biconvexe hyperdense==, limitée par les sutures.
-- ==Urgence neurochirurgicale absolue== ; excellent pronostic si opéré tôt.
-#### II.2.5- Hématomes sous-duraux
-- ==Aigu== : sang sous la dure-mère (rupture de ==veines corticales==), souvent avec contusions ; ==coma d'emblée== ; scanner : ==croissant hyperdense== ; pronostic sévère.
-- ==Chronique== : ==sujet âgé==, ==alcoolique==, ==anticoagulants== ; traumatisme minime oublié ; semaines après : céphalées, troubles cognitifs, déficit progressif, troubles de la marche ; scanner : croissant ==hypodense== ; ==trou de trépan et drainage== ; bon pronostic.
-#### II.2.6- Contusion cérébrale et lésions axonales diffuses
-- ==Contusion== : foyers de ==nécrose hémorragique== et d'œdème (==coup et contrecoup==, pôles frontaux et temporaux) ; risque d'aggravation secondaire.
-- ==Lésions axonales diffuses== (cisaillement) : ==coma profond d'emblée== avec scanner peu parlant ; ==IRM==.
-#### II.2.7- Fistules de liquide cérébro-spinal
-- ==Rhinorrhée== (étage antérieur) ou ==otorrhée== (rocher) : risque de ==méningite à pneumocoque== ; souvent fermeture spontanée ; ==réparation chirurgicale== si persistance ; ==vaccination antipneumococcique==.
-#### II.2.8- Lésions vasculaires
-- ==Dissection== carotidienne ou vertébrale, ==fistule carotido-caverneuse==, thrombose des sinus veineux.
+Ensemble des lésions mécaniques ouvertes ou fermées intéressant la boite crânienne et l’encéphale avec ou sans la présence de troubles de la conscience ou des signes traduisant la souffrance encéphalique
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- ==Notion de traumatisme== + examen neurologique (Glasgow, pupilles) + ==scanner cérébral==.
-### III.2- Diagnostic différentiel
-- ==Coma d'autre cause== avec chute secondaire : ==hypoglycémie==, ==AVC==, ==intoxication== (alcool), ==crise d'épilepsie==, ==paludisme grave==, ==méningite== : le traumatisme peut être la conséquence et non la cause.
-- ==Ivresse== qui masque ou simule une aggravation.
-### III.3- Diagnostic étiologique
-- ==Accidents de la voie publique==, ==chutes== (sujet âgé, enfant, chute d'un arbre ou d'un échafaudage), ==agressions==, sports, accidents de travail, ==maltraitance== du nourrisson (bébé secoué), projectiles.
+### 2. Intérêt
+- **Épidémiologique** : PSP mondial, par sa fréquence, sa morbi-mortalité (1ère cause de décès chez le sujet jeune de sexe M), et son impact économique (coût élevé)
+- **Diagnostique** : neuro-imagerie+++ (TDM/ IRM), étiologies multiples dominées par les AC +++ et les chutes
+- **Pronostique** : ==urgence neurochirurgicale==
+  - PV : coma, engagement cérébral
+  - PF : comitialité post traumatique, syndrome subjectif des traumatisés du crâne
+- **Thérapeutique** : intérêt de la réanimation, et des techniques de ramassage, mais le meilleur traitement reste la prévention
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- Traiter les ==détresses vitales==, ==prévenir les lésions secondaires==, ==évacuer les hématomes compressifs==, traiter les lésions associées, prévenir les complications (infection, épilepsie), ==rééduquer==.
-### IV.2- Moyens
-#### IV.2.1- Médicaux
-- ==Réanimation== : intubation, ventilation (==normocapnie==), oxygénation, ==pression artérielle== maintenue, ==solutés isotoniques==, sédation-analgésie, contrôle de la ==glycémie==, de la ==température== et de la natrémie, ==tête à 30°== dans l'axe.
-- ==Osmothérapie== (==mannitol== ou sérum salé hypertonique) en cas d'HTIC ou d'engagement.
-- ==Antiépileptiques== (crises, TCE grave), prévention thrombo-embolique, nutrition, ==protection gastrique==.
-- ==Sérum et vaccin antitétaniques== et ==antibiotiques== si plaie crânio-cérébrale ou fracture ouverte.
-#### IV.2.2- Chirurgicaux
-- ==Parage et suture== des plaies du scalp.
-- ==Craniotomie== et évacuation d'un ==hématome extradural== ou ==sous-dural aigu== ; ==trou de trépan== et drainage d'un hématome sous-dural chronique.
-- ==Levée d'embarrure== ; ==parage== d'une plaie crânio-cérébrale avec fermeture de la dure-mère.
-- ==Dérivation ventriculaire externe== (hydrocéphalie, mesure de la pression intracrânienne), ==craniectomie décompressive== (HTIC réfractaire), réparation d'une fistule persistante.
-#### IV.2.3- Kinésithérapie et rééducation
-- Rééducation motrice, ==orthophonie==, prise en charge ==neuropsychologique==, réinsertion.
-### IV.3- Indications
-- ==TCE léger== sans facteur de risque : ==surveillance== et consignes écrites ; ==scanner== si facteurs de risque (Glasgow < 15 à 2 heures, vomissements répétés, convulsion, signes de fracture de la base, ==âge > 65 ans==, ==anticoagulants==, amnésie importante, mécanisme violent).
-- ==TCE modéré== : hospitalisation, scanner, ==surveillance neurochirurgicale==.
-- ==TCE grave== (Glasgow ≤ 8) : ==intubation==, ==réanimation==, scanner, surveillance de la pression intracrânienne, chirurgie selon les lésions.
-- ==Hématome extradural== symptomatique : ==évacuation en urgence==.
-- Hématome sous-dural aigu avec effet de masse : ==craniotomie== ; chronique symptomatique : ==trou de trépan==.
-- ==Embarrure== importante ou ouverte : ==levée== et parage ; ==plaie crânio-cérébrale== : parage urgent + antibiotiques + prévention antitétanique.
-- ==Fistule de liquide cérébro-spinal== : surveillance, chirurgie si persistance ou méningite, vaccination.
-### IV.4- Prévention
-- ==Port du casque== (deux-roues), ==ceinture de sécurité==, respect du code de la route, prévention des ==chutes== du sujet âgé, sécurité au travail.
+## II. SIGNES
 
-## V- CONCLUSION
-- Le TCE impose de traiter d'abord les détresses vitales et d'éviter les lésions secondaires (hypoxie, hypotension) ; le Glasgow, les pupilles et le scanner orientent la conduite.
-- L'hématome extradural, reconnu par l'intervalle libre et le scanner, est l'urgence neurochirurgicale à ne pas manquer ; la prévention passe par le casque et la sécurité routière.
+### A. TDD : HED temporo-pariétal par rupture de l’AMM chez un adulte jeune
 
-@@explications
-## L'idée en mots simples
-Le cerveau est enfermé dans une boîte rigide. Après un choc, il peut saigner ou gonfler : la pression monte dans la boîte et finit par écraser le cerveau. Le choc lui-même, on ne peut plus rien y faire ; ce qu'on peut éviter, c'est l'aggravation (manque d'oxygène, tension trop basse, hématome qui grossit).
+#### 1. Signes cliniques
 
-## Les trois réflexes
-1. Oxygène et tension correcte : un cerveau blessé supporte très mal l'hypoxie et l'hypotension.
-2. Glasgow et pupilles, notés et répétés.
-3. Collier cervical : tout traumatisé crânien peut avoir une fracture du cou.
+On est appelé à examiner en urgence un adulte jeune ayant fait un accident de circulation. Un bilan initial exhaustif, soigneux, et méthodique, doit rechercher et prendre en charge une urgence. Les résultats seront consignés par écrit
 
-## L'intervalle libre
-Un jeune perd connaissance, se réveille, parle normalement, puis quelques heures après devient somnolent avec une pupille dilatée : c'est l'hématome extradural. Opéré à temps, il guérit sans séquelle.
+##### 1.1. Interrogatoire
 
-## Les pièges
-- Un choc chez un traumatisé crânien adulte vient d'ailleurs (abdomen, bassin, thorax) : cherche l'hémorragie.
-- L'alcool fait tout confondre : un ivre qui ne se réveille pas doit avoir un scanner.
-- Un sujet âgé sous anticoagulants peut saigner après un choc minime, même des semaines plus tard (sous-dural chronique).
-- Un coma fébrile en Afrique peut être un paludisme grave avec chute.
+patient ou entourage, et médecins urgentistes du SAMU
 
-## Lien avec tes cours
-M2 S9 · Neurochirurgie : « Traumatismes crânio-encéphaliques », « Complications tardives des traumatismes crânio-encéphaliques » ; M2 S9 · Imagerie : « Traumatismes crânio-encéphaliques » ; M1 S8 · Réanimation : « Traumatismes crânio-encéphaliques », « Comas ».
+- **Traumatisme**
+  - Date, heure et lieu
+  - Circonstances de survenue : accident de circulation +++
+  - Mécanisme : direct ou indirect
+- **Traumatisé**
+  - État civil, antécédents pathologiques médico-chirurgicaux (diabète…), mode de vie (tabagisme, éthylisme), statut vaccinal antitétanique, prise médicamenteuse (anticoagulant…), heure du dernier repas, ramassage, transport, soins reçus
+  - **Signes**
+    - Troubles de la conscience avec notion d’intervalle libre +++ : perte de conscience, conscience retrouvée, nouvelle perte de conscience pouvant aller jusqu’au coma
+    - Notions de : convulsions, flou visuel, vomissements
+
+M.Seye.408 1
+
+##### 1.2. Examen physique
+- **Examen neurologique**
+  - **Conscience** : score de Glasgow, apprécier la profondeur en cas de coma
+  - **Rechercher des signes de localisation**
+    - Troubles moteurs (monoparésie, hémiparésie), et sensitifs
+    - Tonicité : rechercher une rigidité de décérébration
+    - Réflexes : asymétrie des ROT, signe de Babinski
+    - Nerfs crâniens : paralysie du II, paralysie du III, pupille (mydriase homolatérale)
+
+**NB** : **ne pas rechercher des signes de contracture méningée, car tout traumatisé cranio-encéphalique est traumatisé du rachis cervical jusqu’à preuve du contraire**
+
+  - **Rechercher des signes neurovégétatifs** : respiration (dyspnée), température (hypo ou hyperthermie), TA (hypo ou HTA)
+- **Examen de l’extrémité céphalique**
+  - **Examen du scalp** : recherche une plaie du cuir chevelu punctiforme, linéaire ou délabrante, pouvant mettre en évidence une issue de matière cérébrale
+  - **Ecchymoses** : périorbitaire unilatérale ou bilatérale en lunettes, rétro mastoïdienne
+  - **Écoulements** : écoulement par le nez de sang (épistaxis) ou de LCR (rhinorrhées) ou par les oreilles (otorrhée, otorragie)
+- **Examen somatique complet** : cervico-facial, thorax, abdomen, bassin et membres
+
+#### 2. Examens complémentaires
+- **TDM cérébrale sans injection prenant le rachis cervical** : ==collection spontanément hyperdense en lentille biconvexe==, aux bords nets respectant les sutures, ± effet de masse, œdème
+- **IRM cérébrale** : hypersignal spontané, critères morphologiques semblables à la TDM
+- **Radiographie du crâne (prenant le rachis cervical)** : trait de fracture temporo-pariétal ± embarrure
+
+#### 3. Évolution – Pronostic
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : surveillance régulière et rapprochée de la conscience, la motricité, les pupilles, les constantes (TA, pouls)
+- **Paraclinique** : TDM cérébrale (si nécessaire)
+
+##### 3.2. Modalités évolutives
+- **Favorable** : dans les formes typiques et lorsque la prise en charge est précoce, la récupération sans séquelle est la règle
+- ==Défavorable== avec survenue de complications
+  - ==Engagement cérébral== (temporal +++)
+    - Troubles de la vigilance
+    - Paralysie du III homolatéral (mydriase homolatérale)
+
+M.Seye.408 2
+
+    - Troubles du tonus musculaire controlatéraux : hypotonie ou hypertonie
+  - **Infectieuses**
+    - Méningite post-traumatique
+    - Thrombophlébite septique
+    - Suppurations collectées (abcès cérébral, empyème sous dural)
+  - **Complications chroniques**
+    - Coma prolongé
+    - Épilepsie post traumatique
+    - Séquelles fonctionnelles motrices (handicap)
+    - Syndrome subjectif des traumatisés du crâne (syndrome post-commotionnel) : céphalées, troubles de l’équilibre, troubles sensoriels, troubles intellectuels (difficultés de concentration)
+
+### B. Formes cliniques
+
+#### 1. Formes cliniques de l’HED
+
+##### 1.1. Formes évolutives de l’HED
+- **Formes suraiguës** : très proche du coma d’emblée avec un intervalle libre < 6h + lésions parenchymateuses
+- **Formes subaiguës** : l’intervalle libre peut atteindre 7 jours
+
+##### 1.2. Formes topographiques d’HED
+- **Localisation frontale** : syndrome frontal
+- **Localisation occipitale** : troubles visuels à type d’HLH
+- **Localisation à la fosse cérébrale postérieure** : HTIC avec aggravation brutale et décès rapide
+- **Localisation au vertex** : symptômes variables
+
+#### 2. Autres formes anatomo-cliniques des TCE
+
+##### 2.1. Lésions diffuses
+- **Œdème cérébral**
+  - HTIC + troubles sévères de la conscience
+  - TDM : gonflement hémisphérique diffus avec effacement des ventricules
+- **Lésions axonales diffuses**
+  - Contexte de TCE grave, PCI prolongée +++
+  - Pas de traduction clinique propre, intérêt de l’IRM cérébrale +++
+
+##### 2.2. Lésions focales
+- **HSD aiguë**
+  - Épanchement de sang entre la dure-mère et l’arachnoïde, à partir d’un saignement cortical artériel ou veineux, lésions parenchymateuses sous-jacentes souvent associées
+  - Les troubles de la conscience sont fréquents, précoce avec un intervalle libre très court simulant un coma d’emblée, associée à des SLN
+
+M.Seye.408 3
+
+  - TDM : ==lame hyperdense en croissant==
+- **Hémorragie sous-arachnoïdienne traumatique**
+  - **Clinique** : céphalées brutales, très intenses, tenaces, rebelles aux antalgiques, phonophobie, photophobie, vomissements, syndrome méningé franc apyrétique
+  - **TDM** : hyperdensité spontanée des espaces sous-arachnoïdiens
+
+##### 2.3. Lésions ouvertes
+- **Plaie cutanée** : ± étendue, éliminer un trait de fracture sous-jacent avant d’être paré
+- **Plaie cranio-cérébrale** : associe : plaie cuir chevelu + fracture de la voûte + déchirure dure-mère + issue de LCR et/ou de matière cérébrale à travers la fracture crânienne
+- **Fracture du rocher** : ecchymose rétro mastoïdienne avec otorragie ou otoliquorrhée, risque infectieux +++, TDM (fenêtre osseuse) pose le diagnostic
+
+##### 2.4. Lésions vasculaires
+- **Fistules carotido-caverneuses** : exophtalmie soufflante + hyperhémie conjonctivale l’angiographie affirme le diagnostic
+- **Dissection de la carotide interne**
+
+#### 3. Formes selon le terrain
+- **Nourrisson** : la fracture est souvent absente, bon pronostic en général, mais peut compromettre les acquisitions
+- **Sujet âgé** : rare, rechercher un traitement ATC
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Clinique** : contexte traumatisme, troubles de la conscience, SLN
+- **Paraclinique** : TDM/ IRM cérébrale
+
+### 2. Diagnostic différentiel
+
+éliminer causes de coma non traumatique : métabolique, toxique
+
+### 3. Diagnostic étiologique
+- **Circonstances**
+  - **Traumatismes crâniens de la pratique civile** : AC/ AVP, agressions, AS, chutes, AD, AT
+  - **Traumatismes crâniens du temps de guerre** : accidents par projectiles, plaie par arme à feu, éclats de bombes et de grenades
+- **Mécanisme** : choc direct ou indirect sur le crâne
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+
+M.Seye.408 4
+
+- Assurer un état hémodynamique stable
+- Améliorer la perfusion cérébrale
+- Éviter les complications/ traiter les lésions
+
+#### 1.2. Moyens
+
+##### 1.2.1. Médicaux
+- **Mesures de réanimation**
+  - MEC : 2 VVP, SU, SNG, O2 voire intubation
+  - Diminuer la PIC : osmothérapie avec mannitol, administration de perfusions hypertoniques, drainage LCR, hyperventilation modérée, barbiturique
+  - Dopamine, Noradrénaline
+  - Prévention des ACSOS
+    - Contrôle de la PA (maintenir une PA entre 100 et 160 mm Hg, labétalol 10 à 50 mg IV)
+    - Contrôle de la glycémie, température, corriger les désordres hydro-électrolytiques, apport calorique suffisant
+- **Médicaments**
+  - Analgésique (morphine)/ antipyrétique (paracétamol)
+  - Anticonvulsivant, SAT/VAT, ATB, corticoïdes, IPP, HBPM
+
+##### 1.2.2. Chirurgicaux
+- Parage
+- Trépan
+- Volet osseux : craniotomie
+- Tréphine, redressement embarrure
+
+##### 1.2.3. Autres
+- Manœuvres physiques (matelas refroidissant)
+- Matelas anti-escarres
+- Nursing : soins de bouche, des yeux, toilette, mobilisation
+- Rééducation : kinésithérapie, orthophonie, ergothérapie
+
+#### 1.3. Indications
+- **Traitement médical systématique**
+- **HED**
+  - En urgence quand symptomatique ou de gros volume
+  - Surveillance rigoureuse quand asymptomatique ou de petit volume car sous toute fracture du crâne il existe un hématome extradural sous fracturaire minime !
+  - Volet centré sur l’hématome
+  - Évacuation des caillots
+  - Hémostase des vaisseaux méningés
+  - Suspensions durales en périphérie
+
+M.Seye.408 5
+
+  - Repose du volet et fermeture environ 1H par un neurochirurgien sur drain
+  - Si conditions défavorables : trou de trépan côté de la mydriase
+- **Plaie cranio-cérébrale** : parage
+- **HSD** : volet osseux, fermeture sur drainage sous-dural pendant quelques jours
+- **Contusion** : La prise en charge est médicale avant tout, d’abord au ramassage sur les lieux de l’accident, puis vers une unité de déchoquage, puis de réanimation
+- **Hémorragie sous arachnoïdienne** : exclusion anévrysme/ traitement endovasculaire ++
+- **Embarrure** : redressement
+- **Engagement temporal**
+  - Ventilation assistée
+  - Osmothérapie avec mannitol 0,5-1 g/kg en 10-20 minutes
+  - Craniotomie de décompression
+- **Syndrome subjectif des traumatismes crâniens** : dans les formes rebelles, une psychothérapie est parfois nécessaire
+
+### 2. Traitement préventif
+- **Primaire** : vise à éviter l’accident
+  - Campagne d’éducation le code de la route
+  - Sensibilisation sur les dangers de la conduite en état d’ivresse, de fatigue… Limitation de vitesse
+- **Secondaire**
+  - Port de casque de sécurité
+  - Obligation de port de ceinture de sécurité et de disposer d’airbags dans les voitures
+  - Système de secours rapide
+
+M.Seye.408 6

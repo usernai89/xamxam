@@ -1,83 +1,137 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B3 VITAMINE B1 » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- STRUCTURE, PROPRIÉTÉS, DOSAGE
-III- ORIGINE, BESOINS, MÉTABOLISME
-  III.1- Sources alimentaires
-  III.2- Besoins
-  III.3- Absorption, réserves, élimination
-IV- ACTIONS PHYSIOLOGIQUES
-  IV.1- Décarboxylation oxydative des acides alpha-cétoniques
-  IV.2- Transcétolase et voie des pentoses
-  IV.3- Rôle dans la conduction nerveuse
-V- CARENCES : CAUSES ET CONSÉQUENCES
-VI- EXPLORATION ET TRAITEMENT
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. NATURE
+  1. Structure
+  2. Propriétés physico-chimiques
+    2.1. Propriétés physiques
+    2.2. Propriétés chimiques
+    2.3. Dosage
+III. ORIGINE – BESOINS - MÉTABOLISME
+  1. Origine et apports
+    1.1. Origine
+    1.2. Apports
+  2. Besoins en thiamine
+  3. Métabolisme de la vitamine B1
+    3.1. Absorption
+    3.2. Répartition
+    3.3. Élimination
+IV. ACTIONS PHYSIOLOGIQUES
+  1. Thiamine pyrophosphate
+    1.1. Décarboxylation des acides alpha cétoniques
+  2. Thiamine triphosphate
+V. INTERRELATIONS VITAMINIQUES
+VI. APPLICATIONS : avitaminose B1
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Vitamine B1== (==thiamine==) : ==vitamine hydrosoluble== dont la forme active, le ==pyrophosphate de thiamine== (cocarboxylase), est une ==coenzyme du métabolisme des glucides==.
-### I.2- Intérêt
-- Indispensable à la production d'énergie des ==neurones== et du ==cœur==.
-- Clinique : ==béribéri==, ==encéphalopathie de Gayet-Wernicke== (alcoolisme, dénutrition), carences chez les populations nourries de ==riz décortiqué==.
+## I. INTRODUCTION
 
-## II- STRUCTURE, PROPRIÉTÉS, DOSAGE
-- Un noyau ==pyrimidine== et un noyau ==thiazole== reliés par un pont méthylène.
-- ==Hydrosoluble==, détruite par la ==chaleur== prolongée (cuisson, milieu alcalin) et les sulfites ; des ==thiaminases== (poissons crus) et certains composés du thé et du café la détruisent.
-- Dosage : ==thiaminémie==, activité de la ==transcétolase érythrocytaire==.
+### 1. Définition
 
-## III- ORIGINE, BESOINS, MÉTABOLISME
-### III.1- Sources alimentaires
-- ==Céréales complètes== (enveloppe du grain : le ==riz poli== en est dépourvu), ==légumineuses==, levure, porc, abats, arachide.
-### III.2- Besoins
-- Environ ==1 à 1,5 mg/jour== chez l'adulte (0,4 mg pour 1 000 kcal) ; augmentés par une alimentation ==riche en glucides==, la grossesse, l'allaitement, l'==alcool==, la fièvre, l'hyperthyroïdie.
-### III.3- Absorption, réserves, élimination
-- Absorption dans le ==jéjunum== (freinée par l'alcool).
-- ==Réserves faibles== (environ 30 mg) : carence possible en ==2 à 3 semaines==.
-- Phosphorylation en pyrophosphate dans les tissus ; élimination ==urinaire==.
+La vitamine B1 ou thiamine est une vitamine hydrosoluble qui intervient : comme cofacteur de réactions métaboliques, et dans les phénomènes de neurotransmission
 
-## IV- ACTIONS PHYSIOLOGIQUES
-### IV.1- Décarboxylation des acides alpha-cétoniques
-- Coenzyme de la ==pyruvate déshydrogénase== (pyruvate → ==acétyl-CoA== : lien entre ==glycolyse== et ==cycle de Krebs==).
-- Coenzyme de l'==alpha-cétoglutarate déshydrogénase== (cycle de Krebs) et de la déshydrogénase des acides cétoniques ramifiés.
-- En cas de carence : accumulation de ==pyruvate== et de ==lactate== (==acidose lactique==), défaut de production d'==ATP==.
-### IV.2- Transcétolase
-- Coenzyme de la ==transcétolase== de la ==voie des pentoses phosphates== (production de NADPH et de ribose).
-### IV.3- Conduction nerveuse
-- Rôle propre dans l'excitabilité de la membrane des neurones.
+### 2. Intérêt
+- **Physiologique** : rôle important dans le métabolisme glucidique et dans l’équilibre du SN
+- **Pathologies** : béribéri ; encéphalopathie de Gayet Wernicke ; syndrome de Korsakoff
+- **Exploration** : chromatographie en phase liquide haute performance
+- **Thérapeutique** : traitement des neuropathies
 
-## V- CARENCES
-- Causes : ==alcoolisme chronique== (première cause), ==dénutrition==, alimentation à base de ==riz décortiqué==, ==vomissements gravidiques==, chirurgie de l'obésité, ==renutrition== et perfusions glucosées sans vitamine.
-- ==Béribéri sec== : ==polynévrite== sensitivo-motrice des membres inférieurs.
-- ==Béribéri humide== : ==insuffisance cardiaque à haut débit==, œdèmes ; forme aiguë fulminante.
-- ==Béribéri du nourrisson== allaité par une mère carencée : aphonie, insuffisance cardiaque aiguë.
-- ==Encéphalopathie de Gayet-Wernicke== : ==confusion==, ==ataxie==, ==troubles oculomoteurs== (paralysies, nystagmus) ; séquelle : ==syndrome de Korsakoff== (amnésie, fabulations).
+## II. NATURE
 
-## VI- EXPLORATION ET TRAITEMENT
-- Thiaminémie, transcétolase érythrocytaire, ==lactate== et pyruvate sanguins.
-- Traitement : ==thiamine== par voie parentérale à fortes doses dans les formes graves.
-- Règle : chez l'alcoolique ou le dénutri, ==donner la thiamine avant le glucose== (le glucose seul peut déclencher une encéphalopathie de Wernicke).
+### 1. Structure
+- **Molécule de la vitamine B1**
+  - Un cycle ==pyrimidique==, méthylé et aminé
+  - Un cycle ==thiazolique==, méthylé et portant une chaine éthanolique
+  - Un ==pont méthylène== qui réunit les 2 cycles, entre le carbone 5 du noyau pyrimidique et l’azote quaternaire du noyau thiazole
+- **Corps actifs** : thiamine diphosphate (thiamine pyrophosphate (TPP) +++) & thiamine triphosphate (TTP)
+- **Particularités nécessaires à l’activité vitaminique**
+  - Noyau pyrimidique : ==fonction amine==
+  - Le ==pont== entre les deux cycles
+  - Noyau thiazolique : ==l’azote==, et ==l’alcool== de la chaine latérale (→ phosphorylation)
 
-## VII- CONCLUSION
-- La thiamine est la coenzyme qui fait entrer le glucose dans le cycle de Krebs ; ses réserves sont faibles.
-- Sa carence atteint le cœur et le système nerveux (béribéri, Gayet-Wernicke) et se prévient simplement.
+### 2. Propriétés physico-chimiques
 
-@@explications
-## L'idée en mots simples
-La vitamine B1 est la clé qui permet de transformer le sucre en énergie dans la mitochondrie. Sans elle, les neurones et le cœur, gros consommateurs de sucre, tombent en panne.
+#### 2.1. Propriétés physiques
 
-## Pourquoi le riz décortiqué donne le béribéri
-La thiamine est dans l'enveloppe du grain. Le riz blanc poli en est presque dépourvu : une alimentation faite surtout de riz blanc expose à la carence.
+Le ==chlorhydrate de thiamine== (forme synthétique) est une poudre blanche, solide, cristalline, hydrosoluble, non liposoluble, thermolabile (dénaturé à 100º C), possède un spectre d’absorption en deux pics dans l’ultraviolet
 
-## La règle d'or aux urgences
-Un alcoolique confus ou un patient dénutri : on injecte la thiamine avant de perfuser du glucose. Le glucose « consomme » la thiamine restante et peut provoquer l'encéphalopathie.
+#### 2.2. Propriétés chimiques
+- **Oxydo-réduction** : ==réduction== → perte de l’activité vitaminique, ==oxydation== → thiocrome (base du dosage calorimétrique)
+- ==Phosphorylation== de la fonction alcool → métabolites actifs (TPP, TTP)
 
-## Les pièges
-- La triade de Gayet-Wernicke est souvent incomplète : un seul signe suffit pour traiter.
-- Le béribéri humide est une insuffisance cardiaque à débit élevé, pas bas.
-- Les réserves ne durent que quelques semaines.
+#### 2.3. Dosage
+- **Méthodes**
+  - **Chromatographie en phase liquide haute performance +++**
+  - **Autres méthodes** : microbiologique, spectrofluorométrie, détermination de l’activité transcétolasique érythrocytaire
+- **Résultats : 66-200 nmol/l (TPP)**
 
-## Lien avec tes cours
-L1 S2 · Biochimie : « Vitamines », « Glycolyse » ; M2 S9 · Neurologie : « Neuropathies périphériques » ; M2 S9 · Endocrinologie : « Alcool et organisme ».
+## III. ORIGINE – BESOINS - MÉTABOLISME
+
+### 1. Origine et apports
+
+#### 1.1. Origine
+- Synthétisée par la plupart des plantes vertes et par des microorganismes tels que les levures et les bactéries
+- Chez l’homme, elle n’est pas synthétisée
+
+#### 1.2. Apports
+
+ils sont alimentaires, la vitamine B1 est présente dans la plupart des aliments (céréales, levures, viande)
+
+### 2. Besoins en thiamine
+
+~ 1mg/24h et sont en général couverts par les apports alimentaires, les besoins augmentent en cas de grossesse ou d’allaitement
+
+### 3. Métabolisme de la vitamine B1
+
+#### 3.1. Absorption
+
+sous forme libre au niveau de l’intestin grêle
+
+#### 3.2. Répartition
+- **Tissu sanguin** : GR et leucocytes +++ : ==forme phosphorylée==, plasma (faible quantité) : ==forme libre==
+- **Organes** : cœur, foie, rein, cerveau : ==forme phosphorylée==
+- **Pas de stockage**
+
+#### 3.3. Élimination
+
+essentiellement urinaire sous forme de dérivés thiazoliques et pyrimidiques
+
+## IV. ACTIONS PHYSIOLOGIQUES
+
+### 1. Thiamine pyrophosphate
+
+#### 1.1. Décarboxylation des acides alpha cétoniques
+
+La vitamine B1 est une ==coenzyme== des réactions de décarboxylation oxydative des acides α cétoniques qui porte sur l’acide pyruvique et acide α cétoglutarique
+
+- La décarboxylation de l’acide pyruvique aboutit à la formation de l’acétylcoA (rôle dans le cycle de Krebs, cétogenèse, synthèse des AG, néoglucogenèse)
+- La décarboxylation de l’acide alpha cétoglutarique aboutit à la libération de succinylCoA
+
+**1,2. Réactions de transcétolisation**
+
+Étape clé de la voie des pentoses ; la transcétolase catalyse le transfert des groupes glycoaldéhydes des cétoses sur les aldoses, en présence de TPP, et Mg2+ ; la transcétolase permet la régénération du ==NADPH== : utile à la synthèse des lipides, des acides nucléiques et à la production du glutathion réduit
+
+### 2. Thiamine triphosphate
+
+Sous cette forme la thiamine agit au niveau du système nerveux avec plusieurs hypothèses
+
+- Contrôle de la conductance du sodium au niveau de la membrane axonale
+- Potentialisation de l’effet de l’acétylcholine au niveau synaptique
+
+## V. INTERRELATIONS VITAMINIQUES
+- La carence en vitamine B1 s’accompagne d’une élévation de la vitamine B2 et son augmentation a l’effet inverse ; B1 et B2 sont en compétition
+- Les vitamines : PP (B3), B9, B12 : augmentent les besoins en thiamine
+- Les vitamines B6 et C : diminuent les besoins en thiamine
+
+## VI. APPLICATIONS : avitaminose B1
+- **Béribéri** : s’observe surtout lorsque le régime est à base de riz poli : 2 formes
+  - ==Béribéri sec== à prédominance neurologique : tableau de psycho-polynévrite
+  - **Béribéri humide** : insuffisance cardiaque à haut débit
+- **L’encéphalopathie de Gayet-Wernicke** : survient de façon aiguë au cours de l’intoxication éthylique, ou au cours de la réanimation parentérale par le sérum glucosé si carence d’apport
+  - **Clinique** : troubles psychiques, syndrome cérébelleux, signes oculaires
+  - **Biologique** : thiamine sanguin et urinaire abaissées, hyperpyruvicémie avec hyperlactacidémie, activité transcétolasique des hématies abaissée
+- **Syndrome de Korsakoff** : irréversible et secondaire à une encéphalopathie Gayet-Wernicke, associe une amnésie antérograde, une désorientation spatio-temporelle

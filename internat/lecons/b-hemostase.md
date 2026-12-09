@@ -1,129 +1,160 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B4 LES FACTEURS DE L'HEMOSTASE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- HÉMOSTASE PRIMAIRE
-  II.1- Acteurs
-  II.2- Déroulement : temps vasculaire, temps plaquettaire
-III- COAGULATION
-  III.1- Acteurs
-  III.2- Déroulement : voie exogène, voie endogène, voie commune, fibrinoformation
-  III.3- Régulation : inhibiteurs physiologiques
-IV- FIBRINOLYSE
-V- EXPLORATION
-VI- APPLICATIONS CLINIQUES
-  VI.1- Syndromes hémorragiques
-  VI.2- Thromboses
-  VI.3- Médicaments de l'hémostase
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. HÉMOSTASE PRIMAIRE
+  1. Les facteurs de l’hémostase primaire
+    1.1. La paroi vasculaire
+    1.2. Les plaquettes
+    1.3. Les facteurs plasmatiques
+  2. Les étapes de l’hémostase primaire
+    2.1. Le temps vasculaire
+    2.2. Le temps plaquettaire : thrombus blanc
+III. COAGULATION
+  1. Les facteurs de la coagulation
+  2. Les étapes de la coagulation
+    2.1. La voie exogène : extrinsèque
+    2.2. La voie endogène : intrinsèque : voie plus lente
+    2.3. Fibrinoformation
+  3. Inhibiteurs de la coagulation
+IV. FIBRINOLYSE
+V. EXPLORATION HÉMOSTASE
+  1. Exploration de l’hémostase primaire
+  2. Exploration de la coagulation
+  3. Exploration fibrinolyse
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-L'hémostase est l'==ensemble des mécanismes physiologiques== qui assurent l'==arrêt du saignement== après une brèche vasculaire tout en maintenant la ==fluidité du sang== dans les vaisseaux. Elle comprend trois temps intriqués : l'==hémostase primaire==, la ==coagulation== et la ==fibrinolyse==.
-### I.2- Intérêt
-- Physiologique : ==équilibre== permanent entre facteurs procoagulants et anticoagulants.
-- Clinique : un défaut expose aux ==hémorragies==, un excès aux ==thromboses==.
-- Thérapeutique : cible des ==antiagrégants plaquettaires==, des ==anticoagulants== et des ==fibrinolytiques==.
+## I. INTRODUCTION
 
-## II- HÉMOSTASE PRIMAIRE
-### II.1- Acteurs
-- La paroi vasculaire : ==endothélium== et ==sous-endothélium== riche en ==collagène==.
-- Les ==plaquettes== (150 à 400 G/L), avec leurs glycoprotéines de membrane ==GPIb== et ==GPIIb-IIIa==.
-- Le ==facteur Willebrand== et le ==fibrinogène==.
-### II.2- Déroulement
-- ==Temps vasculaire== : ==vasoconstriction réflexe== immédiate du vaisseau lésé.
-- ==Temps plaquettaire== : ==adhésion== des plaquettes au sous-endothélium grâce au facteur Willebrand fixé sur la GPIb ; ==activation== avec changement de forme et ==sécrétion== (ADP, sérotonine, ==thromboxane A2==) ; ==agrégation== des plaquettes entre elles par le fibrinogène fixé sur la GPIIb-IIIa.
-- Résultat : le ==clou plaquettaire== ou thrombus blanc, fragile, que la coagulation doit consolider.
+### 1. Définition
 
-## III- COAGULATION
-### III.1- Acteurs
-- Les ==facteurs de la coagulation==, protéines plasmatiques synthétisées par le ==foie==.
-- Quatre facteurs sont ==vitamine K-dépendants== : ==II, VII, IX et X==, de même que les protéines C et S.
-- Le ==facteur tissulaire==, les ==phospholipides plaquettaires== et le ==calcium==.
-### III.2- Déroulement
-- ==Voie exogène== : c'est elle qui déclenche la coagulation in vivo. Le facteur tissulaire, démasqué par la brèche, fixe et active le ==facteur VII== ; le complexe active le facteur X.
-- ==Voie endogène== : ==phase contact== (facteurs XII et XI), puis activation du ==facteur IX== qui, avec son cofacteur le ==facteur VIII==, active le facteur X.
-- ==Voie commune== : le ==facteur X activé==, avec le facteur V, le calcium et les phospholipides, forme la ==prothrombinase==, qui transforme la ==prothrombine en thrombine==.
-- ==Fibrinoformation== : la thrombine transforme le ==fibrinogène soluble en fibrine insoluble== ; le ==facteur XIII== stabilise le caillot. La thrombine amplifie sa propre formation.
-### III.3- Régulation
-Trois systèmes inhibiteurs limitent la coagulation au siège de la brèche : l'==antithrombine==, dont l'action est multipliée par l'héparine ; le système ==protéine C - protéine S==, qui inactive les facteurs V et VIII activés ; l'==inhibiteur de la voie du facteur tissulaire==.
+Phénomène localisé, ensemble des mécanismes physiologiques permettant
 
-## IV- FIBRINOLYSE
-Elle dissout le caillot quand la paroi est réparée. Le ==plasminogène== est transformé en ==plasmine== par l'==activateur tissulaire du plasminogène== et l'urokinase. La plasmine dégrade la fibrine en produits de dégradation, dont les ==D-dimères==. Elle est freinée par les inhibiteurs de l'activateur du plasminogène et par l'alpha-2 antiplasmine.
+- La prévention et l’arrêt d’une hémorragie
+- La prévention et la dissolution du thrombus
 
-## V- EXPLORATION
-- Hémostase primaire : ==numération des plaquettes==, temps d'occlusion plaquettaire, dosage du facteur Willebrand ; le ==temps de saignement== n'est plus guère utilisé.
-- Coagulation : ==temps de Quick==, exprimé en ==taux de prothrombine== ou en ==INR==, qui explore la voie exogène et la voie commune ; ==temps de céphaline avec activateur (TCA)==, qui explore la voie endogène et la voie commune ; dosage du ==fibrinogène== ; dosage spécifique des facteurs.
-- Fibrinolyse : dosage des ==D-dimères==.
+### 2. Intérêt
+- **Physiologique** : mécanismes d’arrêt d’une hémorragie ou de lyse d’un caillot
+- **Pathologique** : pathologies découlant de l’absence de ces facteurs
+- **Exploration** : temps de saignement, numération de plaquettes, TCA, D-Dimères…
+- **Thérapeutique** : traitement anticoagulant, traitement thrombolytique
 
-## VI- APPLICATIONS CLINIQUES
-### VI.1- Syndromes hémorragiques
-- Anomalies de l'hémostase primaire : ==thrombopénies== et thrombopathies, qui donnent un ==purpura== ; ==maladie de Willebrand==.
-- Anomalies de la coagulation : ==hémophilie A== (déficit en facteur VIII) et ==hémophilie B== (déficit en facteur IX), ==carence en vitamine K==, ==insuffisance hépatocellulaire==, ==coagulation intravasculaire disséminée==.
-### VI.2- Thromboses
-Déficits en antithrombine, en protéine C ou en protéine S ; ==maladie thromboembolique veineuse==.
-### VI.3- Médicaments de l'hémostase
-- ==Aspirine== : antiagrégant plaquettaire, elle bloque la synthèse du thromboxane A2.
-- ==Héparines== : elles agissent par l'antithrombine.
-- ==Antivitamines K== : surveillance par l'==INR==.
-- Thrombolytiques, vitamine K, facteurs de coagulation, concentrés de plaquettes.
+## II. HÉMOSTASE PRIMAIRE
 
-## VII- CONCLUSION
-L'hémostase est un ==équilibre dynamique== entre la formation et la destruction du caillot. Sa connaissance permet d'interpréter un ==bilan d'hémostase==, d'explorer un syndrome hémorragique et de conduire un traitement antithrombotique.
+Ensemble des mécanismes physiologiques aboutissant à la formation du clou plaquettaire ou thrombus blanc
 
-@@explications
-## L'idée en mots simples
-Pense à un tuyau percé.
-- Le tuyau se resserre : c'est le temps vasculaire.
-- Des rustines viennent se coller sur le trou : ce sont les plaquettes, qui forment le clou plaquettaire. Il tient, mais il est fragile.
-- On coule du ciment par-dessus : c'est la fibrine, fabriquée par la coagulation. Le caillot devient solide.
-- Quand la paroi est réparée, on enlève le ciment : c'est la fibrinolyse.
+### 1. Les facteurs de l’hémostase primaire
 
-## Pourquoi deux voies
-La voie exogène démarre tout : le facteur tissulaire n'est en contact avec le sang que si le vaisseau est blessé. La voie endogène amplifie. Les deux se rejoignent sur le facteur X : c'est la voie commune.
+#### 1.1. La paroi vasculaire
 
-## Lire un bilan
-- Temps de Quick allongé seul : penser au facteur VII, donc à la vitamine K ou au foie.
-- TCA allongé seul : penser aux facteurs VIII, IX, XI, donc d'abord à l'hémophilie, ou à un traitement par héparine.
-- Les deux allongés : voie commune, insuffisance hépatique, coagulation intravasculaire disséminée.
+3 tuniques de dedans en dehors
 
-## Pour retenir
-- Facteurs vitamine K-dépendants : « 1972 », c'est-à-dire X (10), IX (9), VII (7), II (2).
-- Hémophilie A = facteur VIII ; hémophilie B = facteur IX. Dans l'alphabet comme dans les chiffres, A vient avant B et VIII avant IX.
+- **Intima** : comprend 02 couches
+  - **Endothélium** : thromborésistant, couche monocellulaire
+  - **Sous-endothélium** : tissu hautement thrombogène constitué de ==collagène, microfibrilles, fibronectine==
+- **Média** : comporte des cellules musculaires lisses
+- **Adventice**
 
-## Les pièges
-- Ne confonds pas hémostase et coagulation : la coagulation n'est qu'un des trois temps.
-- N'oublie pas la régulation et la fibrinolyse : sans elles, la copie est incomplète.
+#### 1.2. Les plaquettes
+- ==Cellule clé== de l’hémostase primaire produite par les mégacaryocytes
+- ==Sa membrane== contient des glycoprotéines (==GpIb = GpIbIX ; GpIIbIIIa==), et des phospholipides
+- ==Son cytoplasme== contient des granules denses (==ATP, ADP, sérotonine, Ca==) et des granules alpha (==FVW, fibrinogène==)
 
-## Lien avec ton cours de L3
-Les chapitres « Physiologie de l'hémostase », « Explorations de l'hémostase » et « Thrombopoïèse et plaquettes » couvrent exactement cette question.
+#### 1.3. Les facteurs plasmatiques
+- **Le facteur de Willebrand**
+  - **Synthèse** : cellules endothéliales & mégacaryocytes
+  - **Stockage** : plaquette, cellule endothéliale
+- **Fibrinogène**
+  - **Synthèse** : foie
+  - **Stockage** : plaquettes
 
-@@schema La cascade de la coagulation
-<svg class="sch" viewBox="0 0 600 372" role="img" aria-label="Cascade de la coagulation : voie endogène, voie exogène, voie commune">
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m" d="M0 0L10 5L0 10z"/></marker></defs>
-<rect class="b" x="8" y="8" width="272" height="104" rx="8"/>
-<text class="t" x="22" y="30">Voie endogène</text>
-<text x="22" y="53">XII → XI → IX</text>
-<text x="22" y="74">cofacteur : VIII</text>
-<text class="s tb" x="22" y="98">explorée par le TCA</text>
-<rect class="b" x="320" y="8" width="272" height="104" rx="8"/>
-<text class="t" x="334" y="30">Voie exogène</text>
-<text x="334" y="53">facteur tissulaire + VII</text>
-<text class="s" x="334" y="74">c'est elle qui démarre la coagulation</text>
-<text class="s tb" x="334" y="98">explorée par le temps de Quick (TP, INR)</text>
-<path class="a" d="M144 112L246 164" marker-end="url(#ah)"/>
-<path class="a" d="M456 112L354 164" marker-end="url(#ah)"/>
-<rect class="y" x="150" y="166" width="300" height="54" rx="8"/>
-<text class="t c" x="300" y="188">X → X activé</text>
-<text class="s c" x="300" y="207">avec le V, le calcium et les phospholipides</text>
-<text class="s" x="462" y="190">voie</text><text class="s" x="462" y="204">commune</text>
-<path class="a" d="M300 220V244" marker-end="url(#ah)"/>
-<rect class="y" x="150" y="246" width="300" height="44" rx="8"/>
-<text class="t c" x="300" y="273">Prothrombine (II) → thrombine</text>
-<path class="a" d="M300 290V314" marker-end="url(#ah)"/>
-<rect class="y" x="150" y="316" width="300" height="44" rx="8"/>
-<text class="t c" x="300" y="343">Fibrinogène → fibrine</text>
-<text class="s" x="462" y="336">XIII : caillot</text><text class="s" x="462" y="350">stabilisé</text>
-<text class="s t" x="8" y="262">Vitamine K :</text><text class="s" x="8" y="278">II, VII, IX, X</text>
-</svg>
+### 2. Les étapes de l’hémostase primaire
+
+#### 2.1. Le temps vasculaire
+
+Lésion vasculaire → vasoconstriction ==réflexe localisée, immédiate== et ==transitoire== → rétrécir la brèche vasculaire → arrêt saignement
+
+#### 2.2. Le temps plaquettaire : thrombus blanc
+- **L’adhésion plaquettaire** : adhésion plaquettes à la matrice sous-endothéliale grâce aux acteurs : ==FVW, GpIb IX, collagène==
+- **Activation plaquettaire**
+  - Changement de forme (de disque à sphère)
+  - Émission de pseudopodes
+  - Libération du contenu des granules
+  - Synthèse thromboxane A2 : puissant vasoconstricteur +++
+- **L’agrégation plaquettaire** : accolement des plaquettes les unes aux autres grâce aux acteurs : ==fibrinogène, GpIIbIIIa, calcium== ; agonistes : ADP & TXA2
+
+## III. COAGULATION
+
+Ensemble des phénomènes physiologiques aboutissant à la formation d’un réseau de fibrine (insoluble) par transformation du fibrinogène (soluble) ; enzyme responsable = thrombine
+
+### 1. Les facteurs de la coagulation
+- **Les facteurs plasmatiques** : lieu de synthèse = ==foie==
+  - **Les zymogènes ou pro-enzymes** : II (Prothrombine), VII (Proconvertine), IX (facteur Anti-hémophilique B), X (facteur Stuart), XI (facteur Rosenthal), XII (facteur Hageman), XIII, Prékallicreine
+  - **Les cofacteurs** : V (Proaccélérine), VIII (Facteur anti hémophilique A), KHPM (kininogène de haut PM)
+  - **Le substrat** : I (Fibrinogène)
+- **Les autres acteurs de la coagulation**
+  - **Facteur tissulaire = thromboplastine = facteur III** : lipoprotéine produite par les cellules endothéliales, stockée dans le sous-endothélium, et qui a pour rôle d’activer le facteur VII
+  - **Calcium** : indispensable à la liaison des 4 facteurs vitamino K dépendants : ==II- VII-IX, X==
+
+### 2. Les étapes de la coagulation
+
+#### 2.1. La voie exogène : extrinsèque
+
+==la plus importante et la plus rapide==
+
+- Lors d’une lésion vasculaire, le facteur tissulaire (libéré par les cellules endothéliales lésées), active le facteur VII en VIIa, en présence d’ions Ca et des phospholipides
+- Le complexe FT-VIIa = ==ténase extrinsèque==, qui active rapidement le X en Xa
+- Xa + Va + calcium + PL membranaires = ==complexe prothrombinase==, très actif, va activer la prothrombine (FII) en thrombine (IIa : ==enzyme puissante+++)==
+- IIa active le fibrinogène soluble en fibrine insoluble responsable du changement de l’état du sang de l’état fluide à l’état solide
+
+#### 2.2. La voie endogène : intrinsèque : voie plus lente
+- Débute par la phase contact de la coagulation
+- Le facteur XII, grâce à son cofacteur KHPM, va activer la PK en kallicréine
+- La kallicréine va cliver le XII et l’activer en XIIa, qui active rapidement le XI en XIa, et ce dernier va activer le IX en IXa
+- IXa + VIIIa + PL + Ca2+ = complexe ténase intrinsèque qui active le X en Xa
+- Et finalement, comme dans la phase extrinsèque : formation du complexe prothrombinase, qui agit sur II et donne IIa, IIa active le fibrinogène en fibrine
+
+#### 2.3. Fibrinoformation
+- La thrombine IIa agit sur le fibrinogène I pour donner des monomères de fibrines
+- Ces monomères vont donner des dimères, qui se lient pour donner des multimères de fibrine, solubles, qui, après l’action du facteur XIIIa, deviennent insolubles
+- Ce polymère de fibrine insoluble est l’aboutissement ultime de la coagulation
+
+### 3. Inhibiteurs de la coagulation
+- **L’anti-thrombine** : inhibe les sérines protéases (sauf VIIa)
+- **Le système de la protéine C/S : inhibiteurs des cofacteurs** : inhibiteur très puissant des facteurs V et VIII
+- **L’inhibition de la voie exogène : TFPI (Tissue Factor Pathway Inhibitor)** : inhibe le complexe FT-VIIa
+
+## IV. FIBRINOLYSE
+- **Définition** : 3ème temps de l'hémostase ; c’est l’ensemble des mécanismes physiologiques de dégradation du caillot de fibrine
+- **Description**
+  - En l’absence de fibrine, le plasminogène circulant est inactif (proenzyme), la fibrinolyse fait intervenir une substance circulant sous forme inactive dans le plasma : le ==plasminogène== (synthétisé par le foie) ; activateurs : ==tpA, urokinase, streptokinase==
+  - Sous l’influence de l’activateur tissulaire du plasminogène (tpA), le plasminogène se transforme en ==plasmine== capable de dégrader le caillot de fibrine
+  - Au niveau du caillot, la plasmine générée dégrade la fibrine en produisant des fragments très hétérogènes : ==PDF== (produits de dégradation de la fibrine), certains sont peu spécifiques de la fibrine : ce sont les ==D-dimères==
+- **Inhibiteurs** : ==α2 antiplasmine== (inhibiteur de l’activateur tissulaire du plasminogène), et ==PAI== (plasminogen activator inhibitor)
+
+## V. EXPLORATION HÉMOSTASE
+
+### 1. Exploration de l’hémostase primaire
+- **Temps de saignement** : temps nécessaire à l’arrêt du saignement d’une plaie cutanée superficielle
+- ==La numération plaquettaire== (taux normal = 150.000 - 450.000/mm³)
+- **Autres moyens** : temps d’occlusion du PFA 100, étude des fonctions plaquettaires, dosage du FVW
+
+### 2. Exploration de la coagulation
+- **Les tests globaux (première intention)**
+  - TCA : temps de céphaline activé
+  - Temps de thrombine
+  - Le temps de quick : on l’exprime en taux de prothrombine (TP en %)
+- **Les tests de seconde intention**
+  - Dosage du fibrinogène
+  - Dosages séparés des facteurs de la coagulation
+  - Dosage des inhibiteurs de la coagulation
+
+### 3. Exploration fibrinolyse
+- Temps de lyse du caillot des Euglobulines
+- Complexes solubles : PDF et fibrinogène (normalement absents)
+- D-dimères : inférieur à 500ng/ml
+
+*Lire : cours fac : physiologie et exploration de l’hémostase (Pr A. O. Touré)*

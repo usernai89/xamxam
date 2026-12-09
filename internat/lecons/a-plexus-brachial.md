@@ -1,98 +1,169 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A5 PLEXUS BRACHIAL » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- CONSTITUTION
-  II.1- Racines
-  II.2- Troncs primaires
-  II.3- Divisions
-  II.4- Faisceaux (troncs secondaires)
-III- TRAJET ET RAPPORTS
-IV- DISTRIBUTION
-  IV.1- Branches collatérales
-  IV.2- Branches terminales et leurs territoires
-V- ANATOMIE FONCTIONNELLE
-VI- APPLICATIONS CLINIQUES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  1. Constitution
+  2. Trajet d’ensemble
+  3. Morphologie
+III. RAPPORTS
+  1. Partie supraclaviculaire
+    1.1. Espaces inter-transversaires
+    1.2. Espace inter-scalénique
+  2. Partie infraclaviculaire
+    2.1. Dans l’apex du creux axillaire (sous la clavicule)
+    2.2. Dans le creux axillaire
+IV. BRANCHES
+  1. Branches collatérales
+  2. Branches terminales
+  3. Anastomoses
+V. SYSTÉMATISATION
+  1. Fonction motrice radiculaire
+  2. Fonction sensitive radiculaire
+VI. EXPLORATION : clinique, IRM, EMG
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-Le plexus brachial est le ==réseau nerveux== formé par les ==rameaux ventraux== des nerfs spinaux ==C5, C6, C7, C8 et T1==. Il assure l'==innervation motrice et sensitive du membre supérieur== et d'une partie de la ceinture scapulaire.
-### I.2- Intérêt
-- Anatomique : organisation en racines, troncs, divisions et faisceaux, à apprendre par un schéma.
-- Clinique : ==paralysies obstétricales==, ==traumatismes== (accidents de moto), ==anesthésie loco-régionale== du membre supérieur.
+## I. INTRODUCTION
 
-## II- CONSTITUTION
-### II.1- Racines
-Les rameaux ventraux de ==C5 à T1== sortent entre les muscles ==scalènes antérieur et moyen==.
-### II.2- Troncs primaires
-- ==Tronc supérieur== : C5 et C6.
-- ==Tronc moyen== : C7.
-- ==Tronc inférieur== : C8 et T1.
-### II.3- Divisions
-Derrière la clavicule, chaque tronc se divise en une ==division antérieure== et une ==division postérieure==.
-### II.4- Faisceaux
-Dans l'aisselle, autour de l'==artère axillaire== :
-- ==faisceau latéral== : divisions antérieures des troncs supérieur et moyen (C5 à C7) ;
-- ==faisceau médial== : division antérieure du tronc inférieur (C8, T1) ;
-- ==faisceau postérieur== : les trois divisions postérieures (C5 à T1).
+### 1. Définition
 
-## III- TRAJET ET RAPPORTS
-- ==Région cervicale== : dans le ==défilé interscalénique== avec l'==artère subclavière== (la veine passe en avant du scalène antérieur), puis dans le triangle cervical postérieur. Le ==nerf phrénique== descend sur le scalène antérieur, en dedans.
-- ==Défilé costo-claviculaire== : entre la clavicule et la première côte.
-- ==Région axillaire== : sous le ==muscle petit pectoral==, les faisceaux entourent l'artère axillaire ; la veine axillaire est en dedans.
+Ensemble de ==nerfs rachidiens== pairs et symétriques, assurant l’innervation ==sensitivo-motrice== de la ==ceinture scapulaire== et du ==membre supérieur==
 
-## IV- DISTRIBUTION
-### IV.1- Branches collatérales
-- Des racines : ==nerf thoracique long== (de Charles Bell) pour le ==muscle dentelé antérieur== ; nerf dorsal de la scapula ; contribution au nerf phrénique (C5).
-- Des troncs : ==nerf supra-scapulaire== (muscles supra- et infra-épineux), nerf du muscle subclavier.
-- Des faisceaux : ==nerfs pectoraux==, nerfs subscapulaires, ==nerf thoraco-dorsal== (muscle grand dorsal).
-### IV.2- Branches terminales
-- Faisceau latéral : ==nerf musculo-cutané== et racine latérale du ==nerf médian==.
-- Faisceau médial : ==nerf ulnaire==, ==nerf cutané médial de l'avant-bras==, nerf cutané médial du bras, racine médiale du médian. Les deux racines du médian forment un « M » en avant de l'artère.
-- Faisceau postérieur : ==nerf axillaire== et ==nerf radial==.
+### 2. Intérêt
+- **Physiologique** : innervation sensitivomotrice ceinture scapulaire et membre supérieur
+- **Anatomo-chirurgical** : ==importants rapports vasculaires==
+- **Pathologique** : souvent atteint lors des lésions traumatiques fréquentes ou des pathologies courantes (fracture du rachis cervical, hernies discales, cervicarthroses…)
+- **Exploration** : IRM, EMG
+- **Thérapeutique** : ==anesthésie locorégionale par bloc sus-claviculaire==
 
-Territoires :
-- ==Musculo-cutané== : ==fléchisseurs du coude== (biceps, brachial) ; peau de la face latérale de l'avant-bras.
-- ==Médian== : la plupart des ==fléchisseurs et pronateurs== de l'avant-bras, muscles ==thénariens== ; peau de la paume et des ==trois premiers doigts et demi==.
-- ==Ulnaire== : muscles ==hypothénariens==, ==interosseux==, adducteur du pouce ; peau du bord médial de la main et du ==5e doigt==.
-- ==Radial== : ==extenseurs== du coude (triceps), du poignet et des doigts ; peau de la face postérieure du membre et du dos de la main.
-- ==Axillaire== : ==muscle deltoïde== et petit rond ; peau du ==moignon de l'épaule==.
+## II. ANATOMIE DESCRIPTIVE
 
-## V- ANATOMIE FONCTIONNELLE
-- C5-C6 commandent l'épaule et la flexion du coude ; C7 l'extension ; ==C8-T1 la main==.
-- Réflexes : ==bicipital== (C5), ==stylo-radial== (C6), ==tricipital== (C7), cubito-pronateur (C8).
+### 1. Constitution
 
-## VI- APPLICATIONS CLINIQUES
-- ==Paralysie obstétricale== (dystocie des épaules) :
-  - type supérieur de ==Duchenne-Erb== (C5-C6) : bras collé au corps, en rotation interne, coude étendu, avant-bras en pronation ;
-  - type inférieur de ==Klumpke== (C8-T1) : ==main en griffe==, parfois ==syndrome de Claude Bernard-Horner== (T1) ;
-  - forme totale.
-- ==Traumatismes de l'adulte== : étirement ou ==arrachement des racines== lors des accidents de moto.
-- ==Syndrome du défilé thoraco-brachial== (côte cervicale) ; ==syndrome de Pancoast-Tobias== (cancer de l'apex pulmonaire : douleur C8-T1 et Claude Bernard-Horner).
-- ==Anesthésie loco-régionale== : blocs ==interscalénique== (paralysie phrénique transitoire), sus-claviculaire (risque de pneumothorax), ==axillaire==.
-- Atteintes tronculaires : ==canal carpien== (médian), coude (ulnaire, épaissi dans la ==lèpre==), fracture de l'humérus (radial).
-- Exploration : examen moteur, sensitif et des réflexes, ==électromyogramme==, IRM.
+Le plexus brachial est constitué du mixage des ==racines== (rameaux) ==antérieures== des 4 derniers nerfs spinaux cervicaux (C5, C6, C7, C8) et du 1er nerf thoracique (T1) en troncs puis des troncs en faisceaux
 
-## VII- CONCLUSION
-Réseau organisé en racines, troncs et faisceaux autour de l'artère axillaire, le plexus brachial commande tout le membre supérieur ; un schéma bien appris permet de comprendre toutes ses paralysies.
+- **Les troncs** : le mode d’union des troncs radiculaires est ==très variable==, le plus fréquemment, on a
+  - **Tronc supérieur** : formé par l’union des racines antérieures de C5 et C6
+  - **Tronc moyen** : formé par la racine antérieure de C7
+  - **Tronc inférieur** : est formé par l’union des racines antérieures de C8 et T1
+- **Les faisceaux** : chaque tronc se divise en 2 branches antérieure et postérieure qui se regroupent pour former les faisceaux
+  - **Faisceau latéral** : union des branches antérieures des troncs supérieur et moyen
+  - **Faisceau médial** : branche antérieure du tronc inférieur
+  - **Faisceau postérieur** : union des branches postérieures des 3 troncs
 
-@@explications
-## L'idée en mots simples
-Cinq câbles sortent de la colonne cervicale (C5 à T1), se mélangent comme une tresse au-dessus de la clavicule, puis se réorganisent dans l'aisselle en cinq grands nerfs pour le bras.
+### 2. Trajet d’ensemble
+- **Origine** : située profondément dans le cou, chaque racine se place dans la ==gouttière transversaire== de la vertèbre cervicale correspondante
+- **Trajet** : chemine entre les scalènes, franchit ensuite la fente costo-claviculaire, puis apparait dans le creux axillaire
+- **Terminaison** : par ses branches terminales *(cf. branches terminales)*
 
-## Le schéma à savoir dessiner
-« Racines, troncs, divisions, faisceaux, branches » : 5, 3, 6, 3, 5. Puis place les cinq grandes branches : musculo-cutané et médian en dehors (le M), ulnaire en dedans, axillaire et radial en arrière.
+**AC** : *abord chirurgical du PB nécessite une cléidotomie*
 
-## Retenir les deux paralysies du nouveau-né
-- Erb (haute) : « le pourboire du serveur », main tournée vers l'arrière, bras pendant.
-- Klumpke (basse) : la main seule est paralysée, en griffe.
+### 3. Morphologie
 
-## Les pièges
-- Les faisceaux sont nommés d'après leur position autour de l'artère axillaire.
-- Le nerf thoracique long ne vient pas des faisceaux mais des racines : sa lésion donne une scapula décollée.
-- Une main en griffe chez un patient avec des taches cutanées : pense à la lèpre (ulnaire).
+triangulaire à base interne, à sommet externe tronqué, avec un rétrécissement en arrière de la clavicule
 
-## Lien avec tes cours
-L1 S1 · Anatomie : « Anatomie topographique du cou » ; M1 S7 · Traumatologie : « Traumatismes de l'épaule » ; M2 S9 · Neurologie : « Neuropathies périphériques ».
+**AC** : *c’est au niveau du rétrécissement, près de la 1ère côte que se réalise le bloc supraclaviculaire ; l’aiguille est introduite au-dessus du milieu de la clavicule*
+
+## III. RAPPORTS
+
+### 1. Partie supraclaviculaire
+
+#### 1.1. Espaces inter-transversaires
+
+==Les racines== cheminent entre les ==muscles inter-transversaires== et répondent en avant, dans le canal transversaire, au ==pédicule vertébral== (artère vertébrale, veine vertébrale, nerf vertébral)
+
+#### 1.2. Espace inter-scalénique
+
+==Les troncs== traversent l’espace inter-scalénique et répondent
+
+- **En avant** : au muscle scalène antérieur sur lequel chemine le nerf phrénique, à l’artère cervicale transverse et suprascapulaire, à l’artère sous clavière, l’artère scapulaire dorsal passe entre les troncs : supérieur et moyen
+- **En arrière** : muscle scalène moyen et muscle scalène postérieur
+- **En bas** : coupole pleurale et 1ère cote
+
+**AC** : *risque de pneumothorax dans un bloc supraclaviculaire*
+
+**AC** : *le syndrome du défilé : ensemble des troubles neuro-végétatifs et vasculaires dû à la compression du paquet vasculo-nerveux entre les scalènes antérieurs et la 1ère côte*
+
+### 2. Partie infraclaviculaire
+
+#### 2.1. Dans l’apex du creux axillaire (sous la clavicule)
+
+le plexus brachial est situé entre
+
+- En avant : clavicule et muscle subclavier
+- En arrière : bord supérieur de la scapula
+- Médialement : 1ère côte et 1ère digitation du muscle grand dentelé
+- Latéralement : processus coracoïde
+
+#### 2.2. Dans le creux axillaire
+
+il est situé en arrière du petit pectoral, contre l’artère axillaire
+
+- Le faisceau latéral suit sa face latérale
+- Le faisceau médial contourne la face postérieure de l’artère pour devenir médial
+- Le faisceau postérieur longe sa face postéro-latérale
+
+**AC** : *dans l’anesthésie du « bloc axillaire », le bord inférieur du muscle grand pectoral et l’artère axillaire sont les repères chirurgicaux*
+
+## IV. BRANCHES
+
+### 1. Branches collatérales
+- ==La partie cervicale== (partie supraclaviculaire)
+  - Rameaux musculaires pour les muscles scalènes le long du cou
+  - Nerf dorsal scapulaire
+  - Nerf supra-scapulaire
+  - Nerf du sub-clavier (destiné au muscle sub-clavier)
+  - Nerf thoracique long (destiné au muscle dentelé antérieur)
+- ==La partie axillaire== (partie infraclaviculaire)
+  - **Nerf pectoral médial** : nait du faisceau médial, innerve les muscles infraclaviculaire et petit pectoral
+  - **Nerf pectoral latéral** : nait du faisceau latéral, innerve le muscle grand pectoral
+  - ==Nerfs subscapulaire supérieur==, nait du faisceau postérieur, innerve la partie supérieure du muscle subscapulaire
+  - **Nerf subscapulaire inférieur** : nait du faisceau postérieur, innerve la partie inférieure du muscle scapulaire et le muscle grand rond
+  - **Nerf thoraco-dorsal** : nait du faisceau postérieur, innerve le grand dorsal
+
+### 2. Branches terminales
+
+naissent derrière le muscle petit pectoral
+
+- ==Le faisceau latéral== donne le nerf musculo-cutané et la racine latérale du nerf médian
+- ==Le faisceau médial== donne
+  - La racine médiale du nerf médian
+  - Le nerf ulnaire
+  - Le nerf cutané médial de l’avant-bras
+  - Le nerf cutané médial du bras
+- ==Le faisceau postérieur== donne : le nerf radial et le nerf axillaire
+
+**AC** : *compression du nerf médian dans le syndrome du canal carpien*
+
+### 3. Anastomoses
+
+Le PB s’anastomose avec
+
+- Le plexus cervical : par un rameau de C4
+- Le nerf phrénique par un rameau de C5
+- Les ganglions cervicaux
+
+**AC** : *cela explique les douleurs radiculaires du plexus brachial dans les atteintes du ganglion cervical inférieur : c’est le syndrome de Pancoast Tobias*
+
+## V. SYSTÉMATISATION
+
+### 1. Fonction motrice radiculaire
+- Racine C5 : innerve les muscles de l’épaule → ==abduction du bras==
+- Racine C6 : innerve les muscles de la loge antérieure du bras → ==flexion du coude==
+
+**AC** : *un déficit de C5-C6 ou syndrome radiculaire supérieur (= syndrome de Erb-Duchenne) intéresse donc la partie proximale du membre supérieur*
+
+- Racine C7 : ==extension coude, poignet, et doigts==
+- Racine C8 : innerve les muscles intrinsèques de la main (==territoire médian+++)==
+- Racine T1 : innerve les muscles intrinsèques de la main (==territoire cubital+++)==
+
+**AC** : *un déficit de C8-T1 ou syndrome radiculaire inférieur (syndrome de Déjerine-Klumpke) intéresse la partie distale du membre supérieur*
+
+### 2. Fonction sensitive radiculaire
+
+elle se traduit par une hypoesthésie des territoires sensitifs ou dermatomes correspondants
+
+## VI. EXPLORATION : clinique, IRM, EMG

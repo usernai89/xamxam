@@ -1,86 +1,197 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M3 I TRYPANOSOMIASE HUMAINE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Épidémiologie
-II- SIGNES
-  II.1- TDD : trypanosomiase à Trypanosoma brucei gambiense
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Forme sommeilleuse de l’adulte à T. gambiense
+    1. Incubation
+    2. Phase de début = phase lymphatico-sanguine = phase de généralisation
+    3. Phase d’état ou phase de polarisation cérébrale
+    4. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes selon le terrain
+    3. Formes étiologiques
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+  2. Traitement préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Trypanosomiase humaine africaine== (maladie du sommeil) : parasitose due à un protozoaire flagellé sanguicole, ==Trypanosoma brucei== (==gambiense== en Afrique de l'Ouest et centrale, ==rhodesiense== en Afrique de l'Est), transmis par la piqûre d'une ==glossine== (mouche tsé-tsé).
-### I.2- Intérêt
-- ==Maladie tropicale négligée== strictement africaine, en net recul, visée par l'élimination ; foyers résiduels (Afrique centrale ; Guinée en Afrique de l'Ouest).
-- ==Mortelle sans traitement== ; le traitement dépend du ==stade== (ponction lombaire) ; nouveaux médicaments oraux (==fexinidazole==).
-### I.3- Épidémiologie
-- Réservoir : ==homme== (gambiense) ; animaux sauvages et bétail (rhodesiense).
-- Vecteur : glossines des ==galeries forestières== et points d'eau ; piqûre diurne, douloureuse.
-- Cycle : trypanosomes dans le derme → ==sang et lymphe== (phase lymphatico-sanguine) → ==système nerveux central== (phase méningo-encéphalitique) ; ==variation antigénique== (échappement immunitaire, vagues de parasitémie).
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : trypanosomiase à T. b. gambiense
-- ==Phase d'inoculation== : ==trypanome== (chancre : nodule inflammatoire au point de piqûre), inconstant.
-- ==Phase lymphatico-sanguine== (1re période, mois à années) :
-  - ==fièvre irrégulière==, rebelle aux antipaludiques, céphalées, asthénie ;
-  - ==adénopathies cervicales postérieures== (signe de Winterbottom), fermes, mobiles, indolores ;
-  - ==hépato-splénomégalie== ;
-  - signes cutanés : ==prurit==, ==trypanides== (placards érythémateux polycycliques du tronc), œdème de la face ;
-  - troubles cardiaques, aménorrhée, impuissance.
-- ==Phase méningo-encéphalitique== (2e période) :
-  - ==troubles du sommeil== : somnolence diurne, insomnie nocturne, inversion du rythme ;
-  - ==troubles psychiques== (apathie, troubles du comportement, épisodes confusionnels) ;
-  - troubles ==sensitifs== (hyperesthésie profonde : signe de la clé de Kérandel), ==moteurs== (tremblements, mouvements anormaux, hypertonie, troubles de la marche), endocriniens ;
-  - puis ==cachexie sommeilleuse==, coma, décès.
-- Paraclinique :
-  - orientation : ==anémie==, ==hypergammaglobulinémie avec IgM très élevées==, VS accélérée ; test sérologique de dépistage (==CATT==, tests rapides) ;
-  - certitude : ==trypanosomes== dans le ==suc ganglionnaire== (ponction), le ==sang== (frottis, goutte épaisse, techniques de concentration), le ==LCR== ;
-  - ==ponction lombaire== systématique (stade) : 2e période si ==plus de 5 cellules/mm³==, protéinorachie élevée, IgM, ==cellules de Mott==, trypanosomes.
+### 1. Définition
 
-### II.2- Formes cliniques
-- ==T. b. rhodesiense== : forme ==aiguë==, fébrile, chancre fréquent, atteinte cardiaque (myocardite), évolution en quelques semaines à mois ; touristes des parcs d'Afrique de l'Est.
-- Formes de l'enfant, formes congénitales, formes psychiatriques ou neurologiques pures, porteurs asymptomatiques.
+Maladies parasitaires du sang dues à la présence dans l’organisme de protozoaires flagellés du genre Trypanosoma. Anthropozoonoses transmises à l’homme par la piqûre d’insectes hématophages, on distingue
 
-## III- DIAGNOSTIC
-- Positif : séjour en ==foyer== + clinique + ==mise en évidence du parasite==.
-- Différentiel : ==paludisme==, ==tuberculose==, ==VIH==, lymphomes, brucellose, leishmaniose viscérale (1re période) ; méningo-encéphalites, tumeurs cérébrales, psychoses, syphilis nerveuse (2e période).
+- **Trypanosomiase Humaine Africaine ou Maladie du sommeil** : due à T. brucei gambiense en Afrique de l’Ouest et Centrale ou T. brucei rhodesiense en Afrique de l’Est, vecteur = glossina (mouche tsé-tsé)
+- ==Trypanosomiase Américaine ou Maladie de Chagas== due à T. cruzi, vecteur = réduve
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Éliminer le parasite== du sang et du système nerveux, éviter les séquelles, tarir le réservoir.
-### IV.2- Moyens
-- ==Fexinidazole== (oral, 10 jours) ; ==pentamidine== (IM, 7 jours : 1re période gambiense) ; ==NECT== (nifurtimox oral + éflornithine IV : 2e période gambiense) ; ==suramine== (1re période rhodesiense) ; ==mélarsoprol== (arsenical : risque d'==encéphalopathie arsenicale==).
-- Mesures associées : nutrition, traitement des infections intercurrentes.
-### IV.3- Indications
-- Gambiense : ==fexinidazole== en première intention pour les deux stades non sévères ; ==pentamidine== (stade 1) ; ==NECT== (stade 2 sévère : plus de 100 cellules/mm³ dans le LCR).
-- Rhodesiense : suramine (stade 1), mélarsoprol ou fexinidazole (stade 2).
-- ==Surveillance== clinique et du LCR tous les 6 mois pendant 2 ans (rechutes).
-### IV.4- Prévention
-- ==Dépistage actif== et traitement des malades dans les foyers ; ==lutte antivectorielle== (pièges et écrans imprégnés d'insecticide) ; protection individuelle (vêtements couvrants).
+### 2. Intérêt
+- **Épidémiologique**
+  - ==THA== est une maladie endémo-épidémique ré-émergente en Afrique de l’Ouest, Centrale et de l’Est, mais négligée
+  - **TA** : endémique dans certains pays d’Amérique latine
+- **Pronostique** : parasitose grave, mortelle en l’absence de traitement
+- **Thérapeutique** : traitements complexes et pas toujours efficaces, la prévention passe par la lutte anti-vectorielle+++
 
-## V- CONCLUSION
-- La maladie du sommeil évolue en deux phases, lymphatico-sanguine puis nerveuse ; le diagnostic repose sur la découverte du trypanosome et la ponction lombaire fixe le stade.
-- Mortelle sans traitement, elle bénéficie désormais de traitements oraux ; le dépistage et la lutte contre les glossines la font reculer.
+## II. SIGNES
 
-@@explications
-## L'idée en mots simples
-Une mouche tsé-tsé injecte un parasite. Pendant des mois il circule dans le sang et les ganglions (fièvre, ganglions du cou). Puis il entre dans le cerveau : le malade dort le jour, ne dort plus la nuit, change de comportement, et meurt si on ne le traite pas.
+### A. TDD : Forme sommeilleuse de l’adulte à T. gambiense
 
-## La question qui décide du traitement
-Le parasite a-t-il passé la barrière du cerveau ? La ponction lombaire répond : plus de 5 cellules = 2e stade.
+#### 1. Incubation
+- Variable : de quelques jours à plusieurs années
+- Souvent silencieuse
+- Parfois lésion inflammatoire (érythémateuse, chaude, œdémateuse, et hyperesthésique), au site d’inoculation : c’est le trypanome ou furoncle sans tête, qui s’accompagne d’une ADP satellite
 
-## Les pièges
-- Une fièvre traînante qui résiste aux antipaludiques avec des ganglions à la nuque chez quelqu'un venu d'un foyer : cherche le trypanosome.
-- Des IgM très élevées sont un bon signe d'appel.
-- Le suivi dure 2 ans : les rechutes sont possibles.
+#### 2. Phase de début = phase lymphatico-sanguine = phase de généralisation
+- **Clinique**
+  - **Signes fonctionnels**
+    - Prurit généralisé intense
+    - Céphalées en casque, pulsatile, à prédominance vespéro-nocturne
+    - Arthralgies, rachialgies, troubles digestifs…
+  - Signes généraux
+    - AEG
+    - Fièvre au long cours désarticulée, capricieuse, anarchique ou inversée (40°C le matin, 38°C le soir)
+  - **Signes physiques**
+    - Microadénopathies : non inflammatoires (fermes, mobiles, élastiques, indolores, ne suppurant jamais), siégeant au trapèze de Winterbottom limité par le SCM et la clavicule (chaines sous-occipitales, et sus-claviculaires)
+    - Hépato-splénomégalie modérée et inconstante
+    - Trypanides : éruptions maculo-papuleuses fugaces et non cicatricielles, à contours polycycliques, 10 cm de diamètre en moyenne, siégeant au niveau du tronc et à la racine des cuisses
+    - Œdème de la face → aspect lunaire très évocateur, parfois œdèmes des bras et des jambes
+    - Autres signes : troubles cardiovasculaires, endocriniens…
+- **Paraclinique**
+  - NFS : anémie, hyperleucocytose avec plasmocytose et cellules de Mott
+  - VS accélérée
+  - Ponction ganglionnaire, goutte épaisse ou frottis mince → MEE du parasite
 
-## Lien avec tes cours
-M1 S8 · Maladies infectieuses et tropicales : « Trypanosomiase » ; L3 S5 · Sémiologie hématologique : « Sémiologie des adénopathies ».
+#### 3. Phase d’état ou phase de polarisation cérébrale
+- **Clinique**
+  - **Troubles de la vigilance et du sommeil** : maître symptôme+++
+    - Perturbation du rythme circadien du sommeil : somnolence diurne et insomnie nocturne
+    - Altération de la structure du sommeil
+    - Épisodes de sommeil incontrôlé
+    - Cycles veille et sommeil d’autant plus courts que la maladie est grave
+  - **Troubles sensitifs** : hyperesthésie profonde musculaire et surtout osseuse : mis en évidence par le signe de la clef de Kérandel (impossibilité pour le malade de tourner une clef dans une serrure tellement c’est douloureux), perte du sens de position
+  - **Troubles moteurs** : démarche anormale (ataxie cérébelleuse++), tremblements, mouvements anormaux
+  - **Troubles du tonus** : hypertonie extrapyramidale avec phénomène de la roue dentée
+  - ==Troubles des réflexes== avec hyperréflexivité, et des réflexes anormaux du tronc cérébral : péri-oraux, cheiro-oraux, palmo-mentonier
+  - **Troubles neuropsychiques** : troubles de la conscience pouvant aller jusqu’au coma profond, troubles de l’humeur et du comportement
+- **Paraclinique**
+  - **PL** : LCR clair, hypertendu avec présence de lymphocytes, parfois cellules de Mott, hyperprotéinorachie
+  - **EEG** : sommeil perturbé
+  - **TDM cérébral** : hypodensité, œdème et atrophie cérébrale
+
+#### 4. Évolution
+
+##### 4.1. Éléments de surveillance
+- **Cliniques** : constantes, conscience
+- **Biologiques** : NFS, VS, LCR, EEG, ECG, TDM
+
+##### 4.2. Modalités évolutives
+- Évolution favorable sous traitement précoce, mais rechutes possibles
+- En l’absence de traitement ou si traitement tardif
+  - Complications cardiovasculaires, infectieuses, rénales
+  - Tableau de leuco-encéphalite démyélinisante à évolution rapide et fatale avec anorexie, démence, comitialité, coma
+  - Le malade meurt dans un état de cachexie terminale appelé cachexie sommeilleuse
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- **Formes pauci symptomatiques** : manifestations isolées : fièvre, ADP, splénomégalie
+- **Formes comateuses** : rapidement mortelles
+- **Formes dissociées** : faisant discuter une affection hématologique, psychiatrique, dermatologique, digestive
+- **Forme aiguë ou suraiguë** : installation brutale, évolution rapide vers la phase de polarisation cérébrale
+
+#### 2. Formes selon le terrain
+- **Forme de l’enfant** : plusieurs tableaux, manifestations neuropsychiques importantes avec des séquelles psychomotrices
+- **Forme du sujet âgé** : dominée par l’atteinte cardiaque, les troubles psychiques
+- **Forme congénitale** : rare
+
+#### 3. Formes étiologiques
+- **THA à T. brucei rhodesiense**
+  - Lors de la phase de généralisation syndrome infectieux + sévère et ADP généralisées
+  - L’évolution est rapide vers la mort avant l’installation de la phase cérébrale : « il n’a pas le temps de devenir sommeilleux »
+- **THA humaine américaine**
+  - Lésion furonculoïde, signe de Romana
+  - Phase aiguë : fièvre, adénopathies, hépatosplénomégalie
+  - Phase chronique : myocardiopathie, mégaviscères (mégaoesophage, mégacolon)
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Arguments épidémiologiques** : séjour en zone d’endémie, piqûre par une mouche tsé-tsé (THA), ou réduve (TA)
+- **Arguments cliniques**
+  - THA : trypanome ou furoncle sans tête, fièvre au long cours, adénopathies cervicales, trypanides, hépatosplénomégalie, troubles du sommeil
+  - TA : signe de Romana, fièvre
+- **Arguments paracliniques**
+  - **Présomptifs**
+    - **Hémogramme** : anémie, hyperleucocytose avec monocytose, plasmocytose et cellules de MOTT
+    - **Électrophorèse des protides** : hyperprotidémie avec hypoalbuminémie et hypergammaglobulinémie avec Ig M augmentée
+    - **Sérologie**
+      - Elisa, hémagglutination, IFI
+      - En dépistage sur le terrain, on utilise les CATT (épreuves d’agglutination sur carte) sur sang total, lecture immédiate, bonne sensibilité & spécificité
+  - **Certitude** : repose sur la mise en évidence des trypanosomes dans le sang (examen direct, GE, culture), dans le suc ganglionnaire, ou dans le LCR
+
+### 2. Diagnostic différentiel
+- **Affections fébriles** : paludisme grave, fièvre typhoïde, brucellose, tuberculose méningée, leishmaniose viscérales, encéphalites (virales, parasitaires…)
+- **Causes d’ADP** : maladie de Hodgkin, tuberculose, sarcoïdose
+- **Autres** : maladies endocriniennes, hématologiques, psychiatriques
+
+### 3. Diagnostic étiologique
+- **Germe**
+  - Famille : Trypanosomatidae
+  - Genre : Trypanosoma
+  - Deux groupes
+    - Stercovaria espèce : Trypanosoma cruzi
+    - Salivaria : espèce : Trypanosoma brucei
+- **Mode de transmission**
+  - Vectorielle : glossine, réduve
+  - Verticale : mère-enfant
+  - Transfusion sanguine
+- **Réservoirs**
+  - T. b. gambiense : hôte définitif = homme
+  - T. b. rhodesiense : hôte définitif = homme et mammifères
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Éliminer le parasite de l’organisme malade
+- Prévenir / traiter les complications
+
+#### 1.2. Moyens
+- **Moyens étiologiques** : médicaments trypanocides
+  - **Pentamidine** : diffuse dans le sang et la lymphe mais pas dans le LCR, posologie : 4 mg/kg/jour en IM
+  - **Suramine** : ne franchit pas les méninges, posologie : 20 mg/kg/jour en IV
+  - **Mélarsoprol** : diffuse dans le sang et le LCR, posologie : 3,6 mg/kg/jour en IV
+  - **Éflornithine, Nifurtimox**
+- **Moyens adjuvants** : réhydratation, corticoïdes, traitement antipaludique, traitement autres parasitoses
+
+#### 1.3. Indications
+
+type de traitement dépend du stade de la maladie
+
+- **THA**
+  - **THA à T gambiense**
+    - Phase généralisation : Pentamidine
+    - Phase polarisation cérébrale : Mélarsoprol ou éflornithine
+  - **THA à T. rhodesiense**
+    - Phase généralisation : Suramine
+    - Phase de polarisation cérébrale : Mélarsoprol
+- **TH américaine** : pour tous les stades sauf phase chronique terminale, on utilise : Nifurtimox
+
+### 2. Traitement préventif
+- Lutte anti vectorielle (contre les glossines)
+  - Utilisation d’insecticides, vêtements couvrants
+  - Pièges pyramidaux imprégnés d’insecticides
+- Dépistage et traitement des malades
+- Éducation sanitaire

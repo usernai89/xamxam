@@ -1,102 +1,152 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B2 I COMPARTIMENTS HYDRIQUES DE L'ORGANISME » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- RÉPARTITION DE L'EAU
-  II.1- Eau totale
-  II.2- Secteur extracellulaire : plasma, interstitium, transcellulaire
-  II.3- Secteur intracellulaire
-  II.4- Méthodes de mesure
-III- COMPOSITION ET OSMOLALITÉ DES COMPARTIMENTS
-IV- ÉCHANGES D'EAU ENTRE LES SECTEURS
-  IV.1- Entre secteurs intra- et extracellulaire
-  IV.2- Entre plasma et interstitium : loi de Starling
-V- BILAN DE L'EAU
-  V.1- Apports
-  V.2- Pertes
-VI- RÉGULATION
-  VI.1- Soif
-  VI.2- Rein : ADH et aldostérone
-VII- EXPLORATION ET APPLICATIONS : DÉSHYDRATATIONS ET HYPERHYDRATATIONS
-VIII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. RÉPARTITION DE L’EAU
+  1. Eau totale
+  2. Eau extracellulaire
+    2.1. Mesure
+    2.2. Composition du compartiment extracellulaire
+  3. Eau intracellulaire
+    3.1. Mesure
+    3.2. Composition
+III. ÉCHANGES ENTRE LES DIFFÉRENTS COMPARTIMENTS ET SECTEURS
+  1. Entre compartiment intra et extracellulaires
+  2. Entre secteurs plasmatique et interstitiel
+  3. Circulation interne
+IV. BILAN DE L’EAU : normalement équilibré
+  1. Apports : ~ 2-3 L
+  2. Pertes
+V. RÉGULATION DES MOUVEMENTS DE L’EAU
+  1. Régulation des apports par la soif et la satiété
+  2. Régulation des pertes par le rein
+    2.1. Tubule proximal
+    2.2. Anse de Henlé
+    2.3. Tubule distal et tubes collecteurs
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Compartiments hydriques== : secteurs entre lesquels se répartit l'==eau de l'organisme== : ==intracellulaire== et ==extracellulaire== (plasma, liquide interstitiel, liquides transcellulaires).
-### I.2- Intérêt
-- L'eau est le ==constituant principal== de l'organisme ; sa répartition conditionne le volume sanguin et le fonctionnement cellulaire.
-- Clinique : ==déshydratations== (diarrhées de l'enfant, ==choléra==), ==œdèmes==, ==dysnatrémies==.
+## I. INTRODUCTION
 
-## II- RÉPARTITION DE L'EAU
-### II.1- Eau totale
-- Environ ==60 % du poids== chez l'homme adulte, 55 % chez la femme, ==75 à 80 % chez le nouveau-né==, 50 % chez le sujet âgé ; moins chez l'obèse.
-### II.2- Secteur extracellulaire
-- ==20 % du poids== (un tiers de l'eau totale) :
-  - ==plasma== : 5 % du poids ;
-  - ==liquide interstitiel== : 15 % du poids ;
-  - liquides ==transcellulaires== (liquide cérébro-spinal, liquides digestifs, synoviaux, pleuraux) : faible volume.
-### II.3- Secteur intracellulaire
-- ==40 % du poids== (deux tiers de l'eau totale).
-### II.4- Méthodes de mesure
-- ==Principe de dilution== : volume = quantité injectée / concentration à l'équilibre.
-- Eau totale : ==eau lourde== ou eau tritiée ; secteur extracellulaire : ==inuline==, mannitol, brome ; plasma : ==bleu Evans==, albumine marquée.
-- Intracellulaire = eau totale − extracellulaire ; interstitiel = extracellulaire − plasma.
+### 1. Définition
 
-## III- COMPOSITION ET OSMOLALITÉ
-- Secteur extracellulaire : ==sodium== (140 mmol/L), ==chlore==, ==bicarbonates== ; protéines surtout dans le plasma (70 g/L).
-- Secteur intracellulaire : ==potassium== (environ 150 mmol/L), phosphates, protéines, magnésium ; peu de sodium.
-- Différence maintenue par la ==pompe Na+/K+ ATPase==.
-- ==Osmolalité== identique dans tous les secteurs : ==285 à 295 mOsm/kg== ; osmolarité calculée ≈ ==2 × Na + glucose + urée==.
+Étude de la répartition de l’eau (élément fondamental de l’organisme représentant ~ 60% du poids corporel) dans l’organisme et les différents mécanismes qui l’influencent
 
-## IV- ÉCHANGES D'EAU
-### IV.1- Entre secteurs intra- et extracellulaire
-- L'eau traverse librement les membranes selon l'==osmolalité== :
-  - secteur extracellulaire hyperosmotique (==hypernatrémie==) → l'eau sort des cellules : ==déshydratation intracellulaire== ;
-  - secteur extracellulaire hypo-osmotique (==hyponatrémie==) → l'eau entre dans les cellules : ==hyperhydratation intracellulaire== (==œdème cérébral==).
-### IV.2- Entre plasma et interstitium
-- ==Loi de Starling== : la ==pression hydrostatique== capillaire pousse l'eau hors du vaisseau, la ==pression oncotique== des protéines la retient ; le surplus est repris par les ==lymphatiques==.
-- ==Œdèmes== : hausse de la pression veineuse, ==baisse des protéines== (syndrome néphrotique, cirrhose, malnutrition), hausse de la perméabilité, obstacle lymphatique.
+### 2. Intérêt
+- **Physiologique** : élément constant de l’organisme, indispensable à la vie
+- **Pathologies** : hyperhydratation (œdèmes)/ déshydratations
+- **Exploration** : poids corporel, volume de diffusion d’un marqueur
+- **Thérapeutique** : solutés de remplissage
 
-## V- BILAN DE L'EAU
-### V.1- Apports (environ 2,5 L/jour)
-- ==Boissons== (1,2 à 1,5 L), ==eau des aliments== (environ 1 L), ==eau métabolique== d'oxydation (environ 0,3 L).
-### V.2- Pertes
-- ==Urines== (1 à 1,5 L, ajustables), ==pertes insensibles== cutanées et respiratoires (0,8 à 1 L, augmentées par la ==fièvre== et la chaleur), selles (0,1 à 0,2 L), ==sueur== variable.
+## II. RÉPARTITION DE L’EAU
 
-## VI- RÉGULATION
-### VI.1- Soif
-- Déclenchée par la hausse de l'==osmolalité== (osmorécepteurs hypothalamiques) et par l'==hypovolémie== (angiotensine II).
-### VI.2- Rein
-- ==Hormone antidiurétique== : règle l'==eau== (osmolalité) en faisant réabsorber l'eau par le tube collecteur.
-- ==Aldostérone== et peptide natriurétique : règlent le ==sodium==, donc le ==volume extracellulaire==.
+### 1. Eau totale
+- ==Mesure== de l’eau totale se fait en utilisant une quantité connue d’un indicateur, qui doit répondre à certains critères : *atoxique, distribution homogène dans tout le compartiment, confiné dans le compartiment, non métabolisé, ni excrété* pendant le temps de mesure, *facilement mesurable* ; en pratique on utilise l’eau marquée (==eau lourde ou tritiée==) ou une substance très diffusible (==urée, antipyrine==)
+- **Valeur** : eau totale représente 60% du poids corporel (soit 42 L chez un sujet de 70kg)
 
-## VII- EXPLORATION ET APPLICATIONS
-- Évaluation clinique : ==poids==, pression artérielle, ==pli cutané==, ==œdèmes==, état des muqueuses, ==soif== ; biologie : natrémie, osmolalité, ==hématocrite== et ==protidémie== (hémoconcentration).
-- ==Déshydratation extracellulaire== : perte de sel et d'eau (==diarrhées==, ==choléra==, vomissements, diurétiques, insuffisance surrénale) : ==pli cutané==, hypotension, tachycardie ; traitement : ==sérum salé isotonique==, ==SRO==.
-- ==Déshydratation intracellulaire== (==hypernatrémie==) : perte d'eau pure (fièvre, ==diabète insipide==, nourrisson, sujet âgé) : ==soif==, sécheresse des muqueuses, troubles neurologiques.
-- ==Hyperhydratation extracellulaire== : ==œdèmes== (insuffisance cardiaque, cirrhose, syndrome néphrotique, insuffisance rénale) ; régime sans sel, diurétiques.
-- ==Hyperhydratation intracellulaire== (==hyponatrémie==) : ==SIADH==, potomanie ; restriction hydrique ; correction ==lente== de la natrémie.
+**NB** : Eau totale plus élevée chez le nourrisson, l’homme, le sujet maigre
 
-## VIII- CONCLUSION
-- L'eau représente environ 60 % du poids, répartie pour deux tiers dans les cellules et un tiers hors des cellules ; ses mouvements obéissent à l'osmolalité et aux forces de Starling.
-- La soif, l'ADH et l'aldostérone règlent l'eau et le sodium ; cette physiologie fonde le traitement des déshydratations et des œdèmes.
+**NB** : *chez le nourrisson, les mouvements hydriques sont très importants par rapport aux réserves* → *fréquence des déshydratations*
 
-@@explications
-## L'idée en mots simples
-Le corps est fait d'eau à 60 %. Les deux tiers sont dans les cellules, un tiers dehors (dont une petite part dans les vaisseaux). L'eau va toujours là où il y a le plus de particules dissoutes (osmose). Le sodium garde l'eau dehors, le potassium la garde dedans.
+### 2. Eau extracellulaire
 
-## La règle « 60-40-20 »
-Eau totale 60 % du poids, intracellulaire 40 %, extracellulaire 20 % (dont plasma 5 %).
+#### 2.1. Mesure
+- **Méthode de mesure** : par étude de l’espace de diffusion de substances qui ne pénètrent pas dans la cellule : ==inuline marquée, mannitol, thiosulfate de sodium==
+- **Valeur** : 20% du poids corporel
 
-## Deux régulations à ne pas confondre
-- L'eau (osmolalité, natrémie) : soif et ADH.
-- Le sel (volume extracellulaire, pli cutané, œdèmes) : aldostérone et peptide natriurétique.
+#### 2.2. Composition du compartiment extracellulaire
 
-## Les pièges
-- Une hyponatrémie est un trouble de l'eau, pas forcément un manque de sel.
-- Le nourrisson a plus d'eau et des pertes relatives plus grandes : il se déshydrate vite.
-- Corriger trop vite une hyponatrémie chronique peut détruire des neurones (myélinolyse).
+##### 2.2.1. Secteur plasmatique
+- **Méthode de mesure** : grâce à des substances qui ne traversent pas la membrane capillaire et la paroi de l’hématie : ==bleu Evans, albumine marquée, macromolécule== (ou indirectement par des ==hématies marquées au chrome==)
+- **Valeur** : 4% du poids corporel
+- **Composition** : les électrolytes sont répartis en anions et cations
+  - **Cations** : sodium : électrolyte principal : 142 mEq/L ; potassium : 4 mEq/L ; calcium, magnésium…
+  - **Anions** : chlore : 103 mEq/L ; bicarbonates : 27 mEq/L ; phosphates, sulfates, acides organiques…
 
-## Lien avec tes cours
-L1 S2 · Physiologie : « Milieu intérieur et compartiments liquidiens » ; L3 S5 : « Sémiologie des déshydratations » ; M2 S10 · Pédiatrie : « Déshydratation de l'enfant ».
+##### 2.2.2. Secteur interstitiel : eau intercellulaire
+- **Méthode de mesure** : par différence entre le volume extracellulaire et le volume plasmatique
+- **Valeur** : 16% du poids corporel
+- **Composition** : voisine de celle d’un ultrafiltrat plasmatique, le liquide interstitiel est dépourvu de protéines et de cellules sanguines (en raison de l’équilibre de Gibbs Donan, il est plus riche en chlore et en bicarbonates)
+
+##### 2.2.3. Autres secteurs du compartiment extracellulaire
+
+(négligeable dans le calcul des %)
+
+- Lymphe
+- Secteur transcellulaire : LCR, sucs digestifs, humeur aqueuse…
+
+### 3. Eau intracellulaire
+
+#### 3.1. Mesure
+- **Méthode de mesure** : par différence entre l’eau totale et l’eau extracellulaire
+- **Valeur** : 40% du poids corporel
+
+#### 3.2. Composition
+- **Cations** : potassium : ~ 140 mEq/L, sodium : 10 mEq/L, magnésium, calcium…
+- **Anions** : phosphates, sulfates, acides organiques…
+
+## III. ÉCHANGES ENTRE LES DIFFÉRENTS COMPARTIMENTS ET SECTEURS
+
+### 1. Entre compartiment intra et extracellulaires
+
+Ils se font à travers la ==membrane cellulaire== avec 3 types d’échanges
+
+- **Osmose** : l’eau passe de la solution la moins concentrée vers la solution la plus concentrée à travers les aquaporines
+- **Diffusion passive** : ions diffusent selon leur gradient de concentration ou électrique à travers des canaux sélectifs : diffusion directe (gaz respiratoires) ou facilitée par des transporteurs protéiques
+- **Transport actif (co transports ou contre transports)**
+  - **Primaire** : par pompes ioniques ATPasiques : maintien des compositions électrolytiques différentes entre intérieur et extérieur des cellules
+  - **Secondaire** : aux gradients ioniques créés par l’activité des pompes
+
+**NB** : *hypernatrémie* → *déshydratation intracellulaire/ hyponatrémie* → *hyperhydratation intracellulaire*
+
+### 2. Entre secteurs plasmatique et interstitiel
+- **Échanges transcapillaires**
+  - **Échanges par diffusion** : la ==membrane capillaire== est une membrane semi-perméable, elle laisse passer l’eau et les électrolytes mais retient les protéines ; les échanges sont bidirectionnels, importants, et permanents
+  - **Échanges par filtration-réabsorption** : les mouvements d’eau sont en fonction des forces de Starling : pression hydrostatique capillaire et interstitielle, pression oncotique capillaire et interstitielle
+
+==P eff = kf [(Pc +== Π==i) – (Pi +== Πc)]
+
+Au niveau du capillaire, la pression oncotique est la même aux pôles artériel et veineux ; alors que la pression hydrostatique est plus élevée au niveau du pôle artériel ; donc au niveau du pôle artériel se fait la ==filtration==, et au niveau du pôle veineux la ==réabsorption==
+
+**NB** : *élévation pression hydrostatique ou chute pression oncotique* → *œdèmes*
+
+- **Drainage lymphatique** : les vaisseaux lymphatiques naissent dans l’interstitium et se regroupent en canaux ; 3 L de lymphe canalisée/ 24h ; sa composition est analogue au liquide interstitiel mais contient des protéines jusqu’à 30 g/L ; la compression ou obstruction lymphatique → lymphœdème localisé en amont
+
+### 3. Circulation interne
+- Les sécrétions digestives représentent environ 12 l d’eau qui sont réabsorbés
+- La filtration glomérulaire porte sur près de 180 l dont 99% sont réabsorbés dans le tubule
+
+## IV. BILAN DE L’EAU : normalement équilibré
+
+### 1. Apports : ~ 2-3 L
+- **Exogènes** : eau de boisson, eau des aliments
+- **Endogènes** : eau formée au cours des réactions métaboliques
+
+### 2. Pertes
+- **Pertes urinaires** : plus importantes (quantité en fonction des apports)
+- **Pertes digestive** : faible dans les conditions normales, importante en cas de diarrhée
+- ==Autres : pulmonaires, cutanées== (perspiration, transpiration)
+
+## V. RÉGULATION DES MOUVEMENTS DE L’EAU
+
+### 1. Régulation des apports par la soif et la satiété
+
+Au niveau de l’hypothalamus, il existe des dipsorécepteurs sensibles à l’osmolarité, et sont stimulés en cas de déficit hydrique → soif avec ingestion d’eau
+
+### 2. Régulation des pertes par le rein
+- Déshydratation → volume urinaire faible avec émission d’urines concentrées
+- Hyperhydratation → volume important d’urine diluée
+
+#### 2.1. Tubule proximal
+
+Réabsorption obligatoire d’eau par osmose portant sur les 65% du filtrat glomérulaire
+
+#### 2.2. Anse de Henlé
+
+La branche descendante est perméable à l’eau et au sodium alors que la branche ascendante large, imperméable à l’eau, est le siège d’une réabsorption active de sodium par cotransport : Na+ K+ 2 Cl-
+
+#### 2.3. Tubule distal et tubes collecteurs
+- Réabsorption facultative d’eau (si ADH agit) et de sodium (si aldostérone agit)
+- L’ADH est synthétisée dans l’hypothalamus et sécrétée par la posthypophyse en cas d’augmentation de la pression osmotique (osmorécepteurs hypothalamiques), sa sécrétion est diminuée en cas d’augmentation du volume circulant (volorécepteurs de l’oreillette)

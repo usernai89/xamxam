@@ -1,103 +1,113 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B1 P PHYSIOLOGIE DE L'HEMATOSE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- RAPPELS
-  II.1- La membrane alvéolo-capillaire
-  II.2- Pressions partielles des gaz
-III- DIFFUSION ALVÉOLO-CAPILLAIRE
-IV- RAPPORT VENTILATION / PERFUSION
-V- TRANSPORT DES GAZ PAR LE SANG
-  V.1- Transport de l'oxygène
-  V.2- Transport du gaz carbonique
-VI- MÉCANISMES COMPENSATEURS DES VARIATIONS DES GAZ DU SANG
-  VI.1- Hypoxémie
-  VI.2- Hypercapnie
-  VI.3- Hypocapnie
-VII- EXPLORATION
-VIII- APPLICATIONS PHYSIOPATHOLOGIQUES
-IX- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. RAPPELS ANATOMO-FONCTIONNELS
+III. ÉCHANGES GAZEUX PULMONAIRES (HÉMATOSE)
+  1. Gradient de pression partielle
+  2. Autres facteurs favorisant les échanges
+  3. Distribution régionale ventilation/ perfusion (rapport VA/Q)
+IV. MÉCANISMES COMPENSATEURS DES VARIATIONS DES GDS
+  1. Régulation chimique de la ventilation alvéolaire
+    1.1. Chémorécepteurs périphériques
+    1.2. Chémorécepteurs centraux
+  2. Adaptation à l’effort
+V. EXPLORATION – APPLICATIONS
+  1. Exploration
+  2. Applications pathologiques
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Hématose== : transformation du ==sang veineux== en ==sang artériel== dans les poumons, par les ==échanges gazeux alvéolo-capillaires== : entrée d'==oxygène==, sortie de ==gaz carbonique==.
-### I.2- Intérêt
-- Assure l'==oxygénation des tissus==.
-- Clinique : ==insuffisance respiratoire==, interprétation des ==gaz du sang==, ==oxygénothérapie==, intoxication au CO.
+**PHYSIOLOGIE DE L’HÉMATOSE - MÉCANISMES COMPENSATEURS DES VARIATIONS DES GDS**
 
-## II- RAPPELS
-### II.1- La membrane alvéolo-capillaire
-- Surfactant, ==épithélium alvéolaire== (pneumocytes I), ==membranes basales== fusionnées, ==endothélium== capillaire : épaisseur d'environ ==0,5 µm== ; surface d'environ ==70 à 100 m²==.
-### II.2- Pressions partielles
-- Air alvéolaire : ==PAO2 ≈ 100 mmHg==, ==PACO2 ≈ 40 mmHg==.
-- Sang veineux mêlé : ==PvO2 ≈ 40 mmHg==, PvCO2 ≈ 46 mmHg.
-- Sang artériel : ==PaO2 ≈ 95 à 100 mmHg== (baisse avec l'âge), ==PaCO2 ≈ 40 mmHg==.
+## I. INTRODUCTION
 
-## III- DIFFUSION ALVÉOLO-CAPILLAIRE
-- Passage ==passif== des gaz selon leur ==gradient de pression partielle== (==loi de Fick==) : proportionnel à la ==surface== et à la différence de pression, inversement proportionnel à l'==épaisseur==.
-- Le ==CO2 diffuse environ 20 fois plus vite== que l'O2.
-- Le sang reste environ 0,75 s dans le capillaire ; l'équilibre est atteint en 0,25 s : grande ==réserve== (sauf à l'effort intense ou si la membrane est épaissie).
-- Mesure : ==capacité de diffusion du monoxyde de carbone== (DLCO).
+### 1. Définition
 
-## IV- RAPPORT VENTILATION / PERFUSION
-- Rapport global VA/Q ≈ ==0,8==.
-- ==Effet shunt== (zones perfusées mal ventilées) : ==hypoxémie== corrigée par l'oxygène.
-- ==Shunt vrai== (zones perfusées non ventilées) : hypoxémie ==non corrigée== par l'oxygène.
-- ==Effet espace mort== (zones ventilées mal perfusées : ==embolie pulmonaire==).
-- ==Vasoconstriction hypoxique== pulmonaire : dévie le sang vers les zones bien ventilées.
+L’hématose est la transformation du sang veineux mêlé (riche en CO2) en sang artérialisé (riche en O2) par échange (diffusion passive +++) de gaz au niveau des poumons, à travers la membrane alvéolo-capillaire
 
-## V- TRANSPORT DES GAZ
-### V.1- Oxygène
-- Forme ==dissoute== (faible, mais c'est elle qui détermine la PaO2) et surtout forme ==combinée à l'hémoglobine== (1,34 mL d'O2 par gramme d'Hb).
-- ==Courbe de dissociation== de l'oxyhémoglobine ==sigmoïde== : ==SaO2 ≈ 97 %== pour une PaO2 de 100 mmHg ; ==P50 ≈ 27 mmHg==.
-- ==Effet Bohr== : l'==acidose==, la hausse du CO2, la ==température== et le ==2,3-DPG== déplacent la courbe vers la droite : l'hémoglobine ==libère plus facilement l'O2== aux tissus.
-- Contenu artériel en O2 : environ ==20 mL/100 mL==.
-### V.2- Gaz carbonique
-- Forme dissoute (environ 10 %), forme ==carbaminée== (liée à l'hémoglobine, environ 20 %) et surtout ==bicarbonates== (environ 70 %).
-- Dans le globule rouge : l'==anhydrase carbonique== transforme CO2 et eau en bicarbonate ; le bicarbonate sort en échange du chlore (==phénomène de Hamburger==).
-- ==Effet Haldane== : l'oxygénation de l'hémoglobine dans le poumon favorise la libération du CO2.
+Mécanismes compensateurs des variations des GDS : phénomènes entrant en jeu de façon permanente pour adapter les GDS aux besoins métaboliques
 
-## VI- MÉCANISMES COMPENSATEURS
-### VI.1- Hypoxémie
-- ==Respiratoires== : les ==chémorécepteurs périphériques== (glomus carotidien) déclenchent une ==hyperventilation== quand la PaO2 baisse sous 60 mmHg.
-- ==Cardio-vasculaires== : ==tachycardie==, hausse du ==débit cardiaque==, ==vasodilatation== cérébrale et coronaire.
-- Sanguins : hausse du ==2,3-DPG== (meilleure libération de l'O2) ; à long terme, ==polyglobulie== par l'==érythropoïétine== rénale.
-- Exemple : ==acclimatation à l'altitude==.
-### VI.2- Hypercapnie
-- Les ==chémorécepteurs centraux== augmentent la ventilation ; dans l'hypercapnie chronique, le ==rein retient des bicarbonates== pour limiter l'acidose.
-- L'hypercapnie entraîne une vasodilatation cérébrale (céphalées, encéphalopathie).
-### VI.3- Hypocapnie
-- La ventilation baisse (limitée par l'hypoxémie) ; le rein élimine des bicarbonates.
+### 2. Intérêt
+- **Physiologique** : rôle vital (étape importante de la respiration), équilibre acide-base/ homéostasie du milieu intérieur
+- **Pathologies** : hypoxémie, hypercapnie/ hypocapnie : dans pas mal de pathologies : IRA, EP, OAP
+- **Exploration** : GDS, DLCO
 
-## VII- EXPLORATION
-- ==Gaz du sang artériel== : PaO2, PaCO2, SaO2, pH, bicarbonates.
-- ==Oxymétrie de pouls== (SpO2), ==DLCO==, scintigraphie de ventilation et de perfusion.
+## II. RAPPELS ANATOMO-FONCTIONNELS
+- **Voies aériennes inférieures**
+  - **Zones de conduction/ transition** : trachée, arbre bronchique : bronches, bronchioles
+  - **Zone d’échange** : conduits et sacs alvéolaires (nombreux et grande surface)
+- **Membrane alvéolo-capillaire** : grande surface, extrême finesse
+  - **Surfactant** : film tensio-actif tapissant l’alvéole
+  - ==Épithélium alvéolaire, interstitium==, et ==endothélium vasculaire==
 
-## VIII- APPLICATIONS PHYSIOPATHOLOGIQUES
-- ==Insuffisance respiratoire aiguë== : PaO2 < 60 mmHg.
-- Mécanismes de l'hypoxémie : ==hypoventilation alvéolaire== (avec hypercapnie), ==trouble de la diffusion== (fibrose), ==inégalités ventilation-perfusion== (BPCO, pneumonie), ==shunt== (atélectasie, ==syndrome de détresse respiratoire aiguë==).
-- ==Intoxication au monoxyde de carbone== : le CO se fixe sur l'hémoglobine environ 250 fois plus que l'O2 : PaO2 normale mais ==contenu en O2 effondré== ; traitement par ==oxygène==, au mieux ==hyperbare==.
-- ==Anémie== : PaO2 normale, contenu en O2 diminué.
+La membrane alvéolo-capillaire sépare 2 compartiments de structure différente, mais qui contiennent les mêmes gaz : compartiment gazeux (alvéolaire), compartiment liquide (capillaire pulmonaire)
 
-## IX- CONCLUSION
-- L'hématose dépend de la diffusion à travers une membrane très fine, d'un bon rapport ventilation-perfusion et du transport des gaz par l'hémoglobine.
-- Les mécanismes compensateurs (ventilation, cœur, globules rouges) protègent les tissus contre l'hypoxie.
+## III. ÉCHANGES GAZEUX PULMONAIRES (HÉMATOSE)
 
-@@explications
-## L'idée en mots simples
-Dans les alvéoles, le sang et l'air ne sont séparés que par une paroi plus fine qu'un cheveu. L'oxygène passe dans le sang et se fixe sur l'hémoglobine ; le CO2 fait le chemin inverse. Pour que cela marche, il faut à la fois de l'air (ventilation) et du sang (perfusion) au même endroit.
+### 1. Gradient de pression partielle
+- **Principe**
+  - Les échanges se font par ==diffusion passive== de gaz de chaque côté de la membrane
+  - Le passage se faisant pour un gaz donné, du milieu où la pression est plus forte vers le milieu où la pression est plus faible, tendant à égaliser les pressions. Chaque gaz se comporte de façon indépendante
+- **Description des échanges gazeux**
+  - Au niveau du poumon, la PO2 alvéolaire reste relativement forte (==100mmHg==), et la PCO2 alvéolaire relativement basse (==40mmHg==)
+  - Par contre le sang veineux systémique contient relativement peu d’O2 (==40mmHg==), et riche en CO2 (==46mmHg==)
+  - De ce fait il ya une différence de pression partielle entre le gaz alvéolaire et le sang des capillaires pulmonaires, ΔP O2 = 60mmHg et ΔPCO2 = 6mmHg ce qui cause la diffusion de l’O2 vers le sang et du CO2 vers l’alvéole jusqu’à égalisation des pressions partielles du gaz alvéolaire et du sang qui sort des capillaires
+  - Le sang sortant des poumons est donc enrichi en O2 et appauvri en CO2
 
-## La courbe de l'hémoglobine en une phrase
-En haut (poumon), l'hémoglobine se charge presque à 100 % ; en bas (tissus), une petite baisse de pression libère beaucoup d'oxygène. L'acidité et la chaleur des muscles au travail l'aident à lâcher encore plus d'oxygène (effet Bohr).
+### 2. Autres facteurs favorisant les échanges
 
-## Shunt ou effet shunt
-Donne de l'oxygène : si la saturation remonte, c'est un effet shunt (zones mal ventilées) ; si elle reste basse, c'est un vrai shunt (zones pas du tout ventilées).
+**La diffusion des gaz est proportionnelle**
 
-## Les pièges
-- Dans l'intoxication au CO, la PaO2 et parfois l'oxymètre sont normaux : il faut doser l'HbCO.
-- Le CO2 diffuse beaucoup mieux que l'O2 : une maladie de la membrane donne d'abord une hypoxémie.
-- La plus grande partie du CO2 voyage sous forme de bicarbonate.
+- **Aux caractéristiques de la MAC** : ==perméabilité== pour un gaz donné, ==surface de contact== (diminution surface dans BPCO), ==épaisseur== (augmentation épaisseur = bloc alvéolo-capillaire, observé dans OAP…)
+- **Aux caractéristiques du gaz** : taille, densité, solubilité
+- **Au temps de contact entre le gaz et la MAC**
 
-## Lien avec tes cours
-L2 S4 · Physiologie : « Physiologie de l'hématose » ; L3 S5 · Hématologie : « Hémoglobine » ; M1 S8 · Urgences : « Détresse respiratoire aiguë : conduite à tenir ».
+### 3. Distribution régionale ventilation/ perfusion (rapport VA/Q)
+- **Aux sommets** : ventilation > perfusion (possibilité d’espace mort) : rapport VA/Q ↑
+- **Aux bases** : ventilation < perfusion (possibilité de shunt) : rapport VA/Q ↓
+- **Partie médiane** : ventilation = perfusion : rapport VA/Q = 1 → idéal
+
+## IV. MÉCANISMES COMPENSATEURS DES VARIATIONS DES GDS
+
+La ventilation est adaptée aux modifications de la composition ou des pressions partielles des GDS : PaCO2, PaO2, [H+]
+
+### 1. Régulation chimique de la ventilation alvéolaire
+
+#### 1.1. Chémorécepteurs périphériques
+- Au niveau de l’artère carotide et de la crosse de l’aorte, il existe des chémorécepteurs sensibles aux variations plasmatiques de : PartO2, PartCO2, et du pH
+- Une baisse de PO2, du pH, et une hausse de PCO2, stimule les ==chémorécepteurs périphériques==, les ==centres== sont informés par les ==nerfs sensitifs== : nerf IX (CP carotidiens), et nerf X (CP aortiques)
+
+↑ ==Ventilation==
+
+#### 1.2. Chémorécepteurs centraux
+- Dans le SNC, il existe des ==chémorécepteurs centraux== qui sont sensibles à des variations de PCO2 dans le LCS
+- Une augmentation de PCO2 entraine un franchissement de la BHE par le CO2 qui se lie à H2O selon l’équation CO2 + H2O → H2CO3 → H+ + HCO3-
+
+*AC*
+
+H+ active les chémorécepteurs centraux
+
+↑ ==Ventilation==
+
+### 2. Adaptation à l’effort
+
+L’enregistrement de la ventilation au cours d’un effort montre qu’elle passe par 4 phases
+
+- **Phase d’accrochage** : elle débute instantanément à l’effort et est d’origine neurogène
+- **Phase d’installation** : l’hyperventilation augmente de façon plus progressive ; elle est d’origine ==chimique== : l’organisme contracte une dette d’O2
+- **Phase de décrochage** : elle se produit dès l’arrêt de l’effort ; elle est d’origine neurogène
+- **Phase de récupération** : correspond au remboursement de la dette en O2 ; elle est d’origine ==chimique==
+
+## V. EXPLORATION – APPLICATIONS
+
+### 1. Exploration
+- **Capacité de transfert pulmonaire (DL) des gaz** : volume de gaz considéré transféré des alvéoles vers le sang par unité de temps
+- **GDS**
+
+### 2. Applications pathologiques
+- **Hypercapnies** : excès de CO2 dans le sang artériel (PCO2 augmente)
+- **Hypoxémies** : diminution de la quantité d’oxygène dans le sang (PO2 diminue)
+- **Cyanose** : Hb réduite est supérieure à 5 g/dl → coloration bleutée des muqueuses et téguments

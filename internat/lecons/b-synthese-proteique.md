@@ -1,124 +1,112 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B5 G FONCTIONS CELLULAIRES DE L'ADN ET DE L'ARN » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- STRUCTURE DES ACIDES NUCLÉIQUES
-  II.1- L'ADN : structures primaire, secondaire, tertiaire
-  II.2- L'ARN : structure et variétés
-III- RÉPARTITION DE L'ADN ET DE L'ARN DANS LA CELLULE
-  III.1- Méthodes d'étude
-  III.2- Résultats
-IV- FONCTIONS DE L'ADN
-  IV.1- Support de l'information génétique : preuves expérimentales
-  IV.2- Réplication : transmission de l'information
-  IV.3- Réparation de l'ADN
-V- FONCTIONS DES ARN : LA SYNTHÈSE DES PROTÉINES
-  V.1- Transcription
-  V.2- Maturation des ARN messagers
-  V.3- Code génétique
-  V.4- Traduction
-  V.5- Régulation de l'expression des gènes
-VI- APPLICATIONS
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. STRUCTURE ET RÉPARTITION DES ACIDES NUCLÉIQUES (ADN & ARN)
+  1. Structure
+    1.1. L’ADN = Acide désoxyribonucléique
+    1.2. L’ARN = Acide ribonucléique
+  2. Répartition
+III. FONCTIONS CELLULAIRES DES ACIDES NUCLÉIQUES
+  1. Réplication de l’ADN
+  2. Synthèse des protéines
+    2.1. Code génétique
+    2.2. Étapes de la biosynthèse
+    2.3. Régulation de la synthèse des protéines
+IV. APPLICATIONS
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==ADN== (acide désoxyribonucléique) et ==ARN== (acide ribonucléique) : polymères de ==nucléotides==.
-- L'ADN ==conserve== l'information génétique et la ==transmet== par la ==réplication== ; les ARN l'==expriment== en dirigeant la ==synthèse des protéines== : ADN → ARN → protéine.
-### I.2- Intérêt
-- Base de la génétique et de la biologie moléculaire.
-- Clinique : ==mutations== et maladies génétiques, ==cancers==, cibles des ==antibiotiques==, des ==antiviraux== et des ==anticancéreux==, outils de diagnostic (==PCR==, séquençage).
+## I. INTRODUCTION
 
-## II- STRUCTURE DES ACIDES NUCLÉIQUES
-### II.1- L'ADN
-#### II.1.1- Structure primaire
-- Nucléotide = ==base azotée== + ==désoxyribose== + ==phosphate== ; bases ==puriques== (adénine, guanine) et ==pyrimidiques== (cytosine, thymine).
-- Enchaînement par des liaisons ==phosphodiester 3'-5'== : la ==séquence== des bases porte l'information.
-#### II.1.2- Structure secondaire
-- ==Double hélice== (Watson et Crick, 1953) : deux brins ==antiparallèles== et ==complémentaires== (==A-T== : 2 liaisons hydrogène ; ==G-C== : 3).
-- Propriétés : ==dénaturation== par la chaleur, puis ==hybridation== des brins complémentaires (base des sondes et de la PCR).
-#### II.1.3- Structure tertiaire
-- Eucaryotes : ADN enroulé autour des ==histones== (==nucléosomes==) → ==chromatine== → chromosomes.
-- ADN ==circulaire== des bactéries et des ==mitochondries==.
-### II.2- L'ARN
-- ==Ribose==, ==uracile== à la place de la thymine, ==simple brin== replié sur lui-même.
-- Variétés :
-  - ==ARN messager== (ARNm) : copie d'un gène, porte le message vers le cytoplasme ;
-  - ==ARN de transfert== (ARNt) : forme en trèfle, porte un acide aminé et un ==anticodon== ;
-  - ==ARN ribosomique== (ARNr) : constituant des ==ribosomes==, le plus abondant ;
-  - petits ARN : épissage, ==microARN== régulateurs.
+### 1. Définition
 
-## III- RÉPARTITION DANS LA CELLULE
-### III.1- Méthodes d'étude
-- ==Réaction de Feulgen== (spécifique de l'ADN), coloration vert de méthyle-pyronine (ARN en rouge), ==autoradiographie== (thymidine tritiée pour l'ADN, uridine tritiée pour l'ARN), fractionnement cellulaire.
-### III.2- Résultats
-- ADN : ==noyau== (chromatine) et ==mitochondries== ; quantité constante dans les cellules diploïdes, moitié dans les gamètes, doublée avant la mitose.
-- ARN : synthétisé dans le noyau (==nucléole== pour l'ARNr), puis passe dans le ==cytoplasme== (ribosomes libres, ==réticulum endoplasmique granuleux==).
-- Les cellules qui fabriquent beaucoup de protéines (==plasmocytes==, cellules acineuses du pancréas) ont un cytoplasme ==basophile== riche en ARN.
+L’ADN (acide désoxyribonucléique) et l’ARN (acide ribonucléique) sont des acides nucléiques contenus dans toutes les cellules vivantes, assurant la transmission des caractères génétiques, et la synthèse des protéines
 
-## IV- FONCTIONS DE L'ADN
-### IV.1- Support de l'information génétique
-- ==Griffith== (1928) : transformation de ==pneumocoques== non virulents par des pneumocoques virulents tués.
-- ==Avery== (1944) : le facteur transformant est l'ADN.
-- ==Hershey et Chase== (1952) : seul l'ADN des bactériophages entre dans la bactérie.
-### IV.2- Réplication
-- ==Semi-conservative== (Meselson et Stahl) : chaque molécule fille garde un brin ancien.
-- En ==phase S== ; nombreuses origines, ==fourches de réplication== ; hélicase, ==topoisomérases==, primase (amorce d'ARN), ==ADN polymérases== (sens 5'→3'), brin continu et brin discontinu (==fragments d'Okazaki==), ligase ; ==télomérase== aux extrémités.
-- Fidélité assurée par l'activité de ==correction== des polymérases.
-- Transmission : ==mitose== (cellules identiques), ==méiose== (gamètes haploïdes, brassage).
-### IV.3- Réparation
-- Lésions : ==ultraviolets== (dimères de thymine), agents chimiques, radiations.
-- Systèmes : excision de nucléotides (déficit : ==xeroderma pigmentosum==), excision de bases, ==mésappariements== (déficit : ==syndrome de Lynch==), cassures double brin (==BRCA1 et BRCA2==) ; contrôle par ==p53==.
+### 2. Intérêt
+- **Physiologique** : support de l’information génétique et de la synthèse des protéines
+- **Pathologique** : mutations ADN → maladies génétiques
+- **Exploration** : PCR, RT-PCR, ELISA
+- **Thérapeutique** : base de la chimiothérapie
 
-## V- FONCTIONS DES ARN : LA SYNTHÈSE DES PROTÉINES
-### V.1- Transcription
-- Dans le noyau : l'==ARN polymérase II== copie le ==brin matrice== d'un gène en ARN prémessager (ARN polymérase I : ARNr ; III : ARNt).
-- Démarre au ==promoteur== (boîte TATA) grâce aux ==facteurs de transcription==.
-### V.2- Maturation des ARNm
-- ==Coiffe== en 5', ==queue poly-A== en 3'.
-- ==Épissage== : retrait des ==introns==, raccord des ==exons== ; l'==épissage alternatif== donne plusieurs protéines à partir d'un gène.
-- Export vers le cytoplasme par les pores nucléaires.
-### V.3- Code génétique
-- ==Codon== = triplet de nucléotides ; 64 codons : 61 pour les ==20 acides aminés==, ==3 codons stop== (UAA, UAG, UGA).
-- Codon initiateur ==AUG== (méthionine) ; code ==redondant==, non chevauchant, quasi ==universel==.
-### V.4- Traduction
-- Dans le ==cytoplasme==, sur les ==ribosomes== (80S chez l'homme ; ==70S chez les bactéries==).
-- Activation : chaque acide aminé est fixé sur son ARNt (aminoacyl-ARNt synthétase, ==ATP==).
-- ==Initiation== (AUG), ==élongation== (appariement ==codon-anticodon==, ==liaison peptidique==, translocation, GTP), ==terminaison== (codon stop).
-- ==Polysomes== ; protéines sécrétées synthétisées sur le ==réticulum endoplasmique granuleux== (peptide signal).
-- ==Modifications post-traductionnelles== : repliement (chaperonnes), ==glycosylation== (réticulum, ==Golgi==), phosphorylation, clivage (pro-insuline → insuline).
-### V.5- Régulation de l'expression
-- Bactéries : ==opéron lactose== (Jacob et Monod).
-- Homme : facteurs de transcription, ==méthylation de l'ADN==, modifications des histones (==épigénétique==), microARN.
+## II. STRUCTURE ET RÉPARTITION DES ACIDES NUCLÉIQUES (ADN & ARN)
 
-## VI- APPLICATIONS
-- ==Mutations== : faux-sens (==drépanocytose== : GAG → GTG, ==glutamate 6 → valine==), non-sens, décalage du cadre de lecture, expansions de triplets.
-- **AC :** ==Antibiotiques== : ==aminosides==, ==cyclines==, ==macrolides== (ribosome bactérien), ==rifampicine== (ARN polymérase), ==fluoroquinolones== (ADN gyrase).
-- **AC :** ==Antiviraux== (analogues nucléosidiques, inhibiteurs de la ==transcriptase inverse== du VIH) ; ==anticancéreux== (==méthotrexate==, 5-fluorouracile, alkylants, inhibiteurs des topoisomérases).
-- Toxines : ==amanitine== (amanite phalloïde) bloque l'ARN polymérase II ; ==toxine diphtérique== bloque l'élongation.
-- Diagnostic : ==PCR==, ==charge virale==, séquençage.
+### 1. Structure
 
-## VII- CONCLUSION
-- L'ADN porte et transmet l'information génétique grâce à la réplication et à la réparation ; les ARN la traduisent en protéines par la transcription puis la traduction.
-- Ces mécanismes expliquent les maladies génétiques et sont la cible de nombreux médicaments.
+#### 1.1. L’ADN = Acide désoxyribonucléique
+- **Structure primaire** : constituée par l’enchainement linéaire de nucléotides, chaque nucléotide est constitué de
+  - **Base azotée** : purique (==adénine ou guanine==), pyrimidique (==thymine ou cytosine==) regroupées en 3 formant un codon
+  - **Sucre** : ==désoxyribose==
+  - ==Phosphate== (acide phosphorique)
+- **Structure secondaire** : ==hélicoïdale== (double hélice) ==bicatenaire== (double brin)
+  - Enroulement de 2 chaines de poly nucléotides l’un sur l’autre en une double hélice
+  - Les 2 brins sont complémentaires et anti-parallèles (5’P → 3’OH & 3’OH → 5’P)
+  - Les 2 hélices sont réunies par des liaisons hydrogènes qui se forment entre les bases (A toujours liée à T ; C toujours liée à G)
+- **Structure tertiaire** : constituée par l’enroulement successif de la double hélice autour des protéines basiques (histones) → chromatine
 
-@@explications
-## L'idée en mots simples
-L'ADN est la bibliothèque, enfermée dans le noyau. Pour fabriquer une protéine, la cellule photocopie une page (l'ARN messager), l'emporte dans le cytoplasme, et le ribosome lit cette copie trois lettres par trois lettres pour assembler les acides aminés dans le bon ordre.
+#### 1.2. L’ARN = Acide ribonucléique
+- **Structure**
+  - **Structure primaire** : enchainement linéaire de nucléotides ; ici le sucre est le ==ribose==, et U remplace T (donc ici U est complémentaire de A)
+  - **Structure secondaire** : variable donnant un aspect ==pseudo-hélicoïdal, monocaténaire==
+- **Types d’ARN**
+  - ==L’ARN messager (ARNm)== → transport de l’information génétique de l’ADN jusqu’au ribosome
+  - ==L’ARN ribosomique (ARNr)== formé de 2 sous unités (grande 60 S, et petite 40 S), siège de la synthèse des protéines
+  - ==L’ARN de transfert (ARNt)== → transfert de l’AA lors de la synthèse des protéines
 
-## Les trois verbes à retenir
-- Répliquer : ADN → ADN (phase S, avant la division).
-- Transcrire : ADN → ARN (dans le noyau).
-- Traduire : ARN → protéine (sur les ribosomes).
+### 2. Répartition
+- **ADN** : il est presque exclusivement nucléaire et entre dans la constitution des chromosomes
+- **ARN** : essentiellement localisé dans le cytoplasme
 
-## Pourquoi les antibiotiques épargnent nos cellules
-Le ribosome des bactéries (70S) est différent du nôtre (80S) : les aminosides, cyclines et macrolides le bloquent sans toucher nos ribosomes.
+## III. FONCTIONS CELLULAIRES DES ACIDES NUCLÉIQUES
 
-## Les pièges
-- L'ARN contient de l'uracile, pas de thymine.
-- Les introns sont retirés : l'ARNm mature est plus court que le gène.
-- La drépanocytose est une seule lettre changée : un seul acide aminé différent suffit à rendre l'hémoglobine anormale.
+### 1. Réplication de l’ADN
+- Par la réplication, l’ADN assure le ==stockage== et la ==transmission== de l’information génétique (hérédité). Elle est indispensable avant la mitose, et conditionne son déroulement
+- La quantité d’ADN est multipliée par 2 (chaque copie d’ADN perpétuée dans chacune des cellules filles)
+- La réplication se déroule durant la phase S du cycle cellulaire, elle est ==semi-conservatrice== (chaque molécule d’ADN est constituée d’un brin parental et d’un brin néoformé)
+  - **Initiation** : débute dans une région précise : ORI C
+  - **Élongation** : incorporation de nucléotides par ==l’ADN polymérase== dans le sens 5’-3’
+  - **Terminaison** : à la rencontre de 2 fourches en sens opposé, la cellule entre ensuite en phase G2 où le contrôle va se faire
 
-## Lien avec tes cours
-L1 S1 · BCG : « Génétique et biologie moléculaire » ; L2 S3 · Biologie moléculaire : « Réplication », « Transcription », « Traduction », « Réparation de l'ADN ».
+### 2. Synthèse des protéines
+
+Les protéines sont l’expression de l’information génétique contenue dans l’ADN
+
+#### 2.1. Code génétique
+- Le code génétique relie l’information génétique et la structure primaire des protéines, c’est la loi de la correspondance entre la séquence des nucléotides et la séquence des AA
+- Le code génétique est
+  - **Universel** : même code pour tous les êtres vivants
+  - ==Dégénéré== = ==redondant== : 1 AA peut être codé par plusieurs codons
+  - **Non ambigu** : un codon code pour un seul AA
+  - **Sans chevauchement** : 1 nucléotide a un seul codon
+  - **Sans ponctuation** : pas de saut de nucléotides
+
+#### 2.2. Étapes de la biosynthèse
+- **Transcription** : elle a lieu dans le ==noyau==, et consiste en une copie des régions dites codantes de l’ADN en ARN, (il s’agit d’une copie d’une partie de l’ADN et donc plus court que celui-ci)
+  - **Initiation** : l’ARN polymérase se lie à un codon promoteur
+  - **Élongation** : la synthèse se fait à partir du brin anti-sens (qui sert de matrice) de façon complémentaire et antiparallèle, donc obtention d’un brin identique au brin sens, ==l’ARN polymérase== progresse le long du brin matrice et ajoute des nucléotides dans le sens 5’→ 3’
+  - **Terminaison** : l’ARN polymérase atteint un codon stop, l’ARNm se détache et migre vers le cytoplasme où il va servir de matrice pour la synthèse protéique
+- **Traduction** : elle a lieu dans le ==cytoplasme==, la cellule interprète le message génétique de l’ARNm, les ribosomes lisent la séquence codante et libèrent la protéine correspondante
+  - **Activation** : activation et fixation des AA sur l’ARNt grâce à ==l’amino-acyl-ARNt synthétase==
+  - **Initiation** : formation du complexe d’initiation, le ==ribosome== se fixe sur l’ARNm, le codon d’initiation (AUG) correspond toujours à l’AA méthionine
+  - **Élongation** : le ribosome va parcourir le brin d’ARNm codon par codon, va par l’intermédiaire de l’ARNt ajouter un AA à la protéine en cours de fabrication selon le codon lu
+  - **Terminaison** : arrivé à un codon stop (UAA, UAG, UGA), le ribosome se dissocie de l’ARNm, et de la protéine
+
+#### 2.3. Régulation de la synthèse des protéines
+- **Régulation transcriptionnelle** : au niveau du gène, il existe des facteurs trans-régulateurs, et des facteurs cis-régulateurs ; la transcription est favorisée par les ==protéines co-activateurs==, et inhibée par les ==protéines co-répresseurs==
+- **Régulation traductionnelle** : le facteur d’initiation ==IF2== régule la traduction, sa phosphorylation diminue la synthèse protéique
+
+## IV. APPLICATIONS
+- **Mutations** : accidents de copie des bases, le plus souvent au cours de la réplication
+  - **Mutations ponctuelles**
+    - Substitution : remplacement d’une base par une autre
+    - Délétion : perte d’une base
+    - Insertion : ajout d’une base
+  - **Mutations non ponctuelles** : insertion d’éléments mobiles, macromutations (duplication, translocations, inversions)
+- **Effets des mutations**
+  - ==Mutation corrigée== → sans incidence
+  - **Mutation non corrigée**
+    - **Maintenue dans la cellule** : soit sans effets sur la physiologie, soit mort cellulaire
+    - **Maintenue dans l’organisme** : source potentielle de tumeurs (bénignes ou malignes)
+    - ==Transmise à la lignée germinale== → risque de maladies génétiques (drépanocytose, hémophilies, myopathie de Duchenne, mucoviscidose…)

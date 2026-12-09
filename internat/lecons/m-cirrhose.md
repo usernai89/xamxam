@@ -1,115 +1,198 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M1 D CIRRHOSES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie : insuffisance hépatocellulaire et hypertension portale
-II- SIGNES
-  II.1- TDD : cirrhose non compliquée de l'adulte
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution et complications
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-  III.1- Positif
-  III.2- De gravité
-  III.3- Différentiel
-  III.4- Étiologique
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. DIAGNOSTIC
+  1. Diagnostic positif
+    1.1. Circonstances de découverte : variables
+    1.2. Cirrhose compensée ou pré-ascitique
+    1.3. Cirrhose décompensée ou ascitique ou compliquée
+  2. Diagnostic de gravité
+  3. Diagnostic différentiel
+  4. Diagnostic étiologique
+    4.1. Enquête étiologique
+    4.2. Étiologies
+III. TRAITEMENT
+  1. Buts
+  2. Moyens
+  3. Indications
+  4. Surveillance du cirrhotique
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-La cirrhose a une définition ==histologique== : c'est une atteinte ==diffuse== du foie associant une ==fibrose annulaire== et des ==nodules de régénération==, qui désorganisent l'architecture du lobule. Elle est le ==stade ultime== des maladies chroniques du foie et elle est ==irréversible==.
-### I.2- Intérêt
-- Fréquence : en Afrique, la première cause est l'==hépatite B==.
-- Gravité des complications, dont le ==carcinome hépatocellulaire==.
-- Prévention possible : ==vaccination contre l'hépatite B==.
-### I.3- Physiopathologie
-Deux conséquences expliquent tous les signes :
-- l'==insuffisance hépatocellulaire==, par diminution du nombre d'hépatocytes fonctionnels ;
-- l'==hypertension portale==, par obstacle à la circulation du sang dans le foie, avec développement d'une ==circulation collatérale== et de ==varices œsophagiennes==.
-L'==ascite== résulte des deux mécanismes, associés à une rétention hydrosodée.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : cirrhose non compliquée de l'adulte
-#### II.1.1- Clinique
-- Découverte fortuite, ou devant une asthénie.
-- Le foie : ==hépatomégalie ferme, indolore, à bord inférieur tranchant== ; il peut aussi être atrophique.
-- Signes d'insuffisance hépatocellulaire : ==angiomes stellaires==, ==érythrose palmaire==, ongles blancs, ==ictère==, gynécomastie, ==astérixis==.
-- Signes d'hypertension portale : ==splénomégalie==, ==circulation veineuse collatérale abdominale==.
-#### II.1.2- Paraclinique
-- Insuffisance hépatocellulaire : ==baisse du taux de prothrombine== et du ==facteur V==, ==hypoalbuminémie==, élévation de la bilirubine.
-- Électrophorèse des protéines : ==bloc bêta-gamma==.
-- Hypersplénisme : ==thrombopénie==, leucopénie.
-- ==Échographie== : foie à contours bosselés, signes d'hypertension portale ; dépistage d'un nodule.
-- ==Endoscopie digestive haute== : recherche de ==varices œsophagiennes==.
-- Évaluation de la fibrose : ==ponction-biopsie hépatique==, élastométrie.
-#### II.1.3- Évolution et complications
-- ==Hémorragie digestive par rupture de varices œsophagiennes==.
-- ==Ascite==, avec risque d'==infection du liquide d'ascite==.
-- ==Encéphalopathie hépatique==.
-- ==Syndrome hépato-rénal==.
-- ==Carcinome hépatocellulaire==, à dépister par l'échographie tous les six mois.
-- Infections bactériennes.
-### II.2- Formes cliniques
-Formes compensées, découvertes fortuitement ; formes décompensées, révélées par une complication ; formes selon la cause.
+### 1. Définition
 
-## III- DIAGNOSTIC
-### III.1- Positif
-Faisceau d'arguments cliniques, biologiques, échographiques et endoscopiques ; au besoin, preuve histologique.
-### III.2- De gravité
-==Score de Child-Pugh==, calculé à partir de cinq éléments : bilirubine, albumine, taux de prothrombine, ascite, encéphalopathie. Il classe la cirrhose en stades A, B et C.
-### III.3- Différentiel
-- Gros foie : cancer du foie, foie cardiaque.
-- Ascite : ==tuberculose péritonéale==, carcinose péritonéale.
-- Hypertension portale sans cirrhose : ==bilharziose hépatosplénique==.
-### III.4- Étiologique
-==Hépatites virales B et C==, ==alcool==, stéatose hépatique métabolique, hémochromatose, hépatite auto-immune, maladies des voies biliaires, maladie de Wilson.
+La définition de la cirrhose est anatomopathologique : affection diffuse et irréversible du foie caractérisée par une fibrose cicatricielle évolutive ou non qui désorganise l’architecture lobulaire normale, et entraine la formation de nodules de régénération non fonctionnels par destruction de l’unité fonctionnelle du foie
 
-## IV- TRAITEMENT
-### IV.1- Buts
-Traiter la cause, prévenir et traiter les complications.
-### IV.2- Moyens
-- Traitement de la cause : ==arrêt de l'alcool==, ==antiviraux==.
-- Ascite : ==régime désodé==, ==diurétiques== (spironolactone, furosémide), ==ponctions évacuatrices== avec perfusion d'albumine.
-- Hypertension portale : ==bêtabloquants non cardiosélectifs==, ==ligature endoscopique== des varices, médicaments vasoactifs.
-- Encéphalopathie : ==lactulose==, recherche d'un facteur déclenchant.
-- Antibiotiques ; ==transplantation hépatique==.
-### IV.3- Indications
-- Cirrhose compensée : traitement de la cause, surveillance, prévention de la rupture des varices.
-- Hémorragie digestive : urgence ; réanimation, médicament vasoactif, antibioprophylaxie, ligature endoscopique.
-- Infection du liquide d'ascite : antibiotique et albumine.
-- Cirrhose grave : discussion de la transplantation.
-### IV.4- Prévention
-==Vaccination contre l'hépatite B==, dépistage et traitement des hépatites chroniques, lutte contre l'alcoolisme.
+### 2. Intérêt
+- **Épidémiologique** : affection fréquente et cosmopolite, adulte jeune de sexe M +++
+- **Diagnostique**
+  - Diagnostic souvent tardif au stade de complications
+  - Étiologies diffèrent selon les régions mais restent dominées par les hépatites virales B +++ et C et l’alcoolisme chronique
+- **Pronostique** : affection redoutable, constitue l’évolution de la plupart des affections chroniques du foie, considérée comme lésion précancéreuse
+- **Thérapeutique** : le seul traitement radical reste la transplantation hépatique, la prévention passe par la vaccination contre VHB et la lutte contre l’éthylisme
 
-## V- CONCLUSION
-La cirrhose est l'aboutissement des hépatopathies chroniques. Elle se résume à deux syndromes, l'insuffisance hépatocellulaire et l'hypertension portale, et son pronostic est dominé par les hémorragies digestives et le cancer du foie.
+## II. DIAGNOSTIC
 
-@@explications
-## L'idée en mots simples
-Le foie agressé pendant des années cicatrise mal : des bandes de fibrose l'enserrent, et les cellules restantes poussent en boules désordonnées. Résultat : l'usine fonctionne moins bien, et le sang n'arrive plus à la traverser.
+### 1. Diagnostic positif
 
-## Tout ranger en deux colonnes
-| Insuffisance hépatocellulaire | Hypertension portale |
-| Angiomes stellaires, érythrose palmaire | Splénomégalie |
-| Ictère, astérixis | Circulation collatérale |
-| Taux de prothrombine et albumine bas | Varices œsophagiennes, thrombopénie |
+#### 1.1. Circonstances de découverte : variables
+- **Anomalies cliniques** : AEG, hépatomégalie, CVC, angiomes stellaires, érythrose palmaire
+- **Complications** : ascite, hémorragie digestive, encéphalopathie hépatique, carcinome hépatocellulaire
+- ==Fortuite== devant des anomalies biologiques, d’imagerie, ou d’endoscopie
 
-L'ascite appartient aux deux colonnes.
+#### 1.2. Cirrhose compensée ou pré-ascitique
 
-## Pour retenir
-- Le foie de cirrhose : dur, indolore, à bord tranchant.
-- Child-Pugh : deux signes cliniques (ascite, encéphalopathie) et trois dosages (bilirubine, albumine, taux de prothrombine).
+##### 1.2.1. Clinique
+- **Interrogatoire** : AEG (anorexie sélective aux graisses, asthénie, amaigrissement modéré) ; troubles digestifs vagues (dyspepsies…)
+- **Examen physique**
+  - **Examen général** : pâleur cutanéomuqueuse, fébricule
+  - **Examen des appareils**
+    - **Foie d’allure cirrhotique** : hépatomégalie globale ou sur un lobe parfois atrophie, indolore, consistance ferme, surface antérieure lisse ou granitée, bord inférieur tranchant
+    - **Signes d’HTP** : splénomégalie type 1 ou 2, CVC abdominale
+    - **Signes cutanés d’IHC** : angiomes stellaires, érythrose palmaire, hippocratisme digital avec des ongles blancs
+    - **Autres signes** : météorisme abdominal léger « vent qui précède la tempête » ; langue saburrale
 
-## Les pièges
-- Le diagnostic de certitude est histologique, même si on se passe souvent de la biopsie.
-- Devant une aggravation brutale, cherche une hémorragie, une infection ou un cancer.
+##### 1.2.2. Paraclinique
+- **Biologie**
+  - **Hémogramme** : hypersplénisme (anémie, leucopénie, thrombopénie)
+  - **Exploration fonctionnelle hépatique** : elle peut être normale ou perturbée
+    - Cytolyse inconstante
+    - GGT ↑, PAL ↑
+    - TP 60 à 80%, albuminémie normale ou légèrement diminuée
+- **Échographie abdominale avec doppler**
+  - **Caractères du foie** : hépatomégalie ou atrophie, bords épais (bosselés), et irréguliers, échostructure hétérogène à prédominance hyperéchogène
+  - **Signes d'hypertension portale** : ↑diamètre veine porte et veine splénique, veines collatérales, splénomégalie, présence de shunts porto-caves, ↓ flux porte au doppler
+- **Endoscopie digestive haute** : recherche
+  - Varices : apprécie leur taille, leur étendue, leur aspect
+  - Éventuelles lésions associées : gastropathie congestive
+- **Laparoscopie** : apprécie consistance et surface antérieure du foie
+- **PBH + examen histologique +++**
+  - Montre une fibrose diffuse qui dissèque et mutile les travées hépatiques
+  - Confirme diagnostic de cirrhose, parfois oriente vers la cause
+- **Marqueurs non invasifs de fibrose +++** : ↓ la nécessité de réaliser une PBH (élastométrie : évalue la fibrose à l’aide de la mesure de l’élasticité du foie)
 
-## Lien avec ton cours de L3
-Chapitres « Ascite », « Hypertension portale », « Hépatomégalie » et « Explorations biochimiques du foie ».
+#### 1.3. Cirrhose décompensée ou ascitique ou compliquée
+- **Ascite** : complication la plus fréquente, souvent révélatrice de la maladie
+  - **Clinique** : matité déclive des flancs ; en cas de moyenne ou grande abondance on a un abdomen distendu avec ombilic ± déplissé, à la palpation on note le signe du Flot et du glaçon ; toujours peser le patient +++
+  - **Ponction exploratrice** : systématique
+  - **Complications** : infection spontanée du liquide d’ascite, ascite réfractaire, complications mécaniques (troubles respiratoires par compression phrénique, hernie ombilicale…)
+
+Des OMI bilatéraux, mous prenant le godet, indolores précèdent ou accompagnent l’ascite, on parle de décompensation œdémato-ascitique, ces œdèmes sont extensifs et peuvent évoluer jusqu’à un état d’anasarque
+
+- **Hémorragies digestives** : complication fréquente et grave (urgence diagnostique et thérapeutique), extériorisées ou non ; faire un TR, une endoscopie, recherche étiologique (le plus souvent rupture de VO++) et prendre en charge
+- **Ictère** : par aggravation de l’IHC, soit spontanément, soit au décours d’une autre complication (HD, infection), toujours rechercher une autre cause
+- **Encéphalopathie hépatique** : ensemble des complications neurologiques et psychiques spécifiques de la cirrhose, elle associe des anomalies à l’examen neurologique (astérixis, syndrome extrapyramidal), troubles de la conscience et du comportement, souvent un fœtor hepaticus, ainsi que des anomalies électro-encéphalographiques
+- **Syndrome hépatorénal**
+- **Dégénérescence en carcinome hépatocellulaire**
+- **Autres complications** : infections, complications cardiaques, pulmonaires, endocriniennes, hématologiques…
+
+### 2. Diagnostic de gravité
+
+**Classification de Child et Turcotte modifiée par Pugh**
+
+![Schéma 1](internat/img/m-cirrhose-1.jpg)
+
+Cirrhose compensée = Child A ; cirrhose décompensée = Child B ou C
+
+### 3. Diagnostic différentiel
+- **Stade compensé**
+  - Hépatite chronique
+  - Cancers du foie : PBH pose le diagnostic, αFP > 500 mg/l dans le sérum
+  - Schistosomiase hépatique : séjour en zone d’endémie, œufs de bilharzies
+  - Autres : hyperplasie nodulaire régénérative, fibrose hépatique congénitale, sclérose hépato-portale
+- **Stade décompensé**
+  - Syndrome de Budd-Chiari : HTP par obstacle grosses veines sus-hépatiques
+  - Maladie veino-occlusive : HTP d’apparition brutale, doppler confirme diagnostic
+  - Péricardite constrictive
+
+### 4. Diagnostic étiologique
+
+#### 4.1. Enquête étiologique
+- **Interrogatoire** : État civil, ATCD médico-chirurgicaux, statut vaccinal, contage, prise de médicaments hépatotoxiques, éthylisme
+- **Examen clinique** : constantes et mensurations (tour de taille, calcul IMC…)
+- **Examens complémentaires**
+  - Sérologies virales (B, C, D, VIH)
+  - NFS, GGT, Transaminases
+  - Fer sérique, ferritinémie, céruloplamine, cuprurie, Gammaglobulines, Auto-anticorps, dosage alpha-1-antitrypsine
+  - Ponction biopsie hépatique
+
+#### 4.2. Étiologies
+- **Cirrhoses post-hépatite chronique**
+  - Hépatites virales : B+++, C++, D+
+  - Hépatites toxiques ; alcoolique, médicamenteuse
+  - Hépatite chronique auto-immune
+- **Cirrhoses dysmétaboliques** : surcharge en fer (hémochromatose, hémosidérose), en cuivre (maladie de Wilson : anneau cornéen de Kayser Fleisher)
+- **Maladies biliaires** : cirrhose biliaire primitive, cholangite sclérosante primitive, obstruction des VBEH
+- **Cirrhose vasculaire** : syndrome de Budd-chiari, cirrhose cardiaque, maladie veino-occlusive
+- **Causes constitutionnelles**
+  - Déficit en alpha-1-antitrypsine de type 2
+  - Anomalies du métabolisme glucidique : glycogénoses : III, IV ; galactosémie, fructosémie
+  - Anomalies du métabolisme des acides aminés : tyrosinémie
+  - Autres : maladies métaboliques acquises (By pass, nutrition parentérale prolongée), bilharziose, sarcoïdose, cirrhose cryptogénique
+
+## III. TRAITEMENT
+
+### 1. Buts
+- Ralentir le processus
+- Prévenir et traiter les complications
+- Traiter la cause de la cirrhose si possible
+- **NB** : en dehors de la transplantation, le traitement n’est que symptomatique
+
+### 2. Moyens
+- **Mesures hygiéno-diététiques**
+  - Arrêt de toute intoxication
+  - Déconseiller certains médicaments : aspirine, AINS, aminosides
+  - Régime équilibré : riche, hypercalorique, modéré en protéines entre 10-20 g/j
+  - Régime sans sel rarement strict
+- **Mesures générales de RAM**
+  - Éviter tout geste superflu : SU, cathéter central, intubation trachéale excessive
+  - Restaurer la masse sanguine et volémie : remplissage et transfusion
+  - Hémodialyse
+- **Moyens médicamenteux**
+  - Diurétiques : spironolactone (diurétique d'action distale), furosémide (diurétique d'action proximale de l'anse)
+  - Antibiotiques : fluoroquinolones
+  - Lactulose ou Lactitol per os ou en lavement
+  - ß-bloquants (Propanolol), vasopressine ou somatostatine
+- **Moyens instrumentaux**
+  - Ponctions d’ascite : doivent être limitées
+  - Ballonnet : sonde de Blackmore ou de Linton
+  - Sclérose endoscopique des varices, ligature élastique des varices œsophagiennes
+  - Shunt porto-systémique transjugulaire : mise en place d'une prothèse expansible métallique sous contrôle radiologique entre la VSH droite et la VP
+- **Moyens chirurgicaux**
+  - Dérivations porto-caves totales ou sélectives
+  - Sutures chirurgicales simples, vagotomies, gastrectomies
+  - Transplantation hépatique (TH)
+
+### 3. Indications
+- **Stade de cirrhose compensée**
+  - MHD+++
+  - Si maladie causale encore active, tenter de l’interrompre
+  - Dépistage et traitement des maladies liées, des complications HTP
+- **Poussée œdémato-ascitique**
+  - MHD
+  - Si traitement insuffisant : spironolactone : 100 mg/j + furosémide
+- **Hémorragies digestives**
+  - RAM puis médicaments et moyens instrumentaux : en 1ère intention
+  - Prévention
+    - Primaire : endoscopie et chirurgie
+    - Secondaire : ligature, sclérothérapie, β-bloquants, dérivations porto-systémiques
+- **Encéphalopathie hépatique**
+  - Traitement préventif pour lutter contre l'hyperammoniémie : régime, lactulose (Duphalac®) → acidification de la lumière intestinale → absorption de l'ammoniac
+  - Si encéphalopathie grave : RAM, hémodialyse, transplantation hépatique
+- **Traitement étiologique** : si maladie causale encore active
+  - Antiviraux en cas d’hépatite virale B ou C
+  - Corticothérapie si maladie auto-immune
+  - Saignées en cas d'hémochromatose
+  - Chélation du cuivre en cas de maladie de Wilson
+  - PEC alcoolisme s'il en est cause
+
+### 4. Surveillance du cirrhotique
+- FOGD annuelle pour dépister tôt VO
+- Dosage αFP et échographie tous les 3 à 6 mois
+
+*Lire : cours PDF & PPT du Pr M Mbengue, KB ECN HGE 6ème édition*

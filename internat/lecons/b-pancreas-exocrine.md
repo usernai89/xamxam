@@ -1,92 +1,114 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B1 D PHYSIOLOGIE DU PANCREAS EXOCRINE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Rappel : morphologie fonctionnelle
-II- MÉTHODES D'ÉTUDE
-III- PROPRIÉTÉS ET COMPOSITION DU SUC PANCRÉATIQUE
-  III.1- Propriétés
-  III.2- Sécrétion hydro-électrolytique (hydrélatique)
-  III.3- Sécrétion enzymatique (ecbolique)
-IV- COMMANDE DE LA SÉCRÉTION
-  IV.1- Contrôle hormonal
-  IV.2- Contrôle nerveux
-  IV.3- Phases de la sécrétion
-V- PROTECTION DU PANCRÉAS
-VI- APPLICATIONS PHYSIOPATHOLOGIQUES
-VII- CONCLUSION
+I. GÉNÉRALITÉS
+  1. Définition
+  2. Intérêt
+  3. Rappels : morphologie fonctionnelle
+II. MÉTHODES D’ÉTUDE
+III. PROPRIÉTÉS ET COMPOSITION DU SUC PANCRÉATIQUE
+  1. Propriétés
+  2. Composition du suc pancréatique
+    2.1. Sécrétion hydro-électrolytique (sécrétion hydrélatique)
+    2.2. Sécrétion enzymatique (sécrétion ecbolique)
+IV. COMMANDE DE LA SÉCRÉTION PANCRÉATIQUE
+  1. Contrôle hormonal
+  2. Contrôle nerveux
+  3. Mécanisme de contrôle
+V. APPLICATIONS PATHOLOGIQUES
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- Fonction du pancréas qui consiste à sécréter dans le ==duodénum== le ==suc pancréatique==, riche en ==bicarbonates== et en ==enzymes digestives==.
-### I.2- Intérêt
-- Suc ==indispensable== à la digestion des graisses, des protéines et de l'amidon.
-- Clinique : ==pancréatites== aiguës et chroniques, ==insuffisance pancréatique== (stéatorrhée), ==mucoviscidose==.
-### I.3- Rappel : morphologie fonctionnelle
-- ==Acini== : cellules acineuses qui fabriquent les ==enzymes== (grains de zymogène).
-- ==Canaux== : cellules canalaires qui sécrètent l'==eau et les bicarbonates==.
-- Canal de ==Wirsung== → ==ampoule de Vater== avec le cholédoque → papille majeure.
+## I. GÉNÉRALITÉS
 
-## II- MÉTHODES D'ÉTUDE
-- Chez l'animal : ==fistule pancréatique== (Pavlov), injections d'hormones.
-- Chez l'homme : ==tubage duodénal== avec stimulation par la sécrétine et la cholécystokinine ; aujourd'hui ==élastase fécale==, dosage des graisses fécales.
-- ==Lipasémie== et amylasémie (atteinte aiguë).
+### 1. Définition
 
-## III- PROPRIÉTÉS ET COMPOSITION
-### III.1- Propriétés
-- ==1,5 à 2 L/jour==, liquide clair, ==alcalin== (pH 8), isotonique au plasma.
-### III.2- Sécrétion hydro-électrolytique
-- Eau et ==bicarbonates== (jusqu'à 120 mmol/L) sécrétés par les canaux, grâce au canal ==CFTR== et à l'échangeur chlore-bicarbonate.
-- Rôle : ==neutraliser l'acidité== du chyme pour permettre l'action des enzymes.
-### III.3- Sécrétion enzymatique
-- ==Protéases== sécrétées sous forme ==inactive== (proenzymes) : ==trypsinogène== (activé par l'==entérokinase== duodénale, puis la trypsine active les autres), chymotrypsinogène, procarboxypeptidases, pro-élastase.
-- ==Amylase== : amidon → maltose.
-- ==Lipase== (avec la ==colipase== et les sels biliaires), phospholipase A2 (proenzyme), cholestérol-estérase.
-- ==Nucléases== (ribonucléase, désoxyribonucléase).
+Le pancréas exocrine est la partie glandulaire du pancréas responsable de la sécrétion du suc pancréatique nécessaire au bon déroulement de la digestion des aliments
 
-## IV- COMMANDE DE LA SÉCRÉTION
-### IV.1- Contrôle hormonal
-- ==Sécrétine== (cellules S du duodénum, libérée par l'==acidité==) : sécrétion d'==eau et de bicarbonates==.
-- ==Cholécystokinine== (cellules I, libérée par les ==graisses== et les ==acides aminés==) : sécrétion d'==enzymes== et contraction de la vésicule.
-- Les deux se ==potentialisent==.
-- Inhibiteurs : ==somatostatine==, polypeptide pancréatique, peptide YY.
-### IV.2- Contrôle nerveux
-- ==Nerf vague== (acétylcholine) : stimule surtout la sécrétion enzymatique ; sympathique inhibiteur.
-### IV.3- Phases
-- ==Céphalique== (vague, environ 20 %), ==gastrique== (distension, gastrine), ==intestinale== (sécrétine et CCK, la plus importante, environ 70 %).
+### 2. Intérêt
+- **Physiologique** : fournit des enzymes nécessaires à la digestion des protides, lipides, glucides
+- **Pathologique** : insuffisance pancréatique exocrine
 
-## V- PROTECTION DU PANCRÉAS
-- Enzymes stockées ==inactives== dans des granules.
-- ==Inhibiteur de la trypsine== (SPINK1) dans le suc.
-- Activation seulement dans le duodénum.
-- **AC :** l'activation précoce de la trypsine dans le pancréas déclenche l'==autodigestion== : ==pancréatite aiguë==.
+### 3. Rappels : morphologie fonctionnelle
+- Le pancréas exocrine représente 90% du parenchyme pancréatique et est constitué de cellules glandulaires regroupées en acini et ces derniers en lobules (entre ces lobules s’interposent les ilots de Langerhans : pancréas endocrine)
+- Le suc pancréatique est élaboré sous forme de grains de zymogène stockés dans l’appareil de Golgi
+- La sécrétion est déversée dans les canaux excréteurs qui se rejoignent pour former le canal accessoire (Santorini) et le canal principal (Wirsung) qui fusionne avec le cholédoque pour former l’ampoule hépato pancréatique (Vater) qui se jette dans D2 au niveau de la papille duodénale majeure
 
-## VI- APPLICATIONS PHYSIOPATHOLOGIQUES
-- ==Pancréatite aiguë== : douleur épigastrique transfixiante, ==lipasémie== > 3 fois la normale ; causes : ==lithiase biliaire==, ==alcool==.
-- ==Pancréatite chronique== et ==insuffisance pancréatique exocrine== : ==stéatorrhée==, amaigrissement, diabète ; traitement par ==extraits pancréatiques==.
-- ==Mucoviscidose== : sécrétion visqueuse (CFTR), obstruction des canaux.
-- ==Cancer du pancréas== ; gastrinome et ==syndrome de Zollinger-Ellison== (l'acidité inactive la lipase).
+## II. MÉTHODES D’ÉTUDE
+- **Chez l’animal** : fistule pancréatique externe, intubation du canal pancréatique, pancréatectomie
+- **Chez l’homme** : tubage, examen des selles, dosage des enzymes dans le sang
 
-## VII- CONCLUSION
-- Le pancréas exocrine sécrète un suc alcalin riche en enzymes, sous la commande de la sécrétine et de la cholécystokinine.
-- L'activation prématurée de ses enzymes explique la pancréatite ; leur défaut explique la stéatorrhée.
+## III. PROPRIÉTÉS ET COMPOSITION DU SUC PANCRÉATIQUE
 
-@@explications
-## L'idée en mots simples
-Le pancréas fabrique les ciseaux les plus puissants de la digestion. Il les envoie désactivés, avec une eau très alcaline qui neutralise l'acide de l'estomac. Les ciseaux ne s'activent que dans le duodénum ; s'ils s'activent trop tôt, le pancréas se digère lui-même.
+### 1. Propriétés
 
-## Les deux hormones, encore
-- Sécrétine = « S » comme « soude » : bicarbonates.
-- Cholécystokinine = enzymes et vésicule.
+C’est un liquide incolore, filant, alcalin, iso-osmotique au plasma. La quantité est de 1,5 à 2,5L /24h, sécrétion rythmée par les repas (maximal en période postprandiale)
 
-## Pourquoi la lipase et pas l'amylase pour le diagnostic
-La lipase est plus spécifique du pancréas et reste élevée plus longtemps. Un taux supérieur à trois fois la normale avec une douleur typique suffit au diagnostic de pancréatite aiguë.
+### 2. Composition du suc pancréatique
 
-## Les pièges
-- La lipase est sécrétée active (avec la colipase) ; les protéases sont sécrétées inactives.
-- La stéatorrhée n'apparaît que lorsque plus de 90 % du pancréas exocrine est détruit.
-- L'entérokinase est intestinale.
+#### 2.1. Sécrétion hydro-électrolytique (sécrétion hydrélatique)
+- La sécrétion hydro-électrolytique est active et alcaline (neutralise l’acidité gastrique++), protégeant ainsi la muqueuse duodénale et permettant l’action des enzymes pancréatiques dans des conditions optimales
+- Elle est composée
+  - D’H2O : 98%
+  - Cations (Na+, K+ …) de concentration constante et égale à celle du plasma
+  - Anions (HCO3- ; Cl-) la somme de leur concentration est constante et égale à celle du plasma mais la concentration en HCO3- ++ varie en fonction du débit, est inversement proportionnelle à celle du Cl-, et sert à neutraliser les chymes acides
 
-## Lien avec tes cours
-L1 S2 · Physiologie : « Digestion » ; M1 S7 · Chirurgie digestive : « Pancréatites aiguës » ; L3 S6 · Sémiologie chirurgicale : « Pancréatites aiguës ».
+#### 2.2. Sécrétion enzymatique (sécrétion ecbolique)
+
+Le pancréas sécrète environ 6 à 20g d’enzymes dont la majorité est produite sous forme inactive, elles sont secondairement activées dans le duodénum
+
+##### 2.2.1. Les protéases
+- ==Endopeptidases== (agissent à l’intérieur des chaines protéiques)
+  - ==Trypsine== : la plus abondante, active les autres zymogènes pancréatiques
+    - Activée à partir du trypsinogène par l’entérokinase
+    - Hydrolyse les liaisons peptidiques dont le groupement carboxyle COOH est porté par l’arginine ou la lysine
+  - **Chymotrypsine**
+    - Formée par activation du chymotrypsinogène par la trypsine
+    - Agit sur les liaisons peptidiques dont le COOH est porté par les AA aromatiques (Tyrosine, Tryptophane, Phénylalanine)
+  - ==Élastase== : facilite la digestion des fibres du tissu conjonctif
+    - Formée par activation du pro élastase par la trypsine
+    - Hydrolyse les liaisons peptidiques des AA aliphatiques (leucine, alanine, valine)
+  - ==Collagénase== : activée par la trypsine, hydrolyse le collagène
+- ==Exopeptidases== (carboxypeptidases) : agissent en bout de chaine
+  - ==Carboxypeptidase A== : hydrolyse les peptides dont le COOH appartient à un acide aminé aromatique
+  - ==Carboxypeptidase B== : hydrolyse les peptides dont le COOH appartient à la lysine ou à l’arginine
+
+##### 2.2.2. Les enzymes glycolytiques
+
+==L’amylase== libérée sous forme active, agit sur les liaisons α (1-4) glucosidiques de l’amidon, et l’hydrolyse en dextrine et maltose
+
+##### 2.2.3. Les enzymes lipolytiques
+- ==Lipase== synthétisée directement sous forme active, hydrolyse les triglycérides en AGL et glycérol, en présence de colipase
+- ==Phospholipase A2== : activée par la trypsine, hydrolyse les phospholipides alimentaires en présence de Ca++
+- ==Carboxyl-ester hydrolase (= cholestérol hydrolase)== : catalyse de façon réversible l’estérification du cholestérol
+
+##### 2.2.4. Les nucléases : DNAse/ RNAse
+
+Enzymes produites sous forme active par le pancréas ; dégradent les acides nucléiques, rôle mineur dans la digestion des aliments ; non spécifiques de la sécrétion pancréatique
+
+- ==Ribonucléase== : dépolymérise l’ARN en agissant sur les liaisons phospho-diester 5
+- ==Désoxyribonucléase== : dépolymérise l’ADN en agissant sur les liaisons phospho-diester 3
+
+## IV. COMMANDE DE LA SÉCRÉTION PANCRÉATIQUE
+
+### 1. Contrôle hormonal
+- **Stimulants**
+  - **Sécrétine** : stimule la sécrétion pancréatique hydrélatique
+  - **CCKPZ** : stimule la sécrétion pancréatique enzymatique
+  - ==VIP, gastrine==
+- **Inhibiteurs** : ==somatostatine== et ==glucagon==
+
+### 2. Contrôle nerveux
+- **Stimulant** : le ==parasympathique== (agit par le nerf vague)
+- **Inhibiteur** : le ==sympathique== (agit par le nerf splanchnique)
+
+### 3. Mécanisme de contrôle
+- ==En dehors des repas==, il existe une sécrétion basale relativement constante
+- ==Au moment du repas==, on distingue 3 phases de réponse sécrétoire pancréatique
+  - **Phase céphalique** : réflexes innés et conditionnés transmis par le vague
+  - **Phase gastrique** : met en jeu un réflexe vago-vagal → distension de l’estomac→↑ modérée de la sécrétion enzymatique du pancréas
+  - **Phase duodénale** : quantitativement la plus importante, c’est l’arrivée des aliments dans le duodénum qui déclenche la sécrétion pancréatique exocrine, stimulée par des hormones duodénales : la ==sécrétine== et la ==CCKPZ==
+
+## V. APPLICATIONS PATHOLOGIQUES
+- **Insuffisance pancréatique exocrine** : souvent dans le cadre d’une *pancréatite chronique* entraine une maldigestion avec malabsorption et malnutrition
+- **Pancréatite aiguë** : autodigestion de la glande par activation précoce de ses propres enzymes

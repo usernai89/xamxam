@@ -1,103 +1,152 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B3 METABOLISME ET ACTION PHYSIOLOGIQUE DES HORMONES ŒSTROGENIQUES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- NATURE ET MÉTABOLISME
-  II.1- Nature
-  II.2- Lieux de production
-  II.3- Biosynthèse
-  II.4- Sécrétion, transport, catabolisme
-III- RÉGULATION
-  III.1- En dehors de la grossesse : axe gonadotrope, rétrocontrôles
-  III.2- Puberté et ménopause
-  III.3- Pendant la grossesse
-IV- ACTIONS PHYSIOLOGIQUES
-  IV.1- Sur le tractus génital
-  IV.2- Sur les seins et les caractères sexuels
-  IV.3- Effets métaboliques et généraux
-  IV.4- Mécanisme d'action
-V- EXPLORATION
-VI- APPLICATIONS PATHOLOGIQUES ET THÉRAPEUTIQUES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. NATURE ET MÉTABOLISME
+  1. Nature : structure et corps actifs
+  2. Métabolisme
+    2.1. Biosynthèse
+    2.2. Métabolisme intermédiaire
+    2.3. Catabolisme
+III. ACTIONS PHYSIOLOGIQUES
+  1. Mode d’action cellulaire
+  2. Actions
+    2.1. Action sur le tractus génitale
+    2.2. Autres actions physiologiques des œstrogènes
+IV. RÉGULATION
+  1. En dehors de la grossesse
+  2. Pendant la grossesse
+V. EXPLORATION – APPLICATIONS
+  1. Exploration
+  2. Applications thérapeutiques
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Hormones œstrogènes== : ==stéroïdes à 18 atomes de carbone== à noyau A ==aromatique==, responsables des ==caractères sexuels féminins== et de la phase proliférative du cycle ; la plus active est l'==œstradiol==.
-### I.2- Intérêt
-- Rôle central dans le ==cycle menstruel==, la ==grossesse==, l'os et le métabolisme.
-- Clinique : ==ménopause==, ==contraception==, cancers ==hormonodépendants== (sein, endomètre), aménorrhées.
+## I. INTRODUCTION
 
-## II- NATURE ET MÉTABOLISME
-### II.1- Nature
-- ==Œstradiol== (E2, le plus actif), ==œstrone== (E1, prédominant après la ménopause), ==œstriol== (E3, surtout pendant la ==grossesse==).
-### II.2- Lieux de production
-- En dehors de la grossesse : ==ovaire== (cellules de la ==granulosa== du follicule, puis ==corps jaune==).
-- Pendant la grossesse : ==placenta==, à partir des androgènes surrénaliens du fœtus (==unité fœto-placentaire==).
-- Accessoires : ==tissu adipeux== (aromatisation des androgènes : œstrone), corticosurrénale, testicule.
-### II.3- Biosynthèse
-- Cholestérol → prégnénolone → androgènes (androstènedione, testostérone) → ==aromatase== → œstrone et ==œstradiol==.
-- Théorie ==« deux cellules, deux gonadotrophines »== : la ==LH== fait produire des androgènes par la ==thèque interne== ; la ==FSH== stimule l'==aromatase== de la granulosa qui les transforme en œstrogènes.
-### II.4- Sécrétion, transport, catabolisme
-- Taux variable au cours du cycle : faible en début de phase folliculaire, ==pic préovulatoire==, second pic en phase lutéale.
-- Transport : ==SHBG== et albumine ; fraction libre active.
-- Catabolisme ==hépatique== (hydroxylation, conjugaison), ==cycle entéro-hépatique==, élimination urinaire.
+### 1. Définition
 
-## III- RÉGULATION
-### III.1- En dehors de la grossesse
-- Sous la dépendance de la ==FSH== et de la ==LH== hypophysaires, elles-mêmes commandées par la ==GnRH pulsatile==.
-- ==Rétrocontrôle négatif== pendant la plus grande partie du cycle ; ==rétrocontrôle positif== en fin de phase folliculaire : ==pic de LH== et ==ovulation==.
-### III.2- Puberté et ménopause
-- ==Puberté== : réactivation de l'axe, hausse des œstrogènes, développement des caractères sexuels.
-- ==Ménopause== : épuisement des follicules, ==effondrement de l'œstradiol==, ==FSH et LH élevées==.
-### III.3- Pendant la grossesse
-- Production ==placentaire== massive, croissante jusqu'au terme.
+Hormones stéroïdiennes produites dans les gonades des 2 sexes et dans la corticosurrénale sous l’action des gonadotrophines hypophysaires, responsables des caractères sexuels féminins, et sont capables d’induire l’œstrus chez l’animal castré ou impubère
 
-## IV- ACTIONS PHYSIOLOGIQUES
-### IV.1- Sur le tractus génital
-- ==Endomètre== : ==prolifération== (phase folliculaire), préparation à l'action de la progestérone (récepteurs).
-- ==Myomètre== : hypertrophie, augmentation de la ==sensibilité à l'ocytocine==.
-- ==Col== : ==glaire abondante, filante, transparente==, perméable aux spermatozoïdes, cristallisant en ==feuille de fougère==.
-- ==Vagin== : ==trophicité== de la muqueuse, richesse en glycogène, ==acidité== protectrice.
-- ==Trompes== : motricité et sécrétion.
-### IV.2- Sur les seins et les caractères sexuels
-- Développement des ==canaux galactophores== ; caractères sexuels secondaires féminins, ==répartition gynoïde des graisses==.
-### IV.3- Effets métaboliques et généraux
-- ==Os== : poussée de croissance pubertaire, ==soudure des cartilages==, ==freinage de la résorption osseuse== (d'où l'==ostéoporose== après la ménopause).
-- ==Lipides== : hausse du HDL, baisse du LDL (protection cardio-vasculaire avant la ménopause).
-- ==Foie== : hausse de la synthèse de protéines (SHBG, TBG, angiotensinogène, ==facteurs de la coagulation== : risque ==thrombo-embolique== des œstrogènes de synthèse).
-- ==Rétention hydro-sodée== modérée ; peau ; système nerveux (humeur, libido, ==thermorégulation== : bouffées de chaleur à la ménopause).
-### IV.4- Mécanisme d'action
-- ==Récepteurs nucléaires== (alpha et bêta) → transcription de gènes.
+### 2. Intérêt
+- **Physiologique** : rôle déterminant dans le cycle menstruel
+- **Pathologies** : peuvent être cancérigène à forte dose (cancer du sein)
+- **Exploration** : dosage de l’œstradiol
+- **Thérapeutique** : contraception hormonale
 
-## V- EXPLORATION
-- ==Œstradiol plasmatique== couplé à la FSH et la LH.
-- ==Test aux progestatifs== : une hémorragie de privation prouve une imprégnation œstrogénique.
-- Examen de la ==glaire cervicale== (score d'Insler), frottis vaginal, ==échographie== (épaisseur de l'endomètre, follicules).
+## II. NATURE ET MÉTABOLISME
 
-## VI- APPLICATIONS
-- ==Insuffisance œstrogénique== : aménorrhée, ==ménopause== (bouffées de chaleur, sécheresse vaginale, ostéoporose), ==insuffisance ovarienne prématurée==, syndrome de Turner.
-- ==Hyperœstrogénie== relative : hyperplasie de l'endomètre, ==fibromes==, cancers du ==sein== et de l'==endomètre==.
-- Thérapeutique : ==contraception œstroprogestative== (inhibition de l'ovulation), ==traitement hormonal de la ménopause==, ==anti-œstrogènes== (tamoxifène) et ==inhibiteurs de l'aromatase== dans le cancer du sein.
+### 1. Nature : structure et corps actifs
+- Dérivés du ==noyau œstrane à 18 atomes de carbones==
+- Les principaux œstrogènes sont
+  - ==Œstradiol== (le plus actif des œstrogènes) : ==phénol en C3== et ==alcool en C17==
+  - **Œstrone** : ==phénol en C3 cétone en C17==
+  - **Œstriol** : ==phénol en C3==, ==alcool en C16 et C17==
 
-## VII- CONCLUSION
-- Produits surtout par le follicule ovarien sous l'effet de la FSH et de la LH, puis par le placenta, les œstrogènes commandent la phase proliférative, l'ovulation et les caractères féminins, et protègent l'os.
-- Leur maniement thérapeutique exige de connaître leurs effets métaboliques et leur rôle dans les cancers hormonodépendants.
+### 2. Métabolisme
 
-@@explications
-## L'idée en mots simples
-Les œstrogènes sont les hormones de la première moitié du cycle : ils reconstruisent la muqueuse de l'utérus, rendent la glaire accueillante pour les spermatozoïdes et déclenchent, par leur pic, l'ovulation. Ils entretiennent aussi les os et la féminité.
+#### 2.1. Biosynthèse
 
-## Deux cellules, deux hormones
-La LH fait fabriquer des hormones mâles par la thèque ; la FSH fait transformer ces hormones mâles en œstrogènes par la granulosa (aromatase).
+##### 2.1.1. Lieux de production
+- **En dehors de la grossesse**
+  - Phase folliculinique : cellules de la thèque interne du follicule ovarien
+  - Phase lutéinique : corps jaune
+- **Pendant la grossesse**
+  - 2 premiers mois : corps jaune gravidique
+  - Après le 2ème mois : placenta
+- **Autres glandes** : corticosurrénale, testicule
 
-## Pourquoi la pilule augmente le risque de phlébite
-Les œstrogènes poussent le foie à fabriquer plus de facteurs de la coagulation. D'où les contre-indications : antécédent de phlébite, tabac après 35 ans, migraine avec aura.
+##### 2.1.2. Précurseurs
+- Dans l’ovaire : ==cholestérol==, mais synthèse possible à partir de ==l’acétate==
+- Dans le placenta : ==prégnénolone fœtale==
 
-## Les pièges
-- Après la ménopause, l'œstrogène principal est l'œstrone, produite par le tissu adipeux.
-- La glaire « en feuille de fougère » est un signe d'imprégnation œstrogénique, pas de la progestérone.
-- La FSH monte à la ménopause : c'est le signe que l'ovaire ne répond plus.
+##### 2.1.3. Étapes de la synthèse
+- **Dans l’ovaire**
+  - Cholestérol → prégnénolone : **20-22 hydroxylase & rupture de la chaine latérale par 20-22 desmolase**
+  - Prégnénolone → Progestérone : ==3β-OH-déshydrogénase & Δ4-Δ5 isomérase==
+  - Progestérone → 17-OH-progestérone : ==17 hydroxylase==
+  - 17-OH-progestérone → Androstènedione : ==17-20 desmolase==
+  - Androstènedione → Testostérone : ==17 β-OH-déshydrogénase== ou œstrone : ==aromatase==
+  - Œstradiol obtenu à partir de la testostérone par ==aromatase==, ou à partir de l’œstrone par ==17β-OH-déshydrogénase==
+  - Œstriol obtenu à partir de l’œstradiol par ==16 hydroxylase==
+- **Dans le placenta** : Prégnénolone → 17OH Prégnénolone → DHA → Androstènedione → Œstrone → Œstradiol → Œstriol
 
-## Lien avec tes cours
-L2 S4 · Physiologie : « Reproduction » ; M2 S10 · Gynécologie : « Ménopause », « Contraception », « Cancer du sein ».
+#### 2.2. Métabolisme intermédiaire
+
+##### 2.2.1. Sécrétion
+
+==faible== en début de cycle, ==augmente pour atteindre un pic== juste avant l’ovulation, sécrétion diminue pendant la 2ème phase du cycle
+
+##### 2.2.2. Transport plasmatique
+- ==En grande partie== sous forme liée : ==SBG==, ==albumine==
+- ==En faible partie== sous forme ==libre et active==
+
+##### 2.2.3. Dosages
+- **Méthodes de dosage** : biologique, radio-immuno compétition, chimique (chromatographie en phase gazeuse couplée à la spectrométrie de masse = méthode de référence)
+- **Résultats** : ==variable== en fonction du cycle
+
+#### 2.3. Catabolisme
+- **Dégradation** : rapide et essentiellement hépatique : série d’hydroxylations puis des réactions de conjugaison de ces métabolites qui facilitent l’élimination urinaire (glucurono-conjugaison +++ et sulfo-conjugaison +)
+- **Élimination** : essentiellement urinaire +++ et accessoirement biliaire +
+- **Demi-vie** : ~ 90 minutes
+
+## III. ACTIONS PHYSIOLOGIQUES
+
+### 1. Mode d’action cellulaire
+
+Œstrogènes réagissent avec un récepteur intra cellulaire, le complexe œstrogène - récepteur qui en résulte est transféré au noyau et réagit avec l’ADN pour modifier la transcription génique, entraînant la production de l’ARNm spécifique, puis la synthèse de protéines qui induisent des réponses physiologiques
+
+### 2. Actions
+
+#### 2.1. Action sur le tractus génitale
+- **Dès la puberté**
+  - Développement des seins, des ovaires
+  - Installation du cycle menstruel
+  - Apparition des caractères sexuels secondaires (féminisation du comportement…)
+- **Modifications cycliques du tractus génital en dehors de la grossesse**
+  - **Au niveau des ovaires** : maturation folliculaire
+  - **Au niveau des trompes** : augmentation du péristaltisme tubaire
+  - **Au niveau de l’endomètre**
+    - **Pendant la phase folliculinique** : épaississement de la muqueuse utérine, développement des glandes en longs tubes rectilignes
+    - **Pendant la phase lutéale** : agissent en association avec la progestérone (synergie de simultanéité)
+  - **Au niveau du myomètre** : hypertrophie avec stimulation de la motricité et de la contractilité
+  - **Au niveau du col utérin** : la glaire cervicale est abondante et filante favorisant la pénétration des spermatozoïdes ; se cristallise « en feuille de fougères »
+  - **Au niveau du vagin** : augmentation des cellules acidophiles
+  - **Au niveau de la vulve** : la trophicité des petites lèvres et des glandes de Bartholin
+- **Pendant la grossesse** : stimulent la multiplication des canaux galactophores
+- **Lors de l’accouchement** : participe au déclenchement de l’accouchement
+- **Pendant la lactation** : apparition de la sécrétion lactée
+
+#### 2.2. Autres actions physiologiques des œstrogènes
+- **Actions sur la température** : ==hypothermie pendant la phase folliculinique==
+- **Actions métaboliques**
+  - **Lipidique** : action anti-athéromateuse → ==protection cardiovasculaire==
+  - **Protidique** : ==anabolisme==
+  - **Hydrominéral** : ==rétention hydro sodée==
+  - **Osseux** : action anabolisante disparaissant lors de la ménopause → ==ostéoporose==
+- **Action sanguine** : favorise les ==thromboses==, effet inhibiteur sur l’érythropoïèse
+- **Action cancérigène** : favorise certains ==cancers== féminins (sein)
+
+## IV. RÉGULATION
+
+### 1. En dehors de la grossesse
+- **Phase folliculinique** : au début de chaque cycle, le taux élevé de la FSH assure la croissance et la maturation folliculaire, et active la sécrétion des œstrogènes en faible dose, les œstrogènes sécrétés par les follicules en évolution exercent un RC – sur le CHH, d’où une diminution de la sécrétion de FSH provoquant l’atrésie folliculaire, et la maturation d’un seul follicule (dominant) vers le 13ème jour
+- **Phase ovulation** : vers le 13ème jour du cycle, le follicule mûr augmente brutalement et considérablement sa sécrétion en œstrogènes (pic de sécrétion) ; cette forte dose d’œstrogènes exerce un RC + sur le CHH, d’où la décharge de FSH, et le pic de LH responsable de l’ovulation
+- **Phase lutéinique** : la LH agit sur le corps jaune, assure sa croissance et active la sécrétion des œstrogènes qui exercent un RC – sur le CHH d’où les faibles taux de gonadostimulines durant la phase lutéale
+
+### 2. Pendant la grossesse
+- Durant les 2 premiers mois, les œstrogènes sont produites par le corps jaune gestatif sous l’action des gonadotrophines chorioniques (HCG)
+- Après le 3e mois, les HCG ne sont plus sécréteurs qu’en quantité modérée et le corps jaune gravidique dégénère, la sécrétion revient alors au placenta
+- Les œstrogènes exercent un RC – sur la sécrétion de FSH et LH, et un RC + sur la sécrétion de prolactine
+
+## V. EXPLORATION – APPLICATIONS
+
+### 1. Exploration
+
+dosage plasmatique des œstrogènes et dosage urinaire des métabolites
+
+### 2. Applications thérapeutiques
+
+œstrogènes utilisés en contraception hormonale

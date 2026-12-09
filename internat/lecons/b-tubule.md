@@ -1,97 +1,139 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B2 N PHYSIOLOGIE DU TUBULE RENAL » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ÉTUDE GÉNÉRALE
-  II.1- Rappel : segments du tubule
-  II.2- Méthodes d'étude
-  II.3- Mécanismes de transport : actifs, passifs
-III- FONCTIONS SEGMENT PAR SEGMENT
-  III.1- Tube contourné proximal
-  III.2- Anse de Henlé
-  III.3- Tube contourné distal
-  III.4- Tube collecteur
-IV- RÉGULATION DES TRANSPORTS TUBULAIRES
-  IV.1- Sodium et eau
-  IV.2- Potassium
-  IV.3- Équilibre acide-base, calcium, phosphore
-V- EXPLORATION
-VI- APPLICATIONS : DIURÉTIQUES ET TUBULOPATHIES
-VII- CONCLUSION
+I. GÉNÉRALITÉS
+  1. Définition
+  2. Intérêt
+  3. Rappels anatomiques
+II. MÉTHODES D’ÉTUDE DE LA FONCTION TUBULAIRE
+III. MÉCANISMES DE TRANSFERTS TUBULAIRES
+  1. Diffusion ou transport passif : pas d’ATP
+  2. Transport actif
+  3. Pinocytose
+IV. FONCTIONS DE RÉABSORPTION ET DE SÉCRÉTION
+  1. TCP
+    1.1. Rôles du TCP
+    1.2. Réabsorption
+    1.3. Sécrétion
+  2. Anse de Henlé
+  3. Partie initiale du tubule distal
+  4. Reste du TCD et dans le tubule collecteur
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- Ensemble des ==réabsorptions== et ==sécrétions== réalisées par le ==tubule rénal== sur l'urine primitive pour aboutir à l'==urine définitive==.
-### I.2- Intérêt
-- Sur 180 L filtrés par jour, ==99 % sont réabsorbés== : le tubule règle le ==bilan de l'eau==, du ==sodium==, du ==potassium==, des ==ions H+==, du calcium et du phosphore.
-- Clinique : ==diurétiques==, troubles hydro-électrolytiques, ==tubulopathies==.
+## I. GÉNÉRALITÉS
 
-## II- ÉTUDE GÉNÉRALE
-### II.1- Rappel
-- ==Tube contourné proximal==, ==anse de Henlé== (branches descendante et ascendante), ==tube contourné distal==, ==tube collecteur==.
-### II.2- Méthodes d'étude
-- ==Microponction== et microperfusion tubulaire, clairances, ==fractions d'excrétion==.
-### II.3- Mécanismes
-- Moteur principal : la ==pompe Na+/K+ ATPase== de la membrane basolatérale, qui crée le gradient de sodium.
-- Transports ==actifs secondaires== : cotransports et échanges couplés au sodium.
-- Transports ==passifs== : eau (osmose, ==aquaporines==), urée, chlore.
-- ==Taux maximal de réabsorption== (Tm) : au-delà, la substance apparaît dans l'urine (==seuil rénal du glucose== : environ 1,8 g/L).
+### 1. Définition
 
-## III- FONCTIONS SEGMENT PAR SEGMENT
-### III.1- Tube contourné proximal
-- Réabsorbe environ ==65 % du sodium et de l'eau== (réabsorption ==isotonique==).
-- Réabsorbe ==tout le glucose== et ==tous les acides aminés== (cotransports avec le sodium), environ ==85 % des bicarbonates== (anhydrase carbonique, échangeur Na+/H+), le phosphate, l'acide urique.
-- Sécrète les ==acides et bases organiques== (médicaments, PAH, pénicilline).
-### III.2- Anse de Henlé
-- ==Branche descendante== : perméable à l'eau, peu au sodium.
-- ==Branche ascendante large== : ==imperméable à l'eau==, réabsorbe environ ==25 % du NaCl== par le ==cotransporteur Na-K-2Cl== (cible du ==furosémide==) : c'est le ==segment de dilution== et le moteur du ==gradient cortico-papillaire==.
-- Réabsorption du calcium et du magnésium.
-### III.3- Tube contourné distal
-- ==Cotransporteur Na-Cl== (cible des ==thiazidiques==), environ 5 % du sodium.
-- Réabsorption du ==calcium== sous l'effet de la ==parathormone==.
-### III.4- Tube collecteur
-- ==Cellules principales== : réabsorption du sodium par le canal ==ENaC== et ==sécrétion du potassium==, sous l'effet de l'==aldostérone== (cible de la ==spironolactone== et de l'amiloride).
-- Réabsorption de l'==eau== par les ==aquaporines 2==, sous l'effet de l'==hormone antidiurétique== (ADH).
-- ==Cellules intercalaires== : sécrétion des ==ions H+== ou des bicarbonates.
+C’est la modification de la composition de l’urine primitive (issue de la filtration glomérulaire), par des mécanismes de réabsorption et de sécrétion aboutissant à la formation de l’urine définitive
 
-## IV- RÉGULATION
-### IV.1- Sodium et eau
-- ==Aldostérone== (réabsorption du sodium), ==angiotensine II==, sympathique, ==peptide natriurétique auriculaire== (natriurèse), ==ADH== (eau libre).
-- ==Balance glomérulo-tubulaire== : le tubule proximal réabsorbe une fraction constante du filtrat.
-### IV.2- Potassium
-- Filtré puis presque entièrement réabsorbé ; le potassium urinaire vient de la ==sécrétion distale== : stimulée par l'aldostérone, l'hyperkaliémie et un débit tubulaire élevé.
-### IV.3- Acide-base, calcium, phosphore
-- Réabsorption des bicarbonates, excrétion des ions H+ (==acidité titrable==, ==ammonium==).
-- ==Parathormone== : réabsorbe le calcium, élimine le phosphore ; ==calcitriol== formé dans le tubule proximal.
+### 2. Intérêt
+- **Physiologique** : rôle important dans le maintien de l’homéostasie hydro-électrolytique, et dans les mécanismes de concentration de l’urine
+- **Pathologies** : néphropathies tubulaires
+- **Thérapeutique** : diurétiques
 
-## V- EXPLORATION
-- ==Ionogramme sanguin et urinaire==, ==fraction d'excrétion du sodium== (< 1 % : insuffisance rénale fonctionnelle), osmolalité urinaire, ==test de restriction hydrique==, pH urinaire, glycosurie et aminoacidurie.
+### 3. Rappels anatomiques
+- **Segments du tubule**
+  - Tube contourné proximal
+  - Anse de Henlé
+    - Une branche descendante
+    - Une branche ascendante avec une partie fine, et une partie large
+  - Tube contourné distal
+  - Tube collecteur
 
-## VI- APPLICATIONS
-- ==Diurétiques== : de l'anse (furosémide, le plus puissant), ==thiazidiques==, ==épargneurs de potassium== ; risque d'==hypokaliémie== avec les deux premiers.
-- ==Syndrome de Fanconi== (tubule proximal : glycosurie, aminoacidurie, phosphaturie), ==acidoses tubulaires==, diabète insipide néphrogénique.
-- ==Nécrose tubulaire aiguë== : insuffisance rénale aiguë organique (choc, toxiques).
-- ==Glycosurie== du diabète : la glycémie dépasse le seuil rénal.
+**NB** : *segment de dilution : BAL AH + partie initiale TCD*
 
-## VII- CONCLUSION
-- Le tubule transforme 180 L d'urine primitive en 1,5 L d'urine définitive en ajustant finement l'eau et les électrolytes, segment par segment.
-- Chaque segment est la cible d'un diurétique, ce qui en fait une question de physiologie très clinique.
+- **Vascularisation du tubule** : assurée par les ==artères péritubulaires== : réseau capillaire disposé autour du tubule
+- **Histologie** : la cellule épithéliale tubulaire présente
+  - **Un cytoplasme**
+  - ==Une membrane apicale== en rapport avec la lumière tubulaire, qui présente des microvillosités (bordure en brosse), et on note des canaux de transport de solutés
+  - ==Une membrane basale== en rapport avec les capillaires péritubulaires par l’intermédiaire de l’interstitium. Cette membranes présente de nombreuses pompes
 
-@@explications
-## L'idée en mots simples
-Après la passoire du glomérule, le tubule est un long tuyau qui récupère presque tout ce qui a été filtré et ne laisse partir que le surplus. Le début du tuyau récupère en masse ; la fin ajuste au millilitre près, sous les ordres des hormones.
+## II. MÉTHODES D’ÉTUDE DE LA FONCTION TUBULAIRE
+- **Méthodes expérimentales** : permettant d’étudier directement les transferts au niveau d’un néphron ou d’un segment de néphron
+  - **Diurèse interrompue ou stop-flow** : l’écoulement urinaire est momentanément interrompu chez un animal en surcharge hydrique, puis rétablissement de l’écoulement et recueil des urines par fractions successives, chaque fraction est supposée avoir pour origine un segment néphronique différent
+    - **Micro-méthodes** : introduction de micropipettes dans les différentes parties du néphron pour
+      - Micromanométrie : mesure des pressions
+      - Microponctions : recueil urinaire
+      - Autres : microperfusion, microvoltmétrie, microcryoscopie, microtraçage, microdissections
+- **Méthode clinique** : c’est l’étude de la clairance : différence entre Qf et Qe ; si > 0 → réabsorption prédominante ; si < 0 → sécrétion prédominante
 
-## Retenir segment, transporteur, médicament
-- Proximal : glucose, acides aminés, bicarbonates (acétazolamide).
-- Anse ascendante : Na-K-2Cl (furosémide).
-- Distal : Na-Cl (thiazidiques).
-- Collecteur : ENaC et aldostérone (spironolactone, amiloride) ; aquaporines et ADH.
+## III. MÉCANISMES DE TRANSFERTS TUBULAIRES
 
-## Les pièges
-- La branche ascendante de l'anse est imperméable à l'eau : c'est pour cela qu'elle dilue l'urine.
-- Le potassium urinaire vient de la sécrétion distale, pas de la filtration.
-- Le glucose apparaît dans l'urine quand la glycémie dépasse environ 1,8 g/L.
+### 1. Diffusion ou transport passif : pas d’ATP
+- **Voie transcellulaire** : transfert à travers la membrane apicale, le cytoplasme, et la membrane basale des cellules épithéliales
+  - Eau et ions sont transférés par des ==canaux== spécifiques
+    - ==Osmose== pour ==l’eau==
+    - ==Gradient chimique/ électrique==, ou ==convection== (pression hydrostatique et oncotique) pour les ==ions==
+  - Solutés non ionisés (==acides aminés, glucose==) transférés par diffusion facilitée via des ==protéines membranaires de transport== : mécanisme ==saturable (limité par un Tm) et spécifique==
+- **Voie paracellulaire** : transfert entre lumière et interstitium à travers les espaces intercellulaires
 
-## Lien avec tes cours
-L1 S2 · Physiologie : « Fonction tubulaire » ; L3 S5 : « Néphropathies tubulo-interstitielles » ; M2 S10 · Néphrologie : « Dyskaliémies », « Dysnatrémies ».
+### 2. Transport actif
+
+==saturable, spécifique, nécessite de l’ATP==
+
+- **Transport actif primaire** : le transport actif primaire dépend directement d’une réaction qui libère de l’énergie, comme l’hydrolyse de l’ATP. Les membranes des cellules tubulaires rénales contiennent plusieurs pompes, ou ATPases : la ==Na-K-ATPase==, la ==Ca-ATPase==, ==l’H-ATPase==, ==l’H-K-ATPase==
+- ==Transport actif secondaire== (glucose) : dépend indirectement de l’hydrolyse de l’ATP, secondaire au gradient créé par l’activité de ces pompes
+  - ==Mécanisme symport== (ou co-transport) : transfert dans le même sens
+  - ==Mécanisme antiport== (ou contre-transport ou échangeur) : transfert en sens inverse
+
+### 3. Pinocytose
+
+concerne surtout les protéines, consomme de l’énergie
+
+## IV. FONCTIONS DE RÉABSORPTION ET DE SÉCRÉTION
+
+### 1. TCP
+
+segment le plus actif, l’urine y est ==isoosmotique== au plasma
+
+#### 1.1. Rôles du TCP
+- Réabsorption de la plupart des substances dissoutes filtrées, ainsi que les protéines ayant échappé à la filtration
+- Initie acidification des urines, équilibre acide-base
+- Sécrétion de médicaments
+- Synthèse du principal métabolite actif de la vitamine D (rôle endocrine du TCP)
+
+#### 1.2. Réabsorption
+- **Mécanismes de réabsorption** : au niveau du pôle basal, il existe une pompe Na+K+ ATPase qui fait sortir 3 Na+ et fait entrer 2 K+, ceci crée un gradient favorable à l’entrée de Na+ par le pôle apical, qui se fait par des mécanismes de co-transport (transport actif secondaire) avec le glucose (SGLT1, SGLT2), les AA
+- **Pourcentages de réabsorption**
+  - Glucose et acides aminés (avec vitamines…) sont normalement réabsorbés à 100 %
+  - Sodium, potassium et eau sont réabsorbés obligatoirement à 65 %
+  - Le chlore est réabsorbé à 50 % par des mécanismes de contre transport, puis sort de la cellule par co-transport : K+/Cl-
+  - HCO3- réabsorbé à 90 % en échange contre H+, au pôle basolatéral
+  - Autres substances réabsorbées : Ca2+, Mg2+, urée …
+
+#### 1.3. Sécrétion
+
+H+ en échange avec le bicarbonate, NH3, Urate, Créatinine, PAH, médicaments (pénicillines…), neurotransmetteurs (acétylcholine), histamine
+
+### 2. Anse de Henlé
+- **Branche descendante**
+  - Fine et courte, très perméable à l’eau et faiblement aux substances dissoutes
+  - Seule l’eau est réabsorbée → ==augmentation progressive de l’osmolarité== pouvant atteindre 1200 mosm à la pointe de l’anse
+  - Potassium et urée y sont sécrétés
+- **Branche ascendante fine**
+  - Imperméable à l’eau, très perméable aux solutés
+  - Réabsorption d’ions → ==baisse progressive de l’osmolarité==
+  - L’urée y est sécrétée
+- **Branche ascendante large**
+  - Imperméable à l’eau
+  - Transport actif de Na+ par co-transport Na+/K+/2Cl- , et autres ions (Mg2+, NH4+) → ==diminution progressive de l’osmolarité==
+  - Sécrétion de H+
+
+### 3. Partie initiale du tubule distal
+- Cette portion constitue avec la BAL AH le segment de dilution
+- Elle est imperméable à l’eau, on note une réabsorption de NaCl par cotransport Na+Cl-
+- ==L’osmolarité du liquide tubulaire continue de diminuer==
+
+### 4. Reste du TCD et dans le tubule collecteur
+- **Cellules principales : homéostasie Na+, K+, et eau**
+  - Sortie de K+ et réabsorption active, facultative de Na+ (sous aldostérone)
+  - Réabsorption ==facultative== d’eau pure (sous ADH qui agit surtout dans le tubule collecteur)
+- **Cellules intercalaires : rôle dans équilibre acido-basique**
+  - Réabsorption de HCO3- et de K+, sécrétion de H+
+  - Excrétion de H+ sous forme de NH4+
+  - Le pH de l’urine = 5,4 à la sortie du TCD, et = 5 à la sortie du tubule collecteur
+
+**NB** : dans la partie médullaire du tubule collecteur, l’action de l’ADH entraine une augmentation de la concentration de l’urée, qui diffuse par gradient de concentration vers l’interstitium
+
+*Lire - http://unf3s.cerimes.fr/media/paces/Grenoble_1112/godin_ribuot_diane/godin_ribuot_diane_p06/godi n_ribuot_diane_p06.pdf - Cours Physiologie rénale Dr F.B.Sarr.Sarr*

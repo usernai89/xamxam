@@ -1,105 +1,209 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M1 D ULCERES GASTRO DUODENAUX » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Étiopathogénie
-II- SIGNES
-  II.1- TDD : ulcère duodénal non compliqué de l'adulte jeune
-    II.1.1- Clinique : le syndrome ulcéreux
-    II.1.2- Paraclinique : endoscopie, recherche d'Helicobacter pylori
-    II.1.3- Évolution et complications
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-  III.1- Positif
-  III.2- Différentiel
-  III.3- Étiologique
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Surveillance et prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Crise aiguë typique d’un ulcère non compliqué de la face antérieure du bulbe duodénal
+    1. Clinique
+    2. Paraclinique
+    3. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes topographiques
+    3. Formes compliquées
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens
+  3. Indications
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-L'ulcère gastro-duodénal est une ==perte de substance== de la paroi de l'estomac ou du duodénum qui ==atteint la musculeuse==. C'est une maladie ==chronique== qui évolue par ==poussées==.
-### I.2- Intérêt
-- Affection fréquente.
-- Rôle majeur d'==Helicobacter pylori== et des ==anti-inflammatoires non stéroïdiens==.
-- Gravité des complications : ==hémorragie==, ==perforation==, ==sténose==.
-- L'ulcère gastrique impose d'éliminer un ==cancer==.
-- Guérison possible par l'éradication d'Helicobacter pylori.
-### I.3- Étiopathogénie
-- L'ulcère résulte d'un ==déséquilibre entre les facteurs d'agression== (==acide chlorhydrique==, pepsine) ==et les facteurs de défense== de la muqueuse (==mucus==, bicarbonates, ==prostaglandines==, flux sanguin).
-- ==Helicobacter pylori== : bacille à Gram négatif spiralé, producteur d'==uréase==, qui colonise la muqueuse antrale.
-- Anti-inflammatoires et ==aspirine== : ils inhibent la synthèse des prostaglandines.
-- Facteurs favorisants : ==tabac==, stress des malades de réanimation. Cause rare : ==syndrome de Zollinger-Ellison==.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : ulcère duodénal non compliqué de l'adulte jeune
-#### II.1.1- Clinique
-Le ==syndrome ulcéreux== typique :
-- douleur de siège ==épigastrique==, sans irradiation ;
-- à type de ==crampe== ou de ==faim douloureuse== ;
-- ==rythmée par les repas== : elle survient une à quatre heures après, parfois la nuit ;
-- ==calmée par l'alimentation== et les antiacides ;
-- ==périodique== : poussées de quelques semaines, séparées de rémissions complètes.
-L'examen clinique est normal.
-#### II.1.2- Paraclinique
-- ==Endoscopie œso-gastro-duodénale== : examen clé. Elle montre la perte de substance ronde ou ovalaire, à fond blanchâtre et à bords réguliers, et précise son siège, le plus souvent ==bulbaire==.
-- ==Biopsies== antrales et fundiques pour la recherche d'Helicobacter pylori (histologie, ==test rapide à l'uréase==).
-- Tests non invasifs : ==test respiratoire à l'urée marquée==, recherche d'antigènes dans les selles, sérologie.
-#### II.1.3- Évolution et complications
-- Sous traitement : cicatrisation. Sans éradication : ==récidives==.
-- ==Hémorragie digestive== (hématémèse, méléna) : la complication la plus fréquente.
-- ==Perforation== : douleur brutale « en coup de poignard », ==contracture abdominale==, ==pneumopéritoine==.
-- ==Sténose pyloro-bulbaire== : vomissements alimentaires tardifs.
-### II.2- Formes cliniques
-- ==Ulcère gastrique== : sujet plus âgé, douleur moins typique, siège sur la ==petite courbure== ; risque de cancer, d'où des ==biopsies multiples des berges== et un contrôle endoscopique de la cicatrisation.
-- Formes atypiques ou ==indolores==, fréquentes sous anti-inflammatoires et chez le sujet âgé.
-- Formes révélées par une complication.
-- Ulcère de stress ; syndrome de Zollinger-Ellison.
+### 1. Définition
+- UGD = perte de substance profonde de la paroi gastrique ou duodénale atteignant en profondeur la musculeuse
+- La maladie ulcéreuse gastroduodénale ou maladie de Cruveilhier est d’évolution chronique par poussées et rémissions, et repose sur un socle scléro-inflammatoire
 
-## III- DIAGNOSTIC
-### III.1- Positif
-Syndrome ulcéreux et endoscopie.
-### III.2- Différentiel
-==Cancer gastrique== ulcériforme, dyspepsie fonctionnelle, reflux gastro-œsophagien, ==lithiase biliaire==, ==pancréatite==, infarctus du myocarde inférieur.
-### III.3- Étiologique
-Helicobacter pylori, prise d'anti-inflammatoires ou d'aspirine, tabac.
+### 2. Intérêt
+- **Épidémiologique** : affection fréquente (10% population adulte), mais incidence en baisse
+- **Diagnostique** : apport de la FOGD, facteurs étiologiques dominés par l’H pylori et les AINS
+- **Pronostique** : grave par ses complications aiguës (perforations, HD) et chroniques (cancer : UG+++) pouvant mettre en jeu le PV
+- **Thérapeutique** : prise en charge révolutionnée par le traitement d’éradication de Helicobacter Pylori
 
-## IV- TRAITEMENT
-### IV.1- Buts
-Calmer la douleur, cicatriser l'ulcère, prévenir les récidives et les complications.
-### IV.2- Moyens
-- Règles d'hygiène : ==arrêt du tabac== et des médicaments gastrotoxiques.
-- Antisécrétoires : ==inhibiteurs de la pompe à protons== ; antihistaminiques H2.
-- ==Éradication d'Helicobacter pylori== : inhibiteur de la pompe à protons associé à plusieurs ==antibiotiques== (amoxicilline, clarithromycine, métronidazole) pendant dix à quatorze jours.
-- ==Endoscopie hémostatique== ; ==chirurgie== des complications.
-### IV.3- Indications
-- Ulcère duodénal avec Helicobacter pylori : traitement d'éradication.
-- Ulcère gastrique : éradication, puis antisécrétoire pendant plusieurs semaines, et contrôle endoscopique avec biopsies.
-- Ulcère dû aux anti-inflammatoires : arrêt du médicament et antisécrétoire.
-- Hémorragie : réanimation, antisécrétoire intraveineux, hémostase endoscopique. Perforation : chirurgie en urgence.
-### IV.4- Surveillance et prévention
-Contrôle de l'éradication par le test respiratoire. Protection gastrique chez les sujets à risque traités par anti-inflammatoires.
+## II. SIGNES
 
-## V- CONCLUSION
-L'ulcère gastro-duodénal est une maladie infectieuse dans la majorité des cas. L'endoscopie en fait le diagnostic, l'éradication d'Helicobacter pylori en assure la guérison.
+### A. TDD : Crise aiguë typique d’un ulcère non compliqué de la face antérieure du bulbe duodénal
 
-@@explications
-## L'idée en mots simples
-L'estomac fabrique un acide capable de digérer la viande. Sa paroi s'en protège par une couche de mucus. Si une bactérie ou un médicament abîme cette protection, l'acide creuse un trou dans la paroi : c'est l'ulcère.
+#### 1. Clinique
+- **Syndrome ulcéreux typique** : il réalise une douleur
+  - **Siège** : épigastrique fixe (non irradiante)
+  - **Type** : de crampes, de faim douloureuse
+  - ==Intensité== variable
+  - ==Calmée== par la prise d’aliments ou d’alcalins (laitages), ou médicaments antiacides
+  - ==Aggravée== par aliments acides et AINS
+  - ==Rythmé== par les repas, post prandiale avec intervalle libre de 2h en moyenne
+  - **Périodique et saisonnière** : poussées douloureuses sur des semaines entrecoupées de rémissions de quelques mois voire années
+  - **Signes accompagnants** : nausées/ vomissements
+- ==Examens général et physique== en général normaux, toute fois examen clinique complet
 
-## Pour retenir
-- La douleur de l'ulcère duodénal : « j'ai mal quand j'ai faim, je mange et ça passe ».
-- Trois complications : ça saigne, ça perce, ça rétrécit. Une quatrième pour l'estomac seulement : ça dégénère.
+#### 2. Paraclinique
 
-## Les pièges
-- Un ulcère duodénal ne se cancérise pas ; un ulcère gastrique peut être un cancer : il faut toujours le biopsier.
-- La perforation donne une contracture, pas une hémorragie : ne mélange pas les deux tableaux.
-- Les schémas d'éradication changent avec les résistances : vérifie celui de ton cours.
+##### 2.1. Fibroscopie œso-gastro-duodénale (FOGD)
+- Examen de 1ère intention, confirme le diagnostic en objectivant la perte de substance, précise les caractères
+  - **Siège** : face antérieure bulbe duodénal avec un fond blanchâtre
+  - **Forme** : arrondie/ ovalaire, à contours nets ; plus rarement linéaire ou salami
+  - ==Taille==, ==nombre==, ==caractère nécrotique ou hémorragique==
+- Permet de réaliser une biopsie à la recherche d’H. pylori
 
-## Lien avec ton cours de L3
-Chapitre « Sémiologie des hémorragies digestives » : l'ulcère en est la première cause.
+##### 2.2. Transit œso-gastro-duodénale (TOGD)
+- ==Examen de 2ème intention== demandé si CI à la FOGD, moins sensible que celle ci
+- **Technique** : plusieurs incidences (face, profil…)
+- **Résultats**
+  - **Signes directs d’ulcère** : niche ulcéreuse qui réalise de
+    - Face : image en cocarde : opacité arrondie, dense, entourée d’un halo clair
+    - Profil : image d’addition
+  - **Signes indirects** : déformations bulbaires
+
+##### 2.3. Recherche de H. pylori : plusieurs méthodes
+- Test rapide à l’uréase en salle d’endoscopie
+- Test respiratoire à l’urée marquée au carbone 13 (examen non invasif)
+- Sérologie : anticorps anti H. pylori
+- Culture du germe sur milieux spéciaux + antibiogramme
+- PCR
+- Identification histologique du germe après biopsie
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : syndrome ulcéreux, constantes, examen clinique complet
+- **Paraclinique** : FOGD, TOGD, ASP
+
+##### 3.2. Modalités évolutives
+- Évolution spontanée marquée par des périodes de poussées et de rémission
+- Sous traitement bien conduit, disparition des douleurs, et cicatrisation, mais récidives possibles
+- L’évolution peut être émaillée par des complications : *cf. formes compliquées*
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- **Formes latentes** : de découverte fortuite (FOGD) ou révélées par une complication
+- **Formes atypiques (plus fréquentes)** : syndrome ulcéreux atypique : douleur à type de brulure, de torsion, hyperalgique ou fruste, de siège sous costal droit ou gauche ou strictement postérieur, irradiations possibles, non rythmée par l’alimentation
+
+#### 2. Formes topographiques
+- **Ulcère face postérieure du bulbe duodénal** : traitement chirurgical d’emblée car risque hémorragique cataclysmique
+- **Ulcère gastrique**
+  - **Clinique** : réalise souvent un syndrome ulcéreux atypique
+  - **FOGD** : montre l’ulcère et ses caractéristiques, biopsies systématiques
+  - **TOGD** : montre des signes directs (niche ulcéreuse), et indirects
+  - **Évolution** : surveillance par biopsie car dégénérescence maligne possible
+
+#### 3. Formes compliquées
+- **Complications aiguës**
+  - **Hémorragies digestives**
+  - **Perforations d’ulcères**
+    - **Tableaux cliniques**
+      - Perforation en péritoine libre : péritonite aiguë généralisée
+      - Perforation en péritoine cloisonné : abcès sous phrénique
+    - **ASP** : pneumopéritoine : croissant gazeux inter-hépato-diaphragmatique
+- **Complications chroniques**
+  - **Sténose pyloroduodénale** : rétrécissement du pylore entravant l’évacuation gastrique et entrainant une stase gastrique avec 2 phases
+    - **La phase de lutte ou phase sthénique**
+      - SF : douleurs d’allure ulcéreuse, vomissements postprandiaux (calment les douleurs)
+      - SP : ondulations péristaltiques et une tension intermittente de l’épigastre
+      - TOGD : signes dynamiques et morphologiques
+    - **Phase asthénique**
+      - SF : douleurs non rythmées par les repas, vomissement très abondants, fétides et n’influençant plus la douleur
+      - SG : asthénie, anorexie, dénutrition, déshydratation
+      - SP : clapotage à jeun
+      - TOGD : disparition signes dynamiques, accentuation signes morphologiques
+  - **Cancérisation** : dégénérescence maligne d’un ulcère gastrique en cancer gastrique
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Clinique** : syndrome ulcéreux
+- **Paraclinique** : FOGD, TOGD
+
+### 2. Diagnostic différentiel
+- Gastrite aiguë : fibroscopie recadre le diagnostic
+- Urgences de Mondor : pancréatite aiguë (douleur transfixiante, lipasémie+++), cholécystite aiguë (douleur en bretelles, écho) …
+- IDM forme abdominale : ECG, troponine
+- Autres : TFI, RGO …
+
+### 3. Diagnostic étiologique
+- **L’UGD résulte du déséquilibre entre les facteurs agressifs endogènes et facteurs de défense de la muqueuse gastroduodénale en un point précis de la muqueuse**
+- **Facteurs étiologiques**
+  - Helicobacter pylori : BGN, spiralé, flagellé, résiste à l’acidité gastrique par la sécrétion d’une enzyme (uréase), à transmission interhumaine : oro-orale ou oro-fécale, germe contracté pendant l’enfance
+  - AINS, Tabac
+  - Syndrome de Zollinger Ellison : lié à une hypersécrétion d’acide induite par une sécrétion tumorale de gastrine (gastrinome)
+  - Facteurs génétiques : antécédents familiaux de 1er dº d’ulcère, Ag HLA D5, groupe O
+  - Autres facteurs : stress, anxiété
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Calmer la douleur
+- Cicatriser l’ulcère
+- Prévenir/ traiter les complications et récidives
+
+### 2. Moyens
+- **Mesures hygiéno-diététiques**
+  - Réduire voire supprimer tabac, épices, aliments gras, alcools forts, café, thé fort
+  - Éviter le stress
+  - Éviter les médicaments ulcérogènes : AINS, aspirine
+- **Moyens médicamenteux**
+  - **Molécules**
+    - **Antiacides** : sels d’aluminium (phosphalugel), sels de magnésium (Maalox)
+    - **Antiulcéreux** : capable de cicatriser l’ulcère
+      - **Antisécrétoires gastriques**
+      - Antagonistes des récepteurs H2 de l’histamine : cimétidine, ranitidine
+      - Inhibiteurs de la pompe à protons (IPP) : oméprazole 20 mg
+      - **Mucoprotecteurs**
+      - Sucralfate et sels de Bismuth
+      - Prostaglandine de synthèse : Misoprostol
+    - **Antibiotiques**
+      - Amoxicilline 1g x 2/j
+      - Clarithromycine 500mg x 2/j
+      - Métronidazole 500mg x 2/j
+  - **Associations** : traitement d’éradication de l’Helicobacter pylori
+    - **Trithérapie classique** : association d’un anti sécrétoire à 2 ATB pendant 14 jours
+      - IPP (double dose) + Amox (1g x 2/jr) + Clar (500mg x 2/jr)
+      - IPP (double dose) + Amox (1g x 2/jr) + Métro (500mg x 2/jr)
+      - IPP (double dose) + Métro (500g x 2/jr) + Clar (500mg x 2/jr)
+    - ==Quadrithérapie non bismuthée== pendant 10 jrs : IPP (double dose) + Amox (1g x 2/jr) + Métro (500g x 2/jr) + Clar (500mg x 2/jr)
+    - ==Quadrithérapie bismuthée== pendant 10 jrs : IPP (double dose) + pyléra (métronidazole, tétracycline, bismuth)
+- **Moyens instrumentaux**
+  - Injection de sérum adrénaliné per endoscopique
+  - Pose de clips, hémospray
+  - Dilatation aux ballonnets hydrostatiques, embolisation artérielle
+- **Moyens chirurgicaux**
+  - Vagotomie tronculaire avec pyloroplastie
+  - Gastrectomie partielle + anastomose gastroduodénale ou gastro-jéjunale
+  - Hémostases chirurgicales
+  - Suture perforation + toilette péritonéale
+- **Autres** : radiothérapie, chimiothérapie
+
+### 3. Indications
+- **UGD non compliqué** : dans tous les cas : MHD + Antiacides pendant une semaine
+  - **Ulcère duodénal**
+    - **H pylori négative** : traitement IPP d’attaque de 4-6 semaines
+    - **H pylori positive** : traitement éradicateur H pylori
+  - **Ulcère gastrique**
+    - **H pylori négatif** : IPP pendant 8 semaines puis FOGD ; si pas de cicatrisation continuer IPP puis FOGD, si échec chirurgie
+    - **H pylori positif** : traitement éradicateur H pylori, puis IPP pendant 4 semaines, puis contrôle FOGD
+- **Traitement des complications**
+  - **Hémorragie** : RAM + ligature + traitement chirurgical ulcère
+  - **Perforation**
+    - Toilette péritonéale + RAM + ATB
+    - Suture avec épiplooplastie
+    - Chirurgie de l’ulcère (exérèse pour anapath si UG)
+  - **Sténose** : chirurgie restaurant la continuité
+  - **Cancer gastrique** : chirurgie ± radiothérapie/ chimiothérapie
+
+*Lire : Cours Dr MN Gueye, KB ECN HGE*

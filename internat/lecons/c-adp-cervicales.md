@@ -1,109 +1,166 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 PG ADENOPATHIES CERVICALES CHRONIQUES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Rappels anatomiques
-II- DIAGNOSTIC
-  II.1- Diagnostic positif : il est clinique
-  II.2- Diagnostic différentiel
-  II.3- Diagnostic étiologique
-    II.3.1- Enquête étiologique
-    II.3.2- Adénopathies infectieuses
-    II.3.3- Adénopathies malignes
-    II.3.4- Adénopathies des maladies systémiques
-    II.3.5- Autres causes
-III- CONDUITE À TENIR ET PRINCIPES DU TRAITEMENT
-IV- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. DIAGNOSTIC POSITIF
+  1. CDD
+  2. Examen clinique
+  3. Examens complémentaires
+III. DIAGNOSTIC DE GRAVITÉ
+IV. DIAGNOSTIC DIFFÉRENTIEL
+V. DIAGNOSTIC ÉTIOLOGIQUE
+  1. Enquête étiologique
+    1.1. Interrogatoire
+    1.2. Examen physique
+    1.3. Examens Paracliniques
+  2. Étiologies
+    2.1. ADP aiguë
+    2.2. ADP chroniques
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Adénopathie cervicale== : augmentation de volume (plus de ==1 cm==) d'un ou plusieurs ==ganglions lymphatiques du cou== ; ==chronique== si elle dure plus de ==3 à 4 semaines==.
-### I.2- Intérêt
-- Motif de consultation ==fréquent== ; diagnostic positif ==clinique==.
-- Causes très variées, dominées en Afrique par la ==tuberculose==, le ==VIH==, les ==cancers des voies aérodigestives supérieures== (==cavum==) et les ==lymphomes==.
-- L'==examen ORL complet== et la ==cytoponction== ou la ==biopsie ganglionnaire== sont les clés du diagnostic.
-### I.3- Rappels anatomiques
-- Groupes ganglionnaires en ==niveaux I à VI== :
-  - I : ==sous-mental== et ==sous-mandibulaire== (lèvres, plancher buccal, langue mobile) ;
-  - II, III, IV : ==jugulo-carotidiens== haut, moyen, bas (oropharynx, ==cavum==, larynx, hypopharynx, thyroïde) ;
-  - V : ==spinal== (triangle postérieur : cavum, cuir chevelu) ;
-  - VI : ==compartiment central== (thyroïde, larynx).
-- ==Ganglion sus-claviculaire gauche== (de ==Troisier==) : drainage abdominal et thoracique (canal thoracique).
+## I. INTRODUCTION
 
-## II- DIAGNOSTIC
-### II.1- Diagnostic positif : il est clinique
-- ==Interrogatoire== : âge, ==ancienneté==, évolution, douleur ; ==signes généraux== (fièvre, ==sueurs nocturnes==, ==amaigrissement==, ==prurit==) ; ==signes ORL== (obstruction nasale unilatérale, ==épistaxis==, otite séreuse, dysphagie, ==dysphonie==, otalgie) ; ==tabac et alcool== ; ==contage tuberculeux== ; exposition au ==VIH== ; contact avec un chat.
-- ==Examen de l'adénopathie== : ==siège== (niveau), ==taille==, nombre, ==consistance== (molle, ferme, dure, pierreuse), ==mobilité== ou ==fixité== (peau, plans profonds), ==sensibilité==, ==signes inflammatoires==, ==fistulisation==, bilatéralité.
-- ==Examen ORL complet== : cavité buccale, oropharynx, ==nasofibroscopie== (cavum, larynx, hypopharynx), otoscopie ; ==thyroïde== ; peau du visage et du cuir chevelu.
-- ==Autres aires ganglionnaires==, ==foie==, ==rate==, examen général.
-### II.2- Diagnostic différentiel
-- ==Kyste du tractus thyréoglosse== (médian, ascension à la protraction de la langue), ==kyste branchial== (bord antérieur du sterno-cléido-mastoïdien).
-- ==Nodule thyroïdien== (mobile à la déglutition), ==glande sous-mandibulaire== (lithiase, tumeur), ==tumeur parotidienne==.
-- ==Lipome==, kyste sébacé, ==lymphangiome kystique== (enfant), ==anévrisme carotidien== et ==paragangliome carotidien== (battants), neurinome, laryngocèle, apophyse transverse de l'atlas, olive du sterno-cléido-mastoïdien du nourrisson.
-### II.3- Diagnostic étiologique
-#### II.3.1- Enquête étiologique
-- Biologie : ==numération formule== (lymphocytose, blastes), ==VS==, CRP, ==sérologie VIH== (systématique), ==intradermoréaction à la tuberculine==, sérologies orientées (EBV, toxoplasmose, Bartonella, syphilis ; IgA anti-VCA pour le cavum).
-- ==Radiographie du thorax== (tuberculose, adénopathies médiastinales).
-- ==Échographie cervicale== : ganglion arrondi, ==perte du hile==, nécrose, calcifications : suspect.
-- ==Cytoponction== (cytologie, recherche de ==BAAR==, ==GeneXpert==, culture).
-- ==Biopsie-exérèse ganglionnaire== (examen clé) : histologie (==granulome épithélioïde avec nécrose caséeuse== = tuberculose ; ==cellules de Reed-Sternberg== = Hodgkin ; immunohistochimie des lymphomes) et bactériologie.
-- Chez un ==fumeur avec adénopathie dure== : ==panendoscopie des voies aérodigestives== et cytoponction ==avant toute biopsie chirurgicale== du ganglion.
-- ==Scanner cervico-thoracique==, TEP selon le contexte.
-#### II.3.2- Adénopathies infectieuses
-- ==Aiguës== (inflammatoires, douloureuses) :
-  - ==adénite à pyogènes== (streptocoque, staphylocoque) à partir d'une ==porte d'entrée== dentaire, ORL ou cutanée ; risque d'==adénophlegmon== ;
-  - virales : ==mononucléose infectieuse== (angine, polyadénopathie, splénomégalie), rubéole, CMV, primo-infection VIH ;
-  - ==toxoplasmose== (cervicales postérieures), ==maladie des griffes du chat== (Bartonella).
-- ==Chroniques== :
-  - ==tuberculose ganglionnaire== : ==première cause en Afrique== ; adulte jeune ; adénopathies souvent ==unilatérales==, indolores, peu inflammatoires, évoluant vers le ==ramollissement==, l'==abcès froid== et la ==fistulisation== (==écrouelles==) ; diagnostic par cytoponction ou biopsie ; rechercher le VIH ;
-  - ==VIH== : ==lymphadénopathie généralisée persistante== ;
-  - mycobactéries atypiques (enfant), syphilis secondaire, histoplasmose, ==trypanosomiase== (adénopathies cervicales postérieures).
-#### II.3.3- Adénopathies malignes
-- ==Métastases ganglionnaires== :
-  - ==cancer du cavum== (carcinome indifférencié, lié à l'==EBV==) : adulte jeune et adolescent, adénopathie ==haute== (II, V) souvent révélatrice, avec ==obstruction nasale==, ==épistaxis==, ==otite séreuse unilatérale==, atteinte des nerfs crâniens ;
-  - cancers de la ==cavité buccale==, de l'==oropharynx==, du ==larynx==, de l'==hypopharynx== (==tabac-alcool==) ;
-  - ==thyroïde== (papillaire, sujet jeune), peau (mélanome, carcinome épidermoïde), glandes salivaires ;
-  - ==ganglion de Troisier== : cancers de l'abdomen (==estomac==), du testicule, du thorax.
-- ==Hémopathies== :
-  - ==lymphome de Hodgkin== : adulte jeune, adénopathies cervicales ou sus-claviculaires ==fermes, élastiques, indolores==, ==prurit==, fièvre, sueurs, amaigrissement ;
-  - ==lymphomes non hodgkiniens== (tout âge, VIH ; ==lymphome de Burkitt== de l'enfant en Afrique) ;
-  - ==leucémie lymphoïde chronique== (sujet âgé), ==leucémies aiguës== (enfant : adénopathies + insuffisance médullaire).
-#### II.3.4- Adénopathies des maladies systémiques
-- ==Sarcoïdose==, ==lupus==, polyarthrite (maladie de Still), ==maladie de Kikuchi== (adénite nécrosante de la femme jeune), ==maladie de Kawasaki== (enfant : fièvre de plus de 5 jours, conjonctivite, chéilite, éruption, adénopathie cervicale unilatérale ; risque d'==anévrismes coronaires==).
-#### II.3.5- Autres causes
-- ==Réactionnelles== : lésions du ==cuir chevelu== (teigne, impétigo, poux, eczéma), ==caries dentaires== ; ==médicamenteuses== (phénytoïne, carbamazépine) ; maladie sérique.
+### 1. Définition
 
-## III- CONDUITE À TENIR ET PRINCIPES DU TRAITEMENT
-- Adénopathie ==aiguë inflammatoire== avec porte d'entrée : traiter la cause, ==antibiotique== (amoxicilline-acide clavulanique), ==drainage== d'un abcès ; ==réévaluer à 2-3 semaines==.
-- Adénopathie ==persistante== au-delà de 4 à 6 semaines sans cause évidente : ==cytoponction== puis ==biopsie-exérèse==.
-- ==Tuberculose== : ==traitement antituberculeux de 6 mois== (2 mois de quadrithérapie, 4 mois de bithérapie), dépistage du VIH.
-- ==Cancers== : décision en réunion de concertation : ==radiochimiothérapie== (cavum), chirurgie avec ==curage cervical== (voies aérodigestives), ==chimiothérapie== (lymphomes).
-- À éviter : les ==corticoïdes à l'aveugle== (masquent un lymphome) et les antibiothérapies répétées sans diagnostic.
+Augmentation anormale du volume d'un ou de plusieurs ganglions lymphatiques de la région du cou
 
-## IV- CONCLUSION
-- Le diagnostic d'une adénopathie cervicale est clinique ; son étiologie repose sur l'interrogatoire, un examen ORL complet et, au moindre doute, la cytoponction ou la biopsie ganglionnaire.
-- En Afrique, la tuberculose domine, mais il faut toujours penser au VIH, au cancer du cavum, aux cancers des voies aérodigestives et aux lymphomes.
+### 2. Intérêt
+- **Épidémiologique** : motif fréquent de consultation
+- **Diagnostique** : le diagnostic est clinique, les étiologies multiples : infectieuses, tumorales…
+- **Pronostique** : grave par ses complications (compression des organes de voisinage), hantise de causes malignes
 
-@@explications
-## L'idée en mots simples
-Les ganglions du cou sont des filtres. Ils grossissent quand ils combattent une infection (souvent douloureux, ça passe) ou quand ils sont envahis par une maladie chronique : tuberculose, lymphome, ou cancer venu de la gorge, du nez ou de la thyroïde.
+## II. DIAGNOSTIC POSITIF
 
-## Le raisonnement en trois questions
-1. Est-ce bien un ganglion ? (thyroïde, kyste, glande salivaire peuvent tromper)
-2. Aigu ou chronique ? Inflammatoire ou non ?
-3. Où se draine-t-il ? Examine la région en amont : bouche, gorge, nez (cavum), peau du cuir chevelu, thyroïde.
+### 1. CDD
+- Autopalpation (par le patient), ou par un tiers
+- Découverte systématique lors d’un examen médical
+- Syndrome compressif d’une ADP
 
-## Les profils typiques
-- Jeune, ganglion qui se ramollit puis fistule : tuberculose.
-- Jeune, ganglions fermes, prurit, sueurs la nuit : Hodgkin.
-- Fumeur-buveur, ganglion dur et fixé : métastase d'un cancer ORL.
-- Ado avec nez bouché d'un côté, épistaxis et ganglion haut : cavum.
+### 2. Examen clinique
+- **Inspection** : montre la tuméfaction ==à jour frisant== (lorsqu’elle est volumineuse, soulevant ainsi la peau), précise le siège et apprécie l’état des téguments en regard
+- **Palpation**
+  - **Technique** : examen ==bilatéral et comparatif==, chez un sujet en décubitus dorsal, ou assis, muscles relâchés, l'examinateur se place derrière le patient, mains préalablement réchauffées, et palpe délicatement
+    - **Les chaines sous mentales et sous maxillaires** : les doigts sont recourbés en crochet sous le bord inférieur de la mandibule
+    - **Les chaines jugulo-carotidiennes** : les doigts s’insinuent en avant et arrière du muscle SCM en essayant de les rejoindre
+    - **Les chaines spinales** : le sujet est assis, les doigts s’insinuent au niveau antérieur du muscle trapèze
+    - **Les chaines cervicales transversales** : la recherche se fera au niveau de la base d’insertion du MSCM
+    - Autres chaines : ==prétragiennes, sus claviculaires, occipitales, parotidiennes==
+  - **Résultats** : préciser leur siège précis, leur taille précise en cm (micro ou macro ADP), le nombre, la consistance, la sensibilité, la mobilité par rapport à la peau et aux plans profonds, l’aspect de la peau en regard, le caractère compressif ou non, et la tendance à la fistulisation
 
-## Les pièges
-- Ne coupe pas un ganglion dur chez un fumeur avant d'avoir examiné toute la sphère ORL.
-- Pas de corticoïdes avant le diagnostic : ils font fondre un lymphome et faussent la biopsie.
-- Teste toujours le VIH.
+**Ces résultats sont consignés sur un schéma signé et daté** M.Seye.408 1
 
-## Lien avec tes cours
-L3 S5 · Sémiologie hématologique : « Sémiologie des adénopathies » ; M1 S8 · Hématologie : « Lymphome de Hodgkin », « Lymphomes non hodgkiniens » ; M1 S7 · Pneumologie : « Tuberculose : diagnostic » ; M1 S8 · Oncologie spéciale : « Cancers des voies aérodigestives supérieures ».
+### 3. Examens complémentaires
+
+une échographie en cas de doute, permet de confirmer l'origine ganglionnaire d'une tuméfaction
+
+## III. DIAGNOSTIC DE GRAVITÉ
+
+La gravité est essentiellement liée au caractère compressif des adénopathies. Il peut s’agir de compressions
+
+- **Trachéale** : toux sèche quinteuse, dyspnée à type de bradypnée inspiratoire, stridor
+- **Œsophagienne** : dysphagie
+- **Nerveuse** : douleurs nerveuses cervico-faciales, dysphonie
+- **Vasculaire et Lymphatique** : circulation veineuse collatérale, œdème du visage
+
+## IV. DIAGNOSTIC DIFFÉRENTIEL
+- **Fausses tuméfactions cervicales** : grande corne de l'os hyoïde, cote cervicale, apophyse transverse de C6 : consistance ++ différente de celle d’une adénopathie
+- **Tuméfactions vasculaires** : pulsatile +++ : anévrysme carotidien, tumeur glomus carotidien
+- **Kystes** : sébacés, du tractus thyréoglosse, branchiaux
+- ==Tuméfaction glandulaire : sous-maxillaires et parotidiennes== (lithiase ou tumeur), ou ==thyroïdienne==
+
+**NB** : en cas de doute l’échographie peut redresser le diagnostic
+
+## V. DIAGNOSTIC ÉTIOLOGIQUE
+
+### 1. Enquête étiologique
+
+#### 1.1. Interrogatoire
+- **Malade**
+  - État civil : âge, profession, origine géographique
+  - Antécédents personnels : irradiation cervicale, tuberculose, VIH, interventions sur la face ou le cuir chevelu, cancer cutané ou des voies aérodigestives
+  - Habitudes et Mode de vie : notion de contage tuberculeux, vaccination BCG, alcool, tabac, comportement sexuel à risque, animaux dans l’entourage
+- **Maladie**
+  - Date d'apparition
+  - Mode d'évolution : lente, progressive, stable, régression
+  - Signes associés : lésions cutanées, fièvre, sueurs, AEG…
+
+#### 1.2. Examen physique
+- Caractères du ganglion
+- Recherche systématique d’autres ADP dans les autres aires ganglionnaires et d’une hépatosplénomégalie
+
+M.Seye.408 2
+
+- Examen ORL complet
+- Recherche d’une porte d’entrée
+- Examen clinique complet
+
+**NB** : à la fin de l’examen, on peut avoir une orientation
+
+- **Inflammatoire** : ADP sensible, mobile, chaude, avec périadénite
+- **Tumorale** : ADP de consistance dure voire pierreuse, fixe, adhérent à la peau et aux tissus sous-jacents, indolore, sans signes inflammatoires
+
+#### 1.3. Examens Paracliniques
+
+orientés par la clinique
+
+- NFS, VS, CRP, EPS, IDRT
+- Sérologies : VIH, EBV, MNI test, Toxoplasmose, Rubéole, TPHA, VDRL
+- Imagerie : RX du thorax
+- Ponction ganglionnaire à l'aiguille fine
+- Biopsie ganglionnaire + examen anatomo-pathologique
+
+### 2. Étiologies
+
+#### 2.1. ADP aiguë
+
+évoluant en moins de 3 semaines
+
+- Infections ORL
+- Infections dentaires
+
+#### 2.2. ADP chroniques
+
+évoluant depuis au moins 3 semaines
+
+##### 2.2.1. Étiologies infectieuses
+- **Bactériennes**
+  - **Tuberculose**
+    - Interrogatoire : notion de contage, absence de vaccination au BCG, signes d’imprégnation tuberculeuse (AEG, fièvre vespéro-nocturne)
+    - Examen : adénopathies de taille variable, nombre variable (multiples++), unilatérales, fermes, indolores. L'évolution se fait vers la croissance, la confluence (→ grosse masse d’allure pseudo-tumorale), la fluctuation et la fistulisation (→ cicatrices rétractiles en écrouelles)
+    - IDRT, Radiographie du thorax, analyse bactériologique du liquide de ponction permettent de poser le diagnostic ; parfois seule l'exérèse chirurgicale avec analyse bactériologique et histologique établira le diagnostic.
+  - **Maladies des griffes de chat** : ADP satellites d'une lésion cutanée souvent ramollies avec tendance à la fistulisation ; secondaires à des griffures de chat
+  - **Syphilis secondaire** : ADP + roséole syphilitique ; TPHA, VDRL
+  - **Brucellose ou Fièvre de Malte** : ADP + fièvre sudoro-algique, sérodiagnostic Wright +
+  - **Borréliose de Lyme**
+- **Virales**
+  - **VIH**
+    - Interrogatoire : notion de comportement sexuel à risque
+    - Examen : ADP de petites tailles, multiples, bilatérales et symétriques, indolores
+
+M.Seye.408 3
+
+  - ==Mononucléose infectieuse== (==EBV==) : fièvre, angine, asthénie et ADP cervicales pouvant persister au décours de la guérison de l'angine
+  - **Autres** : ==CMV, VZV, HSV, Rubéole==
+- **Parasitaires**
+  - **Trypanosomiase** : microADP fermes, mobiles, indolores, ne suppurant jamais, siégeant au niveau du triangle de Winterbottom
+  - **Autres** : ==toxoplasmose, leishmaniose viscérale==
+
+##### 2.2.2. Causes tumorales
+- **Hémopathies malignes**
+  - **Maladie de hodgkin** : polyADP non inflammatoires (fermes, mobiles, indolores, élastiques, sans péri adénite, ni tendance à la fistulisation), asymétriques et de taille variable, non compressives, pouvant être confluentes formant une grosse masse tumorale ; biopsie ganglionnaire + anapath → cellules de Reed Sternberg
+  - **Leucémies aiguës** : polyADP, de taille moyenne, et non compressives, bilatérales, symétriques, non inflammatoires (fermes mobiles, indolores, non adhérents aux plans superficiel et profond, sans périadénite)
+  - **Autres** : ==LLC, LMNH==
+- ==ADP== ==métastatiques== : dures, pierreuses, indolores, fixées par rapport aux plans profonds, souvent de petite taille, associées à une AEG avec les signes en rapport avec la tumeur primitives
+  - Cancers ORL : VADS, thyroïde, larynx
+  - Cancers digestifs et génitaux : ganglions (ganglion de Troisier : ADP du creux sus claviculaire gauche)
+
+##### 2.2.3. Causes inflammatoires
+- **Sarcoïdose**
+  - MicroADP fermes, mobiles, indolores, faciles à biopser
+  - Biopsie + anapath → granulome épithélioïde giganto-cellulaire sans nécrose caséeuse
+- **Autres** : ==LED, PR, Syndrome de Gougerot-Sjögren, Maladie de Still==
+
+M.Seye.408 4

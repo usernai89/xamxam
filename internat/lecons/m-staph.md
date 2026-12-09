@@ -1,94 +1,197 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M3 I SEPTICEMIES A STAPHYLOCOQUE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie
-II- SIGNES
-  II.1- TDD : septicémie aiguë à staphylocoque doré à point de départ cutané
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Staphylococcie maligne de la face de l’adulte jeune immunocompétent C’est une cellulite diffuse d’extension rapide en quelques heures
+    1. Début
+    2. État
+    3. Évolution - Pronostic
+  B. Formes cliniques
+    1. Formes symptomatiques de staphylococcie maligne de la face
+    2. Formes anatomo-cliniques
+    3. Formes selon le terrain
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+  2. Préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Septicémies à staphylocoque== : états infectieux généralisés dus à la dissémination par voie sanguine de ==Staphylococcus aureus== (ou de staphylocoques à coagulase négative) à partir d'un foyer, avec ==localisations secondaires== (métastases septiques).
-### I.2- Intérêt
-- ==Fréquentes== et ==graves== (mortalité de 20 à 30 %) ; communautaires ou ==nosocomiales== (cathéters, matériel).
-- Risque d'==endocardite== et de foyers ==ostéo-articulaires== et ==pleuro-pulmonaires==.
-- Problème de la ==résistance à la méticilline== (SARM).
-### I.3- Physiopathologie
-- Cocci ==Gram positif en amas==, coagulase positive ; portage ==nasal== et cutané.
-- ==Porte d'entrée== (peau surtout) → ==thrombophlébite septique== de voisinage → ==décharges bactériémiques== → ==métastases septiques== suppurées.
-- Facteurs de virulence : enzymes et ==toxines== (leucocidine de Panton-Valentine, toxine du choc toxique, exfoliatines).
-- Terrain : ==diabète==, immunodépression, toxicomanie, hémodialyse, nourrisson.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : septicémie aiguë à staphylocoque doré à point de départ cutané
-- ==Porte d'entrée== : ==furoncle== (manipulé), anthrax, panaris, plaie infectée, brûlure, ==cathéter veineux==.
-- Syndrome infectieux : ==fièvre élevée== (39-40 °C), oscillante ou en plateau, ==frissons== répétés, altération de l'état général, ==splénomégalie==.
-- Recherche systématique des ==localisations secondaires== :
-  - ==pleuro-pulmonaires== : abcès multiples, ==pneumopathie bulleuse==, pleurésie purulente (staphylococcie pleuro-pulmonaire) ;
-  - ==ostéo-articulaires== : ==ostéomyélite==, ==spondylodiscite==, arthrites ;
-  - ==cardiaques== : ==endocardite== (souffle nouveau), péricardite ;
-  - ==neuro-méningées== : abcès du cerveau, méningite, épidurite ;
-  - ==rénales== (abcès, phlegmon périnéphrétique), ==musculaires== (==pyomyosite== tropicale), ==cutanées== (purpura pustuleux).
-- Signes de gravité : ==sepsis== et ==choc septique== (hypotension, marbrures, oligurie, troubles de conscience, lactates élevés).
-- Paraclinique :
-  - ==hémocultures== répétées (avant antibiotiques, aux pics et aux frissons) : staphylocoque, ==antibiogramme== ; prélèvement de la porte d'entrée et des foyers ;
-  - hyperleucocytose à polynucléaires, CRP et procalcitonine élevées ; retentissement (créatinine, lactates, hémostase) ;
-  - ==échocardiographie== (transœsophagienne) systématique ; radiographie thoracique ; imagerie orientée.
-- Évolution : sous traitement adapté, guérison lente ; ==rechutes== si traitement court ou foyer non drainé ; complications : choc, défaillances d'organes, séquelles (valvulaires, osseuses).
+### 1. Définition
 
-### II.2- Formes cliniques
-- ==Staphylococcie maligne de la face== : furoncle de l'aile du nez ou de la lèvre manipulé → ==placard inflammatoire== violacé, ==thrombophlébite faciale== et du sinus caverneux, septicémie.
-- ==Staphylococcie pleuro-pulmonaire du nourrisson== : détresse respiratoire, ==ballonnement abdominal==, bulles, pyopneumothorax.
-- ==Endocardite aiguë== (cœur droit du toxicomane, prothèses).
-- ==Choc toxique staphylococcique== (toxine TSST-1 : fièvre, ==érythrodermie== puis desquamation, choc, défaillances ; tampons, plaies).
-- Septicémies ==nosocomiales== (cathéter, SARM), à staphylocoques à coagulase négative (matériel étranger).
-- Formes subaiguës ou chroniques (septicopyohémies).
+Ensemble des manifestations cliniques et paracliniques d’une infection bactérienne généralisée liée à des ==décharges massives et répétées== de staphylocoques dans le sang à partir d’un foyer septique initial
 
-## III- DIAGNOSTIC
-- Positif : ==hémocultures positives== à staphylocoque + porte d'entrée + localisations.
-- Différentiel : septicémies à ==bacilles Gram négatif==, à streptocoque, ==paludisme grave==, ==fièvre typhoïde==, tuberculose miliaire, endocardite d'Osler.
-- Une seule hémoculture à staphylocoque à coagulase négative : penser à une ==contamination==.
+### 2. Intérêt
+- **Épidémiologique** : ==urgence médicale== fréquente, prédominant chez les sujets fragiles
+  - Infections communautaires généralement sensible aux ATB
+  - Infections ==associées aux soins== avec polyrésistance aux ATB
+- **Pronostique** : affection grave mettant en jeu le PV par le choc septique, les emboles septiques, et le PF (atteintes ostéo-articulaires…)
+- **Thérapeutique** : essentiellement préventif par la révision des attitudes thérapeutiques (utilisation rationnelle des antibiotiques), et l’hygiène hospitalière
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Stériliser le sang et les foyers==, traiter la ==porte d'entrée==, corriger les défaillances, éviter rechutes et séquelles.
-### IV.2- Moyens
-- ==Antibiotiques bactéricides intraveineux== :
-  - staphylocoque ==sensible à la méticilline== : ==pénicilline M== (cloxacilline, oxacilline 100 à 200 mg/kg/jour) ou céfazoline ± ==gentamicine== les premiers jours ;
-  - ==SARM== ou allergie : ==vancomycine== (ou daptomycine, linézolide) ;
-  - relais selon l'antibiogramme (fluoroquinolone, rifampicine, clindamycine, cotrimoxazole, acide fusidique : en association).
-- Traitement de la ==porte d'entrée== : ==ablation du cathéter==, drainage d'un abcès ; ==drainage des foyers== (pleural, articulaire, osseux) ; chirurgie valvulaire.
-- Réanimation du choc (remplissage, noradrénaline), équilibre du diabète.
-### IV.3- Indications
-- Durée : ==2 semaines== au minimum pour une bactériémie non compliquée (porte d'entrée retirée, apyrexie rapide, pas de localisation) ; ==4 à 6 semaines== si endocardite, foyers profonds ou ostéo-articulaires.
-- Hémocultures de contrôle à 48-72 heures.
-### IV.4- Prévention
-- ==Ne pas manipuler les furoncles== ; soin des plaies ; ==asepsie== des gestes et des cathéters, ==hygiène des mains== ; décolonisation nasale des porteurs à risque.
+## II. SIGNES
 
-## V- CONCLUSION
-- Les septicémies à staphylocoque, parties souvent d'une lésion cutanée banale ou d'un cathéter, sont graves par leurs métastases septiques, dont l'endocardite.
-- Hémocultures, recherche des localisations, antibiothérapie anti-staphylococcique prolongée et traitement de la porte d'entrée en sont les clés.
+### A. TDD : Staphylococcie maligne de la face de l’adulte jeune immunocompétent C’est une cellulite diffuse d’extension rapide en quelques heures
 
-@@explications
-## L'idée en mots simples
-Un furoncle pressé, un cathéter infecté : le staphylocoque passe dans le sang et va semer des abcès partout : poumons, os, valves du cœur. Il faut le chercher dans le sang et chercher tous ses « nids ».
+#### 1. Début
 
-## Les trois réflexes
-Hémocultures, échographie du cœur, retirer ou drainer la source.
+brutal, souvent après manipulation d’un furoncle, marqué par une douleur pulsatile de l’hémiface, une fièvre, et une exacerbation de phénomènes inflammatoires locaux
 
-## Les pièges
-- Un furoncle du nez ou de la lèvre ne se presse jamais.
-- La fièvre qui persiste sous bon antibiotique signifie un foyer non drainé ou une endocardite.
-- Traiter trop court expose à la rechute osseuse ou valvulaire.
+#### 2. État
 
-## Lien avec tes cours
-L3 S6 · Bactériologie : « Staphylocoques », « Hémoculture » ; M1 S8 · Maladies infectieuses et tropicales : « Généralités sur les infections », « Antibiothérapie » ; M2 S10 · Pédiatrie : « Staphylococcie pleuro-pulmonaire ».
+##### 2.1. Signes cliniques
+- **Signes généraux**
+  - ==Fièvre== constante en plateau 40°c, avec des ==frissons== intenses
+  - AEG, avec faciès terreux
+- **Signes physiques**
+  - **Placard staphylococcique**
+    - Tuméfaction rouge sombre, froid, peu douloureux, comblant les sillons et effaçant les méplats
+    - Topographie unilatérale, rarement bilatérale
+    - Mal limité sans bourrelet périphérique
+    - Présente des lésions vésiculo- pustuleuses au centre de la lésion
+    - Cordons indurés du réseau veineux facial
+  - ==Signes oculaires== (constants) : conjonctivite, chémosis, protrusion du globe oculaire
+
+→ ==CAT en urgence== : hospitaliser le patient, faire les prélèvements à visée diagnostique et débuter immédiatement une antibiothérapie anti staphylococcique majeure par voie IV → **Compléter l’interrogatoire, recherche systématique de porte d’entrée ; et faire l’examen physique complet**
+
+##### 2.2. Signes paracliniques
+- **SIBNS** : hyperleucocytose à polynucléaires neutrophiles, VS accélérée, CRP (+)
+- **Hémocultures + Antibiogramme**
+  - **Technique** : avant toute antibiothérapie, sous asepsie rigoureuse, prélèvements à l’acmé de la fièvre ou en cas de frissons, mais aussi en dehors, transport immédiat au laboratoire, elles doivent être répétées
+  - **Résultats** : positives à Staphylococcus aureus
+- ==Examen bactériologique du pus== prélevé au niveau de la porte d’entrée
+- **Autres examens**
+  - ==Bilan du terrain== (glycémie, test d’Emmel, sérologie VIH) négatif
+  - **Bilan d’extension** : radiographie des sinus
+
+#### 3. Évolution - Pronostic
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : constantes (T°, TA, Pouls, FR, diurèse), conscience, examen complet
+- **Paraclinique** : NFS, VS, CRP, hémoculture
+
+##### 3.2. Modalités évolutives
+- ==Favorable== sous traitement bien conduit
+- ==Défavorable== (en l’absence de traitement adéquat) vers des complications
+  - **Complications locorégionales**
+    - Oculaires : surinfection oculaire pouvant aboutir à la cécité
+    - ORL : sinusite suppurée
+    - Endocrâniennes : thrombophlébite du sinus caverneux, abcès cérébral
+  - **Complications générales**
+    - Emboles septiques
+    - Septicopyohémie
+    - Choc septique : associe
+      - Sepsis sévère : syndrome de réponse inflammatoire systémique (SRIS) + infection + défaillances d’organes
+      - Hypotension artérielle persistant malgré remplissage vasculaire adapté
+
+→ ==CAT en urgence==
+
+  - Transfert en USI
+  - Mise en condition : VVP, SNG, SU
+  - Oxygénothérapie adaptée à la SaO2
+  - ==Amines vasopressives : noradrénaline==
+
+##### 3.3. Pronostic
+
+score SOFA ou plus simple le ==quick SOFA +++==
+
+- Hypotension artérielle : PAS ≤ 100 mmHg → ==1 pt==
+- Fréquence respiratoire élevée : FR ≥ 22 cpm → ==1 pt==
+- Altération de la conscience : score Glasgow ≤ 14 → ==1 pt==
+
+**Le score de quick SOFA varie entre 0 et 3 points, et un score ≥ 2 → mortalité élevée**
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques de staphylococcie maligne de la face
+- Forme comateuse d’emblée
+- Formes atténuées
+
+#### 2. Formes anatomo-cliniques
+- **Formes lentes ou staphylococcies subaiguës** : évolution lente (des mois voire années), avec syndrome infectieux bâtard, et des hémocultures positives que lors des poussées
+- **Staphylococcie septicopyohémique** : bactériémie + atteintes multiviscérales ==métastatiques par emboles septiques==, plusieurs localisations possibles
+  - **Cœur** : endocardite du cœur droit
+  - **Poumons** : abcès du poumon, pleurésie purulente, Pyo pneumothorax
+  - **Os et articulations** : ostéomyélite aiguë, spondylodiscite staphylococcique, arthrite septique du genou et de la hanche
+  - **Urogénitales** : pyélonéphrite, abcès du rein, abcès prostate
+  - **Cerveau et méninges** : abcès du cerveau, méningite purulente, épidurites
+
+#### 3. Formes selon le terrain
+- **Nourrisson : staphylococcie suppurative du nourrisson**
+  - Pemphigus épidémique : dermatose bulleuse très contagieuse
+  - Panniculite aiguë nécrosante et extensive
+  - Pneumopathie bulleuse avec AEG rapide et brutale, déshydratation, polypnée
+- **Sujet âgé** : sévère / décompensation de tares sous-jacentes
+- **Immunodéprimé** : forme septicopyohémique ++
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Arguments épidémiologiques** : terrain, facteurs favorisants
+- **Arguments cliniques** : syndrome infectieux, porte d’entrée
+- **Arguments paracliniques** : hyperleucocytose à PNN, SIBNS, hémocultures (+) à Staphylococcus aureus +++
+
+### 2. Diagnostic différentiel
+- **Staphylococcie maligne de la face**
+  - Érysipèle du visage : présence d’un bourrelet périphérique
+  - Zona ophtalmique : lésions vésiculo-croûteuses, causalgie
+  - Eczéma de la face : prurit, vésicules
+- **Autres formes généralisées** : septicémies à bacilles gram négatif (hémocultures isolent le germe)
+
+### 3. Diagnostic étiologique
+- **Germe**
+  - **Famille** : Micrococcaceae
+  - **Genre** : Staphylococcus
+  - **Espèces**
+    - Staphylocoque à coagulase (+) : Staphylococcus aureus
+    - Staphylocoques à coagulase (-) : Staphylococcus epidermidis, hominis, capitis
+- **Porte d’entrée** : cutanée +++ (excoriation, plaie) ou muqueuse (ORL, gynécologique…)
+- **Terrain** : tout âge surtout âges extrêmes, immunodépression
+
+## IV. TRAITEMENT
+
+### 1. Curatif
+
+#### 1.1. Buts
+- Éradiquer le staphylocoque de l’organisme
+- Éviter / traiter les complications
+
+#### 1.2. Moyens
+- **Antibiotiques anti-staphylococciques**
+  - **Bêtalactamines**
+    - Oxacilline 100-150 mg /kg /j enfant ou 2-12g/jr adulte : IV, PO
+    - Cloxacilline 100-150 mg /kg /j enfant ou 2-12g/j adulte : IV, PO
+    - C1G (Céfalotine) 100 mg/kg/j enfant ou 4-8g /j adulte : IM, IV
+  - ==Synergistine== (pristinamycine) ==et lincosamide== (clindamycine)
+  - **Aminosides** : Gentamicine : 2-3 mg/kg/j enfant ou 3-5mg/kg/jr adulte : IM, IV
+  - **Fluoroquinolones** : Ciprofloxacine : IV, PO
+  - **Glycopeptides** : Vancomycine : 200mg/kg/j enfant ou 12-16g/j adulte : IV
+- **Locaux** : solutions désinfectantes au niveau des gîtes, solution de Bétadine, pommades antibiotiques.
+- **Moyens chirurgicaux** : exérèse, mise à plat, ablation de prothèse
+- **Moyens adjuvants** : réhydratation, antipyrétiques, antalgiques, anticonvulsivants, RAM
+
+#### 1.3. Indications
+
+→ **Le traitement n’est pas bien codifié et la durée du traitement dépend de la gravité de la staphylococcie et de la localisation**
+
+- **Staphylocoques sensibles à la méticilline (Methi-S)**
+  - ==Traitement antibiotique== de première intention : Cloxacilline (IM, ou perfusion IV) + gentamicine pendant au moins 4 semaines
+  - **Traitement de la porte d’entrée et/ou de localisation secondaire** : désinfection, retrait de cathéter, parage chirurgical, stérilisation de tous les gîtes : ORL, dentaire, génital
+  - **Traitement orthopédique**
+- **Staphylocoques résistants à la méticilline (Methi-R)** : la vancomycine est le traitement de référence
+
+### 2. Préventif
+- Asepsie lors des soins par l’hygiène des mains : friction hydroalcoolique
+- Éviter manipulations des infections cutanées ou muqueuses
+- Antibioprophylaxie pré-opératoire anti staphylococcique
+- Traitement correct de toute porte d’entrée

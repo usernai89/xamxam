@@ -1,104 +1,173 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B2 I REPARTITION DU SODIUM DANS L'ORGANISME » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- RÉPARTITION DU SODIUM
-  II.1- Sodium total et échangeable
-  II.2- Sodium extracellulaire
-  II.3- Sodium intracellulaire
-III- MAINTIEN DE LA RÉPARTITION
-  III.1- Pompe Na+/K+ ATPase
-  III.2- Natrémie, osmolalité et volume extracellulaire
-IV- BILAN DU SODIUM
-  IV.1- Apports et absorption digestive
-  IV.2- Sorties
-V- RÉGULATION DU BILAN : RÔLE DU REIN
-  V.1- Réabsorption tubulaire segment par segment
-  V.2- Balance glomérulo-tubulaire et facteurs péritubulaires
-  V.3- Aldostérone et système rénine-angiotensine
-  V.4- Facteurs natriurétiques
-VI- EXPLORATION
-VII- APPLICATIONS PHYSIOPATHOLOGIQUES
-VIII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. RÉPARTITION DU SODIUM
+  1. Sodium total
+  2. Répartition
+    2.1. Sodium du LEC
+    2.2. Sodium du LIC
+    2.3. Les tissus : osseux, conjonctif, cartilagineux
+III. BILAN DU SODIUM
+  1. Apports alimentaires
+  2. Besoins
+  3. Absorption digestive
+  4. Sorties de sodium
+IV. MOUVEMENTS DU SODIUM ENTRE LES DIFFÉRENTS COMPARTIMENTS ET SECTEURS
+  1. Échanges entre compartiments intra et extracellulaire
+  2. Échanges du sodium dans le compartiment extracellulaire (entre secteurs plasmatique et interstitiel)
+  3. Circulation interne
+V. RÉGULATION DU BILAN SODÉ
+  1. Réabsorption de sodium dans le tubule rénal
+    1.1. Au niveau du tube contourné proximal
+    1.2. Au niveau de l’anse de Henlé
+    1.3. Au niveau du tube contourné distal
+  2. Facteurs de régulation de l’excrétion sodée
+    2.1. Balance glomérulo-tubulaire
+    2.2. Facteurs hormonaux
+    2.3. Nerfs sympathiques rénaux
+    2.4. La soif
+    2.5. Appétence pour le sel
+VI. APPLICATIONS
+  1. Applications pathologiques
+  2. Applications thérapeutiques : diurétiques
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- Le ==sodium== est le principal ==cation du secteur extracellulaire== ; sa répartition et son bilan sont maintenus par des mécanismes cellulaires et ==rénaux==.
-### I.2- Intérêt
-- Il détermine le ==volume extracellulaire== et participe à l'==osmolalité== plasmatique.
-- Clinique : ==déshydratations==, ==œdèmes==, ==hyponatrémies==, ==HTA== sensible au sel.
+## I. INTRODUCTION
 
-## II- RÉPARTITION DU SODIUM
-### II.1- Sodium total et échangeable
-- Environ ==60 mmol/kg== ; environ 70 % est ==échangeable== ; le reste est fixé dans l'==os==.
-### II.2- Sodium extracellulaire
-- La plus grande partie du sodium échangeable ; ==natrémie : 135 à 145 mmol/L==.
-### II.3- Sodium intracellulaire
-- Faible : ==10 à 15 mmol/L==.
+### 1. Définition
 
-## III- MAINTIEN DE LA RÉPARTITION
-### III.1- Pompe Na+/K+ ATPase
-- Elle fait sortir ==3 Na+== et entrer ==2 K+== en consommant de l'ATP : maintient le gradient et le potentiel de membrane.
-### III.2- Natrémie, osmolalité et volume
-- La ==natrémie== reflète le rapport sodium/eau, donc surtout le ==bilan de l'eau== (osmolalité).
-- La ==quantité totale de sodium== détermine le ==volume extracellulaire== : excès = œdèmes, déficit = déshydratation extracellulaire.
+Le sodium (Na+) est le principal cation du compartiment extracellulaire
 
-## IV- BILAN DU SODIUM
-### IV.1- Apports et absorption
-- Apports : ==100 à 250 mmol/jour== (6 à 15 g de sel) ; l'OMS recommande moins de 5 g de sel par jour.
-- ==Absorption intestinale== presque complète : ==cotransport avec le glucose== et les acides aminés (jéjunum), canaux sodiques du côlon sous l'effet de l'aldostérone.
-### IV.2- Sorties
-- ==Rein== : à l'équilibre, la ==natriurèse égale les apports==.
-- ==Sueur== (augmentée par la chaleur, réduite par l'aldostérone lors de l'acclimatation), ==selles== (faibles, sauf ==diarrhée==).
+### 2. Intérêt
+- **Physiologique** : maintien de l’équilibre osmotique, excitabilité neuromusculaire
+- **Pathologies** : Hyponatrémies/ Hypernatrémies
+- **Exploration** : natrémie (ionogramme sanguin)/ natriurèse (ionogramme urinaire)
+- **Thérapeutique** : diurétiques
 
-## V- RÉGULATION : RÔLE DU REIN
-### V.1- Réabsorption tubulaire
-- Environ 25 000 mmol filtrés par jour, ==plus de 99 % réabsorbés== :
-  - ==tube proximal== : 65 % ;
-  - ==branche ascendante de l'anse== : 25 % (Na-K-2Cl) ;
-  - ==tube distal== : 5 à 7 % (Na-Cl) ;
-  - ==tube collecteur== : 2 à 3 % (==ENaC==, ajustement fin par l'aldostérone).
-### V.2- Balance glomérulo-tubulaire et facteurs péritubulaires
-- Le tube proximal réabsorbe une ==fraction constante== du filtrat : amortit les variations du DFG.
-- ==Forces de Starling péritubulaires== : une hausse de la pression oncotique des capillaires augmente la réabsorption.
-### V.3- Aldostérone et système rénine-angiotensine
-- ==Hypovolémie== → ==rénine== → ==angiotensine II== (réabsorption proximale, vasoconstriction) → ==aldostérone== (réabsorption distale) : ==rétention de sodium==.
-- ==Sympathique== : augmente la réabsorption et la rénine.
-### V.4- Facteurs natriurétiques
-- ==Peptide natriurétique auriculaire== (distension des oreillettes) : natriurèse, vasodilatation.
-- ==Natriurèse de pression==, dopamine, prostaglandines.
-- Capteurs : ==barorécepteurs== artériels, ==oreillettes==, ==artériole afférente== du rein, ==macula densa==.
+## II. RÉPARTITION DU SODIUM
 
-## VI- EXPLORATION
-- ==Natrémie== ; ==natriurèse== des 24 h ou sur échantillon (< 20 mmol/L = rétention rénale dans l'hypovolémie) ; ==fraction d'excrétion du sodium== ; osmolalités.
-- Examen clinique : poids, ==pli cutané==, ==œdèmes==, pression artérielle.
+### 1. Sodium total
 
-## VII- APPLICATIONS
-- ==Déficit en sodium== (déshydratation extracellulaire) : ==diarrhées==, vomissements, ==diurétiques==, ==insuffisance surrénale== ; traitement : ==sérum salé isotonique==.
-- ==Excès de sodium== (hyperhydratation extracellulaire) : ==insuffisance cardiaque==, ==cirrhose==, ==syndrome néphrotique==, insuffisance rénale ; ==régime désodé==, diurétiques.
-- ==Hyponatrémie== (< 135 mmol/L) : trouble de l'eau (==SIADH==, potomanie, insuffisance cardiaque, thiazidiques, insuffisance surrénale, hypothyroïdie) ; risque de ==convulsions== ; correction ==lente== (pas plus de 8 à 10 mmol/L par 24 h).
-- ==Hypernatrémie== (> 145 mmol/L) : déficit en eau.
-- ==HTA sensible au sel== : réduction des apports.
+==4000 mEq== (90g) dont les ==2/3 sont échangeables==, et le ==1/3 restant non échangeable==
 
-## VIII- CONCLUSION
-- Le sodium, cation extracellulaire, règle le volume extracellulaire ; son bilan est ajusté par le rein sous l'effet de la rénine-angiotensine-aldostérone et des facteurs natriurétiques.
-- Distinguer trouble du capital sodé (volume) et trouble de la natrémie (eau) est la clé de l'interprétation clinique.
+### 2. Répartition
 
-@@explications
-## L'idée en mots simples
-Le sodium est le sel du « dehors » des cellules. Là où il va, l'eau suit. Le rein est son comptable : il garde le sel quand on en manque (aldostérone) et le rejette quand on en a trop (peptide natriurétique).
+#### 2.1. Sodium du LEC
 
-## Le piège le plus classique
-La natrémie ne dit pas combien de sel il y a dans le corps, mais le rapport sel/eau. Un insuffisant cardiaque plein d'œdèmes (trop de sel) peut avoir une natrémie basse (encore plus d'eau).
+44 % du sodium total (40g), essentiellement échangeable
 
-## Lire une natriurèse
-Natriurèse très basse (< 20 mmol/L) chez un patient déshydraté : le rein garde le sel, il est sain. Natriurèse élevée malgré la déshydratation : le rein ou les diurétiques perdent du sel.
+- Secteur plasmatique : 135-145 mEq/l
+- Secteur interstitiel : concentration en sodium voisine de la concentration plasmatique
+- Sodium du secteur transcellulaire : LCR, humeur aqueuse, sucs digestifs
 
-## Les pièges
-- 1 g de sel (NaCl) correspond à environ 17 mmol de sodium.
-- Un régime sans sel n'est pas « sans eau » : il traite les œdèmes, pas l'hyponatrémie de dilution.
-- Corriger une hyponatrémie chronique trop vite expose à une atteinte neurologique grave.
+#### 2.2. Sodium du LIC
 
-## Lien avec tes cours
-L1 S2 · Physiologie : « Fonction tubulaire » ; L3 S5 : « Troubles ioniques » ; M2 S10 · Néphrologie : « Dysnatrémies ».
+9% du sodium total (8g)
+
+#### 2.3. Les tissus : osseux, conjonctif, cartilagineux
+
+47 % du sodium total (42g), essentiellement non échangeable
+
+## III. BILAN DU SODIUM
+
+### 1. Apports alimentaires
+
+variables selon les habitudes alimentaires
+
+### 2. Besoins
+
+en général ils sont largement couverts par les apports
+
+### 3. Absorption digestive
+
+au niveau de l’intestin grêle et du côlon
+
+### 4. Sorties de sodium
+- Essentiellement rénales +++
+- Fécales : négligeables, sauf en cas de diarrhée
+- Sudorales
+
+## IV. MOUVEMENTS DU SODIUM ENTRE LES DIFFÉRENTS COMPARTIMENTS ET SECTEURS
+
+### 1. Échanges entre compartiments intra et extracellulaire
+- **Diffusion passive** : la membrane cellulaire est perméable à l’eau et aux électrolytes (Na+, +
+
+K) → diffusion du Na+ et tendance à l’équilibre
+
+- **Transport actif** : il existe cependant un processus actif qui expulse le sodium à l’extérieur de la cellule et concentre le potassium à l’intérieur : c’est la ==pompe à sodium (Na+- K+- ATPase==), qui assure la sortie de 3 Na+ et l’entrée de 2 K+ (==pompe électrogène==) dans la cellule. Ce qui permet de maintenir une forte concentration de Na à l’extérieur de la cellule et une faible concentration à l’intérieur. Ceci assure également la ==polarisation des tissus excitables ou contractiles== : la dépolarisation et la repolarisation correspondent respectivement à une entrée de Na et une sortie de K dans la cellule
+
+### 2. Échanges du sodium dans le compartiment extracellulaire (entre secteurs plasmatique et interstitiel)
+- ==Diffusion== à travers la membrane capillaire qui est perméable à l’eau et aux électrolytes et imperméable aux protéines
+- **Filtration - absorption** : ==loi de Starling==, les mouvements de sodium sont fonction
+  - De la pression hydrostatique du capillaire
+  - De la pression oncotique des protéines
+  - Et de la pression hydrostatique interstitielle
+
+**NB** : *Tous ces échanges sont iso-osmotiques*
+
+### 3. Circulation interne
+- **Tube digestif** : les sucs digestifs contiennent environ 1000 mEq de sodium
+- **Rein** : quantité importante de Na+ filtrée au niveau du glomérule, puis réabsorbée à 99% dans le tubule
+- **LCR** : résistance au passage du sodium au niveau de la BHE
+
+## V. RÉGULATION DU BILAN SODÉ
+
+**Le rein est le principal organe d’excrétion du sodium : organe régulateur du bilan sodé**
+
+### 1. Réabsorption de sodium dans le tubule rénal
+
+#### 1.1. Au niveau du tube contourné proximal
+- Réabsorption obligatoire et active de sodium portant sur les 65% du filtrat glomérulaire
+- L’osmolarité du tubule proximal reste identique à celle du plasma
+
+#### 1.2. Au niveau de l’anse de Henlé
+- ==Branche descendante== très perméable à l’eau et faiblement au sodium ; elle équilibre sa pression osmotique avec celle de l’interstitium
+- ==Branche ascendante== imperméable à l’eau et est le siège d’une réabsorption active (BAL) de sodium, avec le cotransporteur Na+/K+/2Cl-
+
+#### 1.3. Au niveau du tube contourné distal
+- **Au niveau du segment initial** : réabsorption active de Na+ par cotransport : Na+ Cl-
+- **Au-delà du segment initial** : réabsorption active de sodium sous la dépendance de l’aldostérone, avec échange entre le sodium et le potassium
+
+### 2. Facteurs de régulation de l’excrétion sodée
+
+#### 2.1. Balance glomérulo-tubulaire
+
+réabsorption (surtout au niveau du tubule proximal) de la même fraction d’eau et de solutés filtrée
+
+#### 2.2. Facteurs hormonaux
+- **Facteur natriurétique auriculaire** : protéine libérée par les oreillettes, stimulé par augmentation du LEC (volorécepteurs) : inhibe la réabsorption de Na+ au niveau du TCD et du tube collecteur, augmente le DFG, inhibe la sécrétion de rénine et la sécrétion d’aldostérone (directement ou indirectement via la rénine), inhibe la sécrétion d’ADH et la soif
+- **Hormones antinatriurétiques** : augmentant la réabsorption de Na+
+  - **Angiotensine II et l’aldostérone (SRAA)** : réabsorption de Na+ dans le tubule distal et tube collecteur, l’aldostérone stimule l’activité de la pompe à sodium
+  - **ADH** : n’agit pas sur la quantité de sodium, mais lors d’une hausse de la natrémie (osmorécepteurs hypothalamiques), elle permet de réguler la natrémie par réabsorption d’eau pure au niveau du TC
+
+*Hyponatrémie hypervolémique en cas de SIADH*
+
+#### 2.3. Nerfs sympathiques rénaux
+
+la stimulation sympathique diminue la natriurèse
+
+#### 2.4. La soif
+
+hyperosmolarité plasmatique (déficit d’eau) → osmorécepteurs hypothalamiques stimulés → soif
+
+#### 2.5. Appétence pour le sel
+
+manque Na+ dans l’organisme → appétence accrue pour le sel
+
+## VI. APPLICATIONS
+
+### 1. Applications pathologiques
+- **Hyponatrémie**
+- **Hypernatrémie**
+
+### 2. Applications thérapeutiques : diurétiques
+- **Diurétiques du TCP : Inhibiteur de l’anhydrase carbonique (acétazolamide)** : diminuent la réabsorption de bicarbonate de sodium dans le tubule proximal et augmentent l’excrétion urinaire de bicarbonate de sodium et de potassium
+- **Diurétiques de l’anse : (Furosémide : Lasilix)** : inhibition du co-transport Na+/K+/2Cl- de la BAL AH
+- **Diurétiques thiazidiques : (hydroxyclorothiazide)** : inhibent le co-transport Na+/Cl-dans le TCD segment initial
+- **Diurétiques épargneurs de potassium** : inhibent l’entrée de Na+ dans le canal collecteur
+  - Directement : ==amiloride==
+  - Indirectement en s’opposant à l’action de l’aldostérone : ==Spironolactone (aldactone)==

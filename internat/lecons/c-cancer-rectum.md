@@ -1,159 +1,222 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C1 D CANCER DU RECTUM » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Rappels anatomiques
-II- SIGNES
-  II.1- TDD : cancer du bas rectum non compliqué de l'adulte de la cinquantaine
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-    II.1.4- Bilan
-  II.2- Formes cliniques
-    II.2.1- Formes topographiques
-    II.2.2- Formes compliquées
-    II.2.3- Formes selon le terrain
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel
-  III.3- Diagnostic étiologique : facteurs de risque
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens et méthodes
-  IV.3- Indications
-  IV.4- Surveillance
-  IV.5- Résultats
-  IV.6- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Cancer de l’ampoule rectale non compliqué
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+    4. Bilan d’extension
+  B. Formes cliniques
+    1. Formes topographiques
+    2. Formes compliquées
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique : facteurs étiologiques
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens et méthodes
+    1.3. Indications
+    1.4. Résultats
+  2. Prévention
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Tumeur maligne primitive== développée aux dépens de la ==muqueuse rectale==, entre la jonction ano-rectale et la jonction recto-sigmoïdienne ; ==adénocarcinome lieberkühnien== dans plus de 90 % des cas.
-### I.2- Intérêt
-- Fréquent (avec le côlon : ==cancer colorectal==) ; en Afrique : sujets ==jeunes==, ==diagnostic tardif== (saignement attribué aux ==hémorroïdes== ou à une dysenterie).
-- Diagnostic simple : ==toucher rectal== + ==rectoscopie avec biopsies== ; bilan local par l'==IRM pelvienne==.
-- Traitement : ==radiochimiothérapie préopératoire== et ==exérèse totale du mésorectum== ; enjeu de la ==conservation du sphincter==.
-### I.3- Rappels anatomiques
-- Rectum d'environ 15 cm : ==haut rectum== (10 à 15 cm de la marge anale), ==moyen rectum== (5 à 10 cm), ==bas rectum== (moins de 5 cm).
-- ==Mésorectum== : graisse péri-rectale contenant les ganglions ; ==fascia recti== : limite de l'exérèse.
-- Drainage veineux : ==veine porte== (haut rectum → foie) et ==système cave== (bas rectum → ==poumon== directement).
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : cancer du bas rectum non compliqué
-#### II.1.1- Clinique
-##### II.1.1.1- Signes fonctionnels
-- ==Rectorragies== : signe le plus fréquent, sang rouge, souvent attribué à tort aux hémorroïdes.
-- ==Syndrome rectal== : ==faux besoins==, ==épreintes== (douleurs coliques), ==ténesme== (contracture douloureuse du sphincter), ==émissions glairo-sanglantes==, sensation d'évacuation incomplète.
-- Troubles du transit, ==fausse diarrhée== ; douleurs périnéales (tardives).
-##### II.1.1.2- Signes généraux
-- ==Altération de l'état général== avec ==amaigrissement==, ==anémie==.
-##### II.1.1.3- Signes physiques
-- ==Toucher rectal== (examen clé) : tumeur ==bourgeonnante== ou ==ulcérée en cratère==, à ==base indurée==, ==saignant au contact== (doigtier souillé de sang).
-- Il précise : ==distance du pôle inférieur à la marge anale== et au ==sphincter==, ==étendue circonférentielle==, ==mobilité ou fixité== (prostate, vagin, sacrum), tonus sphinctérien.
-- ==Toucher vaginal== chez la femme (cloison recto-vaginale) ; foie, ascite, ==ganglions inguinaux== (envahissement du canal anal), ganglion de ==Troisier==.
-#### II.1.2- Paraclinique
-##### II.1.2.1- Endoscopie
-- ==Rectoscopie== (ou rectosigmoïdoscopie) + ==biopsies== : aspect, hauteur, ==diagnostic histologique==.
-- ==Coloscopie totale== : recherche de ==lésions synchrones==.
-##### II.1.2.2- Biologie
-- ==Anémie==, ==ACE== de référence, bilan hépatique.
-#### II.1.3- Évolution
-##### II.1.3.1- Éléments de surveillance
-- Rectorragies, état général, toucher rectal, ACE, imagerie.
-##### II.1.3.2- Modalités évolutives
-- Extension ==locale== (sphincter, prostate, vessie, vagin, ==sacrum== : douleurs sciatiques), ==ganglionnaire== (mésorectum, iliaques, inguinaux), ==métastatique== (==foie==, ==poumon==, os, péritoine).
-- Complications : ==occlusion==, ==perforation==, hémorragie, ==fistules recto-vésicales== ou ==recto-vaginales==, abcès, décès.
-#### II.1.4- Bilan
-##### II.1.4.1- Bilan de la maladie : bilan d'extension
-- ==IRM pelvienne== (référence du bilan local) : envahissement de la paroi, du ==mésorectum==, distance au ==fascia recti== (marge circonférentielle), ganglions.
-- ==Écho-endoscopie rectale== (petites tumeurs), ==scanner thoraco-abdomino-pelvien== (métastases), ==ACE==.
-- ==Classification TNM== (comme pour le côlon) : T3 = graisse du mésorectum ; T4 = organes voisins.
-##### II.1.4.2- Bilan du malade : bilan d'opérabilité
-- Âge, ==état général==, ==état nutritionnel==, ==comorbidités==, score ASA, ==continence== (conservation sphinctérienne possible ?).
+### 1. Définition
 
-### II.2- Formes cliniques
-#### II.2.1- Formes topographiques
-- ==Haut rectum== : non accessible au toucher, se comporte comme un ==cancer du côlon sigmoïde==.
-- ==Moyen rectum== : pôle inférieur perçu au toucher.
-- ==Bas rectum== : syndrome rectal, risque d'==amputation du sphincter== ; envahissement du ==canal anal== (ganglions inguinaux).
-#### II.2.2- Formes compliquées
-- ==Occlusion== (==colostomie de décharge== en urgence), ==perforation==, ==hémorragie==.
-- ==Fistule recto-vésicale== (==pneumaturie==, ==fécalurie==, infections urinaires), ==recto-vaginale== (selles par le vagin), abcès périnéal.
-- Envahissement du sacrum (douleurs), de la vessie (hématurie).
-#### II.2.3- Formes selon le terrain
-- ==Sujet jeune== : formes ==héréditaires== (Lynch, polypose), formes mucineuses, pronostic plus sombre.
-- Femme : envahissement vaginal ; sujet âgé : comorbidités.
+Néoformations malignes primitives développées aux dépens du rectum
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- ==Toucher rectal + rectoscopie + biopsie== : adénocarcinome.
-### III.2- Diagnostic différentiel
-- ==Hémorroïdes== et ==fissure anale== : ne jamais s'y arrêter sans examen endoscopique.
-- ==Tumeur villeuse== (glaires abondantes, ==hypokaliémie==), polypes.
-- ==Rectites== : rectocolite hémorragique, ==amibiase==, ==bilharziose==, ==tuberculose==, ==maladie de Nicolas-Favre== (rétrécissement rectal), rectite radique.
-- Cancer du ==canal anal== (épidermoïde), ==cancer de la prostate== envahissant le rectum, endométriose, lymphome.
-### III.3- Diagnostic étiologique : facteurs de risque
-- Âge, alimentation pauvre en fibres et riche en ==viande rouge==, obésité, alcool, tabac.
-- ==Polypes adénomateux==, ==maladies inflammatoires chroniques de l'intestin==, antécédents personnels ou familiaux.
-- Formes héréditaires : ==polypose adénomateuse familiale==, ==syndrome de Lynch==.
+### 2. Intérêt
+- **Épidémiologique** : les CCR représentent le 1er cancer tout sexe confondu, et 1er cancer digestif dans le monde, plus rare en Afrique, il est plus fréquent chez l’homme, avec un pic vers 50 ans ; cancer rectum = 35% des CCR
+- **Diagnostique** : rectoscopie + biopsie et étude histologique : ADK lieberkühnien +++
+- **Pronostique** : grave car pouvant mettre en jeu le PV par ses métastases, et ses complications occlusives
+- **Thérapeutique** : traitement curatif essentiellement chirurgical, mais également préventif par dépistage précoce et traitement des lésions précancéreuses
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Exérèse carcinologique== (tumeur + mésorectum + marges saines), ==éviter la récidive locale==, ==conserver le sphincter== si possible, traiter les métastases, pallier.
-### IV.2- Moyens et méthodes
-#### IV.2.1- Moyens médicaux
-- ==Préparation du malade== : nutrition, anémie, préparation colique, information et ==marquage du site de stomie==, antibioprophylaxie, prévention thrombo-embolique.
-#### IV.2.2- Chirurgie
-- Principe : ==exérèse totale du mésorectum== (moyen et bas rectum), ==marge distale== suffisante, ==marge circonférentielle== saine, ligature de l'artère mésentérique inférieure.
-- Techniques :
-  - ==résection antérieure du rectum== avec ==anastomose colo-rectale== (haut rectum) ;
-  - ==proctectomie== avec ==anastomose colo-anale== (± réservoir colique), souvent protégée par une ==iléostomie temporaire== ;
-  - ==résection intersphinctérienne== (tumeurs très basses) ;
-  - ==amputation abdomino-périnéale== avec ==colostomie iliaque gauche définitive== (sphincter envahi) ;
-  - ==intervention de Hartmann== (urgence, malade fragile), exérèse locale transanale (petite tumeur superficielle), ==colostomie== palliative.
-- Voie ouverte ou ==cœlioscopique==.
-#### IV.2.3- Radiothérapie
-- ==Préopératoire== : ==radiochimiothérapie== (45 à 50 Gy + capécitabine ou 5-fluorouracile) ou ==radiothérapie courte== (25 Gy en 5 séances) : réduit la ==récidive locale==, peut réduire la tumeur.
-- Palliative (douleur, saignement).
-#### IV.2.4- Chimiothérapie
-- ==5-fluorouracile==, ==capécitabine== (radiosensibilisante), ==FOLFOX==, ==XELOX== ; thérapies ciblées (métastatique).
-#### IV.2.5- Endoscopie
-- ==Prothèse== (occlusion palliative), exérèse de polypes, hémostase palliative.
-### IV.3- Indications
-- Décision en ==réunion de concertation pluridisciplinaire==.
-- ==Haut rectum== : comme le côlon : résection antérieure ; chimiothérapie si ganglions envahis.
-- ==Moyen et bas rectum T1-T2 N0== : ==chirurgie d'emblée== (exérèse du mésorectum) ; petite T1 : exérèse locale.
-- ==Moyen et bas rectum T3-T4 ou N+== : ==radiochimiothérapie préopératoire==, puis ==chirurgie 6 à 8 semaines après== (conservation sphinctérienne si possible, sinon ==amputation abdomino-périnéale==) ; chimiothérapie complémentaire discutée.
-- ==Métastatique== : chimiothérapie ± thérapie ciblée, résection des métastases si possible ; palliation.
-- ==Occlusion== : colostomie de décharge, puis traitement standard.
-### IV.4- Surveillance
-- Examen clinique et ==ACE== tous les 3 mois pendant 3 ans, puis tous les 6 mois ; ==scanner== ; ==coloscopie== à 1 an.
-- Soins de ==stomie==, troubles fonctionnels (==syndrome de résection antérieure== : selles fréquentes, urgences), troubles ==urinaires et sexuels==.
-### IV.5- Résultats
-- Survie à 5 ans fonction du ==stade== ; récidive locale nettement réduite par l'exérèse du mésorectum et la radiothérapie.
-- Complication majeure : la ==fistule anastomotique== ; autres : abcès pelviens, complications de stomie.
-### IV.6- Prévention
-- ==Dépistage== (test immunologique de sang dans les selles, ==coloscopie== chez les sujets à risque), ==ablation des polypes==, hygiène de vie.
+## II. SIGNES
 
-## V- CONCLUSION
-- Le cancer du rectum se révèle par des rectorragies et un syndrome rectal ; le toucher rectal et la rectoscopie avec biopsies font le diagnostic, l'IRM pelvienne guide le traitement.
-- L'exérèse totale du mésorectum, précédée d'une radiochimiothérapie pour les tumeurs avancées du moyen et du bas rectum, a transformé le pronostic ; tout saignement rectal impose un toucher rectal.
+### A. TDD : Cancer de l’ampoule rectale non compliqué
 
-@@explications
-## L'idée en mots simples
-Le rectum est la dernière partie de l'intestin, juste avant l'anus. Un cancer qui s'y développe saigne et donne l'impression constante d'avoir besoin d'aller à la selle. Le doigt (toucher rectal) le sent souvent : c'est un examen que tout médecin doit faire.
+#### 1. Signes cliniques
 
-## Le grand enjeu : garder l'anus
-Si la tumeur est assez loin du sphincter, on enlève le rectum et on recoud le côlon à l'anus. Si elle envahit le sphincter, on retire tout et le malade garde un anus artificiel définitif (colostomie).
+##### 1.1. Signes fonctionnels
+- ==Syndrome rectal== complet ou dissocié
+  - **Épreintes** : colique expulsive se terminant par une envie impérieuse d’aller à la selle
+  - **Ténesme** : contracture douloureuse du sphincter anal, avec sensation de tension vive
+  - **Faux besoins** : provoqués par les épreintes et n’aboutissant tout au plus qu’à des évacuations de petite quantité
+  - **Évacuations afécales** : glairo-sanglantes, peu abondantes, plusieurs fois par jour
+- **Rectorragies** : émission de sang rouge par l’anus
+- **Troubles du transit** : constipation/ diarrhées/ alternance diarrhée-constipation
 
-## Pourquoi la radiothérapie avant
-Elle réduit la tumeur et diminue beaucoup le risque qu'elle repousse dans le bassin. Elle peut parfois permettre de conserver le sphincter.
+##### 1.2. Signes généraux
 
-## Les pièges
-- « Ce sont des hémorroïdes » : la phrase qui retarde le diagnostic. Toucher rectal et endoscopie d'abord.
-- Le bas rectum se draine vers le système cave : il peut donner des métastases pulmonaires sans métastase hépatique.
-- Une tumeur villeuse peut donner une hypokaliémie par perte de glaires.
+absents au début, puis AEG (asthénie, anorexie, amaigrissement) ± anémie clinique
 
-## Lien avec tes cours
-M1 S7 · Chirurgie digestive : « Cancers colorectaux », « Cancer du canal anal » ; M1 S8 · Oncologie fondamentale : « Radiothérapie », « Chirurgie des cancers ».
+##### 1.3. Signes physiques
+- **Le TR** : temps essentiel, il est incontournable
+  - **Technique** : patient informé du geste, vessie et rectum vides, est installé en position genou-pectorale, l’examinateur commence par l’inspection de la marge anale puis déplisse progressivement les plis de l’anus, l’index muni d’un gant lubrifié est introduit délicatement dans l’anus
+  - **Résultats** : retrouve la lésion (si elle est accessible) sous la forme d’une masse bourgeonnante, irrégulière, indurée, saignant au moindre contact. Le TR donne le siège précis de la lésion, taille, mobilité, extensions, et son caractère sténosant ou non, nodules du cul de sac de Douglas, aspect du doigtier…
+- **Examen complet** : abdomen, palpation du foie (hépatomégalie), des aires ganglionnaires (ganglion de troisier), examen complet de tous les appareils
+
+#### 2. Signes paracliniques
+
+##### 2.1. Biologie
+- **Marqueurs tumoraux** : ACE +++, CA 19-9 : ils ont plus un intérêt pronostique que diagnostique ; utiles à la surveillance
+- ==Bilan de retentissement== (NFS, VS, CRP…) peut être normale ou montre une anémie ferriprive, syndrome inflammatoire biologique non spécifique
+
+##### 2.2. Imagerie
+
+###### 2.2.1. Rectoscopie + biopsie ou Rectosigmoïdoscopie + biopsie
+
+examen de référence +++ et de 1ère intention (en l’absence de CI)
+
+- Visualise la lésion et donne ses caractères : dure, irrégulière, bourgeonnante, hémorragique
+- Apprécie la taille de la lésion, la distance entre son pôle inférieur et la marge anale, et son extension circonférentielle
+- Permet de faire des biopsies
+
+###### 2.2.2. Lavement baryté
+- Aspect de sténose irrégulière excentrée avec perte de liseré du sécurité ou lacune intrarectale
+- Utile en cas de sténose, qui CI l’endoscopie, mais ne permet pas de faire des biopsies
+
+##### 2.3. Histologie
+- Confirme le diagnostic et précise le type histologique : ADK lieberkühnien +++, carcinome épidermoïde, ADK en bague à chaton, mélanomes, sarcomes, lymphomes, tumeurs endocrines
+- Précise le degré de différenciation : haut, moyen, faible
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : syndrome rectal, rectorragies, examen complet
+- **Paraclinique** : NFS, rectosigmoïdoscopie, marqueurs tumoraux
+
+##### 3.2. Modalités évolutives
+- Sous traitement bien conduit et précoce, l’évolution est favorable
+- Ailleurs il peut évoluer vers des complications avec extension tumorale aux organes de voisinage et à distance
+
+#### 4. Bilan d’extension
+
+##### 4.1. Clinique
+- **Examen digestif**
+  - Examen abdomen : recherche hépatomégalie d’allure tumorale, ascite traduisant une carcinose péritonéale
+  - TR : recherche une extension pariétale latérale et en haut et une mobilité du rectum par rapport aux organes voisins : plan sacré, loge vésicale et génitale
+- **Palpation des aires ganglionnaires** : rechercher un ganglion de Troisier au niveau sus-claviculaire
+- ==Examen complet== de tous les appareils
+
+##### 4.2. Paraclinique
+- **Bilan locorégional**
+  - Échographie endorectale
+  - IRM pelvienne
+- **Bilan à distance**
+  - Coloscopie : recherche de lésions associées (cancers coliques synchrones ou adénome)
+  - Échographie abdominale : ADP profondes, métastases hépatiques
+  - Radiographie du thorax : métastases pulmonaires
+  - TDM thoraco-abdomino-pelvienne : examen de référence : recherche extension ganglionnaire, des métastases pulmonaires et hépatiques, des ganglions médiastinaux, compression urétérale…
+  - Cystoscopie : en cas de suspicion d’envahissement vésical
+  - Autres : IRM, PET-SCAN, TDM cérébrale
+
+==→ A l’issue faire la== ==Classification== ==TNM==
+
+### B. Formes cliniques
+
+#### 1. Formes topographiques
+- **Cancer du haut rectum** : > 10 cm de la marge anale
+- **Cancer du bas rectum** : < 5 cm de la marge anale : très accessible au TR, mais problèmes thérapeutiques
+- **Formes multiples** : cancers rectaux + cancer colique d’où importance du LB et de la coloscopie totale + biopsie
+
+#### 2. Formes compliquées
+- **Occlusion** : rare car diamètre rectum plus important
+- **Péritonite par perforation** : le scanner montre la tumeur et les signes de perforation
+- ==Fistule==s : recto-vaginale ou recto-vésicale
+- **Compression pelvienne** : signes urinaires pouvant aller jusqu’à une anurie qui est une urgence majeure nécessitant la levée de l’obstacle
+- **Autres** : phlegmon ischio-rectal, incontinence anale
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Évoqué devant** : sujet âgé ˃ 50 ans + syndrome rectal + troubles digestifs + tumeur indurée et saignante au TR
+- **Confirmé par l’histologie** : après rectosigmoïdoscopie + biopsie
+
+### 2. Diagnostic différentiel
+- Tumeur bénigne : tumeur villeuse/ polype : biopsie permet de trancher
+- Devant les rectorragies, éliminer
+  - Pathologie hémorroïdaire
+  - MICI : RCH, maladie de Crohn
+  - Tuberculose rectale
+
+### 3. Diagnostic étiologique : facteurs étiologiques
+- **Pathologie rectale favorisante**
+  - Polypes adénomateux +++
+  - MICI (RCH, maladie de Crohn) : au-delà de 20 ans d’évolution
+  - ATCD de cancer ou d’adénome colique
+- **Facteurs génétiques**
+  - Polypose adénomateuse familiale (mutation du gène APC+++)
+  - Syndrome de Lynch (ou CCR héréditaire sans polypose = HNPCC) : critères d’Amsterdam II : (3 sujets atteints dont au moins 1 est apparenté de 1er degré aux 2 autres ; 2 générations successives atteintes ; cancer avant 50 ans)
+  - Cas familiaux sporadiques : risque multiplié de 2-3 chez les apparentés de 1er degré
+- **Facteurs alimentaires**
+  - Apport calorique élevé, sédentarité, obésité, graisses animales
+  - Tabac : chez les hommes à partir de 30-40 PA, et les femmes au-delà de 45 PA
+- **Facteurs environnementaux** : plus fréquent en occident+++
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Enlever la tumeur
+- Éviter la survenue de métastase
+- Améliorer la survie et la qualité de vie du patient
+
+#### 1.2. Moyens et méthodes
+
+##### 1.2.1. Moyens médicaux
+- **Non spécifiques**
+  - RAM, transfusion isogroupe-isorhésus, rééquilibration hydro-électrolytique
+  - ATB, antalgiques, vitaminothérapie, fer
+- **Spécifiques : chimiothérapie**
+  - Bilan pré chimio : ECG + consultation cardiologie, bilan hépatique, bilan rénal, consultation neurologie
+  - Protocoles : FUFOL/ FOLFOX/ FOLFIRI/ FOLFIRINOX
+
+##### 1.2.2. Chirurgie
+- **Bilan préopératoire** : NFS, GSRh, TP, TCK, IS, urée-créat, GDS, ECG, VPA
+- **Voie d’abord** : laparotomie ou cœlioscopie
+- **Exploration** : diagnostic lésionnel per-opératoire
+- **Gestes**
+  - **Résection rectale avec anastomose colorectale** : consiste en une résection du rectum et mésorectum en laissant une marge de 5 cm + anastomose colorectale
+  - **Proctectomie** : résection du rectum en laissant une marge de 1 cm et résection de tout le mésorectum + anastomose colo-anale
+  - **Amputation abdominopérinéale** : résection du bas sigmoïde, du rectum avec le mésorectum et le sphincter anal et se termine par une colostomie iliaque gauche définitive (= anus iliaque)
+
+##### 1.2.3. Radiothérapie
+
+curiethérapie, radiothérapie externe
+
+- Radiothérapie courte : 25 Gy en 5 fractions sur 5 jours
+- Radiothérapie 45 Gy en 5 semaines
+
+##### 1.2.4. Psychothérapie de soutien
+
+#### 1.3. Indications
+- Pour toute tumeur n’atteignant pas la séreuse de l’organe (< T3), les ganglions (NO), sans métastases à distance (MO) : la chirurgie seule suffit
+  - Cancer du haut rectum : résection antérieure du rectum et du mésorectum jusqu’à 5cm du pôle inférieur de la lésion
+  - Cancer du moyen et du bas rectum
+    - Si tumeur ˃ 1 cm de la marge anale : radio-chimiothérapie puis résection rectale + exérèse totale mésorectum + anastomose colo-anale + confection d’un réservoir
+    - Si tumeur < 1 cm de la marge anale : amputation abdominopérinéale
+- Dès qu’il y a atteinte de la séreuse (T4) ou atteinte des ganglions (N+) ou en présence de métastases (M+) : la chirurgie seule ne suffit pas
+  - Si la tumeur est extirpable : chirurgie est associée à un traitement adjuvant : chimiothérapie et/ou radiothérapie
+  - Si la tumeur n’est pas extirpable : traitement palliatif : CT et/ou RT
+
+#### 1.4. Résultats
+- Surveillance : examen clinique tous les 3 mois, puis tous les 6 mois, échographie abdominale, Radio thorax, rectoscopie (après 3 ans puis tous les 5 ans)
+- Morbidité : cicatrice, séquelles de chirurgie (sexuelles, fistules anastomotiques, infections périnéales, complications urologiques)
+- Mortalité : réduite par la chirurgie
+
+### 2. Prévention
+- Conseils diététiques : fibres (fruits, légumes) ↑, apport calorique ↓, activité physique ↑
+- Dépistage et traitement des lésions précancéreuses
+- Dépistage du cancer par Hémoccult et PEC précoce
+
+*Lire : Cours Oncologie 4ème année 2018/ KB ECN*

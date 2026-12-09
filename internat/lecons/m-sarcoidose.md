@@ -1,82 +1,221 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M2 MS SARCOÏDOSE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- SIGNES
-  II.1- TDD : sarcoïdose médiastino-pulmonaire de l'adulte jeune
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Forme à manifestations médiastino-pulmonaires et cutanées
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Atteinte ganglio-splénique
+    2. Atteinte oculaire
+    3. Atteinte neurologique : neurosarcoïdose
+    4. Atteintes ostéo-articulaires
+    5. Atteinte cardiaque
+    6. Atteinte des glandes salivaires et oculaires
+    7. Autres atteintes : rénale (
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique : cause inconnue +++,
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens
+  3. Indications
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Sarcoïdose== (maladie de Besnier-Bœck-Schaumann) : ==granulomatose systémique== de cause inconnue, caractérisée par des ==granulomes épithélioïdes et gigantocellulaires sans nécrose caséeuse==, touchant surtout les ==poumons== et les ==ganglions médiastinaux==.
-### I.2- Intérêt
-- Adulte jeune (20 à 40 ans) ; ==plus fréquente et plus sévère chez les sujets noirs== (formes chroniques, extrathoraciques).
-- ==Diagnostic d'élimination== : en Afrique, le principal diagnostic différentiel est la ==tuberculose==.
-- Évolution souvent ==favorable spontanément== ; formes graves : ==fibrose pulmonaire==, atteintes ==cardiaque==, ==neurologique==, ==oculaire==, ==rénale==.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : sarcoïdose médiastino-pulmonaire de l'adulte jeune
-- Circonstances : ==découverte radiologique fortuite== (fréquente), toux sèche, dyspnée d'effort, douleurs thoraciques, asthénie ; signes extrathoraciques révélateurs.
-- Examen pulmonaire souvent ==normal== (contraste avec l'imagerie) ; rechercher les atteintes extrathoraciques (peau, yeux, ganglions, foie, rate).
-- ==Radiographie thoracique== — stades :
-  - ==stade I== : ==adénopathies hilaires bilatérales, symétriques, non compressives== ;
-  - ==stade II== : adénopathies + ==atteinte parenchymateuse== (micronodules) ;
-  - ==stade III== : atteinte parenchymateuse ==sans adénopathies== ;
-  - ==stade IV== : ==fibrose== pulmonaire.
-- ==Scanner thoracique== : adénopathies, ==micronodules à distribution lymphatique== (péri-bronchovasculaire, sous-pleurale, scissures), fibrose.
-- ==Explorations fonctionnelles respiratoires== : trouble ventilatoire ==restrictif==, ==baisse de la DLCO== (diffusion).
-- ==Fibroscopie bronchique== : aspect de la muqueuse, ==lavage broncho-alvéolaire== (==lymphocytose== avec ==rapport CD4/CD8 élevé==), ==biopsies bronchiques== ; ponction ganglionnaire sous écho-endoscopie.
-- Biologie : ==enzyme de conversion de l'angiotensine élevée==, ==hypercalciurie==, hypercalcémie, ==lymphopénie==, hypergammaglobulinémie ; ==IDR à la tuberculine négative== (anergie).
-- ==Preuve histologique== : granulome sans nécrose sur le site le plus accessible (==glandes salivaires accessoires==, peau, bronches, ganglion) ; ==recherche de BK systématique== (culture).
-- Bilan d'extension : ==examen ophtalmologique== (lampe à fente), ==ECG== (et Holter, IRM cardiaque si besoin), calcémie, créatinine, bilan hépatique.
-- Évolution : rémission spontanée fréquente (stade I : 60 à 90 %) ; formes chroniques et ==fibrose== (insuffisance respiratoire, hypertension pulmonaire).
+### 1. Définition
 
-### II.2- Formes cliniques
-- ==Syndrome de Löfgren== (forme aiguë) : ==érythème noueux==, ==adénopathies hilaires bilatérales==, ==arthrites des chevilles==, fièvre ; ==excellent pronostic== ; plus fréquent chez les sujets blancs.
-- Atteintes ==extrathoraciques== :
-  - ==peau== : érythème noueux, ==sarcoïdes== (nodules violacés), ==lupus pernio== (nez, joues : forme chronique), lésions sur cicatrices ;
-  - ==œil== : ==uvéite== antérieure ou postérieure (risque de cécité), syndrome sec ; ==syndrome de Heerfordt== (uvéite + parotidite + paralysie faciale + fièvre) ;
-  - ==ganglions périphériques==, ==foie== (granulomes, cholestase), ==rate== ;
-  - ==cœur== : troubles de conduction (==bloc auriculo-ventriculaire==), arythmies ventriculaires, ==mort subite==, insuffisance cardiaque ;
-  - ==système nerveux== (neurosarcoïdose) : paralysie faciale, méningite lymphocytaire, atteinte hypothalamo-hypophysaire (diabète insipide) ;
-  - ==rein== (hypercalcémie, néphrocalcinose, néphrite interstitielle), os, muscles, glandes salivaires.
+Sarcoïdose = maladie de Besnier-Boeck et Schaumann (BBS) : granulomatose systémique, d’étiologie inconnue, caractérisée par un granulome tuberculoïde sans nécrose caséeuse probablement secondaire à une réponse immunitaire exagérée
 
-## III- DIAGNOSTIC
-- Positif : tableau clinico-radiologique compatible + ==granulome sans nécrose caséeuse== + ==exclusion des autres granulomatoses==.
-- Différentiel :
-  - ==tuberculose== (granulome ==avec nécrose caséeuse==, BK, IDR positive) : à éliminer impérativement ;
-  - ==lymphomes== (adénopathies asymétriques, compressives) ; métastases ganglionnaires ;
-  - autres granulomatoses : ==histoplasmose==, lèpre, ==bérylliose==, pneumopathies d'hypersensibilité, granulomatoses médicamenteuses, déficit immunitaire, ==VIH== (reconstitution immunitaire) ;
-  - devant une fibrose : autres pneumopathies interstitielles, silicose.
+### 2. Intérêt
+- **Épidémiologique** : affection rare mais ubiquitaire dans le monde, prédomine chez l’adulte jeune, le sexe féminin, la race noire (forme grave ↑)
+- **Diagnostique** : polymorphisme clinique (grande simulatrice) → diagnostic difficile
+- **Pronostique** : peut engager le PV par les viscérites, et l’hypercalcémie maligne
+- **Thérapeutique** : efficacité imprévisible : corticoïdes/ immunosuppresseurs, traitements innovants (biothérapie)
 
-## IV- TRAITEMENT
-- Buts : contrôler les atteintes menaçantes, préserver les organes, éviter les effets indésirables.
-- ==Abstention avec surveillance== : formes asymptomatiques, stade I, Löfgren (anti-inflammatoires non stéroïdiens).
-- ==Corticoïdes== (prednisone 0,3 à 0,5 mg/kg/jour, décroissance sur 12 à 24 mois) : atteinte ==pulmonaire évolutive== ou symptomatique (stades II-III avec dégradation fonctionnelle), atteintes ==cardiaque==, ==neurologique==, ==oculaire== postérieure, ==rénale==, ==hypercalcémie==.
-- Collyres corticoïdes (uvéite antérieure) ; ==hydroxychloroquine== (peau, hypercalcémie) ; épargne cortisonique : ==méthotrexate==, azathioprine ; ==anti-TNF== (formes réfractaires).
-- Avant corticoïdes : ==éliminer une tuberculose== (traitement préventif si infection latente), déparasitage (anguillulose).
-- Mesures associées : prévention de l'ostéoporose cortisonique (sans calcium ni vitamine D en excès si hypercalciurie), ==pacemaker== ou défibrillateur (atteinte cardiaque), oxygénothérapie, transplantation pulmonaire (fibrose terminale).
-- Surveillance : clinique, radiographie, EFR, calcémie, ECG, examen ophtalmologique.
+## II. SIGNES
 
-## V- CONCLUSION
-- La sarcoïdose est une granulomatose sans nécrose, dominée par les adénopathies hilaires bilatérales et l'atteinte pulmonaire ; son diagnostic impose d'éliminer la tuberculose.
-- Souvent spontanément régressive, elle est traitée par corticoïdes en cas d'atteinte pulmonaire évolutive ou extrathoracique menaçante (cœur, œil, système nerveux, rein).
+### A. TDD : Forme à manifestations médiastino-pulmonaires et cutanées
 
-@@explications
-## L'idée en mots simples
-Le système immunitaire fabrique de petits amas de cellules (granulomes) dans les poumons, les ganglions et d'autres organes, sans microbe retrouvé. Ça ressemble à la tuberculose, mais sans « fromage » (nécrose caséeuse) au centre.
+#### 1. Signes cliniques
 
-## L'image typique
-Une radio avec deux gros ganglions des deux côtés du cœur, symétriques, chez un jeune qui va plutôt bien.
+##### 1.1. Signes fonctionnels
+- Toux sèche persistante rebelle aux antitussifs
+- Douleurs thoraciques fugaces et erratiques
+- Dyspnée d’effort d’installation progressive
 
-## Les pièges
-- En Afrique, pense d'abord tuberculose : cultures et histologie.
-- L'IDR est souvent négative dans la sarcoïdose.
-- Cherche toujours une atteinte des yeux et du cœur (un bloc cardiaque peut tuer).
+##### 1.2. Signes généraux
 
-## Lien avec tes cours
-M1 S7 · Pneumologie : « Sarcoïdose médiastino-pulmonaire » ; M1 S8 · Maladies systémiques : « Sarcoïdose » ; M2 S9 · Dermatologie : « Sarcoïdose ».
+EG souvent conservé, rarement fièvre et AEG
+
+##### 1.3. Signes physiques
+- **Examen dermatologique**
+  - **Lésions spécifiques** : ==sarcoïdes==
+    - **Topographie** : non élective mais nette prédilection pour le visage
+    - **Sensibilité** : lésions indolores et non prurigineuses
+    - **Aspect** : lésions infiltrées, de consistance ferme, lisse, de couleur rouge violacée, lupoïde à la vitropression (apparition de grains jaunâtres)
+    - **Évolution** : chronique
+    - **Types**
+      - **Sarcoïdes à gros nodules** : type le plus fréquent, nodules isolés ou confluents, peu nombreux, siégeant sur le visage, tronc, racines des membres ; la forme angiolupoïde de Brocq Pautrier réalise un placard nodulaire isolé, arrondi, bien limité, avec des télangiectasies, siégeant à l’angle interne de l’œil et aux joues
+      - **Autres** : sarcoïdes à petits nodules, sarcoïdes en plaques (lupus pernio) sarcoïdes sur cicatrices, sarcoïdes dermo-hypodermiques de Darier Roussy
+  - **Lésions cutanées non spécifiques**
+    - **Érythème noueux +++** : dermo-hypodermite aiguë inflammatoire caractérisée par la présence de nouures, douloureuses, érythémateuses, chaudes, fermes et adhérent aux plans superficiels et profonds, siégeant le plus souvent dans les régions prétibiales et aux genoux, de nombre et de taille variable, elles régressent spontanément selon les stades de la biligénie
+    - **Manifestations cutanées secondaires à l’hypercalcémie** : rares
+- **Examen pleuropulmonaire** : le plus souvent normal, mais on peut avoir surtout dans les formes sévères : une baisse du MV, des râles crépitants, sibilants, ronflants
+- **Examen physique complet**
+
+#### 2. Signes paracliniques
+
+##### 2.1. Biologie
+- **Hémogramme** : lymphopénie
+- ==Enzyme de conversion de l’angiotensine== ↑
+- **EPS** : hypergammaglobunémie polyclonale
+- **Hypercalcémie, hypercalciurie, phosphorémie normale**
+- ==IDRT== négative ou anergie tuberculinique
+
+##### 2.2. Radiographie du thorax de face : 4 Stades
+- **Stade I** : adénopathies médiastinales isolées
+- **Stade II** : adénopathies médiastinales + atteintes parenchymateuses
+- **Stade III** : atteintes parenchymateuses isolées
+- **Stade IV** : fibrose pulmonaire
+
+##### 2.3. TDM thoracique
+- Retrouve signes de la radio avec une analyse plus précise des structures intra thoraciques
+- Aide à distinguer les lésions inflammatoires actives et lésions fibreuses irréversibles
+- Guide la biopsie pulmonaire
+
+##### 2.4. EFR
+
+normal au début puis on peut avoir un syndrome restrictif, obstructif, ou mixte
+
+##### 2.5. Endoscopie bronchique
+- Étude LBA : montre une alvéolite lymphocytaire et augmentation du taux CD4/CD8
+- Permet de pratiquer des biopsies
+
+##### 2.6. Histopathologie
+
+granulome épithélioïde et gigantocellulaire sans nécrose caséeuse avec inclusions intracytoplasmiques de corps de Schaumann
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : lésion cutanée, toux, dyspnée, examen complet
+- **Paraclinique** : calcémie, ECA, Rx thorax, TDM, EFR
+
+##### 3.2. Modalités évolutives
+- **Favorable** : évolution chronique bénigne
+- **Défavorable** : survenue de complications
+  - **Liées à l’atteinte de l’appareil respiratoire**
+    - **Insuffisance respiratoire chronique aboutissant à un CPC**
+      - **Clinique** : dyspnée d’effort, fatigabilité, bruit de galop, éclat de B2 au foyer pulmonaire, souffle systolique d’IT, choc infundibulaire, hépatomégalie sensible avec RHJ et TSVJ, OMI
+      - **Échocardiographie** : HTAP et son retentissement sur le cœur droit
+    - **Autres complications**
+      - Pneumothorax
+      - Greffe aspergillaire
+      - Surinfections bactérienne/ virale
+  - **Hypercalcémie maligne : urgence**
+    - Troubles neurologiques : confusion, convulsions, coma
+    - Troubles de l’hydratation : fuite hydrosodée avec déshydratation extracellulaire puis globale, pouvant évoluer vers un choc hypovolémique, ainsi qu’une IRA
+    - Tableau d’abdomen pseudo-chirurgical : douleurs abdominale, constipation voire iléus paralytique
+    - Troubles cardiaques avec signes ECG
+
+→ ==CAT en urgence== : hospitalisation + hyperhydratation ; biphosphonates/ surveillance fonction rénale
+
+### B. Formes cliniques
+
+#### 1. Atteinte ganglio-splénique
+- Micro-ADP superficielles (sus-claviculaires, épitrochléennes) fermes, mobiles, indolores, faciles à biopser
+- ± Splénomégalie
+
+#### 2. Atteinte oculaire
+- Sécheresse oculaire est la manifestation la plus fréquente
+- Uvéite antérieure/ postérieure avec risque de cécité
+
+#### 3. Atteinte neurologique : neurosarcoïdose
+- Syndrome d’Heerfordt : paralysie faciale, uvéite, parotidite
+- Méningite lymphocytaire
+- Atteinte hypothalamo-hypophysaire responsable d’un diabète insipide
+
+#### 4. Atteintes ostéo-articulaires
+
+arthralgies, lésions ostéolytiques phalangiennes avec des géodes à la radio
+
+#### 5. Atteinte cardiaque
+- Troubles de la conduction à type de BAV avec risque de mort subite
+- Myocardite sarcodosique
+- Insuffisance cardiaque gauche congestive
+
+#### 6. Atteinte des glandes salivaires et oculaires
+
+syndrome de Mickulicz réalisant un syndrome sec
+
+#### 7. Autres atteintes : rénale (
+
+IRAF, nécrose tubulaire aiguë, lithiases rénales, néphrocalcinose==), hépatique, musculaire, endocrinienne…==
+
+**NB** : formes asymptomatiques fréquentes
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+
+basé sur une conjonction de 3 critères stricts définis par l’ATS /ER 1. Contexte clinique, radiologique et /ou biologique évocateur : (==Syndrome de Löfgren== : adénopathie médiastinale + érythème noueux + arthralgie) …
+
+2. MEV d’un granulome tuberculoïde sans nécrose caséeuse à la biopsie
+
+3. Exclusion de toute autre granulomatose susceptible de donner une présentation similaire
+
+### 2. Diagnostic différentiel
+- **Granulomatoses infectieuse**
+  - Tuberculose : notion de contage, signes d’imprégnation, granulome avec nécrose caséeuse
+  - Mycobactéries atypiques
+- **Granulomatoses inflammatoires**
+  - Wegener : vascularite systémique nécrosante
+  - Pneumopathie d’hypersensibilité
+- ==Lymphomes hodgkiniens et non hodgkiniens== …
+
+### 3. Diagnostic étiologique : cause inconnue +++,
+
+facteurs incriminés : génétiques (HLA 11, 12… ; formes familiales), infectieux, environnementaux
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Contrôler les poussées
+- Éviter/ traiter les complications
+
+### 2. Moyens
+- **MHD**
+  - Régime pauvre en calcium et en vitamine D
+  - Pas d’exposition solaire prolongée
+- **Moyens médicamenteux**
+  - **Corticoïdes systémiques**
+    - Molécules : prednisone, prednisolone : 1mg/kg/j pendant 6 à 12 semaines puis doses dégressives
+    - Adjuvants : pansement gastrique, cure de biophosphonate, déparasitage, sans supplémentation vitamino-calcique du fait du risque d’hypercalcémie
+  - **APS** : chloroquine, hydroxychloroquine : 400mg/j
+  - **Immunosuppresseurs** : Méthotrexate, Thalidomide, Azathioprine, Cyclophosphamide
+  - **Biothérapie par anti-TNF alpha** : Infliximab : 3-5mg/kg
+  - ==Dermocorticoïde== (infiltration), rétinoïde
+  - **Adjuvants** : AINS, ATB, ATC, oxygénothérapie, IEC…
+- **Moyens instrumentaux** : dilatation mécanique, embolisation artérielle
+- **Moyens chirurgicaux** : chirurgie d’exérèse, transplantation pulmonaire, ± autres organes
+
+### 3. Indications
+- Asymptomatique : abstention thérapeutique
+- Active : corticoïde + APS
+- Manifestations pulmonaires rebelles : MTX, anti TNF alpha
+- Manifestations cutanées mineures : topiques
+- Manifestations cutanées rebelles : MTX, rétinoïde, thalidomide
+- Syndrome de Löfgren : AINS
+- Complications cardiaques : bolus de corticoïdes puis relais
+- IRC : oxygéner, transplantation pulmonaire
+  - *Cours 2018 : Pneumo, Maladies système*
+
+*Lire - KB ECN : Pneumo, Dermato*

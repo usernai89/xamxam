@@ -1,92 +1,123 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A3 PEDICULE HEPATIQUE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- SITUATION ET LIMITES
-  II.1- Situation : le bord libre du petit omentum
-  II.2- Limites et segments
-III- CONSTITUTION : DISPOSITION DES ÉLÉMENTS
-IV- CONTENU
-  IV.1- Veine porte
-  IV.2- Artère hépatique
-  IV.3- Voie biliaire principale
-  IV.4- Lymphatiques et nerfs
-V- RAPPORTS
-VI- APPLICATIONS CLINIQUES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  1. Morphologie générale et situation
+  2. Constitution
+    2.1. Veine porte
+    2.2. Artère hépatique propre
+    2.3. Voies biliaires
+    2.4. Lymphatiques : 2 chaînes
+    2.5. Nerfs
+III. RAPPORTS DU PÉDICULE HÉPATIQUE
+IV. EXPLORATION
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-Le pédicule hépatique est l'ensemble des éléments ==vasculaires==, ==biliaires==, ==lymphatiques== et ==nerveux== qui entrent dans le foie ou en sortent au niveau du ==hile hépatique==. Ses trois éléments principaux sont la ==veine porte==, l'==artère hépatique propre== et la ==voie biliaire principale==. Ils cheminent dans le ==bord libre du petit omentum== (ligament hépato-duodénal).
-### I.2- Intérêt
-- Anatomique : carrefour de la ==circulation porte== et de l'==écoulement de la bile==, nombreuses ==variations artérielles==.
-- Clinique : ==lithiase de la voie biliaire principale==, ==plaies biliaires== lors de la cholécystectomie, ==cancers==, manœuvre de ==clampage== en chirurgie hépatique.
+## I. INTRODUCTION
 
-## II- SITUATION ET LIMITES
-### II.1- Situation
-Il s'étend du ==bord supérieur du duodénum== (D1) et de la tête du pancréas jusqu'au ==hile du foie==, dans le ==ligament hépato-duodénal==, partie droite épaissie du petit omentum. Il forme la ==paroi antérieure du foramen omental== (hiatus de Winslow), entrée de la bourse omentale.
-### II.2- Limites et segments
-- En haut : le ==hile hépatique==, sillon transverse entre le ==lobe carré== en avant et le ==lobe caudé== en arrière.
-- En bas : D1 et la tête du pancréas.
-- Quatre segments : ==rétro-duodéno-pancréatique==, ==rétro-duodénal==, ==omental== (libre, dans le petit omentum) et ==hilaire==.
+### 1. Définition
 
-## III- CONSTITUTION : DISPOSITION DES ÉLÉMENTS
-Dans le bord libre du petit omentum, les éléments sont disposés sur ==deux plans== :
-- ==plan postérieur== : la ==veine porte==, la plus volumineuse et la plus profonde ;
-- ==plan antérieur== : la ==voie biliaire principale== à droite et l'==artère hépatique propre== à gauche ;
-- autour d'eux : les nœuds lymphatiques et le ==plexus nerveux hépatique==, dans une gaine conjonctive.
+Ensemble des éléments afférents ou efférents au foie par son hile
 
-## IV- CONTENU
-### IV.1- Veine porte
-- Formée en arrière du ==col du pancréas== par la réunion de la ==veine mésentérique supérieure== et du ==tronc spléno-mésaraïque== (veines splénique et mésentérique inférieure).
-- Elle monte obliquement à droite, derrière D1, puis dans le petit omentum ; environ 8 cm de long et 1,5 cm de diamètre.
-- Au hile, elle se divise en ==branches droite et gauche==.
-- Elle reçoit la ==veine gastrique gauche==, la veine gastrique droite et les veines cystiques.
-### IV.2- Artère hépatique
-- L'==artère hépatique commune==, branche du ==tronc cœliaque==, longe le bord supérieur du pancréas, donne l'==artère gastro-duodénale== et devient l'==artère hépatique propre==.
-- Celle-ci monte dans le pédicule, à gauche de la voie biliaire, donne l'==artère gastrique droite== et se divise en ==branches droite et gauche== ; la branche droite donne l'==artère cystique==.
-- Variations fréquentes : ==artère hépatique droite== née de l'artère mésentérique supérieure ; artère hépatique gauche née de la gastrique gauche.
-### IV.3- Voie biliaire principale
-- Le ==conduit hépatique commun== naît de la réunion des conduits hépatiques droit et gauche au hile (==convergence biliaire==).
-- Il reçoit le ==conduit cystique== et devient le ==conduit cholédoque==, qui descend dans le bord libre, passe derrière D1 puis dans la face postérieure de la tête du pancréas, jusqu'à la ==papille majeure== de D2.
-- Longueur 8 à 10 cm, calibre de 5 à 6 mm.
-- Le ==triangle de Calot==, limité par le conduit cystique, le conduit hépatique commun et le bord inférieur du foie, contient l'artère cystique et le ==nœud cystique==.
-### IV.4- Lymphatiques et nerfs
-Nœuds du pédicule (dont le nœud cystique), vers les nœuds ==cœliaques== ; plexus hépatique ==vagal et sympathique==.
+### 2. Intérêt
+- **Physiologique** : vascularisation fonctionnelle et nutritive du foie, excrétion biliaire
+- **Anatomo-chirurgical** : variabilité au plan anatomique, chirurgie hépatique, cholécystectomie
+- **Pathologies** : lithiase voie biliaire principale, hypertension portale
+- **Exploration** : Artériographie hépatique, Cholangiographie, Écho-endoscopie, TDM, IRM
 
-## V- RAPPORTS
-- En arrière : le ==foramen omental==, puis la ==veine cave inférieure==.
-- En avant : le lobe carré, la ==vésicule biliaire== à droite, D1 et l'antre gastrique.
-- À gauche : la partie mince du petit omentum.
-- En haut : le hile et la plaque hilaire.
-- En bas : D1 et la tête du pancréas.
+## II. ANATOMIE DESCRIPTIVE
 
-## VI- APPLICATIONS CLINIQUES
-- ==Manœuvre de Pringle== : clampage du pédicule entre le pouce et l'index passé dans le foramen omental, pour arrêter une hémorragie du foie (traumatisme, hépatectomie).
-- ==Cholécystectomie== : dissection du triangle de Calot ; risque de ==plaie de la voie biliaire principale== et de l'artère hépatique droite.
-- ==Lithiase de la voie biliaire principale== : ==ictère==, ==angiocholite== (==triade de Charcot== : douleur, fièvre, ictère), pancréatite.
-- ==Cancers== : cholangiocarcinome du hile, cancer de la vésicule, cancer de la tête du pancréas (ictère).
-- ==Hypertension portale== (veine porte dilatée), ==thrombose porte==.
-- Exploration : ==échographie==, ==bili-IRM==, ==cathétérisme rétrograde== des voies biliaires, écho-endoscopie, scanner.
+### 1. Morphologie générale et situation
 
-## VII- CONCLUSION
-Le pédicule hépatique réunit dans un petit espace la veine porte, l'artère hépatique et la voie biliaire ; leur disposition et leurs variations doivent être connues de tout chirurgien des voies biliaires.
+Courte tige trapue de ==4 cm== de long contenue dans le ==petit épiploon==, en-dessous du hile hépatique, au-dessus du duodénum
 
-@@explications
-## L'idée en mots simples
-Tout ce qui entre dans le foie (sang de la veine porte, sang artériel) et tout ce qui en sort (la bile) passe par une même « corde » tendue entre le duodénum et le foie. On peut la pincer entre deux doigts pour arrêter un saignement du foie.
+### 2. Constitution
+- Principaux : **veine porte, artère hépatique propre, voies biliaires extra-hépatiques**
+- Accessoires : ==nerfs, vaisseaux lymphatiques==
 
-## Retenir la disposition
-« La veine derrière, la bile à droite, l'artère à gauche. » Dessine un triangle : porte au fond, cholédoque devant à droite, artère devant à gauche.
+#### 2.1. Veine porte
 
-## Le triangle de Calot
-Avant d'enlever la vésicule, le chirurgien doit voir clairement deux éléments seulement entrer dans la vésicule : le canal cystique et l'artère cystique. Sinon, il risque de couper la voie biliaire principale.
+volumineuse veine (10 cm de long, 2 cm de diamètre) drainant vers le foie tout le sang veineux du tube digestif sous-diaphragmatique, de la rate et du pancréas
 
-## Les pièges
-- Le cholédoque est la partie de la voie biliaire principale située après l'abouchement du cystique ; avant, c'est le conduit hépatique commun.
-- Une artère hépatique droite née de la mésentérique supérieure passe derrière, à droite : piège classique.
-- La veine porte se forme derrière le col du pancréas, pas au hile.
+- **Origine** : en arrière de l’isthme du pancréas par union du tronc veineux spléno-mésaraïque et de la veine mésentérique supérieure
+- **Trajet** : globalement oblique en haut et à droite avec une portion rétro-duodéno-pancréatique, et une portion pédiculaire
+- **Terminaison** : se termine en se divisant au niveau du hile du foie en 2 branches : droite, continuant la direction du tronc porte et gauche, s’en écartant à angle droit
 
-## Lien avec tes cours
-L1 S1 · Anatomie : « Foie », « Duodéno-pancréas » ; L3 S6 · Sémiologie chirurgicale : « Lithiase de la voie biliaire principale » ; M1 S7 · Chirurgie digestive : « Lithiase biliaire et ses complications ».
+**AC** : *les métastases hépatiques de cancers digestifs sont fréquentes et encore plus dans le foie droit*
+
+- **Branches collatérales**
+  - Veines gastriques droite
+  - Veine pancréatico-duodénale supéro-postérieure
+  - Veines cystiques superficielles
+  - Veine ombilicale oblitérée
+- **Veines portes accessoires** : petites veines gagnant directement le foie
+- **Anastomoses porto- caves** : grêles et uniquement fonctionnelles en cas d’obstruction portale
+
+**AC** : *au cours de l’HTP, on note un développement de la circulation collatérale porto-cave*
+
+#### 2.2. Artère hépatique propre
+
+artère nourricière du foie et des voies biliaires
+
+- **Origine** : branche de division supérieure de l’artère hépatique commune au pied du pédicule
+- **Trajet** : continue le trajet concave de l’A. Hépatique commune et monte obliquement en haut, et à droite, dans le bord libre du petit épiploon
+- **Terminaison** : se bifurque au-dessous du hile du foie en 2 branches terminales droite et gauche
+- **Branches collatérales** : artère gastrique droite, artère cystique
+
+**AC** : *ischémie hépatique (insuffisance hépatocellulaire, cytolyse)*
+
+#### 2.3. Voies biliaires
+- **Canal hépatique commun = confluent biliaire supérieur**
+  - **Origine** : union des canaux hépatiques droit et gauche au hile du foie, en avant de la bifurcation portale
+  - **Trajet** : oblique en bas, à gauche
+  - **Terminaison** : s’unit avec le canal cystique en regard du bord supérieur de D1
+- **Canal cholédoque = confluent biliaire inférieur**
+  - **Origine** : union canal cystique et canal hépatique commun en regard du bord supérieur de D1
+  - **Trajet** : descend vers D2
+  - **Terminaison** : fusion du canal cholédoque avec le canal pancréatique principal, trajet commun renflé en ampoule : ampoule hépato-pancréatique (Vater) entourée par un sphincter (Oddi). Ce confluent s’ouvre à la partie moyenne de D2, au niveau de la papille duodénale majeure
+
+**AC** : *tout obstacle sur les voies biliaires entraine une cholestase (lithiase ou tumeur)*
+
+**AC** : *les variations anatomiques sont possibles et sont à connaitre par le chirurgien pour éviter des incidents opératoires*
+
+**AC** : *après Cholédocotomie, c’est sur la voie biliaire principale qu’on place le drain de Kehr*
+
+#### 2.4. Lymphatiques : 2 chaînes
+- Grêle à gauche du pédicule
+- Volumineuse (avec le ganglion de Quenu) à droite du pédicule
+
+#### 2.5. Nerfs
+- Plexus antérieur (Latarjet)
+- Plexus postérieur
+- Nerf gastro-hépatique
+
+## III. RAPPORTS DU PÉDICULE HÉPATIQUE
+
+Les éléments du pédicule se trouvent dans les feuillets du ==petit épiploon== avec ses 4 bords (hépatique, oeso-gastro-duodénale, diaphragmatique, libre), et ses 3 portions : pars vasculosa, pars condensa, pars flaccida
+
+Par l’intermédiaire du petit épiploon, le pédicule hépatique répond
+
+- **En avant** : ==lobe carré du foie==, D1, plus en avant la ==paroi abdominale antérieure==
+- **En arrière** : ==berge antérieure du foramen épiploïque (hiatus de Winslow)== qui s’ouvre dans ==l’ACE==, en arrière de celle-ci on a la ==VCI==, ==loge rénale== (rein et surrénale droite)
+- **En haut** : ==hile du foie== et ==diaphragme==
+- **En bas** : ==bloc duodéno-pancréatique== et ==colon transverse==
+- **À droite** : ==canal cystique== et ==vésicule biliaire==, ==angle colique droit==
+- **À gauche** : ==petite courbure gastrique==
+
+**AC** : *un doigt mis derrière le petit épiploon (dans le hiatus de Winslow) permet de soulever le pédicule hépatique*
+
+**AC** : *il est possible d’avoir des incarcérations d’anses dans le hiatus de Winslow : on parle alors de hernie de Blandin*
+
+**AC** : *manœuvre de Pringle : clampage du pédicule hépatique à ce niveau*
+
+**AC** : *quel que soit la portion considérée, l’ordre global des éléments, d’avant en arrière, est toujours : Biliaire, Artère, Veine (« Boisson à volonté »)*
+
+**AC** : *entre canal hépatique commun et canal cystique est délimité le classique triangle des voies biliaires, capital à identifier dans la cholécystectomie*
+
+## IV. EXPLORATION
+
+Artériographie hépatique, Cholangiographie, Écho-endoscopie, TDM, IRM

@@ -1,93 +1,152 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M1 D ICTERES CHOLESTATIQUES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie : métabolisme de la bilirubine
-II- DIAGNOSTIC POSITIF
-III- DIAGNOSTIC DE GRAVITÉ
-IV- DIAGNOSTIC DIFFÉRENTIEL
-V- DIAGNOSTIC ÉTIOLOGIQUE
-  V.1- Enquête : interrogatoire, examen, examens complémentaires
-  V.2- Ictères à bilirubine non conjuguée
-  V.3- Ictères à bilirubine conjuguée : cholestases extra-hépatiques
-  V.4- Ictères à bilirubine conjuguée : causes intra-hépatiques
-VI- TRAITEMENT
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. DIAGNOSTIC
+  1. Diagnostic positif
+    1.1. CDD
+    1.2. Examen clinique : syndrome de cholestase clinique
+    1.3. Biologie
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+    3.1. Enquête étiologique
+    3.2. Étiologies
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-L'ictère est la ==coloration jaune des téguments et des muqueuses== due à l'==augmentation de la bilirubine== dans le sang. Il est visible quand la bilirubinémie dépasse environ ==50 µmol/L== ; entre 30 et 50, on parle de ==subictère==, visible aux conjonctives.
-### I.2- Intérêt
-- Motif fréquent de consultation.
-- Causes multiples, ==médicales et chirurgicales==.
-- Parfois une ==urgence== : angiocholite, hépatite fulminante, hémolyse aiguë.
-### I.3- Physiopathologie
-- La bilirubine provient de la dégradation de l'==hème== des globules rouges.
-- La ==bilirubine non conjuguée== (libre), liposoluble, circule liée à l'==albumine== : elle ne passe pas dans les urines.
-- Le foie la capte et la rend hydrosoluble par ==glucuroconjugaison== : c'est la ==bilirubine conjuguée==, excrétée dans la ==bile==.
-- Dans l'intestin, elle donne les pigments qui colorent les selles.
-Deux grands mécanismes en découlent : excès de production ou défaut de conjugaison (ictère à bilirubine non conjuguée) ; défaut d'excrétion, ou ==cholestase== (ictère à bilirubine conjuguée).
+## I. INTRODUCTION
 
-## II- DIAGNOSTIC POSITIF
-- Clinique : coloration jaune recherchée ==à la lumière du jour==, aux ==conjonctives== et sous la langue.
-- Biologique : dosage de la ==bilirubine totale et conjuguée==.
-- Deux tableaux : dans l'ictère à bilirubine non conjuguée, ==urines claires== et ==selles normales== ; dans l'ictère cholestatique, ==urines foncées==, ==selles décolorées== et ==prurit==.
+### 1. Définition
 
-## III- DIAGNOSTIC DE GRAVITÉ
-- Signes d'==insuffisance hépatocellulaire aiguë== : troubles de la conscience, chute du taux de prothrombine.
-- ==Angiocholite== : douleur, fièvre, ictère.
-- ==Hémolyse aiguë== : anémie profonde, insuffisance rénale.
+Coloration jaune généralisée des téguments et des muqueuses, due à la rétention dans le milieu intérieur de bilirubine conjuguée
 
-## IV- DIAGNOSTIC DIFFÉRENTIEL
-Coloration jaune sans ictère : excès de carotène (les conjonctives restent blanches), certains médicaments.
+### 2. Intérêt
+- **Épidémiologique** : signe fréquent en pratique
+- **Diagnostique**
+  - Diagnostic positif clinique, progrès dans le diagnostic étiologique : échographie hépatobiliaire, écho-endoscopie des VB, TDM
+  - Étiologies multiples dominées par les causes extra-hépatiques
+- **Pronostique** : grave dans certaines étiologies
 
-## V- DIAGNOSTIC ÉTIOLOGIQUE
-### V.1- Enquête
-- Interrogatoire : âge, mode de début, ==douleur==, ==fièvre==, prurit, ==médicaments==, ==alcool==, transfusions, antécédents.
-- Examen : couleur des urines et des selles ; foie ; ==grosse vésicule palpable== ; rate ; signes d'anémie, d'insuffisance hépatocellulaire, d'hypertension portale.
-- Examens : bilirubine, ==transaminases==, ==phosphatases alcalines==, gamma-GT, hémogramme avec réticulocytes, taux de prothrombine ; ==échographie abdominale==, qui dit si les ==voies biliaires sont dilatées==.
-### V.2- Ictères à bilirubine non conjuguée
-- ==Hémolyses== : ==drépanocytose==, ==paludisme==, déficit en G6PD, anémies hémolytiques auto-immunes. L'ictère s'accompagne d'une anémie régénérative et souvent d'une splénomégalie.
-- Défaut de conjugaison : ==maladie de Gilbert==, bénigne et fréquente ; ictère du nouveau-né.
-### V.3- Cholestases extra-hépatiques
-L'échographie montre des voies biliaires dilatées.
-- ==Lithiase de la voie biliaire principale== : succession douleur, fièvre, ictère.
-- ==Cancer de la tête du pancréas== : ictère progressif, sans douleur ni fièvre, avec grosse vésicule (==loi de Courvoisier et Terrier==).
-- Ampullome, cancer des voies biliaires, compressions, parasites.
-### V.4- Causes intra-hépatiques
-Les voies biliaires ne sont pas dilatées.
-- ==Hépatites virales== aiguës ; hépatites médicamenteuses et alcooliques.
-- ==Cirrhoses== ; ==cancers du foie==.
-- Maladies des petites voies biliaires, cholestase de la grossesse, infections sévères.
+## II. DIAGNOSTIC
 
-## VI- TRAITEMENT
-- Il est avant tout ==étiologique==.
-- Chirurgical ou endoscopique : extraction d'un calcul par ==sphinctérotomie endoscopique==, cholécystectomie, exérèse ou dérivation d'un cancer.
-- Médical : traitement d'une hépatite, arrêt d'un médicament toxique, traitement d'une hémolyse.
-- Symptomatique : traitement du prurit, ==vitamine K injectable== en cas de cholestase, photothérapie chez le nouveau-né.
+### 1. Diagnostic positif
 
-## VII- CONCLUSION
-L'ictère est un symptôme. La démarche repose sur deux questions : la bilirubine est-elle conjuguée ou non ? Les voies biliaires sont-elles dilatées ou non ? L'échographie est l'examen d'orientation.
+#### 1.1. CDD
+- **Manifestations cliniques** : coloration jaune des conjonctives, selles décolorées, …
+- ==Complications== (de la maladie causale)
+- **Fortuite** : lors d’un dosage de la bilirubine conjuguée
 
-@@explications
-## L'idée en mots simples
-La bilirubine est le déchet jaune des vieux globules rouges. Le foie la transforme pour pouvoir l'évacuer dans la bile. L'ictère apparaît dans trois situations : trop de déchets à traiter, un foie qui travaille mal, ou une sortie bouchée.
+#### 1.2. Examen clinique : syndrome de cholestase clinique
 
-## Le raisonnement en deux questions
-| Question | Réponse | Orientation |
-| Bilirubine conjuguée ? | Non | Hémolyse, maladie de Gilbert |
-| Bilirubine conjuguée ? | Oui | Foie ou voies biliaires |
-| Voies biliaires dilatées ? | Oui | Calcul, cancer du pancréas |
-| Voies biliaires dilatées ? | Non | Hépatite, cirrhose |
+##### 1.2.1. Interrogatoire
 
-## Pour retenir
-- Urines foncées et selles décolorées : la bile ne passe plus dans l'intestin.
-- Calcul : ça fait mal, puis fièvre, puis jaune. Cancer du pancréas : jaune sans douleur ni fièvre.
+**Le patient consulte généralement pour**
 
-## Les pièges
-- La bilirubine non conjuguée ne passe pas dans les urines : elles restent claires.
-- En cas de cholestase, la vitamine K n'est plus absorbée : le taux de prothrombine baisse sans que le foie soit insuffisant.
+- Coloration jaune des téguments et des muqueuses dont l’interrogatoire précisera : date de début, mode évolutif (permanent, fluctuant) ; mode d’installation (d’emblée intense ou intensité croissante avec ou sans rémission)
+- Urines foncées, mousseuses en « bière brune »
+- Selles ± décolorées blanc mastic et souvent graisseuses
+- Prurit généralisé et féroce, insomniant
 
-## Lien avec ton cours de L3
-Chapitres « Sémiologie des ictères » et « Explorations biochimiques du foie ».
+##### 1.2.2. Examen physique
+- **Technique** : l’examen doit se faire dans une salle calme, respectant l’intimité du patient, à la lumière du jour frisant
+- **Résultats**
+  - **Ictère**
+    - **Siège** : peau, conjonctives, face inférieure de la langue, faces internes des joues
+    - **Intensité** : légère (subictère) : mieux perçu à la lumière du jour qu’en éclairage artificiel, au niveau de la muqueuse conjonctivale, ou, ictère franc, intense et flamboyant, visible au niveau de la peau et des muqueuses
+  - ==Lésions de grattage== (liées au prurit)
+  - **Gros foie de cholestase** : indolore ou légèrement sensible à la pression, lisse, ferme sans être dur, régulier à bord inférieur mousse
+  - ==Grosse vésicule== appendue au bord inférieur du foie, solidaire de celui-ci lors des mouvements respiratoires (signe la nature néoplasique de l’ictère)
+
+*Loi de Courvoisier Terrier : ictère cholestatique + grosse vésicule = cancer de la tête du pancréas, du bas cholédoque, ou de l’ampoule de Vater*
+
+  - **Troubles en rapport avec la malabsorption des vitamines liposolubles**
+    - Syndrome hémorragique (Vit K)
+    - Ostéomalacie (Vit D)
+    - Troubles de la vision nocturne (Vit A)
+    - Troubles nerveux chez les enfants (Vit E)
+  - **Signes en rapport avec une hypercholestérolémie** : xanthomes sous cutanés = plaques jaunes souvent localisées au niveau des paupières (xanthélasma), face d’extension coudes, genou, fesses, plis de la paume des mains
+  - **TR** : doigtier revient souillé de selles décolorées
+
+#### 1.3. Biologie
+- **Dans le sang** : syndrome de cholestase avec
+  - Hyper bilirubinémie à prédominance conjuguée (BC > 5mg/L)
+  - ↑ PAL, ↑ GGT, ↑ 5’nucléotidase, ↑ cholestérol total
+  - Baisse du TP qui se normalise après injection de vitamine K : test de Köhler (+)
+- **Dans les urines** : présence de bilirubine conjuguée ; et peu ou pas d’urobilinogène
+- **Dans les selles** : peu ou pas de stercobilinogène
+
+### 2. Diagnostic différentiel
+- **Hypothyroïdie** : coloration jaune cireux
+- **Faux ictère par hypercarotinémie**
+- **Ictère hémolytique**
+  - Hémolyse aiguë : associe pâleur, ictère, douleurs abdominales ou lombaires, des urines rouges porto (hémoglobinurie), fièvre et hypotension artérielle
+  - Hémolyse chronique : pâleur, ictère ou subictère, splénomégalie avec des urines oranges (triade de Chauffard)
+- **Ictères à bilirubine libre non hémolytique**
+  - **Ictère physiologique du Nné** : ictère débutant 48h après la naissance et disparait en quelques jours sans aucune anomalie clinique ou biologique associée ?
+  - **Maladie de Gilbert** : autosomique dominante avec déficit partiel en UDP glucuronyltransférase
+    - **Maladie de Criggeer-Najar** : autosomique récessive avec déficit total en glucuronyltransférase
+
+### 3. Diagnostic étiologique
+
+#### 3.1. Enquête étiologique
+- **Interrogatoire**
+  - Le mode d’installation, l’évolution, les signes associées, l’existence d’une phase pré-ictérique
+  - Les antécédents personnels d’hépatite virale et statut vaccinal, de lithiase biliaire, notion de prise médicamenteuse, survenue au cours d’une grossesse
+  - Mode de vie : alcoolisme chronique, toxicomanie
+- **Examen physique**
+  - Recherche une AEG, les constantes (fièvre)
+  - Précise intensité de l’ictère, la taille, consistance, et sensibilité du foie (foie d’allure cirrhotique) et VB
+  - Signes de cholestase, d’IH, d’HTP
+  - Examen complet
+- **Paraclinique**
+  - **Biologie** : NFS, TP, Hémoculture, Albuminémie, protidémie, ASAT, ALAT, EPS, glycémie, urée, créat, marqueurs viraux des hépatites
+  - **Imagerie**
+    - **Échographie abdominale** : examen d’imagerie de 1ère intention, permet d’affirmer l’existence ou non d’une dilatation des VBIH et/ou VBEH, précise le siège de l’obstacle, précise la morphologie du foie, du pancréas, de la VB
+    - **TDM abdominale** : mêmes éléments diagnostiques que l’échographie pour l’exploration des VB, avec une meilleure sensibilité pour rechercher une lithiase de la VBP, des lésions tumorales hépatiques, compressives, pancréatiques
+    - **Bili-IRM** : très bonne visualisation des VBIH/EH, pancréatiques, mais pose un problème de coût et de disponibilité
+    - **Écho-endoscopie** : bonne exploration du pancréas, papille duodénale et VB
+  - **Biopsie hépatique** : à son intérêt lorsque la cause de l’ictère est intrahépatique, ne peut être effectuée qu’après avoir éliminé une dilatation des VBIH
+  - **CPRE**
+
+#### 3.2. Étiologies
+
+##### 3.2.1. Cholestases extra-hépatiques
+- **Lithiase du cholédoque**
+  - **Clinique** : tableau d’angiocholite aiguë lithiasique : urgence chirurgicale+++
+    - Triade de Charcot : succession dans l’ordre en 24-48h de douleurs à type de colique hépatique, fièvre, ictère cholestatique fluctuant
+    - Hépatomégalie de cholestase sans grosse vésicule
+  - **Paraclinique** : hyperleucocytose à PNN, syndrome de cholestase biologique, TP bas, hémocultures systématiques ; écho, TDM +++
+- **Cancer de la tête du pancréas**
+  - **Clinique** : ictère, sans rémission, non fébrile, AEG (amaigrissement +++), gros foie de cholestase avec grosse vésicule dite en « boule de billard »
+  - **Paraclinique** : syndrome de cholestase, marqueurs tumoraux Ca 19.9 ; écho et TDM +++ ; histologie après biopsie : ADK le plus souvent
+- **Ampullome vatérien**
+  - **Clinique** : Ictère cholestatique associé à un méléna ou rarement angiocholite
+  - **Paraclinique** : échographie : dilatation de la VBP et du canal de Wirsung mais sans obstacle visualisé ; écho-endoscopie + biopsie pose le diagnostic
+  - **Autres causes de cholestase extra-hépatique**
+    - Pancréatite chronique
+    - Cancer de la vésicule biliaire
+    - Cholangites sclérosantes
+    - Compression VBP par une tumeur de voisinage, par adénopathies tumorales
+    - Sténoses cicatricielles post-opératoires (chirurgie biliaire)
+    - Syndrome de Mirizzi
+    - Parasitoses hépatobiliaires
+
+##### 3.2.2. Cholestases intra-hépatiques
+- **D’origine hépatocytaire**
+  - ==Hépatite virale== (aiguë, chronique) dans sa forme cholestatique
+    - **Clinique** : 2 phases : pré-ictérique : avec triade de Caroli (céphalées, arthralgies, urticaire), et ictérique : ictère d’intensité variable, chute de la fièvre, les urines sont foncées, les selles décolorées
+    - **Biologie** : TA > 10 N, syndrome de cholestase, sérologie positive du virus responsable (hépatite B, C, A, D, ou E)
+  - **Hépatite toxique et médicamenteuse**
+  - **Cirrhose qu’elle que soit la cause**
+  - **Stéatoses hépatiques**
+  - **Par obstacle sur la VBIH**
+    - **Cancers du foie** : carcinome hépatocellulaire+++, cholangiocarcinome (VBIH), métastases
+    - **Granulomatose hépatique** : tuberculose, sarcoïdose
+    - **Cirrhose biliaire primitive** : femme de 40-60 ans, avec prurit + ictère + HSM ; à la biologie : cholestase marquée, dissociée, Ac anti-mitochondriaux
+  - **D’origine constitutionnelle** : cholestase idiopathique récurrente bénigne, syndrome de Rotor, maladie de Dubbin Johnson
+
+**NB : Cas particuliers de la femme enceinte** : cholestase gravidique intrahépatique : stéatose aiguë gravidique
+
+*Lire : KB ECN HGE 6ème édition, cours fac M1*

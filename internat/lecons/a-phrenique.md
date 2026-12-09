@@ -1,74 +1,111 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A1 NERF PHRENIQUE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ANATOMIE DESCRIPTIVE
-  II.1- Origine
-  II.2- Trajet : cervical, thoracique (droit et gauche)
-  II.3- Terminaison
-III- RAPPORTS
-IV- DISTRIBUTION
-V- ANATOMIE FONCTIONNELLE
-VI- APPLICATIONS CLINIQUES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  1. Origine
+  2. Trajet et rapports
+    2.1. Trajet cervical
+    2.2. Trajet thoracique
+  3. Terminaison
+III. LES BRANCHES DU NERF PHRÉNIQUE
+  1. Branches collatérales
+  2. Branches terminales
+    2.1. Le nerf phrénique droit
+    2.2. Le nerf phrénique gauche
+  3. Branches anastomotiques
+IV. VARIATION
+V. ANATOMIE FONCTIONNELLE
+VI. EXPLORATION : Radiologie, TDM, EMG
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-Le nerf phrénique est le ==nerf moteur du diaphragme==. C'est une ==branche du plexus cervical==, qui descend du cou au diaphragme à travers le ==médiastin==. Il est aussi ==sensitif== pour la plèvre, le péricarde et le péritoine diaphragmatique.
-### I.2- Intérêt
-- Anatomique : long trajet cervico-thoracique, ==asymétrique== à droite et à gauche.
-- Clinique : sa paralysie retentit sur la ==respiration== ; son irritation explique le ==hoquet== et les ==douleurs projetées à l'épaule==.
+## I. INTRODUCTION
 
-## II- ANATOMIE DESCRIPTIVE
-### II.1- Origine
-Racines ==C3, C4 et C5==, surtout ==C4==. Il naît au bord latéral du ==muscle scalène antérieur==, à hauteur du cartilage thyroïde. Un nerf phrénique accessoire, venu de C5, est fréquent.
-### II.2- Trajet
-#### II.2.1- Au cou
-il descend obliquement en bas et en dedans sur la ==face antérieure du scalène antérieur==, sous la lame prévertébrale du fascia cervical. À la base du cou, il passe entre l'==artère subclavière== en arrière et la ==veine subclavière== en avant, et croise l'==artère thoracique interne==.
+### 1. Définition
 
-#### II.2.2- Dans le thorax
-il descend dans le médiastin, ==en avant du hile pulmonaire==, entre la ==plèvre médiastinale== et le ==péricarde==, accompagné des ==vaisseaux péricardo-phréniques==.
-- ==À droite== : trajet plus court et vertical, le long de la ==veine cave supérieure==, de l'==atrium droit== puis de la veine cave inférieure ; il atteint le diaphragme près de l'==orifice de la veine cave inférieure==.
-- ==À gauche== : trajet plus long ; il croise la face gauche de la ==crosse de l'aorte==, en avant du nerf vague, puis descend sur le péricarde du ==ventricule gauche== jusqu'au diaphragme, près de la pointe du cœur.
-### II.3- Terminaison
-Au contact du diaphragme, il se divise en branches qui traversent le muscle et se distribuent surtout à sa ==face inférieure==. À droite, des rameaux rejoignent le ==plexus cœliaque== (rameaux ==phrénico-abdominaux==).
+Le nerf phrénique est un nerf pair et mixte destiné au diaphragme, à la plèvre, au péricarde, et au péritoine diaphragmatique
 
-## III- RAPPORTS
-- Au cou : en avant, le muscle ==sterno-cléido-mastoïdien==, la veine jugulaire interne, les artères cervicale transverse et supra-scapulaire ; en arrière, le scalène antérieur et le ==plexus brachial== en dehors.
-- Dans le thorax : la plèvre médiastinale en dehors, le péricarde en dedans ; à droite la veine cave supérieure, à gauche la crosse de l'aorte et le nerf vague, qui passe ==en arrière== du hile alors que le phrénique passe ==en avant==.
+### 2. Intérêt
+- **Physiologique** : rôle essentiel dans l’inspiration
+- **Anatomique** : rapports cervicaux et médiastinaux importants
+- **Pathologique** : paralysie (troubles de la respiration) irritation (hoquet)
+- **Exploration** : Radiologie, TDM, EMG
 
-## IV- DISTRIBUTION
-- Motrice : chaque nerf commande l'==hémi-diaphragme== de son côté.
-- Sensitive : ==péricarde==, plèvre médiastinale et diaphragmatique centrale, péritoine du dôme diaphragmatique, ==capsule du foie== et voies biliaires.
+## II. ANATOMIE DESCRIPTIVE
 
-## V- ANATOMIE FONCTIONNELLE
-Le diaphragme est le ==principal muscle inspiratoire== : sa contraction abaisse les coupoles et augmente le volume du thorax. La douleur venue des territoires du phrénique est ==projetée à l'épaule== (territoire de ==C4==).
+### 1. Origine
 
-## VI- APPLICATIONS CLINIQUES
-- ==Paralysie phrénique== : ==ascension d'une coupole== sur la radiographie, ==mouvement paradoxal== à la radioscopie (épreuve du reniflement) ; dyspnée si elle est bilatérale.
-- Causes : ==cancer bronchique== envahissant le médiastin, adénopathies, ==chirurgie cardiaque== et thoracique, ==bloc anesthésique interscalénique==, traumatisme du plexus, zona.
-- ==Lésion médullaire cervicale haute== (au-dessus de C3-C5) : arrêt respiratoire, ventilation assistée ou ==stimulation phrénique==.
-- ==Hoquet== rebelle : irritation du nerf ou du diaphragme.
-- ==Scapulalgie== révélatrice : cholécystite, ==abcès sous-phrénique==, ==hémopéritoine== (grossesse extra-utérine rompue), péricardite.
+Il nait principalement de la racine antérieure de C4 et accessoirement de C3 et C5
 
-## VII- CONCLUSION
-Nerf vital de la respiration issu de C4, le phrénique traverse le cou et le médiastin ; sa paralysie et ses douleurs projetées sont des signes d'orientation précieux.
+### 2. Trajet et rapports
 
-@@explications
-## L'idée en mots simples
-Le diaphragme est commandé depuis le cou parce qu'il s'est formé dans le cou chez l'embryon, puis il est descendu en emportant son nerf. C'est pour cela que la douleur du diaphragme se ressent à l'épaule : même racine C4.
+#### 2.1. Trajet cervical
+- Il descend quasi verticalement et répond
+  - **En arrière** : face antérieure du muscle scalène antérieur sur laquelle il repose, il est recouvert de la lame prévertébrale du fascia cervical
+  - ==En avant==, il est croisé par le ventre inférieur du muscle omohyoïdien, les artères cervicales transverses et supra scapulaire
+  - **Médialement** : veine jugulaire interne, nerf vague, artère carotide commune, ganglion cervical moyen, et la glande thyroïde qui repose sur la trachée
+  - **Latéralement** : plexus brachial
+- Il quitte le cou, en passant entre l’artère subclavière en arrière et la veine subclavière en avant
 
-## La phrase à retenir
-« C3, C4, C5 gardent le diaphragme en vie. » Une fracture du cou au-dessus de C3 empêche de respirer.
+**AC** : *En position per-opératoire, tête tournée du côté opposé, le nerf phrénique se projette sur une ligne unissant le quart médial de la clavicule et le milieu de la distance séparant le gonion et le milieu de la clavicule (Zeki-Zeren)*
 
-## Phrénique devant, vague derrière
-Dans le thorax, le phrénique passe devant le hile du poumon, le vague derrière. C'est une question classique de rapports.
+**AC** : *Le point cervical de la névralgie du phrénique se situe dans la petite fosse supraclaviculaire*
 
-## Les pièges
-- Le phrénique gauche croise la crosse de l'aorte en avant du vague.
-- Une coupole droite un peu plus haute que la gauche est normale (le foie) ; une différence de plus de 3 cm doit faire chercher une paralysie.
-- Douleur de l'épaule droite + fièvre après une chirurgie abdominale : pense à l'abcès sous-phrénique.
+#### 2.2. Trajet thoracique
 
-## Lien avec tes cours
-L1 S1 · Anatomie : « Diaphragme », « Topographie générale du thorax » ; M1 S7 · Pneumologie : « Tumeurs médiastinales ».
+Il chemine dans le médiastin antérieur entre plèvre et péricarde, accompagné des vaisseaux phréniques supérieurs
+
+- Le ==nerf phrénique droit==, plus court (21 cm) descend ± verticalement derrière la veine sous-clavière droite. Il répond en avant au péricarde recouvrant la face droite de l’atrium droit, médialement à la veine péricardiaco-phrénique droite et bord droit de la VCS, latéralement à l’artère péricardiaco-phrénique droite et bord médial du poumon droit
+- Le ==nerf phrénique gauche== plus oblique, plus superficiel, et plus long (24 cm), descend obliquement en avant, répondant médialement à la crosse de l’aorte, au nerf laryngé récurrent gauche, et à la veine péricardiaco-phrénique gauche, latéralement à l’artère péricardiaco-phrénique gauche, et bord médial du poumon gauche, en arrière au nerf vague gauche, en avant au péricarde recouvrant le ventricule gauche
+
+### 3. Terminaison
+
+il se termine à quelques cm de la face supérieure du diaphragme en donnant ses branches terminales : *cf. branches terminales*
+
+## III. LES BRANCHES DU NERF PHRÉNIQUE
+
+### 1. Branches collatérales
+- Rameaux thymiques
+- Rameaux pleuraux
+- Rameaux péricardiques
+- Rameaux pour la veine cave supérieure
+
+### 2. Branches terminales
+
+#### 2.1. Le nerf phrénique droit
+
+il se divise généralement à 3 cm en dehors de la ligne médiane en 3 rameaux
+
+- ==Rameau phrénico-abdominal antérieur==, grêle, destiné aux portions sternale et costale du diaphragme
+- ==Rameau phrénico-abdominal latéral==, destiné à la portion costale
+- ==Rameau phrénico-abdominal postérieur==, plus volumineux, innervant le pilier droit et s’anastomosant avec le plexus cœliaque (plexus solaire) formant le plexus diaphragmatique inférieur, qui présente des ganglions de Luska
+
+#### 2.2. Le nerf phrénique gauche
+
+il atteint le diaphragme plus en dehors à 7 cm de la ligne médiane. Il se divise de façon analogue, le rameau postérieur étant plus grêle, gagne le plexus cœliaque homolatéral (sans ganglions de Luska)
+
+### 3. Branches anastomotiques
+
+Il s’anastomose avec
+
+- Le nerf phrénique controlatéral : par une anastomose rétro-xiphoïdienne
+- Le nerf hypoglosse, par l’intermédiaire de C1 et la racine inférieure de l’anse cervicale
+- Les ganglions cœliaques
+
+## IV. VARIATION
+
+Un ==nerf phrénique accessoire== existe dans environ 1/3 des cas ; il se détache habituellement du nerf subclavier, parfois de la racine inférieure de l’anse cervicale
+
+## V. ANATOMIE FONCTIONNELLE
+- **Fonction motrice** : le nerf phrénique est avant tout le nerf moteur du diaphragme : nerf inspirateur principal ; par son action sur le diaphragme, il participe à la modulation de la pression intra-abdominale
+
+**AC** : *la paralysie d’un nerf phrénique entraine une immobilisation totale de l’hémi-diaphragme correspondant*, & *sa compression durant son trajet est responsable de hoquets réflexes*
+
+- **Fonction sensitive** : concerne la plèvre, le péricarde, et le péritoine diaphragmatique
+
+**AC** : *ceci expliquerait certaines douleurs scapulaires surtout droites, lors d’affections hépatiques ou péricardiques*
+
+## VI. EXPLORATION : Radiologie, TDM, EMG

@@ -1,92 +1,90 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A1 ARTERE CAROTIDE INTERNE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ANATOMIE DESCRIPTIVE
-  II.1- Origine
-  II.2- Trajet : segments cervical, pétreux, caverneux, cérébral
-  II.3- Terminaison
-  II.4- Calibre et particularités : sinus carotidien
-III- RAPPORTS SEGMENT PAR SEGMENT
-IV- DISTRIBUTION
-  IV.1- Branches collatérales
-  IV.2- Branches terminales
-  IV.3- Anastomoses
-V- APPLICATIONS CLINIQUES
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  1. Origine
+  2. Trajet et rapports
+  3. Terminaison
+III. BRANCHES COLLATÉRALES
+  1. Les branches de la partie pétreuse
+  2. Branches de la partie caverneuse
+  3. Branches de la partie cérébrale
+IV. ANASTOMOSES
+V. EXPLORATION
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-L'artère carotide interne est une des deux ==branches de bifurcation== de l'==artère carotide commune==. Elle est destinée à l'==encéphale== et à l'==orbite== : elle irrigue la plus grande partie des ==hémisphères cérébraux== et l'œil.
-### I.2- Intérêt
-- Anatomique : ==aucune branche au cou== ; trajet en baïonnette dans le crâne (==siphon carotidien==).
-- Clinique : la ==sténose athéromateuse de la bifurcation carotidienne== est une grande cause d'==AVC ischémique== ; les anévrismes de sa terminaison donnent des hémorragies méningées.
+## I. INTRODUCTION
 
-## II- ANATOMIE DESCRIPTIVE
-### II.1- Origine
-Au ==bord supérieur du cartilage thyroïde== (vertèbre C4), par bifurcation de la carotide commune.
-### II.2- Trajet
-- ==Segment cervical== : vertical, de la bifurcation à la base du crâne, dans l'==espace rétro-stylien==.
-- ==Segment pétreux== : dans le ==canal carotidien== du rocher, d'abord vertical puis horizontal, en avant et en dedans, jusqu'à l'apex du rocher.
-- ==Segment caverneux== : dans le ==sinus caverneux==, en forme de S couché : le ==siphon carotidien==.
-- ==Segment cérébral== : elle perfore la dure-mère en dedans du processus clinoïde antérieur et gagne la substance perforée antérieure.
-### II.3- Terminaison
-En dehors du ==chiasma optique==, sous la ==substance perforée antérieure==, en ==artère cérébrale antérieure== et ==artère cérébrale moyenne==.
-### II.4- Sinus carotidien
-L'origine de l'artère est dilatée : c'est le ==sinus carotidien==, qui contient des ==barorécepteurs== (nerf de Hering, branche du ==nerf glosso-pharyngien==). Le ==corps carotidien== (glomus), à la bifurcation, contient des ==chémorécepteurs==.
+### 1. Définition
 
-## III- RAPPORTS
-**Au cou**
-- Elle est dans la ==gaine carotidienne== avec la ==veine jugulaire interne== en dehors et le ==nerf vague== en arrière, entre les deux.
-- D'abord en arrière et en dehors de la carotide externe, elle passe ensuite en dedans d'elle ; le ==rideau stylien== (muscles stylo-pharyngien et stylo-glosse) les sépare.
-- En avant et en dehors : le muscle ==sterno-cléido-mastoïdien== ; elle est croisée par le ==nerf hypoglosse== et le ventre postérieur du digastrique.
-- En arrière : le ==ganglion cervical supérieur== du sympathique, les muscles prévertébraux.
-- En dedans : la paroi latérale du ==pharynx==, près de la loge amygdalienne.
+Branche de bifurcation postérieure de la carotide commune, destinée essentiellement à la vascularisation de l’encéphale, de l’organe de la vision, et de l’organe cochléo-vestibulaire
 
-**Dans le rocher** : la cochlée, la caisse du tympan, la ==trompe auditive== ; elle est entourée du plexus sympathique carotidien.
+### 2. Intérêt
+- **Physiologique** : vascularisation d’organes nobles
+- **Anatomo-chirurgical** : rapports cervicaux importants, polygone de Willis, abord chirurgical délicat
+- **Pathologique** : AVCI par sténose carotidienne, malformations, tumeurs, plaies…
+- **Exploration** : opacification radiologique est essentielle dans les pathologies tumorales et vasculaires du cerveau
 
-**Dans le sinus caverneux** : le ==nerf abducens (VI)== contre elle ; dans la paroi latérale, les nerfs III, IV, V1 et V2.
+## II. ANATOMIE DESCRIPTIVE
 
-**Dans le crâne** : le ==nerf optique== en dedans, le ==nerf oculomoteur== en dehors, le lobe temporal.
+### 1. Origine
 
-## IV- DISTRIBUTION
-### IV.1- Branches collatérales
-- Au cou : ==aucune==.
-- Dans le rocher : rameaux carotico-tympaniques.
-- Dans le sinus : rameaux pour l'hypophyse et la dure-mère.
-- Dans le crâne : ==artère ophtalmique== (dans le ==canal optique==, sous le nerf optique ; elle donne l'==artère centrale de la rétine==), ==artère communicante postérieure==, ==artère choroïdienne antérieure==.
-### IV.2- Branches terminales
-==Cérébrale antérieure== (face médiale de l'hémisphère) et ==cérébrale moyenne== (face latérale, noyaux gris centraux, capsule interne).
-### IV.3- Anastomoses
-- ==Polygone de Willis== avec le côté opposé et le système vertébro-basilaire.
-- Avec la carotide externe par l'artère ophtalmique et l'artère faciale (artère angulaire) : voie de ==suppléance== en cas d'occlusion.
+Nait au niveau de la partie haute de la région SCM, au niveau du bulbe de la carotide primitive qui se divise en carotide interne (qui est postérieure) et carotide externe (antérieure), à hauteur du bord inférieur de C4
 
-## V- APPLICATIONS CLINIQUES
-- ==Sténose carotidienne athéromateuse== : ==AIT==, ==cécité monoculaire transitoire== (amaurose fugace, par l'artère ophtalmique), AVC sylvien ; souffle cervical ; ==écho-Doppler== de dépistage ; ==endartériectomie== ou stent pour les sténoses serrées symptomatiques.
-- ==Dissection carotidienne== : douleur cervicale, ==syndrome de Claude Bernard-Horner==, puis AVC.
-- ==Anévrismes== : carrefour avec la communicante postérieure (paralysie du III), bifurcation ; ==hémorragie méningée==.
-- ==Fistule carotido-caverneuse== (traumatisme crânien) : ==exophtalmie pulsatile== avec souffle.
-- ==Massage sinocarotidien== : ralentit le cœur (tachycardie jonctionnelle), risqué chez le sujet âgé.
-- Plaies du cou et chirurgie amygdalienne : risque d'hémorragie grave ; la ligature de la carotide interne expose à l'hémiplégie.
+### 2. Trajet et rapports
 
-## VI- CONCLUSION
-Artère de l'encéphale et de l'œil, sans branche au cou, la carotide interne est surtout menacée à sa bifurcation : son exploration fait partie du bilan de tout AVC ischémique.
+L’ACI monte verticalement sur une longueur de 2 cm environ ; puis s’incline médialement pour atteindre les masses latérales de l’atlas, ensuite elle parcourt le canal carotidien et le sinus caverneux, avant de s’engager vers la région cérébrale : au total 4 parties
 
-@@explications
-## L'idée en mots simples
-La carotide commune se divise au cou en deux : l'externe nourrit la face et le cou, l'interne monte sans rien donner, traverse l'os du rocher puis le sinus caverneux, et arrive sous le cerveau où elle se divise.
+- **La partie cervicale** : répond
+  - **En avant** : ACE, os hyoïde, artère et veine faciale, artère linguale, artère thyroïdienne supérieure avec muscle thyrohyoïdien, les muscles : sternothyroïdien, et sternohyoïdien, le nerf XII le croise latéralement, d’avant en arrière
+  - **En arrière** : nerf vague, VJI, racine inférieure de l’anse cervicale, muscle scalène antérieur traversé par le nerf phrénique, muscle scalène moyen, muscle élévateur de la scapula, nerf XI, rachis cervical
+  - **Médialement** : elle est en rapport avec muscles constricteurs du pharynx, l’artère pharyngienne ascendante, le nerf laryngé supérieur, et la paroi pharyngienne
+  - **Latéralement** : VJI, racine supérieure de l’anse cervicale, ventre postérieur du digastrique, muscle stylohyoïdien, bord antérieur du SCM, muscle platysma, tissus sous-cutanés, peau
+- **La partie pétreuse**
+  - Située dans le canal carotidien, elle décrit un trajet sinueux, entourée du plexus veineux, et d’un plexus sympathique carotidien
+  - Elle émerge du canal carotidien et traverse la partie médiale du foramen déchiré, puis passe entre la lingula et le corps du sphénoïde
+  - Elle est successivement antéro-inférieure à la caisse du tympan et à la cochlée, inférieur au ganglion trigéminal, et médiale à la trompe auditive
+- **La partie caverneuse** : dans le sinus caverneux, elle monte en avant du processus clinoïde postérieur, puis s’incurve, et se redresse, elle est en contact latéralement avec les nerfs III, IV, VI, et ophtalmique
+- **La partie cérébrale** : en traversant le toit du sinus caverneux, elle répond
+  - Médialement : nerf et chiasma optiques
+  - Latéralement : processus clinoïde antérieur
 
-## Interne ou externe au cou ?
-Retiens « l'interne ne donne rien au cou ». Au bloc, une artère qui donne des branches au cou est la carotide externe.
+### 3. Terminaison
 
-## La plaque de la bifurcation
-Le sang tourbillonne à la bifurcation : l'athérome s'y dépose. Un morceau de plaque peut partir vers l'œil (perte brutale de la vue d'un œil, quelques minutes) ou vers le cerveau (AVC sylvien).
+Elle se termine dans l’espace sous arachnoïdien, en dedans de l’apophyse clinoïde antérieure en se divisant en ses branches terminales
 
-## Les pièges
-- L'artère ophtalmique naît dans le crâne, pas dans l'orbite.
-- Le VI est dans le sinus caverneux, au contact de la carotide : il est touché le premier par un anévrisme intracaverneux.
-- Le sinus carotidien (pression) et le corps carotidien (oxygène) sont deux structures différentes.
+- Artère cérébrale antérieure qui donne l’artère communicante antérieure
+- Artère cérébrale moyenne
+- Artère choroïdienne antérieure
+- Artère communicante postérieure
 
-## Lien avec tes cours
-L2 S4 · Neuro-anatomie : « Trigone carotidien », « Vascularisation du système nerveux central » ; M1 S7 · Chirurgie vasculaire.
+## III. BRANCHES COLLATÉRALES
+
+### 1. Les branches de la partie pétreuse
+- Artères carotido-tympaniques : pénètrent dans la caisse du tympan
+- Artère du canal ptérygoïdien : parcourt le canal homonyme
+
+### 2. Branches de la partie caverneuse
+- Branche basale de la tente du cervelet
+- Branche marginale de la tente du cervelet
+- Branche méningée
+- Branche du sinus caverneux
+- Artères hypophysaires inférieures et moyennes
+- Artère du ganglion trigéminal
+
+### 3. Branches de la partie cérébrale
+- Artère hypophysaire supérieure
+- Artère ophtalmique +++
+
+## IV. ANASTOMOSES
+- ==Avec l’ACI opposée== par les communicantes antérieures, les rameaux méningés
+- ==Avec la carotide externe== par : l’artère ophtalmique et la nasale interne
+- ==Avec le système vertébro-basilaire== par les communicantes postérieures
+
+## V. EXPLORATION
+- **Clinique** : auscultation à la recherche de souffles carotidiens signant une sténose carotidienne
+- **Paraclinique** : écho-Doppler, artériographie carotidienne, angio-TDM, angio-IRM

@@ -1,79 +1,195 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M3 EMN HYPOPITUITARISME » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- SIGNES
-  II.1- TDD : hypopituitarisme global de l'adulte (syndrome de Sheehan)
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Syndrome de Sheehan ou nécrose vasculaire hypophysaire du post-partum
+    1. Clinique
+    2. Paraclinique
+    3. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes selon le terrain
+    3. Formes étiologiques
+III. DIAGNOSTIC
+  1. Diagnostic positif : en cas de suspicion d’IAH, tous les axes doivent être explorés
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique : cf. formes étiologiques
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens
+  3. Indications
+  4. Surveillance du traitement
+  5. Prévention des accès aigus
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Hypopituitarisme== (insuffisance antéhypophysaire) : ==déficit d'une ou plusieurs hormones de l'antéhypophyse== (==corticotrope== ACTH, ==thyréotrope== TSH, ==gonadotrope== LH-FSH, ==somatotrope== GH, ==lactotrope== prolactine), par atteinte de l'==hypophyse== ou de l'==hypothalamus==.
-### I.2- Intérêt
-- Relativement rare ; en Afrique, le ==syndrome de Sheehan== (nécrose hypophysaire après une hémorragie de l'accouchement) reste une cause importante.
-- Gravité du ==déficit corticotrope== (insuffisance surrénale aiguë) ; tableau souvent ==insidieux== et méconnu.
-- Traitement ==substitutif à vie==, dans un ordre précis (==hydrocortisone avant lévothyroxine==).
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : syndrome de Sheehan
-- Antécédent d'==hémorragie grave du post-partum== avec choc et transfusion.
-- Signes révélateurs : ==absence de montée laiteuse== (agalactie), ==absence de retour de couches== (aménorrhée).
-- Tableau constitué, s'installant sur des mois ou des années :
-  - ==déficit gonadotrope== : ==aménorrhée==, baisse de la libido, ==dépilation axillaire et pubienne==, atrophie génitale ;
-  - ==déficit corticotrope== : ==asthénie==, hypotension orthostatique, ==hypoglycémies==, amaigrissement, nausées ; ==pâleur== (pas de mélanodermie, à la différence de l'insuffisance surrénale primaire) ;
-  - ==déficit thyréotrope== : frilosité, ralentissement, peau sèche, constipation, bradycardie ;
-  - ==déficit somatotrope== : asthénie, diminution de la masse musculaire, adiposité abdominale ;
-  - aspect général : ==pâleur « d'albâtre »==, peau fine, dépilation, ==sourcils raréfiés== ; anémie.
-- Biologie :
-  - ==cortisol de 8 heures bas== avec ==ACTH non élevée== ; test au Synacthène (déficit ancien), test d'hypoglycémie insulinique (référence) ;
-  - ==T4 libre basse avec TSH normale ou basse== (ne pas se fier à la TSH seule) ;
-  - ==œstradiol bas== (testostérone basse chez l'homme) avec ==LH-FSH non élevées== ;
-  - IGF-1 basse ; ==prolactine basse== (Sheehan) ;
-  - ==hyponatrémie==, hypoglycémie, anémie normochrome.
-- ==IRM hypophysaire== : ==selle turcique vide== (Sheehan ancien), recherche d'une tumeur.
-- ==Champ visuel== si tumeur (hémianopsie bitemporale).
+### 1. Définition
 
-### II.2- Formes cliniques
-- Formes ==partielles== (un ou deux axes) ; ==panhypopituitarisme== avec ==diabète insipide== (atteinte de la posthypophyse : polyurie-polydipsie ; surtout lésions hypothalamiques).
-- ==Formes aiguës== : ==apoplexie hypophysaire== (nécrose hémorragique d'un adénome : céphalée brutale, troubles visuels, ophtalmoplégie, insuffisance surrénale aiguë), décompensation à l'occasion d'un stress (==coma hypophysaire==).
-- Étiologies :
-  - ==tumeurs== : ==adénomes hypophysaires== (la plus fréquente chez l'adulte), ==craniopharyngiome== (enfant : retard de croissance, HTIC, troubles visuels), méningiomes, métastases ;
-  - ==vasculaires== : ==Sheehan==, apoplexie ;
-  - ==iatrogènes== : ==chirurgie== et ==radiothérapie== hypophysaire ou cérébrale ;
-  - ==traumatiques== (traumatismes crâniens), ==infiltratives== (sarcoïdose, histiocytose, hémochromatose), infectieuses (tuberculose, méningites), hypophysite auto-immune, génétiques (enfant : nanisme hypophysaire).
+Il s’agit d’une mise en défaut de tout ou partie de l’antéhypophyse, d’origine hypophysaire ou supra-hypophysaire, primitive, ou secondaire, entrainant un déficit sécrétoire périphérique
 
-## III- DIAGNOSTIC
-- Positif : clinique + ==hormones périphériques basses avec stimulines non élevées== ; IRM pour la cause.
-- Différentiel : ==insuffisance surrénale primaire== (ACTH élevée, mélanodermie), ==hypothyroïdie primaire== (TSH élevée), ménopause précoce (FSH élevée), ==anorexie mentale==, dénutrition, ==anémie== chronique.
+### 2. Intérêt
+- **Diagnostique** : symptomatologie clinique trompeuse, étiologies multiples dominées par le syndrome de Sheehan dans nos régions
+- **Pronostique** : grave pouvant mettre en jeu le PV en cas de décompensation aiguë
+- **Thérapeutique** : hormonothérapie substitutive + éducation thérapeutique fondamentale
 
-## IV- TRAITEMENT
-- Buts : substituer les déficits, traiter la cause, prévenir les décompensations.
-- ==Hydrocortisone== (15 à 25 mg/jour en 2 ou 3 prises) : ==en premier== ; doses ==doublées ou triplées en cas de stress== (fièvre, chirurgie) ; ==carte d'insuffisant surrénal== et éducation.
-- ==Lévothyroxine== ensuite (jamais avant l'hydrocortisone : risque d'insuffisance surrénale aiguë) ; surveillance par la ==T4 libre== (pas la TSH).
-- ==Œstroprogestatifs== (femme, jusqu'à l'âge de la ménopause) ou ==testostérone== (homme) ; inducteurs de l'ovulation (gonadotrophines) si désir de grossesse.
-- ==Hormone de croissance== (enfant ; adulte selon le cas) ; ==desmopressine== (diabète insipide).
-- Étiologique : ==chirurgie transsphénoïdale== (adénome), radiothérapie, agonistes dopaminergiques (prolactinome).
-- Urgence : décompensation aiguë : ==hydrocortisone intraveineuse== (100 mg), réhydratation, glucosé.
+## II. SIGNES
 
-## V- CONCLUSION
-- L'hypopituitarisme associe des déficits hormonaux multiples avec des hormones périphériques basses et des stimulines inadaptées ; le syndrome de Sheehan en est la forme typique après une hémorragie du post-partum.
-- Le traitement substitutif à vie commence toujours par l'hydrocortisone, avec éducation du patient pour les situations de stress.
+### A. TDD : Syndrome de Sheehan ou nécrose vasculaire hypophysaire du post-partum
 
-@@explications
-## L'idée en mots simples
-L'hypophyse est le « chef d'orchestre » des glandes : elle commande la thyroïde, les surrénales, les ovaires et la croissance. Si elle est détruite (par exemple après une grosse hémorragie d'accouchement), toutes ces glandes s'arrêtent.
+#### 1. Clinique
 
-## Le cas d'école
-Une femme qui a beaucoup saigné à l'accouchement n'a pas eu de lait, n'a jamais revu ses règles, est fatiguée, pâle, frileuse et a perdu ses poils : syndrome de Sheehan.
+##### 1.1. Phase de début
 
-## Les pièges
-- La TSH peut être normale : dose la T4 libre.
-- Toujours l'hydrocortisone avant la lévothyroxine.
-- Pâleur (et non peau noircie) : l'atteinte est hypophysaire, pas surrénalienne.
+Le début est insidieux, il s’agit généralement d’une femme qui au décours d’un accouchement très hémorragique présente : une analactie (absence de montée laiteuse), et une absence de retour de couches
 
-## Lien avec tes cours
-L3 S5 · Sémiologie endocrinienne : « Sémiologie de l'antéhypophyse », « Hypocorticismes » ; M2 S10 · Gynécologie-obstétrique : « Hémorragies du post-partum immédiat » ; L2 S3 · Biochimie hormonale : « Exploration des hormones surrénaliennes ».
+##### 1.2. Phase d’état
+
+Installation d’une insuffisance antéhypophysaire globale avec une femme présentant un visage inexpressif, juvénile, avec une élocution lente et monotone et une pâleur marquée surtout nette au niveau des zones foncées avec dépigmentation des aréoles mammaires, et des muqueuses génitales
+
+- **Insuffisance gonadique**
+  - Aménorrhée sans bouffée de chaleur
+  - Perte de la libido avec frigidité
+  - Atrophie vulvo-vaginale, des seins, et de l’utérus
+  - Chute des poils pubiens et axillaires
+- **Insuffisance thyroïdienne** : signes d’hypométabolisme (asthénie, apathie, indifférence, bradypsychie, bradycinésie, constipation, bradycardie, frilosité…), signes cutanés (dépilation, peau sèche, fine, atrophique) sans myxœdème
+- **Insuffisance corticotrope** : asthénie (physique, psychique, et sexuelle), hypotension artérielle, troubles digestifs, manifestations hypoglycémiques, pas de mélanodermie (Addison blanc), ni d’amaigrissement
+- **Insuffisance somatotrope** : passe souvent inaperçu, caractérisée par une diminution de la masse maigre, donc de la force musculaire, graisse abdominale, fatigue, inattention, dépressions
+
+#### 2. Paraclinique
+
+##### 2.1. Biologie
+- **Dosages hormonaux**
+  - **Axe hypophyso-gonadotrope**
+    - Œstradiol ↓, progestérone ↓, FSH ↓, LH ↓
+    - Test à la LH-RH (-)
+  - **Axe hypophyso-thyréotrope**
+    - T3L ↓, T4L ↓, TSHus ↓
+    - Test à la TRH (-)
+  - **Axe hypophyso-corticotrope**
+    - Cortisolémie ↓, CLU ↓, ACTH dans la sang ↓
+    - Test à la CRF (-)
+  - **Axe somatotrope**
+    - GH ↓, IGF-1 ↓
+    - Tests de stimulation (-)
+- **Autres examens biologiques**
+  - GAJ ↓
+  - NFS : anémie avec hyperéosinophilie
+
+##### 2.2. Imagerie : IRM hypophysaire
+- **Phase aiguë** : augmentation du volume de l’hypophyse, hétérogène ne prenant pas le contraste
+- **Phase avancée** : aspect de selle turcique vide
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : constantes, examen clinique complet
+- **Paraclinique** : dosages hormonaux, GAJ
+
+##### 3.2. Modalités évolutives
+- Favorable sous hormonothérapie substitutive avec régression des troubles observés
+- Ailleurs survenue de complications
+  - **Insuffisance antéhypophysaire aiguë** : résultante de 2 facteurs simultanés : effondrement de la sécrétion hormonale antéhypophysaire, et un stress de forte intensité
+  - **Coma hypophysaire** : emprunte sa symptomatologie à la défaillance surrénalienne et au coma myxœdémateux, il s’agit donc d’un coma calme, profond, flasque, sans SLN ; avec une hypoglycémie pouvant être marquée, et une hyponatrémie de dilution par SIADH
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- Forme dissociée : ne touche qu’un seul axe hormonal : corticotrope, thyréotrope ou gonadotrope
+- Panhypopituitarisme : IAH globale + déficit post hypophysaire (ADH : diabète insipide central)
+- Formes à manifestations hypoglycémiques isolées, récurentes et ± sévères
+
+#### 2. Formes selon le terrain
+- **Insuffisance anté hypophysaire (IAH) de l’enfant**
+  - Nanisme hypophysaire de type harmonieux
+  - Âge statural < âge osseux < âge réel
+  - Cassure de la courbe de croissance dès 1 an
+  - Fonctions supérieures habituellement normales
+  - Diagnostic parfois plus tardif à l’adolescence devant un impubérisme
+- **IAH de l’homme** : impuissance, baisse de la libido, atrophie testiculaire, changement de la voix (faible à tonalité féminine)
+- **IAH du sujet âgé** : signes trompeurs
+  - Tableau neuropsychique, digestif ou musculaire
+  - Hypoglycémies ou hyponatrémies rebelles aux rééquilibrations ioniques
+  - Tableau d’allure démentielle ou dépressive avec des chutes à répétition
+
+#### 3. Formes étiologiques
+- **Atteintes hypophysaires**
+  - Causes tumorales : adénome hypophysaire sécrétant ou non sécrétant, cancer de l’hypophyse (rare), tumeurs non endocrines (méningiomes, gliomes, métastases)
+  - Causes iatrogènes : chirurgie et radiothérapie hypophysaire
+  - Causes infectieuses : tuberculose, syphilis, mycose, brucellose
+  - Causes traumatiques : traumatisme crânien, chirurgie hypophysaire…
+  - Maladies systémiques : sarcoïdose, amylose, hémochromatose…
+  - Causes auto-immunes : hypophysite auto-immune
+  - Déficits hormonaux congénitaux isolés : absence de cellules gonadotropes, somatotropes, et corticotropes, syndrome de Kallemann et Morsier
+  - Anomalies du développement : aplasie ou hypoplasie hypophysaire
+  - Causes idiopathiques
+- **Atteintes supra hypophysaires**
+  - Craniopharyngiome : tumeur non secrétante → syndrome tumoral avec calcification au niveau de la selle turcique
+  - Autres tumeurs : gliome, glioblastomes, astrocytome, méningiome…
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif : en cas de suspicion d’IAH, tous les axes doivent être explorés
+- Insuffisance corticotrope : signes d’hypocorticisme sans mélanodermie : « Addison blanc » + cortisolémie ↓ + ACTH ↓ et moins stimulable
+- Insuffisance thyréotrope : signes d’hypothyroïdie sans myxœdème : « hypothyroïdie à peau fine » + T4L et TSH ↓
+- Insuffisance gonadotrope : signes d’hypogonadisme + œstradiol ↓ (femme), ou testostérone ↓ (homme) ; LH et FSH ↓ et moins stimulables
+- Insuffisance somatotrope : IGF1 ↓, GH moins stimulable
+- Insuffisance lactotrope : prolactinémie ↓ et non stimulable
+
+### 2. Diagnostic différentiel
+- **Pseudo-panhypopituitarisme**
+  - Associe plusieurs déficits endocriniens, liés à une atteinte des glandes périphériques notamment dans le cadre de poly endocrinopathies AI : Addison, Hashimoto, ménopause précoce
+  - Dans ce cas, stimulines hypophysaires sont élevées, il existe auto-Ac spécifiques
+- **Anorexie mentale** : contexte psychique particulier, perte de l’appétit, amaigrissement, anomalies hormonales spécifiques
+
+### 3. Diagnostic étiologique : cf. formes étiologiques
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Substitution des déficits hormonaux
+- Prévention d’une décompensation aiguë
+- Traitement étiologique
+
+### 2. Moyens
+- **Moyens médicamenteux**
+  - **Hormones glucocorticoïdes** : hydrocortisone ± Fludrocortisone
+  - **Hormones thyroïdiennes** : T4 ou Lévothyroxine (Levothyrox®)
+  - **Hormones gonadiques**
+    - Chez la femme : œstradiol percutané + progestatif J10-J25 ; pilule œstroprogestative : 1cp / j pendant 21 jours
+    - Chez l’homme : testostérone retard : 250 mg IM pendant 3 semaines
+  - **Hormones de croissance** : essentiellement chez l’enfant : 0,5 – 7 UI/kg/semaine IM
+  - **Adjuvants** : RAM, ATB, solutés hydro-électrolytiques, vasopressine
+  - **Chirurgie** : adénomectomie, hypophysectomie
+  - **Radiothérapie**
+
+### 3. Indications
+- **En dehors de la phase aiguë**
+  - **Déficit corticotrope**
+    - Hydrocortisone en moyenne 30 mg/j repartie en 2 prises matin et midi (adulte) ; ~ 15 mg/m2 de surface corporelle enfant
+    - Fludrocortisone si déficit en minéralocorticoïde démontré
+  - **Déficit thyroïdien** : prise orale de LT4 : 100-150 υg/24h (adulte), 3-9υg/kg/24h (enfant)
+  - **Déficit gonadotrope** : oestroprogestatifs (femme), testostérone (homme)
+- **Insuffisance antéhypophysaire aiguë ou coma pituitaire**
+  - Compensation des pertes hydriques par perfusion de SS 9/1000, de soluté glucosé avec éventuelle supplémentation en NaCl
+  - Compensation du déficit hormonal
+    - Hydrocortisone continu IV 200mg/ 24h (adulte), ~ 10 mg/kg/24h (enfant)
+    - LT4 50 υg/24h avec 100-500 υg IV comme dose de charge
+  - Réchauffement si hypothermie
+  - Maintien /restauration de la liberté des voies aériennes, au besoin par ventilation assistée
+- **Traitement étiologique** : identification + traitement cause dans la mesure du possible
+
+### 4. Surveillance du traitement
+- L’appréciation de l’équilibre thérapeutique repose sur les données cliniques étayées par des mesures biologiques simples
+- Mesures du taux plasmatique de T4, de la testostéronémie, échographies et mesures du taux de 17b œstradiol plasmatique, normalisation de l’IGF 1 plasmatique
+
+### 5. Prévention des accès aigus
+- Éducation parfaite du patient
+- Port d’une carte mentionnant diagnostic et traitement avec sa posologie
+- Régime alimentaire normalement salé avec proscription des diurétiques si insuffisant corticotrope
+
+*Lire : Cours Pr A. Leye & Internat Ndongo*

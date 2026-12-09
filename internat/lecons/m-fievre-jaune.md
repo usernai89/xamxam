@@ -1,82 +1,192 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M3 I FIEVRE JAUNE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Épidémiologie
-II- SIGNES
-  II.1- TDD : forme commune de l'adulte non vacciné
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Typhus amaril = hépatonéphrite aiguë hémorragique isolée
+    1. Incubation
+    2. Phase de début
+    3. Phase d’état
+    4. Évolution
+  B. Formes cliniques
+    1. Formes inapparentes
+    2. Formes frustes
+    3. Formes suraiguës
+    4. Formes atypiques
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens symptomatiques +++
+    1.3. Indications
+  2. Traitement préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Fièvre jaune== : ==arbovirose== due au ==virus amaril== (==Flavivirus==, à ARN), transmise par des moustiques du genre ==Aedes==, réalisant dans sa forme typique une ==hépatonéphrite hémorragique==.
-### I.2- Intérêt
-- ==Endémo-épidémique== en Afrique intertropicale et en Amérique du Sud ; épidémies urbaines meurtrières.
-- ==Grave== : létalité de 20 à 50 % des formes ictériques ; ==aucun traitement spécifique==.
-- ==Vaccin== très efficace ; maladie à ==déclaration obligatoire== soumise au ==Règlement sanitaire international==.
-### I.3- Épidémiologie
-- Réservoir : ==singes== (et moustiques, par transmission transovarienne).
-- Cycles : ==selvatique== (singes, Aedes forestiers ; contamination de l'homme en forêt), ==intermédiaire== (zones d'émergence de savane humide), ==urbain== (interhumain, par ==Aedes aegypti==, moustique domestique piquant le jour).
-- Le Sénégal est en zone d'endémie (vaccination dans le programme élargi).
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : forme commune de l'adulte non vacciné
-- ==Incubation== : 3 à 6 jours, silencieuse.
-- ==Phase rouge== (invasion, 3 à 4 jours) : début ==brutal== : ==fièvre à 40 °C==, frissons, ==céphalées==, ==myalgies==, ==lombalgies== (« coup de barre »), nausées, vomissements ; ==faciès vultueux==, yeux injectés, langue rouge ; ==pouls dissocié== (signe de Faget).
-- ==Rémission== trompeuse de quelques heures (au 3e-4e jour).
-- ==Phase jaune== (état) : reprise de la fièvre avec :
-  - ==ictère== d'intensité variable (hépatite cytolytique) ;
-  - ==syndrome hémorragique== : ==vomissements noirs== (vomito negro), méléna, épistaxis, gingivorragies, purpura ;
-  - ==atteinte rénale== : ==albuminurie massive==, oligurie puis ==anurie== ;
-  - troubles neurologiques (agitation, délire, coma), collapsus.
-- Biologie : ==cytolyse hépatique majeure== (ASAT supérieures aux ALAT), hyperbilirubinémie, ==baisse du TP== et des facteurs de coagulation, thrombopénie, ==insuffisance rénale==, leucopénie.
-- Évolution : ==décès== entre le 6e et le 10e jour (coma, choc, hémorragies, anurie) ou guérison sans séquelle avec ==immunité définitive==.
+### 1. Définition
 
-### II.2- Formes cliniques
-- Formes ==inapparentes== et ==frustes== (pseudo-grippales) : les plus fréquentes, surtout en zone d'endémie.
-- Formes ==suraiguës== (fulminantes, mortelles en 3 jours), formes hémorragiques pures, rénales, nerveuses.
-- Formes de l'enfant, de la femme enceinte.
+Arbovirose due au virus amaril (famille des flaviviridae et au genre flavivirus), à tropisme hépatorénal. C’est une anthropozoonose très contagieuse, à déclaration obligatoire, transmise à l’homme par piqûre d’un moustique femelle du genre Aedes et Haemagogus
 
-## III- DIAGNOSTIC
-- Positif :
-  - arguments : séjour en zone d'endémie, ==absence de vaccination==, tableau d'hépatonéphrite hémorragique fébrile ;
-  - confirmation (laboratoire de référence : Institut Pasteur de Dakar) : ==RT-PCR== sur le sang dans les premiers jours, ==sérologie IgM== (ELISA) à partir du 5e jour, isolement viral ; histologie hépatique post-mortem (nécrose médiolobulaire, corps de Councilman).
-- Différentiel : ==paludisme grave==, ==hépatites virales== fulminantes, ==leptospirose== ictéro-hémorragique, ==fièvres hémorragiques virales== (Ebola, Lassa, Crimée-Congo, vallée du Rift), ==dengue== grave, fièvre typhoïde, septicémies, intoxications.
+### 2. Intérêt
+- **Épidémiologique** : PSP par le risque épidémique (1 cas confirmé = épidémie)
+- **Diagnostique** : laboratoire de référence (P4)
+- **Pronostique** : urgence médicale, grave par sa létalité élevée++, aux complications nombreuses et redoutables (choc hémorragique, DMV)
+- **Thérapeutique** : essentiellement préventif (vaccination++ : ciblé par le PEV), sa PEC est purement symptomatique
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Soutenir les fonctions vitales== ; protéger l'entourage ; prévenir.
-### IV.2- Moyens
-- ==Symptomatique== uniquement, en réanimation : réhydratation, équilibre hydroélectrolytique, antipyrétique (==paracétamol== avec prudence ; ==pas d'aspirine ni d'AINS==), transfusions et plasma frais, ==épuration extrarénale==, traitement du choc, protection gastrique.
-- ==Isolement sous moustiquaire== du malade (éviter la contamination des Aedes).
-- ==Déclaration== immédiate.
-### IV.3- Prévention
-- ==Vaccination== : vaccin vivant atténué (==souche 17D==), une injection, protection à partir du ==10e jour==, ==à vie== ; dès 9 mois ; inscrit sur le ==certificat international== ; contre-indications : nourrisson de moins de 6 mois, ==immunodépression==, allergie à l'œuf, grossesse (sauf épidémie).
-- ==Lutte antivectorielle== : destruction des ==gîtes larvaires== péridomestiques (eaux stagnantes, pneus, récipients), insecticides ; protection contre les piqûres.
-- ==Riposte== aux épidémies : vaccination de masse, surveillance.
+## II. SIGNES
 
-## V- CONCLUSION
-- La fièvre jaune est une arbovirose grave, évoluant en deux phases (rouge puis jaune) vers une hépatonéphrite hémorragique.
-- Sans traitement spécifique, elle est parfaitement prévenue par un vaccin unique et par la lutte contre Aedes aegypti.
+### A. TDD : Typhus amaril = hépatonéphrite aiguë hémorragique isolée
 
-@@explications
-## L'idée en mots simples
-Un virus transmis par un moustique qui pique le jour. D'abord une grosse fièvre avec le visage rouge, puis, après une fausse amélioration, le foie et les reins lâchent : jaunisse, saignements (vomissements noirs), plus d'urines.
+#### 1. Incubation
 
-## Pour retenir
-Rouge → rémission → jaune. Ictère + hémorragies + albuminurie.
+silencieuse et dure 3-6 jours
 
-## Les pièges
-- En zone d'endémie, on pense d'abord au paludisme : fais la goutte épaisse, mais demande le statut vaccinal.
-- Pas d'aspirine (saignements).
-- Un seul cas confirmé est une alerte de santé publique : déclaration et vaccination autour.
+#### 2. Phase de début
 
-## Lien avec tes cours
-M1 S8 · Maladies infectieuses et tropicales : « Arboviroses », « Fièvres hémorragiques virales en Afrique » ; L3 S6 · Virologie : « Arbovirus ».
+d’une extrême brutalité, terrasse littéralement le malade avec
+
+- **Signes fonctionnels**
+  - **Syndrome algique** : céphalées intenses en ==coup de marteau==, lombalgies en ==coup de barre lombaire==
+  - **Troubles digestifs** : nausées/ vomissements
+- **Signes généraux** : fièvre à 39 - 40°C, ==frissons==
+
+#### 3. Phase d’état
+
+##### 3.1. Phase rouge ou phase virémique
+- **Signes fonctionnels** : exacerbation des signes fonctionnels
+- **Signes généraux** : fièvre à 40ºC avec légère dissociation du pouls = ==signe de FAGET==
+- **Signes physiques**
+  - **Syndrome congestif** : ==masque amaril== : faciès vultueux, conjonctives injectées, lèvres et paupières œdématiées, langue rouge vif avec haleine fétide
+  - **Syndrome hépatique (±discret)**
+    - Foie de volume normal
+    - **Syndrome hémorragique discret** : épistaxis, gingivorragies
+    - **Signes nerveux** : agitation, délire nocturne
+  - **Syndrome rénal** : oligurie avec urines rares et foncées, albuminurie (+)
+
+##### 3.2. Phase de rémission trompeuse ou « mieux de la mort »
+- Trompeuse, survient inconstamment vers la fin du ==3ème jour== et n’excède pas 24 heures
+- T° normale et régression tableau précédent : ==« mieux être avant la mort »==
+
+##### 3.3. Phase jaune : phase d’hépatonéphrite hémorragique
+- **Signes fonctionnels** : troubles digestifs accentués (vomissements, épigastralgies atroces), soif intense
+- **Signes généraux** : réapparition de la fièvre à 40°C avec dissociation nette du pouls, et AEG (asthénie, anorexie, amaigrissement)
+- **Signes physiques**
+  - **Syndrome hépatique**
+    - **Encéphalopathie** : prostration, confusion, convulsions, coma
+    - ==Ictère cutanéo-muqueux== d’intensité variable masqué par la congestion tégumentaire et réapparait lorsqu’on efface l’érythème par la pression du doigt (==signe de la tâche==)
+    - **Syndrome hémorragique profus** : purpura, hémorragies digestives (hématémèse faite de sang noirâtre = ==vomito negro==, méléna), hémorragies uro-génitales
+  - **Syndrome rénal** : oligoanurie
+
+**CAT en urgence**
+
+  - Hospitalisation
+  - Mise en condition : 2VVP, SU, SNG, oxygénothérapie adaptée à la saO2
+  - Isolement sous moustiquaire
+  - Déclaration de suspicion
+  - Bilan paraclinique : GSRh, bilan hépatique, bilan rénal
+  - Remplissage/ Transfusion isogroupe isorhésus
+- **Biologie**
+  - **Hémogramme** : normale
+  - **Signes d’atteinte hépatique**
+    - Cytolyse : transaminases élevées
+    - Insuffisance hépatocellulaire : baisse du TP, du facteur V, test de Köhler (-)
+    - Hyperbilirubinémie conjuguée
+  - **Signes d’atteinte rénale**
+    - Augmentation créatininémie
+    - Protéinurie massive, cylindrurie, hématurie
+
+#### 4. Évolution
+
+##### 4.1. Éléments de surveillance
+- **Cliniques** : syndrome algique, syndrome hémorragique, constantes, examen complet
+- **Paracliniques** : NFS, fonction rénale, fonction hépatique
+
+##### 4.2. Modalités évolutives
+- ==Évolution favorable== vers la guérison sans séquelle et immunité définitive
+- ==Évolution défavorable== peut se faire vers la mort entre J4-J11
+  - Choc hémorragique
+  - Coma hépatique
+  - Coma urémique
+
+### B. Formes cliniques
+
+#### 1. Formes inapparentes
+
+asymptomatiques, purement sérologiques, + fréquentes
+
+#### 2. Formes frustes
+
+fièvre isolée, ictère ou tableau pseudo-grippal ou de perturbations des épreuves fonctionnelles hépatiques ou rénales
+
+#### 3. Formes suraiguës
+
+mortelles en 2-3 jours
+
+#### 4. Formes atypiques
+
+atteintes viscérales dissociées ou inhabituelles (myocardites, encéphalites)
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Épidémiologie** : absence de vaccination, séjour en zone d’endémie, notion de cas similaire ou d’épidémie
+- **Clinique** : hépatonéphrite aiguë fébrile ; fièvre ictéro-hémorragique
+- **Paraclinique**
+  - **Éléments d’orientation**
+    - Signes biologiques d’hépatonéphrite
+    - PBH + histologie : ==corps de Councillman==
+  - **Éléments de certitude** : laboratoire P3 : Institut Pasteur de Dakar++
+    - **Diagnostic direct** : isolement de virus dans le sang : culture, PCR, RT-PCR
+    - **Diagnostic indirect** : recherche Ac type Ig M par ELISA, hémagglutination, fixation du complément
+
+### 2. Diagnostic différentiel
+- **Autres Fièvres hémorragiques** : Virus Ebola, Crimée-Congo, Dengue, Fièvre de la vallée du Rift… Le diagnostic biologique avec isolement du virus redresse le diagnostic
+- **Hépatite fulminans** : virale, toxique : encéphalopathie hépatique, syndrome hémorragique, baisse importante du TP
+- **Paludisme grave** : critères OMS palu grave ; GE positive à Plasmodium falciparum
+- **Autres** : fièvre typhoïde compliquée, méningococcémie, leptospiroses, rickettsioses
+
+### 3. Diagnostic étiologique
+- **Germe** : virus à ARN
+  - **Famille** : Flaviviridae
+  - **Genre** : Flavivirus
+  - **Espèce** : virus amaril
+- **Réservoirs de virus** : Singe, Homme, Moustique
+- **Mode de contamination** : transcutané par piqure de moustiques (vecteur et réservoir)
+  - Aedes (Afrique)
+  - Haemagogus (Amérique du Sud)
+- **Hôtes réceptifs** : sujets non vaccinés, certaines professions
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Maintenir les fonctions vitales
+- Éviter/ traiter les complications
+
+#### 1.2. Moyens symptomatiques +++
+- Repos au lit
+- AA-AP (paracétamol : 60mg/kg/24h en 3 prises), antiémétiques (Dompéridone), anticonvulsivants (diazépam, phénobarbital)
+- Administration de vitamine K : 20 mg/j
+- Antibiotiques (bêta-lactamines, macrolides) si surinfections
+- Solutés de réhydratation et électrolytes : SRO, Ringer lactate, SSI, SGI
+- Transfusion sanguine (sang frais ou plasma de convalescent)
+- Hémodialyse
+
+#### 1.3. Indications
+- Repos strict
+- Malade isolé sous moustiquaire imprégnée d’insecticides
+- Traitement symptomatique incluant (transfusion si hémorragies ; hémodialyse si IR)
+- Respect des mesures de protection individuelle
+
+### 2. Traitement préventif
+- Maladie sous surveillance épidémiologique : à déclaration obligatoire
+- Lutte anti vectorielle : destruction des gîtes larvaires, larvicides, pulvérisation insecticides
+- Vaccination +++ vaccin antiamaril avec contrôle sanitaire aux frontières : souche 17D Rockfeller en SC ; inclus dans le PEV à partir de 9 mois

@@ -1,91 +1,115 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B2 N MECANISMES DE CONCENTRATION DE L'URINE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- RAPPEL : LE NÉPHRON ET SES PERMÉABILITÉS
-III- LE GRADIENT OSMOTIQUE CORTICO-PAPILLAIRE
-  III.1- Mise en évidence
-  III.2- Système multiplicateur à contre-courant : l'anse de Henlé
-  III.3- Système échangeur : les vasa recta
-  III.4- Rôle de l'urée
-IV- MODIFICATIONS DE L'OSMOLALITÉ LE LONG DU TUBULE
-  IV.1- Formation d'une urine concentrée
-  IV.2- Formation d'une urine diluée
-V- RÉGULATION HORMONALE
-  V.1- Hormone antidiurétique
-  V.2- Aldostérone et autres facteurs
-VI- EXPLORATION ET PATHOLOGIE
-VII- CONCLUSION
+I. GÉNÉRALITÉS
+  1. Définition
+  2. Intérêt
+  3. Rappels anatomiques
+II. MÉTHODES D’ÉTUDE
+III. GRADIENT OSMOTIQUE CORTICO-MÉDULLAIRE
+  1. Création du GOCM
+    1.2 Rôle de l’urée dans le GOCM
+IV. MULTIPLICATION ET MAINTIEN DU GOCM
+  1. Dans l’anse de Henlé
+  2. Dans les vasa recta
+V. ROLE DES TUBULES DISTAUX
+VI. APPLICATIONS PATHOLOGIQUES
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- Capacité du rein à produire une urine plus ==concentrée== (hyperosmotique) que le plasma, ou au contraire plus ==diluée==, pour maintenir l'==osmolalité plasmatique== constante (environ ==285 mOsm/kg==).
-### I.2- Intérêt
-- Permet d'==économiser l'eau== quand l'apport est faible : survie en milieu chaud (Sahel).
-- Clinique : ==diabète insipide==, ==hyponatrémies==, ==déshydratations==, insuffisance rénale.
+## I. GÉNÉRALITÉS
 
-## II- RAPPEL : LE NÉPHRON
-- ==Tube proximal== : réabsorption ==isotonique== (environ 65 % de l'eau).
-- ==Branche descendante de l'anse== : ==perméable à l'eau==.
-- ==Branche ascendante== : ==imperméable à l'eau==, réabsorbe le NaCl (==cotransporteur Na-K-2Cl==).
-- ==Tube collecteur== : perméabilité à l'eau ==variable== selon l'ADH ; il traverse la médullaire jusqu'à la papille.
+### 1. Définition
 
-## III- LE GRADIENT OSMOTIQUE CORTICO-PAPILLAIRE
-### III.1- Mise en évidence
-- Par ==microcryoscopie== de coupes de rein : osmolalité de ==300 mOsm/kg== dans le cortex, jusqu'à ==1 200 mOsm/kg== à la ==papille==.
-### III.2- Système multiplicateur à contre-courant
-- Les deux branches de l'anse sont parallèles et le liquide y circule en ==sens opposé==.
-- La branche ascendante pompe le NaCl vers l'interstitium sans laisser sortir l'eau : à chaque niveau, une petite différence (environ 200 mOsm) se crée entre les deux branches.
-- La branche descendante perd de l'eau vers cet interstitium concentré ; le liquide se concentre en descendant.
-- Ce petit effet, répété le long de l'anse, est ==multiplié== : gradient vertical très important ; d'autant plus que l'anse est ==longue== (néphrons juxta-médullaires).
-### III.3- Système échangeur : les vasa recta
-- Capillaires en épingle à cheveux, à ==débit lent==, parallèles aux anses : ils nourrissent la médullaire ==sans dissiper le gradient== (échange passif à contre-courant).
-### III.4- Rôle de l'urée
-- L'==urée== quitte le tube collecteur médullaire (sous l'effet de l'ADH) et s'accumule dans l'interstitium : elle fournit environ la ==moitié== de l'osmolalité papillaire.
+Ensemble des mécanismes permettant de maintenir à un niveau constant la ==pression osmotique== du milieu intérieur par l’élimination soit d’une urine hyper, iso ou hypotonique
 
-## IV- MODIFICATIONS DE L'OSMOLALITÉ
-- Sortie du tube proximal : 300 mOsm/kg ; bas de l'anse : jusqu'à 1 200 ; sortie de la branche ascendante : environ ==100 mOsm/kg== (urine diluée).
-### IV.1- Urine concentrée
-- En présence d'==ADH==, le tube collecteur devient perméable : l'eau sort vers l'interstitium hyperosmotique ; l'urine atteint jusqu'à ==1 200 mOsm/kg==, volume faible (==antidiurèse==).
-### IV.2- Urine diluée
-- Sans ADH, le tube collecteur reste ==imperméable== : l'urine diluée dans la branche ascendante est éliminée telle quelle, jusqu'à ==50 mOsm/kg==, volume abondant (==diurèse aqueuse==).
+### 2. Intérêt
+- **Physiologique** : homéostasie du milieu intérieur
+- **Pathologies** : perturbations dans certaines pathologies : néphropathies tubulaires, diabète insipide, SIADH
+- **Exploration** : test de restriction ou de surcharge hydrique, administration d’ADH
 
-## V- RÉGULATION HORMONALE
-### V.1- Hormone antidiurétique
-- ==Vasopressine== : peptide de 9 acides aminés, synthétisé par les noyaux ==supra-optiques== et ==paraventriculaires== de l'hypothalamus, stocké dans la ==posthypophyse==.
-- Action : fixation sur les ==récepteurs V2== du tube collecteur → AMP cyclique → insertion des ==aquaporines 2== dans la membrane apicale.
-- Sécrétion stimulée par :
-  - la ==hausse de l'osmolalité plasmatique== (==osmorécepteurs== : une hausse de 1 à 2 % suffit) ;
-  - l'==hypovolémie== et l'hypotension (barorécepteurs : baisse de plus de 10 %) ;
-  - nausées, douleur, stress, certains médicaments.
-- Freinée par l'hypo-osmolalité et l'==alcool==.
-- La ==soif== complète la régulation.
-### V.2- Aldostérone et autres facteurs
-- L'==aldostérone== réabsorbe le sodium du tube collecteur ; le ==débit tubulaire==, le flux médullaire et l'apport en protéines (urée) modulent aussi la concentration.
+### 3. Rappels anatomiques
 
-## VI- EXPLORATION ET PATHOLOGIE
-- Exploration : ==osmolalité urinaire== et plasmatique, densité urinaire, ==test de restriction hydrique== suivi du test à la desmopressine.
-- ==Diabète insipide central== (défaut d'ADH) : ==polyurie== hypotonique, ==polydipsie== ; corrigé par la ==desmopressine==.
-- ==Diabète insipide néphrogénique== (insensibilité du rein : lithium, hypercalcémie, hypokaliémie).
-- ==Sécrétion inappropriée d'ADH== (SIADH) : ==hyponatrémie== avec urines concentrées.
-- ==Insuffisance rénale chronique== : perte du pouvoir de concentration (isosthénurie, nycturie) ; ==diurétiques de l'anse== (suppression du gradient).
+Chaque rein humain possède plus d’un million de néphrons qui constituent ses unités structurales et fonctionnelles. Les néphrons sont composés d’un glomérule qui filtre le sang et d’un petit tube, ou tubule rénal (TCP, AH, TCD, TC). Il existe 2 types de néphrons
 
-## VII- CONCLUSION
-- Le rein concentre ou dilue l'urine grâce au gradient cortico-papillaire créé par l'anse de Henlé et à l'ADH qui règle la perméabilité du tube collecteur.
-- Ce mécanisme explique les polyuries et les dysnatrémies.
+- **Les néphrons corticaux (85%)** : courts dans le cortex, associés aux capillaires péritubulaires
+- **Les néphrons juxta-médullaires (15%)** : longs et associés à des capillaires spéciaux appelés vasa recta (longs vaisseaux droits s’enfonçant profondément dans la médulla)
 
-@@explications
-## L'idée en mots simples
-Le rein fabrique, au fond de la médullaire, une zone très salée. L'urine finale traverse cette zone dans le tube collecteur. Si l'ADH ouvre les « portes à eau » du tube, l'eau sort vers la zone salée : l'urine devient concentrée. Sans ADH, les portes restent fermées : l'urine reste diluée.
+Les reins possèdent donc trois microcirculations capillaires distinctes : les ==capillaires glomérulaires== dans le cortex, les ==capillaires péritubulaires== dans le cortex, et les ==vasa recta== dans la médullaire
 
-## L'anse en deux phrases
-La branche descendante laisse sortir l'eau, la branche ascendante laisse sortir le sel. Comme elles sont côte à côte, l'effet s'additionne de haut en bas : c'est le contre-courant.
+## II. MÉTHODES D’ÉTUDE
 
-## Les pièges
-- L'ADH agit sur l'eau, pas sur le sodium.
-- Les vasa recta ne créent pas le gradient, ils le conservent.
-- Une polyurie avec urines très diluées : pense au diabète insipide ou à la potomanie ; avec urines riches en glucose : diabète sucré.
+clairance osmolaire et clairance de l’eau libre : *cf. cours clairances*
 
-## Lien avec tes cours
-L1 S2 · Physiologie : « Fonction tubulaire » ; L3 S5 : « Polyurie, oligurie, anurie » ; M2 S10 · Néphrologie : « Dysnatrémies ».
+## III. GRADIENT OSMOTIQUE CORTICO-MÉDULLAIRE
+
+### 1. Création du GOCM
+
+Au départ, il existe une iso-osmolarité dans tous les segments du tubule et dans le milieu interstitiel
+
+- **Le cotransport Na+K+2Cl-**
+  - Le Na+ est réabsorbé sans eau au niveau de la BALH vers l’interstitium par co-transport Na+K+2Cl-, ce qui augmente l’osmolarité de l’interstitium
+  - Pour équilibrer le milieu interstitiel, l’eau est réabsorbée sans Na+ dans la
+
+BDAH selon un gradient osmotique. C’est l’effet élémentaire transversal
+
+- **Autres facteurs qui interviennent dans la genèse de ce gradient**
+  - Réabsorption passive de NaCl au niveau de la branche ascendante fine de l’AH
+  - Transport actif d’ions du TC vers l’interstitium
+  - Diffusion passive d’urée du TC vers l’interstitium
+  - Réabsorption très faible d’eau par rapport aux substances dissoutes
+
+→ Ces mécanismes entrainent une augmentation minime de l’osmolarité de l’interstitium ==(400 mOsmol/ L)== par rapport à celle du tubule ==(200 mOsmol/ L)==
+
+#### 1.2 Rôle de l’urée dans le GOCM
+
+Elle participe à 40% à l’hyperosmolarité interstitielle ; 40% de l’urée filtrée est réabsorbée par le TCP. BALH, TCD, et TC cortical sont imperméables à l’urée. L’ADH favorise la réabsorption d’eau dans le tube collecteur ce qui entraine une augmentation de la concentration de l’urée
+
+L’urée diffuse par gradient de concentration vers l’interstitium au niveau du TC médullaire L’urée repasse dans l’AH, le TCD, et les TC c’est la recirculation de l’urée
+
+## IV. MULTIPLICATION ET MAINTIEN DU GOCM
+
+### 1. Dans l’anse de Henlé
+- L’anse de Henlé est disposé en U, avec les urines qui circulent en sens inverse entre les 2 branches constituant un système à contre-courant
+- Le Na+ est réabsorbé au niveau de la BALH vers l’interstitium par co-transport Na+K+2Cl-, le liquide isoosmotique continue d’arriver par le TCP et pousse la colonne liquidienne du tubule. Les étapes d’ajout d’ions et d’égalisation se succèdent, et au totale ==osmolarité interstitium = 1200-1400 mOsmol/ L==
+
+- La réabsorption continuelle de NaCl dans la BAL AH, et l’arrivée continuelle de NaCl du TCP est appelée ==contre-courant multiplicateur==
+
+### 2. Dans les vasa recta
+
+Les vasa recta, disposés parallèlement à l’anse de Henlé, forment un boucle à contre-courant, le ==débit sanguin y est faible==. Ils contribuent au ==maintien du gradient cortico-médullaire==
+
+- **Au niveau de la BD des vasa recta** : sortie d’eau et entrée de solutés
+- **Au niveau de la BA des vasa recta** : entrée d’eau et sortie de solutés
+- ==Au sommet des vasa recta==, leur osmolarité est identique à l’interstitium
+
+**NB** : *le bas débit des vasa recta est nécessaire au maintien du gradient ; ainsi toute augmentation du débit entraine une diminution de la capacité de concentration des urines* ==Les vasa recta sont alors des== ==échangeurs à contre-courant==
+
+## V. ROLE DES TUBULES DISTAUX
+
+Les tubules distaux interviennent sur la concentration des urines grâce à l’ADH
+
+- **Nature et sécrétion** : hormone peptidique produit dans l’hypothalamus, puis stocké dans la posthypophyse, libérée dans la circulation au besoin
+- **Mode d’action**
+  - Agit surtout sur le tube collecteur en entrainant une réabsorption d’eau pure → urines de petit volume et concentrées
+  - En son absence, pas de réabsorption d’eau mais réabsorption de Na+ → urines de grand volume et peu concentrées
+- **Régulation** : dépend de 2 facteurs principaux
+  - ==La pression osmotique==, par l’intermédiaire des ==osmorécepteurs hypothalamiques== : ↑ pression osmotique → sécrétion d’ADH
+  - ==Le volume circulant==, par l’intermédiaire des ==volorécepteurs de l’oreillette gauche== : distension OG → libération du facteur atrial natriurétique, → sécrétion d’ADH ↓
+
+## VI. APPLICATIONS PATHOLOGIQUES
+- **Néphropathies tubulaires** : entrainent une anomalie de concentration urinaire par altération tubulaire
+- **Diurèse osmotique** : syndrome polyuro-polydipsique lié à la présence d’une substance osmotiquement active qui empêche la création du GOCM
+- ==Diabète insipide : néphrogénique== (insensibilité du rein à l’ADH), ==neurogénique== (défaut de sécrétion). Dans tous les, urines abondantes insuffisamment concentrées
+- **SIADH**
+
+**Annexe**
+
+| Segment | Perméabilité à l’eau | Perméabilité passive Na+ | Perméabilit é à l’urée | Transport actif de Na+ |
+| --- | --- | --- | --- | --- |
+| BD AH | ++++ | + | + | 0 |
+| Partie mince anse ascendante | 0 | + | + | 0 |
+| Partie épaisse anse ascendante | 0 | 0 | 0 | ++++ Na+K+2Cl- |
+| Partie initiale tube distal | 0 | 0 | 0 | ++ Na+Cl- |
+| Partie finale tube distal | 0 ++ si ADH | 0 | 0 | + Si aldostérone |
+| Tube collecteur | 0 ++ si ADH | 0 | ++ si ADH |   |

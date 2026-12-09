@@ -1,107 +1,126 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B3 INSULINE ET SES EFFETS PHYSIOLOGIQUES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- CARACTÉRISTIQUES DE L'INSULINE
-  II.1- Nature et structure
-  II.2- Biosynthèse
-  II.3- Transport et catabolisme
-III- RÉGULATION DE LA SÉCRÉTION
-  III.1- Mécanisme de la sécrétion par le glucose
-  III.2- Facteurs de stimulation
-  III.3- Facteurs d'inhibition
-IV- MÉCANISME D'ACTION : LE RÉCEPTEUR
-V- EFFETS PHYSIOLOGIQUES
-  V.1- Sur le métabolisme glucidique
-  V.2- Sur le métabolisme lipidique
-  V.3- Sur le métabolisme protidique
-  V.4- Autres effets
-VI- EXPLORATION
-VII- APPLICATIONS PHYSIOPATHOLOGIQUES
-VIII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. NATURE ET MÉTABOLISME
+  1. Nature
+    1.1. Structure
+    1.2. Corps actif
+  2. Métabolisme
+    2.1. Biosynthèse
+    2.2. Métabolisme intermédiaire
+    2.3. Catabolisme
+III. EFFETS PHYSIOLOGIQUES DE L’INSULINE
+  1. Mode d’action cellulaire
+  2. Actions
+IV. RÉGULATION DE LA SÉCRÉTION D’INSULINE
+  1. Facteurs stimulants
+  2. Facteurs inhibiteurs
+V. APPLICATIONS
+  1. Application pathologiques
+  2. Applications thérapeutiques
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Insuline== : hormone ==polypeptidique== sécrétée par les ==cellules bêta des îlots de Langerhans== du pancréas ; c'est la ==seule hormone hypoglycémiante== de l'organisme.
-### I.2- Intérêt
-- Hormone ==anabolisante== qui assure le stockage des nutriments après les repas.
-- Clinique : ==diabète sucré== (fréquent), ==hypoglycémies==, ==insulinothérapie==.
+## I. INTRODUCTION
 
-## II- CARACTÉRISTIQUES
-### II.1- Nature et structure
-- ==51 acides aminés== en deux chaînes : ==chaîne A== (21) et ==chaîne B== (30), reliées par ==deux ponts disulfure==.
-### II.2- Biosynthèse
-- ==Préproinsuline== → ==proinsuline== (dans le réticulum endoplasmique) → clivage dans l'appareil de Golgi en ==insuline + peptide C==, libérés en quantités égales.
-- Stockée dans des ==granules== avec du zinc.
-### II.3- Transport et catabolisme
-- Libérée dans la ==veine porte== : environ ==50 %== dégradée dès le premier passage dans le ==foie== ; le reste par le rein.
-- ==Demi-vie courte== (environ 5 minutes).
-- Le ==peptide C==, peu dégradé par le foie, est un marqueur de la ==sécrétion endogène==.
+### 1. Définition
 
-## III- RÉGULATION DE LA SÉCRÉTION
-### III.1- Mécanisme
-- Le ==glucose== entre dans la cellule bêta par ==GLUT2==, est phosphorylé par la ==glucokinase== (capteur du glucose) ; la hausse de l'==ATP== ferme les ==canaux potassiques ATP-dépendants== → ==dépolarisation== → entrée de ==calcium== → ==exocytose== des granules.
-- Sécrétion ==biphasique== : pic précoce (granules prêts) puis phase prolongée.
-### III.2- Stimulation
-- ==Glucose== (principal), ==acides aminés== (arginine, leucine), acides gras.
-- ==Incrétines== digestives : ==GLP-1== et GIP : un glucose oral stimule plus l'insuline qu'un glucose intraveineux (==effet incrétine==).
-- ==Nerf vague== (acétylcholine), glucagon.
-- Médicaments : ==sulfamides hypoglycémiants== (ferment les canaux potassiques).
-### III.3- Inhibition
-- ==Adrénaline== et noradrénaline (récepteurs alpha-2) : stress, effort.
-- ==Somatostatine==, jeûne, hypoglycémie, diazoxide.
+L’insuline est une hormone polypeptidique, hypoglycémiante, sécrétée par les cellules β des ilots de Langhérans du pancréas
 
-## IV- MÉCANISME D'ACTION
-- ==Récepteur membranaire à activité tyrosine kinase== : autophosphorylation, puis cascades :
-  - voie de la ==PI3-kinase== : effets métaboliques (translocation de ==GLUT4==) ;
-  - voie des ==MAP-kinases== : effets sur la croissance.
+### 2. Intérêt
+- **Physiologique** : seule hormone hypoglycémiante, rôle essentiel dans la régulation de la glycémie
+- **Pathologies** : diabète sucré, hypoglycémie
+- **Exploration** : dosage de la glycémie, insulinémie, peptide C
+- **Thérapeutique** : insulinothérapie dans le diabète sucré, hyperkaliémie
 
-## V- EFFETS PHYSIOLOGIQUES
-### V.1- Métabolisme glucidique : effet hypoglycémiant
-- ==Entrée du glucose== dans le ==muscle== et le ==tissu adipeux== (==GLUT4==).
-- Stimule la ==glycogénogenèse== (glycogène synthase) et la ==glycolyse==.
-- Freine la ==glycogénolyse== et la ==néoglucogenèse== hépatiques.
-### V.2- Métabolisme lipidique
-- Stimule la ==lipogenèse== et le stockage des triglycérides (lipoprotéine lipase).
-- Freine la ==lipolyse== (lipase hormono-sensible) et la ==cétogenèse==.
-### V.3- Métabolisme protidique
-- ==Anabolisant== : entrée des acides aminés, ==synthèse protéique== ; freine le catabolisme.
-### V.4- Autres effets
-- ==Entrée du potassium== dans les cellules (pompe Na+/K+) : hypokaliémie.
-- Croissance cellulaire ; rétention de sodium.
-- Ses effets s'opposent à ceux des hormones ==hyperglycémiantes== (==glucagon==, ==adrénaline==, ==cortisol==, ==hormone de croissance==).
+## II. NATURE ET MÉTABOLISME
 
-## VI- EXPLORATION
-- ==Glycémie== à jeun, ==hyperglycémie provoquée par voie orale==.
-- ==Insulinémie== et ==peptide C== ; index d'insulinorésistance ; ==épreuve de jeûne== (insulinome).
-- Hémoglobine glyquée (HbA1c) pour le suivi du diabète.
+### 1. Nature
 
-## VII- APPLICATIONS PHYSIOPATHOLOGIQUES
-- ==Diabète de type 1== : ==carence absolue== en insuline (destruction auto-immune des cellules bêta) ; risque d'==acidocétose== (lipolyse et cétogenèse non freinées).
-- ==Diabète de type 2== : ==insulinorésistance== et insulinopénie relative ; obésité.
-- ==Insulinome== : hypoglycémies avec insuline et peptide C élevés (==triade de Whipple==).
-- Hypoglycémie par ==injection d'insuline== : peptide C ==bas==.
-- Traitement de l'==hyperkaliémie== par insuline et glucose ; ==insulinothérapie== (surveiller la kaliémie).
+#### 1.1. Structure
 
-## VIII- CONCLUSION
-- L'insuline, seule hormone hypoglycémiante, fait entrer et stocker les nutriments ; sa sécrétion est commandée surtout par le glucose.
-- Son déficit ou la résistance à son action définissent les diabètes.
+Hormone polypeptidique de PM 6000 daltons, avec 4 structures
 
-@@explications
-## L'idée en mots simples
-L'insuline est la clé qui ouvre les cellules au sucre après un repas. Elle dit à l'organisme : « on range ». Sans elle, le sucre reste dans le sang et l'organisme brûle ses graisses à toute vitesse, ce qui produit des corps cétoniques (acidocétose).
+- ==Structure primaire== (structure antigénique) : 2 chaines polypeptidiques : chaine A possède 21 AA et un pont disulfure intrachaine A6-A11, chaine B possède 30 AA ; les 2 chaines sont reliées par 2 ponts disulfures interchaines : A7-B7 et A20-B19
+- **Structure secondaire** : hélicoïdale ; la chaine A étant enroulée à gauche, la chaine B à droite
+- **Structure tertiaire** : mal connue
+- ==Structure quaternaire== (forme de stockage) : résulte de la polymérisation des molécules d’insuline par le zinc (6 insulines pour 1zinc)
 
-## La cellule bêta, un détecteur de sucre
-Plus de glucose → plus d'ATP → les canaux potassiques se ferment → la cellule se dépolarise → le calcium entre → l'insuline sort. Les sulfamides ferment directement ces canaux.
+#### 1.2. Corps actif
 
-## À quoi sert le peptide C
-Il sort en même temps que l'insuline du patient. Une hypoglycémie avec insuline haute et peptide C bas fait penser à une injection d'insuline (accident, geste volontaire) ; avec peptide C haut, à un insulinome.
+c’est l’insuline elle-même (sans transformation préalable)
 
-## Les pièges
-- L'insuline fait entrer le potassium dans les cellules : surveiller la kaliémie sous insuline.
-- Le cerveau et le foie captent le glucose sans insuline (GLUT1, GLUT2, GLUT3) ; muscle et graisse en ont besoin (GLUT4).
-- Une seule hormone baisse la glycémie, plusieurs la montent.
+### 2. Métabolisme
 
-## Lien avec tes cours
-L1 S2 · Biochimie : « Glycolyse », « Métabolisme énergétique » ; L2 S4 · Physiologie : « Pancréas endocrine » ; M2 S9 · Endocrinologie ; M1 S8 · Réanimation : « Acidocétose diabétique ».
+#### 2.1. Biosynthèse
+
+##### 2.1.1. Lieu
+
+cellules β des ilots de Langhérans du pancréas
+
+##### 2.1.2. Précurseur : préproinsuline
+
+##### 2.1.3. Étapes de synthèse : schéma général de la synthèse des protéines
+- **Formation de la préproinsuline** : transcription du gène de l’insuline situé sur le bras court du chromosome 11 → ARNm dont la traduction dans le ribosome → préproinsuline (peptide signal + peptide C + chaines A et B)
+- **Formation de la proinsuline** : la préproinsuline est conduit dans le REG où des enzymes protéolytiques coupent le peptide signal → proinsuline
+- **Formation de l’insuline** : la proinsuline est conduite dans l’appareil de Golgi où des endopeptidases vont libérer l’insuline et le peptide C de façon équimolaire qui seront stockés dans les vésicules matures
+- **Polymérisation de l’insuline** : par le zinc
+
+#### 2.2. Métabolisme intermédiaire
+- **Sécrétion** : par exocytose selon 2 modes : continu (maintenant le niveau constant pendant toute la journée), en réponse à un stimulus (exemple : apport alimentaire)
+- **Transport sanguin** : insuline circule libre dans le sang ; la notion de forme libre active et forme liée aux protéines et inactive, est très controversée
+- **Dosage**
+  - **Méthodes** : biologique, radioimmunologique, dosage par dilution isotopique en spectrométrie de masse (technique récente)
+  - **Résultat** : insulinémie : 2-20 υUI/ L
+
+#### 2.3. Catabolisme
+- **Dégradation** : essentiellement hépatique
+- **Élimination** : urinaire, cependant excrétion faible car une grande partie réabsorbée par le tubule
+- ==Demi==-==vie== : ~ 4 min
+
+## III. EFFETS PHYSIOLOGIQUES DE L’INSULINE
+
+### 1. Mode d’action cellulaire
+
+l’insuline se fixe sur son récepteur membranaire entrainant l’autophosphorylation du récepteur activant l’activité tyrosine kinase du récepteur qui déclenche une cascade de réactions responsables des actions de l’insuline
+
+### 2. Actions
+- **Actions sur le métabolisme glucidique** : seule hormone hypoglycémiante de l’organisme, agit par glycogénogenèse (+), glycolyse (+), néoglucogenèse (-), glycogénolyse (-), augmentation de la pénétration cellulaire du glucose par recrutement des GLUT 4
+- **Actions sur le métabolisme lipidique**
+  - Lipogenèse (+) : synthèse de TG, synthèse d’AG et leur transport vers le tissu adipeux par la lipoprotéine lipase
+  - Lipolyse (-)
+- **Actions sur le métabolisme protidique**
+  - Synthèse des protéines (+) : augmentation de la perméabilité membranaire des AA dans le foie et le muscle
+  - Protéolyse (-) et inhibe donc l’uréogenèse
+- **Autres effets**
+  - Diminue le taux d’AMPc intracellulaire (qui active la glycogénolyse par stimulation de la protéine-kinase)
+  - Favorise l’entrée de potassium dans la cellule (utilisation insuline dans le traitement des hyperkaliémies)
+  - Favorise la croissance en synergie avec la GH
+
+## IV. RÉGULATION DE LA SÉCRÉTION D’INSULINE
+
+### 1. Facteurs stimulants
+- Glucose : stimulus direct et spécifique de l’insulinosécrétion
+- Certains acides aminés essentiels : leucine, alanine, lysine, arginine
+- Les corps cétoniques
+- Facteurs hormonaux : GH, glucagon, GIP, hormones thyroïdiennes…
+- Facteurs nerveux : système parasympathique (stimulation du X)
+
+### 2. Facteurs inhibiteurs
+- Facteurs chimiques ou humoraux : Adrénaline, Somatostatine
+- Facteurs nerveux : système sympathique
+
+## V. APPLICATIONS
+
+### 1. Application pathologiques
+- Les hypoglycémies par hyperinsulinisme (insulinome…)
+- Le diabète sucré
+  - DT1 : insulinopénie absolue
+  - DT2 : insulinorésistance → insulinopénie relative
+
+### 2. Applications thérapeutiques
+- Insulinothérapie utilisée d’emblée dans le traitement du diabète de type I, et dans la phase avancée (insulinopénie relative) du diabète de type 2
+- Insuline utilisée dans le traitement des hyperkaliémies

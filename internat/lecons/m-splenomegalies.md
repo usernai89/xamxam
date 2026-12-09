@@ -1,78 +1,141 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M2 H SPLENOMEGALIES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- DIAGNOSTIC POSITIF
-III- DIAGNOSTIC DIFFÉRENTIEL
-IV- DIAGNOSTIC ÉTIOLOGIQUE
-  IV.1- Enquête étiologique
-  IV.2- Causes infectieuses et parasitaires
-  IV.3- Hypertension portale
-  IV.4- Causes hématologiques
-  IV.5- Maladies de système et de surcharge
-V- CONDUITE À TENIR ET TRAITEMENT
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. DIAGNOSTIC POSITIF
+  1. Circonstances de découverte
+  2. Examen clinique
+  3. Examens complémentaires
+III. DIAGNOSTIC DE GRAVITÉ
+IV. DIAGNOSTIC DIFFÉRENTIEL
+V. DIAGNOSTIC ÉTIOLOGIQUE
+  1. Enquête étiologique
+  2. Principales étiologies
+    2.1. Infectieuses
+    2.2. Hématologiques
+    2.3. Hypertension portale : Splénomégalie + CVC abdominale + Ascite
+    2.4. Autres
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Splénomégalie== : ==augmentation du volume de la rate==, qui devient ==palpable== (une rate normale ne l'est pas, sauf chez certains enfants et sujets maigres).
-### I.2- Intérêt
-- Signe ==très fréquent== en zone tropicale (==paludisme==, bilharziose, drépanocytose).
-- ==Toute splénomégalie est pathologique== et impose une enquête étiologique.
-- Risques : ==hypersplénisme==, ==rupture==, infarctus.
+## I. INTRODUCTION
 
-## II- DIAGNOSTIC POSITIF
-- Circonstances : pesanteur ou douleur de l'==hypochondre gauche==, découverte d'examen, complication.
-- ==Palpation== : malade en décubitus dorsal puis latéral droit, main à plat, de la fosse iliaque gauche vers le rebord costal, en inspiration profonde : masse de l'hypochondre gauche, ==superficielle==, ==mobile à la respiration==, à ==bord antérieur crénelé==, dont on ne peut accrocher le pôle supérieur.
-- Percussion : matité (traversant la ligne axillaire).
-- Mesure : débord sous-costal en centimètres ; ==classification de Hackett== (stades 0 à 5 : de non palpable à la rate atteignant la fosse iliaque).
-- ==Échographie== : confirme (grand axe > 12-13 cm), précise l'homogénéité, les signes d'hypertension portale.
+### 1. Définition
+- Augmentation anormale du volume de la rate qui devient palpable à l’examen clinique (exception faite pour le nouveau-né et le nourrisson)
+- Toute rate de plus de 14 cm de grand axe à l’échographie ou à la TDM
 
-## III- DIAGNOSTIC DIFFÉRENTIEL
-- ==Gros rein gauche== (contact lombaire, barré par la sonorité colique, pas de bord crénelé).
-- ==Tumeur de l'angle colique gauche==, de la ==queue du pancréas==, de l'estomac, de la surrénale ; ==lobe gauche du foie== hypertrophié ; kyste ou tumeur du mésentère.
+### 2. Intérêt
+- **Épidémiologique** : fréquence élevée
+- **Diagnostique** : le diagnostic est facile, essentiellement clinique ; ses étiologies sont multiples
+- **Pronostique** : grave par ses complications : rupture, infarctus ; pronostic sombre dans certaines étiologies
 
-## IV- DIAGNOSTIC ÉTIOLOGIQUE
-### IV.1- Enquête étiologique
-- Interrogatoire : âge, origine, séjours en zone d'endémie, ==fièvre==, alcool, antécédents d'hépatite, d'ictère, d'anémie, cas familiaux.
-- Examen : ==fièvre==, ==adénopathies==, ==hépatomégalie==, signes d'==hypertension portale== (ascite, circulation collatérale), d'insuffisance hépatocellulaire, ==pâleur==, ==ictère==, purpura, souffle cardiaque.
-- Examens de première intention : ==numération-formule avec frottis== et réticulocytes, ==goutte épaisse==, VS, CRP, bilan hépatique, ==échographie abdominale== ; puis selon l'orientation : hémocultures, sérologies, électrophorèse de l'hémoglobine et des protéines, myélogramme, biopsie.
-### IV.2- Causes infectieuses et parasitaires
-- ==Paludisme== : accès aigus ; ==paludisme viscéral évolutif== de l'enfant ; ==splénomégalie palustre hyperréactive== (grosse rate, IgM très élevées, anticorps antipalustres à taux élevé, réponse au traitement prolongé).
-- ==Bilharziose hépato-splénique==, ==leishmaniose viscérale== (kala-azar : fièvre anarchique, pâleur, pancytopénie), trypanosomiase.
-- Bactériennes : ==fièvre typhoïde==, ==septicémies==, ==endocardite==, ==tuberculose==, brucellose, abcès splénique.
-- Virales : ==mononucléose infectieuse==, ==VIH==, hépatites, CMV.
-### IV.3- Hypertension portale
-- ==Cirrhose== (post-hépatitique, alcoolique), ==bilharziose==, thrombose porte ou splénique, syndrome de Budd-Chiari : splénomégalie + varices œsophagiennes + hypersplénisme.
-### IV.4- Causes hématologiques
-- ==Hémolyses chroniques== : ==drépanocytose== (grosse rate chez le jeune enfant, puis atrophie ; ==séquestration splénique aiguë==), thalassémies, sphérocytose, anémies hémolytiques auto-immunes.
-- ==Hémopathies malignes== : ==leucémie myéloïde chronique== (rate énorme, hyperleucocytose avec myélémie), ==splénomégalie myéloïde==, maladie de Vaquez, ==leucémies aiguës==, ==leucémie lymphoïde chronique==, ==lymphomes== (hodgkiniens ou non), leucémie à tricholeucocytes.
-### IV.5- Maladies de système et de surcharge
-- ==Lupus==, polyarthrite rhumatoïde (syndrome de Felty), sarcoïdose ; ==maladie de Gaucher==, amylose ; kystes et tumeurs de la rate.
+## II. DIAGNOSTIC POSITIF
 
-## V- CONDUITE À TENIR ET TRAITEMENT
-- Le traitement est celui de la ==cause== (antipaludiques, praziquantel, antibiotiques, chimiothérapie, traitement de l'hypertension portale).
-- ==Hypersplénisme== : splénomégalie + ==cytopénies== périphériques (thrombopénie, leucopénie, anémie) avec moelle riche.
-- ==Splénectomie== : indications limitées (==rupture== de rate, hypersplénisme sévère, sphérocytose héréditaire, PTI réfractaire, séquestrations récidivantes, rate tumorale ou diagnostique).
-- Splénectomisé : risque d'==infections fulminantes à germes encapsulés== : ==vaccinations== (pneumocoque, méningocoque, Haemophilus), ==pénicilline== prophylactique, éducation ; ==prophylaxie antipalustre== en zone d'endémie.
-- Conseils : éviter les traumatismes abdominaux (sports de contact) en cas de grosse rate.
+### 1. Circonstances de découverte
+- **Devant une splénomégalie symptomatique** : pesanteur de l’hypochondre gauche
+- **Devant des complications aiguës** : infarctus splénique ; rupture de rate
+- ==Découverte systématique== (échographie++)
 
-## VI- CONCLUSION
-- Toute rate palpable est pathologique ; l'hémogramme avec frottis, la goutte épaisse et l'échographie orientent l'enquête.
-- En Afrique, paludisme, bilharziose, drépanocytose et hypertension portale dominent, sans faire oublier les hémopathies malignes.
+### 2. Examen clinique
+- **Inspection** : voussure HG si SPM volumineuse
+- **Palpation** : c’est le temps capital
+  - **Technique** : sujet en DLD, jambes semi-fléchies, bras gauche derrière la tête, ou à défaut en DD. L’examinateur, à droite du patient, place ses doigts en crochet sous le rebord chondro-costal gauche, et demande au patient d’inspirer profondément
+  - **Résultats** : masse de l’hypochondre gauche qui est superficielle, mobile avec la respiration, à bord antérieur crénelé, dirigé en bas et en dedans, sans contact lombaire. La taille est mesurée en cm sous le grill costal, avec utilisation d’un calque qui servira de référence pour l’évolution ; classer la splénomégalie selon la classification de Hackett en 5 stades
+    - Stade 1 : sous le grill costal
+    - Stade 2 : n’atteint pas la ligne passant par l’ombilic
+    - Stade 3 : atteint l’ombilic
+    - Stade 4 : atteint la ligne passant par les épines iliaques antéro-supérieures
+    - Stade 5 : plonge dans la fosse iliaque gauche
+- **Percussion** : matité de l’hypochondre gauche
 
-@@explications
-## L'idée en mots simples
-La rate est un filtre du sang caché sous les côtes à gauche. Si on la sent sous les côtes, c'est qu'elle travaille trop (infection, globules à détruire), que le sang y stagne (foie malade) ou qu'elle est envahie (leucémie, lymphome).
+→ ==Examen physique est complet==
 
-## Rate ou rein ?
-La rate descend à l'inspiration, a un bord avec des encoches, et on ne peut pas passer la main au-dessus. Le rein se palpe à deux mains (contact lombaire).
+### 3. Examens complémentaires
 
-## Les pièges
-- Une rate énorme avec beaucoup de globules blancs : leucémie myéloïde chronique.
-- Chez un petit drépanocytaire, une rate qui grossit brutalement avec une pâleur aiguë : séquestration splénique, urgence transfusionnelle.
-- Avant d'enlever une rate, vaccine.
+→ Le diagnostic de la splénomégalie est clinique, les examens complémentaires sont réalisés en cas de doute, et pour rechercher des lésions associées
 
-## Lien avec tes cours
-L3 S5 · Sémiologie hématologique : « Splénomégalie » ; M1 S8 · Hématologie : « Syndromes myéloprolifératifs », « Hémoglobinopathies » ; M1 S7 · Hépato-gastro-entérologie : « Hypertension portale ».
+- **Échographie abdominale** : augmentation du grand axe ˃ 14 cm, étudie la structure du parenchyme splénique, recherche l’existence d’autres anomalies associées (hépatomégalie, signes HTP, adénopathies, …)
+- **TDM abdominale** : apprécie le volume de la rate, étudie la structure, recherche d’adénopathies, et autres anomalies intra-abdominales
+
+## III. DIAGNOSTIC DE GRAVITÉ
+- **Rupture de la rate** : rupture de la capsule splénique avec hémorragie intrapéritonéale, elle se manifeste par un tableau de choc hémorragique souvent précédé d’une douleur à l’HG. L'échographie ou le scanner posent le diagnostic
+- **Infarctus splénique** : il se manifeste par des douleurs violentes de l’HG et/ou des douleurs basithoraciques gauches. Une fièvre est souvent présente. L'échographie ou le scanner confirment le diagnostic
+- **Hypersplénisme** : pancytopénie avec anémie normochrome normocytaire arégénérative d’intensité variable, leucopénie et thrombopénie habituellement modérées
+
+## IV. DIAGNOSTIC DIFFÉRENTIEL
+- **Gros rein gauche** : contact lombaire et ballottement rénal
+- **Tumeur angle colique gauche, ou mésentère** : troubles du transit + masse palpable HG
+- **Tumeur queue du pancréas** : masse épigastrique gauche
+- **Tumeur gastrique** : épigastralgies, saignements gastriques, syndrome de sténose digestive
+- **Tumeur du lobe gauche du foie** : dyspepsie, ictère hépatique
+
+## V. DIAGNOSTIC ÉTIOLOGIQUE
+
+### 1. Enquête étiologique
+- **Interrogatoire** : état civil, séjours en zone d’endémie parasitaire, éthylisme, facteurs de risque VIH, signes infectieux, AEG, Antécédents personnels et familiaux
+- **Examen physique complet** : rechercher signes d’HTP, signes d’IHC, foyer infectieux, ADP périphériques, lésions cutanées…
+- **Examens paracliniques**
+  - **Biologie** : Hémogramme, taux de réticulocytes, crase sanguine, test de Coombs, test d’Emmel, GE, bilan hépatique, électrophorèse protéines, sérologies diverses, auto-anticorps, CRP, VS
+  - **Imagerie**
+    - **Échographie abdominale** : permet de préciser taille rate, homogénéité, existence signes d’HTP, présence d’ADP profondes ou autres lésions intra-abdominales
+    - **TDM** : structure de la rate est mieux visualisée par l’apport de l’injection
+  - ==Autres examens== (myélogramme, biopsie ostéo-médullaire, IRM …) selon le contexte
+
+### 2. Principales étiologies
+
+#### 2.1. Infectieuses
+- **Infections bactériennes**
+  - **Septicémies bactériennes** : BGN, endocardite infectieuse (++), fièvre typhoïde, brucellose
+  - **Tuberculose des organes hématopoïétiques**
+- **Infections virales**
+  - **Mononucléose infectieuse** : sérologie du virus Epstein-Barr
+  - **Autres** : Hépatite virale, infection à HIV, infection à CMV, rubéole…
+- **Infections parasitaires**
+  - Paludisme, bilharziose, hydatidose
+  - Leishmaniose viscérale, trypanosomiase, toxoplasmose
+- **Mycoses systémiques** : candidoses hépato-spléniques
+
+#### 2.2. Hématologiques
+- **Anémies hémolytiques** : *Triade de chauffard : splénomégalie + pâleur + ictère*
+  - **Causes corpusculaires** : constitutionnelles (sauf HPN), et dues à l’anomalie d’un des 3 constituants du GR
+    - **Membrane** : microsphérocytose ou maladie de Minkowski-Chauffard (+++)
+    - **Hémoglobine** : drépanocytose et thalassémies
+    - **Système enzymatique** : déficits en G6PD, en Pyruvate Kinase
+    - **Hémoglobinurie paroxystique nocturne (HPN)**
+  - **Causes extra corpusculaires**
+    - **Mécaniques** : prothèses cardiaques (schizocytes), CIVD, micro angiopathies
+    - **Immunologiques** : incompatibilité transfusionnelle, immuno-allergiques (médicaments), auto-immunes
+    - **Toxiques** : médicaments, saturnisme, venins d’animaux, champignons
+    - **Infectieuses** : bactéries, virus, parasites (paludisme++)
+- **Leucémies Aiguës** : Syndrome tumoral + syndrome d’insuffisance médullaire, blastose médullaire > à 20%
+- **Syndromes lymphoprolifératifs**
+  - **Leucémie lymphoïde chronique** : syndrome tumoral (Polyadénopathies+++,) hyperlymphocytose sanguine, ombres de Grumprecht, diagnostic posé par l’Immunophénotypage des lymphocytes circulants
+  - **Maladie de Hodgkin et LMNH** : biopsie ganglionnaire (cellules de Reed-Sternberg)
+  - **Maladie de Waldenström** : pic monoclonal d’IgM, infiltration lymphoplasmocytaire médullaire
+  - **Leucémie à tricholeucocytes** : pancytopénie
+- **Syndromes myéloprolifératifs**
+  - **LMC** : splénomégalie+++ ; hyperleucocytose à prédominance neutrophile avec hyperbasophilie, et hyperéosinophilie, myélémie équilibrée, chromosome Phi ou son transcrit de fusion Bcr-Abl
+  - **Polyglobulie de Vaquez** : signes d’hyperviscosité sanguine… GR > 6M ; Hb > 18 g/l ; Ht > 55% ; mutation JAK 2
+  - **Thrombocytémie essentielle**
+  - **Myélofibrose primitive (splénomégalie myéloïde)** : hyperleucocytose modérée avec érythromyélémie, dacryocytes
+  - **Leucémie myélomonocytaire chronique**
+
+#### 2.3. Hypertension portale : Splénomégalie + CVC abdominale + Ascite
+- **Cirrhose**
+- **HTP segmentaire** : thrombose porte, compression tumorale de la tête du pancréas, ou ADP
+- **Bilharziose hépato-splénique**
+- **HTP sus-hépatique** : syndrome de Budd-Chiari par compression, thrombose ou envahissement des veines sus-hépatiques
+
+#### 2.4. Autres
+- **Maladies de système** : LED, syndrome de Felty, maladie de Still, sarcoïdose
+- **Maladies de surcharge**
+  - **Maladie de Gaucher** : déficit en β-glucocérébrosidase, avec cellules de Gaucher au myélogramme
+  - **Maladie de Nieman-Pick** : déficit en sphingomyélinase acide
+  - **Amylose**
+  - **Histiocytose X**
+  - **Hémochromatose**
+- **Tumeurs de la rate bénignes ou malignes** : lipomes, abcès, kystes, sarcomes, angiomes, lymphomes, métastases de carcinome
+
+*Lire : KB ECN ++++*

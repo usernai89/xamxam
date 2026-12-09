@@ -1,93 +1,125 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M1 P SYNDROMES MEDIASTINAUX » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Rappels anatomiques
-II- DIAGNOSTIC POSITIF
-  II.1- Signes cliniques : les compressions
-  II.2- Signes paracliniques
-III- DIAGNOSTIC DIFFÉRENTIEL
-IV- DIAGNOSTIC ÉTIOLOGIQUE
-  IV.1- Médiastin antérieur
-  IV.2- Médiastin moyen
-  IV.3- Médiastin postérieur
-V- TRAITEMENT
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. DIAGNOSTIC
+  1. Diagnostic positif
+    1.1. Circonstances de découverte
+    1.2. Examen clinique
+    1.3. Paraclinique
+  2. Diagnostic différentiel
+  3. Diagnostic topographique
+  4. Diagnostic étiologique
+    4.1. Enquête étiologique
+    4.2. Étiologies
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Syndromes médiastinaux== : ensemble des signes cliniques et radiologiques traduisant la ==compression ou l'irritation d'un ou de plusieurs organes du médiastin== par un processus expansif.
-### I.2- Intérêt
-- Signes d'appel variés selon l'organe comprimé ; découverte parfois ==radiologique fortuite==.
-- Causes dominées par les ==tumeurs== (cancer bronchique, lymphomes) : urgence diagnostique ; ==syndrome cave supérieur== et compression trachéale : urgences thérapeutiques.
-- Le ==scanner thoracique== localise la lésion ; la topographie oriente l'étiologie ; l'==histologie== est indispensable.
-### I.3- Rappels anatomiques
-- Médiastin : région médiane du thorax, entre les deux poumons.
-- Trois compartiments (sur le profil) : ==antérieur== (en avant de la trachée et du cœur : thymus, ganglions), ==moyen== (trachée, bronches, cœur, gros vaisseaux, ganglions, nerfs phréniques et vagues), ==postérieur== (œsophage, aorte descendante, chaîne sympathique, canal thoracique, gouttières costo-vertébrales) ; trois étages : supérieur, moyen, inférieur.
+## I. INTRODUCTION
 
-## II- DIAGNOSTIC POSITIF
-### II.1- Signes cliniques : les compressions
-- ==Vasculaires== :
-  - ==syndrome cave supérieur== : ==œdème en pèlerine== (face, cou, partie haute du thorax, creux sus-claviculaires comblés), ==cyanose== du visage, ==turgescence des jugulaires==, ==circulation veineuse collatérale== thoracique, céphalées, somnolence, aggravés par le décubitus ;
-  - compression de la veine cave inférieure (hépatomégalie, œdèmes), de l'artère pulmonaire.
-- ==Respiratoires== (trachée, bronches) : ==dyspnée== inspiratoire ou aux deux temps, ==wheezing==, ==cornage==, tirage, toux sèche quinteuse, positionnelle.
-- ==Nerveuses== :
-  - ==récurrent gauche== : ==dysphonie== (voix bitonale) ;
-  - ==phrénique== : ==hoquet==, paralysie d'une coupole ;
-  - ==sympathique cervical== : ==syndrome de Claude Bernard-Horner== (ptosis, myosis, énophtalmie) ;
-  - pneumogastrique (troubles du rythme), plexus brachial (==syndrome de Pancoast-Tobias== : douleurs C8-D1), nerfs intercostaux, compression médullaire.
-- ==Digestives== : ==dysphagie== (œsophage).
-- ==Canal thoracique== : chylothorax.
-- Signes généraux et extrathoraciques selon la cause (adénopathies, ==myasthénie==, fièvre, amaigrissement).
-### II.2- Signes paracliniques
-- ==Radiographie thoracique== de face et de profil : ==opacité médiastinale== : dense, homogène, à ==limite externe nette== et continue, convexe vers le poumon, se raccordant ==en pente douce== au médiastin, à limite interne invisible ; signes de localisation (signe de la silhouette, signe cervico-thoracique).
-- ==Scanner thoracique avec injection== (examen clé) : siège, densité (graisseuse, liquidienne, tissulaire, calcifications), rapports, retentissement ; ==IRM== (médiastin postérieur, rapports nerveux et vasculaires).
-- ==Preuve histologique== : fibroscopie bronchique et œsophagienne, ==écho-endoscopie== avec ponction, ==ponction-biopsie transpariétale== scanno-guidée, ==médiastinoscopie==, médiastinotomie antérieure, thoracoscopie, biopsie d'une adénopathie périphérique.
-- Marqueurs selon l'orientation : ==alpha-fœtoprotéine==, ==bêta-HCG==, LDH, anticorps anti-récepteur de l'acétylcholine, hémogramme, IDR.
+### 1. Définition
 
-## III- DIAGNOSTIC DIFFÉRENTIEL
-- Opacités ==pulmonaires== juxta-médiastinales (limite externe floue, raccordement à angle aigu), ==pleurales== enkystées, ==pariétales== ; ==cardiomégalie==, épanchement péricardique ; fausses images (rotation, scoliose, graisse).
+Ensemble de signes cliniques et/ou radiologiques traduisant la présence d’un processus expansif ou infiltrant anormal à l’intérieur du médiastin
 
-## IV- DIAGNOSTIC ÉTIOLOGIQUE
-### IV.1- Médiastin antérieur
-- Étage supérieur : ==goitre plongeant== (masse continue avec la thyroïde, refoulant la trachée).
-- Étage moyen (règle des « 4 T ») : ==thymome== (adulte ; ==myasthénie== associée), ==tératomes== et ==tumeurs germinales== (sujet jeune ; marqueurs), ==lymphomes== (« terrible lymphome » : Hodgkin, lymphome non hodgkinien).
-- Étage inférieur : ==kyste pleuro-péricardique==, hernie de la fente de Larrey.
-### IV.2- Médiastin moyen
-- ==Adénopathies== (les plus fréquentes) :
-  - ==malignes== : ==cancer bronchique== et ses métastases ganglionnaires (première cause de syndrome cave supérieur), ==lymphomes==, métastases (testicule, rein, ORL) ;
-  - ==bénignes== : ==tuberculose== (primo-infection, VIH), ==sarcoïdose== (hilaires bilatérales et symétriques, non compressives), silicose, infections.
-- ==Kystes bronchogéniques== ; ==anévrisme de l'aorte== (crosse) ; tumeurs de la trachée.
-### IV.3- Médiastin postérieur
-- ==Tumeurs neurogènes== (les plus fréquentes : ==neurinomes==, neurofibromes ; ==neuroblastome== de l'enfant ; images en « sablier » avec extension intrarachidienne).
-- Pathologie de l'==œsophage== (cancer, méga-œsophage, diverticule), ==hernie hiatale==, anévrisme de l'aorte descendante, kystes para-œsophagiens, ==abcès froid pottique== (fuseau paravertébral), hématopoïèse extramédullaire.
+### 2. Intérêt
+- **Épidémiologique** : relativement rare
+- **Diagnostique**
+  - Sémiologie clinique variée, étroitement liée à l’anatomie du médiastin
+  - Apport inestimable de l’imagerie dans la recherche étiologique
+  - Étiologies multiples : dominées par les tumeurs malignes
+- **Pronostique** : variable en fonction de l’étiologie
 
-## V- TRAITEMENT
-- Buts : lever la compression, traiter la cause.
-- ==Urgences== :
-  - ==syndrome cave supérieur== : position demi-assise, oxygène, ==corticoïdes==, anticoagulation, ==endoprothèse cave== ; puis chimiothérapie ou radiothérapie selon l'histologie (obtenue rapidement) ;
-  - compression trachéale : oxygène, corticoïdes, ==prothèse trachéale==, désobstruction endoscopique.
-- Étiologique :
-  - ==chirurgie d'exérèse== : goitre plongeant, thymome, tératome mature, tumeurs neurogènes, kystes ;
-  - ==chimiothérapie ± radiothérapie== : lymphomes, tumeurs germinales malignes, cancer bronchique à petites cellules ;
-  - ==antituberculeux== ; corticoïdes (sarcoïdose) ; chirurgie ou endoprothèse (anévrisme).
+## II. DIAGNOSTIC
 
-## VI- CONCLUSION
-- Les syndromes médiastinaux associent des signes de compression vasculaire, respiratoire, nerveuse ou digestive et une opacité médiastinale à contours nets.
-- Le scanner situe la lésion dans un compartiment, ce qui oriente la cause ; l'histologie guide le traitement, urgent en cas de syndrome cave supérieur.
+### 1. Diagnostic positif
 
-@@explications
-## L'idée en mots simples
-Le médiastin est le couloir au milieu de la poitrine où passent la trachée, l'œsophage, les gros vaisseaux et des nerfs. Une masse qui y pousse écrase ce qu'elle touche : selon l'organe, le malade a le visage gonflé, la voix cassée, du mal à avaler ou à respirer.
+#### 1.1. Circonstances de découverte
+- Découverte devant des signes respiratoires, vasculaires, nerveuses, viscérales (cœur avec tamponnade, œsophage…)
+- Découverte systématique radiologique
 
-## Pour retenir les causes
-Devant : thyroïde, thymus, tératome, lymphome. Milieu : ganglions (cancer du poumon, lymphome, tuberculose, sarcoïdose). Derrière : nerfs.
+#### 1.2. Examen clinique
+- **Manifestations respiratoires**
+  - **Toux**
+    - Installation progressive, sans horaire particulier, déclenchée parfois par les changements de position
+    - Sèche, pouvant être secondairement productive ramenant une expectoration de nature variable
+    - Quinteuse, parfois coqueluchoïde
+    - Irritante, opiniâtre, persistante, insomniante, rebelle aux antitussifs
+  - **Dyspnée** : à caractères très variables, inspiratoire ou expiratoire, à type de polypnée ou bradypnée, intermittente, positionnelle, ou permanente, associée ou non à des signes de lutte ventilatoire
+  - **Douleurs dites médiastinales**
+    - Rétrosternale profonde, à irradiations ascendantes (cou, épaule), type de pesanteur
+    - Parfois d’allure pseudo-angineuse : à type de broiement, rebelle au traitement
+  - ==Hémoptysies== d’abondance variable et d’évolution imprévisible
+- **Manifestations circulatoires**
+  - **Manifestations veineuses**
+    - **Syndrome de compression de la VCS** : associe
+      - **Œdème** : débute volontiers aux paupières et conjonctive → œdème en capeline, puis prend une disposition facio-tronculaire, comblant les creux sus-claviculaires, respectant le dos → œdème en pèlerine. Cet œdème est rénitent, ne prenant pas le godet, plus marqué le matin
+      - **Cyanose** : siège (mains, visage, cavité buccale, conjonctives) ; accentuée par la toux et l’effort
+      - ==Turgescence== des veines du cou, des veines sous linguales, rétiniennes, nasales. Elle est majorée par la toux, l’effort, et la manœuvre de Valsalva
 
-## Les pièges
-- Visage et cou gonflés le matin avec veines dilatées sur la poitrine : syndrome cave supérieur, souvent un cancer du poumon ou un lymphome.
-- Une voix bitonale chez un fumeur : récurrent gauche comprimé.
-- Chez un homme jeune avec une masse antérieure : doser AFP et bêta-HCG avant la biopsie.
+**Œdème, cyanose, et turgescence constituent le trépied veineux et s’intensifient en position couchée ou antéflexion du tronc, c’est le signe de la brèche de Sorlano**
 
-## Lien avec tes cours
-M1 S7 · Pneumologie : « Tumeurs médiastinales », « Cancers bronchopulmonaires » ; M2 S9 · Imagerie : « Syndrome médiastinal ».
+      - ==Circulation veineuse collatérale== pré thoracique antérieure
+      - ==Céphalées== violentes, pulsatiles avec vertiges, acouphènes, phosphènes …
+    - ==Syndrome de compression de la VCI== (rare) : réalise le syndrome de Budd-Chiari avec : ascite, OMI, CVC thoraco-abdominale, hépatomégalie
+    - **Syndrome de la veine azygos** : dilatation des veines intercostales et espaces intercostaux
+  - **Manifestations artérielles** : la compression de l’artère pulmonaire donne : dyspnée, palpitations, syncope d’effort ; à l’examen : thrill, choc infundibulaire
+  - **Manifestations lymphatiques** : syndrome de compression du canal thoracique asymptomatique ; se manifestant exceptionnellement par : chylothorax, chylurie, OMI gauche voire éléphantiasis
+- **Manifestations nerveuses**
+  - **Atteinte du nerf phrénique** : hoquet, paralysie hémi-diaphragmatique
+  - **Atteinte du pneumogastrique** : palpitations, tachycardie, hypersialorrhée
+  - **Atteinte du sympathique**
+    - **Cervical** : syndrome de Claude Bernard Horner (ptosis, myosis, énophtalmie) ou son contraire syndrome de Pourfour Du Petit (rétraction de la paupière supérieure, mydriase, exophtalmie)
+    - **Dorsal** : hypersudation, phénomènes vasomoteurs d’un hémithorax
+  - **Plexus brachial C8-D1** : syndrome de Pancoast Tobias = syndrome de Claude Bernard Horner + névralgie cervico-brachiale de C8-D1
+  - **Atteinte du récurrent gauche** : dysphonie, voix rauque / bitonale
+  - **Nerfs intercostaux** : névralgies intercostales
+- **Manifestations viscérales**
+  - **Digestive** : au niveau de l’œsophage donnant une dysphagie
+  - **Cardiaque** : troubles du rythme par compression du plexus cardiaque, tamponnade cardiaque par envahissement péricardique (urgence)
+
+#### 1.3. Paraclinique
+- **Radio thorax F/P** : éléments d’orientation +++
+  - ==Opacités médiastinales== (signe le plus fréquent) : dense, homogène, à limites externes nettes, et limite interne floue, noyée dans le médiastin
+  - **Hyperclartés médiastinales** : pneumomédiastin, pneumopéricarde
+  - **Calcifications médiastinales**
+- **TDM thoracique/IRM** : plus précis et plus discriminatif que la radiographie standard
+- **Échographie thoracique** : caractère solide ou liquide de la lésion
+
+### 2. Diagnostic différentiel
+- **Néoformations pariétales** : abcès froids, ostéochondromes
+- **Hernies diaphragmatiques**
+- **Lésions localisées au voisinage immédiat du médiastin** : tuberculose, infections
+
+### 3. Diagnostic topographique
+- **Syndrome médiastinal antérieur** : syndrome cave supérieur, douleurs rétro-sternales
+- **Syndrome médiastinal moyen**
+  - ==Syndrome broncho-récurrentiel de Dieulafoy== associant : toux, dyspnée, dysphonie
+  - ==Syndrome phrénico-récurrentiel gauche== isolé qui associe
+    - Dysphonie par paralysie réccurentielle gauche
+    - Hoquet, asymétrie des mouvements thoraciques par paralysie phrénique gauche : ==classique mouvement paradoxal du diaphragme de Kienboeck==
+- **Syndrome médiastinal postérieur** : dysphagie, névralgies, manifestations sympathiques (syndrome de Claude Bernard-Horner), syndrome de Pancoast-Tobias
+
+### 4. Diagnostic étiologique
+
+#### 4.1. Enquête étiologique
+- **Interrogatoire**
+  - Précise l’âge, la profession, la notion de tabagisme, habitudes alimentaires, prise médicamenteuse, statut vaccinal, notion de contage…cardiaques et pulmonaires
+  - ATCD personnels médico-chirurgicaux (cardiaques, pulmonaires…)
+  - ATCD familiaux
+  - Mode de début et l’allure évolutive des symptômes
+- **Examen physique**
+  - **Examen général**
+    - Apprécie l’état général qui peut être altéré
+    - Constantes : TA, pouls, T°, FR, poids, taille ; calcul IMC et surface corporelle
+  - **Examen complet** : aires ganglionnaires, thyroïde, cardiovasculaire, tous les appareils et systèmes
+- **Examens paracliniques**
+  - **Biologie** : NFS + FS, VS, CRP, IDRT, crachats BAAR, tubage gastrique
+  - **Imagerie** : Radio thorax, Échographie thyroïdienne, TDM/IRM thoracique, TOGD/FOGD, Angiographie
+
+#### 4.2. Étiologies
+
+![Schéma 1](internat/img/m-mediastin-1.jpg)
+
+*Lire : cours AB Diallo, Médecine Fac*

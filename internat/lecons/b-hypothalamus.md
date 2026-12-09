@@ -1,99 +1,89 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B4 RELATIONS FONCTIONNELLES ENTRE HYPOTHALAMUS ET ANTEHYPOPHYSE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Rappel d'anatomie fonctionnelle
-II- MISE EN ÉVIDENCE DE LA RELATION HYPOTHALAMO-HYPOPHYSAIRE
-III- MÉCANISME : LES HORMONES HYPOTHALAMIQUES
-  III.1- Hormones de libération et d'inhibition
-  III.2- Le système porte hypothalamo-hypophysaire
-IV- LES AXES HYPOTHALAMO-HYPOPHYSAIRES
-  IV.1- Axe corticotrope
-  IV.2- Axe thyréotrope
-  IV.3- Axe gonadotrope
-  IV.4- Axe somatotrope
-  IV.5- Axe lactotrope
-V- RÉGULATION : RÉTROCONTRÔLES ET RYTHMES
-VI- APPLICATIONS : PATHOLOGIE, EXPLORATIONS, THÉRAPEUTIQUE
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE FONCTIONNELLE
+III. HORMONES HYPOTHALAMIQUES HYPOPHYSOTROPES
+IV. HORMONES ANTÉHYPOPHYSAIRES
+  1. Les stimulines
+  2. Hormones effectrices
+V. EXPLORATIONS - APPLICATIONS
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- Ensemble des liens par lesquels l'==hypothalamus== commande la sécrétion de l'==antéhypophyse== grâce à des ==neurohormones== transportées par le ==système porte hypothalamo-hypophysaire==.
-### I.2- Intérêt
-- L'hypothalamus est le ==chef d'orchestre== du système endocrinien : il relie le ==système nerveux== et les glandes endocrines.
-- Clinique : ==hypopituitarisme==, ==adénomes hypophysaires==, aménorrhées, retards de croissance.
-### I.3- Rappel d'anatomie fonctionnelle
-- Hypothalamus : plancher du 3e ventricule ; noyaux ==parvocellulaires== (hormones hypophysiotropes) et ==magnocellulaires== (ADH, ocytocine vers la posthypophyse).
-- Hypophyse dans la ==selle turcique== : ==antéhypophyse== (adénohypophyse, glandulaire) et ==posthypophyse== (neurohypophyse, nerveuse), reliées à l'hypothalamus par la ==tige pituitaire==.
+## I. INTRODUCTION
 
-## II- MISE EN ÉVIDENCE
-- La ==section de la tige pituitaire== ou la greffe de l'hypophyse à distance entraîne une ==baisse des sécrétions antéhypophysaires==, sauf la ==prolactine== qui augmente.
-- La destruction de l'hypothalamus entraîne une ==insuffisance hypophysaire== ; sa stimulation augmente les sécrétions.
-- Découverte des neurohormones (==Guillemin== et Schally) dans le sang porte.
+### 1. Définition
 
-## III- MÉCANISME
-### III.1- Hormones hypothalamiques
-- ==CRH== (corticolibérine) → ACTH.
-- ==TRH== (thyréolibérine) → TSH (et prolactine).
-- ==GnRH== (gonadolibérine), sécrétée de façon ==pulsatile== → LH et FSH.
-- ==GHRH== (somatolibérine) → GH ; ==somatostatine== → inhibe GH et TSH.
-- ==Dopamine== → ==inhibe la prolactine== (contrôle inhibiteur dominant).
-### III.2- Système porte hypothalamo-hypophysaire
-- Capillaires de l'==éminence médiane== → veines portes de la tige → capillaires de l'antéhypophyse : les neurohormones arrivent ==concentrées== aux cellules cibles.
+Les RFHA consistent en un contrôle de l’hypothalamus sur les différentes hormones antéhypophysaires, et constituent une interface entre le SNC et les glandes périphériques
 
-## IV- LES AXES
-### IV.1- Axe corticotrope
-- CRH → ==ACTH== → ==cortisol== ; rythme ==circadien== (pic le matin) ; stimulé par le ==stress==.
-### IV.2- Axe thyréotrope
-- TRH → ==TSH== → ==T3, T4== ; rétrocontrôle négatif des hormones thyroïdiennes.
-### IV.3- Axe gonadotrope
-- GnRH pulsatile → ==LH et FSH== → stéroïdes sexuels et gamétogenèse.
-- ==Rétrocontrôle négatif== des œstrogènes et de la progestérone, ==rétrocontrôle positif== des œstrogènes en fin de phase folliculaire → ==pic de LH== et ovulation.
-- **AC :** une administration ==continue== de GnRH (agonistes) ==désensibilise== l'hypophyse (traitement du cancer de la prostate, puberté précoce).
-### IV.4- Axe somatotrope
-- GHRH (+) et somatostatine (−) → ==GH== → ==IGF-1== (foie) ; sécrétion pulsatile, surtout pendant le ==sommeil== ; stimulée par l'hypoglycémie et l'exercice.
-### IV.5- Axe lactotrope
-- ==Prolactine== sous ==contrôle inhibiteur== de la dopamine ; stimulée par la ==tétée== et la TRH ; lactation.
+### 2. Intérêt
+- **Physiologique** : unité fonctionnelle paramétrant la sécrétion hormonale de l’organisme
+- **Pathologies** : hypopituitarisme
+- **Exploration** : dosages hormonaux (statiques & dynamiques)
+- **Thérapeutique** : hormonothérapie
 
-## V- RÉGULATION
-- ==Rétrocontrôles négatifs== : les hormones périphériques freinent l'hypothalamus et l'hypophyse (boucle longue), l'hormone hypophysaire freine l'hypothalamus (boucle courte).
-- Influences ==nerveuses== : stress, émotions, lumière (rythmes circadiens), sommeil.
-- Rythmes : circadien (cortisol), pulsatile (GnRH), cycle menstruel.
+## II. ANATOMIE FONCTIONNELLE
+- **L’hypothalamus**
+  - Situé au niveau du plancher du V3
+  - Sur le plan histologique, constitué de populations de neurones regroupés en noyaux dont les principaux sont : les noyaux supraoptiques (NSO) et les noyaux paraventriculaires (NPV)
+- **La tige pituitaire** : réunit l’hypothalamus à l’hypophyse (prolongement d’axones hypothalamiques) et permet leur communication via le système porte hypothalamo-hypophysaire
+- ==L’antéhypophyse== (hypophyse antérieur ou adénohypophyse) : composé de cellules endocrines qui libèrent les stimulines
 
-## VI- APPLICATIONS
-- Pathologie :
-  - ==hypopituitarisme== (syndrome de ==Sheehan== du post-partum, tumeurs, traumatismes) ;
-  - ==adénomes hypophysaires== : prolactinome (==galactorrhée-aménorrhée==), ==acromégalie==, maladie de ==Cushing== ; compression du ==chiasma== (hémianopsie bitemporale) ;
-  - ==hyperprolactinémie== par neuroleptiques (blocage de la dopamine) ;
-  - aménorrhée hypothalamique (stress, amaigrissement, sport intensif).
-- Explorations : dosages de base couplés (ACTH-cortisol, TSH-T4, LH-FSH-œstradiol), ==tests dynamiques== (TRH, GnRH, hypoglycémie insulinique), ==IRM hypophysaire==, champ visuel.
-- Thérapeutique : ==agonistes dopaminergiques== (prolactinome), analogues de la GnRH et de la somatostatine, substitution hormonale.
+## III. HORMONES HYPOTHALAMIQUES HYPOPHYSOTROPES
 
-## VII- CONCLUSION
-- L'hypothalamus commande l'antéhypophyse par des neurohormones portées par le système porte ; chaque axe est réglé par des rétrocontrôles.
-- Ce schéma explique la plupart des maladies endocriniennes et leurs explorations.
+Ce sont des hormones de contrôle encore appelées libérines (releasing hormon : RH ou releasing factor RF) qui stimulent ou inhibent la sécrétion d’hormones antéhypophysaires
 
-@@explications
-## L'idée en mots simples
-L'hypothalamus, à la base du cerveau, envoie des « ordres chimiques » à l'hypophyse par un petit réseau de vaisseaux privé (le système porte). L'hypophyse transmet ensuite les ordres aux glandes (thyroïde, surrénales, ovaires, testicules). Les glandes renvoient leurs hormones, qui freinent le système quand il y en a assez.
+- **Hormones stimulatrices**
+  - ==GHRH== (growth hormon releasing hormone) : stimule la sécrétion de GH hypophysaire
+  - ==TRH== (thyreotropin releasing hormone) : stimule la sécrétion de TSH hypophysaire
+  - ==CRH== (corticotropin releasing hormone) : stimule la sécrétion de l’ACTH hypophysaire
+  - ==GnRH== (gonadotropin releasing hormone) : stimule la sécrétion de FSH et LH
+  - ==PRF== (prolactin releasing factor) : stimule la sécrétion de prolactine hypophysaire
+  - ==MRF== (melanotropin releasing factor) : stimule la sécrétion de MSH hypophysaire
+- **Hormones inhibitrices**
+  - ==PIF== (Prolactin Inhibitor Factor = dopamine) inhibe la sécrétion de prolactine
+  - ==SIH== (somatotropin inhibitor hormon) : inhibe la sécrétion de STH hypophysaire (GH)
 
-## Le tableau à savoir
-| Hypothalamus | Antéhypophyse | Glande ou cible |
-| CRH | ACTH | Cortisol |
-| TRH | TSH | T3, T4 |
-| GnRH | LH, FSH | Ovaires, testicules |
-| GHRH, somatostatine | GH | IGF-1 (foie), croissance |
-| Dopamine (frein) | Prolactine | Sein |
+## IV. HORMONES ANTÉHYPOPHYSAIRES
 
-## La prolactine, l'exception
-C'est la seule hormone de l'antéhypophyse surtout freinée par l'hypothalamus. Couper la tige ou prendre un médicament anti-dopamine fait monter la prolactine.
+### 1. Les stimulines
+- **ACTH**
+  - **Nature** : polypeptide de 39 aa et 4500 daltons, sécrété de façon pulsatile selon un rythme nycthéméral
+  - **Action** : agit sur le cortex surrénalien pour stimuler la sécrétion d’hormones glucocorticoïdes (cortisol), minéralocorticoïdes (aldostérone), androgènes + trophicité glande
+  - **Régulation** : stimulée par la CRH et inhibée par RC – des glucocorticoïdes
+- **TSH**
+  - **Nature** : glycoprotéine de 28 kDa formée de 2 sous unités (α et β)
+  - **Action** : agit au niveau de la thyroïde pour stimuler la sécrétion des hormones thyroïdiennes (T3, T4) + action trophique sur la glande
+  - **Régulation** : stimulée par la TRH et inhibée par RC- des HT
+- **FSH & LH**
+  - **Nature** : glycoprotéines formées de 2 sous-unités (α & β)
+  - **Action** : contrôlent l’activité des gonades
+    - **Chez l’homme** : FSH agit essentiellement sur les cellules de sertoli pour maintenir la spermatogenèse, et LH agit sur les cellules de Leydig pour stimuler la sécrétion des androgènes (testostérone+++)
+    - **Chez la femme** : FSH stimule croissance et maturation des follicules ovariens, et LH assure la maturation finale du follicule, puis ovulation et transformation du follicule mûr en corps jaune, sécrétion œstroprogestative du corps jaune
+  - **Régulation** : stimulées par la GnRH et RC + par les œstrogènes (début de cycle), inhibées par RC – des œstrogènes et de la progestérone (femme), et de la testostérone (homme)
 
-## Les pièges
-- La GnRH doit être pulsatile pour stimuler ; en continu, elle freine.
-- La posthypophyse ne fabrique pas d'hormones : elle stocke l'ADH et l'ocytocine de l'hypothalamus.
-- Un adénome hypophysaire peut donner une baisse de la vue avant tout signe hormonal.
+### 2. Hormones effectrices
+- **GH**
+  - **Nature** : polypeptide de 191 aa avec 2 ponts disulfures
+  - **Action** : influence sur le processus métabolique de tous les tissus de l’organisme
+    - Croissance et morphogenèse (allongement en longueur et épaisseur des os)
+    - Action anabolisante (augmente la synthèse protéique)
+  - **Régulation** : sécrétion stimulée par la GH-RH de façon pulsatile et surtout pendant le SOL, inhibée par SIH hypothalamique
+- **Prolactine**
+  - **Nature** : polypeptide
+  - **Action** : induit la sécrétion lactée, stimule la synthèse protéique
+  - **Régulation**
+    - **Stimulatrices** : PRF hypothalamique, TRH, excitation mamelon
+    - **Inhibitrices** : PIF hypothalamique, et la prolactine même par RC- via le système dopaminergique et gabaergique
 
-## Lien avec tes cours
-L2 S3 · Biochimie : « Système hypothalamo-hypophysaire » ; L2 S4 · Physiologie : « Complexe hypothalamo-hypophysaire » ; L3 S5 : « Sémiologie de l'antéhypophyse ».
+## V. EXPLORATIONS - APPLICATIONS
+- **Explorations fonctionnelles biologiques**
+  - Test à la GHRH et dosages GH, IGF-1
+  - Test au TRH et dosage TSHus dans le sang
+  - Test au CRF et dosage ACTH dans le sang
+  - Test à la GnRH (LHRH), dosage FSH et LH
+- **Application pathologique** : hypopituitarisme
+- **Application thérapeutique** : traitement hormonal substitutif

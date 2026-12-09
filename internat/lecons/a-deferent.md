@@ -1,76 +1,93 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A4 CANAL DEFERENT » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ANATOMIE DESCRIPTIVE
-  II.1- Origine
-  II.2- Trajet : portions scrotale, funiculaire, inguinale, pelvienne, rétro-vésicale
-  II.3- Terminaison
-  II.4- Dimensions et structure
-III- RAPPORTS : PORTION PAR PORTION
-IV- VASCULARISATION ET INNERVATION
-V- APPLICATIONS CLINIQUES
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  1. Situation – Trajet d’ensemble
+    1.1. Origine
+    1.2. Trajet et rapports
+    1.3. Terminaison
+  2. Configuration externe
+    2.1. Morphologie
+    2.2. Dimensions
+  3 Configuration interne
+  4 Structure
+III. VASCULARISATION ET INNERVATION
+IV. ANATOMIE FONCTIONNELLE
+V. EXPLORATION : déférentographie
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-Le canal déférent (conduit déférent) est un ==conduit génital pair de l'homme==. Il fait suite à l'==épididyme== et conduit les ==spermatozoïdes== jusqu'au ==conduit éjaculateur==, qu'il forme en s'unissant au conduit de la ==vésicule séminale==.
-### I.2- Intérêt
-- Anatomique : long trajet du ==scrotum== au ==pelvis== à travers le ==canal inguinal==.
-- Clinique : ==vasectomie==, ==infertilité masculine== obstructive, lésions lors de la ==cure de hernie inguinale==.
+## I. INTRODUCTION
 
-## II- ANATOMIE DESCRIPTIVE
-### II.1- Origine
-À la ==queue de l'épididyme==, au pôle inférieur du testicule.
-### II.2- Trajet
-- ==Portion épididymo-testiculaire== : il monte le long du bord médial de l'épididyme.
-- ==Portion funiculaire== : dans le ==cordon spermatique==, où il est ==postérieur== ; on le palpe comme une ==corde dure== entre le pouce et l'index.
-- ==Portion inguinale== : dans le ==canal inguinal==, de l'anneau superficiel à l'anneau profond.
-- ==Portion pelvienne== : à l'anneau inguinal profond, il ==contourne l'artère épigastrique inférieure== par le dehors, croise les ==vaisseaux iliaques externes==, descend sous le péritoine sur la paroi latérale du pelvis et ==croise l'uretère== en passant au-dessus et en avant de lui.
-- ==Portion rétro-vésicale== : sur la base de la vessie, il se dilate en ==ampoule du canal déférent==, en dedans de la vésicule séminale.
-### II.3- Terminaison
-À la ==base de la prostate==, il s'unit au conduit de la vésicule séminale pour former le ==conduit éjaculateur==, qui traverse la prostate et s'ouvre dans l'==urètre prostatique== au ==colliculus séminal== (veru montanum).
-### II.4- Dimensions et structure
-- Longueur : ==40 à 45 cm== ; diamètre extérieur de 2 à 3 mm pour une lumière de 0,5 mm.
-- Paroi très épaisse : une ==musculeuse== à trois couches qui chasse le sperme à l'==éjaculation== ; muqueuse à épithélium pseudo-stratifié avec stéréocils.
+### 1. Définition
 
-## III- RAPPORTS
-- Dans le ==cordon spermatique== : l'==artère testiculaire==, l'==artère du canal déférent==, le ==plexus veineux pampiniforme==, l'artère crémastérique, la branche génitale du nerf génito-fémoral, les lymphatiques ; le tout entouré des ==fibres du crémaster== et des fascias spermatiques.
-- Dans le ==canal inguinal== : en avant, l'aponévrose du muscle oblique externe ; en arrière, le ==fascia transversalis== ; en bas, le ligament inguinal ; le ==nerf ilio-inguinal== chemine sur le cordon.
-- Dans le pelvis : l'artère épigastrique inférieure, les vaisseaux iliaques externes, l'artère ombilicale, les ==vaisseaux et le nerf obturateurs==, l'==uretère==, la vessie.
-- En arrière de la vessie : les ==vésicules séminales== en dehors, les uretères terminaux, la ==base de la vessie== en avant, le ==rectum== en arrière (fascia recto-prostatique) : les ampoules sont accessibles au ==toucher rectal==.
+Longue portion de la voie spermatique, comprise entre la queue de l’épididyme et le point de jonction avec les vésicules séminales où débute le canal éjaculateur
 
-## IV- VASCULARISATION ET INNERVATION
-- ==Artère du canal déférent==, branche de l'artère vésicale inférieure ; elle s'anastomose avec l'==artère testiculaire== (suppléance du testicule).
-- Veines vers le plexus pampiniforme et le plexus vésical.
-- Lymphatiques vers les nœuds iliaques.
-- Nerfs : ==plexus hypogastrique inférieur== (==sympathique== : contraction à l'éjaculation).
+### 2. Intérêt
+- **Physiologique** : voie d’excrétion du sperme
+- **Chirurgical** : vasectomie, cure de hernie → respecter le cordon
+- **Pathologique** : leur obstruction entraine une stérilité masculine excrétoire
+- **Exploration** : déférentographie
 
-## V- APPLICATIONS CLINIQUES
-- ==Vasectomie== : ligature et section dans la portion funiculaire, méthode de ==contraception masculine==.
-- ==Infertilité masculine== : ==azoospermie obstructive== par séquelles d'infection (==gonococcie==, ==tuberculose==, ==bilharziose==) ; ==agénésie bilatérale des déférents== (mucoviscidose) ; ==spermogramme==.
-- ==Cure de hernie inguinale== : repérer et protéger le déférent, surtout chez l'enfant.
-- ==Tuberculose génitale== : déférent ==moniliforme== (en chapelet) à la palpation ; ==épididymite==, déférentite.
-- Exploration : palpation, ==échographie endorectale==.
+## II. ANATOMIE DESCRIPTIVE
 
-## VI- CONCLUSION
-Long conduit musculaire qui traverse le scrotum, le canal inguinal et le pelvis, le canal déférent intéresse l'urologue, le chirurgien viscéral et le spécialiste de la fertilité.
+### 1. Situation – Trajet d’ensemble
 
-@@explications
-## L'idée en mots simples
-Les spermatozoïdes fabriqués dans le testicule mûrissent dans l'épididyme, puis remontent par le canal déférent : il passe dans la bourse, entre dans le ventre par le canal de l'aine, descend derrière la vessie et rejoint la prostate.
+#### 1.1. Origine
 
-## Pourquoi il est si dur
-Sa paroi musculaire est épaisse par rapport à sa lumière minuscule : c'est elle qui propulse le sperme au moment de l'éjaculation. À la palpation du cordon, c'est la seule structure qui roule comme une ficelle dure.
+fait suite à la queue de l’épididyme au bord postérieur du testicule
 
-## Le croisement avec l'uretère
-Dans le pelvis, le déférent passe au-dessus et en avant de l'uretère pour aller derrière la vessie. Chez la femme, c'est l'artère utérine qui occupe cette place.
+#### 1.2. Trajet et rapports
+- **Segment scrotal** : le conduit déférent longe d’abord le versant médial du bord postérieur du testicule, puis la face médiale du corps de l’épididyme dont il est séparé par le plexus veineux testiculaire, il répond au septum scrotal
+- **Segment funiculaire** : situé dans le cordon spermatique, il monte obliquement et latéralement au milieu des éléments du cordon spermatique, il répond à l’artère testiculaire, les plexus veineux testiculaires antérieur et postérieur, les nerfs testiculaires ; l’artère funiculaire et le fascia crémastérique sont plus superficiels
+- **Segment inguinal** : le conduit déférent traverse le canal inguinal, accompagné des éléments du cordon spermatique, du rameau génital du nerf génito-fémoral, et du rameau génital du nerf ilio-inguinal
 
-## Les pièges
-- La vasectomie ne supprime ni l'érection ni l'éjaculation : seulement les spermatozoïdes.
-- Un déférent « en chapelet » doit faire penser à la tuberculose génitale.
-- L'artère du déférent peut suffire à faire vivre le testicule si l'artère testiculaire est liée.
+**AC** : *hernie inguinale/ éviter le bistouri électrique sous peine de léser des éléments du cordon*
 
-## Lien avec tes cours
-L2 S3 · Embryologie : « Appareil génital » ; M2 S10 · Urologie : « Infertilité masculine », « Diagnostic des grosses bourses » ; M1 S7 · Chirurgie digestive : hernies de l'aine.
+- **Segment iliaque**
+  - En quittant l’anneau inguinal profond, les éléments du cordon se dissocient, le conduit déférent, accompagné de ses vaisseaux, chemine dans l’espace sous-péritonéal pelvien, tout en restant adhérent au péritoine qui le recouvre
+  - Il passe ensuite au-dessus des vaisseaux épigastriques inférieurs, puis se dirige en arrière et en bas, et croise successivement la face médiale des vaisseaux iliaques externes, les vaisseaux et nerf obturateurs
+- **Segment pelvien**
+  - **Portion latéro-vésicale** : il chemine près de la face latérale du corps de la vessie (ou contre la vessie lorsqu’elle est pleine), puis il passe au-dessus de l‘artère ombilicale et de l’uretère avant de descendre médialement vers le fundus vésical
+  - **Portion rétro-vésicale** : correspond à l’ampoule du conduit déférent, il descend médialement contre la base vésicale en longeant le bord médial de la glande séminale, se rapprochant ainsi de son homologue controlatéral, il est d’abord recouvert du péritoine pelvien, puis il est compris dans le fascia rétro-vésical avant d’aborder la base de la prostate
+
+#### 1.3. Terminaison
+
+Le canal déférent se termine dans la base de la prostate, en s’unissant avec le col de la vésicule séminale homolatérale pour former le canal éjaculateur
+
+### 2. Configuration externe
+
+#### 2.1. Morphologie
+- Conduit cylindrique, arrondi dans ses 4 premiers segments, puis bosselé et dilaté dans sa dernière portion appelée ampoule
+- Consistance ferme, il est facilement reconnaissable à la palpation
+
+#### 2.2. Dimensions
+- ==Longueur== 40 cm
+- ==Diamètre== ~ 3 mm dans ses 4 premières portions ; ~ 5 mm au niveau de l’ampoule
+
+### 3 Configuration interne
+
+La muqueuse présente des plis longitudinaux, et de véritables replis au niveau de l’ampoule
+
+### 4 Structure
+
+3 tuniques superposées de dehors en dedans
+
+- Adventice : conjonctivo-élastique
+- Musculeuse : 3 couches (interne et externe longitudinales, moyenne circulaire)
+- Muqueuse : épithélium cylindrique
+
+## III. VASCULARISATION ET INNERVATION
+- **Artères** : le conduit déférent est irrigué essentiellement par l’artère du conduit déférent, et accessoirement par l’artère vésicale inférieure pour son ampoule
+- **Veines** : elles se drainent dans le plexus vésical et le plexus pampiniforme
+- **Lymphatiques** : gagnent les nœuds lymphatiques iliaques externes et internes
+- **Nerfs** : proviennent du plexus déférentiel issu du plexus hypogastrique inférieur
+
+## IV. ANATOMIE FONCTIONNELLE
+
+le CD assure le transport, le stockage des spermatozoïdes entre les éjaculations
+
+## V. EXPLORATION : déférentographie

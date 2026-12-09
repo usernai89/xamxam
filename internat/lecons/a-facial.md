@@ -1,93 +1,141 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A1 NERF FACIAL » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ANATOMIE DESCRIPTIVE
-  II.1- Origine réelle et apparente
-  II.2- Trajet : intracrânien, intrapétreux, extracrânien
-  II.3- Terminaison
-III- RAPPORTS
-IV- DISTRIBUTION
-  IV.1- Branches collatérales
-  IV.2- Branches terminales
-V- ANATOMIE FONCTIONNELLE
-VI- APPLICATIONS CLINIQUES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  1. Origine
+  2. Trajet et rapports
+    2.1. Trajet intracrânien
+    2.2. Trajet trans-crânien (intra-pétreux)
+    2.3. Trajet extra-crânien
+  3. Terminaison
+III. BRANCHES COLLATÉRALES
+  1. Branches collatérales
+    1.1. Branches intrapétreuses
+    1.2. Branches extra-pétreuses
+IV. SYSTÉMATISATION/ ANATOMIE FONCTIONNELLE
+  1. Facial moteur
+  2. Facial sensitif (partie supérieure du noyau solitaire)
+  3. Facial viscéro-moteur (noyaux parasympathiques)
+V. EXPLORATION
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-Le nerf facial est la ==septième paire crânienne== (VII). C'est un ==nerf mixte== : surtout ==moteur== (==muscles peauciers de la face== et du cou), mais aussi ==sensitivo-sensoriel== et ==végétatif== par le ==nerf intermédiaire== de ==Wrisberg== (VII bis).
-### I.2- Intérêt
-- Anatomique : trajet long et sinueux dans un canal osseux du ==rocher==.
-- Clinique : la ==paralysie faciale== est fréquente ; le nerf est menacé en chirurgie de l'oreille et de la ==parotide==.
+## I. INTRODUCTION
 
-## II- ANATOMIE DESCRIPTIVE
-### II.1- Origine
-- Origine réelle : ==noyau moteur== dans la calotte du ==pont== ; ses fibres contournent le ==noyau du VI== (==genou interne==) et soulèvent le plancher du quatrième ventricule (colliculus facial). Le VII bis dépend du ==noyau salivaire supérieur==, du noyau lacrymo-muco-nasal et du ==noyau du faisceau solitaire== (goût).
-- Origine apparente : ==sillon bulbo-pontique==, en dedans du nerf vestibulo-cochléaire (VIII), le VII bis entre les deux.
-### II.2- Trajet
-#### II.2.1- Segment intracrânien
-dans l'==angle ponto-cérébelleux==, avec le VIII et l'artère labyrinthique, jusqu'au ==méat acoustique interne==.
+### 1. Définition
 
-#### II.2.2- Segment intrapétreux
-, dans le ==canal facial== (aqueduc de ==Fallope==) :
-- portion ==labyrinthique==, entre cochlée et vestibule ;
-- ==premier coude== (genou) avec le ==ganglion géniculé== ;
-- portion ==tympanique==, horizontale, sur la paroi médiale de la ==caisse du tympan==, au-dessus de la fenêtre ovale ;
-- ==deuxième coude==, puis portion ==mastoïdienne==, verticale.
+Le nerf facial est le nerf du 2ème arc branchial, c’est un nerf mixte (moteur et sensitif) constitué par
 
-#### II.2.3- Sortie
-par le ==foramen stylo-mastoïdien==.
+- Le facial proprement dit VII (purement moteur), plus volumineux
+- L’intermédiaire de Wrisberg ou VII bis (sensitif et sensoriel)
 
-#### II.2.4- Segment extracrânien
-il pénètre dans la ==glande parotide==.
-### II.3- Terminaison
-Dans la parotide, il se divise en deux branches, ==temporo-faciale== et ==cervico-faciale==, qui forment le ==plexus intraparotidien== (« patte d'oie ») entre les lobes superficiel et profond de la glande.
+### 2. Intérêt
+- **Physiologique**
+  - Moteur : c’est le nerf de la mimique
+  - Sensitif : sensibilité de la zone de Ramsay Hunt
+  - Sensoriel : gustatif des 2/3 antérieur de la langue
+  - Végétatif : sécrétion lacrymale et salivaire
+- **Anatomo-chirurgical** : rapports intimes avec le cochléo-vestibulaire, la parotide (respecter le nerf lors de la chirurgie parotidienne)
+- **Pathologique** : c’est un nerf très superficiel donc exposé a de nombreuses pathologies : paralysie faciale (post traumatique, compression tumorale…)
+- **Exploration** : testing musculaire, sensibilité, EMG, IRM…
 
-## III- RAPPORTS
-- Méat acoustique interne : nerfs cochléaire et vestibulaires, artère labyrinthique.
-- Rocher : ==oreille interne==, ==caisse du tympan== (osselets), ==antre mastoïdien==.
-- Parotide : il est l'élément le ==plus superficiel==, en dehors de la ==veine rétromandibulaire== et de l'==artère carotide externe==.
+## II. ANATOMIE DESCRIPTIVE
 
-## IV- DISTRIBUTION
-### IV.1- Branches collatérales
-- ==Nerf grand pétreux== (du ganglion géniculé) : sécrétion ==lacrymale== et nasale.
-- ==Nerf du muscle stapédien== (de l'étrier) : protège contre les bruits forts.
-- ==Corde du tympan== : traverse la caisse et rejoint le ==nerf lingual== ; ==goût des deux tiers antérieurs de la langue==, sécrétion des glandes ==submandibulaire== et ==sublinguale==.
-- Après la sortie : nerf auriculaire postérieur, rameaux du ==ventre postérieur du digastrique== et du stylo-hyoïdien.
-- Sensibilité de la ==zone de Ramsay-Hunt== (conque, conduit auditif externe).
-### IV.2- Branches terminales
-Rameaux ==temporaux==, ==zygomatiques==, ==buccaux==, ==marginal de la mandibule== et ==cervical== pour tous les muscles de la mimique et le ==platysma==.
+### 1. Origine
+- **Apparente**
+  - Le VII nait dans la partie latérale du sillon bulbo-pontique
+  - Le VII bis nait en dehors du VII, ces 2 nerfs forment avec le VIII le paquet cochléo-vestibulo-facial
+- **Réelle** : plusieurs types de noyaux
+  - Noyau moteur
+  - Noyau gustatif (situé dans la partie crâniale du noyau solitaire annexé au VII bis)
+  - Noyaux para sympathiques (végétatif) : constitués du noyau lacrymo-muco-nasal et du noyau salivaire supérieur annexé au VII bis
 
-## V- ANATOMIE FONCTIONNELLE
-Mimique et ==occlusion des paupières== (orbiculaire de l'œil), continence buccale, goût, sécrétion des larmes et de la salive, protection de l'oreille interne.
+### 2. Trajet et rapports
 
-## VI- APPLICATIONS CLINIQUES
-- ==Paralysie faciale périphérique== : toute l'hémiface, front compris ; ==signe de Charles Bell== (l'œil ne se ferme pas, le globe part en haut), bouche attirée du côté sain. Les signes associés situent la lésion : ==hyperacousie== (stapédien), ==agueusie== (corde du tympan), ==sécheresse oculaire== (test de ==Schirmer==).
-- Causes : paralysie ==a frigore== (de Bell), ==zona auriculaire==, ==fracture du rocher==, otites et cholestéatome, ==tumeurs malignes de la parotide==, neurinome de l'angle, lèpre, diabète, VIH.
-- ==Paralysie faciale centrale== : seule la partie inférieure de la face, le front est épargné.
-- Chirurgie parotidienne : ==repérage du tronc du nerf== avant toute exérèse.
-- Exploration : électromyogramme, scanner du rocher, IRM.
+#### 2.1. Trajet intracrânien
+- Dans la ==fosse crânienne postérieure== : le nerf facial, solidaire du VIII, est oblique en haut en avant et en dehors, il chemine dans la citerne ponto-cérébelleuse, surcroisé par l’artère cérébelleuse supérieure. Il chemine ensuite dans l’espace sous-arachnoïdien et surcroise le sinus pétreux inférieur
+- Dans le ==méat acoustique interne== : le nerf facial est accompagné des nerfs VIII, VII bis, et des vaisseaux labyrinthiques
 
-## VII- CONCLUSION
-Nerf de la mimique au long trajet dans le rocher puis dans la parotide, le facial se paralyse souvent ; sa protection oculaire est la première urgence.
+#### 2.2. Trajet trans-crânien (intra-pétreux)
 
-@@explications
-## L'idée en mots simples
-Le facial fait bouger les muscles du visage. En chemin, il emporte des fibres pour les larmes, la salive et le goût. Comme il traverse un tunnel osseux étroit, la moindre inflammation l'écrase : c'est la paralysie a frigore.
+Les 2 parties du VII traversent le méat acoustique interne et forment un seul tronc nerveux qui décrit un trajet intra-pétreux dans le canal facial qui se divise en 3 portions séparées par 2 coudes
 
-## Périphérique ou centrale ?
-Le haut du visage reçoit des ordres des deux hémisphères, le bas d'un seul. Donc :
-- lésion du nerf (périphérique) : tout le côté est paralysé, front compris ;
-- lésion du cerveau (centrale) : seul le bas du visage est paralysé, le patient plisse encore le front.
+- ==Portion== ==labyrinthique== : horizontale, perpendiculaire à l’axe du rocher, situé entre la cochlée en avant et le vestibule en arrière, elle se coude ensuite selon un angle de 60o pour former le genou du nerf VII
+- **Portion tympanique** : oblique, parallèle à l’axe du rocher entre canal semi-circulaire latéral en haut, et fenêtre du vestibule en bas
+- **Portion mastoïdienne** : verticale, perpendiculaire à l’axe du rocher qui s’ouvre par le foramen stylo-mastoïdien, elle est accompagnée de l’artère stylo-mastoïdienne, et entourée de cellules mastoïdiennes
 
-## Retenir les branches dans le rocher
-« Grand pétreux pour pleurer, stapédien pour entendre doucement, corde du tympan pour goûter et saliver. »
+**AC 1** : *Paralysie faciale si compression suite à une fracture du rocher ou par processus tumoral intra-pétreux*
 
-## Les pièges
-- La paralysie a frigore est un diagnostic d'élimination : regarde toujours l'oreille (zona, otite) et la parotide.
-- L'œil qui ne se ferme pas risque l'ulcère de cornée : collyre, pommade et occlusion la nuit.
+**AC 2** : *Zona du ganglion géniculé peut entrainer une paralysie faciale*
 
-## Lien avec tes cours
-L2 S4 · Neuro-anatomie : « Nerf facial », « Glande parotide » ; L3 S5 : « Nerfs crâniens » ; D1 S12 · Stomatologie : tumeurs des glandes salivaires.
+#### 2.3. Trajet extra-crânien
+- **Rétro parotidienne** : après son émergence du foramen stylo-mastoïdien, le VII se dirige en bas, en avant, et un peu latéralement entre le processus styloïde en avant et en dedans et le ventre postérieur du digastrique en arrière et en dehors
+- **Intra parotidienne** : le VII aborde ensuite la glande parotide il croise la face externe de la veine jugulaire externe, et se divise en ses 2 branches terminales. Dans la glande, le VII et ses branches se placent dans un plan de clivage entre les 2 parties de la parotide « comme un signet placé dans un livre »
+
+**AC** : *les tumeurs parotidiennes peuvent entrainer une paralysie faciale périphérique*
+
+### 3. Terminaison
+- Le VII se termine en dehors de la VJE, dans la glande parotide, par divisions en deux branches : la branche temporo-faciale et la branche cervico-faciale
+  - ==Branche temporo-faciale== qui se divise en 3 branches
+    - La branche temporale : donne des rameaux pour le muscle auriculaire antérieur, et les muscles de la mimique
+
+**AC** : *ces rameaux sont menacés lors d’une intervention de déridage (lissage de la face)*
+
+    - La branche zygomatique : donne des rameaux pour les muscles de la face, situés entre la fente palpébrale et la bouche
+    - La branche buccale donne des rameaux pour les muscles buccinateur et orbiculaire de la bouche
+  - ==Branche cervico-faciale== qui donne
+    - Le rameau marginal de la mandibule et rameaux buccaux
+    - Le rameau cervical : innerve le muscle platysma (peaucier du cou)
+- Le VII bis se termine dans le ganglion géniculé
+
+## III. BRANCHES COLLATÉRALES
+
+### 1. Branches collatérales
+
+#### 1.1. Branches intrapétreuses
+- Le nerf grand pétreux : véhicule les fibres ganglionnaires sécrétoires pour la glande lacrymale
+- Le nerf petit pétreux : nait à côté du grand pétreux
+- Le nerf du muscle de l’étrier (muscle stapédien)
+- Les rameaux de la corde du tympan : branche collatérale la plus longue, la plus volumineuse, et la plus importante ; responsable de la sensibilité gustative des 2/3 antérieurs de la langue et nerf sécrétoire pour les glandes salivaires submandibulaires et sublinguales
+- Le rameau méatique
+
+#### 1.2. Branches extra-pétreuses
+- Les rameaux auriculaires pour la sensibilité de la zone de Ramsay Hunt
+- Rameaux du ventre postérieur du digastrique
+- Rameaux du stylo- hyoïdien
+- Rameaux communicant avec les nerfs IX, et X
+
+## IV. SYSTÉMATISATION/ ANATOMIE FONCTIONNELLE
+
+### 1. Facial moteur
+- **Systématisation** : c’est la voie cortico-nucléaire née du pied du gyrus précentral, qui après avoir décussé, se termine dans le noyau moteur du facial du côté opposé
+- **Fonction** : **il innerve tous les muscles peauciers de la face et contrôle ainsi la mimique**
+
+**AC**
+
+  - ==La paralysie faciale centrale== due à une lésion supra-nucléaire, entraine une paralysie de l’hémiface controlatérale avec asymétrie au niveau du quadrant inférieur ; et conservation des mouvements au niveau des muscles du quadrant supérieur (au-dessus de la commissure labiale), pas de signe de Charles Bell
+  - ==La paralysie faciale périphérique== due à une lésion nucléaire ou tronculaire, se traduit par une paralysie flasque des muscles de la mimique, de toute l’hémiface homolatérale avec signe de Charles Bell
+
+### 2. Facial sensitif (partie supérieure du noyau solitaire)
+- **Systématisation** : les fibres gustatives proviennent des 2/3 antérieurs de la langue, dont les corps cellulaires se situent dans le ganglion géniculé, elles empruntent le nerf lingual, puis le nerf VII bis (corde du tympan), avant de se terminer dans le noyau gustatif
+- **Fonction** : **grâce au VII bis il assure la sensibilité gustative des 2/3 antérieure de l’hémilangue**
+
+**AC** : ==la paralysie faciale entraine une perte du goût==
+
+### 3. Facial viscéro-moteur (noyaux parasympathiques)
+- **Systématisation**
+  - ==Le noyau lacrymal== annexé au VII envoie la fibre pré-ganglionnaire qui emprunte le nerf grand pétreux pour aboutir au ==ganglion ptérygo-palatin==. La fibre post-ganglionnaire emprunte le V2, le nerf communicant du nerf zygomatique, et le nerf lacrymal pour aboutir à la glande lacrymale
+  - ==Le noyau salivaire supérieur== envoie la fibre pré-ganglionnaire qui passe par le VII bis et va cheminer dans la corde du tympan puis passe par le lingual pour se terminer dans le ==ganglion submandibulaire==. La fibre post-ganglionnaire aboutit aux glandes salivaires submandibulaire et sublinguale
+- **Fonction**
+  - **Par ses fibres parasympathiques, le nerf facial contrôle la sécrétion des glandes lacrymales, nasales, mandibulaires et sublinguales**
+
+**AC** : **Parfois dans les suites d’une paralysie faciale, apparaissent des syncinésies de l’hémiface, qui s’accompagnent de larmoiement en mangeant : c’est le syndrome des larmes de crocodile**
+
+  - **Par ses fibres sympathiques de la corde du tympan, le VII contrôle la vasomotricité de la langue et des glandes salivaires**
+
+## V. EXPLORATION
+- **Clinique** : l’exploration du VII se fait par le testing musculaire, la sensibilité de la zone de Ramsay Hunt, la sensibilité gustative des 2/3 antérieur de la langue, le réflexe stapédien, la mimique
+- ==Paraclinique==, elle se fait par l’EMG et l’IRM ; (les tests de shimer, de Blatt, et la tympanométrie aident au diagnostic topographique)

@@ -1,95 +1,122 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B3 SECRETION ET RÔLE PHYSIOLOGIQUE DE LA CORTICOTROPHINE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- STRUCTURE ET LIEU DE SÉCRÉTION
-  II.1- Nature et relation structure-activité
-  II.2- Biosynthèse : la pro-opiomélanocortine
-  II.3- Métabolisme
-III- RÉGULATION DE LA SÉCRÉTION
-  III.1- Commande hypothalamique : CRH et ADH
-  III.2- Rythme circadien et stress
-  III.3- Rétrocontrôle par le cortisol
-IV- RÔLE PHYSIOLOGIQUE
-  IV.1- Actions surrénaliennes
-  IV.2- Actions extra-surrénaliennes
-V- EXPLORATION
-VI- APPLICATIONS PATHOLOGIQUES ET THÉRAPEUTIQUES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. NATURE ET MÉTABOLISME
+  1. Nature
+    1.1. Structure
+    1.2. Corps actif
+  2. Métabolisme
+    2.1. Biosynthèse
+    2.2. Métabolisme intermédiaire
+    2.3. Catabolisme
+III. EFFETS PHYSIOLOGIQUES
+  1. Actions surrénaliennes
+  2. Actions extra-surrénaliennes
+IV. RÉGULATION DE LA SÉCRÉTION
+  1. Régulation hormonale
+  2. Régulation nerveuse
+V. APPLICATIONS
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Corticotrophine== (==ACTH==) : hormone ==polypeptidique== sécrétée par les ==cellules corticotropes de l'antéhypophyse==, qui commande la ==corticosurrénale==, surtout la sécrétion de ==cortisol==.
-### I.2- Intérêt
-- Pièce centrale de l'==axe corticotrope== et de la réponse au ==stress==.
-- Clinique : ==syndrome de Cushing==, ==insuffisance surrénale==, ==mélanodermie==, explorations dynamiques.
+## I. INTRODUCTION
 
-## II- STRUCTURE ET LIEU DE SÉCRÉTION
-### II.1- Nature
-- Polypeptide de ==39 acides aminés== ; les ==24 premiers== portent toute l'activité biologique : base du ==tétracosactide== (Synacthène) utilisé en exploration.
-### II.2- Biosynthèse
-- Issue d'un grand précurseur, la ==pro-opiomélanocortine== (POMC), qui donne aussi la ==bêta-endorphine==, la bêta-lipotropine et la ==MSH== (hormone mélanotrope).
-- L'ACTH contient la séquence de la MSH : un excès d'ACTH ==pigmente la peau==.
-### II.3- Métabolisme
-- Demi-vie courte (environ 10 minutes) ; dégradation rapide dans le plasma et les tissus.
+### 1. Définition
 
-## III- RÉGULATION DE LA SÉCRÉTION
-### III.1- Commande hypothalamique
-- ==CRH== (corticolibérine) du ==noyau paraventriculaire==, apportée par le ==système porte== ; l'==ADH== potentialise son effet.
-### III.2- Rythme circadien et stress
-- ==Rythme circadien== : pic le ==matin== (vers 6-8 h), creux vers ==minuit==.
-- ==Stress== : hypoglycémie, chirurgie, traumatisme, ==infection==, douleur, émotion → forte hausse de l'ACTH et du cortisol.
-### III.3- Rétrocontrôle
-- ==Rétrocontrôle négatif du cortisol== sur l'hypophyse et l'hypothalamus.
-- **AC :** une ==corticothérapie prolongée== freine l'axe ; son ==arrêt brutal== expose à l'==insuffisance surrénale aiguë== (surrénales atrophiées).
+Hormone peptidique sécrétée par l’antéhypophyse ayant pour rôle majeur de stimuler la production et la libération de corticostéroïdes par le cortex surrénalien et dans une moindre mesure de minéralocorticoïdes et d’androgènes
 
-## IV- RÔLE PHYSIOLOGIQUE
-### IV.1- Actions surrénaliennes
-- Action ==trophique== : maintient la taille et l'activité des zones ==fasciculée== et ==réticulée== (atrophie sans ACTH).
-- Action sur la ==stéroïdogenèse== : par l'AMP cyclique, stimule le transport du ==cholestérol== dans la mitochondrie et sa transformation en prégnénolone.
-- Sécrétion de ==cortisol== (principale) et d'==androgènes surrénaliens== ; effet faible et transitoire sur l'==aldostérone== (surtout réglée par la rénine et le potassium).
-- Par le cortisol : effets sur la glycémie, le métabolisme et l'adaptation au stress.
-### IV.2- Actions extra-surrénaliennes
-- Effet ==mélanotrope== : stimulation des mélanocytes (récepteurs de la MSH).
-- Effet ==lipolytique== faible.
+### 2. Intérêt
+- **Physiologique** : développement et activité de la glande surrénale
+- **Pathologique** : syndrome de Cushing ACTH dépendant/ insuffisance surrénalienne
+- **Exploration** : dosage plasmatique de l’ACTH
 
-## V- EXPLORATION
-- ==Dosage de l'ACTH plasmatique== à 8 h, couplé au cortisol :
-  - cortisol bas + ACTH ==élevée== : insuffisance ==surrénale== (périphérique) ;
-  - cortisol bas + ACTH ==basse== : insuffisance ==corticotrope== (centrale).
-- ==Test au Synacthène== : stimulation du cortisol ; réponse faible = insuffisance surrénale.
-- ==Tests de freinage à la dexaméthasone== : dépistage du Cushing (freinage minute), puis distinction de l'origine (forte dose).
-- Hypoglycémie insulinique, test à la CRH, ==IRM hypophysaire==.
+## II. NATURE ET MÉTABOLISME
 
-## VI- APPLICATIONS
-- Excès :
-  - ==maladie de Cushing== : adénome corticotrope de l'hypophyse ;
-  - ==sécrétion ectopique d'ACTH== (cancer bronchique à petites cellules) : hypercorticisme intense, ==hypokaliémie==, mélanodermie.
-- Déficit :
-  - ==insuffisance corticotrope== (hypopituitarisme, arrêt de corticothérapie) : ==pas de mélanodermie==, pas d'hyperkaliémie (l'aldostérone est conservée) ;
-  - maladie d'==Addison== : ACTH élevée → ==mélanodermie==.
-- Thérapeutique : ==hydrocortisone== de substitution ; ==sevrage progressif== des corticoïdes.
+### 1. Nature
 
-## VII- CONCLUSION
-- L'ACTH, issue de la POMC et commandée par la CRH, règle le cortisol selon un rythme circadien et le stress, freinée par le cortisol.
-- Son dosage couplé au cortisol et les tests dynamiques situent l'origine des troubles de l'axe corticotrope.
+#### 1.1. Structure
 
-@@explications
-## L'idée en mots simples
-L'ACTH est le messager entre l'hypophyse et les surrénales : elle leur dit de fabriquer du cortisol. Le matin et en cas de stress, elle monte ; quand le cortisol est suffisant, il la freine.
+polypeptide de 39 acides aminés et de PM ==4500 daltons==
 
-## Pourquoi la peau fonce dans l'Addison
-L'ACTH contient la séquence de l'hormone qui colore la peau. Quand les surrénales sont détruites, l'hypophyse produit énormément d'ACTH pour les relancer : la peau et les muqueuses noircissent. Dans l'insuffisance d'origine hypophysaire, au contraire, la peau est pâle.
+#### 1.2. Corps actif
 
-## Dosage couplé, raisonnement en deux lignes
-- Cortisol bas, ACTH haute : la surrénale ne répond plus.
-- Cortisol bas, ACTH basse : l'hypophyse ne commande plus.
+représenté par la chaine entière
 
-## Les pièges
-- L'aldostérone dépend surtout de la rénine et du potassium : elle est conservée dans l'insuffisance corticotrope.
-- Un patient sous corticoïdes depuis des mois ne doit jamais les arrêter d'un coup.
-- Le dosage de l'ACTH se fait le matin, sur tube réfrigéré.
+- Les 24 premiers acides aminés ont une activité analogue à celle de la chaine entière, sans avoir la spécificité immunologique
+- Cette spécificité est liée donc aux 15 derniers acides aminés, c’est la base des dosages radio-immunologiques
 
-## Lien avec tes cours
-L2 S4 · Physiologie : « Complexe hypothalamo-hypophysaire », « Surrénales » ; L3 S5 : « Hypercorticismes », « Hypocorticismes ».
+### 2. Métabolisme
+
+#### 2.1. Biosynthèse
+
+##### 2.1.1. Lieu
+
+les ==cellules corticotropes basophiles β1 de l’antéhypophyse== (synthèse + stockage au niveau des ribosomes)
+
+##### 2.1.2. Précurseur : POMC (proopiomélanocortine)
+
+##### 2.1.3. Synthèse
+
+l’ACTH est obtenue par ==clivage protéolytique de la POMC==
+
+#### 2.2. Métabolisme intermédiaire
+
+##### 2.2.1. Sécrétion
+
+**pulsatile selon le rythme nycthéméral** : maximal à 08h et minimale à 00h, sécrétion augmentée en cas de stress
+
+##### 2.2.2. Transport
+
+circule ==libre== dans le sang
+
+##### 2.2.3. Dosage
+- **Méthodes** : radio immunologique
+- **Résultats** : taux variable selon le rythme nycthéméral (minimal à 00h et maximal à 08h)
+
+#### 2.3. Catabolisme
+- Mal connu, mais une grande partie est captée par le rein
+- Demi vie : 30 min
+
+## III. EFFETS PHYSIOLOGIQUES
+
+### 1. Actions surrénaliennes
+- **Action trophique**
+  - **Expériences**
+    - Une privation en ACTH, de la glande surrénale, par hypophysectomie entraine une atrophie des couches réticulée et fasciculée de la corticosurrénale
+    - L’injection répétée d’ACTH entraine une hypertrophie corticosurrénalienne
+  - **Conclusion** : l’ACTH a un rôle ==trophique== cortico-surrénalien
+- **Action sur la stéroïdogenèse**
+  - Stimule la sécrétion de cortisol, et favorise ses actions en prolongeant sa demi-vie
+  - Stimule à moindre mesure la sécrétion d’androgènes
+  - Stimule plus faiblement la sécrétion de minéralocorticoïdes
+
+### 2. Actions extra-surrénaliennes
+- **L’action sur la mélanogenèse** : faible ==action mélanotrope==
+- **L’action sur le métabolisme des lipides et les glucides**
+  - L’ACTH ==augmente la teneur en acides gras== des cellules et du sérum
+  - ==Activation de la glycogénolyse== par l’intermédiaire de l’AMPc
+- **L’action sur le métabolisme des catécholamines** : favorise la ==synthèse de la dopamine et de l’adrénaline== en augmentant la synthèse et l’activité d’enzymes
+
+## IV. RÉGULATION DE LA SÉCRÉTION
+
+### 1. Régulation hormonale
+- L’hypothalamus sécrète la CRF avec 2 types : α CRF (qui agit sur la synthèse de l’ACTH), et β CRF (qui agit sur sa libération)
+- La CRH agit au niveau de l’antéhypophyse pour stimuler la synthèse de l’ACTH à partir de la POMC, ainsi que sa libération
+- L’ACTH libéré agit à son tour au niveau de la corticosurrénale pour stimuler la sécrétion des hormones corticosurrénaliennes, surtout le cortisol
+  - En cas de besoin, l’ACTH stimule la sécrétion de cortisol par la corticosurrénale
+  - En cas d’excès, le cortisol exerce un rétrocontrôle négatif sur le CHH (hypothalamus et hypophyse)
+  - Il existe un circuit de rétrocontrôle court exercé par l’ACTH sur la sécrétion hypothalamique de CRF
+
+### 2. Régulation nerveuse
+- **Rythme circadien**
+  - La sécrétion rythmique de l’ACTH commence dans l’enfance entre 3-5ans, dépend du lobe temporal et de l’aire prétectale, synchronisée sur les alternances de veille et de sommeil ou de lumière-obscurité
+  - Elle est à son maximum le matin au lever et minimale le soir
+  - Le rythme circadien de l’ACTH dépend du rythme circadien du CRF, et a sous sa dépendance le rythme circadien de cortisol, sa sécrétion est cyclique indépendante des variations de la cortisolémie
+- **Sécrétion au cours du stress** : lors des agressions (physique, psychologique, métabolique), le système nerveux central par l’intermédiaire des neurones dopaminergique, adrénergique, ou sérotonergique, stimule l’élaboration du CRF et ainsi de l’ACTH
+
+## V. APPLICATIONS
+- Sécrétion excessive et inappropriée d’ACTH aboutit au syndrome de Cushing ACTH dépendant (regroupant la maladie de Cushing et le syndrome de Cushing paranéoplasique)
+- Défaut de sécrétion d’ACTH : insuffisance surrénalienne

@@ -1,103 +1,226 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 TOR FRACTURES OUVERTES DE MEMBRES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- SIGNES
-  II.1- TDD : fracture ouverte de jambe de l'adulte jeune
-    II.1.1- Clinique
-    II.1.2- Conduite à tenir en urgence
-    II.1.3- Paraclinique
-    II.1.4- Évolution
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic de gravité : classifications
-  III.3- Diagnostic étiologique
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Fracture ouverte isolée des 2 os de la jambe chez l’adulte jeune
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Formes topographiques
+    2. Formes associées
+    3. Formes selon le terrain
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens et méthodes
+    2.1. Moyens médicaux
+    2.2. Méthodes orthopédiques
+    2.3. Méthodes chirurgicales
+    2.4. Kinésithérapie : rééducation fonctionnelle
+  3. Indications
+  4. Résultats
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Fracture ouverte== : fracture dont le ==foyer communique avec l'extérieur== par une ==plaie==.
-### I.2- Intérêt
-- Fréquente : ==accidents de la voie publique== (deux-roues) ; la ==jambe== est la plus touchée (tibia sous-cutané).
-- ==Urgence chirurgicale== : risque d'==infection== (ostéite, gangrène gazeuse, tétanos), de ==pseudarthrose==, d'==amputation==.
-- Pronostic lié à l'==état des parties molles== et au ==délai== de prise en charge (==6 heures==).
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : fracture ouverte de jambe de l'adulte jeune
-#### II.1.1- Clinique
-- Interrogatoire : ==heure== et mécanisme (choc direct : ouverture de ==dehors en dedans==, souillée ; choc indirect : de ==dedans en dehors==), terrain, ==vaccination antitétanique==, heure du dernier repas.
-- Signes fonctionnels : ==douleur==, ==impotence fonctionnelle absolue==.
-- Signes généraux : recherche d'un ==choc== et de lésions associées (polytraumatisé).
-- Signes physiques : ==déformation==, ==plaie== (siège, taille, souillure, ==os visible==, décollement, perte de substance).
-- Recherche des complications : ==vasculaires== (==pouls distaux==, chaleur, coloration), ==nerveuses== (sensibilité, motricité des orteils), ==syndrome des loges==.
-#### II.1.2- Conduite à tenir en urgence
-- ==Pansement stérile== (après photo), ==immobilisation== par attelle, ==antalgiques==, voie veineuse.
-- ==Antibiothérapie précoce== (amoxicilline-acide clavulanique ou céphalosporine ; + aminoside et métronidazole si souillure importante), ==sérum et vaccin antitétaniques==.
-- Bilan préopératoire ; malade laissé ==à jeun==.
-#### II.1.3- Paraclinique
-- ==Radiographies== de face et de profil prenant les ==articulations sus- et sous-jacentes== : trait, déplacement, corps étrangers.
-- Bilan préopératoire ; ==écho-Doppler== ou ==angioscanner== si doute vasculaire.
-#### II.1.4- Évolution
-- Favorable si traitement précoce : consolidation (plus lente qu'en fracture fermée).
-- Complications ==immédiates== : choc, lésions vasculo-nerveuses.
-- ==Secondaires== : ==infection== (suppuration, ==ostéite==, ==gangrène gazeuse==, ==tétanos==), ==nécrose cutanée==, ==syndrome des loges==, embolie graisseuse, thrombose veineuse.
-- ==Tardives== : ==retard de consolidation==, ==pseudarthrose== (septique), ==cal vicieux==, ostéite chronique, raideurs.
+### 1. Définition
 
-### II.2- Formes cliniques
-- Topographiques : jambe, avant-bras, fémur, ==main== et doigts, fractures ==articulaires== ouvertes.
-- Selon le terrain : ==enfant== (bon pronostic), sujet âgé, diabétique, ==polytraumatisé==.
-- Formes graves : fracas par ==arme à feu==, écrasement, ==membre dévascularisé==.
+Solution de continuité diaphysaire d’un ou des 2 os de la jambe, dont le foyer de fracture communique avec le milieu extérieur par ouverture cutanée
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- ==Plaie en regard d'un foyer de fracture== + radiographie.
-### III.2- Diagnostic de gravité : classifications
-- ==Cauchoix et Duparc== :
-  - ==type I== : plaie punctiforme ou linéaire, sans décollement, ==suturable sans tension== ;
-  - ==type II== : plaie contuse, avec décollement, à ==risque de nécrose cutanée== ;
-  - ==type III== : ==perte de substance cutanée== en regard du foyer.
-- ==Gustilo et Anderson== : I (plaie < 1 cm), II (> 1 cm sans délabrement), ==IIIA== (os couvert), ==IIIB== (os exposé, lambeau nécessaire), ==IIIC== (==lésion artérielle== à réparer).
-### III.3- Diagnostic étiologique
-- ==Accidents de la voie publique==, accidents de travail, chutes, sports, ==armes à feu==.
+### 2. Intérêt
+- **Épidémiologique** : fréquent surtout chez l’adulte jeune de sexe M
+- **Diagnostique** : étiologies dominées par les accidents de la circulation, et de sport
+- **Pronostique** : ==urgence en traumatologie== aux complications et séquelles nombreuses
+- **Thérapeutique** : PEC doit être précoce, et rigoureuse/ place de la kinésithérapie ++
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Prévenir l'infection==, obtenir la ==couverture cutanée== et la ==consolidation==, sauver le membre et sa ==fonction==.
-### IV.2- Moyens
-- Médicaux : antibiotiques, prévention antitétanique, antalgiques, ==anticoagulants== préventifs.
-- Chirurgicaux :
-  - ==parage== : temps capital : excision des tissus dévitalisés, ==lavage abondant==, ablation des corps étrangers ;
-  - ==stabilisation== : ==fixateur externe== (lésions graves, souillées), ==enclouage centromédullaire== (ouvertures bénignes vues tôt), plâtre (rarement) ;
-  - ==couverture== : suture sans tension, cicatrisation dirigée, ==greffe de peau==, ==lambeaux== ;
-  - ==réparation vasculaire==, ==aponévrotomies==, ==amputation== (membre non viable).
-- ==Rééducation==.
-### IV.3- Indications
-- Toujours : ==parage en urgence== + antibiotiques + prévention du tétanos.
-- ==Types I et II vus tôt== : parage + ==ostéosynthèse interne== (enclouage) ou fixateur.
-- ==Type III, lésions souillées ou vues tard== : parage + ==fixateur externe== + ==couverture== précoce par lambeau.
-- ==Lésion artérielle== : stabilisation + ==revascularisation== en urgence ; amputation si délabrement majeur.
+## II. SIGNES
 
-## V- CONCLUSION
-- La fracture ouverte est une urgence dont le pronostic dépend des parties molles et du délai.
-- Parage, stabilisation (souvent par fixateur externe), couverture, antibiotiques et prévention du tétanos en sont les piliers.
+### A. TDD : Fracture ouverte isolée des 2 os de la jambe chez l’adulte jeune
 
-@@explications
-## L'idée en mots simples
-Quand l'os cassé communique avec l'air par une plaie, les microbes entrent. Le danger n'est plus seulement la fracture, mais l'infection de l'os, qui peut durer des années ou coûter le membre.
+#### 1. Signes cliniques
 
-## Les quatre gestes
-Nettoyer (parage), fixer (souvent un fixateur externe), couvrir l'os (peau ou lambeau), protéger (antibiotiques, tétanos).
+##### 1.1. Interrogatoire
+- **Traumatisme**
+  - Date, heure, et lieu de survenue
+  - Circonstances (type d’accident) : AVP, AT, AS, AD
+  - Mécanisme : direct (impact vulnérant sur la jambe), indirect (torsion, pied bloqué au sol)
+- **Traumatisé**
+  - État civil, antécédents pathologiques médico-chirurgicaux (diabète…), mode de vie (tabagisme, éthylisme), statut vaccinal antitétanique, prise médicamenteuse (anticoagulant…), heure du dernier repas, ramassage, transport, soins reçus
+  - **Signes fonctionnels** : douleur intense de la jambe, IFA
 
-## Les pièges
-- Palpe toujours les pouls et teste les orteils avant et après l'immobilisation.
-- Une douleur qui augmente sous l'attelle avec une jambe tendue : syndrome des loges, ouvrir les aponévroses.
-- On ne ferme jamais sous tension une plaie contuse.
+##### 1.2. Examen physique
+- **Examen général** : EG (conscience), constantes +++
+- **Examen locorégional**
+  - **Inspection**
+    - Déformation souvent évidente de la jambe
+    - Ouverture cutanée faisant communiquer le foyer de fracture avec le milieu extérieur
+  - **Palpation** : prudente pour éviter l’aggravation des lésions et la douleur
+    - Mobilité des orteils, (ne pas rechercher de mobilité anormale du membre)
+    - Pouls périphériques : pédieux et tibial postérieur
+    - Sensibilité au toucher (dorsal et plantaire)
+    - Loges musculaires (antéro-externe et postérieure)
+  - **Examen complet** : tous les appareils : recherche de lésions osseuses associées
 
-## Lien avec tes cours
-L3 S6 · Sémiologie chirurgicale : « Fractures », « Infections ostéo-articulaires » ; M1 S7 · Traumatologie-orthopédie : « Lésions musculo-squelettiques », « Ostéomyélites et ostéites ».
+→ ==Au terme de l’examen, on classe la FOJ==
+
+- **Classification de Cauchoix et Duparc** : évalue importance de l’OC
+  - **Type I** : OC punctiforme, sans décollement cutané, suture se fait sans tension
+  - **Type II** : décollement cutané, suture des berges sous tension avec risque de nécrose secondaire après suture
+  - **Type III** : perte de substance cutanée importante, suture impossible
+- **Classification de Gustilo-Anderson +++** : intérêt pronostique & thérapeutique
+  - **Type I** : Ouverture cutanée < 1 cm, faible énergie, tissus sous-jacents sains, fracture souvent simple
+  - **Type II** : OC entre 1 et 10 cm, moyenne énergie, pas de décollement cutané, délabrement modéré de même que la comminution
+  - **Type III** : OC ˃ 10 cm, forte énergie, dilacération importante des tissus, comminution importante de même que la contamination bactérienne
+    - Type IIIa : la couverture du foyer de fracture est possible
+    - Type IIIb : la couverture est impossible, elle se fait par un lambeau
+    - Type III C : IIIa ou IIIb + lésion artérielle (risque d’amputation élevé)
+
+**CAT**
+
+  - ATG (paracétamol 60 mg/kg/j), ATB précoce IV (amoxicilline-acide clavulanique), ATC (prévention de la MTEV)
+  - Lavage au sérum physiologique, ablation de CE
+  - SAT/VAT si statut vaccinal incomplet
+  - Immobiliser le membre et l’envelopper dans un champ stérile avant la Radio
+
+#### 2. Signes paracliniques
+
+##### 2.1. Radiographie standard+++
+- **Technique** : incidences orthogonales F/P de la jambe, prenant les articulations du genou et de la cheville
+- **Résultats**
+  - **Siège** : diaphyse tibia et fibula
+  - ==Trait== de fracture
+    - Fracture simple : le trait peut être transversal, oblique ou spiroïde
+    - Fracture complexe : aile de papillon, comminution, bifocale
+  - ==Déplacement== de la fracture (ABCD) : Angulation, Baïonnette (translation), Chevauchement, Décalage (rotation)
+
+##### 2.2. Autres examens
+- **TDM** : explore mieux les parties molles
+- **Echodoppler et/ou artériographie** : si signes évocateurs d’ischémie
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : SF, constantes (T°++), examen loco-régional
+- **Paraclinique** : Rx de contrôle, NFS
+
+##### 3.2. Modalités évolutives
+
+###### 3.2.1. Favorable
+
+sous traitement bien conduit avec cicatrisation de la plaie, consolidation en 3-6 mois et restauration fonctionnelle
+
+###### 3.2.2. Défavorable
+
+le cas échéant avec survenue de complications
+
+- **Complications précoces**
+  - **Générales** : état de choc hypovolémique, décompensation de tares sous-jacentes, crush syndrome, embolie graisseuse, complications iatrogènes
+  - **Locorégionales**
+    - **Syndrome des loges** : hyperpression loges aponévrotiques → ischémie tissulaire
+      - **Clinique** : douleur type brûlures, avec tension douloureuse des masses musculaires et déficit sensitivomoteur dans le territoire de la loge
+      - **Paraclinique** : le diagnostic est clinique mais en cas de doute : **P intramusculaire > 30 mmHg ou P diastolique – P intramusculaire < 30 mmHg**
+      - **CAT** : aponévrotomie de décharge d’urgence (pour éviter évolution vers un syndrome de Volkman)
+    - **Vasculaires** : ischémie distale par contusion/ rupture de l’artère poplité ou de ses branches
+    - **Nerveuses** : ==rares==, atteinte nerf fibulaire commun/ nerf tibial postérieur
+- ==Complications secondaires== (à moyen terme)
+  - **Générales** : complications de décubitus (accidents thromboemboliques, infections générales…), complications iatrogènes
+  - **Locales**
+    - Déplacement secondaire
+    - Nécrose cutanée
+    - Gangrène gazeuse de la jambe : crépitations neigeuses
+- **Complications tardives : locales**
+  - **Non infectieuses**
+    - Retard de consolidation : absence consolidation dans les délais usuels
+    - Cal vicieux : consolidation en mauvaise position
+    - Pseudarthrose aseptique : absence définitive de consolidation au-delà du 6ème mois
+    - Troubles trophiques : rétraction tendineuse, amyotrophie…
+  - **Infectieuses**
+    - Ostéite chronique
+    - Pseudarthrose septique
+
+### B. Formes cliniques
+
+#### 1. Formes topographiques
+- **Fracture ouverte du fémur** : traumatisme haute énergie, risque de choc hémorragique, crush syndrome
+- **Fracture ouverte des 2 os de l’avant-bras** : choc direct++, enfant
+- **Fractures ouvertes articulaires** : poignet, coude, cheville, genou ; risque d’arthrite septique et d’arthrose mettant en jeu le PV
+
+#### 2. Formes associées
+- ==Polyfracture ouverte== (exemple : fracture jambe + fracture diaphyse fémorale : genou flottant)
+- **Fracture-luxation**
+- **Polytraumatismes** : crâne, rachis, thorax, abdomen, bassin…
+- ==Formes bilatérales== (contexte de polytraumatisme)
+
+#### 3. Formes selon le terrain
+- **Enfant** : mécanisme de torsion +++
+- **Sujet âgé** : sexe F (ostéoporose), accident domestique de basse énergie (chute), décompensation de tares sous- jacentes+++
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Clinique** : notion de traumatisme/ Douleur + IFA/ ouverture cutanée + déformation
+- **Paraclinique** : Rx standard montre siège, les traits de fracture et le déplacement
+
+### 2. Diagnostic différentiel
+
+plaie cutanée sans lésion osseuse
+
+### 3. Diagnostic étiologique
+- **Fractures traumatiques**
+  - **Circonstances** : AVP, AS (sujets jeunes ++), AT, AD
+  - **Mécanismes** : direct (impact vulnérant sur la jambe), indirect (torsion)
+- **Fractures pathologiques** : absence de traumatisme ou traumatisme minime : maladies dystrophiques du squelette, tumeurs osseuses, infections…
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Assurer la consolidation et la cicatrisation
+- Éviter / traiter les complications et les séquelles fonctionnelles
+
+### 2. Moyens et méthodes
+
+#### 2.1. Moyens médicaux
+- ATB : large spectre : amoxicilline + acide clavulanique : 1g x 3/ jour, gentamicine 3mg/kg/j (5jrs)
+- Antalgiques : paracétamol : 60 mg/kg/j en mini-perf ou per os
+- Anticoagulants : HBPM : 0,4 ml/j
+- Prophylaxie antitétanique
+- Désinfection cutanée, compresses stériles, soluté de remplissage, sang et dérivés, O2
+
+#### 2.2. Méthodes orthopédiques
+- Réduction
+- Immobilisation provisoire : traction continue sur attelle de Boppe
+- Plâtre cruro-pédieux, puis botte plâtrée de marche, ou appareil de marche de Sarmiento
+
+#### 2.3. Méthodes chirurgicales
+- **Bilan préopératoire** : NFS, GsRh, IS, urée, Créat, Glycémie, ECG, Rx thorax
+- **Gestes**
+  - Ostéosynthèse à foyer ouvert : réalisée essentiellement par plaque vissée
+  - Ostéosynthèse à foyer fermé : par enclouage centro-médullaire
+  - Ostéosynthèse externe : par fixateur (externe)
+
+#### 2.4. Kinésithérapie : rééducation fonctionnelle
+
+### 3. Indications
+- Traitement d’urgence + traitement médical + kinésithérapie sont toujours de mise
+- ==Type I== de Gustilo
+  - Enclouage centromédullaire +++
+  - Plâtre cruro-pédieux fenêtré
+- **Type II** : fixateur externe + suture en lambeau ou sous tension
+- **Type III**
+  - IIIa : lambeau + fixateur externe
+  - IIIb : lambeau + fixateur externe
+  - IIIc : lambeau + fixateur externe + reperméabilisation ; si échec, amputation
+
+### 4. Résultats
+- Surveillance post-opératoire : état coloration membre, pansement doit être régulièrement changé, début mobilisation activo - passive dès que cicatrisation évoluée
+- Morbidité
+  - Type III : évolution fréquente vers l’amputation même si traitement rigoureux
+  - Infection peut survenir dans l’évolution

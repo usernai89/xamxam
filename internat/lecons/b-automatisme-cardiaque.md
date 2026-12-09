@@ -1,111 +1,116 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B1 C CONTRÔLE NERVEUX DE L'AUTOMATISME CARDIAQUE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- RAPPELS : TISSU NODAL ET AUTOMATISME
-III- SYSTÈME CARDIO-MODÉRATEUR (PARASYMPATHIQUE)
-  III.1- Centres et voies
-  III.2- Mise en évidence et effets
-  III.3- Médiateur et mécanisme cellulaire
-IV- SYSTÈME CARDIO-ACCÉLÉRATEUR (SYMPATHIQUE)
-  IV.1- Centres et voies
-  IV.2- Mise en évidence et effets
-  IV.3- Médiateur et mécanisme cellulaire
-V- MISE EN JEU DE L'INNERVATION EXTRINSÈQUE
-  V.1- Fréquence de base : les deux tonus
-  V.2- Mise en jeu réflexe, centrale et intercentrale
-VI- APPLICATIONS PHARMACOLOGIQUES ET CLINIQUES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. LE SYSTÈME CARDIO-MODÉRATEUR
+  1. Les centres
+  2. M.E.E de la cardio-modération
+  3. Mode d’action du parasympathique
+III. LE SYSTÈME CARDIO-ACCÉLÉRATEUR
+  1. Les centres
+  2. M.E.E de la cardio-accélération
+  3. Mode d’action du sympathique
+IV. MISE EN JEU DE L’INNERVATION EXTRINSÈQUE
+  1. Fréquence de base
+  2. Commande des modifications de fréquence
+    2.1. La mise en jeu réflexe
+    2.2. La mise en jeu centrale
+    2.3. La mise en jeu intercentrale : centres voisins
+V. CONSÉQUENCES DE LA MISE EN JEU DU SN EXTRINSÈQUE AU NIVEAU DU CŒUR
+VI. APPLICATIONS PHARMACOLOGIQUES
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Automatisme cardiaque== : propriété du cœur de se contracter ==spontanément et rythmiquement==, grâce au ==tissu nodal==.
-- Le ==système nerveux végétatif== module cet automatisme : ==parasympathique cardio-modérateur== et ==sympathique cardio-accélérateur==.
-### I.2- Intérêt
-- Adapte l'activité cardiaque aux ==besoins de l'organisme== (repos, effort, émotion).
-- Base du traitement des ==troubles du rythme== et de la conduction, et de l'HTA.
+## I. INTRODUCTION
 
-## II- RAPPELS : TISSU NODAL ET AUTOMATISME
-- ==Nœud sinusal== (Keith et Flack) : ==pacemaker== physiologique, environ 100 décharges/min isolé.
-- ==Nœud atrio-ventriculaire== (Aschoff-Tawara), ==faisceau de His==, ==réseau de Purkinje== : centres secondaires, plus lents.
-- Mécanisme : ==dépolarisation diastolique lente== spontanée (courant If entrant, puis courants calciques) jusqu'au seuil du potentiel d'action.
-- Le cœur dénervé (transplanté) bat seul : l'innervation ne crée pas l'automatisme, elle le ==module==.
+### 1. Définition
 
-## III- SYSTÈME CARDIO-MODÉRATEUR
-### III.1- Centres et voies
-- Centre : ==noyau dorsal du vague== (cardio-pneumo-entérique) et noyau ambigu, dans le ==bulbe==, sous le plancher du 4e ventricule.
-- Voie : ==nerf vague (X)== ; le X droit innerve surtout le ==nœud sinusal==, le X gauche surtout le ==nœud atrio-ventriculaire==.
-- Le ==myocarde ventriculaire== n'a presque pas d'innervation parasympathique.
-### III.2- Mise en évidence et effets
-- ==Double vagotomie== : ==tachycardie== (environ 120/min) : le vague exerce un ==frein permanent==.
-- Stimulation du bout périphérique du vague :
-  - modérée : ==bradycardie== ;
-  - intense : ==arrêt du cœur en diastole==, puis reprise malgré la stimulation (==échappement vagal==).
-- Effets : ==chronotrope négatif== (fréquence), ==dromotrope négatif== (conduction atrio-ventriculaire), inotrope négatif sur les oreillettes.
-- **AC :** ==syncope vagale== ; manœuvres vagales (massage sinocarotidien) dans les ==tachycardies jonctionnelles==.
-### III.3- Médiateur et mécanisme cellulaire
-- Médiateur : ==acétylcholine== sur les ==récepteurs muscariniques M2== ; détruite par la cholinestérase.
-- Action renforcée par les anticholinestérasiques, bloquée par l'==atropine==.
-- Mécanisme : ouverture de canaux ==potassiques== → ==hyperpolarisation== et ralentissement de la dépolarisation diastolique → le seuil est atteint plus tard.
+Ensemble des phénomènes neurovégétatifs agissant sur le tissu nodal pour réguler l’automatisme cardiaque (contraction rythmique et spontanée du cœur)
 
-## IV- SYSTÈME CARDIO-ACCÉLÉRATEUR
-### IV.1- Centres et voies
-- Centres : ==bulbe== et ==colonne intermédio-latérale== de la moelle (T1 à T5).
-- Voies : fibres préganglionnaires → ==ganglions sympathiques cervicaux et thoraciques== (ganglion stellaire) → ==nerfs cardiaques== vers le tissu nodal et tout le myocarde.
-### IV.2- Mise en évidence et effets
-- Section du sympathique après double vagotomie : ralentissement à environ 100/min (rythme propre du nœud sinusal).
-- Stimulation : effet après une ==latence==, prolongé, ==sans échappement==.
-- Effets : ==chronotrope positif==, ==dromotrope positif==, ==inotrope positif== (force de contraction), ==bathmotrope positif== (excitabilité) et ==lusitrope positif== (relaxation).
-- Résultat : hausse de la ==fréquence==, du ==volume d'éjection== et donc du ==débit cardiaque==.
-### IV.3- Médiateur et mécanisme cellulaire
-- Médiateur : ==noradrénaline== sur les ==récepteurs bêta-1== ; renforcée par l'adrénaline de la médullosurrénale.
-- Bloquée par les ==bêta-bloquants==.
-- Mécanisme : AMP cyclique → augmentation des courants ==If== et ==calciques== → dépolarisation diastolique plus rapide.
+### 2. Intérêt
+- **Physiologique** : permet l’adaptation de l’activité cardiaque aux besoins métaboliques de l’organisme
+- **Exploration** : ECG
+- **Pathologique** : TDR
 
-## V- MISE EN JEU DE L'INNERVATION EXTRINSÈQUE
-### V.1- Fréquence de base
-- Au repos, deux ==tonus permanents== s'opposent, avec ==prédominance du tonus vagal== : Fc d'environ ==70/min==.
-- Atropine + bêta-bloquant (blocage double) : fréquence propre d'environ 100/min.
-### V.2- Mise en jeu
-- ==Réflexe== :
-  - ==barorécepteurs== (sinus carotidien, crosse aortique) : une hausse de PA ralentit le cœur, une baisse l'accélère ;
-  - ==chémorécepteurs== : hypoxie, hypercapnie ;
-  - récepteurs musculaires et articulaires à l'==effort== : tachycardie ;
-  - réflexe ==oculo-cardiaque==, réflexe laryngé (bradycardie, voire arrêt à l'intubation), douleur.
-- Centrale : hypoxie, hypercapnie, température (==fièvre== : tachycardie).
-- Intercentrale : ==émotion==, ==arythmie respiratoire== (le cœur accélère à l'inspiration), cortex.
-- Conséquence : une tachycardie raccourcit surtout la ==diastole== ; au-delà d'un certain seuil le remplissage et le débit baissent.
+## II. LE SYSTÈME CARDIO-MODÉRATEUR
 
-## VI- APPLICATIONS PHARMACOLOGIQUES ET CLINIQUES
-- ==Atropine== : accélère le cœur (bradycardie sinusale, ==bloc atrio-ventriculaire== d'origine vagale).
-- ==Bêta-bloquants== : ralentissent (angor, HTA, tachycardies).
-- ==Catécholamines== (adrénaline, dobutamine) : arrêt cardiaque, choc.
-- Digitaliques : ralentissement par effet vagal.
-- Dysautonomie (diabète) : tachycardie fixe, hypotension orthostatique.
+### 1. Les centres
+- Noyau cardio-pneumo-entérique situé dans le bulbe sous le plancher du 4ème ventricule
+- Il donne naissance au pneumogastrique : le X droit se distribue au nœud sinusal et le X gauche au nœud d’Aschoff-Tawara ; le myocarde ventriculaire ne reçoit pas d’efférences parasympathiques
 
-## VII- CONCLUSION
-- Le cœur est autonome, mais sa fréquence est ajustée en permanence par la ==balance sympatho-vagale==.
-- Cette régulation explique les effets des manœuvres vagales et des médicaments du rythme.
+### 2. M.E.E de la cardio-modération
+- La section des 2 X entraine une tachycardie avec une FC à 120 bat/mn
+- Excitation du bout périphérique (centripète) du X sectionné entraine les effets suivants (la réponse se faisant après la systole qui est inévitable)
+  - Chronotrope négatif : diminution de la fréquence cardiaque
+  - Dromotrope négatif : diminution vitesse de conduction
+  - Inotrope négatif : diminution de la force de contractilité myocardique
+  - Bathmotrope négatif : hypoexcitabilité cardiaque
 
-@@explications
-## L'idée en mots simples
-Le cœur a son propre métronome (le nœud sinusal). Deux nerfs le règlent : le vague appuie sur le frein en permanence, le sympathique appuie sur l'accélérateur quand il faut. Au repos, le frein domine.
+**AC** : *en clinique, cette situation est rencontrée : il s’agit de la syncope vagale*
 
-## Retenir les effets avec les suffixes
-- Chronotrope : fréquence.
-- Dromotrope : conduction.
-- Inotrope : force.
-- Bathmotrope : excitabilité.
-Le vague est surtout chronotrope et dromotrope négatif ; le sympathique est positif sur tout.
+### 3. Mode d’action du parasympathique
+- Le X agit sur le cœur par l’intermédiaire de l’acétylcholine, libérée dans l’espace synaptique par exocytose sous l’influence de la dépolarisation membranaire engendrée par l’excitation du X
+- L’acétylcholine se fixe sur les récepteurs muscariniques et augmente la perméabilité cellulaire du K+ responsable d’une hyperpolarisation
+- Le seuil d’apparition de la dépolarisation spontanée est atteint plus tardivement ralentissant ainsi la FC
 
-## Pourquoi l'atropine accélère le cœur
-Elle bloque l'acétylcholine du vague : le frein est levé, la fréquence monte vers le rythme propre du nœud sinusal.
+**A.C** : *l’action de l’acétylcholine est potentialisée par l’ésérine, la prostigmine ; inhibée par l’atropine et écourtée par la cholinestérase*
 
-## Les pièges
-- Le vague n'innerve presque pas les ventricules : il agit sur la fréquence et la conduction, peu sur la force des ventricules.
-- L'échappement vagal existe ; il n'y a pas d'échappement sympathique.
-- L'arythmie respiratoire de l'enfant est normale.
+## III. LE SYSTÈME CARDIO-ACCÉLÉRATEUR
 
-## Lien avec tes cours
-L1 S2 · Physiologie : « Système nerveux autonome » ; L1 S2 · Biophysique : « Électrophysiologie de la cellule cardiaque » ; M1 S7 · Cardiologie : « Syncopes ».
+### 1. Les centres
+- Situés dans le bulbe et la colonne intermédio-latéralis de la moelle cervicale basse et dorsale haute
+- Ils reçoivent les mêmes afférences que les centres cardio-modérateurs
+- Les fibres efférentes émergent de la moelle cervico-dorsale, font synapse au niveau de la chaine ganglionnaire para-vertébrale et se rendent au myocarde ventriculaire et le tissu nodal
+
+### 2. M.E.E de la cardio-accélération
+- La sympathectomie après section des 2 pneumogastriques ralentit le cœur à une fréquence de 105 bat/min (= rythme propre du nœud sinusal)
+- L’excitation du bout périphérique du sympathique sectionné entraine les effets suivants :
+  - Chronotrope positif : tachycardie
+  - Dromotrope positif : augmentation vitesse de conduction
+  - Inotrope positif : augmentation force de contraction du myocarde
+  - Bathmotrope positif : hyperexcitabilité cardiaque
+
+**NB** : Il n’y a pas de systole inévitable
+
+### 3. Mode d’action du sympathique
+- Le sympathique agit sur le cœur par l’intermédiaire la noradrénaline, libérée par exocytose, sous l’influence de la dépolarisation membranaire
+- La NA agit sur les récepteurs β1-adrénergiques et entraine une augmentation de la perméabilité cellulaire au Na+ avec diminution du seuil d’excitabilité du tissu nodal
+
+## IV. MISE EN JEU DE L’INNERVATION EXTRINSÈQUE
+
+### 1. Fréquence de base
+- La fréquence propre du nœud sinusal est de 105 bpm mais il est modifié par 2 tonus permanents : sympathique ; et parasympathique qui est prédominant
+- À l’état normal, la FC d’un adulte est d’environ de 70 bpm
+- La double vagotomie, lève le frein vagal et entraine une tachycardie à 120 bpm ; une sympathectomie ralentit alors le rythme à 105 bpm
+
+### 2. Commande des modifications de fréquence
+
+#### 2.1. La mise en jeu réflexe
+- **Par les barorécepteurs** : intervenant dans la régulation de la PA
+  - Situés au niveau de la crosse aortique et de la bifurcation carotidienne et sensibles aux variations de la PA, de l’ordre de 2mmHg ; ils sont stimulés en permanence
+  - Les influx sont transmis aux centres bulbaires par les nerfs de Cyon (crosse de l’aorte) qui empruntent le X et les nerfs de Hering (sinus carotidien) qui cheminent dans le IX
+  - Toute baisse de la PA entraine une diminution du tonus parasympathique et l’élévation a l’effet inverse
+  - Les modifications du tonus sympathique sont plus difficiles à mettre en évidence
+- **Par les chémorécepteurs** : L’hypoxie, l’hypercapnie et la baisse du pH stimulent le sympathique
+- **Autres réflexes**
+  - Le réflexe oculo-cardiaque : compression globe oculaire entraine bradycardie
+  - Le réflexe laryngé : arrêt cardiaque au cours de certaines intubations trachéales
+  - Le réflexe de Bainbridge augmente la fréquence cardiaque
+
+#### 2.2. La mise en jeu centrale
+
+les centres CM et CA sont directement stimulés par l’acidose, l’hypoxie, l’hypercapnie et les variations thermiques
+
+#### 2.3. La mise en jeu intercentrale : centres voisins
+- Cortex : émotions
+- Centres : thermique, respiratoire, de la déglutition
+
+## V. CONSÉQUENCES DE LA MISE EN JEU DU SN EXTRINSÈQUE AU NIVEAU DU CŒUR
+- ↑ FC → réduction de la révolution cardiaque aux dépens de la diastole entrainant un raccourcissement du temps de remplissage ventriculaire ; Cette réduction gène la perfusion du myocarde par les coronaires
+- La bradycardie allonge la diastole avec augmentation du remplissage donc du VES
+
+## VI. APPLICATIONS PHARMACOLOGIQUES
+- Les glucosides cardiaques et les β-bloquants sont bradycardant
+- L’atropine augmente la fréquence cardiaque et les sympathicomimétiques sont tachycardant

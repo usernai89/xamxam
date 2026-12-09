@@ -1,85 +1,109 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A5 ARTERE AXILLAIRE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ANATOMIE DESCRIPTIVE
-  II.1- Origine
-  II.2- Trajet et segments
-  II.3- Terminaison
-  II.4- Dimensions
-III- RAPPORTS SEGMENT PAR SEGMENT
-IV- DISTRIBUTION
-  IV.1- Branches collatérales
-  IV.2- Anastomoses
-V- APPLICATIONS CLINIQUES
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  1. Origine
+  2. Trajet
+  3. Terminaison
+  4. Dimensions
+III. RAPPORTS
+  1. Rapports pariétaux
+  2. Rapports vasculo-nerveux
+IV. BRANCHES
+  1. Branches collatérales
+  2. Anastomoses
+V. EXPLORATION
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-L'artère axillaire est l'==artère principale de la région axillaire== (creux de l'aisselle). Elle prolonge l'==artère subclavière== et se continue par l'==artère brachiale==. Elle irrigue le ==membre supérieur==, la ==paroi thoracique== et l'==épaule==.
-### I.2- Intérêt
-- Anatomique : rapports étroits avec le ==plexus brachial== et la ==veine axillaire==.
-- Clinique : ==plaies== et lésions lors des ==luxations de l'épaule==, ==curage axillaire== du cancer du sein, ==bloc axillaire==.
+## I. INTRODUCTION
 
-## II- ANATOMIE DESCRIPTIVE
-### II.1- Origine
-Sous la ==clavicule==, au ==bord latéral de la première côte==, où l'artère subclavière change de nom.
-### II.2- Trajet et segments
-Oblique en bas et en dehors à travers le creux axillaire, le long de la paroi latérale ; sa direction change avec la position du bras (rectiligne en abduction). Le ==muscle petit pectoral== la divise en trois segments :
-- ==1er segment== : au-dessus du petit pectoral ;
-- ==2e segment== : en arrière du petit pectoral ;
-- ==3e segment== : au-dessous du petit pectoral.
-### II.3- Terminaison
-Au ==bord inférieur du muscle grand pectoral==, où elle devient l'==artère brachiale==.
-### II.4- Dimensions
-Environ ==12 cm== de long.
+### 1. Définition
 
-## III- RAPPORTS
-- ==Veine axillaire== : en dedans et en avant, sur tout le trajet.
-- ==Plexus brachial== :
-  - 1er segment : le plexus est en haut et en dehors ;
-  - 2e segment : les trois ==faisceaux== l'entourent (latéral, médial, postérieur) ;
-  - 3e segment : les branches terminales : le ==nerf médian== en avant (ses deux racines forment un ==« M »== devant l'artère), le ==musculo-cutané== en dehors, l'==ulnaire== en dedans entre l'artère et la veine, le ==radial== et l'==axillaire== en arrière.
-- Muscles : en avant, les ==grand et petit pectoraux== et le ==fascia clavi-pectoral== ; en arrière, le ==subscapulaire==, le ==grand rond== et le tendon du ==grand dorsal== ; en dehors, le ==coraco-brachial== et l'humérus ; en dedans, la paroi thoracique au 1er segment.
-- Nœuds lymphatiques axillaires le long de la veine.
+L’artère axillaire est l’artère principale de la région axillaire, tronc artériel de distribution du membre supérieur
 
-## IV- DISTRIBUTION
-### IV.1- Branches collatérales
-- 1er segment : ==artère thoracique supérieure==.
-- 2e segment : ==artère thoraco-acromiale== (rameaux pectoraux, deltoïdien, acromial, claviculaire) et ==artère thoracique latérale== (paroi thoracique, ==sein==).
-- 3e segment : ==artère subscapulaire== (la plus grosse : artère circonflexe de la scapula et ==artère thoraco-dorsale==), ==artère circonflexe humérale antérieure== et ==artère circonflexe humérale postérieure== (qui passe avec le ==nerf axillaire== dans l'espace quadrangulaire).
-### IV.2- Anastomoses
-- ==Réseau péri-scapulaire== avec les branches de la subclavière (artère supra-scapulaire, artère dorsale de la scapula), par l'artère circonflexe de la scapula.
-- Ce réseau permet une ==circulation collatérale== : une ligature est mieux tolérée ==au-dessus de l'artère subscapulaire== qu'au-dessous.
-- Anastomoses des circonflexes avec l'artère brachiale profonde.
+### 2. Intérêt
+- **Physiologique** : rôle nourricier (irrigue le membre supérieur)
+- **Pathologique** : peut-être lésée lors des traumatismes de l’épaule et du curage ganglionnaire
+- **Chirurgical** : ==abord ± difficile== en fonction du siège
+- **Exploration** : clinique (palpation pouls axillaire), artériographie, écho doppler
 
-## V- APPLICATIONS CLINIQUES
-- ==Plaies de l'artère axillaire== par arme blanche : hémorragie grave, ==ischémie== du membre ; compression en urgence.
-- Lésions par ==luxation antéro-interne de l'épaule== chez le sujet âgé, ==fracture du col chirurgical de l'humérus== : rechercher le ==pouls radial== et l'état neurologique avant et après réduction.
-- ==Curage axillaire== du cancer du sein : on repère la veine axillaire, le ==nerf thoracique long== et le ==nerf thoraco-dorsal==.
-- ==Bloc axillaire== : injection d'anesthésique autour de l'artère pour la chirurgie de la main.
-- Voies d'abord sous-claviculaire et axillaire ; accès pour cathétérisme.
-- Compression par des ==béquilles== mal réglées (paralysie radiale).
-- Exploration : pouls, ==écho-Doppler==, ==angio-scanner==, artériographie.
+## II. ANATOMIE DESCRIPTIVE
 
-## VI- CONCLUSION
-Divisée en trois segments par le petit pectoral, l'artère axillaire est entourée par le plexus brachial et doublée de la veine ; ces rapports guident la chirurgie de l'aisselle et la prise en charge de ses plaies.
+### 1. Origine
 
-@@explications
-## L'idée en mots simples
-L'artère du bras passe sous la clavicule, traverse le creux de l'aisselle derrière les muscles pectoraux, puis descend dans le bras. Les nerfs du bras s'enroulent autour d'elle : on ne touche jamais l'une sans risquer les autres.
+Elle fait suite à l’artère sous-clavière, au niveau du ==bord postérieur de la clavicule==, au ==sommet du creux axillaire==
 
-## Retenir les branches par segment
-« 1, 2, 3 » : une branche au 1er segment, deux au 2e, trois au 3e. Thoracique supérieure ; thoraco-acromiale et thoracique latérale ; subscapulaire et les deux circonflexes humérales.
+### 2. Trajet
 
-## Le repère du petit pectoral
-Le petit pectoral croise l'artère comme un pont : il sert de repère pour nommer les segments et pour décrire les faisceaux du plexus (nommés d'après leur position autour de l'artère au 2e segment).
+L’artère axillaire est toute entière située dans la région axillaire et suit une direction qui dépend de la position du bras, ainsi
 
-## Les pièges
-- La veine est en dedans de l'artère ; le nerf ulnaire est entre les deux.
-- L'artère circonflexe humérale postérieure accompagne le nerf axillaire, pas le nerf radial.
-- Toujours vérifier le pouls radial et la sensibilité du moignon de l'épaule avant de réduire une luxation de l'épaule.
+- **En position anatomique** : elle descend obliquement et latéralement avec une légère courbure à concavité inféro-médiale
+- **En abduction à 90°** : elle est pratiquement horizontale
+- **En abduction plus prononcée** : elle présente un trajet à concavité supéro-médiale
 
-## Lien avec tes cours
-M1 S7 · Traumatologie : « Traumatismes de l'épaule » ; M1 S8 · Oncologie : « Cancer du sein » ; M1 S7 · Chirurgie vasculaire.
+**AC** : *elle peut être palpée contre la paroi latérale de la fosse axillaire ; sa compression contre cette paroi assure l’hémostase temporaire d’une hémorragie externe du membre supérieur*
+
+### 3. Terminaison
+
+L’artère axillaire s’étend jusqu’au bord inférieur du grand pectoral où elle devient artère humérale
+
+### 4. Dimensions
+- ==Longueur== ~ 8 cm
+- ==Calibre== ~ 8 mm
+
+## III. RAPPORTS
+
+### 1. Rapports pariétaux
+- **Dans l’apex du creux axillaire** : l’artère est en rapport avec
+  - **En avant** : clavicule et muscle subclavier
+  - **En arrière** : bord supérieur de la scapula
+  - **Médialement** : 1ère côte & 1ère digitation du muscle dentelé antérieur
+  - **Latéralement** : processus coracoïde
+- **Dans la fosse axillaire** : elle répond
+  - **En avant** : muscles petit pectoral & grand pectoral entourés du fascia clavi-pectoral
+  - **En arrière** : muscle subscapulaire, grand rond & grand dorsal
+  - **Médialement** : muscle dentelé antérieur
+  - **Latéralement** : muscle coraco-brachial & articulation scapulo-humérale
+
+**AC** : *artère peut être comprimée par la tête humérale lors des luxations antéro-médiales de l’épaule*
+
+### 2. Rapports vasculo-nerveux
+- **À l’apex du creux axillaire**
+  - Latéralement : faisceaux du plexus brachial
+  - Médialement : veine subclavière et nœuds lymphatiques apicaux
+- **Dans le creux axillaire** : l’artère axillaire répond
+  - **Au plexus brachial** : le faisceau latéral suit sa face latérale, le faisceau médial contourne sa face postérieure pour devenir médial, le faisceau postérieur longe sa face postéro-latérale
+  - ==Veine axillaire et nœuds lymphatiques du creux axillaire== qui sont médialement situés par rapport à l’artère
+  - **Branches terminales du plexus brachial** : ==nerf médian== (en avant), **nerf axillaire, nerf radial, nerf ulnaire, nerf musculo-cutané** qui sont des rapports de l’artère axillaire au-dessous du muscle petit-pectoral
+
+**AC**
+
+    - *Les rapports étroits artère axillaire avec le plexus brachial font de celle-ci un repère classique pour la technique d’anesthésie loco-régionale par bloc axillaire*
+    - *Anévrysme de l’artère axillaire peut comprimer les éléments du plexus brachial*
+
+## IV. BRANCHES
+
+### 1. Branches collatérales
+- **Artère thoracique supérieure** : nait ==au-dessous de la clavicule==, se dirige médialement pour vasculariser la région infraclaviculaire avec les muscles pectoraux
+- **Artère thoraco-acromiale** : nait ==au-dessus du muscle petit pectoral==, traverse le fascia clavi-pectoral et se divise en 2 branches acromiale et thoracique
+- **Artère thoracique latérale** : nait ==en arrière du muscle petit pectoral==, vascularise les muscles dentelé antérieur, pectoraux et intercostaux
+- **Branches subscapulaires** : fines et destinées au muscle subscapulaire
+- **Artère subscapulaire** : nait ==au bord inférieur du muscle subscapulaire==, descend médialement et se divise en 2 branches : thoraco-dorsale & circonflexe de la scapula
+- **Artère circonflexe humérale antérieure** : nait ==au bord inférieur du muscle subscapulaire==, vascularise l’articulation scapulo-humérale et les muscles coraco-brachial, biceps brachial et deltoïde
+- **Artère circonflexe humérale postérieure** : ==nait au-dessous de son homonyme==, gagne la face profonde du muscle deltoïde, s’anastomose le plus souvent avec la circonflexe humérale antérieure
+
+### 2. Anastomoses
+- **Anastomoses scapulaires** : entre artères suprascapulaire, scapulaire dorsale et subscapulaire : constituent un cercle périscapulaire de grande importance fonctionnelle
+
+**AC** : *ce cercle périscapulaire est préservé si la ligature basse de l’artère axillaire siège au-dessus de l’origine de l’artère subscapulaire*
+
+- **Anastomoses thoraciques** : unissent artères intercostales et artère thoracique interne
+- **Anastomoses brachiales** : unissent le rameau acromial de l’artère thoraco-acromiale et les artères circonflexes humérales
+
+## V. EXPLORATION
+- **Clinique** : palpation du pouls axillaire
+- **Paraclinique** : écho doppler artériel, artériographie, angioscanner, angio-IRM

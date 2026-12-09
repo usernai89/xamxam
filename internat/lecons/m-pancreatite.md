@@ -1,98 +1,236 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C1 D PANCREATITE AIGUE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie et anatomie pathologique
-  I.4- Étiologies
-II- SIGNES
-  II.1- TDD : pancréatite aiguë de l'adulte
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution et complications
-  II.2- Formes cliniques : formes graves, pancréatite chronique
-III- DIAGNOSTIC
-  III.1- Positif
-  III.2- De gravité
-  III.3- Différentiel
-  III.4- Étiologique
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. DIAGNOSTIC
+  1. Diagnostic positif
+    1.1. CDD
+    1.2. Examen clinique
+    1.3. Examens complémentaires
+  2. Diagnostic de gravité
+    2.1. Éléments de gravité
+    2.2. Complications
+  3. Diagnostic différentiel
+  4. Diagnostic étiologique
+    4.1. Enquête étiologique
+    4.2. Étiologies
+III. TRAITEMENT
+  1. Buts
+  2. Moyens
+    2.1. Médicaux
+    2.2. Instrumentaux
+    2.3. Chirurgicaux
+  3. Indications
+  4. Résultats
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-La pancréatite aiguë est une ==inflammation aiguë du pancréas== due à l'==autodigestion de la glande== par ses propres enzymes, activées prématurément. La pancréatite chronique est une inflammation prolongée avec ==fibrose== et destruction progressive du parenchyme.
-### I.2- Intérêt
-- ==Urgence médico-chirurgicale==.
-- Diagnostic simple : douleur typique et ==lipase== élevée.
-- Gravité des formes ==nécrosantes==, à mortalité élevée.
-- Deux causes dominent : la ==lithiase biliaire== et l'==alcool==.
-### I.3- Physiopathologie et anatomie pathologique
-- L'activation du trypsinogène en ==trypsine== à l'intérieur du pancréas déclenche une cascade enzymatique : œdème, nécrose, hémorragie.
-- La libération de médiateurs entraîne un ==syndrome de réponse inflammatoire systémique== et, dans les formes graves, une ==défaillance multiviscérale==.
-- Deux formes anatomiques : ==pancréatite œdémateuse==, bénigne, la plus fréquente ; ==pancréatite nécrotico-hémorragique==, grave.
-### I.4- Étiologies
-==Lithiase biliaire==, ==alcool== ; plus rarement hypertriglycéridémie, hypercalcémie, médicaments, traumatisme, cathétérisme des voies biliaires, tumeur du pancréas, infections.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : pancréatite aiguë de l'adulte
-#### II.1.1- Clinique
-- ==Douleur épigastrique== de début ==brutal==, ==intense==, ==transfixiante== (irradiant dans le dos), permanente, calmée par la position penchée en avant (==antéflexion==).
-- ==Vomissements==, arrêt du transit par ==iléus réflexe==.
-- Signes généraux : fièvre modérée ; dans les formes graves, signes de ==choc==.
-- Examen : ==météorisme==, défense épigastrique ; il existe un ==contraste entre l'intensité de la douleur et la pauvreté de l'examen==. Signes tardifs de gravité : ecchymoses péri-ombilicales (==signe de Cullen==) ou des flancs (signe de Grey-Turner).
-#### II.1.2- Paraclinique
-- ==Lipasémie supérieure à trois fois la normale== : elle suffit, avec la douleur, à poser le diagnostic.
-- Bilan de gravité : hémogramme, ==protéine C réactive==, urée, créatinine, ==calcémie==, glycémie, gaz du sang.
-- ==Échographie abdominale== : recherche d'une lithiase vésiculaire.
-- ==Scanner abdominal== avec injection, fait après 72 heures : il évalue la nécrose et les coulées (==score de Balthazar==).
-#### II.1.3- Évolution et complications
-- Forme œdémateuse : guérison en quelques jours.
-- Complications générales précoces : ==état de choc==, ==détresse respiratoire==, ==insuffisance rénale aiguë==.
-- Complications locales secondaires : ==infection de la nécrose==, ==pseudokystes==, abcès, hémorragies, fistules.
-### II.2- Formes cliniques
-- Formes graves d'emblée, avec défaillances d'organes.
-- ==Pancréatite chronique==, le plus souvent alcoolique : douleurs épigastriques récidivantes, amaigrissement, ==stéatorrhée== par insuffisance exocrine, ==diabète== par insuffisance endocrine, ==calcifications pancréatiques==.
+### 1. Définition
 
-## III- DIAGNOSTIC
-### III.1- Positif
-Douleur typique et lipasémie supérieure à trois fois la normale.
-### III.2- De gravité
-Terrain (âge, obésité, tares), défaillances d'organes, scores cliniques et biologiques (==score de Ranson==), protéine C réactive élevée à la 48e heure, score scanographique.
-### III.3- Différentiel
-==Ulcère perforé==, ==infarctus du myocarde==, ==infarctus mésentérique==, occlusion intestinale, cholécystite, angiocholite, rupture d'un anévrisme de l'aorte.
-### III.4- Étiologique
-Échographie des voies biliaires, transaminases, interrogatoire sur l'alcool et les médicaments, bilan lipidique, calcémie.
+Inflammation aiguë de la glande pancréatique, due à une autodigestion de la glande par activation précoce de ses propres enzymes
 
-## IV- TRAITEMENT
-### IV.1- Buts
-Calmer la douleur, corriger les désordres généraux, prévenir et traiter les complications, traiter la cause.
-### IV.2- Moyens
-- Médicaux : hospitalisation, ==mise à jeun==, ==réhydratation intraveineuse abondante==, ==antalgiques== puissants, aspiration gastrique en cas de vomissements, nutrition entérale précoce dans les formes graves ; pas d'antibiotique systématique.
-- Instrumentaux : ==sphinctérotomie endoscopique== en cas d'obstacle biliaire, drainage des collections infectées.
-- Chirurgicaux : nécrosectomie, ==cholécystectomie==.
-### IV.3- Indications
-- Forme bénigne : traitement médical simple, reprise progressive de l'alimentation.
-- Forme grave : réanimation ; antibiotiques et drainage si la nécrose s'infecte.
-- Origine biliaire : cholécystectomie pour éviter la récidive ; sphinctérotomie en urgence s'il existe une angiocholite.
-- Origine alcoolique : sevrage.
+### 2. Intérêt
+- **Épidémiologique** : ==urgence médico-chirurgicale== rare au Sénégal
+- **Diagnostique**
+  - Contraste clinique (sévérité SF+++, pauvreté SP), lipase+++, TDM+++
+  - Étiologies : 02 principales causes+++ (lithiase biliaire et Alcoolisme)
+- **Pronostique** : 02 formes : PA œdémateuse souvent bénigne, PA nécrotico-hémorragique de mauvais pronostic +++
+- **Thérapeutique** : traitement médical+++, chirurgical et instrumental (sphinctérotomie endoscopique+++)
 
-## V- CONCLUSION
-La pancréatite aiguë est une urgence dont le diagnostic repose sur la douleur et la lipase. Son pronostic dépend de l'étendue de la nécrose et de son infection.
+## II. DIAGNOSTIC
 
-@@explications
-## L'idée en mots simples
-Le pancréas fabrique des enzymes faites pour digérer les aliments dans l'intestin. Dans la pancréatite, elles s'activent trop tôt, à l'intérieur même de la glande, et la digèrent.
+### 1. Diagnostic positif
 
-## Pour retenir
-- Le malade est plié en deux, penché en avant : c'est la position qui le soulage.
-- Deux causes sur trois : un calcul ou l'alcool.
-- La lipase fait le diagnostic ; le scanner, fait après trois jours, fait le pronostic.
+#### 1.1. CDD
+- Douleurs+++ (repas copieux chez une dame obèse de la cinquantaine)
+- Complications (locales ou systémiques)
+- Découverte fortuite radiologique (rare)
 
-## Les pièges
-- Le taux de lipase ne dit rien de la gravité.
-- Un scanner trop précoce sous-estime la nécrose.
-- Pense toujours à l'infarctus du myocarde devant une douleur épigastrique.
+#### 1.2. Examen clinique
+
+##### 1.2.1. Interrogatoire
+- **État civil** : âge > 50 ans, sexe F
+- **ATCD / Terrain/ Mode de vie** : surcharge pondérale, passé de douleur biliaire ? éthylisme ? infection virale récente ? traumatisme abdominal violent ?
+- **Signes fonctionnels**
+  - **Douleur épigastrique** : de début brutal après repas copieux ou alcool, très intense, de siège épigastrique ou en barre, à irradiation dorsale transfixiante +++, d’évolution permanente, et d’aggravation progressive, rebelle aux ATG habituels, calmée par la position « chien de fusil »
+  - ==Nausées/ vomissements== (alimentaires puis bilieux)
+  - **Iléus réflexe**
+
+##### 1.2.2. Examen physique
+- **Examen général** : (signes de gravité+++)
+  - Signes de choc hémodynamique : hypotension, pouls rapide parfois imprenable, marbrures, cyanose, oligurie, polypnée, refroidissement des extrémités …
+  - Teint terreux, patient agité, confus, couvert de sueurs
+
+*→ Douleur pancréatique + signes de choc = drame pancréatique de Dieulafoy*
+
+- **Examen digestif** : pauvre
+  - **Technique** : l’examen se fait chez un patient dévêtu jusqu’à la ceinture, en décubitus dorsal, tête à plat, membres inférieurs semi-fléchis, bras le long du corps, abdomen respire bien, muscles bien relâchés. L’examinateur, les mains réchauffées, se place à droite du patient
+  - **Résultats**
+    - **Inspection abdominale**
+      - Léger météorisme abdominal avec respiration abdominale conservée
+      - Ecchymoses péri-ombilicales (==signe de CULLEN==) ou des flancs (==signe de GREY-TURNER==) : évocatrices mais rares, extrêmement péjorative +++
+    - **Palpation abdominale**
+      - Sensibilité épigastrique voire défense, sans contracture
+      - Douleur provoquée épigastrique ou sous-costale gauche (==signe de MALLET GUY==) ou de l’angle costo-vertébral gauche (==signe de MAYO ROBSON==)
+      - Orifices herniaires sont libres
+    - **Touchers pelviens** : indolores
+- **Examen complet**
+
+**Au total** : c’est la discordance entre la gravité des SF et des SG et la pauvreté de l’examen physique qui fait évoquer le diagnostic
+
+#### 1.3. Examens complémentaires
+
+##### 1.3.1. Biologie
+- Amylasémie ˃ 3N
+- Lipasémie +++ : spécifique > 3N dans les 48 h
+
+##### 1.3.2. Imagerie
+- **TDM abdominale** : ==examen de référence==, avec injection de PDC iodé (sauf CI), montre
+  - Pancréas hypertrophié, hétérogène (aspect tigré : alternance de zones hypodenses et hyperdenses)
+  - Recherche : extension extra-pancréatique, collection liquidienne, calcifications, coulées nécrotiques pancréatiques, et à distance
+- **Échographie abdominale**
+  - Pancréas hypertrophié, hétérogène, à contours flous
+  - Recherche : dilatation de la VBP et calcul des voies biliaires, épanchement péritonéal
+
+### 2. Diagnostic de gravité
+
+#### 2.1. Éléments de gravité
+- **Bilan de retentissement** : NFS, Ionogramme sanguin, VS, CRP, GDS, crase sanguine, bilan hépatique et rénal, calcémie, glycémie, LDH, hémocultures, albuminémie
+  - Réalisé en urgence à l’arrivée du patient et répété au bout de 48h
+  - Certains permettent de définir les critères de Ranson
+- **Scores clinico-biologiques**
+  - **Score du SIRS** : association de 2 ou plus
+    - ==Température < 36 ou > 38==
+    - ==FC > 90==
+    - ==FR > 20 ou PaCO2 < 32 mmHg==
+    - ==Leucocytes > 12000 ou < 4000==
+  - **Score de Ranson**
+  - **Score d’Imrie**
+  - ==CRP > 150 mg/L== dans les 48h
+- **Classification de Balthazar** : basé sur les signes scanographiques : morphologie du pancréas et étendue de la nécrose
+  - ==Grade A== = ==0 point== = pancréas normal
+  - ==Grade B== = ==1 point== = élargissement pancréatique
+  - ==Grade C== = ==2 points== = infiltration de la graisse péri-pancréatique
+  - ==Grade D== = ==3 points== = 1 seule coulée de nécrose péri-pancréatique
+  - ==Grade E== = ==4 points== = ≥ 2 coulées de nécrose ou bulles d’air dans la nécrose
+
+#### 2.2. Complications
+- **Complications systémiques (précoces)**
+  - ==SRIS== → ==sepsis== → ==sepsis sévère== → ==choc septique==
+  - **Défaillance multiviscérale**
+    - Cardio-vasculaire : état de choc hypovolémique
+    - Pleuro-pulmonaire : DRA par œdème pulmonaire lésionnel
+    - Rénales : IR fonctionnelle puis organique par nécrose tubulaire aiguë
+    - Hématologique : troubles de l’hémostase : CIVD
+    - Hépatique : insuffisance hépatocellulaire
+    - Métabolique : hyperglycémie, hypocalcémie, stéatose
+    - Neuropsychiatrique : délire, troubles confusionnels
+- **Complications locorégionales**
+  - **Hémorragique** : hémorragie digestive/ hémopéritoine
+  - **Péritonite** : par perforation gastrique, colique, grêlique…
+  - **Thromboses**
+- **Complications locales (secondaires/ tardives)** : évolution des coulées de nécrose
+  - Faux kystes du pancréas (pseudo-kystes) +++
+  - Surinfection → abcès pancréatiques
+  - Phlegmon péri-pancréatique
+  - Fistule pancréatique (digestive ou cutanée)
+  - Insuffisance pancréatique exocrine/ endocrine (diabète)
+
+### 3. Diagnostic différentiel
+- **Affections médicales**
+  - Infarctus du myocarde : douleur angineuse, troponine, ECG +++
+  - Colique hépatique : douleur épigastrique ou HCD, intense, irradiant en bretelle
+  - Colique néphrétique : douleur lombaire unilatérale atroce, frénétique
+  - Affections pleuropulmonaires : douleur basithoracique, Rx thorax+++
+- **Affections chirurgicales**
+  - Perforation d’ulcère : tableau d’une péritonite aiguë + pneumopéritoine à l’ASP
+  - PAG : syndrome d’irritation péritonéale
+  - OIA : douleur + météorisme + AMG, ASP (NHA)
+  - Appendicite aiguë : triade de Dieulafoy, échographie +++
+  - Cholécystite aiguë : colique hépatique + signe de Murphy, échographie +++
+  - Infarctus mésentérique : artériographie +++
+
+### 4. Diagnostic étiologique
+
+#### 4.1. Enquête étiologique
+- **Interrogatoire** : état civil (sexe++, âge++), éthylisme, prise médicamenteuse ou produit toxique, ATCD, terrain (obésité++)
+- **Examen physique** : signes d’IHC, d’HTP, rechercher un ictère, examen complet
+- **Paraclinique**
+  - Bilan hépatique complet : ASAT, ALAT, GGT, PAL, bilirubine totale et conjuguée
+  - Calcémie, triglycérides
+  - Imagerie : échographie abdominale, TDM, écho-endoscopie, CPRE
+
+#### 4.2. Étiologies
+- **Pancréatite biliaire**
+  - Les ==critères de Blamey== orientent : sexe F, âge > 50 ans, ALAT ˃ 3N et > ASAT, PAL > 2,5 N, Amylase > 13 N
+  - Échographie pose le diagnostic : montre le calcul au niveau de la VBP
+- **Pancréatite alcoolique +++**
+- **Autres causes**
+  - Pancréatite d’origine génétique ou héréditaire
+  - Pancréatites métaboliques : hyperlipidémie, hypercalcémie
+  - Pancréatites aiguës infectieuses : parasitaire, bactérienne, virale
+  - Toxiques
+  - Tumeurs obstructives (tumorales) : ampullome vatérien, cancer tête du pancréas
+  - PA inflammatoires : MICI, connectivites
+  - PA anatomiques : pancréas divisum, pancréas annulaire, malformations
+  - Iatrogènes : post-opératoires (surtout chirurgie biliaire ou gastrique), post-CPRE, médicamenteuses
+  - Post traumatiques (AVP)
+  - Pancréatite idiopathique
+
+## III. TRAITEMENT
+
+### 1. Buts
+- Soulager le patient (douleur +++)
+- Éviter/ traiter les complications, éviter les récidives
+- Traiter l’étiologie
+
+### 2. Moyens
+
+#### 2.1. Médicaux
+- **MHD** : Diète complète : mettre TD au repos, alimentation parentérale, arrêt alcool
+- **RAM**
+  - Hospitalisation
+  - VV de gros calibre : remplissage et correction des troubles hydro-électrolytiques : macromolécules, sang et dérivés, cristalloïdes, Vit B6
+  - SNG, SU, oxygénothérapie
+- **Médicaments**
+  - Antalgiques : paracétamol 60mg/kg/j, tramadol/ morphine
+  - ATB : actifs sur BGN et anaérobies : ciprofloxacine 200mg x 2/j ; amoxicilline-acide clavulanique : 1g x 3/j
+  - Autres : antisécrétoire, antispasmodique, vit B1 (si éthylique), anticoagulants, insuline
+
+#### 2.2. Instrumentaux
+- Sphinctérotomie endoscopique
+- Drainage percutané radiologique biliaire
+- Drainage percutané des abcès et collections
+- Autres : kystogastrostomie endoscopique, hémostase par embolisation radiologique
+
+#### 2.3. Chirurgicaux
+- **Voies d’abord** : laparotomie (médiane, transversale), cœlioscopie
+- **Exploration** : diagnostic lésionnel préopératoire
+- **Gestes**
+  - Cholécystectomie, cholédocotomie
+  - Nécrosectomie
+  - Dérivation bilio-digestive, kysto-digestives
+  - Drainage + toilette péritonéale
+  - Suture de perforation d’ulcère
+  - Hémostase chirurgicale
+
+### 3. Indications
+- Réanimation et MHD toujours de mise
+- PA œdémateuse : traitement médical suffit habituellement, mais surveillance
+- PANH : traitement médical + RAM + nécrosectomie ; si infection : antibiothérapie + drainage
+- Lithiase biliaire : cholécystectomie, sphinctérotomie si calcul enclavé
+- Éthylisme : arrêt alcool + vit B1, B6
+- Autres causes : traitement de la cause
+- Abcès : drainage à distance de l’épisode aigu
+- Faux kyste : dérivation kysto-digestive
+
+### 4. Résultats
+- EDS : constantes, examen complet, TDM
+- Morbidité : diabète, maldigestion, pseudokyste
+- Mortalité : 5 à 10 %
+
+*Lire KB ECN, cours fac 2018/ 2020 ou 2021*

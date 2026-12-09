@@ -1,153 +1,241 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C1 G CANCER DU COL DE L'UTERUS » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Histoire naturelle
-II- SIGNES
-  II.1- TDD : cancer de l'exocol (cancer du col utérin)
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-    II.1.4- Bilan
-  II.2- Formes cliniques
-    II.2.1- Formes symptomatiques
-    II.2.2- Formes topographiques
-    II.2.3- Formes selon le terrain
-    II.2.4- Le cancer du corps utérin (endomètre)
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel
-  III.3- Diagnostic étiologique : facteurs de risque
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Surveillance et résultats
-  IV.5- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Carcinome épidermoïde invasif de l’exocol chez la femme en activité génitale en dehors de la grossesse
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Bilan d’extension
+    4. Évolution - Pronostic
+  B. Formes cliniques
+    1. Forme symptomatique : cancer micro-invasif du col
+    2. Formes topographiques
+    3. Formes histologiques
+    4. Formes selon le terrain
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Étiologique : Facteurs de risque
+IV. TRAITEMENT
+  1. Curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+    1.4. Surveillance/ Résultats
+  2. Préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Cancers de l'utérus== : tumeurs malignes du ==col utérin== (==carcinome épidermoïde== 80 à 90 %, ==adénocarcinome==) et du ==corps utérin== (==adénocarcinome de l'endomètre== ; sarcomes rares).
-### I.2- Intérêt
-- ==Cancer du col== : un des deux premiers cancers de la femme au Sénégal, ==première cause de décès par cancer== chez la femme en Afrique subsaharienne.
-- Dû au ==papillomavirus humain== (HPV 16 et 18) : ==évitable== par la ==vaccination== et le ==dépistage==.
-- Diagnostiqué ==tardivement== en Afrique ; accès limité à la ==radiothérapie==.
-- ==Cancer de l'endomètre== : femme ==ménopausée==, révélé tôt par des ==métrorragies post-ménopausiques== : bon pronostic.
-### I.3- Histoire naturelle (col)
-- ==Infection persistante par un HPV oncogène== → ==lésions précancéreuses== (==CIN 1, 2, 3==) dans la ==zone de jonction== → cancer ==micro-invasif== → ==invasif==, en 10 à 15 ans.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : cancer de l'exocol
-#### II.1.1- Clinique
-##### II.1.1.1- Signes fonctionnels
-- ==Métrorragies provoquées== (==après les rapports sexuels==, la toilette), puis spontanées, capricieuses.
-- ==Leucorrhées== purulentes, ==fétides==, striées de sang.
-- Tardivement : ==douleurs pelviennes==, signes ==urinaires== (dysurie, hématurie) et ==rectaux== (ténesme, rectorragies), ==lombalgies== (hydronéphrose), œdème des membres inférieurs.
-##### II.1.1.2- Signes généraux
-- Conservés au début ; tardivement : ==altération de l'état général==, ==anémie==, ==insuffisance rénale==.
-##### II.1.1.3- Signes physiques
-- ==Spéculum== : lésion ==bourgeonnante== (« en chou-fleur »), ==friable==, ==saignant au contact== ; ou ==ulcérée== ; ou ==infiltrante== ; extension aux ==culs-de-sac vaginaux==.
-- ==Toucher vaginal== : col induré, extension vaginale.
-- ==Toucher rectal== (clé du bilan) : ==envahissement des paramètres== jusqu'à la paroi pelvienne, cloison recto-vaginale.
-- ==Ganglions inguinaux et sus-claviculaires==, foie, ascite, fosses lombaires.
-#### II.1.2- Paraclinique
-##### II.1.2.1- Examen anatomopathologique
-- ==Biopsies== de la lésion : ==certitude diagnostique== (carcinome épidermoïde, adénocarcinome).
-- Sans lésion visible mais frottis anormal : ==colposcopie== + ==biopsies dirigées==, ==conisation== (micro-invasif).
-##### II.1.2.2- Biologie
-- ==Numération== (anémie), ==créatinine== (compression urétérale), bilan hépatique, ==sérologie VIH== (systématique), marqueur ==SCC==, groupe sanguin.
-#### II.1.3- Évolution
-##### II.1.3.1- Éléments de surveillance
-- Saignements, état général, ==fonction rénale==, examen clinique, imagerie.
-##### II.1.3.2- Modalités évolutives
-- Extension ==locale== (vagin, ==paramètres==, ==vessie==, ==rectum== : ==fistules vésico-vaginales et recto-vaginales==), ==ganglionnaire== (iliaques, lombo-aortiques), ==à distance== (poumon, foie, os : tardive).
-- Complications : ==hémorragies==, infection (pyométrie), ==compression des uretères== → hydronéphrose → ==insuffisance rénale== (première cause de décès), douleurs, cachexie.
-#### II.1.4- Bilan
-##### II.1.4.1- Bilan de la maladie : bilan d'extension
-- ==Examen sous anesthésie générale==, ==IRM pelvienne== (référence : taille, paramètres, vagin, ganglions), ==scanner thoraco-abdomino-pelvien== (ou TEP-scanner), échographie rénale (hydronéphrose), ==cystoscopie== et ==rectoscopie== si suspicion d'envahissement, radiographie du thorax.
-- ==Classification FIGO== :
-  - ==stade I== : limité au col (IA micro-invasif ; IB visible ou plus profond) ;
-  - ==stade II== : au-delà de l'utérus, sans atteindre la paroi pelvienne ni le tiers inférieur du vagin (IIA vagin ; ==IIB paramètres==) ;
-  - ==stade III== : tiers inférieur du vagin, ==paroi pelvienne== ou ==hydronéphrose==, ganglions ;
-  - ==stade IV== : ==vessie ou rectum== (IVA), ==métastases== (IVB).
-##### II.1.4.2- Bilan du malade : bilan d'opérabilité
-- Âge, état général, comorbidités (VIH), ==fonction rénale==, anémie, état nutritionnel.
+### 1. Définition
 
-### II.2- Formes cliniques
-#### II.2.1- Formes symptomatiques
-- ==Forme latente== (frottis anormal au dépistage), hémorragique, infectée, ==révélée par une complication== (fistule, insuffisance rénale), forme évoluée.
-#### II.2.2- Formes topographiques
-- ==Cancer de l'endocol== : col augmenté de volume, ==en barillet==, spéculum parfois normal ; souvent ==adénocarcinome== ; diagnostic par biopsie ou curetage de l'endocol.
-- Cancer du ==moignon== après hystérectomie subtotale.
-#### II.2.3- Formes selon le terrain
-- ==Femme enceinte== : biopsie possible ; conduite selon le terme et le stade.
-- ==Femme jeune== : traitement conservateur (conisation, ==trachélectomie==) aux stades précoces.
-- ==VIH== : femmes plus jeunes, formes agressives.
-#### II.2.4- Le cancer du corps utérin (endomètre)
-- Femme ==ménopausée== de 60 à 70 ans ; ==tout saignement après la ménopause est un cancer de l'endomètre jusqu'à preuve du contraire==.
-- Facteurs : ==hyperœstrogénie== (==obésité==, nulliparité, ménopause tardive, œstrogènes seuls, ==tamoxifène==), ==diabète==, HTA, syndrome de Lynch.
-- ==Échographie endovaginale== (endomètre épaissi), ==biopsie de l'endomètre== (pipelle) ou ==hystéroscopie== avec curetage : diagnostic ; ==IRM== (infiltration du myomètre).
-- Traitement : ==hystérectomie totale + annexectomie bilatérale== ± ganglions ; ± ==curiethérapie== ou radiothérapie ; chimiothérapie si avancé ; bon pronostic.
+Néoformations malignes primitives développées aux dépens des constituants du col utérin
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- ==Biopsie== : examen histologique.
-### III.2- Diagnostic différentiel
-- ==Ectropion== (col rouge, saignant, bénin), ==cervicite== (chlamydia, gonocoque), ==polype cervical== (à exciser et analyser), ==condylomes==, ==tuberculose du col==, chancre syphilitique, ==bilharziose génitale==, fibrome accouché par le col, cancer du corps étendu au col, cancer du vagin.
-- Devant des métrorragies : ==grossesse== (GEU, avortement), fibrome, polypes, ==dispositif intra-utérin==, troubles de la coagulation.
-### III.3- Diagnostic étiologique : facteurs de risque
-- ==HPV oncogènes== (16, 18) : ==cause nécessaire== (infection persistante).
-- Cofacteurs : ==rapports sexuels précoces==, ==partenaires multiples==, ==multiparité==, ==IST==, ==VIH==, ==tabac==, contraception orale prolongée, ==absence de dépistage==, bas niveau socio-économique.
+### 2. Intérêt
+- **Épidémiologique** : ==1er cancer gynécologique au Sénégal==, 2ème au monde
+- **Diagnostique** : ==diagnostic simple== (organe accessible)/ ==carcinome épidermoïde+++/== principal FDR = ==HPV== (16, 18…), le cancer du col est une MST
+- **Pronostique** : ==létalité élevée== souvent liée à un diagnostic tardif
+- **Thérapeutique** : ==PEC multidisciplinaire==, cancer guérissable si vu tôt, ==prévention== +++ (dépistage, vaccination)
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Guérir== (contrôle local et ganglionnaire), préserver la ==fertilité== quand c'est possible, ==pallier== les formes avancées, prévenir les complications.
-### IV.2- Moyens
-#### IV.2.1- Chirurgicaux
-- ==Conisation== (lésions précancéreuses, IA1), ==trachélectomie élargie== (femme jeune), ==hystérectomie simple==.
-- ==Colpo-hystérectomie élargie== (==intervention de Wertheim== : utérus + ==paramètres== + collerette vaginale) + ==lymphadénectomie pelvienne== ; ==transposition des ovaires== avant radiothérapie chez la femme jeune.
-- ==Exentération pelvienne== (récidives centrales) ; dérivations palliatives (==néphrostomie==, colostomie).
-#### IV.2.2- Radiothérapie
-- ==Externe pelvienne== (45 à 50 Gy) ± lombo-aortique, + ==curiethérapie utéro-vaginale== (indispensable).
-- ==Radiochimiothérapie concomitante== (==cisplatine== hebdomadaire) : référence des formes localement avancées.
-- Palliative (hémostatique, osseuse) ; complications : ==rectite==, ==cystite radiques==, sténose vaginale, fistules, ménopause précoce.
-#### IV.2.3- Chimiothérapie
-- ==Cisplatine== (radiosensibilisant), ==carboplatine-paclitaxel== (métastases, récidives) ± bévacizumab ; immunothérapie.
-#### IV.2.4- Soins de support
-- Transfusion, nutrition, ==antalgiques==, soutien psychologique, ==soins palliatifs==.
-### IV.3- Indications
-- Décision en ==réunion de concertation pluridisciplinaire==.
-- ==Lésions précancéreuses== (CIN 2-3) : ==résection à l'anse diathermique== ou conisation ; ==cryothérapie== ou thermocoagulation (approche « ==dépister et traiter== »).
-- ==Stades précoces== (IA à IB2, IIA1) : ==colpo-hystérectomie élargie + lymphadénectomie== ou ==radiothérapie + curiethérapie== ; trachélectomie si désir de grossesse ; radiochimiothérapie complémentaire si facteurs de risque.
-- ==Stades localement avancés== (IB3 à IVA) : ==radiochimiothérapie concomitante + curiethérapie==.
-- ==Stade IVB== : ==chimiothérapie palliative==, radiothérapie hémostatique, ==soins palliatifs==, drainage rénal.
-### IV.4- Surveillance et résultats
-- Examen clinique tous les 3 à 4 mois pendant 2 ans, puis tous les 6 mois jusqu'à 5 ans, puis chaque année ; imagerie selon les signes ; prise en charge des séquelles.
-- Survie à 5 ans : stade I environ 85 %, stade II environ 70 %, stade III environ 40 %, stade IV inférieure à 15 % ; plus faible en Afrique (diagnostic tardif).
-### IV.5- Prévention
-- ==Primaire== : ==vaccination anti-HPV== des ==filles de 9 à 14 ans== (avant les premiers rapports), éducation sexuelle, préservatifs, lutte contre les IST et le tabac.
-- ==Secondaire== : ==dépistage== par ==inspection visuelle à l'acide acétique== (IVA) et au ==lugol== (IVL), ==frottis cervico-vaginal==, ==test HPV== ; ==traitement des lésions précancéreuses== ; dépistage plus fréquent chez les femmes vivant avec le VIH.
+## II. SIGNES
 
-## V- CONCLUSION
-- Le cancer du col, lié au HPV, se révèle par des métrorragies provoquées ; la biopsie fait le diagnostic, le toucher rectal et l'IRM le stade FIGO, qui guide chirurgie ou radiochimiothérapie.
-- C'est un cancer évitable : vaccination anti-HPV et dépistage avec traitement des lésions précancéreuses sont la priorité ; le cancer de l'endomètre se révèle tôt par des saignements après la ménopause.
+### A. TDD : Carcinome épidermoïde invasif de l’exocol chez la femme en activité génitale en dehors de la grossesse
 
-@@explications
-## L'idée en mots simples
-Le cancer du col de l'utérus est presque toujours causé par un virus transmis lors des rapports sexuels, le papillomavirus. Le virus met des années à transformer les cellules : il y a donc tout le temps de dépister et de traiter les lésions avant le cancer. Et un vaccin donné aux jeunes filles empêche l'infection.
+#### 1. Signes cliniques
 
-## Le signe d'alerte
-Saigner après les rapports sexuels n'est jamais normal : examen au spéculum et biopsie de toute lésion.
+##### 1.1. Signes fonctionnels
+- **Métrorragies** : souvent peu abondantes, indolores, irrégulières, récidivantes, spontanées ou provoquées (toilette, rapport sexuel ou examen gynécologique), faites de sang rouge brun ou noirâtre
+- **Leucorrhées** : purulentes et fétides ± striées de sang
+- **Signes tardifs** : douleurs pelviennes, OMI, signes vésicaux, rectaux
 
-## Le toucher rectal pour classer
-C'est par le rectum qu'on sent si le cancer a envahi les tissus autour du col (paramètres). Cela fait basculer d'une chirurgie possible vers une radiochimiothérapie.
+**NB** : *préciser la date et les résultats du dernier FCV ; les ATCD gynéco-obstétricaux, la notion de tabagisme, la sexualité…*
 
-## Les pièges
-- Une femme qui meurt d'un cancer du col meurt souvent de ses reins (uretères comprimés) : surveille la créatinine.
-- Un saignement après la ménopause = endomètre jusqu'à preuve du contraire : biopsie.
-- Teste le VIH : il accélère l'évolution des lésions.
+##### 1.2. Signes généraux
 
-## Lien avec tes cours
-M2 S10 · Gynécologie-obstétrique : « Cancer du col utérin », « Cancer de l'endomètre » ; M1 S8 · Oncologie spéciale : « Cancer du col utérin », « Cancer de l'endomètre » ; L3 S6 · Virologie : « Papillomavirus ».
+pauvres : fièvre, asthénie persistante, anémie clinique
+
+##### 1.3. Signes physiques
+- **Examen gynécologique**
+  - **Technique** : l’examen se déroule dans un local fermé, la patiente est informée et rassurée, vessie et rectum vides, elle est dévêtue, en position gynécologique sur table gynécologique, sous bon éclairage, l’examinateur est muni du matériel complet d’examen gynécologique
+  - **Résultats**
+    - **Examen au spéculum** : lésion iodo-négative au test de Schiller
+      - ==Bourgeon== irrégulier et friable, saignant au contact, cérébroïde ou en ==chou-fleur==
+      - ==Ulcération== souvent nécrotique, avec des ==cratères== à bords irréguliers
+      - ==Infiltration== massive : « ==col en barillet== »
+    - ==Toucher vaginal== bi digital sans lubrifiant + palper abdominal : apprécie l’étendue de la lésion sur le col , les culs de sac, et la paroi vaginale, la lésion est ==indolore==, reposant sur une base ==indurée==, ==saigne au contact==, ± ==friable== (==signe de l’ongle==)
+    - ==Toucher rectal== uni digital avec lubrifiant (+ TV) : explore les paramètres, la cloison recto-vaginale
+- **Examen complet** : palpation des aires ganglionnaires, examen de tous les appareils
+
+#### 2. Signes paracliniques
+- **Colposcopie** : permet de diriger les biopsies, qui se feront sur 3 sites : zone saine, lésion et zone frontière
+- **Histologie**
+  - **Confirme le diagnostic et précise le type histologique** : carcinome épidermoïde +++
+  - **Donne le grade histopronostique** : I (bien différentié), II (moyennement différentié), III (peu ou indifférencié)
+
+#### 3. Bilan d’extension
+
+ne se justifie que dans les cancers invasifs
+
+- **Locorégional**
+  - **Clinique** : au bloc opératoire sous AG
+    - **Spéculum, examen valves, TV, TR** : apprécient volume tumoral, extension latérale vers les paramètres, atteinte vessie et rectum
+    - **Biopsies au niveau des zones suspectes**
+  - **Paraclinique** : Endoscopie (cystoscopie, rectoscopie), TDM pelvienne, PET scan, IRM pelvienne avec injection de gadolinium
+- **Général** : Échographie abdominale, Radio thorax, TDM TAP, Biologie (marqueur SCC)
+
+**Au décours de ces examens : classification de FIGO** : *en résumé*
+
+  - **Stade 0** : cancer in situ
+  - **Stade I** : cancer limité au col
+  - **Stade II** : cancer ayant dépassé le col
+  - **Stade III** : cancer étendu aux limites pelviennes
+  - **Stade IV** : envahissement organes de voisinage ou métastases
+
+#### 4. Évolution - Pronostic
+
+##### 4.1. Évolution
+
+###### 4.1.1. Éléments de surveillance
+- **Clinique** : métrorragies ++, état général, constantes, examen gynéco et complet
+- **Paraclinique** : TDM ou IRM, marqueurs tumoraux (dosage du SCC)
+
+###### 4.1.2. Modalités évolutives
+- **Favorable** : si diagnostic précoce et traitement adapté
+- ==Défavorable== si diagnostic tardif
+  - **Extension locale** : bouchon de champagne
+  - **Extension locorégionale** : vagin, urètre, vessie, rectum
+  - **Extension ganglionnaire** : paramètre, paroi pelvienne (avec retentissement sur voies excrétrices urinaires (compression urétérale) → hydronéphrose) ; iliaque externe, interne, lombo-aortique
+  - **Métastases à distances** : foie, poumon, péritoine, squelette, SNC
+
+##### 4.2. Facteurs pronostiques
+- Terrain et âge
+- Type histologique /grade histopronostique/ FIGO
+- Extension ganglionnaire/ embols néoplasiques
+- Qualité de l’exérèse
+
+### B. Formes cliniques
+
+#### 1. Forme symptomatique : cancer micro-invasif du col
+
+Cancer asymptomatique de définition et de diagnostic anatomopathologique : pénétration stromale < 5 mm +++
+
+#### 2. Formes topographiques
+- **Cancer de l’endocol**
+  - Souvent de découverte tardive
+  - Écoulement louche de l’endocol, augmentation volume du col en barillet
+  - Non visualisé à l’examen au spéculum
+  - Curetage endocol + examen histologique : adénocarcinome +++
+  - Marqueurs tumoraux : ACE (suivi)
+- **Cancer sur col restant**
+
+#### 3. Formes histologiques
+- ==Adénocarcinome== (endocol++)
+- **Tumeurs rares** : carcinome adénoïde kystique, sarcomes, lymphome…
+
+#### 4. Formes selon le terrain
+- **Femme enceinte** : diagnostic tardif, risque obstétrical ++
+- **Femme ménopausée** : métrorragies post-ménopausiques
+- **VIH** : stade SIDA OMS
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- Métrorragies + leucorrhées fétides ± mêlées de sang
+- Examen au spéculum + TV : lésion du col utérin infiltrante ou bourgeonnante, ou ulcérée
+- Frottis cervico-vaginal (alerte) + colposcopie (localise) + biopsies et examen histologique (confirmation + type histologique + grade histopronostique)
+
+### 2. Diagnostic différentiel
+- **Devant les métrorragies** : ectropion infecté, cervicite chronique, dysplasie, grossesse cervicale
+- **Devant la lésion et tumeur** : tuberculose génitale, herpès génital, syphilis génital, bilharziose génitale, fibrome cervical, endométriose cervicale, polype
+
+### 3. Étiologique : Facteurs de risque
+- **Facteurs socio-économiques**
+  - Bas niveau socio-économique
+  - Nutritionnels : carence vitamines A, C
+- **Facteurs gynéco-obstétricaux (HPV et cofacteurs)**
+  - Premiers rapports sexuels précoces (avant 17ans)
+  - Multiparité/ Multipartenariat
+  - Infection par HPV : types 16 et 18 ++
+  - Infection à HSV 2
+  - Infections génitales fréquentes non ou mal traitées
+  - HIV = facteur de progression
+- **Facteurs chimiques**
+  - Tabagisme
+  - Contraception hormonale œstro-progestative prolongée ???
+
+## IV. TRAITEMENT
+
+### 1. Curatif
+
+#### 1.1. Buts
+- Enlever la tumeur ou contrôler la prolifération tumorale
+- Prévenir/ Traiter les complications/ Éviter les récidives
+- Améliorer la survie et la qualité de vie
+
+#### 1.2. Moyens
+
+##### 1.2.1. Chirurgicaux
+- **Bilan préopératoire** : EG, GSRh, bilan d’hémostase (TP, TCK), IS, ECG, VPA
+- **Voies d’abord** : vaginale, laparotomie, cœlioscopie
+- **Gestes**
+  - Conisation (anse diathermique, laser, bistouri)
+  - Trachélectomie (ablation du col utérin)
+  - Hystérectomie simple, ou totale ± annexectomie
+  - Colpohystérectomie élargie avec lymphadénectomie
+  - Exentération pelvienne
+
+##### 1.2.2. Radiothérapie
+- **Bilan pré RT** : NFS, IS, Urée-créat, bilan hépatique
+- **Méthodes**
+  - **Curiethérapie**
+  - **Radiothérapie externe** : 40-50 Gy en 25 séances pendant 5 semaines
+
+##### 1.2.3. Chimiothérapie
+- **Bilan pré CT** : NFS, IS, Urée-créat, bilan hépatique
+- **Protocoles**
+  - Chimio hebdomadaire : cisplatyl : 40mg / m2
+  - Chimio tous les 21 jrs : carboplatine 300mg/ m2 + Taxol 80 mg/ m2
+- **Toxicité** : rénale, hématologique, cardiologique, digestive
+
+##### 1.2.4. Moyens adjuvants
+
+Réanimation, AA, ATB, Transfusion sanguine, Contraception, Psychothérapie de soutien
+
+#### 1.3. Indications
+
+**Le choix thérapeutique se décidera en réunion de concertation pluridisciplinaire (RCP)**
+
+- **Stades**
+  - **Tumeur in situ** : conisation ou hystérectomie totale ± annexectomie
+  - **Tumeur limitée au col < 4 cm** : CHL ± radiothérapie
+  - **Tumeur limitée au col > 4 cm** : RT/ CT concomitante ± chirurgie en fonction réponse
+  - **Tumeur atteignant vessie/ rectum** : RT/ CT concomitante
+  - **Tumeur métastatique** : RT/ CT, soins palliatifs
+- **Femme enceinte**
+  - **Début de grossesse** : avortement thérapeutique conseillé
+  - **Grossesse plus avancée** : césarienne dès que possible et traitement rapide du cancer (accouchement par voie basse contre-indiqué)
+
+#### 1.4. Surveillance/ Résultats
+- **Surveillance**
+  - Tous les 3 mois pendant un an, tous les 6 mois la seconde année, puis tous les ans
+  - Examen gynécologique complet avec frottis, ou test de Schiller, voire colposcopie
+  - Surveillance métastases, et complications de la chimiothérapie
+- **Résultats**
+  - **Suites opératoires simples**
+  - **Complications liées au traitement** : lymphocèle, fistule vésico-vaginale, lésion urétérale chirurgicale, lésions digestives radiques
+  - **Récidives**
+
+### 2. Préventif
+- **Prévention primaire**
+  - Lutte contre IST et SIDA
+  - Communication pour le changement de comportement : âge au 1er rapport, promotion du condom masculin et féminin
+  - Vaccination anti-HPV
+    - Cible : jeunes filles avant activité sexuelle
+    - Spécialités = Gardasil® (anti-HPV 16/18/6/11) ou Cervarix® (16/18)
+- **Prévention secondaire** : dépistage dysplasies cervicales (lésions précancéreuses) / frottis cervico-vaginal, traitement adapté
+
+*Lire : cours fac & cours résidanat*

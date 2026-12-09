@@ -1,107 +1,185 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M3 EMN INSUFFISANCE SURRENALE LENTE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie
-II- SIGNES
-  II.1- TDD : insuffisance surrénale lente primitive (maladie d'Addison)
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-  II.2- Formes cliniques : insuffisance surrénale aiguë, insuffisance corticotrope
-III- DIAGNOSTIC
-  III.1- Positif
-  III.2- Différentiel
-  III.3- Étiologique
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Éducation et prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Maladie d’Addison isolée sans préjuger de son étiologie
+    1. Début
+    2. Phase d’état
+    3. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes topographiques
+    3. Formes associées
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens
+  3. Indications
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-L'insuffisance surrénale est le ==déficit de sécrétion des hormones de la corticosurrénale== : le ==cortisol==, l'==aldostérone== et les androgènes. Elle est ==primitive== quand les glandes surrénales sont atteintes (==maladie d'Addison==), ou ==secondaire== à un défaut d'ACTH (==insuffisance corticotrope==). Elle peut être lente ou ==aiguë==.
-### I.2- Intérêt
-- Maladie rare mais grave : l'==insuffisance surrénale aiguë== est une ==urgence vitale==.
-- Deux causes dominent l'atteinte primitive : la ==tuberculose==, encore fréquente en Afrique, et l'origine ==auto-immune==.
-- L'==arrêt brutal d'une corticothérapie== prolongée est la première cause d'insuffisance corticotrope.
-- Traitement substitutif à vie, qui exige l'==éducation du malade==.
-### I.3- Physiopathologie
-- Manque de cortisol : asthénie, hypoglycémie, baisse de la pression artérielle, troubles digestifs.
-- Manque d'aldostérone : ==perte de sel== avec ==hyponatrémie==, ==hyperkaliémie== et déshydratation.
-- Dans la forme primitive, l'ACTH s'élève et stimule les mélanocytes : ==mélanodermie==.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : insuffisance surrénale lente primitive
-#### II.1.1- Clinique
-- ==Asthénie== physique, psychique et sexuelle, croissante au cours de la journée.
-- ==Amaigrissement== et anorexie.
-- ==Hypotension artérielle==, surtout debout.
-- ==Mélanodermie== : pigmentation brune des zones découvertes, des zones de frottement, des ==plis de la paume==, des ==cicatrices== ; ==taches ardoisées== sur la muqueuse des joues et les gencives.
-- ==Troubles digestifs== : nausées, douleurs abdominales ; leur apparition annonce une décompensation.
-- ==Goût pour le sel==, malaises hypoglycémiques, crampes.
-#### II.1.2- Paraclinique
-- Orientation : ==hyponatrémie==, ==hyperkaliémie==, tendance à l'hypoglycémie.
-- Confirmation : ==cortisol plasmatique de 8 heures bas== avec ==ACTH élevée== ; ==test de stimulation par l'ACTH de synthèse== : le cortisol ne s'élève pas.
-- Aldostérone basse, rénine élevée.
-- Recherche de la cause : radiographie thoracique et recherche d'une tuberculose, ==scanner des surrénales==, anticorps anti-surrénales, sérologie VIH.
-#### II.1.3- Évolution
-Sans traitement, ou à l'occasion d'un stress, survient la décompensation aiguë.
-### II.2- Formes cliniques
-- ==Insuffisance surrénale aiguë== : déclenchée par une infection, un traumatisme, une intervention, l'arrêt du traitement ou un régime sans sel. Tableau : ==collapsus== avec ==déshydratation==, ==douleurs abdominales== et vomissements pouvant simuler une urgence chirurgicale, ==fièvre==, troubles de la conscience. Biologie : hyponatrémie, hyperkaliémie, hypoglycémie. Le traitement ne doit pas attendre les résultats.
-- ==Insuffisance corticotrope== : ==pas de mélanodermie== (le malade est pâle), pas d'hyperkaliémie car l'aldostérone est conservée. Causes : arrêt d'une corticothérapie, tumeur ou nécrose de l'hypophyse.
-- Formes de l'enfant.
+### 1. Définition
 
-## III- DIAGNOSTIC
-### III.1- Positif
-Tableau clinique, cortisol bas, absence de réponse à la stimulation.
-### III.2- Différentiel
-Autres causes d'altération de l'état général (==tuberculose==, cancer, anorexie mentale) ; autres pigmentations cutanées ; devant la forme aiguë, les urgences abdominales chirurgicales.
-### III.3- Étiologique
-- Causes primitives : ==tuberculose bilatérale des surrénales==, ==atteinte auto-immune==, infection à VIH, métastases, hémorragie des deux surrénales, ablation chirurgicale.
-- Causes centrales : corticothérapie prolongée, maladies de l'hypophyse.
+Ensemble des manifestations cliniques et paracliniques résultant d’un déficit ==progressif== des sécrétions hormonales du cortex surrénalien (glucocorticoïde, minéralocorticoïde, et accessoirement les androgènes surrénaliens)
 
-## IV- TRAITEMENT
-### IV.1- Buts
-Remplacer les hormones manquantes, prévenir la décompensation aiguë, traiter la cause.
-### IV.2- Moyens
-- ==Hydrocortisone==, qui remplace le cortisol.
-- ==Fludrocortisone==, qui remplace l'aldostérone, dans les formes primitives.
-- Régime ==normalement salé==.
-- Dans la forme aiguë : ==hydrocortisone injectable==, ==perfusion de sérum salé== et de sérum glucosé.
-- Traitement de la cause : antituberculeux.
-### IV.3- Indications
-- Forme lente : traitement substitutif quotidien, ==à vie==.
-- Forme aiguë : urgence ; hydrocortisone par voie intraveineuse à forte dose sans attendre, réhydratation, traitement du facteur déclenchant, surveillance de la pression artérielle, de la diurèse et de l'ionogramme.
-### IV.4- Éducation et prévention
-- Ne jamais interrompre le traitement.
-- ==Doubler ou tripler les doses== en cas de fièvre, d'infection ou d'intervention.
-- Passer à la voie injectable en cas de vomissements.
-- Porter une ==carte== signalant la maladie.
-- Ne jamais arrêter brutalement une corticothérapie prolongée.
+### 2. Intérêt
+- **Diagnostique**
+  - Début fruste, savoir y penser
+  - Étiologies périphériques dominées par la tuberculose et les rétractions auto-immunes
+- **Pronostique** : PV mis est en jeu si décompensation aiguë
+- **Thérapeutique** : hormonothérapie substitutive à vie, nécessité éducation du patient +++
 
-## V- CONCLUSION
-L'insuffisance surrénale lente se reconnaît à l'association asthénie, amaigrissement, hypotension et mélanodermie. Sa décompensation aiguë tue en quelques heures : l'hydrocortisone injectable doit être donnée sans attendre.
+## II. SIGNES
 
-@@explications
-## L'idée en mots simples
-Les surrénales fabriquent le cortisol, l'hormone qui permet de faire face au stress, et l'aldostérone, qui retient le sel. Sans elles, le malade est épuisé, sa pression artérielle est basse et il perd son sel. Au moindre stress, tout s'effondre.
+### A. TDD : Maladie d’Addison isolée sans préjuger de son étiologie
 
-## Pourquoi la peau brunit
-L'hypophyse, qui ne reçoit plus le signal du cortisol, envoie de plus en plus d'ACTH. Or l'ACTH stimule aussi les cellules qui pigmentent la peau. C'est pourquoi la peau brunit seulement quand la panne est dans la surrénale, et pas quand elle est dans l'hypophyse.
+#### 1. Début
 
-## Pour retenir
-- Addison : fatigué, maigre, hypotendu, bronzé.
-- Sodium bas, potassium haut.
-- En cas de stress, on augmente les doses.
+lent, progressif, constitué sur plusieurs mois et années (il faut que 90% du parenchyme des surrénales soient détruits pour que la maladie s’exprime cliniquement)
 
-## Les pièges
-- Un ventre douloureux avec collapsus chez un malade fatigué et bronzé n'est pas chirurgical.
-- Jamais de régime sans sel ni de diurétique chez un addisonien.
-- Les doses exactes sont à vérifier dans ton cours.
+#### 2. Phase d’état
 
-## Lien avec ton cours de L3
-Chapitre « Hypocorticismes ».
+##### 2.1. Clinique
+- **Signes constants**
+  - **Mélanodermie acquise** : maitre symptôme : hyperpigmentation de topographie évocatrice d’abord au niveau des zones normalement pigmentées (Aréoles mammaires, organes génitaux externes), aux zones découvertes (visage, avant-bras), aux zones de pression (genou, coude), plis palmaires, ongles, cicatrices ; elle peut aussi atteindre la muqueuse buccale (gencive, langue, face interne des joues) et génitale sous forme de taches ardoisées
+  - **Signes généraux**
+    - ==Asthénie== constante et progressive et présente à tous les modes : physique (fatigue s’accentuant dans la journée, puis devient permanente, limite l’activité physique, s’atténue au repos), psychique, et sexuelle
+    - ==Anorexie== contrastant avec une appétence marquée pour le sel++
+    - ==Amaigrissement== constant, lent et progressif
+    - **Hypotension** : modérée, systolo-diastolique à différentielle pincée, majorée à l’orthostatisme
+  - **Troubles digestifs** : douleurs abdominales, nausées vomissements, tendance à la constipation
+- **Signes inconstants**
+  - Signes de déficience androgénique : raréfaction de la pilosité pubienne et axillaire, aménorrhée et stérilité chez la femme jeune, baisse de la libido et dysfonction érectile chez l’homme
+  - Manifestations allergiques : eczéma, urticaire, asthme
+  - Manifestations d’hypoglycémie
+
+##### 2.2. Signes paracliniques
+- **Signes non spécifiques**
+  - **Hémogramme** : anémie normochrome normocytaire arégénérative, associée à une leuconeutropénie et hyperéosinophilie
+  - **Ionogramme sanguin et urinaire et fonction rénale** : hyperkaliémie et hypernatriurèse modérées, IRAF
+  - **GAJ** : basse
+  - **Radio thorax** : petit cœur en goutte
+- **Bilan hormonal**
+  - **Dosage statique**
+    - Cortisolémie de 08H basse (ou effondrée) avec ACTH augmentée
+    - Aldostérone plasmatique basse et l’activité rénine plasmatique augmentée
+  - **Dosage dynamique : Test au synacthène** : injection de 0,25 mg de synacthène ordinaire et dosage de la cortisolémie à T60mn → pas de majoration significative de la cortisolémie
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : constantes (poids, TA…), mélanodermie, appétit ; examen clinique complet
+- **Paraclinique** : NFS, glycémie, IS, ECG
+
+##### 3.2. Modalités évolutives
+- **Sous traitement** : évolution favorable
+- **En l’absence de traitement** : l’évolution se fait vers ==ISA== : **c’est une urgence ! : l’évoquer c’est déjà la traiter sans attendre les résultats des examens biologiques**
+  - **Facteurs déclenchants** : interruption du traitement, affections intercurrentes, traumatisme, chirurgie, parfois survient spontanément
+  - **Clinique**
+    - Déshydratation extracellulaire avec hypotension pouvant aller jusqu’au CCV
+    - Troubles digestifs : douleurs abdominales, vomissements incoercibles, diarrhées
+    - Confusions, crises convulsives voire coma
+    - Douleurs diffuses (céphalées, myalgies), fièvre sans infection, anorexie
+  - **Paraclinique**
+    - **IS** : hyponatrémie (natriurèse élevée) & hyperkaliémie (kaliurèse basse)
+    - **GAJ** : hypoglycémie
+    - ==ECG== (retentissement)
+  - **CAT en urgence** : *cf. traitement*
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- Formes frustes : difficulté diagnostique
+- Formes dissociées : déficit isolé en cortisol ou en aldostérone
+
+#### 2. Formes topographiques
+
+Insuffisance surrénalienne lente secondaire ou centrale
+
+- **Les signes cliniques** : signes cliniques idem aux signes de la maladie d’Addison, mais pas de mélanodermie, remplacée par une dépigmentation (Addison blanc)
+- **Les signes biologiques** : taux d’ACTH bas
+
+#### 3. Formes associées
+- Addison + maladie de Biermer
+- Addison + diabète de type 1
+- Addison + vitiligo
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Clinique** : mélanodermie, asthénie, amaigrissement, hypotension
+- **Biologie** : cortisol de 8h basse, ACTH basse ou élevé ; test au synacthène (négative si Addison, ou faible si insuffisance corticotrope), aldostérone basse, ARP élevé
+
+### 2. Diagnostic différentiel
+- **Devant la mélanodermie**
+  - Intoxication aux métaux (argent, or) ou arsenic (interrogatoire+++)
+  - Pigmentation secondaire à la radiothérapie
+  - Hémochromatose
+  - Autres : mélanose des vagabonds, hyperpigmentation physiologique
+- **Devant l’asthénie**
+  - Affections organiques : infection, néoplasie, syndrome d’apnée du sommeil
+  - Myasthénie : asthénie à l’effort affectant la marche, la mastication, la déglutition
+
+### 3. Diagnostic étiologique
+- **Insuffisance surrénalienne lente périphérique** : par destruction progressive des surrénales (apparait lorsque 90% du parenchyme sont détruits)
+  - **Tuberculose**
+    - Antécédents de tuberculose pulmonaire (10-15 ans avant)
+    - ASP/ TDM abdominale → calcifications bilatérales des surrénales
+    - Radio du thorax → séquelles de tuberculose
+    - Anapath → atteinte fibro-caséeuse puis scléro-atrophique
+  - **Rétraction corticale auto-immune**
+  - Vasculaires (hémorragie bilatérale des surrénales)
+  - Iatrogènes : surrénalectomie, traitement médical anticortisolique
+  - Infections non spécifiques : mycoses, histoplasmose, VIH
+  - Envahissement par infiltration : amylose, maladie de Wilson, lymphome, sarcoïdose
+  - Métastases surrénales bilatérales
+  - Génétique (adréno-leucodytrophie)
+  - Bloc enzymatique : déficit en 21 hydroxylase ++
+- **Formes centrales**
+  - Fonctionnelle (iatrogénique) : corticothérapie au long cours
+  - Organique : tumeur hypophysaire ou hypothalamique, granulomatose, syndrome de sheehan, radiothérapie, méningoencéphalite
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Rétablir l’équilibre hormonal
+- Éviter la survenue de complications
+- Traiter la cause
+
+### 2. Moyens
+- **Éducation thérapeutique**
+  - Régime normosodé, pauvre en K+
+  - Diurétiques et laxatifs sont proscrits de même que le jeune
+  - Le patient doit impérativement connaitre les prodromes de l’ISA, les modifications thérapeutiques à effectuer dans certaines situations
+  - Le port de carte mentionnant l’ISL et son traitement est impératif
+  - Le traitement ne doit jamais être interrompu
+- **Traitement hormonal substitutif à vie**
+  - **Glucocorticoïdes**
+    - Cortisone 25 à 75mg/j (adulte)
+    - Hydrocortisone : 20 à 40 mg /j
+  - **Minéralocorticoïdes** : Désoxycorticostérone (DOC) et 9 α Fludrocortisone
+- **Traitement étiologique** : Antituberculeux…
+
+### 3. Indications
+- **Insuffisance surrénale lente périphérique**
+  - Éducation du patient +++
+  - Hydrocortisone : 20 à 40mg/j seule ou associé à la Fludrocortisone
+- **Insuffisance corticotrope**
+  - Hydrocortisone : 20 à 30 mg/j
+  - Pas de supplémentation en minéralocorticoïde
+- **ISA**
+  - Hospitalisation en réanimation et mise en condition
+  - Rééquilibration hydro-électrolytique : SSI, avec NaCl sans K+, macromolécules si collapsus, G5% ou G10% à moduler en fonction des dextros
+  - Hydrocortisone 100mg en IVD puis 100mg/6h en IM et 100mg/24h les 2 à 3 j suivant
+  - Éviction du facteur déclenchant
+- **Respect des modalités de sevrage cortisonique**
+
+*Lire - KB ECN - Confraphaël - Cours Pr A. Leye*

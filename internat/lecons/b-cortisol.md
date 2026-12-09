@@ -1,101 +1,164 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B3 METABOLISME ET EFFETS BIOLOGIQUES DU CORTISOL » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- NATURE
-III- MÉTABOLISME
-  III.1- Biosynthèse
-  III.2- Sécrétion et transport
-  III.3- Catabolisme
-IV- EFFETS BIOLOGIQUES
-  IV.1- Métabolisme glucidique
-  IV.2- Métabolisme protidique
-  IV.3- Métabolisme lipidique
-  IV.4- Métabolisme hydro-minéral
-  IV.5- Effets anti-inflammatoires et immunosuppresseurs
-  IV.6- Autres effets
-  IV.7- Mécanisme d'action
-V- RÉGULATION DE LA SÉCRÉTION
-VI- EXPLORATION
-VII- APPLICATIONS PATHOLOGIQUES ET THÉRAPEUTIQUES
-VIII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. NATURE - MÉTABOLISME
+  1.1. Structure
+  1.2. Corps actif
+  2. Métabolisme
+    2.1. Biosynthèse
+    2.2. Métabolisme intermédiaire
+    2.3. Catabolisme
+III. ACTIONS PHYSIOLOGIQUES
+  1. Mécanismes d’action cellulaire
+  2. Actions métaboliques
+  3. Autres actions
+IV. RÉGULATION DE LA SÉCRÉTION DU CORTISOL
+  1. Régulation hormonale
+  2. Régulation nerveuse
+V. EXPLORATION – APPLICATIONS
+  1. Exploration
+  2. Applications pathologiques
+  3. Applications thérapeutiques
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Cortisol== : principale hormone ==glucocorticoïde== de l'homme, sécrétée par la ==zone fasciculée== de la corticosurrénale sous le contrôle de l'==ACTH==.
-### I.2- Intérêt
-- Hormone ==indispensable à la vie== et de l'==adaptation au stress==.
-- Clinique : ==syndrome de Cushing==, ==insuffisance surrénale==, ==corticothérapie== et ses effets secondaires.
+## I. INTRODUCTION
 
-## II- NATURE
-- ==Stéroïde à 21 atomes de carbone==, dérivé du ==cholestérol==.
+### 1. Définition
 
-## III- MÉTABOLISME
-### III.1- Biosynthèse
-- ==Cholestérol== → (étape limitante, stimulée par l'ACTH) ==prégnénolone== → 17-hydroxyprégnénolone → ==17-hydroxyprogestérone== → (==21-hydroxylase==) ==11-désoxycortisol== → (==11-bêta-hydroxylase==) ==cortisol==.
-- **AC :** le ==déficit en 21-hydroxylase== est la cause principale d'==hyperplasie congénitale des surrénales== : manque de cortisol et d'aldostérone, excès d'androgènes (virilisation, perte de sel).
-### III.2- Sécrétion et transport
-- 15 à 25 mg/jour ; ==rythme circadien== (pic à 8 h, creux à minuit).
-- Transport : environ ==90 % lié== (==transcortine== ou CBG, albumine), 10 % libre et actif.
-### III.3- Catabolisme
-- ==Foie== : réduction et conjugaison ; élimination urinaire des métabolites (17-hydroxycorticostéroïdes) ; demi-vie d'environ 70 à 90 minutes.
-- Dans le ==rein==, une enzyme (11-bêta-hydroxystéroïde déshydrogénase de type 2) transforme le cortisol en ==cortisone inactive== : elle protège le récepteur minéralocorticoïde.
+Le cortisol est une hormone glucocorticoïde sécrétée par le cortex surrénalien à partir du cholestérol, sous la dépendance de l'ACTH hypophysaire
 
-## IV- EFFETS BIOLOGIQUES
-### IV.1- Métabolisme glucidique : effet hyperglycémiant
-- Stimule la ==néoglucogenèse== hépatique et la mise en réserve du ==glycogène== ; diminue la captation du glucose par les tissus (==insulinorésistance==).
-- **AC :** ==diabète cortico-induit==.
-### IV.2- Métabolisme protidique
-- ==Catabolisme protéique== (muscle, peau, os) : ==amyotrophie==, vergetures, ==ostéoporose== ; fournit les acides aminés de la néoglucogenèse.
-### IV.3- Métabolisme lipidique
-- ==Lipolyse== et ==redistribution des graisses== (aspect facio-tronculaire du Cushing), augmentation de l'appétit.
-### IV.4- Métabolisme hydro-minéral
-- Faible ==effet minéralocorticoïde== (rétention de sodium, perte de potassium) à fortes doses.
-- Nécessaire à l'==élimination de l'eau libre== : son absence favorise l'==hyponatrémie==.
-### IV.5- Effets anti-inflammatoires et immunosuppresseurs
-- Freinent la production des ==cytokines== et des ==prostaglandines==, diminuent les ==lymphocytes== et les ==éosinophiles==, augmentent les polynucléaires neutrophiles circulants.
-- Base de la ==corticothérapie== (maladies inflammatoires, allergies, greffes).
-### IV.6- Autres effets
-- ==Vasculaire== : effet ==permissif== sur les catécholamines (maintien de la pression artérielle).
-- Os : diminution de la formation osseuse et de l'absorption du calcium ; chez l'enfant, ==freinage de la croissance==.
-- Système nerveux : humeur (euphorie, dépression), sommeil.
-- Estomac : hausse de la sécrétion acide.
-- Poumon fœtal : ==maturation du surfactant== (corticothérapie anténatale).
-### IV.7- Mécanisme d'action
-- Fixation sur un ==récepteur intracellulaire== des glucocorticoïdes → migration dans le noyau → ==régulation de la transcription== (activation de gènes, répression des gènes de l'inflammation).
+### 2. Intérêt
+- **Physiologique** : hormone indispensable, survient dans plusieurs fonctions de l’organisme
+- **Pathologies** : hypercortisolisme, insuffisance corticosurrénalienne
+- **Exploration** : dosages statiques, dosages dynamiques
+- **Thérapeutique** : cortisol synthétique dans le traitement de plusieurs maladies
 
-## V- RÉGULATION DE LA SÉCRÉTION
-- Axe ==CRH → ACTH → cortisol== ; ==rétrocontrôle négatif== du cortisol.
-- ==Rythme circadien== et ==stress== (hypoglycémie, chirurgie, infection, traumatisme).
+## II. NATURE - MÉTABOLISME
 
-## VI- EXPLORATION
-- Épreuves statiques : ==cortisol plasmatique de 8 h==, ==cortisol libre urinaire des 24 h==, cortisol salivaire de minuit.
-- Épreuves dynamiques : ==freinage minute à la dexaméthasone== (Cushing), ==test au Synacthène== (insuffisance surrénale), ACTH plasmatique.
+### 1.1. Structure
 
-## VII- APPLICATIONS
-- ==Syndrome de Cushing== : obésité facio-tronculaire, vergetures pourpres, amyotrophie, HTA, diabète, ostéoporose.
-- ==Insuffisance surrénale lente== (Addison) et ==aiguë== : asthénie, hypotension, hypoglycémie, hyponatrémie ; urgence : ==hydrocortisone injectable== et remplissage.
-- ==Corticothérapie== : effets secondaires (infections, diabète, ostéoporose, HTA, ulcère, troubles psychiques) ; ==sevrage progressif==.
+dérive du noyau prégnane à 21C avec double liaison en C4-C5, fonction cétone en 3, et 20 et fonction hydroxyle en 17, 21, 11
 
-## VIII- CONCLUSION
-- Le cortisol, synthétisé à partir du cholestérol sous l'effet de l'ACTH, est hyperglycémiant, catabolisant, anti-inflammatoire et indispensable à l'adaptation au stress.
-- Son excès et son déficit définissent deux grandes urgences et maladies endocriniennes.
+### 1.2. Corps actif
 
-@@explications
-## L'idée en mots simples
-Le cortisol est l'hormone du stress : il monte le sucre dans le sang pour nourrir le cerveau, puise dans les muscles et calme l'inflammation. Utile à court terme, il devient nocif en excès (Cushing, corticothérapie prolongée).
+c’est le cortisol lui-même sans transformation chimique
 
-## Retenir ses effets avec le Cushing
-Visage rond, ventre gros mais bras et jambes fins (graisses redistribuées, muscles fondus), peau fine avec vergetures, os fragiles, sucre élevé, tension élevée, infections. C'est le cortisol en excès.
+### 2. Métabolisme
 
-## Pourquoi on ne meurt pas d'excès d'effet minéralocorticoïde du cortisol
-Le rein le transforme en cortisone inactive avant qu'il n'atteigne le récepteur de l'aldostérone. La réglisse bloque cette protection et donne une HTA avec hypokaliémie.
+#### 2.1. Biosynthèse
 
-## Les pièges
-- Le cortisol se dose le matin à 8 h (pic).
-- L'hyperplasie congénitale par déficit en 21-hydroxylase donne une virilisation chez la fille et peut donner une perte de sel grave chez le nouveau-né.
-- Un insuffisant surrénalien qui a de la fièvre doit doubler ou tripler sa dose d'hydrocortisone.
+##### 2.1.1. Lieu
 
-## Lien avec tes cours
-L2 S4 · Physiologie : « Surrénales » ; L3 S5 : « Hypercorticismes », « Hypocorticismes » ; D1 S11 · Thérapeutique : « Corticoïdes ».
+essentiellement zone fasciculée de la corticosurrénale
+
+##### 2.1.2. Précurseur
+
+cholestérol (surtout d’origine hépatique)
+
+##### 2.1.3. Voies de synthèse
+- **Voie principale**
+  - Cholestérol → Δ5 – prégnénolone : **20-22 hydroxylase, et rupture de la chaine latérale par une 20-22 desmolase**
+  - Prégnénolone → 17 OH prégnénolone : ==17 hydroxylase==
+  - 17 OH prégnénolone → 17 OH progestérone : ==3 β OH déshydrogénase==
+  - 17 OH progestérone → 17, 21 OH progestérone (11 désoxy cortisol) : ==21 hydroxylase==
+  - 17, 21 OH progestérone → cortisol : ==11 hydroxylase==
+- **Voie accessoire** : Δ5 - prégnénolone → Progestérone → 17-OH-progestérone → 11- Désoxycortisol → cortisol
+
+#### 2.2. Métabolisme intermédiaire
+
+##### 2.2.1. Sécrétion
+
+sécrété dans le sang, à un taux de ~ 20 mg/jour chez l’adulte, de façon pulsatile, suivant un cycle circadien (maximum le matin vers 06-08h et minimum vers minuit)
+
+##### 2.2.2. Transport
+- En grande partie (90%) liée avec une grande affinité à la transcortine (CBG), et beaucoup plus faiblement à l’albumine
+- En petite partie libre (10%) au niveau des cellules cibles
+
+##### 2.2.3. Dosage
+- **Méthodes** : radio-immunologique pour la cortisolémie, et méthode de Porter et Silber pour les catabolites urinaires
+- **Résultats** : sécrétion variable selon un cycle circadien
+
+#### 2.3. Catabolisme
+- **Dégradation** : hépatique : réduction des métabolites donnant des dérivés hydrogénés (di, tétra, et hexa hydrodérivés), suivie d’une glucurono-conjugaison les rendant solubles dans le plasma, permettant leur filtration glomérulaire
+- **Élimination** : rénale principalement sous forme de 17-OH-corticostéroïde
+- **Demi-vie** : 90 min
+
+## III. ACTIONS PHYSIOLOGIQUES
+
+### 1. Mécanismes d’action cellulaire
+
+Le cortisol réagit avec un récepteur intra cellulaire, le complexe cortisol- récepteur qui en résulte est transféré au noyau et réagit avec l’ADN pour modifier la transcription génique, entraînant la production de l’ARNm spécifique, puis la synthèse de protéines qui induisent des réponses physiologiques
+
+### 2. Actions métaboliques
+- **Métabolisme des glucides** : le cortisol est hyperglycémiant par ↑ néoglucogenèse, ↓ utilisation périphérique du glucose, action permissive sur les autres hormones hyperglycémiantes (glucagon…)
+
+**AC** : *diabète dans l’hypercortisolisme*
+
+- **Métabolisme des protides** : stimule le catabolisme protidique
+
+**AC** : *amyotrophie avec fonte musculaire dans l’hypercortisolisme*
+
+- **Métabolisme des lipides** : lipolyse et répartition des graisses dans la partie haute de l’organisme
+
+**AC** : *bosse de bison dans l’hypercortisolisme*
+
+- **Métabolisme osseux/ calcique** : inhibe les ostéoblastes et l’absorption intestinale de calcium, favorise l’activité ostéoclastique, et augmente l’excrétion urinaire de Ca2+
+
+**AC** : *risque d’ostéoporose dans l’hypercortisolisme*
+
+- **Métabolisme hydrominéral** : action minéralocorticoïde : stimule la réabsorption tubulaire du Na+ (moins que l’aldostérone) et donc celle de l’eau qui suit passivement ; stimule la fuite de K+ (effet aldostérone like)
+
+**AC** : *HTA dans l’hypercortisolisme*
+
+### 3. Autres actions
+- Actions : anti-inflammatoire, antiallergique, et immunosuppresseur
+- Sur le système cardio-vasculaire : potentialise les effets de l’adrénaline et donc renforce la contractilité myocardique et la vasoconstriction
+- Tissu sanguin : ↑ nombre de GR, plaquettes, PNN et ↓ lymphocytes et PNE
+
+**AC** : *polyglobulie de Cushing*
+
+- Sur les muscles : ↑ la force musculaire et ↓ la fatigabilité
+- Action sur la sécrétion gastrique : le cortisol accroît la production de HCl et ↓ la synthèse des prostaglandines nécessaires pour maintenir la barrière muqueuse
+
+**AC** : *risque ulcère dans l’hypercortisolisme*
+
+- Effet sur le poumon fœtal : production de surfactant++
+
+**AC** : *corticothérapie anténatale chez le prématuré pour maturation pulmonaire*
+
+## IV. RÉGULATION DE LA SÉCRÉTION DU CORTISOL
+
+### 1. Régulation hormonale
+- En cas de déficit en cortisol, l’ACTH stimule la sécrétion de cortisol par la corticosurrénale
+- En cas d’excès, le cortisol exerce un rétrocontrôle négatif sur la sécrétion d’ACTH et de CRF (CHH)
+
+### 2. Régulation nerveuse
+- **Rythme circadien**
+  - La sécrétion de cortisol est maximale le matin au lever et minimale le soir
+  - Le rythme circadien du cortisol dépend de celui de l’ACTH, qui lui-même dépend du rythme circadien du CRF
+- **Sécrétion au cours du stress** : lors des agressions (physique, psychologique, métabolique), le système nerveux central par l’intermédiaire des neurones dopaminergique, adrénergique, ou sérotonergique, stimule l’élaboration du CRF et ainsi de l’ACTH qui agit sur la corticosurrénale pour stimuler la sécrétion de cortisol
+
+## V. EXPLORATION – APPLICATIONS
+
+### 1. Exploration
+- **Les épreuves statiques**
+  - 17-céto-stéroïdes et 17-hydroxy-stéroïde urinaires
+  - Cortisolémie (8h)
+  - Cortisol libre urinaire et cortisol salivaire
+  - Cycle nycthéméral du cortisol
+- **Les épreuves dynamiques**
+  - Test de stimulation de Thorn (au synacthène)
+  - Test de freinage à la Dexaméthasone
+  - Test à la métopirone
+
+### 2. Applications pathologiques
+- Sécrétion excessive et inappropriée de cortisol (hypercortisolisme) regroupe le syndrome de Cushing ACTH dépendant (maladie de Cushing et le syndrome de Cushing paranéoplasique), et le syndrome de cushing ACTH indépendant
+- Défaut de sécrétion de cortisol : insuffisance corticosurrénalienne (Addison)
+
+### 3. Applications thérapeutiques
+- Insuffisance corticosurrénalienne : utilisation de cortisol pour le traitement
+- Hypercortisolisme : traitée sur le plan médical par les anticortisoliques de synthèse

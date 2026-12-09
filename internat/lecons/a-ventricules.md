@@ -1,92 +1,131 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A1 QUATRIEME VENTRICULE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ANATOMIE DESCRIPTIVE
-  II.1- Situation
-  II.2- Forme et dimensions
-  II.3- Parois : plancher, toit, bords
-  II.4- Angles et communications
-III- CONTENU
-IV- RAPPORTS
-V- VASCULARISATION
-VI- APPLICATIONS CLINIQUES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêts
+II. ANATOMIE DESCRIPTIVE
+  1. Situation
+  2. Configuration externe
+    2.1. La paroi antérieure
+    2.2. La paroi postérieure ou toit : formée par
+    2.3. Les bords
+    2.4. Les angles
+III. RAPPORTS
+IV. VASCULARISATION
+V. SYSTÉMATISATION
+VI. EXPLORATION - APPLICATIONS
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-Le quatrième ventricule est la ==cavité épendymaire du rhombencéphale==. Il est situé entre le ==tronc cérébral== en avant (==pont== et partie haute du ==bulbe==) et le ==cervelet== en arrière. Il contient du ==liquide cérébro-spinal== (LCS) et communique avec les autres cavités ventriculaires et avec les espaces sous-arachnoïdiens.
-### I.2- Intérêt
-- Anatomique : carrefour de la circulation du LCS ; son plancher porte les ==noyaux des nerfs crâniens== bulbaires et pontiques.
-- Clinique : son obstruction donne une ==hydrocéphalie== ; c'est le siège des ==tumeurs de la fosse postérieure== de l'enfant.
+## I. INTRODUCTION
 
-## II- ANATOMIE DESCRIPTIVE
-### II.1- Situation
-Dans la ==fosse cérébrale postérieure==, sur la ligne médiane, en arrière du pont et du bulbe, en avant du cervelet.
-### II.2- Forme et dimensions
-- Vu de dos, le plancher a la forme d'un ==losange== : c'est la ==fosse rhomboïde==.
-- En coupe sagittale, la cavité a la forme d'une ==tente== dont le sommet postérieur, le ==fastigium== (faîte), s'enfonce dans le cervelet.
-- Longueur d'environ 3 cm ; largeur maximale au niveau des récessus latéraux.
-### II.3- Parois
-#### II.3.1- Plancher (paroi antérieure)
-face postérieure du pont et de la moitié supérieure du bulbe.
-- Le ==sillon médian== le divise en deux moitiés ; les ==stries médullaires== le séparent en partie pontique (haute) et bulbaire (basse).
-- Partie pontique : ==colliculus facial== (genou du nerf facial autour du ==noyau du VI==).
-- Partie bulbaire : ==trigone de l'hypoglosse== (XII), ==trigone du vague== (X), ==area postrema==.
-- Latéralement : ==aire vestibulaire== (noyaux du VIII).
-- En bas, le plancher se termine en pointe : le ==calamus scriptorius==.
+### 1. Définition
 
-#### II.3.2- Toit (paroi postérieure)
-- Partie supérieure : ==voile médullaire supérieur==, tendu entre les pédoncules cérébelleux supérieurs.
-- Partie inférieure : ==voile médullaire inférieur== et ==toile choroïdienne== qui porte les ==plexus choroïdes== du quatrième ventricule.
+Le V4 est une dilatation unique, et médiane du canal épendymaire, compris entre le tronc cérébral en avant et le cervelet en arrière
 
-#### II.3.3- Bords latéraux
-les ==pédoncules cérébelleux== supérieurs en haut, inférieurs en bas.
-### II.4- Angles et communications
-- Angle supérieur : ==aqueduc du mésencéphale== (aqueduc de Sylvius), qui le relie au troisième ventricule.
-- Angle inférieur (==obex==) : ==canal de l'épendyme== de la moelle.
-- Angles latéraux : ==récessus latéraux==, ouverts par les ==ouvertures latérales== (trous de ==Luschka==) dans l'angle ponto-cérébelleux.
-- Toit : ==ouverture médiane== (trou de ==Magendie==), vers la ==grande citerne== (citerne cérébello-médullaire).
+### 2. Intérêts
+- **Physiologique** : rôle majeur (fonctionnel et vital) : lieu de passage du LCR
+- **Chirurgical** : ==sa chirurgie est quasi impossible== !
+- **Pathologique** : tumeur fosse postérieure (épendymome, médulloblastome) pouvant entrainer une hydrocéphalie
+- **Exploration** : contraste gazeux ou lipiodolé, TDM/ IRM
 
-## III- CONTENU
-- Le ==LCS== : sécrété par les plexus choroïdes des quatre ventricules, il traverse le quatrième ventricule et gagne les espaces sous-arachnoïdiens par les trous de Magendie et de Luschka.
-- Les ==plexus choroïdes==, en forme de T.
+## II. ANATOMIE DESCRIPTIVE
 
-## IV- RAPPORTS
-- En avant : le pont et le bulbe, puis l'==artère basilaire== et le ==clivus==.
-- En arrière : le ==vermis== du cervelet et la grande citerne.
-- Latéralement : les pédoncules cérébelleux et, par les récessus latéraux, l'==angle ponto-cérébelleux== (nerfs VII et VIII).
+### 1. Situation
 
-## V- VASCULARISATION
-Les plexus choroïdes sont irrigués surtout par l'==artère cérébelleuse postéro-inférieure== (PICA, branche de l'artère vertébrale), accessoirement par la cérébelleuse antéro-inférieure. Les veines rejoignent les veines cérébelleuses et les sinus de la fosse postérieure.
+Profondément situé dans la fosse postérieure, entre
 
-## VI- APPLICATIONS CLINIQUES
-- ==Hydrocéphalie obstructive== : blocage de l'aqueduc ou des trous de sortie, avec ==hypertension intracrânienne== (céphalées, vomissements, œdème papillaire).
-- ==Tumeurs== : ==médulloblastome== et ==épendymome== chez l'enfant, qui refoulent ou envahissent le quatrième ventricule.
-- Malformation de ==Dandy-Walker== (atrésie des trous de sortie), malformation de ==Chiari==.
-- Atteinte du plancher : paralysies des nerfs VI, VII, IX, X, XII ; l'area postrema est le centre du ==vomissement==.
-- Exploration : ==scanner== et surtout ==IRM== ; traitement : dérivation du LCS ou ==ventriculocisternostomie== endoscopique.
+- **En avant** : le pont et la moelle allongée
+- **En arrière** : le cervelet et la grande citerne basale
+- **Latéralement** : les pédoncules cérébelleux
+- **En haut** : communique avec l’aqueduc du mésencéphale (Sylvius)
+- **En bas** : avec le canal épendymaire
 
-## VII- CONCLUSION
-Petite cavité du tronc cérébral, le quatrième ventricule est un carrefour de la circulation du LCS : sa compression ou son obstruction met rapidement en jeu le pronostic vital.
+### 2. Configuration externe
 
-@@explications
-## L'idée en mots simples
-Le cerveau est creusé de cavités remplies de liquide : deux ventricules latéraux, le troisième ventricule, l'aqueduc, puis le quatrième ventricule. Le liquide doit sortir du quatrième ventricule pour entourer le cerveau et la moelle. S'il ne sort plus, il s'accumule en amont : c'est l'hydrocéphalie.
+On lui décrit
 
-## Pour retenir les trois sorties
-- Magendie = Médiane (M comme M).
-- Luschka = Latérales (L comme L).
-- Plus le canal de l'épendyme en bas, presque toujours fermé chez l'adulte.
+- Une paroi antérieure = plancher = fosse rhomboïde
+- Une paroi postérieure = toit = tegmen
+- 4 bords & 4 angles
 
-## Le plancher, une carte des nerfs crâniens
-De haut en bas et de dedans en dehors : colliculus facial (VII qui contourne le VI), trigone de l'hypoglosse (XII), trigone du vague (X), aire vestibulaire (VIII). Une tumeur du plancher donne donc des paralysies de ces nerfs.
+**Dimensions** : 3 cm de haut, 1,5 cm de large
 
-## Les pièges
-- Le plancher est la paroi antérieure, pas la paroi inférieure.
-- L'aqueduc relie le troisième au quatrième ventricule, pas les ventricules latéraux.
-- Chez l'enfant, une tumeur de la fosse postérieure se révèle souvent par des vomissements matinaux et une démarche ébrieuse.
+**Direction** : oblique en bas en arrière, angle de 10º avec la verticale
 
-## Lien avec tes cours
-L2 S4 · Neuro-anatomie : « Tronc cérébral », « Cervelet » ; M2 S9 · Neurochirurgie : « Hydrocéphalie », « Tumeurs de la fosse postérieure ».
+#### 2.1. La paroi antérieure
+
+Il a la forme d’un losange, constituée par la face postérieure du pont, et postéro-supérieure du bulbe ; son grand axe est vertical : ==le sillon médian== qui divise la fosse rhomboïde en 2 parties symétriques droite et gauche
+
+Son petit axe est transversal, formé par les ==stries médullaires== = stries acoustiques : 3 à 5 ==cordons nerveux arciformes== qui divisent le losange en 2 triangles : supérieure (pontique) et inférieure (bulbaire)
+
+- **Éminence médiale** : saillie longitudinale limitée médialement par le ==sillon médian== et latéralement par le ==sillon limitant== qui la sépare des fossettes supérieure et inférieure. Elle présente 2 proéminences
+  - **Le colliculus facial** : situé juste au-dessus des stries médullaires
+  - **Le trigone du nerf hypoglosse = aile blanche interne** : moins saillant
+- **Fossettes** : la fossette supérieure (partie pontique) est latérale à l’éminence médiale, et la fossette inférieure située dans la partie bulbaire
+- **Trigone du nerf vague = aile grise inférieure = fovéa inférieure** : située juste en dessous et en dehors du trigone du nerf XII
+- **Trigone du nerf VIII = aire vestibulaire = aile blanche externe** (plus latéralement)
+- **Area postrema** : région triangulaire séparée du trigone vagal par le ==cordon séparant== : l’area postrema est dépourvue de barrière hémato-encéphalique mais très vascularisée
+- **Obex** : extrémité inférieure de la fosse rhomboïde, il est formé d’une substance grise
+
+#### 2.2. La paroi postérieure ou toit : formée par
+- **Le voile médullaire supérieur (= valvule de Vieussens)**
+  - Lamelle de substance blanche triangulaire tendue entre les pédoncules cérébelleux supérieurs droit et gauche
+  - Son sommet se prolonge par un cordon, le frein du voile médullaire supérieur qui sépare l’émergence des nerfs trochléaires (nerfs IV)
+- **Le voile médullaire inférieur**
+  - Lamelle épithéliale tendue entre les pédoncules cérébelleux inférieurs, adhérant au flocculus et au nodule du vermis
+  - Sa partie inférieure se prolonge avec la toile choroïdienne du V4
+  - Elle est percée de l’ouverture médiane du V4 (trou de Magendie)
+- **La toile choroïdienne du V4**
+  - Partie de la pie-mère contenant les plexus choroïdes du V4 qui sont constituées de grappes de villosités vasculaires
+  - Le plexus choroïde sort par l’ouverture latérale du V4 (trou de Luschka, de Retzius)
+
+**AC** : *l’obstruction des orifices peut entrainer une hydrocéphalie*
+
+#### 2.3. Les bords
+
+formés par le coté interne des pédoncules cérébelleux supérieurs et inférieurs
+
+#### 2.4. Les angles
+- ==Angle inférieur== communique avec le canal central (épendymaire)
+- ==Angle supérieur== avec l’aqueduc du mésencéphale (de Sylvius)
+- ==Angles latéraux== répondent aux récessus latéraux du V4 qui s’ouvrent par l’angle ponto-cérébelleux par les ouvertures latérales (Luschka)
+
+## III. RAPPORTS
+- **En avant** : tronc cérébral, tronc basilaire et le clivus
+- **En arrière**
+
+**AC** : *c’est la voie d’abord chirurgicale*
+
+  - Muscles de la nuque, artère occipitale, confluent veineux et le grand nerf d’Arnold
+  - Le plan ostéo-dural
+  - L’espace épidural
+  - Méninges : dure-mère, grande citerne basale
+  - Cervelet
+
+## IV. VASCULARISATION
+- **Artères** : le V4 est solidaire du tronc cérébral avec 3 territoires
+  - **Médian** : artères pontiques paramédianes (courtes et nombreuses)
+  - **Circonférentiel court**
+  - ==Circonférentiel== ==long== : avec l’artère cérébelleuse antéro-inférieure, et cérébelleuse supérieure
+- **Veines** : veines superficielles, et profondes qui se drainent dans les sinus de la dure mère
+
+## V. SYSTÉMATISATION
+- **Partie bulbaire**
+  - Trigone du nerf XII : noyau du XII
+  - Trigone du X : contient des noyaux végétatifs : noyau dorsal du X (cardio-pneumo-entérique), noyau végétatif du IX (noyau salivaire inférieur), noyau du faisceau solitaire (VII bis, IX, X)
+  - Trigone du nerf VIII : noyaux vestibulaires
+  - Area postrema : extrémité supérieure du noyau de Goll
+- **Partie pontique**
+  - Colliculus facial : noyau du VI cravaté par le genou des fibres du VII
+  - Fovéa supérieure : noyaux végétatifs du VII bis (noyau salivaire supérieur, et noyau lacrymo-muco-nasal)
+  - Aire vestibulaire pontique : complexe nucléaire vestibulaire
+
+**AC** : *le plancher du IVème ventricule a donc un rôle fonctionnel et vital majeur et l’on conçoit que l’exérèse des tumeurs de cette région soit impossible*
+
+## VI. EXPLORATION - APPLICATIONS
+- **Exploration** : visualisation par contraste gazeux ou lipiodolé, TDM, IRM
+- **Applications pathologiques**
+  - Tumeurs FCP : médulloblastome, hémangioblastome cérébelleux, épendymome
+  - Anomalies du LCR : hydrocéphalie, HTIC

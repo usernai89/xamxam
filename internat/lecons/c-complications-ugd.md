@@ -1,131 +1,177 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C1 D COMPLICATIONS EVOLUTIVES DES ULCERES GASTRO » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- FORMES CLINIQUES
-  II.1- TDD : sténose pyloro-duodénale
-    II.1.1- Phase de lutte
-    II.1.2- Phase d'atonie
-  II.2- Autres formes chroniques
-    II.2.1- Sténose médiogastrique
-    II.2.2- Cancérisation
-  II.3- Formes aiguës
-    II.3.1- Perforation en péritoine libre
-    II.3.2- Perforation en péritoine cloisonné
-    II.3.3- Hémorragie digestive
-III- TRAITEMENT
-  III.1- Buts
-  III.2- Moyens
-  III.3- Indications
-  III.4- Résultats
-IV- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. DIAGNOSTIC POSITIF
+  1. Diagnostic positif des complications aiguës
+    1.1. Perforation d’UGD
+    1.2. L’hémorragie digestive ulcéreuse
+  2. Diagnostic positif des complications chroniques
+    2.1. La sténose pyloroduodénale ulcéreuse
+    2.2 Cancer de l’estomac
+III. TRAITEMENT
+  1. Buts
+  2. Moyens et méthodes
+    2.1. Moyens médicaux
+    2.2. Moyens endoscopiques
+    2.3. Moyens radiologiques
+    2.4. Moyens chirurgicaux
+  3. Indications
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- Accidents évolutifs de la ==maladie ulcéreuse gastro-duodénale== (perte de substance atteignant la ==musculeuse==) :
-  - ==hémorragie== (la plus fréquente) ;
-  - ==perforation== ;
-  - ==sténose== ;
-  - ==cancérisation== (ulcère gastrique seulement).
-### I.2- Intérêt
-- Encore fréquentes en Afrique : ==Helicobacter pylori== très répandu, ==AINS== en automédication, consultation tardive.
-- ==Urgences== (perforation, hémorragie) ; perforations de l'==homme jeune==, parfois pendant le ==jeûne==.
-- Diagnostic : clinique, ==fibroscopie==, ==scanner== ; traitement transformé par les ==inhibiteurs de la pompe à protons== et l'==éradication d'H. pylori==.
+**COMPLICATIONS ÉVOLUTIVES DES ULCÈRES GASTRO-DUODÉNAUX**
 
-## II- FORMES CLINIQUES
-### II.1- TDD : sténose pyloro-duodénale
-- Due à la ==fibrose cicatricielle== ou à l'==œdème inflammatoire== d'un ulcère ==pylorique ou bulbaire==.
-#### II.1.1- Phase de lutte (sthénique)
-##### II.1.1.1- Clinique
-- ==Douleurs épigastriques post-prandiales tardives==, à type de crampes.
-- ==Vomissements alimentaires tardifs== (aliments ingérés la veille, ==non bilieux==), qui ==soulagent==.
-- ==Ondulations péristaltiques== visibles de gauche à droite, ==clapotage gastrique à jeun== (stase).
-- Amaigrissement.
-##### II.1.1.2- Paraclinique
-- ==Fibroscopie œso-gastro-duodénale== : ==liquide de stase==, sténose infranchissable, ulcère ; ==biopsies== (malignité, H. pylori).
-- Transit œso-gastro-duodénal : estomac dilaté, ==retard d'évacuation==.
-- Biologie : ==alcalose métabolique hypochlorémique et hypokaliémique==, insuffisance rénale fonctionnelle.
-#### II.1.2- Phase d'atonie (asthénique)
-##### II.1.2.1- Clinique
-- Le muscle gastrique s'épuise : ==vomissements rares mais très abondants==, ==clapotage permanent==, disparition des ondulations, voussure épigastrique.
-- ==Dénutrition== et ==déshydratation== sévères ; ==tétanie== possible.
-##### II.1.2.2- Paraclinique
-- Transit : estomac ==atone, très dilaté, en chaussette==, descendant dans le pelvis.
-- Troubles hydroélectrolytiques majeurs.
+## I. INTRODUCTION
 
-### II.2- Autres formes chroniques
-#### II.2.1- Sténose médiogastrique
-- Ulcère de la ==petite courbure== → ==estomac en sablier== (biloculé).
-#### II.2.2- Cancérisation
-- Concerne l'==ulcère gastrique== (pas le duodénal) : ==biopsies multiples== systématiques et ==contrôle endoscopique de la cicatrisation==.
+### 1. Définition
 
-### II.3- Formes aiguës
-#### II.3.1- Perforation en péritoine libre : péritonite aiguë généralisée
-- ==Douleur épigastrique brutale== « ==en coup de poignard== », syncopale, puis diffuse ; vomissements.
-- ==Contracture abdominale généralisée== (==ventre de bois==), ==disparition de la matité pré-hépatique==, ==toucher rectal douloureux== (cri du Douglas).
-- Signes généraux d'abord conservés, puis ==fièvre==, ==choc==.
-- ==Radiographie de l'abdomen sans préparation== debout (ou thorax) : ==pneumopéritoine== (==croissant gazeux sous-diaphragmatique==) ; ==scanner== en cas de doute.
-- Terrain : homme jeune, ==ulcère connu ou perforation révélatrice==, AINS, tabac.
-#### II.3.2- Perforation en péritoine cloisonné
-- ==Perforation bouchée== (foie, épiploon) : douleur et défense localisées.
-- ==Abcès sous-phrénique== : fièvre, douleur de l'hypochondre, hoquet, épanchement pleural réactionnel.
-#### II.3.3- Hémorragie digestive
-- ==Hématémèse== et/ou ==méléna== ; rectorragie si très abondante.
-- Retentissement : ==pouls==, ==tension==, ==hémoglobine== : ==état de choc hypovolémique==.
-- ==Fibroscopie== dans les 24 heures, après stabilisation : localise et classe l'ulcère (==classification de Forrest== : saignement actif ou ==vaisseau visible== = fort risque de récidive).
-- Ulcère de la ==face postérieure du bulbe== : érosion de l'==artère gastro-duodénale==.
+Les complications des ulcères gastroduodénaux sont l’ensemble des manifestations traduisant l’évolution défavorable de ces ulcères
 
-## III- TRAITEMENT
-### III.1- Buts
-- Traiter la complication, ==guérir l'ulcère==, ==éradiquer H. pylori==, ==prévenir la récidive==, corriger les troubles.
-### III.2- Moyens
-#### III.2.1- Moyens médicaux
-- ==Réanimation== : voies veineuses, ==remplissage==, ==transfusion== de culots globulaires, correction hydroélectrolytique, ==aspiration nasogastrique==, nutrition.
-- ==Inhibiteurs de la pompe à protons== (voie intraveineuse à fortes doses en urgence).
-- ==Éradication d'H. pylori== : ==IPP + amoxicilline + clarithromycine== (ou métronidazole), ou quadrithérapie bismuthée.
-- ==Arrêt des AINS== et du tabac ; antibiotiques (péritonite).
-#### III.2.2- Moyens endoscopiques ou radiologiques
-- ==Hémostase endoscopique== (injection d'adrénaline diluée, ==clips==, thermocoagulation).
-- ==Dilatation endoscopique== de la sténose.
-- ==Embolisation artérielle== radiologique.
-#### III.2.3- Moyens chirurgicaux
-- ==Suture de la perforation== (± épiplooplastie) + ==toilette péritonéale== + ==drainage== (laparotomie ou laparoscopie).
-- ==Hémostase chirurgicale== : duodénotomie, suture-ligature du vaisseau.
-- ==Gastrectomie partielle== (antrectomie, gastrectomie des deux tiers) avec anastomose ==gastro-duodénale (Billroth I)== ou ==gastro-jéjunale (Billroth II)== ; ==gastro-entéro-anastomose== ; ==vagotomie== (moins utilisée).
-- ==Méthode de Taylor== (non opératoire) : aspiration + IPP + antibiotiques, pour une perforation vue tôt, à jeun, sans choc.
-#### III.2.4- Autres
-- Chimiothérapie, radiothérapie (cancer).
-### III.3- Indications
-- ==Perforation libre== : réanimation + ==chirurgie en urgence== (suture, toilette, drainage) + IPP + éradication ; méthode de Taylor sur indications strictes.
-- ==Hémorragie== : réanimation + ==IPP intraveineux== + ==hémostase endoscopique== (lésions à haut risque) ; ==embolisation ou chirurgie== si échec ou récidive.
-- ==Sténose== : correction des troubles, aspiration, IPP, éradication ; ==dilatation endoscopique== ; ==chirurgie== si échec (antrectomie ou gastro-entéro-anastomose).
-- ==Cancérisation== : ==gastrectomie carcinologique==.
-### III.4- Résultats
-- Mortalité de la perforation de 5 à 10 %, plus élevée si ==retard== ou ==sujet âgé==.
-- Après gastrectomie : ==dumping syndrome==, ulcère anastomotique, ==anémie==, carences.
-- ==Récidive== si H. pylori n'est pas éradiqué ou si les AINS sont repris.
+### 2. Intérêt
+- **Épidémiologique** : complications encore fréquentes dans nos pays
+- **Diagnostique** : polymorphisme clinique
+- **Pronostique** : certaines complications sont graves et engagent le pronostic vital
+- **Thérapeutique** : progrès thérapeutiques (cœlioscopie), prévention par la bonne PEC et bon suivi des patients ulcéreux
 
-## IV- CONCLUSION
-- Hémorragie, perforation, sténose et cancérisation sont les complications des ulcères ; la fibroscopie et l'imagerie les confirment.
-- Leur prise en charge associe réanimation, endoscopie, chirurgie si besoin, et toujours l'éradication d'H. pylori et l'arrêt des AINS pour éviter la récidive.
+## II. DIAGNOSTIC POSITIF
 
-@@explications
-## L'idée en mots simples
-Un ulcère est un trou dans la muqueuse de l'estomac ou du duodénum. S'il ronge un vaisseau, il saigne. S'il traverse la paroi, il perce (péritonite). S'il cicatrise mal près du pylore, il le rétrécit (sténose). Un ulcère de l'estomac peut aussi cacher un cancer.
+### 1. Diagnostic positif des complications aiguës
 
-## Les trois tableaux d'urgence
-- Perforation : coup de poignard, ventre de bois, croissant d'air sous le diaphragme.
-- Hémorragie : vomit du sang, selles noires, pouls rapide.
-- Sténose : vomit les aliments de la veille, clapotage à jeun, alcalose.
+#### 1.1. Perforation d’UGD
 
-## Pourquoi éradiquer H. pylori
-C'est la bactérie qui entretient l'ulcère. Sans éradication, l'ulcère revient, et la complication avec lui.
+##### 1.1.1. Perforation d’ulcère duodénal en péritoine libre vue tôt
 
-## Les pièges
-- L'absence de pneumopéritoine n'élimine pas une perforation : fais un scanner.
-- Un ulcère gastrique se biopsie toujours et se recontrôle après traitement.
-- Chez un sténosé, corrige l'alcalose et l'hypokaliémie avant d'opérer.
+###### 1.1.1.1. Signes cliniques
 
-## Lien avec tes cours
-M1 S7 · Hépato-gastro-entérologie : « Maladie ulcéreuse gastro-duodénale » ; M1 S7 · Chirurgie digestive : « Complications évolutives des ulcères gastro-duodénaux », « Hémorragie digestive : conduite à tenir », « Péritonites aiguës généralisées », « Séquelles de la chirurgie gastro-duodénale ».
+Ils réalisent le tableau d’une **péritonite chimique par perforation d’organe creux à la phase sthénique**
+
+- **Signes fonctionnels**
+  - **Douleur** : épigastrique puis diffuse, brutale et intense en coup de poignard
+  - ==Nausées/ vomissements== alimentaires ou bilieux ne soulageant pas le patient
+
+**NB** : l’interrogatoire retrouve un passé ulcéreux ou la notion de prise récente d’AINS
+
+- **Signes généraux** : EG conservé, apyrexie
+- **Signes physiques**
+  - **Technique de Mondor** : l’examen se fait chez un patient dévêtu jusqu’à la ceinture, en décubitus dorsal, tête à plat, membres inférieurs semi-fléchis, bras le long du corps, abdomen respire bien, muscles bien relâchés. L’examinateur, les mains réchauffées, se place à droite du patient
+  - **Résultats** : syndrome d’irritation péritonéale avec contracture abdominale (TRIDIP), hyperesthésie cutanée, cri de l’ombilic et du Douglas, disparition matité pré-hépatique
+
+###### 1.1.1.2. Signes paracliniques
+- **Biologie** : SIBNS : hyperleucocytose, CRP positive ; les hémocultures sont systématiques
+- **Imagerie : ASP** : pneumopéritoine, aérocolie, aéroiléie, grisaille diffuse
+
+==NB : FOGD== contre-indiquée
+
+###### 1.1.1.3. Évolution
+- **Éléments de surveillance**
+  - **Clinique** : constantes, douleur, contracture
+  - **Paraclinique** : NFS, IS, créatininémie, GDS, ASP
+- **Modalités évolutives** : l’évolution ne se conçoit que sous traitement, où elle est favorable, ailleurs elle se fait vers une ==péritonite bactérienne asthénique==
+  - **Signes cliniques** : douleur s’atténue « *le malade se croit aller mieux, … il est au plus mal »*, l’arrêt du transit net, signes de choc sont manifestes, fièvre présente, un météorisme abdominal douloureux remplace la contracture (péritonite occlusive)
+  - **Biologie** : hyperleucocytose franche pouvant coexister avec les stigmates d’un syndrome de défaillance multi viscérale
+  - **ASP** : grisaille diffuse avec NHA nets
+
+##### 1.1.2. Autres formes de perforation
+- **Formes frustes** : symptomatologie clinique atténuée
+- **Perforations bouchées** : abcès sous phrénique (3 temps) : douleur et contracture épigastrique localisée, puis régression, ensuite apparition d’un syndrome de suppuration profonde en rapport avec un abcès sous phrénique
+- **Formes pseudo appendiculaires** : la douleur prédomine à la fosse iliaque droite
+- **Perforation d’ulcère gastrique** : pneumopéritoine beaucoup plus important +++
+- **Perforation en péritonite cloisonnée** : tableau d’abcès sous phrénique
+
+#### 1.2. L’hémorragie digestive ulcéreuse
+
+C’est une complication grave favorisée par la prise d’AINS ou de corticoïdes
+
+##### 1.2.1. Signes cliniques
+- ==L’hémorragie peut être est extériorisée== sous forme d’hématémèse ou de méléna voire de rectorragies
+- ==Hémorragie n’est pas extériorisée==, le diagnostic sera suspecté devant des signes d’anémie aiguë avec asthénie brutale, dyspnée paroxystique et syncope ou devant un CCV
+
+**CAT en urgence**
+
+  - Quantifier l’hémorragie et son retentissement
+  - Réanimation : 4 tuyaux, IPP, Terlipressine
+  - Prélèvements sanguins : GSRh, RAI, hémogramme, coagulation, IS, fonction rénale, hépatique, glycémie, GDS
+
+##### 1.2.2. FOGD
+
+pose le diagnostic, précise le siège, évaluation pronostique : classification de Forrest
+
+- **Type I** : ==signes directs d’hémorragie== à type de saignement actif (Ia : jet ; Ib : nappe)
+- **Type II** : ==signes indirects d’hémorragie== ==récente== à type de vaisseaux visibles (IIa), caillots adhérents (IIb), ou tâches pigmentées (IIc)
+- **Type III** : cratère ulcéreux propre
+
+##### 1.2.3. Surveillance
+- **Clinique** : pouls, TA, FR, diurèse horaire, conscience, muqueuse, liquide de lavage gastrique
+- **Paraclinique** : Hb, Hte capillaire, TP, TCA, INR
+
+### 2. Diagnostic positif des complications chroniques
+
+#### 2.1. La sténose pyloroduodénale ulcéreuse
+
+##### 2.1.1. Signes cliniques
+- **Phase sthénique ou phase de lutte**
+  - **Signes fonctionnels** : douleurs épigastriques, vomissements alimentaires postprandiaux précoces
+  - **Signes généraux** : EG conservé
+  - **Signes physiques** : estomac de lutte : ondulations péristaltiques, tension intermittente
+- **Phase asthénique ou phase d’atonie**
+  - **Signes fonctionnels** : disparition des douleurs, vomissements postprandiaux tardifs
+  - **Signes généraux** : dénutrition, déshydratation
+  - **Signes physiques** : clapotage à jeun
+
+##### 2.1.2. Signes paracliniques
+- **Biologie** : hémoconcentration, hypochlorémie, hypokaliémie, hyponatrémie, hypoalbuminémie
+- **FOGD** : confirme la sténose, précise son siège, biopsie si ulcère gastrique +++
+- **TOGD** : confirme la sténose, précise son siège, hyperkinésie antrale (à la phase sthénique), atonie et dilatation gastrique (à la phase asthénique)
+
+#### 2.2 Cancer de l’estomac
+- Douleur épigastrique pseudo-ulcéreux ou atypiques, hématémèse, dyspepsies
+- AEG
+- Masse épigastrique visible/ palpable, rechercher un ganglion de Troisier
+- TOGD : lacune ou niche
+- FOGD : précise : siège, taille, aspect de la tumeur permet de faire des biopsies : examen histologique pose le diagnostic +++
+
+## III. TRAITEMENT
+
+### 1. Buts
+- Préserver le pronostic vital
+- Rétablir le transit gastro-intestinal
+- Prévenir les récidives
+
+### 2. Moyens et méthodes
+
+#### 2.1. Moyens médicaux
+- **Hospitalisation + Réanimation** : 4 tuyaux, macromolécules, sérum physiologique, sang et dérivés, arrêt alimentation orale
+- **Antalgiques** : paracétamol + tramadol ; néfopam ; morphine IV
+- **Antibiotiques** : métronidazole + ciprofloxacine, ou amoxicilline-acide clavulanique + gentamicine
+- **Antiulcéreux** : oméprazole, lanzoprazol
+- **Antiacides** : sels d’aluminium et de platine
+
+#### 2.2. Moyens endoscopiques
+- Endoprothèse duodénale
+- Hémostase : électrocoagulation, photocoagulation, clips, adrénaline, sclérothérapie
+- Dilatation endoscopique
+
+#### 2.3. Moyens radiologiques
+- Embolisation radiologique
+- Drainage percutané des collections
+
+#### 2.4. Moyens chirurgicaux
+- **Voie d’abord** : laparotomie ou cœlioscopie +++
+- **Gestes**
+  - Vagotomies + opération de vidange (pyloroplastie, GEA)
+  - Antrectomie, gastrectomie
+  - Hémostase chirurgicale par ligature artère gastroduodénale
+  - Toilette cavité péritonéale
+  - Drainage d’abcès
+  - Suture d’un ulcère perforé simple ou avec épiplooplastie
+
+### 3. Indications
+- **Perforation ulcère** : réanimation + antibiotique + chirurgie + éradication Hp
+- **Hémorragie** : traitement médical, endoscopique, radiologique, si échec chirurgie + éradication Hp
+- **Sténose** : dilatation endoscopique si échec chirurgie + éradication Hp
+- **Cancérisation** : chirurgie
+
+*Lire cours fac : 2018…2021*

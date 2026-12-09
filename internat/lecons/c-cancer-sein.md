@@ -1,171 +1,229 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C1 G CANCER DU SEIN » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- SIGNES
-  II.1- TDD : cancer nodulaire du sein de la femme de la cinquantaine
-    II.1.1- Circonstances de découverte
-    II.1.2- Examen clinique
-    II.1.3- Paraclinique
-    II.1.4- Évolution
-    II.1.5- Bilan
-  II.2- Formes cliniques
-    II.2.1- Formes symptomatiques
-    II.2.2- Formes histologiques
-    II.2.3- Formes selon le terrain
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel : les tumeurs bénignes et autres lésions
-  III.3- Diagnostic étiologique : facteurs de risque
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Surveillance
-  IV.5- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Cancer nodulaire du quadrant supéro-externe de la femme entre 40-65 ans
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution - Pronostic
+    4. Bilan d’extension
+  B. Formes cliniques
+    1. Formes histologiques
+    2. Formes topographiques
+    3. Formes selon le terrain
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique : facteurs de risque
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+    1.4. Surveillance/ Résultats
+  2. Traitement préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Tumeurs du sein== : proliférations de la glande mammaire, ==bénignes== (==adénofibrome==, tumeur phyllode bénigne, papillome) ou ==malignes==.
-- ==Cancer du sein== : tumeur maligne développée aux dépens de l'==épithélium== des ==canaux galactophores== et des ==lobules== ; ==carcinome canalaire infiltrant== dans la majorité des cas.
-### I.2- Intérêt
-- ==Premier cancer de la femme== dans le monde et au Sénégal (avec le col utérin), première cause de décès par cancer chez la femme.
-- En Afrique : femmes ==plus jeunes==, diagnostic à un ==stade avancé== (tumeurs volumineuses, formes inflammatoires), formes ==triple négatives== fréquentes.
-- Diagnostic par le ==trépied== : ==clinique + imagerie + histologie== (microbiopsie).
-- Traitement ==multidisciplinaire== ; ==dépistage== efficace.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : cancer nodulaire du sein de la femme de la cinquantaine
-#### II.1.1- Circonstances de découverte
-- ==Nodule== découvert par la patiente (==autopalpation==), le plus souvent.
-- Anomalie à la ==mammographie de dépistage==, ==écoulement mamelonnaire sanglant==, ==rétraction du mamelon== ou de la peau, ==adénopathie axillaire==, ==métastase== révélatrice (douleurs osseuses, dyspnée).
-#### II.1.2- Examen clinique
-##### II.1.2.1- Interrogatoire
-- Âge, ==antécédents gynéco-obstétricaux== (âge des premières règles, ménopause, parité, âge de la première grossesse, ==allaitement==, contraception, traitement hormonal).
-- Antécédents personnels (cancer du sein, ==hyperplasie atypique==, irradiation thoracique) et ==familiaux== (cancers du ==sein== et de l'==ovaire==).
-- Date de découverte, ==vitesse de croissance== (poussée évolutive).
-##### II.1.2.2- Examen physique
-- ==Bilatéral et comparatif==, malade assise puis couchée, bras levés puis baissés.
-- Inspection : asymétrie, ==rétraction cutanée==, capitons, ==peau d'orange==, rougeur, ulcération, ==rétraction ou ombilication du mamelon==, lésion eczématiforme (==Paget==), écoulement.
-- Palpation : ==nodule== (souvent ==quadrant supéro-externe==) : ==taille== mesurée, ==dur==, ==irrégulier==, ==mal limité==, ==indolore== ; ==adhérence à la peau== (pincement) et au ==plan profond== (==manœuvre de Tillaux== : contraction du grand pectoral).
-- ==Aires ganglionnaires== : ==axillaires==, ==sus-claviculaires== et sous-claviculaires, des deux côtés.
-- Examen général : foie, rachis, poumons, état général (==indice OMS==).
-#### II.1.3- Paraclinique
-##### II.1.3.1- Mammographie
-- Bilatérale (face et oblique) : ==opacité stellaire== (spiculée), dense, à contours irréguliers, ==plus petite que la taille clinique== ; ==microcalcifications== groupées et polymorphes ; distorsion architecturale.
-- Classification ==ACR (BI-RADS)== : ACR 4 et 5 → biopsie.
-##### II.1.3.2- Échographie mammaire
-- Complément de la mammographie : masse ==hypoéchogène==, hétérogène, contours irréguliers, ==plus haute que large==, ==cône d'ombre postérieur== ; ganglions axillaires ; guide les biopsies ; examen de première intention chez la ==femme jeune== (seins denses).
-##### II.1.3.3- Cytologie
-- ==Ponction à l'aiguille fine== : orientation ; un résultat négatif n'élimine pas le cancer.
-##### II.1.3.4- Histologie
-- ==Microbiopsie échoguidée== : ==examen clé== avant tout traitement :
-  - ==type histologique== (carcinome canalaire ou ==lobulaire== infiltrant) ;
-  - ==grade SBR== (I à III) ;
-  - ==récepteurs hormonaux== (œstrogènes, progestérone) ;
-  - statut ==HER2== ; ==Ki67==.
-- Sous-types : ==luminal A==, ==luminal B==, ==HER2 positif==, ==triple négatif==.
-##### II.1.3.5- Autres
-- ==Galactographie== (écoulement), ==IRM mammaire== (seins denses, multifocalité, femmes porteuses de mutation).
-#### II.1.4- Évolution
-##### II.1.4.1- Éléments de surveillance
-- Taille, peau, ganglions, état général, signes de métastases, marqueur ==CA 15-3== (suivi).
-##### II.1.4.2- Modalités évolutives
-- Extension ==locale== (peau : ulcération, nodules de perméation ; paroi thoracique), ==ganglionnaire== (axillaire, sus-claviculaire, mammaire interne), ==métastatique== : ==os== (le plus fréquent : douleurs, fractures, ==hypercalcémie==, ==compression médullaire==), poumon et ==plèvre==, ==foie==, cerveau.
-- Traité tôt : bon pronostic ; ==récidives possibles tardives== (tumeurs hormonosensibles).
-#### II.1.5- Bilan
-##### II.1.5.1- Bilan de la maladie : bilan d'extension
-- ==Classification TNM== :
-  - ==T1 ≤ 2 cm==, ==T2 de 2 à 5 cm==, ==T3 > 5 cm== ;
-  - ==T4== : paroi thoracique (T4a), peau (T4b : ==peau d'orange==, ulcération, nodules), T4c (a + b), ==T4d : cancer inflammatoire== ;
-  - ==N1== : ganglions axillaires mobiles ; ==N2== : fixés ou mammaires internes ; ==N3== : sous- ou sus-claviculaires ; M1.
-- Imagerie selon le stade : radiographie ou ==scanner thoraco-abdomino-pelvien==, échographie hépatique, ==scintigraphie osseuse== (tumeurs avancées, ganglions envahis, douleurs).
-##### II.1.5.2- Bilan du malade : bilan d'opérabilité
-- Âge, état général, comorbidités, ==fonction cardiaque== (échographie avant ==anthracyclines== et ==trastuzumab==), fonctions rénale et hépatique, ==statut ménopausique==, désir de grossesse.
+### 1. Définition
 
-### II.2- Formes cliniques
-#### II.2.1- Formes symptomatiques
-- ==Cancer inflammatoire== (mastite carcinomateuse) : sein ==rouge, chaud, augmenté de volume==, ==peau d'orange==, ==sans fièvre==, d'évolution rapide ; simule un ==abcès== : biopsie ; mauvais pronostic.
-- ==Maladie de Paget du mamelon== : lésion ==eczématiforme unilatérale== du mamelon, rebelle aux traitements, associée à un carcinome sous-jacent.
-- Écoulement sanglant ; ==cancer infraclinique== (microcalcifications de dépistage, ==carcinome in situ==) ; formes ==ulcérées== négligées ; formes bilatérales, multifocales ; révélation métastatique.
-#### II.2.2- Formes histologiques
-- ==In situ== (canalaire, lobulaire) ; infiltrants (==canalaire==, ==lobulaire== souvent multifocal et bilatéral, ==mucineux==, ==médullaire==, tubulaire) ; tumeur phyllode maligne, lymphome.
-#### II.2.3- Formes selon le terrain
-- ==Femme jeune== (moins de 35 ans) : formes agressives, ==mutations BRCA==, triple négatif.
-- ==Grossesse et allaitement== : diagnostic retardé ; traitement adapté au terme (==pas de radiothérapie ni d'hormonothérapie pendant la grossesse==, chimiothérapie possible à partir du 2e trimestre).
-- Sujet âgé ; ==homme== (rare : nodule rétro-aréolaire, ==BRCA2==, Klinefelter).
+Néoformations malignes primitives développées aux dépens des constituants de la glande mammaire
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- ==Clinique + mammographie/échographie + histologie== (microbiopsie).
-### III.2- Diagnostic différentiel : tumeurs bénignes et autres lésions
-- ==Adénofibrome== : femme ==jeune==, nodule ==ferme==, ==élastique==, ==bien limité==, ==mobile== (« roule sous le doigt »), indolore ; échographie : masse ovale, homogène, bien limitée ; biopsie si doute ; surveillance ou exérèse.
-- ==Tumeur phyllode== : croissance rapide, volumineuse, ==récidivante== : exérèse avec marges.
-- ==Kystes== (mastopathie fibrokystique) : rénitents, douloureux avant les règles ; échographie : ==anéchogènes== ; ponction.
-- ==Abcès du sein== (allaitement, fièvre, fluctuation), ==cytostéatonécrose== post-traumatique (biopsie), ==papillome intracanalaire== (écoulement sanglant uniorificiel), ectasie galactophorique, lipome, ==tuberculose mammaire==.
-- Chez l'homme : ==gynécomastie==.
-### III.3- Diagnostic étiologique : facteurs de risque
-- ==Sexe féminin==, ==âge==.
-- ==Imprégnation œstrogénique== : ==premières règles précoces==, ==ménopause tardive==, ==nulliparité==, ==première grossesse tardive==, ==absence d'allaitement==, traitement hormonal prolongé, ==obésité== après la ménopause.
-- ==Génétiques== : mutations ==BRCA1== et ==BRCA2==, antécédents familiaux.
-- Antécédents de cancer du sein ou d'==hyperplasie atypique==, ==irradiation thoracique==, ==alcool==, sédentarité.
-- Facteurs protecteurs : ==allaitement== prolongé, multiparité, activité physique.
+### 2. Intérêt
+- **Physiopathologique** : cancer hormono-dépendant
+- **Épidémiologique** : PSP, 1er cancer de la femme au monde, et 2ème en Afrique
+- **Diagnostique** : le diagnostic est histologique (carcinome infiltrant non spécifique +++), mais souvent tardif dans nos pays, l’autopalpation mammaire, le dépistage permettent un diagnostic précoce
+- **Pronostique** : engage le PF (préjudice esthétique), et le PV par ses métastases (mortalité élevée)
+- **Thérapeutique** : PEC multidisciplinaire
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Guérir== (contrôle local et général), ==conserver le sein== si possible, ==prévenir les récidives==, traiter les métastases, préserver la ==qualité de vie==.
-### IV.2- Moyens
-#### IV.2.1- Chirurgie
-- Sein : ==tumorectomie== avec marges saines (==traitement conservateur==, toujours suivi de ==radiothérapie==), ==mastectomie totale== (avec curage : ==intervention de Patey==).
-- Aisselle : ==technique du ganglion sentinelle== (aisselle cliniquement saine), ==curage axillaire== (ganglions envahis).
-- ==Reconstruction mammaire== immédiate ou différée ; ==ovariectomie== (hormonothérapie).
-#### IV.2.2- Radiothérapie
-- Après traitement conservateur : sein entier ==45 à 50 Gy== + ==complément de 10 à 16 Gy== sur le lit tumoral.
-- Après mastectomie (==paroi thoracique==) si tumeur avancée ou ganglions envahis ; aires ganglionnaires ; ==radiothérapie palliative== (métastases osseuses, compression médullaire).
-#### IV.2.3- Chimiothérapie
-- ==Anthracyclines== (doxorubicine, épirubicine) + ==cyclophosphamide==, puis ==taxanes== (docétaxel, paclitaxel).
-- ==Néoadjuvante== (avant chirurgie), ==adjuvante==, ou métastatique ; toxicités : ==cardiaque== (anthracyclines), ==neutropénie==, alopécie.
-#### IV.2.4- Hormonothérapie (tumeurs avec récepteurs hormonaux)
-- ==Tamoxifène== (avant la ménopause : 5 à 10 ans ; risques de ==thromboses== et de ==cancer de l'endomètre==).
-- ==Inhibiteurs de l'aromatase== (après la ménopause : létrozole, anastrozole ; risques d'==arthralgies== et d'==ostéoporose==).
-- ==Suppression ovarienne== (agonistes de la LH-RH, ovariectomie).
-#### IV.2.5- Autres traitements
-- ==Trastuzumab== (anti-HER2 ; surveillance cardiaque), inhibiteurs des kinases dépendantes des cyclines (métastatique) ; ==bisphosphonates== (métastases osseuses) ; antalgiques, ==soins palliatifs==, ==soutien psychologique==.
-### IV.3- Indications
-- Décision en ==réunion de concertation pluridisciplinaire==.
-- ==Tumeur opérable de petite taille== (T1-T2, unifocale, bon rapport avec le volume du sein) : ==tumorectomie + ganglion sentinelle (ou curage) + radiothérapie== ; ==mastectomie== si traitement conservateur impossible.
-- Traitements complémentaires selon le risque : ==chimiothérapie== (ganglions envahis, ==triple négatif==, ==HER2 positif==, grade III, femme jeune), ==trastuzumab== si HER2 positif, ==hormonothérapie== si récepteurs positifs.
-- ==Tumeur localement avancée== (T3-T4, N2-N3) et ==cancer inflammatoire== : ==chimiothérapie première== ± anti-HER2 → ==mastectomie avec curage== → ==radiothérapie== → hormonothérapie si récepteurs positifs.
-- ==Métastatique== : traitement général (==hormonothérapie== en première ligne si hormonosensible sans crise viscérale ; sinon chimiothérapie ; anti-HER2), traitements locaux palliatifs, protection osseuse, soins palliatifs.
-- ==Carcinome in situ== : tumorectomie + radiothérapie ou mastectomie, sans curage.
-### IV.4- Surveillance
-- Examen clinique tous les 4 à 6 mois pendant 5 ans puis ==chaque année== ; ==mammographie annuelle== ; examen gynécologique sous tamoxifène ; densitométrie sous inhibiteurs de l'aromatase.
-- Dépister le ==lymphœdème== (« gros bras »), soutien psychologique et sexuel.
-### IV.5- Prévention
-- ==Primaire== : ==allaitement==, activité physique, contrôle du poids, moins d'alcool ; prise en charge spécifique des porteuses de mutation.
-- ==Secondaire== : ==autopalpation== mensuelle après les règles, ==examen clinique des seins== annuel, ==mammographie de dépistage tous les 2 ans entre 50 et 74 ans==, plus tôt chez les femmes à haut risque ; ==sensibilisation== (« Octobre rose ») pour réduire les diagnostics tardifs.
+## II. SIGNES
 
-## V- CONCLUSION
-- Le cancer du sein, premier cancer de la femme, se diagnostique par le trépied clinique-imagerie-histologie ; l'histologie (récepteurs hormonaux, HER2, grade) guide le traitement.
-- Chirurgie, radiothérapie, chimiothérapie, hormonothérapie et thérapies ciblées guérissent la plupart des formes précoces : le dépistage et la sensibilisation sont l'arme principale contre les diagnostics tardifs en Afrique.
+### A. TDD : Cancer nodulaire du quadrant supéro-externe de la femme entre 40-65 ans
 
-@@explications
-## L'idée en mots simples
-Une boule dans le sein n'est pas toujours un cancer : chez la jeune femme, c'est souvent un adénofibrome (boule lisse et mobile). Le cancer est plutôt une boule dure, irrégulière, accrochée, chez une femme plus âgée. La seule certitude vient de la biopsie.
+#### 1. Signes cliniques
 
-## Le trépied
-Ce que tu palpes, ce que montre l'imagerie (mammographie, échographie) et ce que dit la biopsie doivent concorder. S'ils ne concordent pas, on recommence ou on enlève.
+##### 1.1. Signes fonctionnels
+- Mastodynie (douleur)
+- Déformation
+- Écoulement mamelonnaire séreux ou sanglant
 
-## Pourquoi la biopsie guide tout
-Elle dit si la tumeur est sensible aux hormones (hormonothérapie possible), si elle porte HER2 (trastuzumab possible) ou si elle est « triple négative » (chimiothérapie surtout).
+→ Compléter l’interrogatoire à la recherche de FDR, demander les résultats des examens sénologiques et radiologiques antérieurs
 
-## Les pièges
-- Un sein rouge, chaud et gros sans fièvre chez une femme qui n'allaite pas : cancer inflammatoire jusqu'à preuve du contraire.
-- Un eczéma d'un seul mamelon qui ne guérit pas : maladie de Paget.
-- Une mammographie normale n'élimine pas un cancer devant une boule suspecte : biopsie.
-- Après une tumorectomie, la radiothérapie du sein est obligatoire.
+##### 1.2. Signes généraux
 
-## Lien avec tes cours
-M2 S10 · Gynécologie-obstétrique : « Cancer du sein », « Pathologie mammaire bénigne » ; M1 S8 · Oncologie spéciale : « Cancer du sein » ; M1 S8 · Oncologie fondamentale : « Chimiothérapie des cancers ».
+apprécier l’EG et prendre les constantes
+
+##### 1.3. Signes physiques
+- **Examen du sein**
+  - **Technique** : l’examen se fera dans une salle calme, bien éclairée, chez une patiente rassurée. Elle est dévêtue jusqu’à la ceinture, en position assise en face de l’examinateur puis en DD, l’examen sera bilatéral et comparatif, consigner les résultats sur un schéma daté et signé
+  - **Résultats**
+    - **Inspection** : sein augmenté de volume, asymétrique, déformé, mal limité, mamelon rétracté, on recherchera un écoulement spontané du mamelon, et l’aspect de la peau en regard (rougeur, peau d’orange ++, ride, capiton)
+    - **Palpation**
+      - **Technique** : main à plat, utiliser la pulpe des doigts, explorer quadrant par quadrant, palper selon un mouvement rotatoire allant du centre à la périphérie
+      - **Résultats** : nodule dur, indolore, irrégulier, préciser le siège précis, recherche une adhérence cutanée, ou aux plans profonds (manœuvre de Tillaux), ainsi qu’un écoulement provoqué
+- **Examen des aires ganglionnaires**
+  - Palper les creux axillaires à la recherche de ganglions suspects (petits, durs, indolores)
+  - Palper les creux sus-claviculaires à la recherche de ganglions (Troisier)
+- **Examen complet** : gynécologique, puis examen de tous les appareils, évaluer le terrain, et rechercher la présence de métastases
+
+#### 2. Signes paracliniques
+
+##### 2.1. Mammographie
+- **Technique** : 3 incidences (face, profil, oblique externe)
+- **Résultats** : elle montre différents types de lésions radiologiques
+  - Image stellaire : opacité dense, hétérogène, spiculée, à contours irréguliers
+  - Rétractions tégumentaires
+  - Microcalcifications sous forme d’opacités fixes ou disséminés
+  - Désorganisation localisée de l’architecture de la glande
+
+**→ Classification ACR, et classifications des microcalcifications de Le Gal**
+
+##### 2.2. Échographie mammaire
+
+complément de la mammographie : image hypoéchogène irrégulière à contours flous ou mal limités, + cône d’ombre postérieur
+
+##### 2.3. Autres examens
+- **Galactographie** : opacification d’un canal galactophore si écoulement
+- **IRM** : multifocalité, récidives, prothèses
+- **Cytoponction** : absence de cohésion cellulaire + atypies
+- ==Microbiopsies +++== (échoguidée) : technique réservée aux tumeurs palpables, ou nodules repérables en échographie
+- **Macrobiopsies** : concerne les tumeurs non palpables, non repérables en échographie (foyer de microcalcifications)
+- **Exérèse diagnostique** : si doute persistant
+
+##### 2.4. Histologie
+- Confirme le diagnostic, précise le type histologique, et donne le grade histopronostique (bien différencié, moyennement différencié, peu ou pas différencié). Le carcinome infiltrant non spécifique+++ (= ADK canalaire infiltrant) est le type histologique le plus fréquent
+- Immunohistochimie : recherche de récepteurs hormonaux
+
+#### 3. Évolution - Pronostic
+
+##### 3.1. Évolution
+
+###### 3.1.1. Éléments de surveillance
+- **Clinique** : examen clinique des seins, aires ganglionnaires, examen complet
+- **Paraclinique** : NFS, CA 15-3, mammographie, Rx thorax, échographie abdominale
+
+###### 3.1.2. Modalités évolutives
+- Sous traitement bien conduit et précoce, l’évolution est favorable, vers la guérison
+- Si traitement mal conduit, ou stade tardif : récidive, extension locorégionale, métastases
+- Sans traitement : extension loco-régionale, métastases (osseuses, pulmonaires, hépatiques), infection, cachexie, mort
+
+##### 3.2. Facteurs pronostiques
+
+âge, taille tumorale, envahissement ganglionnaire, potentiel évolutif, type histologique, grade histopronostique, stade TNM, récepteurs hormonaux
+
+#### 4. Bilan d’extension
+- **Clinique** : examen clinique complet à la recherche de localisations secondaires
+- **Paraclinique**
+  - Radiographie du thorax : recherche de métastases pulmonaires
+  - Échographie abdominale : ADP profondes, métastases hépatiques
+  - TDM thoraco-abdomino-pelvienne (examen de référence) : recherche extension ganglionnaire, des métastases pulmonaires et hépatiques, des ganglions médiastinaux
+  - Autres : IRM, TDM cérébrale, scintigraphie osseuse…
+
+**→ Classification TNM**
+
+### B. Formes cliniques
+
+#### 1. Formes histologiques
+- **Tumeurs épithéliales malignes**
+  - **Non infiltrantes** : carcinome lobulaire in situ, carcinome canalaire in situ
+  - **Infiltrantes** : carcinomes (canalaire, lobulaire, mucineux, papillaire, tubulaires…)
+- **Autres** : sarcomes, lymphomes…
+
+#### 2. Formes topographiques
+- **Cancer du quadrant interne** : envahissement rapide de la paroi, et ganglions mammaires internes
+- **Cancers des 2 seins** : simultanés, ou successifs
+- **Cancer du sillon sous-mammaire** : envahissement rapide de la paroi thoracique
+- **Maladie de Paget** : carcinome in situ du mamelon : lésion eczémateuse du mamelon ; diagnostic par biopsie du mamelon
+- **Autres** : cancer central, du prolongement axillaire, multicentriques, multifocaux…
+
+#### 3. Formes selon le terrain
+- **Cancer du sein de l’enfant** : rare
+- **Cancer du sein de la femme jeune (< 40 ans)** : récidives +++
+- **Cancer du sein de la femme âgée (> 65 ans)** : évolution lente
+- **Cancer du sein de l’homme** : rare, de mauvais pronostic ++
+- **Cancer du sein et grossesse +++** : gros nodule + fossette, modification cutanée, mastite récurrente afébrile rebelle aux ATB ; mammographie +, échographie +++
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Triade clinico-radio-cytologique** : concordante et suspecte, ou discordante
+- **Histologie** : confirme le diagnostic
+
+### 2. Diagnostic différentiel
+- **Tumeurs bénignes** : adénomes, fibroadénome, kystes, tumeurs phyllodes, lipome, hamartomes, papillome, ectasie, maladie fibrokystique
+- **Cancer secondaire** : localisation mammaire d’une tumeur primitive : histologie fait le diagnostic
+- **Autres** : mastite aiguë, eczéma…
+
+### 3. Diagnostic étiologique : facteurs de risque
+- **Les facteurs génétiques** : BRCA 1/ BRCA 2, mutation P53, cancer du sein familial
+- **Les facteurs hormonaux**
+  - **Hyperoestrogénie endogène** : puberté précoce, nulliparité, 1ère grossesse tardive, absence d’allaitement, ménopause tardive, obésité
+  - **Hyperoestrogénie exogène** : contraception orale, TSH de la ménopause
+- **Autres FDR**
+  - **Le sein même** : pathologie mammaire bénigne, ATCD personnels de cancer du sein
+  - **Facteurs environnementaux** : radiations ionisantes, situation géographique
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Extirper la tumeur et ralentir son extension
+- Éviter récidives/ et métastases
+- Améliorer la qualité de vie de la patiente
+
+#### 1.2. Moyens
+
+##### 1.2.1. Bilan préthérapeutique
+- Bilan préopératoire : état civil, ATCD, EG, état nutritionnel, NFS, GSRh, TP, TCK, IS, urée-créat, GDS, ECG, VPA
+- Bilan pré-chimiothérapie : NFS, bilan rénal, examen cardio, digestif avec ECG, examen neuro
+
+##### 1.2.2. Méthodes
+- **Chirurgie**
+  - Mastectomies partielles : zonectomie, pyramidectomie, tumorectomie, quadrantectomie
+  - Mastectomie totale (Patey/ Halsted)
+  - Curage ganglionnaire axillaire : complet (curage classique), biopsie du ganglion sentinelle
+  - Oncoplastie et reconstruction mammaire
+- **Chimiothérapie**
+  - Néoadjuvante ou adjuvante
+  - Protocoles de polychimiothérapie : CMF (cyclophosphamide, méthotrexate, 5 FU), FAC (5 FU, adriamycine, cyclophosphamide), TAC (taxotère, adriamycine, cyclophosphamide) ...
+  - Durée : 4-8 cycles, intervalle = 21 jours
+  - ES : digestifs, cardiaques, hématologiques, neurologiques, rénaux, cutanéo-phanériens
+- **Radiothérapie**
+  - Radiothérapie externe ou interne (curiethérapie)
+  - Dose : 45-50 Gy (5 séances/ semaine : 2 Gy/ j)
+  - Toxicité : épithélite, brûlures, œsophagite, cardite…
+- **Hormonothérapie** : tamoxifène, antiaromatoses, analogues LH RH, castration
+- **Autres**
+  - Thérapie ciblée (antiangionéniques)
+  - Mesures d’appoint (antalgiques, transfusion, soins locaux, renutrition, antiémétiques, corticoïdes, biphosphonates, rééducation fonctionnelle, psychothérapie)
+  - Interruption thérapeutique de grossesse
+  - Contraception
+
+#### 1.3. Indications
+- Cancer infraclinique : zonectomie + BGS + radiothérapie ± chimiothérapie
+- Cancer palpable opérable : tumorectomie + curage classique + radiothérapie ± chimiothérapie, hormonothérapie si RH +
+- Grosse tumeur : mastectomie + curage complet + radiothérapie ± chimiothérapie ± hormonothérapie
+- Cancer multifocal, multicentrique ou central : mastectomie + curage complet + traitement complémentaire (chimio, RTE, hormonothérapie, T ciblée)
+- Cancer métastasique : chimiothérapie néoadjuvante puis mastectomie de propreté, puis ± hormonothérapie ± chimiothérapie adjuvante ± thérapie ciblée + traitement palliatif
+- Cancer chez l’homme : MCA + traitements complémentaires
+
+#### 1.4. Surveillance/ Résultats
+- **EDS**
+  - **Clinique** : examen sénologique, cicatrice, examen ganglionnaire, et général, toxicité chimio/ radio
+  - **Paraclinique** : mammographie annuelle, Rx thorax, échographie abdomino-pelvienne…
+- **Résultats** : survie à 5 ans : peut atteindre 100 % au si découverte précoce, peut être < 30% si cancer métastasé
+
+### 2. Traitement préventif
+- **Prévention primaire** : éviction de FDR, consultation oncogénétique chez famille BRCA
+- **Prévention secondaire (dépistage)**
+  - **Méthodes cliniques** : autopalpation des seins (mensuel), examen clinique seins (annuel)
+  - **Mammographie** : tous les 2 ans pour les femmes de 50 ans à 74 ans, et pour les moins de 40 ans : 5 ans avant l’âge de survenue chez parent
+- **Prévention tertiaire** : chirurgie précoce au stade localisé, mastectomie de propreté, soins palliatifs
+
+*Lire : Cours gynéco 5ème année (2018-2019) / KB ECN 2019*

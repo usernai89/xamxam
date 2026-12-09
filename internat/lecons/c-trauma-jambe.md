@@ -1,97 +1,229 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 TOR FRACTURES JAMBE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Rappels anatomiques
-II- SIGNES
-  II.1- TDD : fracture fermée diaphysaire des deux os de la jambe de l'adulte
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Fracture ouverte isolée des 2 os de la jambe chez l’adulte jeune
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes associées
+    3. Formes selon le terrain
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens et méthodes
+    2.1. Moyens médicaux
+    2.2. Méthodes orthopédiques
+    2.3. Méthodes chirurgicales
+    2.4. Kinésithérapie : rééducation fonctionnelle
+  3. Indications
+  4. Résultats
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Fractures de la jambe== : fractures ==diaphysaires== d'un ou des deux os de la jambe (tibia, fibula), situées entre 5 cm sous l'interligne du genou et 5 cm au-dessus de la cheville.
-### I.2- Intérêt
-- ==Les plus fréquentes des fractures des os longs== (accidents de la voie publique, sports) ; adulte jeune.
-- ==Ouverture cutanée fréquente== (face interne du tibia sous-cutanée).
-- Complications : ==syndrome des loges==, ==infection==, ==pseudarthrose==, ==cal vicieux==.
-### I.3- Rappels anatomiques
-- Tibia : os porteur, ==face antéro-interne sous la peau==, vascularisation précaire au ==tiers inférieur== (consolidation lente).
-- ==Quatre loges== musculaires inextensibles (antérieure, latérale, postérieures superficielle et profonde).
-- Axes : artères tibiales antérieure et postérieure, fibulaire ; nerf ==fibulaire commun== au col de la fibula.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : fracture fermée des deux os de la jambe de l'adulte
-#### II.1.1- Clinique
-- Mécanisme : ==direct== (pare-chocs : trait transversal ou comminutif, lésions cutanées) ou ==indirect== (==torsion== : trait spiroïde ; flexion : 3e fragment).
-- ==Douleur==, craquement, ==impotence fonctionnelle totale==.
-- ==Déformation== : angulation, ==raccourcissement==, ==rotation externe== du pied ; œdème, ecchymose.
-- Recherche des complications immédiates :
-  - ==cutanées== : ouverture, contusion, ==phlyctènes== (menace de nécrose) ;
-  - ==vasculaires== : ==pouls pédieux et tibial postérieur==, chaleur, coloration ;
-  - ==nerveuses== : sensibilité du pied, relèvement des orteils ;
-  - ==syndrome des loges== débutant.
-- Immobilisation provisoire par ==attelle== cruro-pédieuse, antalgiques.
-#### II.1.2- Paraclinique
-- ==Radiographies de la jambe de face et de profil== prenant ==genou et cheville== : siège (tiers supérieur, moyen, inférieur), ==trait== (transversal, oblique, spiroïde, à 3e fragment, comminutif, bifocal), ==déplacement== (angulation, translation, chevauchement, rotation).
-- Écho-Doppler ou angioscanner si doute vasculaire ; bilan préopératoire.
-#### II.1.3- Évolution
-- Consolidation en ==3 à 4 mois== (plus si tiers inférieur ou ouverture).
-- Complications ==secondaires== : ==syndrome des loges== (douleur intense, disproportionnée, augmentée à l'==étirement passif== des orteils, loge ==tendue==, paresthésies ; ==pouls conservés== : urgence), déplacement secondaire sous plâtre, ==nécrose cutanée==, infection, ==thrombose veineuse==, embolie graisseuse.
-- ==Tardives== : ==retard de consolidation==, ==pseudarthrose== (aseptique ou septique), ==cal vicieux== (varus, recurvatum, rotation), raideurs du genou et de la cheville, ==algodystrophie==, ostéite.
+### 1. Définition
 
-### II.2- Formes cliniques
-- ==Fractures ouvertes== (voir cette question) : Cauchoix, Gustilo.
-- ==Fracture isolée du tibia== (fibula intacte : risque de varus), ==fracture isolée de la fibula== (choc direct, bénigne ; chercher une lésion de la cheville et du nerf fibulaire).
-- Selon le trait : ==stables== (transversal, oblique court) ou ==instables== (spiroïde, comminutif).
-- ==Enfant== : fractures en ==bois vert==, ==en cheveu== (spiroïde du tibia du petit enfant qui boite), décollements épiphysaires ; consolidation rapide.
-- Fractures de ==fatigue== (sportif, militaire), ==pathologiques==.
-- Fractures des ==extrémités== (plateaux tibiaux, pilon tibial) : articulaires, à part.
+Solution de continuité diaphysaire d’un ou des 2 os de la jambe
 
-## III- DIAGNOSTIC
-- Positif : clinique évident, précisé par la ==radiographie==.
-- De gravité : état ==cutané==, ==vasculo-nerveux==, loges, stabilité du trait.
-- Différentiel : contusion, entorse grave du genou ou de la cheville, rupture musculaire.
+### 2. Intérêt
+- **Épidémiologique** : fréquent surtout chez l’adulte jeune de sexe M
+- **Diagnostique** : étiologies dominées par les accidents de la circulation, et de sport
+- **Pronostique** : ==urgence en traumatologie==, aux complications et séquelles nombreuses
+- **Thérapeutique** : PEC doit être précoce, et rigoureuse/ place de la kinésithérapie ++
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- Obtenir la ==consolidation== avec des ==axes corrects== et une longueur conservée, restaurer la ==fonction==, éviter les complications.
-### IV.2- Moyens
-- ==Orthopédiques== : réduction sous anesthésie puis ==plâtre cruro-pédieux== (genou fléchi à 20°, cheville à 90°), fendu, surveillé ; relais par ==plâtre de marche de Sarmiento== ; traction transcalcanéenne d'attente.
-- ==Chirurgicaux== : ==enclouage centromédullaire verrouillé== à foyer fermé (référence chez l'adulte) ; ==plaque vissée== (fractures métaphysaires) ; ==fixateur externe== (fractures ouvertes graves) ; ==aponévrotomies== de décharge.
-- Adjuvants : ==surélévation== du membre, ==anticoagulants préventifs==, antalgiques, ==rééducation== (genou, cheville, appui progressif).
-- Surveillance d'un plâtre : douleur, couleur, chaleur, mobilité et sensibilité des orteils.
-### IV.3- Indications
-- Fracture ==non déplacée et stable==, ==enfant== : ==plâtre==.
-- Fracture ==déplacée ou instable de l'adulte== : ==enclouage centromédullaire== (appui précoce).
-- Fracture ==ouverte grave== : parage + ==fixateur externe==.
-- ==Syndrome des loges== : ==aponévrotomies en urgence== (ouvrir le plâtre d'abord).
-- Pseudarthrose : décortication-greffe, enclouage ; cal vicieux gênant : ostéotomie.
+## II. SIGNES
 
-## V- CONCLUSION
-- La fracture de jambe, fréquente chez l'adulte jeune, se complique volontiers d'ouverture cutanée et de syndrome des loges, qu'il faut rechercher systématiquement.
-- L'enclouage centromédullaire est le traitement de référence des fractures déplacées de l'adulte ; le plâtre garde sa place pour les formes stables et chez l'enfant.
+### A. TDD : Fracture ouverte isolée des 2 os de la jambe chez l’adulte jeune
 
-@@explications
-## L'idée en mots simples
-Le tibia est juste sous la peau du devant de la jambe : quand il casse, la peau souffre souvent. Et les muscles de la jambe sont enfermés dans des gaines rigides : si ça gonfle trop, la pression écrase les muscles et les nerfs (syndrome des loges).
+#### 1. Signes cliniques
 
-## Le syndrome des loges en une phrase
-Douleur énorme, hors de proportion, pire quand on étire les orteils, jambe dure — avec des pouls encore présents. On ouvre le plâtre et les aponévroses sans attendre.
+##### 1.1. Interrogatoire
+- **Traumatisme**
+  - Date, heure, et lieu de survenue
+  - Circonstances (type d’accident) : AVP, AT, AS, AD
+  - Mécanisme : direct (impact vulnérant sur la jambe), indirect (torsion, pied bloqué au sol)
+- **Traumatisé**
+  - État civil, antécédents pathologiques médico-chirurgicaux (diabète…), mode de vie (tabagisme, éthylisme), statut vaccinal antitétanique, prise médicamenteuse (anticoagulant…), heure du dernier repas, ramassage, transport, soins reçus
+  - **Signes fonctionnels** : douleur intense de la jambe, IFA
 
-## Les pièges
-- Un malade plâtré qui a mal a raison jusqu'à preuve du contraire : fendre le plâtre.
-- La radio doit montrer le genou et la cheville.
-- Le tiers inférieur du tibia consolide lentement.
+##### 1.2. Examen physique
+- **Examen général** : EG (conscience), constantes +++
+- **Examen locorégional**
+  - **Inspection**
+    - Déformation souvent évidente de la jambe
+    - Ouverture cutanée faisant communiquer le foyer de fracture avec le milieu extérieur
+  - **Palpation** : prudente pour éviter l’aggravation des lésions et la douleur
+    - Mobilité des orteils, (ne pas rechercher de mobilité anormale du membre)
+    - Pouls périphériques : pédieux et tibial postérieur
+    - Sensibilité au toucher (dorsal et plantaire)
+    - Loges musculaires (antéro-externe et postérieure)
+  - **Examen complet** : tous les appareils : recherche de lésions osseuses associées
 
-## Lien avec tes cours
-L3 S6 · Sémiologie chirurgicale : « Fractures » ; M1 S7 · Traumatologie-orthopédie : « Lésions musculo-squelettiques », « Fractures de l'enfant ».
+→ ==Au terme de l’examen, on classe la FOJ==
+
+- **Classification de Cauchoix et Duparc** : évalue importance de l’OC
+  - **Type I** : OC punctiforme, sans décollement cutané, suture se fait sans tension
+  - **Type II** : décollement cutané, suture des berges sous tension avec risque de nécrose secondaire après suture
+  - **Type III** : perte de substance cutanée importante, suture impossible
+- **Classification de Gustilo-Anderson +++** : intérêt pronostique & thérapeutique
+  - **Type I** : Ouverture cutanée < 1 cm, faible énergie, tissus sous-jacents sains, fracture souvent simple
+  - **Type II** : OC entre 1 et 10 cm, moyenne énergie, pas de décollement cutané, délabrement modéré de même que la comminution
+  - **Type III** : OC ˃ 10 cm, forte énergie, dilacération importante des tissus, comminution importante de même que la contamination bactérienne
+    - Type IIIa : la couverture du foyer de fracture est possible
+    - Type IIIb : la couverture est impossible, elle se fait par un lambeau
+    - Type III C : IIIa ou IIIb + lésion artérielle (risque d’amputation élevé)
+
+**CAT**
+
+  - ATG (paracétamol 60 mg/kg/j), ATB précoce IV (amoxicilline-acide clavulanique), ATC (prévention de la MTEV)
+  - Lavage au sérum physiologique, ablation de CE
+  - SAT/VAT si statut vaccinal incomplet
+  - Immobiliser le membre et l’envelopper dans un champ stérile avant la Radio
+
+#### 2. Signes paracliniques
+
+##### 2.1. Radiographie standard+++
+- **Technique** : incidences orthogonales F/P de la jambe, prenant les articulations du genou et de la cheville
+- **Résultats**
+  - **Siège** : diaphyse tibia et fibula
+  - ==Trait== de fracture
+    - Fracture simple : le trait peut être transversal, oblique ou spiroïde
+    - Fracture complexe : aile de papillon, comminution, bifocale
+  - ==Déplacement== de la fracture (ABCD) : Angulation, Baïonnette (translation), Chevauchement, Décalage (rotation)
+
+##### 2.2. Autres examens
+- **TDM** : explore mieux les parties molles
+- **Echodoppler et/ou artériographie** : si signes évocateurs d’ischémie
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : SF, constantes (T°++), examen loco-régional
+- **Paraclinique** : Rx de contrôle, NFS
+
+##### 3.2. Modalités évolutives
+
+###### 3.2.1. Favorable
+
+sous traitement bien conduit avec cicatrisation de la plaie, consolidation en 3-6 mois et restauration fonctionnelle
+
+###### 3.2.2. Défavorable
+
+le cas échéant avec survenue de complications
+
+- **Complications précoces**
+  - **Générales** : état de choc hypovolémique, décompensation de tares sous-jacentes, crush syndrome, embolie graisseuse, complications iatrogènes
+  - **Locorégionales**
+    - **Syndrome des loges** : hyperpression loges aponévrotiques → ischémie tissulaire
+      - **Clinique** : douleur type brûlures, avec tension douloureuse des masses musculaires et déficit sensitivomoteur dans le territoire de la loge
+      - **Paraclinique** : le diagnostic est clinique mais en cas de doute : **P intramusculaire > 30 mmHg ou P diastolique – P intramusculaire < 30 mmHg**
+      - **CAT** : aponévrotomie de décharge d’urgence (pour éviter évolution vers un syndrome de Volkman)
+    - **Vasculaires** : ischémie distale par contusion/ rupture de l’artère poplité ou de ses branches
+    - **Nerveuses** : ==rares==, atteinte nerf fibulaire commun/ nerf tibial postérieur
+- ==Complications secondaires== (à moyen terme)
+  - **Générales** : complications de décubitus (accidents thromboemboliques, infections générales…), complications iatrogènes
+  - **Locales**
+    - Déplacement secondaire
+    - Nécrose cutanée
+    - Gangrène gazeuse de la jambe : crépitations neigeuses
+- **Complications tardives : locales**
+  - **Non infectieuses**
+    - Retard de consolidation : absence consolidation dans les délais usuels
+    - Cal vicieux : consolidation en mauvaise position
+    - Pseudarthrose aseptique : absence définitive de consolidation au-delà du 6ème mois
+    - Troubles trophiques : rétraction tendineuse, amyotrophie…
+  - **Infectieuses**
+    - Ostéite chronique
+    - Pseudarthrose septique
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- **Fracture fermée de jambe**
+  - Mécanisme souvent indirect (torsion, flexion)
+  - Absence de communication entre foyer de fracture et milieu extérieur
+- **Fracture isolée du tibia ou de la fibula**
+  - **Fracture isolée du tibia** : rare, difficulté de réduction d’une fracture déplacée
+  - **Fracture isolée de la fibula** : rare, impose la recherche systématique d’une fracture malléolaire médiale
+
+#### 2. Formes associées
+- ==Polyfracture== (exemple : fracture jambe + fracture diaphyse fémorale : genou flottant)
+- **Fracture-luxation**
+- **Polytraumatismes** : crâne, rachis, thorax, abdomen, bassin…
+- ==Formes bilatérales== (contexte de polytraumatisme)
+
+#### 3. Formes selon le terrain
+- **Enfant** : mécanisme de torsion+++
+- **Sujet âgé** : sexe F (ostéoporose), accident domestique de basse énergie (chute), décompensation de tares sous- jacentes+++
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Clinique** : notion de traumatisme/ Douleur + IFA
+- **Paraclinique** : Rx standard montre siège, les traits de fracture et le déplacement
+
+### 2. Diagnostic différentiel
+
+douleur post-traumatique de la jambe sans trait de fracture
+
+### 3. Diagnostic étiologique
+- **Fractures traumatiques**
+  - **Circonstances** : AVP, AS (sujets jeunes ++), AT, AD
+  - **Mécanismes** : direct (impact vulnérant sur la jambe), indirect (torsion)
+- **Fractures pathologiques** : absence de traumatisme ou traumatisme minime : maladies dystrophiques du squelette, tumeurs osseuses, infections…
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Assurer la consolidation et la cicatrisation
+- Éviter / traiter les complications et les séquelles fonctionnelles
+
+### 2. Moyens et méthodes
+
+#### 2.1. Moyens médicaux
+- ATB : large spectre : amoxicilline + acide clavulanique : 1g x 3/ jour, gentamicine 3mg/kg/j (5jrs)
+- Antalgiques : paracétamol : 60 mg/kg/j en mini-perf ou per os
+- Anticoagulants : HBPM : 0,4 ml/j
+- Prophylaxie antitétanique
+- Désinfection cutanée, compresses stériles, soluté de remplissage, sang et dérivés, O2
+
+#### 2.2. Méthodes orthopédiques
+- Réduction
+- Immobilisation provisoire : traction continue sur attelle de Boppe
+- Plâtre cruro-pédieux, puis botte plâtrée de marche, ou appareil de marche de Sarmiento
+
+#### 2.3. Méthodes chirurgicales
+- **Bilan préopératoire** : NFS, GsRh, IS, urée, Créat, Glycémie, ECG, Rx thorax
+- **Gestes**
+  - Ostéosynthèse à foyer ouvert : réalisée essentiellement par plaque vissée
+  - Ostéosynthèse à foyer fermé : par enclouage centro-médullaire
+  - Ostéosynthèse externe : par fixateur (externe)
+
+#### 2.4. Kinésithérapie : rééducation fonctionnelle
+
+### 3. Indications
+- Traitement d’urgence + traitement médical + kinésithérapie sont toujours de mise
+- ==Type I== de Gustilo
+  - Enclouage centromédullaire +++
+  - Plâtre cruro-pédieux fenêtré
+- **Type II** : fixateur externe + suture en lambeau ou sous tension
+- **Type III**
+  - IIIa : lambeau + fixateur externe
+  - IIIb : lambeau + fixateur externe
+  - IIIc : lambeau + fixateur externe + reperméabilisation ; si échec, amputation
+
+### 4. Résultats
+- Surveillance post-opératoire : état coloration membre, pansement doit être régulièrement changé, début mobilisation activo - passive dès que cicatrisation évoluée
+- Morbidité
+  - Type III : évolution fréquente vers l’amputation même en cas de traitement rigoureux
+  - Infection peut survenir dans l’évolution

@@ -1,103 +1,131 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B2 I REPARTITION DU CALCIUM DANS L'ORGANISME » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- RÉPARTITION DU CALCIUM
-  II.1- Calcium osseux
-  II.2- Calcium intracellulaire
-  II.3- Calcium extracellulaire : calcémie et ses formes
-III- BILAN DU CALCIUM
-  III.1- Apports et besoins
-  III.2- Absorption intestinale
-  III.3- Pertes
-IV- RÉGULATION
-  IV.1- Parathormone
-  IV.2- Calcitriol
-  IV.3- Calcitonine
-  IV.4- Autres facteurs
-V- EXPLORATION
-VI- APPLICATIONS : HYPERCALCÉMIES, HYPOCALCÉMIES, OSTÉOPATHIES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. RÉPARTITION DU CALCIUM
+  1. Calcium total
+  2. Répartition
+    2.1. Calcium extracellulaire
+    2.2. Calcium intracellulaire
+    2.3. Calcium osseux
+III. BILAN CALCIQUE
+  1. Apports de calcium
+  2. Besoins en calcium
+  3. Absorption intestinale du calcium
+  4. Pertes de calcium
+IV. RÉGULATION DU MÉTABOLISME DU CALCIUM
+  1. Parathormone (PTH)
+  2. Vitamine D
+  3. Calcitonine
+  4. Autres hormones
+V. APPLICATIONS
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- Le ==calcium== est le ==cation le plus abondant== de l'organisme ; sa répartition entre l'==os==, les cellules et le liquide extracellulaire et son bilan sont réglés par la ==parathormone==, le ==calcitriol== et la ==calcitonine==.
-### I.2- Intérêt
-- Rôle dans la ==minéralisation osseuse==, l'==excitabilité neuromusculaire==, la contraction, la ==coagulation==.
-- Clinique : ==hypercalcémies== (cancers), ==hypocalcémies== (tétanie), ==rachitisme==, ostéoporose.
+## I. INTRODUCTION
 
-## II- RÉPARTITION
-### II.1- Calcium osseux
-- ==99 %== du calcium total (environ 1 kg), sous forme d'==hydroxyapatite== ; réservoir échangeable.
-### II.2- Calcium intracellulaire
-- Concentration très faible dans le cytosol ; stocké dans le réticulum et les mitochondries ; ==second messager== (contraction, sécrétion).
-### II.3- Calcium extracellulaire
-- ==Calcémie totale : 2,20 à 2,60 mmol/L== (88 à 104 mg/L), remarquablement stable.
-- Formes :
-  - ==ionisé== (environ 50 %) : seule forme ==active== (1,15 à 1,30 mmol/L) ;
-  - lié aux ==protéines== (environ 40 %, surtout ==albumine==) : non ultrafiltrable ;
-  - complexé (citrate, phosphate) : environ 10 %.
-- ==Calcémie corrigée== = calcémie + 0,02 × (40 − albuminémie en g/L).
-- L'==alcalose== diminue le calcium ionisé (==tétanie== de l'hyperventilation), l'acidose l'augmente.
+### 1. Définition
 
-## III- BILAN DU CALCIUM
-### III.1- Apports et besoins
-- Apports : environ ==1 g/jour== (==lait== et produits laitiers, poissons avec arêtes, légumes verts).
-- Besoins augmentés chez l'==adolescent==, pendant la ==grossesse==, l'==allaitement== et chez le sujet âgé.
-### III.2- Absorption intestinale
-- Environ ==30 %== des apports ; ==duodénum== : transport ==actif== stimulé par le ==calcitriol== ; jéjunum et iléon : passif.
-- Freinée par les ==phytates==, les oxalates, les phosphates ; augmentée par les besoins.
-### III.3- Pertes
-- ==Urines== (100 à 300 mg/jour), selles, sueur.
-- ==Remodelage osseux== : échanges permanents entre os et sang.
+Le calcium est un métal bivalent présent en grande quantité dans le tissu osseux. Il s’agit de l’électrolyte le plus abondant de tout l’organisme
 
-## IV- RÉGULATION
-### IV.1- Parathormone (PTH)
-- Sécrétée par les ==parathyroïdes== quand le ==calcium ionisé baisse== (récepteur sensible au calcium).
-- ==Os== : stimule la ==résorption ostéoclastique== → libération de calcium et de phosphore.
-- ==Rein== : augmente la ==réabsorption du calcium== (tube distal), diminue celle du ==phosphate== (==phosphaturie==), stimule la ==1-alpha-hydroxylase== (calcitriol).
-- ==Intestin== : effet indirect par le calcitriol.
-- Effet global : ==hypercalcémiant== et ==hypophosphorémiant==.
-### IV.2- Calcitriol (1,25-dihydroxy-vitamine D3)
-- Formé dans le ==rein== sous l'effet de la PTH et de l'hypophosphorémie.
-- Augmente l'==absorption intestinale== du calcium et du phosphore, la minéralisation osseuse, la réabsorption rénale du calcium ; freine la PTH.
-### IV.3- Calcitonine
-- Sécrétée par les ==cellules C== de la thyroïde quand la calcémie monte ; freine la résorption osseuse : ==hypocalcémiante== ; rôle faible chez l'homme ; marqueur du ==cancer médullaire de la thyroïde==.
-### IV.4- Autres facteurs
-- ==FGF23== (phosphate), œstrogènes (protègent l'os), glucocorticoïdes (diminuent l'absorption), hormones thyroïdiennes.
+### 2. Intérêt
+- **Physiologique** : indispensable au développement normal du squelette, rôle dans la perméabilité cellulaire, l’excitabilité neuromusculaire et l’activation de certains systèmes enzymatiques notamment dans la coagulation
+- **Pathologies** : hypocalcémies, hypercalcémies
+- **Exploration** : calcémie, calciurie
 
-## V- EXPLORATION
-- ==Calcémie== (corrigée par l'albumine) et ==calcium ionisé==, ==phosphorémie==, ==PTH==, ==25-hydroxy-vitamine D==, ==calciurie des 24 h==, phosphatases alcalines, créatininémie.
-- ECG (==QT court== dans l'hypercalcémie, ==QT long== dans l'hypocalcémie) ; ==densitométrie osseuse==.
+## II. RÉPARTITION DU CALCIUM
 
-## VI- APPLICATIONS
-- ==Hypercalcémie== : ==hyperparathyroïdie primaire== (adénome), ==cancers== (métastases osseuses, sécrétion de PTHrp), ==myélome==, ==sarcoïdose==, intoxication à la vitamine D, immobilisation.
-  - Signes : ==polyurie-polydipsie==, ==déshydratation==, constipation, troubles neuropsychiques, ==lithiase rénale==.
-  - Urgence (> 3,5 mmol/L) : ==réhydratation==, ==bisphosphonates==.
-- ==Hypocalcémie== : ==hypoparathyroïdie== (après ==thyroïdectomie==), ==carence en vitamine D==, ==insuffisance rénale chronique==, ==pancréatite aiguë==, hypomagnésémie.
-  - Signes : paresthésies, ==tétanie== (signes de ==Chvostek== et de ==Trousseau==), laryngospasme, convulsions.
-  - Urgence : ==gluconate de calcium== intraveineux.
-- ==Ostéopathies== : ==rachitisme==, ostéomalacie, ==ostéoporose==.
+### 1. Calcium total
 
-## VII- CONCLUSION
-- Le calcium, surtout osseux, garde une calcémie très stable grâce à la PTH, au calcitriol et à la calcitonine, qui agissent sur l'os, le rein et l'intestin.
-- Ses troubles se reconnaissent au dosage de la calcémie corrigée, de la PTH et de la vitamine D.
+1160g dont 99% dans l’os, le cartilage, les dents ; 1% restant dans les tissus mous
 
-@@explications
-## L'idée en mots simples
-L'os est la banque du calcium. Quand le sang en manque, la parathormone fait retirer du calcium de l'os, demande au rein d'en garder et fait fabriquer la vitamine D active pour en absorber plus dans l'intestin.
+### 2. Répartition
 
-## Le triangle à retenir
-PTH (parathyroïdes) → os, rein, et calcitriol (rein) → intestin. Résultat : calcium qui monte, phosphore qui baisse.
+#### 2.1. Calcium extracellulaire
 
-## Pourquoi corriger la calcémie
-Une partie du calcium voyage accrochée à l'albumine. Si l'albumine est basse (malnutrition, cirrhose), la calcémie totale paraît basse alors que le calcium actif est normal.
+##### 2.1.1. Calcium sanguin
 
-## Les pièges
-- Après une thyroïdectomie, surveille la calcémie : les parathyroïdes ont pu être enlevées ou abîmées.
-- Hypercalcémie chez un adulte qui maigrit avec des douleurs osseuses : pense au cancer et au myélome.
-- La tétanie de la crise d'angoisse vient de l'alcalose respiratoire, pas d'un manque de calcium.
+taux relativement fixe : 100 ± 5 mg/l ; sous 2 formes : ultra filtrable et non ultra filtrable
 
-## Lien avec tes cours
-L2 S4 · Physiologie : « Parathyroïdes » ; L3 S5 : « Hyperparathyroïdies et hypoparathyroïdies », « Ostéoporose et ostéomalacie » ; M2 S10 · Néphrologie : « Dyscalcémies ».
+- **Calcium ultra filtrable**
+  - ==Ionisée== en grande partie et correspond à la fraction biologiquement active intervenant comme cofacteur dans de nombreuses réactions enzymatiques
+  - ==Non ionisé== est sous forme de sels de phosphate, carbonates et citrates, forme privée d’action biologique
+- **Calcium non ultra filtrable** : lié aux protéines essentiellement à l’albumine : réserve de 1ère urgence
+
+**NB** : *l’importance de la fraction liée implique qu’il faut toujours tenir compte de la protidémie dans l’interprétation de la calcémie*
+
+*Calcémie corrigée (mmol/L) = calcémie mesurée (mmol/L) + (40 – albuminémie) 0.025*
+
+##### 2.1.2. Calcium des autres liquides extracellulaires
+
+Les espaces interstitiels et les autres liquides extracellulaires (LCR, lymphe…) contiennent un taux de calcium inférieur à celui du sang
+
+#### 2.2. Calcium intracellulaire
+
+les tissus mous contiennent environ 10 g de calcium
+
+#### 2.3. Calcium osseux
+- Représente environ 1150 g
+- Essentiellement sous forme de phosphate tricalcique et dans une faible proportion sous forme de citrate de calcium et de carbonate de calcium
+
+## III. BILAN CALCIQUE
+
+### 1. Apports de calcium
+- Variables selon les habitudes alimentaires
+- Principales sources de calcium : lait, fromage et certaines eaux minérales
+
+### 2. Besoins en calcium
+- Variables, évalués à environ 1g/24h chez l’adulte
+- Augmentés au cours de la grossesse et l’allaitement, ainsi que chez l’enfant
+
+### 3. Absorption intestinale du calcium
+- Environ 60 % du calcium alimentaire (300 mg/24 h)
+- A lieu essentiellement dans le duodénum sous forme active, favorisée par la vitamine D et la PTH
+
+### 4. Pertes de calcium
+- **Élimination fécale** : environ 400 mg/24 h, il s’agit du calcium alimentaire non absorbé et du calcium endogène
+- **Élimination urinaire** : environ 200 mg/24h, une grande partie est filtrée mais 95% réabsorbés dans les tubules rénaux
+- **Élimination sudorale** : variable, environ 100 mg/24 h
+
+## IV. RÉGULATION DU MÉTABOLISME DU CALCIUM
+
+**3 hormones (parathormone, calcitonine, et 1-25-dihydroxy-cholécalciférol) agissent sur 3 récepteurs (rein, intestin, et os) pour maintenir la calcémie à ~ 100 mg/L**
+
+### 1. Parathormone (PTH)
+- **Nature** : hormone polypeptidique hypercalcémiante sécrétée par les cellules principales des parathyroïdes
+- **Actions**
+  - **Action ostéolytique** : hypercalcémie par résorption ostéoclastique
+  - **Action rénale** : augmente la réabsorption du calcium
+  - **Action intestinale** : favorise l’absorption intestinale du calcium ==en activant la vitamine D3==
+- **Régulation** : la sécrétion de PTH dépend directement de la calcémie : l’hypercalcémie freine la sécrétion de PTH, l’hypocalcémie la stimule avec hyperparathyroïdie secondaire
+
+### 2. Vitamine D
+- La vitamine D3 (cholécalciférol) est essentiellement synthétisée au niveau de la peau à partir du ==déhydrocholestérol== sous l’influence des rayons ultra-violets
+- Le cholécalciférol est hydroxylé en 25 au niveau du foie, puis en 1 au niveau du rein qui sécrète alors le 1-25-dihydroxy-cholécalciférol
+- Le 1-25-dihydroxy-cholécalciférol augmente l’absorption intestinale du calcium, sa réabsorption rénale, Il a une action directement ostéolytique, mais aussi favorise la minéralisation osseuse
+
+### 3. Calcitonine
+
+Hormone polypeptidique hypocalcémiante sécrétée par les cellules para folliculaires de la thyroïde, sous l’influence de l’hypercalcémie
+
+- **Action osseuse** : bloque la résorption ostéoclastique
+- **Action rénale** : diminue la réabsorption du calcium
+- **Action intestinale** : diminue l’absorption du calcium
+
+### 4. Autres hormones
+- **Somathormone** : augmente l’absorption intestinale du calcium et augmente l’ostéolyse, donc hypercalcémie et hypercalciurie
+- **Hormones thyroïdiennes** : favorise la résorption ostéoclastique et entraine hypercalcémie et hypercalciurie
+- **Cortisol** : inhibe l’absorption intestinale du calcium, diminue la minéralisation osseuse
+- **Androgènes et œstrogènes** : action anabolique au niveau de l’os
+
+## V. APPLICATIONS
+- **Hypercalcémie**
+  - **Clinique** : syndrome d’hypercalcémie +++
+  - **Paraclinique** : calcémie > 105 mg/l, anomalies ECG
+  - **Étiologies** : HPP, métastases osseuses, myélome des os
+- **Hypocalcémie**
+  - **Clinique** : paresthésies, crises de tétanie…
+  - **Paraclinique** : calcémie < 85mg/l, anomalies ECG
+  - **Étiologies** : carence vit D, métastases ostéocondensantes, insuffisance parathyroïdienne

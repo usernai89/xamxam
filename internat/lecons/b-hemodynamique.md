@@ -1,98 +1,136 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B1 C HEMODYNAMIQUE INTRACARDIAQUE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- TECHNIQUES D'ÉTUDE
-  II.1- Cathétérisme cardiaque droit et gauche
-  II.2- Méthodes non invasives : mécanogrammes, échocardiographie-Doppler
-III- LE CYCLE CARDIAQUE
-  III.1- Systole ventriculaire : contraction isovolumétrique, éjection
-  III.2- Diastole ventriculaire : relaxation isovolumétrique, remplissage
-IV- COURBES ET VALEURS DE PRESSION
-  IV.1- Oreillettes
-  IV.2- Ventricules
-  IV.3- Gros vaisseaux et capillaire pulmonaire
-V- VOLUMES ET DÉBITS
-VI- APPLICATIONS PHYSIOPATHOLOGIQUES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définitions
+  2. Intérêt
+II. TECHNIQUES D’ÉTUDES
+III. CYCLE DES ÉVÉNEMENTS CARDIAQUES (RÉVOLUTION CARDIAQUE)
+  A. TDD : Cycle cardiaque gauche
+    1. La diastole (ventriculaire)
+    2. La systole ventriculaire
+  B. Cycle cardiaque droite
+IV. BRUITS DU CŒUR
+  1. Foyers d’auscultation
+  2. Bruits du cœur
+  3. Souffles et roulements
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- Étude des ==pressions==, des ==volumes== et des ==débits== dans les cavités du cœur et les gros vaisseaux au cours du ==cycle cardiaque==.
-### I.2- Intérêt
-- Comprendre le fonctionnement de la ==pompe cardiaque== et des ==valves==.
-- Base du diagnostic des ==valvulopathies==, des ==shunts== et de l'==insuffisance cardiaque==.
+## I. INTRODUCTION
 
-## II- TECHNIQUES D'ÉTUDE
-### II.1- Cathétérisme cardiaque
-- ==Cathétérisme droit== : par une veine périphérique ; ==oreillette droite== → ==ventricule droit== → ==artère pulmonaire== → position bloquée : ==pression capillaire pulmonaire== (reflet de la pression de l'oreillette gauche) ; sonde de ==Swan-Ganz==.
-- ==Cathétérisme gauche== : par voie artérielle rétrograde (fémorale, radiale) : ==aorte== → ==ventricule gauche==.
-- Mesures : courbes de pression, ==oxymétrie== (shunts), ==débit cardiaque== (thermodilution), angiographies.
-- Risques : troubles du rythme, embolies, infections : indications posées avec soin.
-### II.2- Méthodes non invasives
-- Mécanogrammes externes : ==jugulogramme== (reflète l'oreillette droite), carotidogramme, apexogramme.
-- Aujourd'hui surtout l'==échocardiographie-Doppler== : volumes, fraction d'éjection, gradients et surfaces valvulaires, pressions estimées.
+### 1. Définitions
+- C’est l’étude des variations des courbes (de pressions, de volumes, débits…) dans les cavités cardiaques et vaisseaux adjacents pendant la révolution cardiaque, ainsi que les bruits du cœur
+- Révolution cardiaque = activité mécanique et cyclique du cœur avec 2 phases
+  - Relâchement = repos = diastole (remplissage)
+  - Contraction = systole (vidange)
 
-## III- LE CYCLE CARDIAQUE
-### III.1- Systole ventriculaire
-- Débute à la ==fermeture des valves atrio-ventriculaires== (==1er bruit B1==), juste après le QRS.
-- ==Contraction isovolumétrique== : toutes les valves fermées, la pression monte à volume constant.
-- ==Éjection== : ouverture des ==valves sigmoïdes== quand la pression ventriculaire dépasse la pression artérielle ; éjection rapide puis lente.
-### III.2- Diastole ventriculaire
-- Débute à la ==fermeture des sigmoïdes== (==2e bruit B2==).
-- ==Relaxation isovolumétrique== : chute de pression à volume constant.
-- ==Remplissage== : ouverture des valves atrio-ventriculaires ; ==remplissage rapide== (passif), diastasis, puis ==systole auriculaire== (environ 20 % du remplissage, perdue dans la ==fibrillation atriale==).
+### 2. Intérêt
+- **Physiologique** : centre de la circulation générale : grande circulation (perfusion de sang nutritif au niveau des tissus et évacuation des déchets), et de la petite circulation (purification du sang dans les alvéoles pulmonaires)
+- **Pathologique** : valvulopathies, HTA
+- **Exploration**
+  - **Clinique** : auscultation cardiaque
+  - **Paraclinique** : cathétérisme, échocardiographie doppler, ECG, phonocardiographie
 
-## IV- COURBES ET VALEURS DE PRESSION
-### IV.1- Oreillettes
-- Courbe avec ==onde a== (systole auriculaire), onde c (fermeture de la valve atrio-ventriculaire), ==onde v== (remplissage de l'oreillette pendant la systole ventriculaire) ; creux x et y.
-- Valeurs moyennes : oreillette droite ==2 à 6 mmHg== ; oreillette gauche 5 à 12 mmHg.
-### IV.2- Ventricules
-- Ventricule droit : ==25/5 mmHg== environ.
-- Ventricule gauche : ==120/10 mmHg== environ ; la pression ==télédiastolique== reflète le remplissage.
-### IV.3- Gros vaisseaux et capillaire pulmonaire
-- Artère pulmonaire : ==25/10 mmHg== (moyenne < 20).
-- ==Pression capillaire pulmonaire== : 6 à 12 mmHg.
-- Aorte : ==120/80 mmHg==.
-- Le circuit droit est un ==circuit à basse pression==, le circuit gauche à haute pression ; les deux ont le même débit.
+## II. TECHNIQUES D’ÉTUDES
+- **Cathétérisme cardiaque** : à partir d’une veine périphérique, une sonde en plastique souple est introduite et guidée dans les cavités cardiaques puis dans l’artère pulmonaire. Elle permet de mesurer les ==pressions== dans le cœur, ou d’injecter des substances pour étudier la cinétique sanguine (==cinéangiographie==)
+- **Échocardiographie (doppler)**
+  - Un faisceau d’ultrasons envoyé par voie transcutanée, est réfléchi par les interfaces sang-tissus au niveau des parois du cœur et des valves
+  - Détection des échos sur un écran d’oscilloscope
+  - L’échocardiographie donne des renseignements sur les dimensions du cœur, les déplacements des parois et des valves. Elle peut être complétée par l’écho-doppler qui mesure les flux sanguins
+- **Phonocardiographie** : enregistrement des BDC
+- **ECG** : enregistrement de l’activité électrique du cœur
+  - Phase de relaxation isovolumétrique : fin onde T ; onde T= repolarisation des ventricules à la fin de leur systole
+  - Phase de remplissage ventriculaire (diastole) = correspond à l’intervalle TP
+  - Systole auriculaire = onde P
+  - Phase de contraction isovolumétrique = dépolarisation des ventricules = QRS
+  - Phase d’éjection (systole ventriculaire) = segment ST ; à cette même phase d’éjection débute l’onde T
 
-## V- VOLUMES ET DÉBITS
-- ==Volume télédiastolique== du VG : environ 120 mL ; ==volume télésystolique== : environ 50 mL.
-- ==Volume d'éjection systolique== = VTD − VTS : environ 70 mL.
-- ==Fraction d'éjection== = VES / VTD : normale > ==55 %==.
-- Débit cardiaque = VES × Fc : environ ==5 L/min== au repos.
+## III. CYCLE DES ÉVÉNEMENTS CARDIAQUES (RÉVOLUTION CARDIAQUE)
 
-## VI- APPLICATIONS PHYSIOPATHOLOGIQUES
-- ==Rétrécissement mitral== : ==gradient de pression== entre oreillette gauche et ventricule gauche en diastole ; hausse de la pression capillaire → ==œdème pulmonaire==.
-- ==Rétrécissement aortique== : gradient systolique VG-aorte.
-- ==Insuffisances valvulaires== : onde v géante (insuffisance mitrale), baisse de la PAD (insuffisance aortique).
-- ==Hypertension pulmonaire== : PAP moyenne ≥ 20-25 mmHg.
-- ==Shunts== (communication interauriculaire, interventriculaire) : saut d'oxymétrie.
-- ==Insuffisance cardiaque== : hausse des pressions de remplissage, baisse de la fraction d'éjection ; ==tamponnade== : égalisation des pressions diastoliques.
+### A. TDD : Cycle cardiaque gauche
+- Cœur gauche = source d’énergie mécanique produite par la pompe cardiaque
+- Dans l’aorte : PAS = 120mmHg, PAD = 70mmHg
+- Le sang suit un gradient de pression empruntant les régions de haute pression vers celles de basse pression empruntant n’importe quelle ouverture disponible.
+- À une FC = 72bpm, la durée du cycle est de 0,8s : (0,5s pour la diastole et 0,3s pour la systole)
 
-## VII- CONCLUSION
-- Le cycle cardiaque est une succession ordonnée de variations de pression qui ouvrent et ferment les valves.
-- Sa connaissance permet d'interpréter les ==bruits du cœur==, l'échocardiographie et le cathétérisme.
+#### 1. La diastole (ventriculaire)
 
-@@explications
-## L'idée en mots simples
-Le cœur est une pompe à clapets. Les clapets (valves) s'ouvrent et se ferment seulement à cause des différences de pression entre les cavités. Quand on connaît les pressions normales, on comprend où un clapet trop étroit ou qui fuit va créer un problème.
+##### 1.1. Phase de relâchement (relaxation) isovolumétrique
+- Valve aortique fermée, valve mitrale pas encore ouverte, donc pas de sortie de sang vers l’aorte, ni d’entrée de sang dans le ventricule, le volume du VG est minimal (volume télésystolique)
+- Au début Pv >>Po ; mais Pv décroit rapidement jusqu’à atteindre la valeur de la pression auriculaire, la valve aortique se ferme, ce qui produit une irrégularité : le ressaut dicrote (Pa)
+- Durant cette phase, le volume de la cavité et la longueur des cellules contractiles ne changent pas
 
-## Le cycle en quatre temps (ventricule gauche)
-1. Contraction à valves fermées (pression qui monte).
-2. Éjection (valve aortique ouverte).
-3. Relâchement à valves fermées (pression qui chute).
-4. Remplissage (valve mitrale ouverte).
-B1 ouvre le temps 1, B2 ouvre le temps 3.
+##### 1.2. Phase de remplissage ventriculaire rapide
+- Po et Pv diminuent légèrement mais Po > Pv (faiblement) ; Po dessine une onde en V
+- La mitrale s’ouvre et le remplissage ventriculaire commence, son volume augmente donc (rapidement)
+- Oreillettes et ventricules relâchés, sigmoïdes fermés pour empêcher le reflux ; Pa diminue mais reste élevée (> Po et Pv)
 
-## Retenir les chiffres
-« 120/10 à gauche, 25/5 à droite » pour les ventricules ; « 120/80 aorte, 25/10 pulmonaire ».
+##### 1.3. Phase de remplissage lent = télédiastole = diastasis
+- Le remplissage ventriculaire se poursuit plus lentement, Vv augmente
+- Oreillettes et ventricules sont relâchés
+- Le sang des veines pulmonaires, continue à remplir la cavité AV par contre la valve sigmoïde aortique est fermée et Pa diminue progressivement
+- Po et Pv augmentent de 3mmHg, Po > Pv
 
-## Les pièges
-- La pression capillaire pulmonaire reflète l'oreillette gauche, pas le ventricule droit.
-- Dans la fibrillation atriale, il n'y a plus d'onde a ni de systole auriculaire.
-- Le débit est le même à droite et à gauche, les pressions sont très différentes.
+##### 1.4. La systole auriculaire
+- Phase finale de la diastole ventriculaire
+- Dépolarisation et contraction auriculaire entrainant un supplément de sang (20%) se déplaçant de l’oreillette vers les ventricules
+- Le volume ventriculaire maximal en fin de diastole est 120-150mL
+- La Pa atteint sa plus petite valeur (80mmHg chez le sujet normal) = PAD
+- Pv et Po = 6-7mmHg
 
-## Lien avec tes cours
-L1 S2 · Biophysique : « Hémodynamique » ; L3 S5 · Sémiologie cardiaque : « Sémiologie physique du cœur malade » ; M1 S7 · Cardiologie : « Rétrécissement mitral ».
+#### 2. La systole ventriculaire
+
+##### 2.1. Phase de contraction isovolumétrique
+- Pv >> Po ; la valve mitrale est fermée ; Pv augmente rapidement jusqu’à dépasser Pa
+- Les 2 valves sont fermées, donc pas d’entrée ni de sortie dans le ventricule (volume constant : 135mL en moyenne, longueur des cellules contractiles constante)
+
+##### 2.2. Phase d’éjection rapide
+- Pv > Pa donc ouverture de la valve aortique et éjection de sang
+- Le passage de sang dans l’aorte entraine une diminution rapide du volume ventriculaire
+- La pression dans l’oreillette diminue, mais la pression aortique augmente puisque le sang entre dans l’aorte plus qu’il ne la quitte au niveau des branches collatérales
+
+##### 2.3. Phase d’éjection lente
+- Pv atteint sa valeur maximale et commence à diminuer, Pa de même (= PAS : 120mmHg)
+- Po augmente (évolution en V)
+- Le volume total éjecté est environ de 80mL, sur les 120 voire 150mL de volume en fin de diastole (soit 2/3 + ½), cette valeur augmente en cas d’exercice physique
+
+**NB**
+
+  - Quand la FC augmente, la durée diastolique diminue beaucoup plus que celle systolique
+  - Pendant toute la phase d’éjection, le sang continue à arriver dans l’OG mais la mitrale est fermée
+
+### B. Cycle cardiaque droite
+
+Les mêmes évènements se produisent dans le cœur droit, juste que le cœur droit est moins perfusé et moins puissant que le cœur gauche, la pression au niveau de l’artère pulmonaire et du ventricule droit est 5 fois plus faible que dans l’aorte et le ventricule gauche
+
+Dans l’artère pulmonaire : PAS = 24mmHg ; PAD = 8mmHg
+
+## IV. BRUITS DU CŒUR
+
+### 1. Foyers d’auscultation
+- Foyer aortique : 2EICD (à droite du sternum)
+- Foyer pulmonaire : 2EICG (à gauche du sternum)
+- Foyer tricuspide : processus xiphoïde
+- Foyer mitral : à l’apex
+
+### 2. Bruits du cœur
+- 1er bruit : correspond au début d’ouverture des sigmoïdes, coïncidant avec la fermeture des AV, (entendu juste au début de la contraction ventriculaire pendant la phase de contraction isovolumétrique)
+- 2ème bruit : correspond à la fermeture des sigmoïdes et des AV, (entendu à la phase de relâchement isovolumétrique)
+
+**NB**
+
+  - B1 est un bruit résonnant, plus fort, et légèrement plus long que B2 (qui est plus sec)
+  - La systole se situe entre B1 et B2 (petit silence) et la diastole est entre B2 et B1 (grand silence)
+- 3ème bruit : dû à l’arrivée rapide et soudaine de sang dans les ventricules après ouverture des AV, (peut parfois être entendu chez le sujet normal)
+- 4ème bruit : dû à la distension des parois ventriculaires par l’apport subite de sang à la contraction des oreillettes (systole auriculaire) ; il précède le B1
+
+NB : B3 et B4 ne sont normalement pas audibles
+
+### 3. Souffles et roulements
+- Une incontinence valvulaire (insuffisance mitrale, insuffisance aortique par exemple) ou un rétrécissement valvulaire (rétrécissement mitral, rétrécissement aortique) provoque l’apparition de souffles cardiaques et/ ou roulements
+- Un reflux pathologique dans le ventricule à travers des valves aortiques incontinentes (IAo) va provoquer un souffle diastolique qui prolonge B2
+- Un rétrécissement de l’orifice aortique (RAo) va produire un souffle systolique qui prolonge B1
+- Les souffles anorganiques varient avec la position du sujet, la phase respiratoire ou FC, et sont toujours systoliques.
+
+![Schéma 1](internat/img/b-hemodynamique-1.jpg)

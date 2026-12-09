@@ -1,94 +1,193 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 TOR CANCER PRIMITIF DES OS » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Classification
-II- SIGNES
-  II.1- TDD : ostéosarcome de l'extrémité inférieure du fémur de l'adolescent
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution et bilan
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Ostéosarcome de la métaphyse inférieure du fémur
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Bilan d’extension
+    4. Évolution
+  B. Formes cliniques
+    1. Formes topographiques
+    2. Formes histologiques
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+    2.1. Cancer secondaire des os
+    2.2. Tumeurs osseuses bénignes
+    2.3. Autres
+  3. Diagnostic étiologique (facteurs étiologiques)
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens
+    2.1. Bilan préthérapeutique
+    2.2. Méthodes thérapeutiques
+  3. Indications
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Tumeurs primitives des os== : proliférations ==bénignes== ou ==malignes== nées des tissus de l'os (osseux, cartilagineux, médullaire, conjonctif), par opposition aux ==métastases== osseuses.
-### I.2- Intérêt
-- Tumeurs malignes ==rares== mais graves, touchant l'==enfant== et l'==adolescent== (==ostéosarcome==, ==sarcome d'Ewing==).
-- Diagnostic : ==radiographie== + ==biopsie== (dans un centre spécialisé).
-- Pronostic transformé par la ==chimiothérapie== et la ==chirurgie conservatrice== ; en Afrique : diagnostic tardif, ==amputations== fréquentes.
-### I.3- Classification
-- ==Bénignes== : ==ostéochondrome== (exostose), ==chondrome==, ==ostéome ostéoïde==, ==kyste osseux essentiel==, kyste anévrismal, fibrome non ossifiant, ==tumeur à cellules géantes== (agressivité locale).
-- ==Malignes== : ==ostéosarcome==, ==sarcome d'Ewing==, ==chondrosarcome== (adulte), ==myélome== et lymphome osseux, fibrosarcome.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : ostéosarcome de l'extrémité inférieure du fémur de l'adolescent
-#### II.1.1- Clinique
-- ==Douleur== près du genou, d'abord mécanique puis ==permanente et nocturne==, résistant aux antalgiques.
-- ==Tuméfaction== dure, fixée à l'os, chaude, avec ==circulation veineuse collatérale== ; ==boiterie== ; limitation articulaire.
-- Parfois ==fracture pathologique== ; état général longtemps conservé.
-#### II.1.2- Paraclinique
-- ==Radiographie== : lésion ==métaphysaire== mixte (==ostéolyse== et ==ostéocondensation==), ==limites floues==, ==rupture de la corticale==, ==réaction périostée== (==éperon de Codman==, images en « feu d'herbe »), ==envahissement des parties molles==.
-- ==IRM== de l'os entier : extension locale, ==skip métastases==, rapports vasculo-nerveux.
-- Biologie : ==phosphatases alcalines== et ==LDH== élevées (pronostic).
-- ==Biopsie chirurgicale== (trajet excisable lors de l'exérèse, par l'équipe qui opérera) : ==certitude histologique==.
-#### II.1.3- Évolution et bilan
-- Extension locale, ==métastases pulmonaires== précoces (voie sanguine), osseuses.
-- Bilan d'extension : ==scanner thoracique==, ==scintigraphie osseuse== ou TEP ; bilan avant chimiothérapie (cœur, rein, audition).
-- Sans traitement : décès ; avec traitement moderne : guérison d'environ ==deux tiers== des formes localisées.
+### 1. Définition
 
-### II.2- Formes cliniques
-- ==Sarcome d'Ewing== : enfant de 5 à 15 ans, ==diaphyse== des os longs et os plats (bassin, côtes), ==fièvre== et syndrome inflammatoire (simule une ==ostéomyélite==), réaction périostée en « ==bulbe d'oignon== » ; chimio- et radiosensible.
-- ==Chondrosarcome== : adulte de plus de 40 ans, bassin et racines des membres, calcifications ; ==chirurgie seule==.
-- ==Tumeur à cellules géantes== : adulte jeune, ==épiphyse== (genou), ostéolyse soufflante ; récidives.
-- Bénignes : ==ostéochondrome== (excroissance métaphysaire pédiculée ; maladie exostosante), ==ostéome ostéoïde== (douleur nocturne ==calmée par l'aspirine==, nidus), ==kyste osseux essentiel== (fracture pathologique de l'humérus de l'enfant).
+Néoformations malignes primitives développées aux dépens des constituants de l’os
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- ==Âge + siège + aspect radiologique== orientent ; la ==biopsie== confirme.
-- Signes radiologiques de ==malignité== : limites floues, rupture corticale, réaction périostée discontinue, envahissement des parties molles ; de ==bénignité== : limites nettes, liseré de condensation, corticale respectée.
-### III.2- Diagnostic différentiel
-- ==Ostéomyélite== subaiguë ou chronique, ==cal de fracture==, ==métastases== (adulte : sein, prostate, rein, thyroïde, poumon), ==myélome==, lymphome, ==tuberculose osseuse==, infarctus osseux du drépanocytaire.
+### 2. Intérêt
+- **Épidémiologique** : cancers rares, touchent essentiellement l’enfant et l’adulte jeune
+- **Diagnostique** : polymorphisme anatomopathologique
+- **Pronostique** : engage le PV (par ses métastases), et le PF d’un membre atteint
+- **Thérapeutique** : PEC multidisciplinaire
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Guérir== (contrôle local et des métastases), ==conserver le membre== et sa fonction.
-### IV.2- Moyens
-- ==Chimiothérapie== (ostéosarcome : méthotrexate à haute dose, doxorubicine, cisplatine, ifosfamide ; Ewing : polychimiothérapie).
-- ==Chirurgie== : ==exérèse carcinologique en bloc== avec ==reconstruction== (prothèse massive, greffe) ; ==amputation== ou désarticulation ; curetage-comblement et exérèse simple pour les tumeurs bénignes.
-- ==Radiothérapie== (Ewing ; ostéosarcome peu radiosensible) ; exérèse des métastases pulmonaires.
-### IV.3- Indications
-- Décision en réunion de concertation pluridisciplinaire.
-- ==Ostéosarcome et Ewing== : ==chimiothérapie première== → ==chirurgie== → chimiothérapie adaptée à la réponse histologique (± radiothérapie pour Ewing).
-- ==Chondrosarcome== : chirurgie large.
-- Tumeurs bénignes : abstention si asymptomatiques, exérèse ou curetage sinon.
+## II. SIGNES
 
-## V- CONCLUSION
-- Toute douleur osseuse persistante et nocturne de l'adolescent, surtout près du genou, impose une radiographie.
-- Le diagnostic repose sur l'imagerie et la biopsie ; chimiothérapie et chirurgie conservatrice guérissent une majorité des sarcomes localisés.
+### A. TDD : Ostéosarcome de la métaphyse inférieure du fémur
 
-@@explications
-## L'idée en mots simples
-Chez un adolescent, une douleur du genou qui réveille la nuit et une boule dure qui grossit ne sont pas des « douleurs de croissance » : c'est peut-être un cancer de l'os. Une simple radio le montre.
+#### 1. Signes cliniques
 
-## Trois profils
-- Ado, métaphyse près du genou, os à la fois détruit et condensé : ostéosarcome.
-- Enfant, diaphyse, fièvre, bulbe d'oignon : Ewing.
-- Adulte de plus de 40 ans, bassin : chondrosarcome.
+##### 1.1. Signes fonctionnels
+- **Douleur osseuse**
+  - **Topographie** : sus articulaire (métaphyse inférieure du fémur), transfixiante
+  - **Intensité** : évaluée par l’EVA, non soulagée par les antalgiques
+  - **Horaire** : inflammatoire (spontanée, à recrudescence nocturne, majorée à l’effort persistante au repos
+  - **Aggravation progressive +++**
+- ==Impotence fonctionnelle== relative ou plus tardivement absolue du membre inférieur
 
-## Les pièges
-- La biopsie mal placée peut condamner le membre : elle se fait là où on opérera.
-- Un Ewing ressemble à une ostéomyélite (fièvre, CRP).
-- Chez l'adulte de plus de 50 ans, une tumeur osseuse est d'abord une métastase ou un myélome.
+##### 1.2. Signes généraux : EG peu altéré
 
-## Lien avec tes cours
-M1 S7 · Traumatologie-orthopédie : « Tumeurs osseuses et des parties molles » ; M1 S8 · Oncologie fondamentale : « Diagnostic des cancers », « Chimiothérapie des cancers ».
+##### 1.3. Signes physiques
+- **Examen local** : tuméfaction de l’extrémité distale de la cuisse : dure, faisant corps avec l’os et sensible au toucher
+- **Examen ganglionnaire** : pas d’adénopathie satellite
+- **Examen complet** : palpation métaphyses des os longs, examen de tous les appareils
+
+→ Triade douleur osseuse, tuméfaction osseuse, impotence fonctionnelle est évocatrice mais inconstante ++
+
+#### 2. Signes paracliniques
+
+##### 2.1. Biologie
+- SIBNS, PAL ↑
+- Hypercalcémie
+
+##### 2.2. Imagerie
+- **Radiographie standard** : en 1ère intention
+  - **Technique** : clichés face et profil centrés sur la zone suspecte (métaphyse inférieure du fémur) + clichés prenant la totalité du membre inférieur
+  - **Résultats** : lésions d’ostéolyse isolées, d’ostéocondensation isolées, ou le plus souvent mixte
+    - Ostéolyse mal limitée avec corticale amincie et rompue
+    - Envahissement des parties molles avec calcification : image en « feu d’herbe »
+    - Décollement périosté avec réaction périostée spiculaire : triangle de Codman
+  - **TDM avec injection de produit de contraste** : meilleure caractérisation des lésions osseuses, analyse topographique, guide la biopsie
+  - ==IRM== ==avec injection de Gadolinium== : meilleure caractérisation des lésions des parties molles
+
+##### 2.3. Biopsie osseuse + examen anatomopathologique
+- **Technique** : la biopsie se fait dans un centre spécialisé, par le même chirurgien qui effectuera l’exérèse, après TDM/IRM, elle est scanno-guidée, voie d’abord la plus courte, avec prélèvements multiples, sans exposer les organes nobles
+- **Résultats** : confirme le diagnostic histologique, précise le type histologique, et le grade histo-pathologique → classification de Broders en 4 grades
+
+#### 3. Bilan d’extension
+- **Locorégionale** : TDM/ IRM avec injection
+- **Générale**
+  - Scintigraphie osseuse corps entier au technétium
+  - Radio thorax et échographie abdominale ou mieux TDM TAP
+  - TDM cérébrale
+
+#### 4. Évolution
+
+##### 4.1. Éléments de surveillance
+- **Clinique** : signes fonctionnels, examen local, et général
+- **Paraclinique** : Rx osseuse, TDM/ IRM
+
+##### 4.2. Modalités évolutives
+- ==Favorable== si diagnostic et prise en charge précoces
+- **Défavorable**
+  - **Fractures pathologiques** : survenant pour des traumatismes minimes
+  - **Compressions vasculaires et/ ou nerveuses si tumeur volumineuse**
+  - **Extension**
+    - **Locorégionale**
+      - Canal médullaire, corticale, parties molles
+      - Articulation : rare
+      - Foyers satellites dans le canal médullaire de l’os concerné ou pièces osseuses de voisinage : « skip métastases »
+    - **À distance** : métastases les plus fréquentes : pulmonaires, osseuses, hépatiques, cérébrales
+
+### B. Formes cliniques
+
+#### 1. Formes topographiques
+
+L’ostéosarcome touche avec prédilection les métaphyses des os longs : « loin du coude, proche du genou » : extrémité inférieure du fémur, extrémité supérieure du tibia, humérus proximal
+
+#### 2. Formes histologiques
+- **Sarcome d’Ewing**
+  - **Terrain** : enfant, adolescent, adulte jeune
+  - **Signes** : douleurs osseuses d’aggravation progressive, AEG marquée
+  - **Topographie** : os plats, squelette axial
+  - **Radiographie** : ostéolyse mal limitée avec destruction corticale, , envahissement des parties molles avec image en feu d’herbe, réaction périostée caractéristique en bulbe d’oignon
+- **Chondrosarcome**
+  - **Terrain** : adulte (40-60 ans)
+  - **Signes** : installation insidieuse, EG conservé
+  - **Topographie** : tous les os, surtout squelette axial +++ (rachis, ceinture scapulaire, pelvienne)
+  - **Radiographie** : aspect lobulaire, calcifications mouchetées en pop-corn
+- **Autres** : histiocytofibrome malin, fibrosarcome, myélome, lymphome osseux primitif
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Clinique** : triade douleur osseuse, tuméfaction osseuse, impotence fonctionnelle
+- **Paraclinique** : imagerie, histologie +++
+
+### 2. Diagnostic différentiel
+
+#### 2.1. Cancer secondaire des os
+- **Types** : cancers ostéophiles (prostate, rein, sein, thyroïde…)
+- **Signes** : douleurs osseuses, AEG, signes en rapport avec la tumeur primitive
+- **Complications** : fracture pathologique, tassement vertébral, hypercalcémie maligne
+- **Radiographie** : images d’ostéolyse ou d’ostéocondensation ou mixtes
+- **Scintigraphie osseuse au Technétium** : cartographie des lésions métastatiques osseuses qui se traduisent sous forme d’un spot d’hyperfixation
+
+#### 2.2. Tumeurs osseuses bénignes
+- **Types** : ostéochondrome, ostéome ostéoïde, fibrome non ossifiant, chondrome, kyste essentiel
+- **Signes** : en fonction de la tumeur
+- **Radiographie** : ostéolyse à contours nets, corticale intacte, liseré de sclérose
+- **Histologie** : pose le diagnostic
+
+#### 2.3. Autres
+- Ostéite
+- Ostéomyélite chronique
+
+### 3. Diagnostic étiologique (facteurs étiologiques)
+- Prédisposition génétique : mutations germinales des gènes suppresseurs de tumeur (RB1, TP53)
+- Expositions aux radiations
+- Tumeur bénigne préexistante isolée ou dans le cadre d’un syndrome : maladie des exostoses multiples, enchondromatose multiple (maladie d’Ollier)
+- Affections osseuses : maladie osseuse de Paget, dysplasie fibreuse, ostéogenèse imparfaite
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Enlever la tumeur
+- Éviter / traiter les complications
+
+### 2. Moyens
+
+#### 2.1. Bilan préthérapeutique
+- **Bilan pré-opératoire** : hémostase (TP, TCA), pré-transfusionnel (GSRh, RAI), VPA
+- **Bilan pré-radio/chimiothérapie** : NFS, VS, CRP, bilan hépatique et rénal, calcémie-phosphorémie, ECG, bilan nutritionnel (protide, albumine)
+
+#### 2.2. Méthodes thérapeutiques
+- **Méthodes spécifiques**
+  - **Chimiothérapie**
+    - Néoadjuvante ou adjuvante
+    - Molécules : platine, cyclophosphamide, méthotrexate
+  - **Radiothérapie**
+  - **Chirurgie** : exérèse en monobloc la plus conservatrice possible, par le chirurgien ayant fait la biopsie, avec exérèse de la voie d’abord + geste de reconstruction secondaire
+- **Méthodes non spécifiques** : soins de support, rééducation, kinésithérapie
+
+### 3. Indications
+
+→ **Le choix thérapeutique se décidera en réunion de concertation pluridisciplinaire**
+
+- **Ostéosarcome**
+  - Chirurgie d’exérèse large
+  - Polychimiothérapie : néo-adjuvante et adjuvante
+- **Sarcome d’Ewing** : exérèse complète + polychimiothérapie néoadjuvante et adjuvante ± radiothérapie (si inextirpable)
+- **Chondrosarcome** : exérèse monobloc large (le traitement est exclusivement chirurgical)
+
+*Lire : KB ECN +++, cours fac 2019 ou 2020*

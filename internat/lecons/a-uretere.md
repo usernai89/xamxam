@@ -1,88 +1,127 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A4 URETERES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ANATOMIE DESCRIPTIVE
-  II.1- Origine
-  II.2- Trajet et portions
-  II.3- Terminaison
-  II.4- Dimensions et rétrécissements
-  II.5- Structure
-  II.6- Moyens de fixité
-III- RAPPORTS : PORTION PAR PORTION
-IV- VASCULARISATION ET INNERVATION
-V- APPLICATIONS CLINIQUES
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  1. Trajet d’ensemble – situation
+  2. Configuration externe
+  3. Structure
+  4. Fixité
+III. RAPPORTS
+  1. Uretère abdominal
+  2. Urètre pelvien
+IV. VASCULARISATION - INNERVATION
+  1. Artères
+  2. Veines : satellites des artères
+  3. Lymphatiques
+  4. Nerfs
+V. EXPLORATION
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-L'uretère est un ==conduit musculo-membraneux== pair et ==rétropéritonéal== qui conduit l'==urine== du ==pelvis rénal== (bassinet) à la ==vessie== par des ==contractions péristaltiques==.
-### I.2- Intérêt
-- Anatomique : long trajet lombaire puis pelvien, avec des ==rapports différents chez l'homme et chez la femme==.
-- Clinique : ==lithiase urétérale== et ==colique néphrétique==, ==bilharziose urinaire==, lésions lors de la ==chirurgie gynécologique== et colique.
+## I. INTRODUCTION
 
-## II- ANATOMIE DESCRIPTIVE
-### II.1- Origine
-À la ==jonction pyélo-urétérale==, en regard de ==L2==.
-### II.2- Trajet et portions
-- ==Portion lombaire== : verticale, sur le muscle psoas.
-- ==Portion iliaque== : il franchit le ==détroit supérieur== en croisant les ==vaisseaux iliaques==.
-- ==Portion pelvienne== : il descend le long de la paroi latérale du pelvis, puis se porte en avant et en dedans vers la base de la vessie.
-- ==Portion intramurale== : trajet ==oblique== dans la paroi vésicale (1,5 à 2 cm).
-### II.3- Terminaison
-Au ==méat urétéral== (ostium), à l'angle latéral du ==trigone vésical==.
-### II.4- Dimensions et rétrécissements
-- Longueur : ==25 à 30 cm== ; calibre : 3 à 5 mm.
-- Trois ==rétrécissements== : la ==jonction pyélo-urétérale==, le ==croisement des vaisseaux iliaques== et la ==jonction urétéro-vésicale== (le plus étroit). C'est là que s'arrêtent les calculs.
-### II.5- Structure
-Muqueuse à ==urothélium== (épithélium polymorphe), ==musculeuse== (longitudinale interne et circulaire externe), adventice qui contient les vaisseaux.
-### II.6- Moyens de fixité
-==Gaine urétérale==, ==adhérence au péritoine pariétal postérieur== (l'uretère suit le péritoine quand on le décolle), vaisseaux.
+### 1. Définition
 
-## III- RAPPORTS
-**Portion lombaire**
-- En arrière : le muscle ==psoas== et le ==nerf génito-fémoral== ; il se projette sur la radiographie le long des ==sommets des processus transverses== lombaires.
-- En avant : le ==péritoine pariétal postérieur== et les ==vaisseaux génitaux==, qui le croisent en avant.
-- À droite : D2 en haut, la racine du mésentère, les vaisseaux iléo-coliques, le cæcum et l'==appendice== ; en dedans, la ==veine cave inférieure==.
-- À gauche : les vaisseaux coliques gauches, la racine du ==mésocôlon sigmoïde== ; en dedans, l'==aorte==.
+Les uretères sont deux longs conduits musculo-membraneux, contractiles, qui conduisent l’urine sécrétée par le rein du bassinet à la vessie
 
-**Portion iliaque** : à droite, il croise l'==artère iliaque externe== ; à gauche, la ==bifurcation de l'artère iliaque commune==.
+### 2. Intérêt
+- **Physiologique** : transit des urines grâce à leur activité péristaltique
+- **Anatomo-chirurgicale** : souvent lésés au cours de la chirurgie pelvienne, ils présentent d’importants rapports sur tout son trajet
+- ==Pathologies== fréquentes (sténoses, malformations, lithiases)
+- **Exploration** : Urétéroscopie, UIV, UPR, Pyélographie descendante…
 
-**Portion pelvienne**
-- Chez l'homme : en avant des vaisseaux iliaques internes, puis ==croisé par le canal déférent==, il atteint la vessie au-dessus de la ==vésicule séminale==.
-- Chez la femme : il limite en arrière la ==fossette ovarienne==, chemine dans la base du ==ligament large== (paramètre), où il est ==croisé en avant par l'artère utérine==, à environ ==1,5 cm du col utérin==, près du cul-de-sac vaginal latéral ; puis il passe en avant du vagin.
+## II. ANATOMIE DESCRIPTIVE
 
-## IV- VASCULARISATION ET INNERVATION
-- Artères ==étagées== : rénales, génitales, aorte, iliaques, ==vésicales inférieures== et ==utérines== ; elles forment un réseau longitudinal dans l'adventice. Il faut ==respecter sa gaine== en chirurgie (risque de nécrose et de fistule).
-- Veines satellites ; lymphatiques vers les nœuds lombaires et iliaques.
-- Nerfs : plexus rénal, aortique et hypogastrique ; la douleur irradie vers les ==organes génitaux externes==.
+### 1. Trajet d’ensemble – situation
+- **Origine** : fait suite à la partie inférieure du bassinet en regard de L2, se rétrécit ensuite progressivement
+- **Trajet** : Bien individualisé sur une UIV, il comporte plusieurs parties
+  - **Partie abdominale**
+    - **Lombaire** : quasi vertical, un peu oblique vers la ligne médiane
+    - **Iliaque** : verticalement descendante jusqu’au détroit supérieur
+  - ==Partie pelvienne== avec 3 segments
+    - **Segment pariétal** : appliqué contre la paroi pelvienne, jusqu’à l’épine iliaque
+    - **Segment viscéral** : traversant la cavité pelvienne
+    - **Segment vésical** : cheminant au travers de la paroi vésicale
+- **Terminaison** : l’uretère s’ouvre dans la vessie, au niveau de l’ostium de l’uretère (méat urétéral)
 
-## V- APPLICATIONS CLINIQUES
-- ==Colique néphrétique== : douleur lombaire brutale irradiant vers la fosse iliaque et les organes génitaux, agitation, ==hématurie== ; calcul bloqué à un rétrécissement.
-- Formes graves : ==pyélonéphrite obstructive== (drainage en urgence), ==anurie== sur rein unique.
-- ==Syndrome de la jonction pyélo-urétérale==, ==reflux vésico-urétéral==, méga-uretère, duplicité urétérale.
-- ==Bilharziose urinaire== : sténoses, calcifications, ==urétéro-hydronéphrose== (fréquente au Sénégal).
-- ==Lésions iatrogènes== : ==hystérectomie== (au croisement de l'artère utérine), chirurgie colique et vasculaire ; ==fistule urétéro-vaginale==.
-- Exploration : ==échographie== (dilatation des cavités), ==uroscanner==, urétéroscopie, sonde double J.
+### 2. Configuration externe
+- **Morphologie** : long conduit blanchâtre, reconnaissable grâce à ses ondulations péristaltiques
 
-## VI- CONCLUSION
-Conduit long, mince et fragile, l'uretère croise les vaisseaux iliaques et l'artère utérine : ces rapports expliquent les calculs bloqués et les plaies chirurgicales.
+**AC** : *uretère non visible sur tout son trajet à l’IUV*
 
-@@explications
-## L'idée en mots simples
-L'uretère est un petit tuyau de 25 cm qui descend du rein à la vessie, collé contre le dos puis contre la paroi du bassin. Il pousse l'urine par vagues. Un calcul qui s'y bloque le distend et provoque la colique néphrétique.
+- **Dimensions moyennes**
+  - **Longueur** : 24 à 32 cm
+    - **Partie abdominale** : 12 à 14 cm
+    - **Partie pelvienne** : 12 à 18 cm
+  - **Calibre** : 3 à 5 mm, avec 3 rétrécissements : à l’origine, en regard du détroit supérieur, à l’entrée de la vessie
 
-## Retenir le rapport avec l'artère utérine
-« L'eau passe sous le pont » : l'uretère (l'eau) passe sous l'artère utérine (le pont), à 1,5 cm du col. C'est là qu'on le coupe ou qu'on le lie par erreur pendant une hystérectomie.
+**AC** : *montée de sonde urétrale peut être rendue difficile* & *Les calculs de moins de 5 mm peuvent être éliminés spontanément*
 
-## Retenir les trois rétrécissements
-Le départ (jonction pyélo-urétérale), le passage du bord du bassin (vaisseaux iliaques), l'arrivée dans la vessie (le plus étroit).
+- **Anomalies** : agénésie, bifidité, duplicité, uretère borgne, abouchements ectopiques
 
-## Les pièges
-- Chez l'homme, c'est le canal déférent qui croise l'uretère ; chez la femme, l'artère utérine.
-- Une colique néphrétique avec fièvre est une urgence : il faut drainer l'urine infectée.
-- La douleur irradiée aux bourses ou aux grandes lèvres vient du nerf génito-fémoral.
+### 3. Structure
 
-## Lien avec tes cours
-L2 S4 · Anatomie (organes du tronc et du pelvis) : « Uretères » ; L3 S5 · Sémiologie néphrologique : « Œdème de type rénal, colique néphrétique, autres douleurs » ; M2 S10 · Urologie : « Lithiase urinaire », « Bilharziose urogénitale ».
+3 tuniques superposées de dehors en dedans
+
+- **Adventice** : conjonctivo-élastique où cheminent vaisseaux et nerfs
+
+**AC** : *risque de dévascularisation lors de sa libération*
+
+- **Musculeuse** : lisse avec 2 couches : externe circulaire, interne longitudinale
+- **Muqueuse** : lisse, gris rosé, en continuité avec celle de la vessie
+
+### 4. Fixité
+
+L’uretère est relativement mobile, maintenue en place par ses deux extrémités, son adhérence à la face postérieure du péritoine pariétal postérieur (PPP), ses adhérences au bord médial de l’extrémité inférieure du rein
+
+## III. RAPPORTS
+
+### 1. Uretère abdominal
+- ==En dehors== de haut en bas : pôle inférieur du rein, colon, bord interne du psoas
+- **En dedans**
+  - À droite : VCI, veine iliaque primitive, veine et artère iliaques externes
+  - À gauche : aorte abdominale, artère iliaque primitive gauche
+- **En avant**
+  - Vaisseaux génitaux, et péritoine pariétal
+  - Duodéno-pancréas et son fascia de Treitz
+  - Fascia de Toldt droit et gauche
+  - Colon sigmoïde et son méso à gauche
+- **En arrière**
+  - Apophyses transverses des 3ème, 4ème et 5ème vertèbre lombaire
+  - Plexus nerveux lombo-sacré avec nerf génito-crural (rapport immédiat)
+  - Muscle psoas et son aponévrose (fascia iliaca)
+
+### 2. Urètre pelvien
+- **Chez l’homme**
+  - **Portion pariétale** : paroi pelvienne, vaisseaux iliaques internes et leurs branches, péritoine pariétal, et rectum par l’intermédiaire du CDS pararectal de Waldeyer
+  - **Portion viscérale** : artère génito-vésicale (rapport intime), rectum, vésicule séminale, bas fond vésical, canal déférent, diaphragme pelvien et base de la prostate
+  - **Segment vésical** : pénètre dans la vessie à 2 cm de la ligne médiane, et échange avec elle de nombreuses fibres musculaires
+- **Chez la femme**
+  - ==Portion pariétale== (rétro-ligamentaire) : paroi pelvienne, vaisseaux iliaques internes et leurs branches, péritoine pariétal, et rectum par l’intermédiaire du CDS pararectal de Waldeyer
+  - ==Portion viscérale== (sous-ligamentaire) : artère utérine, vagin, bas fond vésical
+  - **Segment vésical** : (mêmes rapports que chez l’homme)
+
+## IV. VASCULARISATION - INNERVATION
+
+### 1. Artères
+- **Artères uretériques antéro-supérieure et postéro-supérieure** : naissent de l’artère rénale
+- **Artère uretérique intermédiaire** : nait de l’artère génitale (testiculaire ou ovarique)
+- **Artère uretérique moyenne** : nait de l’artère iliaque commune
+- **Artère uretérique inférieure** : nait de l’artère utérine, ou artère du canal déférent
+
+### 2. Veines : satellites des artères
+
+### 3. Lymphatiques
+
+se drainent de haut en bas vers les ganglions latéro-aortiques, iliaques primitifs, et hypogastriques
+
+### 4. Nerfs
+- Les nerfs de l’uretère accompagnent les artères et viennent des plexus : rénal, spermatique, hypogastrique
+- Ils contiennent des neurofibres sympathiques et parasympathiques
+
+## V. EXPLORATION
+
+Urétéroscopie, UIV, UPR, Pyélographie descendante, Sondes urétérales

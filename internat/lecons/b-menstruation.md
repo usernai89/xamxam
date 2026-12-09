@@ -1,93 +1,148 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B4 PHYSIOLOGIE DE LA MENSTRUATION » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- CARACTÈRES DE LA MENSTRUATION
-III- MODIFICATIONS CYCLIQUES DE L'ENDOMÈTRE
-  III.1- Phase proliférative
-  III.2- Phase sécrétoire
-  III.3- Phase menstruelle : mécanisme vasculaire
-IV- LE CYCLE OVARIEN
-  IV.1- Phase folliculaire
-  IV.2- Ovulation
-  IV.3- Phase lutéale
-V- RÉGULATION
-  V.1- Axe hypothalamo-hypophyso-ovarien
-  V.2- Rétrocontrôles
-  V.3- La menstruation au cours de la vie génitale
-VI- EXPLORATION ET APPLICATIONS
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. CARACTÈRES GÉNÉRAUX DE LA MENSTRUATION
+  1. Rythme
+  2. Durée
+  3. Flux menstruel
+III. MODIFICATIONS CYCLIQUES OBSERVÉES
+  1. Le cycle utérin
+    1.1. Phase de prolifération (phase post menstruelle)
+    1.2. Phase sécrétoire ou lutéale (phase prémenstruelle)
+    1.3. Phase menstruelle
+  2. Cycle ovarien
+    2.1. Phase folliculinique
+    2.2. Ovulation
+    2.3. Phase lutéale
+  3. Autres modifications au cours du cycle menstruel
+IV. RÉGULATION DE LA MENSTRUATION
+  1. Du 1er au 12ème jour
+  2. Du 13ème au 14ème jour
+  3. Du 15ème au 28ème jour
+V. APPLICATIONS
+  1. Application pathologique
+  2. Applications thérapeutiques
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Menstruation== (règles) : écoulement sanguin d'origine utérine, ==périodique==, dû à la ==desquamation de la couche fonctionnelle de l'endomètre== en l'absence de fécondation.
-- Elle marque le ==1er jour du cycle menstruel==.
-### I.2- Intérêt
-- Témoin du bon fonctionnement de l'==axe hypothalamo-hypophyso-ovarien==.
-- Clinique : ==aménorrhées==, ménorragies, ==contraception==, ==infertilité==.
+## I. INTRODUCTION
 
-## II- CARACTÈRES DE LA MENSTRUATION
-- Rythme : cycle de ==28 jours== en moyenne (21 à 35 jours).
-- Durée : ==3 à 7 jours==.
-- Volume : environ ==30 à 80 mL== ; sang ==incoagulable== (fibrinolyse locale), mêlé de débris d'endomètre.
-- Apparition à la ==ménarche== (puberté), arrêt à la ==ménopause==.
+### 1. Définition
 
-## III- MODIFICATIONS CYCLIQUES DE L'ENDOMÈTRE
-### III.1- Phase proliférative (J5 à J14)
-- Sous l'effet des ==œstrogènes== : régénération et épaississement de l'endomètre à partir de la couche basale, glandes droites, multiplication des artères spiralées.
-### III.2- Phase sécrétoire (J15 à J28)
-- Sous l'effet de la ==progestérone== (corps jaune) : glandes tortueuses chargées de ==glycogène==, œdème du stroma : endomètre ==prêt pour la nidation==.
-### III.3- Phase menstruelle : mécanisme vasculaire
-- En l'absence de fécondation, ==régression du corps jaune== → ==chute brutale de la progestérone et des œstrogènes==.
-- ==Vasoconstriction des artères spiralées== (prostaglandines) → ==ischémie== et nécrose de la couche fonctionnelle → rupture des vaisseaux, ==desquamation== et saignement.
-- Arrêt du flux : contraction des vaisseaux, coagulation locale, ==régénération== de l'endomètre sous l'effet des œstrogènes du cycle suivant.
+Processus physiologiques se déroulant de façon cyclique chez la femme, intégrant l’axe hypothalamo-hypophyso-ovarien, avec écoulement cyclique de sang et tissus d’origine utérine chez la femme de la puberté à la ménopause (en l’absence de grossesse)
 
-## IV- LE CYCLE OVARIEN
-### IV.1- Phase folliculaire
-- Sous l'action de la ==FSH== : croissance de plusieurs follicules, sélection d'un ==follicule dominant== qui sécrète des ==œstrogènes== (œstradiol) croissants.
-### IV.2- Ovulation (vers J14)
-- Les œstrogènes élevés exercent un ==rétrocontrôle positif== → ==pic de LH== → rupture du follicule et ==expulsion de l'ovocyte== environ 36 h plus tard.
-### IV.3- Phase lutéale (14 jours, durée fixe)
-- Le follicule rompu devient le ==corps jaune==, qui sécrète ==progestérone== et œstrogènes.
-- Sans fécondation, il régresse en 14 jours ; en cas de grossesse, il est maintenu par l'==hCG==.
+### 2. Intérêt
+- **Physiologique** : étude de l’intégrité de l’axe hypothalamo-hypophyso-ovarien
+- **Pathologique** : troubles du cycle menstruel
+- **Thérapeutique** : contraception hormonale
+- **Exploration** : biopsie de l’endomètre, recueil du flux par cape cervicale
 
-## V- RÉGULATION
-### V.1- Axe hypothalamo-hypophyso-ovarien
-- ==GnRH== hypothalamique ==pulsatile== → ==FSH et LH== hypophysaires → hormones ovariennes.
-### V.2- Rétrocontrôles
-- ==Négatif== des œstrogènes et de la progestérone sur la GnRH et les gonadotrophines ; ==inhibine== sur la FSH.
-- ==Positif== des œstrogènes en fin de phase folliculaire : pic de LH.
-- Facteurs nerveux : ==stress==, émotions, amaigrissement peuvent suspendre le cycle.
-### V.3- Au cours de la vie génitale
-- ==Puberté== : réactivation de la GnRH pulsatile ; premiers cycles souvent sans ovulation.
-- ==Grossesse== et ==allaitement== : aménorrhée physiologique (prolactine).
-- ==Ménopause== : épuisement des follicules, ==FSH élevée==, œstrogènes bas.
+## II. CARACTÈRES GÉNÉRAUX DE LA MENSTRUATION
 
-## VI- EXPLORATION ET APPLICATIONS
-- Exploration : ==courbe de température== (élévation de 0,5 °C après l'ovulation, effet de la progestérone), dosages hormonaux (FSH, LH, œstradiol, ==progestérone== en J21-J22), échographie pelvienne, biopsie d'endomètre.
-- ==Aménorrhées== : primaires ou secondaires ; ==éliminer d'abord une grossesse== ; causes hypothalamiques, hypophysaires (prolactinome), ovariennes (==syndrome des ovaires polykystiques==, insuffisance ovarienne), utérines (synéchies).
-- ==Contraception œstroprogestative== : bloque l'ovulation par rétrocontrôle négatif ; hémorragies de privation.
-- Ménorragies (fibromes), dysménorrhée (prostaglandines : traitement par ==AINS==).
+### 1. Rythme
 
-## VII- CONCLUSION
-- La menstruation résulte de la chute des hormones du corps jaune en l'absence de grossesse ; elle est réglée par l'axe hypothalamo-hypophyso-ovarien.
-- Son étude fonde la prise en charge des aménorrhées et la contraception.
+l’intervalle entre 2 menstruations est de 25 à 31 jours (28 jours en moyenne)
 
-@@explications
-## L'idée en mots simples
-Chaque mois, l'utérus prépare un « nid » pour un éventuel embryon. Si aucun œuf ne s'implante, le corps jaune de l'ovaire s'arrête, les hormones chutent, les petites artères du nid se ferment et le nid se détache : ce sont les règles.
+### 2. Durée
 
-## Le cycle en une ligne
-FSH → follicule → œstrogènes → pic de LH → ovulation → corps jaune → progestérone → chute → règles.
+en moyenne 3 à 6 jours (maximale le 2ème jour)
 
-## Pourquoi la phase lutéale dure toujours 14 jours
-C'est la durée de vie du corps jaune. Ce qui varie d'une femme à l'autre, c'est la phase folliculaire : l'ovulation a lieu 14 jours avant les règles suivantes, pas forcément au 14e jour.
+### 3. Flux menstruel
+- Liquide hématique contenant 3/4 de sang et 1/4 d’eau, incoagulable, renfermant du mucus, des débris endométriaux nécrosés, des cellules vaginales
+- L’écoulement menstruel est évalué à 50 g environ
+- Le cycle menstruel est interrompu par la gestation et la lactation
 
-## Les pièges
-- Devant toute aménorrhée chez une femme en âge de procréer : test de grossesse d'abord.
-- Le pic de LH vient d'un rétrocontrôle positif des œstrogènes, exception au freinage habituel.
-- La température monte après l'ovulation, pas avant.
+## III. MODIFICATIONS CYCLIQUES OBSERVÉES
 
-## Lien avec tes cours
-L2 S4 · Physiologie : « Reproduction » ; M2 S10 · Gynécologie : « Aménorrhées », « Troubles du cycle et des règles », « Contraception ».
+### 1. Le cycle utérin
+
+#### 1.1. Phase de prolifération (phase post menstruelle)
+- Sous la dépendance des œstrogènes
+- Environ du 5ème au 14ème jour
+- Épaississement de l’endomètre par mitoses multiples des cellules basales, l’épaisseur de l’endomètre passe de 1mm à 3mm vers le 14ème jour du cycle
+- Les glandes en tubes droits se forment mais sont non sécrétantes
+- Les capillaires sanguins apparaissent
+
+#### 1.2. Phase sécrétoire ou lutéale (phase prémenstruelle)
+- Sous la dépendance de la sécrétion œstroprogestative (synergie de simultanéité)
+- Débute après l’ovulation, vers le 14ème jour et va jusqu’au 28ème jour
+- Épaississement maximal de l’endomètre (5-7mm) vers le 21ème jour du cycle
+- Les glandes deviennent plus profondes, ramifiées et contournées → dentelle utérine, elles sécrètent un mucus riche en glycogène
+- Les capillaires se spiralisent
+
+#### 1.3. Phase menstruelle
+- Environ du 1er au 5ème jour du cycle
+- Clivage ischémique de la muqueuse, respectant la couche basale par vasoconstriction artères spiralées, et mise en jeu de shunts artérioveineux
+- La couche superficielle est éliminée, y compris les artères spiralées
+- Cette couche superficielle va se reconstituer au cours du cycle suivant, à partir des éléments de la couche profonde, au niveau des tubes glandulaires
+
+### 2. Cycle ovarien
+
+#### 2.1. Phase folliculinique
+
+Elle est caractérisée par la croissance des follicules tertiaires et la maturation d’un seul follicule appelé follicule de De Graff (follicule mûr) ; les autres follicules tertiaires dégénèrent par atrésie folliculaire
+
+#### 2.2. Ovulation
+- Vers le 13ème jour du cycle, le cumulus oophorus est rompu, l’ovocyte I reprend sa division réductionnelle et donne l’ovocyte II qui commence sa division équationnelle mais reste bloqué en métaphase II
+- Vers le 14ème jour du cycle le follicule mûr est rompu, et l’ovocyte II en métaphase II est expulsé entouré de la zone pellucide et de la corona radiata
+
+#### 2.3. Phase lutéale
+- De durée constante, toujours égale à 14 jours
+- Durant cette phase, la partie restante du follicule est transformée en corps jaune
+- En l’absence de fécondation, le corps jaune se transforme en corps blanc qui dégénère
+
+### 3. Autres modifications au cours du cycle menstruel
+- **Myomètre** : contraction rythmique durant la phase pré ovulatoire, silence utérin en phase post ovulatoire
+- **Température** : < 37 o C durant la phase pré ovulatoire, > 37 o C durant la phase post ovulatoire
+- **Glaire cervicale** : filante, à mailles lâches, et perméable durant la période ovulatoire, non filante, acide, à mailles serrées, imperméable en dehors de la phase ovulatoire
+
+## IV. RÉGULATION DE LA MENSTRUATION
+
+### 1. Du 1er au 12ème jour
+
+Au début de chaque cycle, le taux élevé de la FSH assure la croissance et la maturation folliculaire, et active la sécrétion des œstrogènes en faible dose, les œstrogènes sécrétés par les follicules en évolution exercent un RC – sur le CHH, d’où une diminution de la sécrétion de FSH provoquant l’atrésie folliculaire, et la maturation d’un seul follicule (dominant) vers ème le 13 jour
+
+Pendant cette période, la faible dose d’œstrogènes agit
+
+- **Sur l’endomètre** : assurer la prolifération, et sensibiliser les cellules de l’endomètre à l’action de la progestérone (synergie de succession)
+- **Le myomètre** : assurer sa contraction
+- ==La glaire cervicale== pour donner une glaire non filante, dense, et imperméable
+
+### 2. Du 13ème au 14ème jour
+
+Vers le 13ème jour du cycle, le follicule mûr augmente brutalement et considérablement sa sécrétion en œstrogènes (pic de sécrétion) ; cette forte dose d’œstrogènes exerce un RC + sur le CHH, d’où la décharge de FSH, et le pic de LH responsable de l’ovulation
+
+Pendant ce temps, le pic d’œstrogènes agit sur la glaire cervicale, pour donner une glaire filante, à mailles lâches, et perméable aux spermatozoïdes
+
+### 3. Du 15ème au 28ème jour
+
+La LH agit sur le corps jaune, assure sa croissance et active la sécrétion des œstrogènes et de la progestérone ; ces hormones exercent un RC – sur le CHH d’où les faibles taux de gonadostimulines durant la phase lutéale
+
+Pendant ce temps, la progestérone agit sur
+
+- **Endomètre** : formation de la dentelle utérine
+- **Myomètre** : silence utérin
+- **Glaire cervicale** : non filante, dense, et imperméable
+- **Le centre thermorégulateur** : augmenter la température corporelle
+
+À partir de J21, le corps jaune commence à régresser, d’où la chute du taux des hormones ovariennes responsable de la menstruation. À la fin du cycle, le corps jaune dégénère et le taux de la progestérone s’annule, d’où la levée du RC – exercé sur le CHH provoquant une augmentation du taux de FSH responsable du recrutement folliculaire en début de cycle
+
+## V. APPLICATIONS
+
+### 1. Application pathologique
+- **Troubles des règles**
+  - **Abondance** : polyménorrhée/ oligoménorrhée
+  - **Durée** : hyperménorrhée/ hypoménorrhée
+  - **Rythme** : pollakiménorrhée, spanioménorrhée
+  - **Dysménorrhées**
+- **Troubles du cycle**
+  - **Aménorrhée** : primaire/ secondaire
+  - **Métrorragies**
+  - **Syndrome prémenstruel**
+
+### 2. Applications thérapeutiques
+- Contraception hormonale
+- Traitement hormonal de la ménopause

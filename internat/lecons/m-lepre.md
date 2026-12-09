@@ -1,96 +1,212 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M3 I LEPRE ou MALADIE DE HANSEN » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Épidémiologie et classification
-II- SIGNES
-  II.1- Lèpre indéterminée
-  II.2- Lèpre tuberculoïde
-  II.3- Lèpre lépromateuse
-  II.4- Formes intermédiaires et états réactionnels
-III- DIAGNOSTIC
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Lèpre lépromateuse lépromateuse
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Lèpre tuberculoïde (TT)
+    2. Lèpres borderline
+    3. Lèpre indéterminée (I)
+    4. Formes particulières de lèpre
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+  2. Traitement préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Lèpre== (maladie de Hansen) : maladie infectieuse ==chronique== due à ==Mycobacterium leprae== (bacille de Hansen), à tropisme ==cutané== et ==nerveux périphérique==.
-### I.2- Intérêt
-- Maladie tropicale négligée, en recul grâce à la ==polychimiothérapie== gratuite ; des cas persistent (Sénégal : villages de reclassement).
-- Gravité liée aux ==atteintes nerveuses== : ==infirmités== et mutilations ; ==stigmatisation==.
-- Diagnostic ==clinique== ; guérison possible sans séquelle si traitement ==précoce==.
-### I.3- Épidémiologie et classification
-- Bacille ==acido-alcoolo-résistant==, intracellulaire (macrophages, cellules de Schwann), ==non cultivable== ; réservoir humain ; transmission ==aérienne== (sécrétions nasales des formes multibacillaires), contacts ==étroits et prolongés== ; incubation de plusieurs ==années== ; contagiosité faible.
-- L'expression dépend de l'==immunité cellulaire== :
-  - forte : forme ==tuberculoïde== (peu de bacilles) ;
-  - nulle : forme ==lépromateuse== (très nombreux bacilles) ;
-  - entre les deux : formes ==borderline== (classification de ==Ridley et Jopling==).
-- Classification OMS (pour traiter) : ==paucibacillaire== (1 à 5 lésions) ; ==multibacillaire== (plus de 5 lésions, ou atteinte nerveuse, ou frottis positif).
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- Lèpre indéterminée (début)
-- Une ou quelques ==macules hypochromiques== (ou érythémateuses), à limites floues, avec ==troubles de la sensibilité== discrets ; guérison spontanée ou évolution vers une forme polaire.
-### II.2- Lèpre tuberculoïde
-- Lésions cutanées ==peu nombreuses==, ==asymétriques== : grandes plaques ==hypochromiques==, à ==bordure nette== et surélevée, sèches (anhidrose), alopéciques, ==anesthésiques== (tact, chaleur, douleur).
-- ==Névrite hypertrophique== : gros nerfs palpables (==ulnaire== au coude, ==fibulaire commun==, médian, tibial postérieur, plexus cervical superficiel), douloureux, avec déficit :
-  - ==sensitif== : anesthésie des extrémités (brûlures et plaies indolores) ;
-  - ==moteur== : ==griffe ulnaire==, main de singe, ==steppage==, lagophtalmie ;
-  - ==trophique== : ==maux perforants plantaires==, ostéolyse, mutilations.
-- Frottis ==négatifs== ; non contagieuse.
-### II.3- Lèpre lépromateuse
-- Lésions cutanées ==nombreuses==, ==bilatérales et symétriques== : macules floues puis ==lépromes== (nodules et papules infiltrés, cuivrés) ; infiltration diffuse du visage (==faciès léonin==), des oreilles, ==chute de la queue des sourcils== (madarose).
-- Atteinte ==muqueuse== : ==rhinite== chronique, épistaxis, effondrement de la cloison (nez en lorgnette), atteinte laryngée.
-- Atteinte ==oculaire== (kératite, iritis : cécité), ==testiculaire== (stérilité, gynécomastie), osseuse.
-- Atteinte nerveuse ==tardive==, symétrique (anesthésie en gants et chaussettes).
-- Frottis ==très positifs== (globi) ; forme ==contagieuse==.
-### II.4- Formes intermédiaires et états réactionnels
-- Formes ==borderline== : instables, atteinte nerveuse sévère.
-- ==Réactions lépreuses== (urgences) :
-  - ==type 1== (==réaction de réversion==, formes borderline) : lésions qui deviennent inflammatoires, ==névrite aiguë== avec risque de ==paralysie== ;
-  - ==type 2== (==érythème noueux lépreux==, forme lépromateuse) : nodules dermo-hypodermiques douloureux, fièvre, arthrites, névrite, orchite, iridocyclite, glomérulonéphrite.
+### 1. Définition
 
-## III- DIAGNOSTIC
-- Positif : un des trois ==signes cardinaux== :
-  - ==lésion cutanée hypochromique ou rougeâtre avec perte de sensibilité== ;
-  - ==hypertrophie d'un nerf périphérique== avec déficit ;
-  - ==bacilles acido-alcoolo-résistants== au ==frottis cutané== (suc dermique des lobes d'oreille, lésions ; mucus nasal ; coloration de Ziehl-Neelsen ; ==index bactériologique==).
-- Aide : ==biopsie cutanée== (granulome tuberculoïde ou infiltrat de cellules de Virchow), PCR.
-- Différentiel : dermatoses hypochromiques (==pityriasis versicolor==, ==vitiligo==, eczématides, dartres), ==mycoses==, sarcoïdose, lupus, leishmaniose, syphilis, maladie de Kaposi ; neuropathies (diabète, alcool, syringomyélie).
+Maladie infectieuse chronique non immunisante due à Mycobacterium leprae (ou bacille de Hansen), BAAR à tropisme cutané et nerveux périphérique avec une expression clinique polymorphe liée à l’état immunitaire du malade
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Guérir== le malade, ==interrompre la transmission==, ==prévenir et traiter les infirmités==, réinsérer.
-### IV.2- Moyens
-- ==Polychimiothérapie OMS== (plaquettes gratuites) : ==rifampicine== (600 mg une fois par mois, supervisée), ==clofazimine== (300 mg par mois supervisée + 50 mg par jour), ==dapsone== (100 mg par jour).
-- Réactions : ==corticoïdes== (prednisone 1 mg/kg, décroissance lente sur plusieurs mois) ; ==thalidomide== (érythème noueux lépreux ; contraception stricte), clofazimine à forte dose ; repos, attelles.
-- ==Prévention des infirmités== : éducation (inspection quotidienne des mains et des pieds, protection contre les brûlures), chaussures adaptées, soins des maux perforants, kinésithérapie ; ==chirurgie== (décompression nerveuse, transferts tendineux, correction des griffes).
-### IV.3- Indications
-- ==Paucibacillaire== : trithérapie ==6 mois==.
-- ==Multibacillaire== : trithérapie ==12 mois==.
-- Réaction avec névrite : corticoïdes en urgence, sans arrêter la polychimiothérapie.
-### IV.4- Prévention
-- ==Dépistage précoce== et traitement des malades ; examen des ==contacts== ; ==rifampicine en dose unique== aux contacts (chimioprophylaxie) ; BCG (protection partielle) ; lutte contre la stigmatisation.
+### 2. Intérêt
+- **Épidémiologique** : répartition et incidence variables
+- **Diagnostique** : polymorphisme clinique, dépistage précoce
+- **Pronostique** : fonctionnel, esthétique
+- **Thérapeutique** : poly chimiothérapie anti lépreuse +++
 
-## V- CONCLUSION
-- La lèpre est une infection chronique de la peau et des nerfs : toute tache claire insensible et tout gros nerf doivent y faire penser.
-- La polychimiothérapie guérit ; le dépistage précoce et la prise en charge des réactions évitent les infirmités.
+## II. SIGNES
 
-@@explications
-## L'idée en mots simples
-Le bacille de la lèpre aime la peau et les nerfs. Si les défenses sont fortes, il y a peu de taches mais les nerfs sont vite abîmés (forme tuberculoïde). Si les défenses sont nulles, les bacilles pullulent partout (forme lépromateuse, contagieuse).
+### A. TDD : Lèpre lépromateuse lépromateuse
 
-## Le test au lit du malade
-Une tache plus claire que la peau : on teste la sensibilité avec un coton et une pointe. Si le malade ne sent pas : lèpre jusqu'à preuve du contraire.
+#### 1. Signes cliniques
+- **Lésions cutanées**
+  - **Types** : ==macules== à limites floues, et infiltrées → ==papulo-nodules appelés lépromes==, de taille variable, isolés ou confluents → infiltration diffuse provoquant au niveau du visage le classique ==faciès léonin==
+  - **Topographie** : bilatérale et symétrique, ubiquitaire, prédominant au niveau du visage (menton, lobules des oreilles, arcades des sourcils avec alopécie queue des sourcils), et des extrémités → ==aspect boudiné des doigts et orteils==
+  - **Nombre** : élevé (> 25)
+  - **Couleur** : hypochromiques (sur peau noire), érythémato-cuivrées (sur peau claire)
+- **Atteintes neurologiques** : névrite hypertrophique douloureuse, bilatérale et symétrique
+- **Atteinte ORL** : rhinite congestive, très bacillifère → risque de contagion ++
 
-## Les pièges
-- Un mal perforant plantaire n'est pas toujours diabétique.
-- Une lésion qui devient rouge et un nerf qui devient douloureux sous traitement : c'est une réaction, pas un échec ; corticoïdes en urgence pour sauver le nerf.
-- La thalidomide est interdite chez la femme pouvant être enceinte.
+#### 2. Signes paracliniques
+- **Test à la lépromine ou intradermoréaction de Mitsuda** : négative
+- **Bactériologie (bacilloscopie : recherche de BH)**
+  - **Prélèvement** : suc dermique, mucus nasal
+  - **Examen direct** : recherche de Mycobacterium leprae : bacilles acido-alcoolo-résistants (BAAR) colorés en rouge par méthode de Ziehl-Nielsen
+  - **Résultat** : fortement positive avec index bacillaire ==IB 5-6 +==, en ==globi==
+- **Histologie après biopsie cutanée** : granulome histiocytaire avec ==cellules de Virchow==, respectant une bande claire sous-épidermique (==bande de Unna==), atrophie épidermique, et présence de BH isolés ou en amas (==globi==) ; avec une disposition ==péricapillaire==, ==périnerveuse== et ==périanexielle== mais ==non destructeur==
 
-## Lien avec tes cours
-M2 S9 · Dermatologie : « Lèpre » ; M1 S7 · Traumatologie-orthopédie : « Lèpre : aspects orthopédiques » ; L3 S6 · Anatomie pathologique : « Inflammation lépreuse ».
+#### 3. Évolution
+
+##### 3.1. EDS
+- **Clinique** : examen dermatologique, neurologique, ORL, et complet
+- **Paraclinique** : bacilloscopie, bilan rénal
+
+##### 3.2. Modalités évolutives
+- **Atteinte muqueuse et viscérale**
+  - **ORL**
+    - Résorption atrophique des os du nez → déformations du nez « en selle »
+    - Ulcération/ perforation cloison nasale
+    - Laryngites, pharyngites, rhinites mucopurulentes
+  - **Atteinte oculaire** : blépharochalasis, kératite, lagophtalmie, uvéite
+  - **Autres** : foie, rate, ganglions, reins, poumons, glandes endocrines
+- **Évolution possible vers la lèpre BL**
+- **Évolution vers réaction type II** : érythème noueux lépreux : déclenché par infection, stress, médicaments
+  - **SF & SG** : AEG, fièvre, céphalées, arthromyalgies
+  - **Examen dermatologique** : nouures symétriques, rouges, chauds, douloureux
+  - **Atteinte nerveuse** : névrite hypertrophique bilatérale, symétrique, douloureuse
+  - **Atteinte viscérale** : rénale ++, articulaires (arthrite), oculaire, testiculaire
+
+### B. Formes cliniques
+
+#### 1. Lèpre tuberculoïde (TT)
+
+##### 1.1. Clinique
+- **Lésions cutanées** : ==types== : macules, ==topographie== : ubiquitaire, asymétrique, ==nombre== : peu nombreuses (1-5), ==couleur== : hypochromiques ou cuivrées
+- ==Atteintes nerveuses== (font toute la gravité de la lèpre TT +++) : troubles sensitifs (hypo ou anesthésie), névrite hypertrophique douloureuse
+
+##### 1.2. Paraclinique
+- **Test de Mitsuda** : positif
+- **Bacilloscopie** : négative
+- **Histologie** : granulome épithélioïde et gigantocellulaire sans nécrose caséeuse, péri nerveux, péri annexiel, péri vasculaire, ==au contact de la membrane basale==
+
+##### 1.3. Évolution : aggravation lésions neurologiques
+- ==Hypertrophie troncs nerveux== avec paralysie nerveuse : cubital (griffe), médian (main de singe), radial (paralysie radiale), sciatique poplité externe (steppage), tibial postérieur
+- **Troubles trophiques** : squames et amincissement de la peau, panaris, maux perforants plantaires d’évolution chronique et creusant souvent jusqu’à l’os avec risque de surinfection (tétanos)
+
+#### 2. Lèpres borderline
+
+##### 2.1. Types
+
+###### 2.1.1. Lèpre borderline tuberculoïde (BT)
+- **Clinique**
+  - **Lésions cutanées** : 10 - 20 plaques annulaires infiltrées ==asymétriques== + ==lésions satellites==
+  - **Atteinte nerveuse** : déficit sensitivomoteur, hypertrophie nerveuse
+- **Paraclinique**
+  - **Test à la lépromine** : ==positif==
+  - ==Bactériologie== ±
+  - **Histologie** : granulome épithélioïde avec rares Mycobacterium leprae, membrane basale respectée, présence de ==cellules de Langhans==
+
+###### 2.1.2. Lèpre borderline borderline (BB)
+- **Clinique**
+  - **Lésions cutanées** : > 25 plaques annulaires infiltrées ==asymétriques==, ==à bordure interne saillante, bordure externe floue==
+  - ==Atteintes nerveuses== ± : sensibilité normale ou diminuée, hypertrophie nerveuse
+- **Paraclinique**
+  - **Réaction de Mitsuda** : ==négative==
+  - **Bactériologie** : positive : ==IB 2-3+==
+  - **Histologie** : granulome épithélioïde avec ==bande de Unna==, présence de Mycobacterium leprae, ==absence de cellules de Langhans==
+
+###### 2.1.3. Lèpre borderline lépromateuse (BL)
+- **Clinique**
+  - **Lésions cutanées** : nombreux plaques, papules, nodules annulaires ou en arabesques, ==tendance à la symétrie==
+  - ==Atteintes nerveuses== ± : névrite hypertrophique, hypoesthésie ou sensibilité normale
+- **Paraclinique**
+  - **Test à la lépromine** : ==négatif==
+  - **Bactériologie** : positive (==IB 4+)== : nombreux Mycobacterium leprae mais ==pas en globi==
+  - **Histologie** : granulome épithélioïde avec bande de Unna, présence M. leprae
+
+##### 2.2. Évolution
+- **Réactions de réversion (d’inversion)** : IMC augmentée
+  - Il s’agit des formes interpolaires qui passent à versant à forte immunité (BL → BB → BT, BB → BT, BT → TT)
+  - **Facteurs déclenchants** : spontané, grossesse, infection…
+  - **Manifestations** : exacerbation des lésions préexistantes, avec dégâts neurologiques
+- **Réactions de dégradation**
+  - Signes généraux marqués et signes neurologiques discrets
+  - Atteinte oculaire, testiculaire
+  - IB passe de 2 à 6
+
+#### 3. Lèpre indéterminée (I)
+
+**Forme de début (passe souvent inaperçue), intérêt diagnostic et prise en charge précoces +++**
+
+- **Clinique**
+  - ==Lésions cutanées== ==discrètes et peu caractéristiques== : ==types== : macules, ==topographie== (visage, épaule, fesse), ==nombre== limité (1-3), ==couleur== : hypochromique
+  - **Atteinte nerveuse** : absente
+- **Paraclinique**
+  - **Bactériologie** : négative
+  - **Histologie** : infiltrat lympho-histiocytaire péri vasculaire, péri-annexiel, péri nerveux
+- **Évolution** : guérison (possible même sans traitement), stabilité, passage à une des formes
+
+#### 4. Formes particulières de lèpre
+
+lèpre nerveuse pure, lèpre histoïde de Wade, lèpre de Lucio
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Arguments épidémiologiques** : zone d’endémie, niveau socio-économique bas
+- **Arguments cliniques** : macules hypochromes, lépromes, troubles sensitifs (hypo ou anesthésie), gros nerfs
+- **Arguments paracliniques** : bactériologie, histologie
+
+### 2. Diagnostic différentiel
+- Devant lèpre indéterminée : Pityriasis versicolor, Vitiligo, Eczématides
+- Devant lèpres tuberculoïdes : Dermatophytie, Psoriasis, Sarcoïdose, Leishmaniose cutanée
+- Devant lèpre lépromateuse : Lymphomes, Sarcoïdose, Acné nodulo-kystique
+
+### 3. Diagnostic étiologique
+- **Agent pathogène** : Mycobacterium leprae ou bacille de Hansen : BAAR, coloré en rouge par méthode de Ziehl-Nielsen
+- **Réservoir** : Homme malade
+- **Transmission** : directe (voie aérienne ou peau lésée), indirecte (objet souillé) : rare
+- **Facteurs de transmission et de pathogénicité** : défense immunitaire (IMC), prédisposition génétique, promiscuité, malnutrition, affections intercurrentes
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Guérir la maladie, réinsertion sociale
+- Éviter / traiter les complications
+
+#### 1.2. Moyens
+- **Étiologiques** : rifampicine, clofazimine, dapsone
+- **Adjuvants**
+  - **Chirurgie** : décompression nerveuse (neurolyse), plasties et transferts de tendons, amputations de propreté, chirurgie ophtalmologique
+  - **Médicaux** : aspirine, AINS, corticoïdes, thalidomide
+- **Réinsertion sociale**
+
+#### 1.3. Indications
+- **Lèpres MB (multibacillaire) à IB de 1+ à 6+** : durée : 12 mois
+  - Rifampicine : 600 mg/mois (supervisé)
+  - Clofazimine : 300 mg/mois (supervisé)
+  - Clofazimine : 50 mg/j (autoadministré)
+  - Dapsone : 100 mg/j (autoadministré)
+- **Lèpres paucibacillaires (sans BH détectable)** : durée : 6 mois
+  - Rifampicine : 600 mg/mois (supervisé)
+  - Dapsone : 100 mg/j (autoadministré)
+
+**NB** : posologies âge dépendantes, doses plus faibles chez l’enfant
+
+- **États réactionnels**
+  - Réaction de réversion : aspirine, AINS, thalidomide
+  - Érythème noueux lépreux : thalidomide
+- **Séquelles** : chirurgie de réhabilitation
+
+### 2. Traitement préventif
+- **Primaire** : pas de vaccin
+- **Secondaire** : éducation pour la santé, chaussures adaptées
+
+*Lire : cours fac 2019 dermatologie, EMC, medecinetropicale.free.fr/cours/lèpre.pdf*

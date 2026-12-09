@@ -1,144 +1,246 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M3 I PALUDISME » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Épidémiologie : agent, vecteur, réservoir, transmission, sujets à risque
-  I.4- Cycle parasitaire et physiopathologie
-II- SIGNES
-  II.1- TDD : accès palustre simple à Plasmodium falciparum de l'adulte
-    II.1.1- Clinique : incubation, invasion, état
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-  II.2- Formes cliniques
-    II.2.1- Paludisme grave
-    II.2.2- Formes selon le terrain
-    II.2.3- Formes selon l'espèce, formes chroniques
-III- DIAGNOSTIC
-  III.1- Positif
-  III.2- Différentiel
-  III.3- Étiologique
-IV- TRAITEMENT
-  IV.1- Curatif : buts, moyens, indications, surveillance
-  IV.2- Préventif
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Accès intermittent palustre à P. falciparum de l’adulte jeune
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques de paludisme simple : accès de primo-invasion
+    2. Formes compliquées et formes graves du paludisme
+    3. Formes étiologiques
+    4. Formes selon le terrain
+    5. Formes associées
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+  2. Traitement préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-Le paludisme est une ==érythrocytopathie fébrile et hémolysante== due à la présence et à la multiplication dans le foie puis dans les hématies d'un ==hématozoaire du genre Plasmodium==, transmis à l'homme par la piqûre de l'==anophèle femelle==.
-### I.2- Intérêt
-- Épidémiologique : ==première endémie parasitaire mondiale==, ==problème de santé publique== en Afrique subsaharienne, où surviennent la grande majorité des cas et des décès.
-- Diagnostique : ==toute fièvre en zone d'endémie est un paludisme jusqu'à preuve du contraire== ; la confirmation parasitologique est obligatoire.
-- Pronostique : ==Plasmodium falciparum== est responsable des ==formes graves==, mortelles sans traitement : c'est une ==urgence==.
-- Thérapeutique : ==combinaisons à base d'artémisinine==, menace des résistances ; prévention possible.
-### I.3- Épidémiologie
-- Agent : cinq espèces, ==P. falciparum== (la plus fréquente au Sénégal, la seule qui tue), ==P. vivax==, ==P. ovale==, ==P. malariae==, P. knowlesi.
-- Vecteur : ==anophèle femelle== (complexe Anopheles gambiae, Anopheles funestus), qui pique le soir et la nuit.
-- Réservoir : l'==homme==.
-- Transmission : ==vectorielle== surtout ; plus rarement ==transfusionnelle== ou ==transplacentaire==. Au Sénégal, elle est ==saisonnière==, pendant et après la saison des pluies.
-- Sujets à risque : ==enfants de moins de 5 ans==, ==femmes enceintes==, ==sujets non immuns==. En zone d'endémie s'installe une ==prémunition== : immunité relative, lente à acquérir, non stérilisante et labile.
-### I.4- Cycle parasitaire et physiopathologie
-- Chez l'homme, cycle asexué ou ==schizogonie== : les ==sporozoïtes== inoculés gagnent le foie (==schizogonie hépatique==, silencieuse) ; les ==mérozoïtes== libérés envahissent les hématies (==schizogonie érythrocytaire==) : trophozoïte, schizonte, rosace, puis éclatement. Certains parasites deviennent des ==gamétocytes==.
-- P. vivax et P. ovale laissent dans le foie des ==hypnozoïtes==, responsables de rechutes tardives.
-- Chez l'anophèle, cycle sexué ou ==sporogonie==.
-- L'==éclatement des rosaces== libère le ==pigment malarique (hémozoïne)==, pyrogène : c'est la fièvre. L'==hémolyse== explique l'anémie et l'ictère. Pour P. falciparum, la ==cytoadhérence== des hématies parasitées et leur ==séquestration== dans les capillaires profonds, surtout cérébraux, expliquent le ==neuropaludisme==.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : accès palustre simple à Plasmodium falciparum de l'adulte
-#### II.1.1- Clinique
-- ==Incubation== : 7 à 15 jours, silencieuse.
-- Invasion : fièvre continue à 39-40 °C, ==céphalées==, ==courbatures==, ==troubles digestifs== (nausées, vomissements, diarrhée) : c'est l'==embarras gastrique fébrile==.
-- État : ==accès palustre== en trois stades : ==frissons==, ==chaleur== (fièvre à 40-41 °C), ==sueurs== abondantes, suivis d'une sensation de bien-être. L'accès se répète toutes les 48 heures : ==fièvre tierce==. L'examen peut trouver une ==splénomégalie==, une pâleur, un subictère.
-#### II.1.2- Paraclinique
-- Diagnostic de certitude, en urgence : ==goutte épaisse== (sensible, mesure la densité parasitaire) et ==frottis sanguin== (identifie l'espèce), colorés au ==Giemsa== ; ==test de diagnostic rapide (TDR)== qui détecte l'antigène ==HRP2== de P. falciparum.
-- Signes d'orientation : ==thrombopénie==, ==anémie hémolytique==, leucocytes normaux ou bas, CRP élevée.
-#### II.1.3- Évolution
-- Traité tôt : guérison en quelques jours.
-- Non traité : répétition des accès, anémie, et à tout moment passage au ==paludisme grave==.
-### II.2- Formes cliniques
-#### II.2.1- Paludisme grave
-Présence de formes asexuées de P. falciparum dans le sang et d'au moins un critère de gravité de l'OMS :
-- neurologiques : ==troubles de la conscience ou coma== (neuropaludisme), ==convulsions répétées==, ==prostration== ;
-- ==détresse respiratoire== ou œdème pulmonaire, ==collapsus cardiovasculaire== ;
-- ==ictère==, ==hémoglobinurie==, ==saignements anormaux==, ==insuffisance rénale== ;
-- biologiques : ==anémie sévère==, ==hypoglycémie==, ==acidose==, ==hyperlactatémie==, ==hyperparasitémie==.
-#### II.2.2- Formes selon le terrain
-- Enfant : convulsions, anémie sévère, hypoglycémie.
-- Femme enceinte : anémie, avortement, accouchement prématuré, ==petit poids de naissance==, formes graves.
-- Paludisme congénital, paludisme transfusionnel, sujet non immun.
-#### II.2.3- Formes selon l'espèce et formes chroniques
-- P. vivax et P. ovale : fièvre tierce bénigne, ==rechutes==. P. malariae : ==fièvre quarte==, néphropathie.
-- ==Paludisme viscéral évolutif==, ==fièvre bilieuse hémoglobinurique==, splénomégalie palustre hyperimmune.
+### 1. Définition
 
-## III- DIAGNOSTIC
-### III.1- Positif
-Arguments épidémiologiques (séjour en zone d'endémie), cliniques (fièvre) et surtout parasitologiques (==goutte épaisse, frottis ou TDR positifs==).
-### III.2- Différentiel
-==Fièvre typhoïde==, ==méningite==, ==hépatites virales==, arboviroses (dengue), pyélonéphrite, septicémies, grippe. Devant un coma fébrile : méningo-encéphalite.
-### III.3- Étiologique
-Espèce en cause ; facteurs favorisants : âge, grossesse, absence de prémunition, absence de moustiquaire.
+Parasitose sanguine fébrile due à des hématozoaires du genre Plasmodium transmis à l’homme par la piqure d’un moustique vecteur : l’anophèle femelle
 
-## IV- TRAITEMENT
-### IV.1- Curatif
-- Buts : ==éliminer le parasite==, prévenir ou traiter les complications, interrompre la transmission.
-- Moyens : ==dérivés de l'artémisinine== (artésunate, artéméther), ==combinaisons thérapeutiques à base d'artémisinine (CTA)== : artéméther-luméfantrine, artésunate-amodiaquine, dihydroartémisinine-pipéraquine ; ==quinine== ; ==primaquine== ; traitement symptomatique : ==paracétamol==, réhydratation, ==sérum glucosé==, anticonvulsivants, ==transfusion==, épuration extra-rénale.
-- Indications. Accès simple : ==CTA par voie orale pendant 3 jours==. Paludisme grave : ==urgence==, hospitalisation, ==artésunate par voie intraveineuse== (2,4 mg/kg à H0, H12, H24 puis une fois par jour ; 3 mg/kg chez l'enfant de moins de 20 kg), relais par une CTA orale dès que possible ; à défaut artéméther intramusculaire ou ==quinine en perfusion de sérum glucosé==. P. vivax et P. ovale : ajout de primaquine après recherche d'un ==déficit en G6PD==.
-- Surveillance : température, conscience, diurèse, glycémie, ==parasitémie de contrôle==.
-### IV.2- Préventif
-- ==Lutte antivectorielle== : ==moustiquaires imprégnées d'insecticide à longue durée d'action==, ==aspersions intradomiciliaires==, destruction des gîtes larvaires.
-- ==Chimioprévention== : ==traitement préventif intermittent de la femme enceinte par la sulfadoxine-pyriméthamine==, ==chimioprévention du paludisme saisonnier== chez l'enfant, chimioprophylaxie du voyageur.
-- ==Vaccination== antipaludique de l'enfant (RTS,S, R21).
+5 espèces de plasmodium sont pathogènes pour l’homme : P. falciparum, P. vivax, P. ovale, P. malariae, P. knowlesi
 
-## V- CONCLUSION
-Le paludisme est une parasitose fréquente et potentiellement mortelle. Son pronostic repose sur un ==diagnostic parasitologique précoce== et un traitement rapide par les dérivés de l'artémisinine ; son contrôle passe par la prévention.
+### 2. Intérêt
+- **Épidémiologique** : parasitose la plus fréquente dans le monde, pose un PSP dans les PVD ; enfants de moins de 5 ans et femmes enceintes sont plus touchés
+- **Diagnostique** : TDR+++
+- **Pronostique** : formes graves : urgence médicale+++
+- **Thérapeutique** : curatif par ACT et Artésunate et préventif (MILDA, TPI)
 
-@@explications
-## L'idée en mots simples
-Un moustique dépose un parasite dans le sang. Le parasite se cache d'abord dans le foie, où il se multiplie sans donner aucun signe : c'est l'incubation. Puis il entre dans les globules rouges, s'y multiplie et les fait éclater, tous en même temps. Chaque éclatement donne un accès de fièvre.
+## II. SIGNES
 
-## Pourquoi P. falciparum est le seul qui tue
-Les globules rouges qu'il parasite deviennent collants. Ils s'accrochent à la paroi des petits vaisseaux, surtout dans le cerveau, et les bouchent. Les organes manquent d'oxygène : coma, convulsions, défaillance des reins et des poumons.
+### A. TDD : Accès intermittent palustre à P. falciparum de l’adulte jeune
 
-## Les pièges
-- Le TDD se décrit en trois temps : incubation, invasion, état. N'oublie pas l'incubation, même si elle est silencieuse.
-- Un frottis négatif n'élimine pas le paludisme : il faut une goutte épaisse, plus sensible, et la refaire si le doute persiste.
-- Les critères de gravité tombent presque à chaque fois. Range-les en trois groupes : le cerveau, les organes, la biologie.
-- Les doses et les schémas de traitement changent avec les recommandations du programme national : vérifie-les dans ton cours le moment venu.
+#### 1. Signes cliniques
 
-## Pour retenir
-- L'accès : « j'ai froid, j'ai chaud, je transpire » (frissons, chaleur, sueurs).
-- Tierce = toutes les 48 heures (falciparum, vivax, ovale). Quarte = toutes les 72 heures (malariae).
-- Rechutes tardives : vivax et ovale, à cause des hypnozoïtes restés dans le foie.
+##### 1.1. Incubation
 
-## Lien avec ton cours de L3
-En parasitologie, tu apprends le parasite, le cycle et le diagnostic au laboratoire. Pour l'internat, la question est clinique : il faut ajouter les signes, les formes graves et le traitement. Le cycle reste le meilleur schéma à dessiner sur ta copie.
+12 jours en moyenne
 
-@@schema Le cycle du Plasmodium, à savoir redessiner
-<svg class="sch" viewBox="0 0 600 372" role="img" aria-label="Cycle du Plasmodium entre l'anophèle et l'homme">
-<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="m" d="M0 0L10 5L0 10z"/></marker></defs>
-<rect class="g" x="8" y="8" width="584" height="84" rx="8"/>
-<text class="t" x="22" y="30">Chez l'anophèle femelle : cycle sexué (sporogonie)</text>
-<text x="22" y="53">gamétocytes → gamètes → œuf mobile → oocyste</text>
-<text x="22" y="75">→ sporozoïtes dans les glandes salivaires</text>
-<path class="a" d="M100 92V148" marker-end="url(#ah)"/>
-<text class="s" x="110" y="116">piqûre le soir ou la nuit :</text><text class="s" x="110" y="130">sporozoïtes injectés</text>
-<rect class="b" x="8" y="150" width="240" height="118" rx="8"/>
-<text class="t" x="22" y="172">Foie</text>
-<text x="22" y="194">schizogonie hépatique</text>
-<text x="22" y="214">7 à 15 jours, aucun signe</text>
-<text class="s" x="22" y="238">P. vivax, P. ovale : hypnozoïtes</text><text class="s" x="22" y="252">(formes dormantes) = rechutes</text>
-<path class="a" d="M248 208H296" marker-end="url(#ah)"/>
-<text class="s c" x="272" y="200">mérozoïtes</text>
-<rect class="y" x="298" y="150" width="294" height="150" rx="8"/>
-<text class="t" x="312" y="172">Sang</text>
-<text x="312" y="194">schizogonie dans les globules rouges :</text>
-<text x="312" y="214">trophozoïte → schizonte → rosace</text>
-<text class="t tr" x="312" y="240">éclatement = accès de fièvre</text>
-<text class="s" x="312" y="262">toutes les 48 h : P. falciparum, vivax, ovale</text>
-<text class="s" x="312" y="278">toutes les 72 h : P. malariae</text>
-<path class="a" d="M572 300C596 346 420 352 404 304" marker-end="url(#ah)"/>
-<text class="s c" x="470" y="364">d'autres globules rouges sont envahis</text>
-<path class="d" d="M470 150V94" marker-end="url(#ah)"/>
-<text class="s" x="480" y="116">gamétocytes aspirés</text><text class="s" x="480" y="130">par un anophèle</text>
-<text class="s" x="8" y="288">Chez l'homme : cycle asexué (schizogonie)</text>
-</svg>
+##### 1.2. Début ou phase prodromique
+
+brutal, stéréotypé, dure 1-2h avec : céphalées, asthénie, anorexie, arthralgies, nausées
+
+##### 1.3. Phase d’état
+
+03 stades stéréotypés, la phase d’état dure environ 10H
+
+- **Stade de frissons** : 1-2h
+  - Sensation de froid avec tremblements du corps et claquement des dents, le malade réclame des couvertures
+  - Fièvre à 39°C, rate augmente de volume, la TA est pincée
+- **Stade de chaleur** : 3-4h
+  - Les frissons cessent, le malade rejette les couvertures réclamées
+  - Sensation de chaleur avec peau sèche et brulante, fièvre ≥ 40°C
+  - Faciès vultueux, les yeux brillants, le regard anxieux
+  - Signes fonctionnels de début sont à leur maximum, le pouls est souvent rapide en rapport avec la température, le volume de la rate diminue
+- **Stade de sueurs** : 2-4h
+  - Sueurs profuses baignant le malade avec défervescence thermique brusque (36,5°C) ; la TA remonte
+  - Suivi d’une sensation d’euphorie ou de bien-être
+
+#### 2. Signes paracliniques
+- **Orientation** : hémogramme : thrombopénie, anémie, leucopénie
+- **Certitude**
+  - **Examen direct**
+    - Goutte épaisse : méthode de référence ; identification espèce Plasmodium
+    - Frottis sanguin : identification espèce Plasmodium, calcul parasitémie
+    - QBC, PCR
+  - **Examen indirect**
+    - TDR
+    - Sérologie palustre
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Cliniques** : constantes (T°+++, TA, Pouls, diurèse), les signes et symptômes, examen complet
+- **Paracliniques** : GE, NFS, Créat, TP, Transaminases
+
+##### 3.2. Modalités évolutives
+- **Spontanément**
+  - La guérison est possible : les accès vont se répéter selon un rythme régulier qualifié de tierce maligne
+  - Les rechutes sont rares dans le paludisme à P. falciparum
+  - Des complications redoutables peuvent cependant émailler le cours de la maladie
+- **Sous traitement ambulatoire précoce et adapté** : évolution rapidement favorable
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques de paludisme simple : accès de primo-invasion
+- Survient par définition chez le sujet neuf, non immun
+- Signes : pas de périodicité régulière, herpès labial, rate non palpable, hépatomégalie
+
+#### 2. Formes compliquées et formes graves du paludisme
+
+##### 2.1. Critères
+- ==Parasitologiques== (obligatoire) : présence de formes asexuées de P. falciparum (P. vivax, P. knowlesi) dans le sang
+- **Cliniques** : prostration, coma, convulsions répétées, détresse respiratoire, œdème pulmonaire, CCV ou (état de choc), saignement anormal, ictère clinique, hémoglobinurie macro
+- **Biologiques**
+  - Anémie sévère < 7g/dL (adulte) ; ou < 5g/dL (enfant)
+  - Hypoglycémie < 0,4g/L
+  - Acidose : pH < 7,35
+  - Hyperlactatémie > 4%
+  - Hyperparasitémie > 5mmol/L
+  - Insuffisance rénale : diurèse < 400mL/24h
+
+##### 2.2. Formes
+- **Neuropaludisme de l’enfant = accès pernicieux : urgence médicale +++**
+  - Fièvre à 40°C avec frissons et sueurs, tachycardie
+  - Troubles neurologiques
+    - Coma calme : apprécier la profondeur (score de Blantyre)
+    - Convulsions
+    - Troubles du tonus : hypotonie ou hypertonie de décérébration ou de décortication
+    - Modifications des ROT : abolis ou vifs, polycinétiques
+    - Signes méningés : raideur nuque +/- signe de Kernig et Brudzinski
+- **Paludisme viscéral évolutif**
+  - Paludisme subaigu ou chronique qui survient en zone d’endémie chez les sujets soumis à des infestations massives et répétées
+  - Clinique : associe syndrome anémique, retard de croissance, splénomégalie, fébricule 38°C et AEG pouvant être sévère : « cachexie palustre »
+  - GE : positive par intermittence, taux des AC anti-palustre est très élevé
+  - Évolution
+    - Non traité, évolution est variable : rupture traumatique ou infarctus rate
+    - Sous traitement anti-palustre, la guérison est lente mais spectaculaire
+- **Fièvre bilieuse hémoglobinurique**
+  - Survient chez les sujets prenant irrégulièrement une chimioprophylaxie et/ou des traitements par la quinine
+  - Clinique : anémie hémolytique fébrile avec (fièvre, pâleur, lombalgies, ictère, oligurie et urines rouge Porto)
+  - Biologie : parasitémie nulle ou modérée, anémie hémolytique régénérative, hémoglobinurie
+  - Pronostic : mauvais, dépend des moyens de réanimation
+
+#### 3. Formes étiologiques
+- **Paludisme à P. malariae** : fièvre périodique survenant au J1 et J4 : fièvre quarte
+- **Paludisme à P. vivax** : fièvre J1 et J3 appelée fièvre tierce bénigne, rechutes
+- **Paludisme à P. ovale** : fièvre tierce bénigne : rechutes tardives (plusieurs années)
+- **Paludisme à P. knowlesi** : fièvre quotidienne, atteinte hépatique sévère
+- **Infections plasmodiales mixtes** : P. falciparum + P. malariae + P. ovale…
+
+#### 4. Formes selon le terrain
+- **Paludisme chez la femme enceinte** : grave par la fréquence des complications
+  - **Mère** : anémie, décès
+  - **Fœtus** : avortement, accouchement prématuré, mort in utero, faible PDN
+- ==Paludisme chez le nouveau-né== (congénital) transmis par voie transplacentaire
+- **Paludisme du jeune enfant** : tableau de gastroentérite fébrile avec létalité élevée
+- **Paludisme chez le drépanocytaire** : moins fréquent, grave, anémie et ictère fréquents
+- **Sujet âgé** : décompensation de tares sous-jacentes
+
+#### 5. Formes associées
+- Paludisme + fièvre typhoïde = Typho-malaria : engage le pronostic vital
+- Paludisme + Méningite
+- Paludisme + Septicémie
+- Paludisme + Hépatite Virale
+- Paludisme + Amibiase
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Arguments épidémiologiques** : zone d’endémie, piqûre d’anophèle, absence de prémunition/ prophylaxie
+- **Arguments cliniques et/ou biologiques**
+  - Accès palustre : triade : frissons, chaleur, sueurs
+  - Critère OMS du paludisme grave
+- **Arguments parasitologiques** : mise en évidence du P. falciparum dans le sang
+  - Goutte épaisse, frottis sanguin
+  - Test de diagnostic rapide (TDR)
+  - QBC, PCR
+
+### 2. Diagnostic différentiel
+- **Accès palustre simple** : grippe, fièvre typhoïde, fièvre jaune, dengue, borréliose
+- **Paludisme grave ou compliqué** : FHV, choc septique, hépatite fulminans, méningo-encéphalite, coma métabolique
+- **Paludisme viscéral évolutif** : syndromes myéloprolifératifs (splénomégalie myéloïde…), hémoglobinopathies, tuberculose hépatosplénique, bilharziose hépatosplénique, leishmaniose viscérale
+
+### 3. Diagnostic étiologique
+- **Germe** : protozoaire hématozoaire
+  - Famille : Plasmodiidae
+  - Genre : Plasmodium
+  - Espèces : 5 pathogènes pour l’homme : P. falciparum, P. vivax, P. ovale, P. malariae, et P. knowlesi
+- **Mode de transmission**
+  - Anophélienne +++ : piqûre d’un anophèle femelle infesté
+  - Sanguine : transfusion++…
+  - Transplacentaire
+- **Terrain**
+  - Pas immunité mais état de prémunition (+)
+  - Personnes à risque : sujets migrants non immuns, femmes enceintes, enfants
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Éliminer le parasite de l’organisme malade
+- Éviter/ traiter les complications
+
+#### 1.2. Moyens
+- **Moyens spécifiques**
+  - **Antipaludiques naturels et dérivés**
+    - **Quinine** : injectable, 25 mg base/kg/j en 3 perfusions de 4h dans du SG 10% toutes les 8h
+    - **Artémisinine et dérivés**
+      - Artéméther : ampoule injectable : 3,2 mg/kg J1 puis 1,6 mg/kg J2-J5 en IM
+      - Artésunate : poudre et solvant pour solution de 60 mg à la posologie : 2,4 mg/kg en IM ou IV à H0, H12, H24 puis toutes les 24 heures sans dépasser 9 doses.
+      - Autres : Artésunate rétro caps (10mg/kg), Artésunate cp
+  - **Antipaludiques synthétiques**
+    - Chloroquine, Amodiaquine
+    - Méfloquine, Halofantrine
+    - Pyriméthamine
+  - **Combinaisons thérapeutiques**
+    - Artésunate + Amodiaquine (Coarsucam®)
+    - Artéméther + Luméfantrine (Coartem®)
+    - Artésunate + Méfloquine (Artequin®)
+- **Moyens symptomatiques et adjuvants**
+  - Antipyrétiques, solutés (SG 10%, SG 30%, macromolécules, bicarbonates…)
+  - Anticonvulsivants : diazépam (Valium®) 0,5 mg/kg, Phénobarbital (Gardénal®…)
+  - Diurétiques : Furosémide (Lasilix®) : 1 mg/kg
+  - Sang total, vit K, oxygène, épuration extra-rénale
+
+#### 1.3. Indications
+- **Accès pernicieux et autres formes graves de l’OMS**
+  - Hospitalisation
+  - Artésunate injectable : 2,4 mg/kg en IM ou IV à H0, H12, H24 puis toutes les 24 heures sans dépasser 9 doses
+  - Associer traitement symptomatique ou adjuvant
+- **Accès intermittent, paludisme de primo-invasion**
+  - Bithérapie à base de dérivés d’artémisinine (ACT) : Artéméther + Luméfantrine, Artésunate + Amodiaquine… pendant 3 jours
+  - Associée au traitement symptomatique
+- **Paludisme viscéral évolutif** : cure avec chloroquine jusqu’à régression complète de la splénomégalie
+- **Fièvre bilieuse hémoglobinurique** : épuration extra-rénale
+- **Paludisme et grossesse** : quinine, artéméther, ACT (dernière recommandation)
+- **Paludisme chimiorésistant** : utilisation des nouvelles combinaisons thérapeutiques si les taux d’échec thérapeutique l’exigent
+
+### 2. Traitement préventif
+- **Mesures générales**
+  - **Lutte contre vecteurs (adultes et larves)**
+    - Assainissement milieu et élimination gîtes larvaires
+    - Pulvérisation intra ou extra-domiciliaire d’insecticides
+  - **Lutte contre les piqûres de moustiques** : moustiquaires, répulsifs, vêtements couvrants
+- **Mesures individuelles**
+  - **Traitement préventif intermittent (TPI)**
+    - Femme enceinte : Sulfadoxine-Pyriméthamine (SP) au 2ème et 3ème trimestre de la grossesse, lors des CPN
+    - Enfant (protocoles évalués et validés) : nourrisson (SP), jeune enfant (SP + Amodiaquine)
+  - **Prophylaxie chez le voyageur** : avec 3 groupes

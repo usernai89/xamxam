@@ -1,91 +1,181 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A2 OESOPHAGE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ANATOMIE DESCRIPTIVE
-  II.1- Origine
-  II.2- Trajet, direction et portions
-  II.3- Terminaison
-  II.4- Dimensions et rétrécissements
-  II.5- Configuration interne et structure
-  II.6- Moyens de fixité
-III- RAPPORTS : PORTION PAR PORTION
-IV- VASCULARISATION ET INNERVATION
-V- APPLICATIONS CLINIQUES
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  1. Trajet d’ensemble
+  2. Situation
+  3. Configuration externe : TOGD
+  4. Configuration interne : FOGD
+  5. Structure
+  6. Fixité : par diverses formations
+III. RAPPORTS
+  1. Segment cervical
+  2. Segment thoracique
+  3. Hiatus œsophagien du diaphragme
+  4. Segment abdominal
+    4.1. Rapports péritonéaux
+    4.2. Rapports avec les organes : l’œsophage abdominal répond
+IV. VASCULARISATION – INNERVATION
+  1. Artères
+  2. Veines
+  3. Lymphatiques
+  4. Nerfs
+V. EXPLORATION
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-L'œsophage est le ==conduit musculo-membraneux== du tube digestif qui relie le ==pharynx== à l'==estomac==. Il traverse le cou, le ==médiastin postérieur== et le ==diaphragme==, et se termine dans l'abdomen au ==cardia==.
-### I.2- Intérêt
-- Anatomique : long trajet à travers trois régions et ==rapports médiastinaux étroits==.
-- Clinique : ==dysphagie==, ==cancer de l'œsophage== fréquent et grave, ==varices œsophagiennes== de l'hypertension portale, reflux.
+## I. INTRODUCTION
 
-## II- ANATOMIE DESCRIPTIVE
-### II.1- Origine
-Au ==bord inférieur du cartilage cricoïde==, en regard de ==C6==, par la ==bouche de l'œsophage== (sphincter supérieur, muscle crico-pharyngien).
-### II.2- Trajet et portions
-- Direction globalement verticale, avec deux légères déviations vers la gauche (au cou et en bas du thorax) ; il suit d'abord la concavité du rachis puis s'en écarte en avant pour gagner le hiatus.
-- Quatre portions : ==cervicale== (environ 5 cm), ==thoracique== (environ 16 cm), ==diaphragmatique== (le ==hiatus œsophagien==, en ==T10==), ==abdominale== (2 à 3 cm).
-### II.3- Terminaison
-Au ==cardia==, à gauche de la ligne médiane, en regard de ==T11== ; il forme avec la grosse tubérosité de l'estomac l'==angle de His==.
-### II.4- Dimensions et rétrécissements
-- Longueur : ==25 cm== ; le cardia est à ==40 cm des arcades dentaires==.
-- Quatre rétrécissements : ==cricoïdien== (15 cm des arcades), ==aortique== (25 cm), ==bronchique== (27 cm), ==diaphragmatique== (40 cm). Les ==corps étrangers== s'y arrêtent.
-### II.5- Configuration interne et structure
-- Muqueuse à ==plis longitudinaux==, épithélium ==pavimenteux stratifié non kératinisé== ; la ==ligne Z== marque la jonction avec la muqueuse gastrique.
-- Sous-muqueuse, ==musculeuse== (circulaire interne, longitudinale externe ; striée en haut, lisse en bas) et ==adventice== : pas de séreuse, sauf pour la portion abdominale.
-- Le ==sphincter inférieur== est fonctionnel.
-### II.6- Moyens de fixité
-Continuité avec le pharynx et l'estomac, tractus fibreux médiastinaux, ==membrane phréno-œsophagienne== au hiatus, péritoine pour la portion abdominale.
+### 1. Définition
 
-## III- RAPPORTS
-**Portion cervicale**
-- En avant : ==trachée== ; les ==nerfs récurrents== cheminent dans les angles trachéo-œsophagiens.
-- Latéralement : lobes de la ==thyroïde==, ==parathyroïdes==, gaines carotidiennes.
-- En arrière : rachis, muscles prévertébraux, ==espace rétro-viscéral==.
+L’œsophage est un conduit musculo-membraneux contractile, faisant suite au pharynx et se terminant au niveau du cardia
 
-**Portion thoracique**
-- Au-dessus de la crosse : en avant la trachée ; à gauche, l'artère subclavière, le nerf récurrent gauche et le ==canal thoracique== ; à droite, la plèvre et la ==crosse de la veine azygos==.
-- Au niveau et sous la crosse : en avant la ==bronche souche gauche==, les nœuds intertrachéo-bronchiques, puis le ==péricarde== et l'==atrium gauche== ; à gauche puis en arrière, l'==aorte thoracique descendante== ; à droite la ==veine azygos== ; entre les deux, le canal thoracique.
-- Les ==nerfs vagues== forment autour de lui le ==plexus œsophagien== : le gauche devient antérieur, le droit postérieur.
+### 2. Intérêt
+- **Physiologique** : transport du bol alimentaire (segment initial du TD)
+- **Pathologique** : pathologies multiples : inflammatoire (œsophagite) tumorale (cancer de l’œsophage), RGO, diverticule, …
+- **Chirurgical** : abord délicat du fait de ses rapports multiples surtout au niveau thoracique
+- **Exploration** : endoscopie, TDM, TOGD, …
 
-**Portion diaphragmatique** : le hiatus, formé par le ==pilier droit==, en avant de l'orifice aortique.
+## II. ANATOMIE DESCRIPTIVE
 
-**Portion abdominale** : en avant, le ==lobe gauche du foie== ; en arrière, le pilier gauche et l'aorte.
+### 1. Trajet d’ensemble
+- **Origine** : l’œsophage fait suite au pharynx au bord inférieur du cartilage cricoïde, en regard du C6. En pratique à 15cm de l’arcade dentaire inférieure
+- **Trajet** : il descend en arrière de la trachée, presque verticalement un peu oblique en bas et à gauche, il présente 3 segments : cervical, thoracique, abdominal. Globalement, le trajet est sinueux avec double courbure : supérieure droite et inférieure gauche
+- **Terminaison** : à hauteur de T11, au niveau du cardia (faisant communiquer œsophage et estomac)
 
-## IV- VASCULARISATION ET INNERVATION
-- Artères : ==thyroïdiennes inférieures== au cou, ==artères œsophagiennes== de l'aorte et artères bronchiques au thorax, ==artère gastrique gauche== et diaphragmatiques inférieures en bas.
-- Veines : au cou vers les veines thyroïdiennes, au thorax vers l'==azygos==, en bas vers la ==veine gastrique gauche==, donc vers la ==veine porte== : c'est une ==anastomose porto-cave==.
-- Lymphatiques : réseau sous-muqueux longitudinal étendu, vers les nœuds ==cervicaux==, ==médiastinaux== et ==cœliaques==.
-- Nerfs : nerfs vagues, nerfs récurrents, sympathique ; plexus intramuraux.
+### 2. Situation
 
-## V- APPLICATIONS CLINIQUES
-- ==Cancer de l'œsophage== : ==épidermoïde== (alcool, tabac, boissons très chaudes) ou ==adénocarcinome== sur ==endobrachyœsophage== ; extension lymphatique précoce et étendue.
-- ==Reflux gastro-œsophagien== et ==hernie hiatale==.
-- ==Varices œsophagiennes== de la cirrhose : rupture = ==hémorragie digestive== grave.
-- ==Achalasie== (mégaœsophage), ==sténoses caustiques==, ==diverticule de Zenker==, rupture spontanée (Boerhaave), atrésie de l'œsophage du nouveau-né.
-- Échographie trans-œsophagienne : grâce au contact avec l'atrium gauche.
-- Exploration : ==fibroscopie œso-gastro-duodénale== avec biopsies, transit baryté, manométrie, pH-métrie, écho-endoscopie, scanner.
+unique, médian, et profond, l’œsophage est divisé en 3 segments
 
-## VI- CONCLUSION
-Conduit à travers le cou, le thorax et l'abdomen, l'œsophage a des rapports médiastinaux étroits ; ils expliquent la gravité de son cancer et la complexité de sa chirurgie.
+- **Segment cervical** : continu dans la gaine viscérale du cou, chemine dans la région sous hyoïdienne médiane
+- **Segment thoracique** : descend dans le médiastin postérieur
+- **Segment abdominal** : court, profondément situé dans la partie supérieure de l’abdomen
 
-@@explications
-## L'idée en mots simples
-L'œsophage est un tuyau musculaire de 25 cm, collé derrière la trachée puis derrière le cœur, qui traverse le diaphragme pour rejoindre l'estomac. Il n'a pas d'enveloppe solide (pas de séreuse) : un cancer s'étend vite aux organes voisins.
+**AC** : *brièveté de l’œsophage abdominal explique la difficulté des anastomoses*
 
-## Retenir les rétrécissements
-« Cricoïde, aorte, bronche, diaphragme » : 15, 25, 27, 40 cm des dents. C'est là que les pièces de monnaie avalées par les enfants s'arrêtent, le plus souvent juste sous la bouche de l'œsophage.
+### 3. Configuration externe : TOGD
+- **Morphologie** : l’œsophage apparaît un peu aplati dans le sens antéropostérieur dans sa partie haute, cylindrique à partir de la trachée, conique à son extrémité inférieure
+- **Dimensions**
+  - Longueur : 25cm en moyenne : cervical= 6cm, thoracique= 17cm, abdominal= 2cm
+  - Calibre : 3cm en moyenne ; mais variable, présente 4 rétrécissements
+    - Cricoïdien (à son origine)
+    - Aortique (crosse aortique, au niveau de T4)
+    - Bronchique (bronche gauche)
+    - Diaphragme (hiatus œsophagien du diaphragme)
 
-## Pourquoi des varices ici
-En bas, les veines de l'œsophage se drainent à la fois vers la veine porte et vers l'azygos. Quand la pression monte dans la veine porte (cirrhose), le sang passe par ces petites veines qui se dilatent et peuvent éclater.
+### 4. Configuration interne : FOGD
+- La muqueuse (couche la plus solide) est rose pâle avec des plis muqueux longitudinaux
+- En regard du cardia il existe un repli muqueux, la valvule cardio-œsophagienne (Gubarow)
+- La jonction entre les muqueuses œsophagienne et gastrique est appelée ligne Z
 
-## Les pièges
-- L'œsophage est en arrière de l'atrium gauche, pas du ventricule gauche.
-- Le hiatus œsophagien est en T10, le hiatus aortique en T12, l'orifice de la veine cave en T8.
-- Toute dysphagie de l'adulte impose une fibroscopie.
+**AC** : *la muqueuse œsophagienne : solide appui fondamental pour les anastomoses*
 
-## Lien avec tes cours
-L1 S1 · Anatomie : « Topographie générale du thorax » ; M1 S7 · Chirurgie digestive : « Cancer de l'œsophage », « Lésions caustiques de l'œsophage », « Troubles moteurs œsophagiens ».
+### 5. Structure
+
+La paroi est souple et épaisse avec 3 tuniques : interne, moyenne, externe
+
+- Interne ou muqueuse : solide épithélium de type malpighien
+- Moyenne ou sous muqueuse : mince
+- Externe ou musculeuse : avec 2 couches de fibres lisses : profonde (circulaire) et superficielle (longitudinale)
+
+**AC** : *extension tumorale dangereuse et rapide du fait de l’absence de séreuse*
+
+### 6. Fixité : par diverses formations
+- Aux extrémités : continuité avec pharynx et cardia
+- Au cou : gaine viscérale
+- Dans le thorax : trachée, plan pré-vertébral
+- Au niveau du diaphragme : hiatus œsophagien
+- Au niveau abdominal : méso-œsophage
+
+## III. RAPPORTS
+
+### 1. Segment cervical
+
+**L’œsophage est continu dans une gaine viscérale commune à la trachée et à l’œsophage**
+
+- **Rapports postérieurs** : espace rétro-viscéral, plus en arrière colonne vertébrale et muscles pré vertébraux
+- **Rapports antérieurs**
+  - Dans la gaine viscérale : isthme de la thyroïde, face postérieure de la trachée, nerf laryngé récurrent gauche
+  - En avant de la gaine : plans de couverture de la région sous hyoïdienne médiane
+- **Rapports latéraux**
+  - Dans la gaine viscérale : lobes latéraux thyroïdiens, parathyroïdes, nerfs laryngés récurrents, artères thyroïdiennes inférieures
+  - En dehors de la gaine : paquet vasculo-nerveux principal du cou (ACC, VJI, X), paquet vertébral, plans de couverture de la région carotidienne
+
+### 2. Segment thoracique
+- **En arrière**
+  - Plan vertébral depuis T1 jusqu’au niveau de T3-T4
+  - Aorte thoracique descendante
+  - Veine azygos
+  - Veines hémi-azygos (terminaison)
+  - Conduit thoracique
+  - Chaine sympathique
+- **En avant**
+  - Face postérieure de la trachée, plus bas à la bronche principale gauche
+  - Artère pulmonaire droite
+  - Nœuds lymphatiques trachéo-bronchiques inférieurs
+  - Sinus oblique du péricarde
+- **À droite**
+  - Plèvre médiastinale
+  - Crosse de la veine azygos
+  - Nœuds lymphatiques latéro-trachéaux droits
+  - Nerf vague droit
+- **À gauche**
+  - Plèvre médiastinale gauche
+  - Crosse de l’aorte, artère sous-clavière gauche, plus bas à l’aorte descendante
+  - Conduit thoracique
+  - Nerf laryngé récurrent gauche (qui monte dans l’angle trachéo-oesophagien)
+  - Nerf vague gauche
+
+### 3. Hiatus œsophagien du diaphragme
+
+nerf vague droit en arrière, nerf vague gauche en avant ; et des branches des artères et veines cardio-œso-tubérositaires et phréniques
+
+### 4. Segment abdominal
+
+#### 4.1. Rapports péritonéaux
+
+L’œsophage n’est péritonisé qu’en avant, sa face postérieure est accolée au diaphragme par le ligament œsophago-phrénique prolongeant en haut le ligament gastro-phrénique. Ainsi, le petit omentum se fixe au bord droit de l’œsophage abdominal
+
+#### 4.2. Rapports avec les organes : l’œsophage abdominal répond
+- **En avant** : nerf vague gauche, vaisseaux cardio-œso-tubérositaires antérieurs, lobe gauche du foie
+- **En arrière** : nerf vague droit et aux vaisseaux c-o-t postérieurs, pilier gauche du diaphragme avec en arrière l’espace infra-médiastinal postérieur et les récessus pleuraux
+- **À gauche** : au fundus dont il est séparé par l’incisure cardiale (angle de His)
+
+**AC** : *angle de His est ouvert et ascensionné dans les hernies par glissement ; le hiatus œsophagien du diaphragme et œsophage abdominal constituent une unité chirurgicale*
+
+## IV. VASCULARISATION – INNERVATION
+
+### 1. Artères
+- Segment cervical irrigué par ==l’artère thyroïdienne inférieure==
+- Segment thoracique irrigué par les ==artères bronchiques==, et les ==rameaux œsophagiens de l’aorte thoracique descendante==
+- Segment abdominal irrigué par ==artère phrénique inférieure gauche==, et ==gastrique gauche==
+
+### 2. Veines
+
+Elles constituent un plexus œsophagien, drainé par des veines satellites des artères ou des veines isolées
+
+- Segment cervical et thoracique drainés par des rameaux œsophagiens de : **veine thyroïdienne inférieure, azygos, hémi-azygos, hémi-azygos accessoire**
+- Segment abdominal drainé par la ==veine gastrique gauche== dans la veine porte et ==veine phrénique inférieure gauche== dans la VCI
+
+**AC** : *ainsi en cas d’HTP, peuvent se développer au niveau du bas œsophage, des anastomoses constituant de véritables varices œsophagiennes dont la rupture est responsable d’hémorragies digestives*
+
+### 3. Lymphatiques
+
+Les réseaux d’origine anastomosés sont tributaires
+
+- Au cou : nœuds lymphatiques cervicaux profonds
+- Dans le thorax : nœuds lymphatiques ==trachéo-bronchiques, latéro-trachéaux== et ==médiastinaux postérieurs==
+- Dans l’abdomen : nœuds lymphatiques ==cœliaques== et ==gastriques gauches==
+
+**AC** : *cette multiplicité du drainage rend compte de la gravité de l’extension des cancers de l’œsophage*
+
+### 4. Nerfs
+- Innervation intrinsèque : plexus de Meissner et Auerbach
+- Innervation extrinsèque : Parasympathique (nerf vague) et sympathique (sympathique thoracique)
+
+## V. EXPLORATION
+
+FOGD, TOGD, TDM, IRM …

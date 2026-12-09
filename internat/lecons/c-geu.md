@@ -1,142 +1,210 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C1 G GROSSESSE EXTRA-UTERINE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- SIGNES
-  II.1- TDD : GEU tubaire ampullaire non rompue
-    II.1.1- Signes cliniques
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-  II.2- Formes cliniques
-    II.2.1- Formes symptomatiques trompeuses
-    II.2.2- Formes compliquées
-    II.2.3- Formes topographiques
-    II.2.4- Formes particulières
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel
-  III.3- Diagnostic étiologique : facteurs de risque
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Pronostic et prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : GEU de l’ampoule tubaire non rompue
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques : trompeuses
+    2. Formes évolutives (= formes compliquées)
+    3. Formes topographiques
+    4. Formes particulières
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique : facteurs de risque
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+    1.4. Résultats
+  2. Traitement préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Grossesse extra-utérine== (GEU) : ==implantation et développement de l'œuf en dehors de la cavité utérine==.
-- Siège ==tubaire== dans plus de 95 % des cas (surtout ==ampullaire==) ; rarement ovarien, abdominal, cervical.
-### I.2- Intérêt
-- Fréquente, surtout en Afrique (séquelles d'==infections génitales==).
-- ==Urgence gynécologique== : ==première cause de mort maternelle au premier trimestre== (hémorragie par ==rupture==).
-- Diagnostic précoce grâce au ==dosage des bêta-HCG== et à l'==échographie endovaginale==.
-- Traitement : ==méthotrexate== ou ==cœlioscopie== ; enjeu de ==fertilité== ; ==récidive== possible.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : GEU tubaire ampullaire non rompue
-#### II.1.1- Signes cliniques
-##### II.1.1.1- Interrogatoire
-- ==Aménorrhée courte== (ou simple anomalie des dernières règles).
-- ==Métrorragies== peu abondantes, ==noirâtres== (sépia), répétées.
-- ==Douleurs pelviennes latéralisées==, à type de coliques.
-- Signes sympathiques de grossesse ; ==facteurs de risque== (antécédent de GEU, salpingite, chirurgie tubaire).
-##### II.1.1.2- Examen général
-- ==État hémodynamique normal== (pouls, tension, conjonctives) ; pas de fièvre.
-##### II.1.1.3- Examen physique
-- Abdomen : sensibilité d'une fosse iliaque.
-- ==Spéculum== : saignement d'origine endo-utérine.
-- ==Toucher vaginal== combiné au palper : ==utérus moins gros que l'âge de la grossesse==, col fermé, ==masse latéro-utérine douloureuse== (inconstante), ==cul-de-sac de Douglas sensible==.
-#### II.1.2- Paraclinique
-##### II.1.2.1- Biologie
-- ==Bêta-HCG plasmatiques quantitatives== : positives, souvent ==plus basses== que prévu, ==progression anormale== à 48 heures (moins que le doublement attendu).
-- ==Groupe sanguin et rhésus== (prévention anti-D), ==numération==, bilan ==hépatique et rénal== (avant méthotrexate).
-##### II.1.2.2- Échographie endovaginale
-- ==Utérus vide== alors que les bêta-HCG dépassent le ==seuil de discrimination== (environ ==1 500 à 2 000 UI/L==).
-- ==Masse latéro-utérine== (anneau tubaire, parfois sac avec embryon et ==activité cardiaque==), ==épanchement du Douglas==.
-- ==Cœlioscopie== : diagnostique et thérapeutique en cas de doute.
-#### II.1.3- Évolution
-##### II.1.3.1- Éléments de surveillance
-- ==Pouls, tension==, douleur, saignements, ==bêta-HCG==.
-##### II.1.3.2- Modalités évolutives
-- ==Régression spontanée== (avortement tubaire, bêta-HCG décroissantes).
-- ==Rupture tubaire== → ==hémopéritoine==, ==choc hémorragique==.
-- ==Hématocèle rétro-utérine== ; ==avortement tubo-abdominal== (grossesse abdominale secondaire).
+### 1. Définition
 
-### II.2- Formes cliniques
-#### II.2.1- Formes symptomatiques trompeuses
-- ==Pseudo-abortive== (métrorragies abondantes), ==pseudo-appendiculaire==, pseudo-occlusive, fébrile (pseudo-salpingite), asymptomatique (découverte à l'échographie).
-#### II.2.2- Formes compliquées
-##### II.2.2.1- GEU rompue (inondation péritonéale)
-- ==Douleur pelvienne brutale==, ==syncopale==, ==scapulalgie== (irritation diaphragmatique).
-- ==État de choc hémorragique== (pâleur, tachycardie, hypotension), ==défense==, ==matité des flancs==, ==cri du Douglas==.
-- ==Échographie== : ==hémopéritoine== ; ponction du Douglas : sang incoagulable.
-- **CAT :** ==deux voies veineuses==, groupe-rhésus, ==remplissage==, ==transfusion==, ==laparotomie en urgence== (ou cœlioscopie si stabilisée) : ne pas attendre les bêta-HCG.
-##### II.2.2.2- Hématocèle rétro-utérine
-- Saignement enkysté dans le Douglas : douleurs, fébricule, ==anémie==, masse du Douglas, signes rectaux (ténesme).
-##### II.2.2.3- Avortement tubo-abdominal
-- L'œuf expulsé par le pavillon se greffe sur le péritoine : ==grossesse abdominale secondaire==.
-#### II.2.3- Formes topographiques
-- Tubaires : ==isthmique== (rupture précoce), ==interstitielle== (rupture tardive, hémorragie massive), pavillonnaire.
-- ==Grossesse abdominale== : peut évoluer loin, risque hémorragique majeur (le ==placenta est souvent laissé en place==).
-- ==Ovarienne== (exceptionnelle) ; ==cervicale== et ==sur cicatrice de césarienne== (hémorragies graves).
-#### II.2.4- Formes particulières
-- ==Grossesse hétérotopique== (intra- et extra-utérine, après ==procréation médicalement assistée==), GEU ==bilatérale==, ==récidivante==, sur ==dispositif intra-utérin==.
+C’est la nidation et le développement de l’œuf en dehors de la cavité utérine (*le plus souvent dans l’ampoule tubaire*)
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- ==Aménorrhée + métrorragies + douleurs pelviennes== + ==bêta-HCG positives== + ==utérus vide== à l'échographie endovaginale (au-dessus du seuil) ± masse latéro-utérine.
-### III.2- Diagnostic différentiel
-- ==Avortement spontané== (débris, col ouvert, sac intra-utérin), ==grossesse intra-utérine débutante== (bêta-HCG sous le seuil : refaire à 48 heures), ==môle hydatiforme== (bêta-HCG très élevées).
-- ==Rupture d'un kyste hémorragique du corps jaune==, ==torsion d'annexe==, ==salpingite aiguë== (fièvre, leucorrhées).
-- ==Appendicite==, colique néphrétique.
-### III.3- Diagnostic étiologique : facteurs de risque
-- ==Atteinte tubaire== : ==infections génitales== (==Chlamydia trachomatis==, gonocoque), ==antécédent de GEU==, ==chirurgie tubaire== ou pelvienne, ==tuberculose génitale==, endométriose.
-- ==Procréation médicalement assistée== et inducteurs de l'ovulation, ==dispositif intra-utérin== (risque relatif), ==tabac==, ==âge supérieur à 35 ans==, avortements compliqués d'infection.
+### 2. Intérêt
+- **Épidémiologique** : incidence augmente du fait de la recrudescence des IST, de l’accroissement des techniques de plastie tubaire, et de l’augmentation du nombre de fumeurs
+- **Diagnostique** : polymorphisme clinique, couple β-HCG + échographie +++
+- **Pronostique** : urgence majeure engageant le PV (rupture), et le PF (stérilité tubaire)
+- **Thérapeutique** : avancées thérapeutiques (traitement médical, coeliochirurgie), prévention des IST ++
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Arrêter l'évolution== de la GEU, traiter l'==hémorragie==, ==préserver la fertilité==, prévenir la récidive et l'==allo-immunisation rhésus==.
-### IV.2- Moyens
-#### IV.2.1- Médicaux
-- ==Réanimation== : voies veineuses, ==remplissage==, ==transfusion==.
-- ==Méthotrexate== intramusculaire (1 mg/kg ou 50 mg/m²) ; ==surveillance des bêta-HCG== jusqu'à négativation ; contraception ensuite.
-- ==Abstention surveillée== (bêta-HCG faibles et décroissantes).
-- ==Immunoglobulines anti-D== si rhésus négatif.
-#### IV.2.2- Chirurgicaux
-- ==Cœlioscopie== (référence) ou ==laparotomie== (choc, absence de cœlioscopie).
-- ==Traitement conservateur== : ==salpingotomie== (aspiration de l'œuf, surveillance des bêta-HCG : risque de ==trophoblaste persistant==).
-- ==Traitement radical== : ==salpingectomie== (trompe rompue, hémorragie incontrôlable, récidive homolatérale, absence de désir de grossesse).
-### IV.3- Indications
-- ==GEU rompue avec choc== : réanimation + ==laparotomie en urgence== + salpingectomie.
-- GEU ==non rompue==, femme ==stable==, ==bêta-HCG basses== (inférieures à 5 000 UI/L), masse petite, ==pas d'activité cardiaque==, femme ==compliante== : ==méthotrexate==.
-- Sinon : ==cœlioscopie== : salpingotomie (désir de grossesse) ou salpingectomie.
-- Bêta-HCG très faibles et décroissantes, asymptomatique : abstention surveillée.
-### IV.4- Pronostic et prévention
-- Mortalité faible si le diagnostic est ==précoce== ; fertilité ultérieure souvent conservée.
-- ==Récidive== : 10 à 15 % : ==échographie précoce== lors de la grossesse suivante.
-- Prévention : ==lutte contre les IST== et traitement correct des ==salpingites==.
+## II. SIGNES
 
-## V- CONCLUSION
-- La GEU doit être évoquée devant toute femme en âge de procréer avec douleurs pelviennes et métrorragies : bêta-HCG et échographie endovaginale font le diagnostic.
-- Diagnostiquée tôt, elle relève du méthotrexate ou de la cœlioscopie ; rompue, c'est une urgence vitale qui impose réanimation et chirurgie immédiate.
+### A. TDD : GEU de l’ampoule tubaire non rompue
 
-@@explications
-## L'idée en mots simples
-L'œuf fécondé doit descendre la trompe pour s'implanter dans l'utérus. Si la trompe est abîmée (souvent par une infection ancienne), l'œuf reste coincé et grossit dans la trompe, qui finit par éclater et saigner dans le ventre.
+#### 1. Signes cliniques
 
-## Le réflexe
-Toute femme en âge d'avoir des enfants qui a mal au bas-ventre et saigne : test de grossesse. Positif + utérus vide à l'échographie = GEU jusqu'à preuve du contraire.
+##### 1.1. Signes fonctionnels
+- ==Métrorragies==+++ : peu abondantes mais récidivantes, foncées, brunâtres « sépia »
+- ==Douleurs pelviennes== latéralisées du côté de la GEU, continues
+- ==Aménorrhée secondaire ou retard des règles== (à dater précisément) : elle n’est parfois pas reconnue par la patiente (les métrorragies étant prises pour des règles)
 
-## Le seuil à connaître
-Au-delà d'environ 1 500 à 2 000 UI/L de bêta-HCG, on doit voir un sac dans l'utérus par voie vaginale. S'il n'y en a pas, la grossesse est probablement ailleurs.
+→ Compléter l’interrogatoire par la recherche de FDR
 
-## Les pièges
-- Une GEU rompue en choc ne se dose pas : elle s'opère.
-- Une douleur de l'épaule chez une femme qui saigne évoque du sang sous le diaphragme.
-- N'oublie pas les anti-D chez une femme rhésus négatif.
-- Le méthotrexate exige une femme stable et suivie jusqu'à la négativation.
+##### 1.2. Signes généraux
 
-## Lien avec tes cours
-M2 S10 · Gynécologie-obstétrique : « Hémorragies du premier trimestre », « Diagnostic précoce de la grossesse », « Douleurs pelviennes » ; L2 S4 · Anatomie : « Utérus et annexes ».
+à ce stade, EG conservé, constantes hémodynamiques normales
+
+##### 1.3. Signes physiques
+- **Examen gynécologique**
+  - **Technique** : l’examen se déroule dans un local fermé, la patiente est informée et rassurée, vessie et rectum vides, elle est dévêtue, en position gynécologique sur table gynécologique, sous bon éclairage, l’examinateur est muni du matériel complet d’examen gynécologique
+  - **Résultats**
+    - **Inspection** : recherche une cicatrice abdomino-pelvienne, et des signes de grossesse (seins congestifs, hyperpigmentation aréolaire, réseau veineux de Haller)
+    - **Palpation** : sensibilité sus pubienne, douleur provoquée au niveau de la fosse iliaque
+    - **Examen au spéculum** : confirme l’origine endo-utérine du saignement, recherche un col gravidique : congestif, violacé de Müller
+    - ==TV + palper abdominal== (prudent)
+      - Col ramolli, utérus augmenté de volume mais plus petit que l’âge théorique de la grossesse
+      - Petite masse latéro-utérine roulant sous les doigts, correspondant à la GEU « petite chose latéro-utérine de Mondor » douloureuse à la mobilisation, et indépendante de l’utérus (sillon de séparation)
+- **Examen clinique complet**
+
+#### 2. Signes paracliniques
+
+##### 2.1. Dosage des β-HCG
+- ==Dosage qualitatif urinaire== (positif +)
+- ==Dosage quantitatif plasmatique== (positif +++) ; si négatif → élimine le diagnostic de grossesse et donc de GEU, par contre sa positivité ne confirme pas le diagnostic de GEU, mais seulement l’existence d’un trophoblaste actif au sein de l’organisme
+- ==La cinétique des== β==-HCG== à 48h d’intervalle est classiquement perturbée : stagnation ou élévation insuffisante
+
+##### 2.2. Échographie pelvienne
+
+voie abdominale puis endovaginale
+
+- **Signes directs (image annexielle)**
+  - ==Sac gestationnel== extra utérin contenant l’embryon (avec parfois une activité cardiaque), entouré d’une couronne hyperéchogène (trophoblaste)
+  - **Hématosalpinx** : masse latéro-utérine hétérogène
+- **Signes indirects**
+  - Vacuité utérine
+  - Endomètre gravide, épais
+  - Douleur vive au passage de la sonde, au contact de la masse
+  - Faux sac gestationnel (pseudo-sac) : lacune anéchogène, à contours irréguliers, sans couronne trophoblastique (pas d’embryon)
+
+β**-HCG > 1500 UI + vacuité utérine très évocateur de GEU**
+
+##### 2.3. Cœlioscopie diagnostique
+
+permet d’avoir un diagnostic rapide en cas de doute, peut retrouver un aspect typique d’hématosalpinx, ou une dilatation tubaire, ou un avortement tuboabdominal
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : SF (douleur, métrorragies), constantes +++, examen gynécologique, examen abdomen +++
+- **Paraclinique** : Échographie, β HCG, NFS
+
+##### 3.2. Modalités évolutives
+- Favorable sous traitement adéquat : risque de récidive ou de baisse de la fertilité
+- Défavorable sans traitement : complications (cf. formes compliquées)
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques : trompeuses
+- Asymptomatiques : découverte fortuite : β-HCG/ échographie pelvienne
+- Pseudo-abortive : tableau d’avortement spontané
+- Pseudo-salpingitique : douleur pelvienne + fièvre
+- Pseudo-occlusive : arrêt transit
+- Pseudo-appendiculaire : la douleur est située au niveau de la FID
+
+#### 2. Formes évolutives (= formes compliquées)
+
+##### 2.1. Rupture cataclysmique de la GEU
+
+==urgence diagnostique et thérapeutique extrême==
+
+- ==Tableau clinique== d’hémopéritoine avec douleurs intenses en coup de poignard, contracture (TRIDIP), cri de Douglas et de l’ombilic + signes de choc hémorragique
+- ==Échographie== confirme l’hémopéritoine
+- ==Culdocentèse== (ponction du cul de sac de Douglas) : ramène du sang lysé, incoagulable
+- **CAT en urgence** : mesures de réanimation (4 tuyaux), perfusion de macromolécules, prélèvements d’urgences (NFS, GSRh) puis transfusion ; aucun examen ne doit retarder la chirurgie car PV engagé
+
+##### 2.2. Hématocèle rétro-utérin
+- Secondaire à une fissuration tubaire
+- Symptômes : douleur modérée, signes d’emprunt rectal (constipation)
+- Examen : bombement douloureux du cul de sac de Douglas
+
+##### 2.3. Grossesse abdominale
+- Signes : troubles digestifs avec douleur abdomino-pelvienne, fœtus superficiel
+- Échographie → le diagnostic
+- Pronostic fœtal réservé, pronostic maternel dépend de la précocité diagnostique
+
+#### 3. Formes topographiques
+- **Autres localisations sur la trompe** : isthme, interstitium, infundibulum
+- **Autres localisations en dehors de la trompe** : GEU cornuale, cervicale, abdominale, ovarienne
+
+#### 4. Formes particulières
+- GEU bilatérale
+- GEU récidivante
+- GEU hétérotopique : GEU + grossesse intra-utérine
+- Syndrome de Patel : GEU sur trompe restante après salpingectomie
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Clinique** : retard de règles, douleur pelvienne unilatérale, métrorragies, masse latéro-utérine
+- **Paraclinique** : β-HCG et échographie endovaginale vont confirmer le diagnostic et préciser la localisation (à l’écho)
+
+### 2. Diagnostic différentiel
+- **Causes d’hémorragie du 1er trimestre** : menace d’avortement, décollement trophoblastique, môle hydatiforme
+- **Devant les douleurs** : torsion d’annexes, salpingite, appendicite, colique néphrétique
+
+### 3. Diagnostic étiologique : facteurs de risque
+- Infections : salpingite compliquant une IST (Chlamydia trachomatis +++)
+- ATCD de GEU, de chirurgie pelvienne, ou chirurgie abdomino-pelvienne
+- Tabagisme
+- Induction de l’ovulation, fécondation in vitro
+- Contraception par stérilet ou par micro progestatifs
+- Chirurgie tubaire
+- Endométriose
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Exérèse de la GEU
+- Prévenir et/ou traiter les complications
+- Préserver la fertilité
+
+#### 1.2. Moyens
+
+##### 1.2.1. Moyens médicaux
+- **Mesures de réanimation** : VVP (+ remplissage par cristalloïdes ou macromolécules/ sang et dérivés), SU, O2, SNG
+- **Moyens médicamenteux**
+  - ==Méthotrexate== (cytostatique antifolinique) : 1mg/kg IM après bilan pré-thérapeutique (NFS, bilan rénal et hépatique)
+  - **Sérum anti-D** : si Rh –
+  - **ATB**
+
+##### 1.2.2. Moyens chirurgicaux
+- **Voies d’abord** : cœlioscopie +++, laparotomie
+- **Gestes**
+  - **Radical** : salpingectomie / annexectomie
+  - **Conservateur** : salpingotomie (incision + aspiration)
+
+#### 1.3. Indications
+- **Forme précoce non rompue**
+  - Traitement médical (Méthotrexate) si : β-HCG < 5000 UI/L, absence d’activité cardiaque, GEU < 4 cm, absence d’hémopéritoine, patiente coopérante
+  - Traitement chirurgical : abord cœlioscopique
+    - GEU < 6 cm : salpingotomie
+    - GEU > 6 cm : salpingectomie
+- **Rupture cataclysmique** : RAM en urgence + salpingectomie par laparotomie
+- **Hématocèle rétro-utérin** : annexectomie par laparotomie, drainage, ATB
+
+#### 1.4. Résultats
+- Après traitement chirurgical radical : taux de GIU = 50%, taux GEU controlatérale = 15%
+- Après traitement conservateur : taux de GIU = 60%, risque de récidive dépend des ATCD
+
+### 2. Traitement préventif
+- Lutte contre les FDR (IST, tabagisme…)
+- Diagnostic précoce grâce à l’échographie et au dosage des β-HCG
+
+*« Même quand on y pense toujours, on n’y pense jamais assez »* : *Mondor* *« Toute femme en activité génitale avec des douleurs pelviennes et des métrorragies, a une GEU jusqu’à preuve du contraire »*
+
+*Lire : Cours Fac / KB ECN 2019*

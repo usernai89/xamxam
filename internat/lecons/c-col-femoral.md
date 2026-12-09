@@ -1,102 +1,193 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 TOR FRACTURES DU COL FEMORAL » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Rappels anatomiques
-II- SIGNES
-  II.1- TDD : fracture cervicale vraie déplacée du sujet âgé
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-  III.1- Diagnostic positif et classifications
-  III.2- Diagnostic différentiel
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Fracture en coxa vara (type III de Garden) chez une personne âgée
+    1. Clinique
+    2. Radiographie
+    3. Évolution
+  B. Formes cliniques
+    1. Formes selon l’âge
+    2. Formes anatomo-pathologiques
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens et méthodes
+    2.1. Moyens médicaux
+    2.2. Moyens orthopédiques
+    2.3. Méthodes chirurgicales
+    2.4. Rééducation fonctionnelle
+  3. Indications : sont surtout fonction de l’âge et de la classification de Garden
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Fractures du col fémoral== : fractures dont le trait siège entre la ==tête fémorale== et le ==massif trochantérien== (fractures ==cervicales vraies==, intracapsulaires) ; on en rapproche les fractures ==trochantériennes== (extracapsulaires) sous le nom de fractures de l'==extrémité supérieure du fémur==.
-### I.2- Intérêt
-- Très fréquentes chez le ==sujet âgé== (femme, ==ostéoporose==, chute de sa hauteur) : problème de santé publique.
-- ==Pronostic vital== : mortalité de 20 à 30 % à un an (complications de ==décubitus==) : ==urgence chirurgicale== pour ==lever précoce==.
-- Pronostic ==fonctionnel== : ==nécrose de la tête== et ==pseudarthrose== (fractures cervicales).
-- Chez le sujet jeune : traumatisme violent.
-### I.3- Rappels anatomiques
-- Vascularisation de la tête ==précaire== : ==artère circonflexe postérieure== (pédicule postéro-supérieur longeant le col) : un trait cervical déplacé la ==rompt== → ==nécrose==.
-- Le massif trochantérien, spongieux et bien vascularisé, ==consolide bien==.
-- Angle cervico-diaphysaire de 130°, antéversion de 15°.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : fracture cervicale vraie déplacée du sujet âgé
-#### II.1.1- Clinique
-- Chute banale ; ==douleur de l'aine== ; ==impotence fonctionnelle totale== (impossible de décoller le talon du lit).
-- Attitude vicieuse : ==raccourcissement==, ==rotation externe== (bord externe du pied sur le lit), ==adduction==.
-- Douleur à la mobilisation et à la palpation du pli de l'aine.
-- Pouls distaux, sensibilité ; état cutané.
-- ==Bilan du terrain== : cause de la chute (==malaise==, AVC, trouble du rythme, hypotension, médicaments), autonomie antérieure, état cognitif, comorbidités, traitements (==anticoagulants==).
-#### II.1.2- Paraclinique
-- ==Radiographies== : ==bassin de face== + ==hanche de face (en rotation interne) et de profil== (chirurgical) : trait, déplacement.
-- ==Scanner== ou IRM si fracture suspectée mais non visible.
-- ==Bilan préopératoire== : numération, ionogramme, créatinine, hémostase, groupe sanguin, ==ECG==, radiographie du thorax.
-#### II.1.3- Évolution
-- Opérée et levée tôt : reprise de la marche.
-- Complications générales (==décubitus==) : ==thrombose veineuse== et ==embolie pulmonaire==, ==pneumopathie==, ==escarres==, infection urinaire, ==confusion==, décompensation des tares, ==glissement== (perte d'autonomie), décès.
-- Complications locales : ==nécrose aseptique de la tête fémorale== (jusqu'à 2 ans), ==pseudarthrose==, déplacement secondaire, cal vicieux ; ==luxation==, infection, descellement de ==prothèse==.
+### 1. Définition
 
-### II.2- Formes cliniques
-- ==Fracture engrenée en valgus== (Garden I) : ==douleur modérée==, ==marche parfois possible==, pas de déformation : risque de déplacement secondaire.
-- ==Fractures trochantériennes== (per-, inter-, sous-trochantériennes) : sujet plus âgé, ==ecchymose==, rotation externe ==majeure== ; saignement plus important ; ==consolident bien==, pas de nécrose, mais cals vicieux.
-- ==Sujet jeune== : traumatisme à haute énergie (tableau de bord), trait vertical instable, polytraumatisme : ==urgence== (ostéosynthèse dans les 6 heures).
-- ==Enfant== : rare, risque de nécrose et d'épiphysiodèse.
-- ==Fractures pathologiques== (métastases), fractures de fatigue.
+Solution de continuité osseuse intéressant le col fémoral (col fémoral = segment osseux compris entre la tête fémorale et le massif trochantérien)
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif et classifications
-- Clinique + ==radiographie==.
-- ==Classification de Garden== (déplacement, fractures cervicales) : ==I== (engrenée en valgus), ==II== (complète non déplacée), ==III== (déplacée en varus, travées déviées), ==IV== (déplacement total) ; le risque de ==nécrose== augmente du stade I au stade IV.
-- ==Pauwels== (obliquité du trait : plus il est vertical, plus la fracture est instable) ; siège : sous-capitale, transcervicale, basicervicale.
-- Trochantériennes : stables ou instables.
-### III.2- Diagnostic différentiel
-- ==Fracture des branches pubiennes== ou du cotyle, ==luxation de hanche==, contusion, fracture de la diaphyse fémorale ; coxarthrose en poussée.
+### 2. Intérêt
+- **Épidémiologique** : fréquentes survenant préférentiellement chez le sujet âgé du fait de l’ostéoporose (femme ménopausée+++)
+- **Diagnostique** : clinique + radiographie
+- **Pronostique** : ==urgence chirurgicale== grave pouvant mettre en jeu le PV (complications de décubitus, décompensation de tares), et le PF (nécrose de la tête fémorale)
+- **Thérapeutique** : traitement chirurgical
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Lever le malade au plus tôt== (sauver la vie), rendre une hanche ==indolore et fonctionnelle==, prévenir les complications et les ==rechutes==.
-### IV.2- Moyens
-- Médicaux : ==antalgiques== (bloc ilio-fascial), réhydratation, ==anticoagulants préventifs==, équilibre des tares, nursing, nutrition ; prise en charge ==orthogériatrique==.
-- ==Ostéosynthèse== : ==vissage== du col, ==vis-plaque dynamique== (DHS), ==clou gamma== (centromédullaire).
-- ==Arthroplastie== : ==prothèse intermédiaire== (tête + tige, cupule mobile), ==prothèse totale de hanche==, prothèse de Moore.
-- Fonctionnel (abstention) : malade grabataire en fin de vie.
-- ==Rééducation== : lever et appui précoces ; ==prévention des chutes==, traitement de l'==ostéoporose==.
-### IV.3- Indications
-- Opérer dans les ==24 à 48 heures==.
-- ==Fracture cervicale== :
-  - Garden I-II : ==vissage== (quel que soit l'âge) ;
-  - Garden III-IV du ==sujet jeune== (moins de 60-65 ans) : ==réduction et ostéosynthèse en urgence== (conserver la tête) ;
-  - Garden III-IV du ==sujet âgé== : ==arthroplastie== (intermédiaire, ou totale si patient actif ou coxarthrose) : appui immédiat.
-- ==Fracture trochantérienne== : ==ostéosynthèse== (vis-plaque ou clou gamma) à tout âge.
+## II. SIGNES
 
-## V- CONCLUSION
-- La fracture du col fémoral du sujet âgé met en jeu la vie par les complications de décubitus : il faut opérer vite pour lever vite.
-- Le choix entre ostéosynthèse et prothèse dépend du siège, du déplacement (Garden) et de l'âge ; la prévention passe par la lutte contre l'ostéoporose et les chutes.
+### A. TDD : Fracture en coxa vara (type III de Garden) chez une personne âgée
 
-@@explications
-## L'idée en mots simples
-Une personne âgée tombe, ne peut plus se relever, le pied tourne vers l'extérieur et la jambe paraît plus courte : col du fémur. Le danger n'est pas la fracture elle-même mais le lit : phlébite, pneumonie, escarres. On opère pour la remettre debout en quelques jours.
+#### 1. Clinique
 
-## Visser ou remplacer ?
-La tête du fémur est nourrie par de petits vaisseaux qui longent le col. Si la fracture est très déplacée, ils sont rompus : la tête va mourir. Chez le sujet âgé, on la remplace donc par une prothèse ; chez le jeune, on tente de la sauver en urgence.
+##### 1.1. Interrogatoire
+- **Traumatisme**
+  - Date, heure, et lieu de survenue
+  - Circonstances : traumatisme minime (simple chute)
+  - Mécanisme : direct par chute et réception sur le grand trochanter
+- **Traumatisé**
+  - État civil, antécédents pathologiques médico-chirurgicaux (diabète…), mode de vie (tabagisme, éthylisme), statut vaccinal antitétanique, prise médicamenteuse (anticoagulant…), heure du dernier repas, ramassage, transport, soins reçus
+  - Signes fonctionnels
+    - Douleur vive, siégeant au pli de l’aine, exagérée par le moindre mouvement
+    - IFA : impossibilité de décoller le talon du plan du lit (clinostatisme)
 
-## Les pièges
-- Une fracture engrenée peut laisser marcher : radio devant toute douleur de l'aine après une chute.
-- Cherche pourquoi il est tombé (malaise, médicament).
-- Les fractures du trochanter consolident bien : on fixe, on ne remplace pas.
+##### 1.2. Examen physique
+- **Examen général** : EG, constantes
+- **Examen locorégional** : bilatéral et comparatif ; peut retrouver
+  - **Inspection**
+    - ==Talon collé au bord du lit==
+    - Triple déformation du membre : ==raccourcissement + rotation externe + adduction==
+  - **Palpation**
+    - Signe de ==Laugier== : saillie douloureuse en palpant le pli de l’aine
+    - Mobilisation douloureuse (inutile voire dangereuse)
+    - Ascension du grand trochanter
+  - **Rechercher des lésions associées** : cutanées (ouverture cutanée), vasculo-nerveuses (pouls, sensibilité), osseuses et/ou articulaires
+- **Examen complet** : tous les autres appareils
 
-## Lien avec tes cours
-M1 S7 · Traumatologie-orthopédie : « Traumatismes de la hanche » ; L3 S6 · Sémiologie chirurgicale : « Traumatismes de la hanche », « Fractures » ; M1 S7 · Rhumatologie : « Ostéoporose ».
+#### 2. Radiographie
+- **Technique** : Clichés de face : du bassin, de la hanche concernée face et profil
+- **Résultats**
+  - **Analyse du trait de fracture**
+    - **Siège** : niveau du trait permet de définir 3 types de fractures : ==classification de Delbet==
+      - ==Type I : sous capital==
+      - ==Type II trans-cervical==
+      - ==Type III basi-cervical==
+    - ==Orientation== (==classification de Pauwels==)
+      - **Type I : angle ≤ 30° par rapport à l’horizontale**
+      - **Type II : angle entre 30° et 50° par rapport à l’horizontale**
+      - **Type III : angle ˃ 50° par rapport à l’horizontale**
+  - **Analyse du déplacement** : fracture en coxa vara (type III de Garden) : fermeture de l’angle cervico-diaphysaire < 125º = varus, pas d’engrènement, risque de rupture de l’artère important
+
+**Classification de Garden**
+
+    - ==Garden I : fracture en coxa valga==
+    - ==Garden II : fracture non déplacée==
+    - ==Garden III : fracture en coxa vara==
+    - **Garden IV : fracture très déplacée, désolidarisée (en coxa vara)**
+  - La Radio apprécie l’importance de l’ostéoporose, recherche des lésions associées
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : constantes, EG, examen local et examen complet
+- **Paraclinique** : Radiographie
+
+##### 3.2. Modalités évolutives
+
+###### 3.2.1. Favorable
+
+sous traitement précoce et bien conduit : consolidation théorique en 3 mois
+
+###### 3.2.2. Défavorable
+
+avec survenue de complications
+
+- **Complications non spécifiques**
+  - **Complications précoces**
+    - **Complication générale** : décompensation de tares préexistantes : respiratoires (bronchite chronique, insuffisance respiratoire), cardiaques (HTA, TDR, insuffisance cardiaque), métaboliques (déséquilibre d’un diabète), rénales (IR), psychiques (syndrome de glissement)
+    - **Complications locales** : cutanée (ouverture cutanée), nerveuses (choc vagal), vasculaires (hémorragies)
+  - **Complications secondaires**
+    - **Générales** : complications décubitus : accidents thrombo-emboliques, infections (urinaires, pulmonaires), escarres, troubles trophiques (amyotrophie, raideur)
+    - **Complication locale** : infection du site opératoire
+- **Complications spécifiques**
+  - **Complications liées à l’ostéosynthèse**
+    - **Complications secondaires** : déplacement secondaire
+    - **Complications tardives** : pseudarthrose aseptique du col fémoral, nécrose aseptique de la tête fémorale, coxarthrose
+  - **Complications liées à l’arthroplastie**
+    - **Complication immédiate** : choc au ciment
+    - **Complications secondaires et tardives** : luxation, cotyloïdite, infection de prothèse, fracture itérative, descellement de la prothèse
+
+### B. Formes cliniques
+
+#### 1. Formes selon l’âge
+
+##### 1.1. Fractures de l’adulte jeune
+- Traumatisme violent dans le cadre d’un polytraumatisme (AC +++)
+- Examen physique : retrouve parfois un état de choc nécessitant une réanimation
+
+##### 1.2. Fractures de l’enfant
+
+lésion rare, avec risque d’épiphysiodèse et nécrose tête fémorale
+
+#### 2. Formes anatomo-pathologiques
+- **Fractures en coxa valga ou type I de Garden**
+  - **Clinique** : asymptomatique ou douleur en fin de marche au niveau du pli de l’aine
+  - **Radio** : ouverture de l’angle cervico-diaphysaire ˃ 135° = valgus, engrènement (stabilité), risque de rupture de l’artère faible
+- **Fractures non déplacées ou type II de Garden**
+  - **Clinique** : douleur provoquée au pli de l’aine, IF relative avec possibilité de décollement du talon du lit, pas de déformation
+  - **Radio** : angle cervico-diaphysaire normal (125º-135º), engrènement, risque de rupture de l’artère faible
+- **Fractures très déplacées (type IV de Garden)** : varus, pas d’engrènement, risque de rupture de l’artère élevée et donc risque de nécrose élevée
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+
+contexte de traumatisme basse ou haute énergie + clinique (douleur à l’aine ± déformation caractéristique) + Radio (trait, déplacement)
+
+### 2. Diagnostic différentiel
+- **Luxations traumatiques de la hanche** : perte permanente des rapports entre tête fémorale et cavité cotyloïdienne, la radio confirme le diagnostic
+- **Autres fractures** : fractures : ==massif trochantérien==, ==tête fémorale==, cotyle
+
+### 3. Diagnostic étiologique
+- Traumatisme à haute énergie : sujet jeune / accident de la circulation ++
+- Traumatisme à basse énergie : sujet âgé +++
+  - Accident domestique / simple chute ou faux pas
+  - Pathologies affaiblissant l’os : ostéoporose (sénile, post-ménopausique), tumeurs ostéophiles (sein, rein, prostate, thyroïde)
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Restaurer une hanche stable, indolore et mobile
+- Éviter et/ou traiter les complications
+
+### 2. Moyens et méthodes
+
+#### 2.1. Moyens médicaux
+
+antalgiques, anticoagulation, antibioprophylaxie
+
+#### 2.2. Moyens orthopédiques
+
+traction d’attente (provisoire), nursing
+
+#### 2.3. Méthodes chirurgicales
+- **L’ostéosynthèse** : en 2 étapes réduction & contention interne
+  - **Réduction** : au bloc, sous AG, sur table orthopédique avec amplificateur de brillance, sous contrôle scopique, manœuvres (==traction, RI, adduction==)
+  - **Contention interne** : ==vissage (par vis), vis-plaque (DHS)==
+- **L’arthroplastie**
+  - **Types** : prothèse céphalique (type Moore), prothèse intermédiaire, prothèse totale
+  - **Particularités** : lever et appui précoce, mais avenir prothèse incertain
+
+#### 2.4. Rééducation fonctionnelle
+
+### 3. Indications : sont surtout fonction de l’âge et de la classification de Garden
+- **Sujet jeune (âge < 50 ans) en bon EG** : ostéosynthèse, prothèse secondairement discutée en cas de complication à type de nécrose de la tête fémorale, ou pseudarthrose
+- **Sujet âgé**
+  - Garden I ou II : ostéosynthèse
+  - Garden III + Pauwels 1 ou 2 : ostéosynthèse
+  - Garden III + Pauwels 3 ==ou== Garden IV : prothèse

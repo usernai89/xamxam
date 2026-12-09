@@ -1,88 +1,129 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M2 N1 PARAPLEGIES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- DIAGNOSTIC POSITIF
-  II.1- Paraplégie centrale spasmodique
-  II.2- Paraplégie centrale flasque
-  II.3- Paraplégie périphérique
-III- DIAGNOSTIC DIFFÉRENTIEL
-IV- DIAGNOSTIC ÉTIOLOGIQUE
-  IV.1- Enquête étiologique
-  IV.2- Paraplégies d'installation aiguë
-  IV.3- Paraplégies d'installation progressive
-V- TRAITEMENT
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. DIAGNOSTIC
+  1. Diagnostic positif
+    1.1. CDD
+    1.2. Examen clinique
+  2. Diagnostic topographique
+  3. Diagnostic de gravite : complications de décubitus
+  4. Diagnostic différentiel
+  5. Diagnostic étiologique
+    5.1. Enquête étiologique
+    5.2. Étiologies
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Paraplégie== : ==paralysie des deux membres inférieurs==, par atteinte ==centrale== (voie pyramidale : moelle surtout, rarement cortex paramédian) ou ==périphérique== (racines, nerfs) ; paraparésie si elle est incomplète.
-### I.2- Intérêt
-- Toute paraplégie est une ==urgence== : une ==compression médullaire== doit être éliminée par une ==IRM médullaire== en urgence ; le pronostic de récupération dépend du ==délai==.
-- En Afrique : ==mal de Pott==, ==bilharziose médullaire==, ==VIH et HTLV-1==, carences, traumatismes.
-- Complications de décubitus redoutables : ==escarres==, infections urinaires, thromboses.
+## I. INTRODUCTION
 
-## II- DIAGNOSTIC POSITIF
-### II.1- Paraplégie centrale spasmodique (installation progressive)
-- ==Déficit moteur== prédominant sur les ==fléchisseurs== (raccourcisseurs) ; ==claudication médullaire intermittente== (indolore) au début ; ==marche spastique== (en ciseaux).
-- ==Hypertonie spastique==, ==réflexes vifs==, polycinétiques, clonus de la rotule, trépidation épileptoïde du pied ; ==signe de Babinski bilatéral== ; réflexes de défense (triple retrait).
-- ==Troubles sensitifs== avec ==niveau sensitif== supérieur (repère du niveau lésionnel) ; ==troubles sphinctériens== (mictions impérieuses, rétention, constipation) et génitaux.
-### II.2- Paraplégie centrale flasque (installation brutale : choc spinal)
-- Déficit ==total==, ==hypotonie==, ==aréflexie== ; signe de Babinski possible ; ==rétention d'urines== ; niveau sensitif ; anesthésie sous-lésionnelle ; passage à la spasticité en quelques semaines (ou paraplégie définitivement flasque si la moelle est détruite).
-### II.3- Paraplégie périphérique
-- Déficit ==flasque==, ==amyotrophie==, ==abolition des réflexes==, ==pas de Babinski==, pas de niveau sensitif net ; troubles sensitifs radiculaires ou distaux ; ==syndrome de la queue de cheval== : anesthésie ==en selle==, troubles sphinctériens, abolition des réflexes achilléens et anal.
+### 1. Définition
 
-## III- DIAGNOSTIC DIFFÉRENTIEL
-- Impotences non neurologiques : douleurs ostéo-articulaires, ==artériopathie== (ischémie aiguë des deux membres : syndrome de Leriche), ==myopathies== et myosites, paralysies périodiques (==hypokaliémie==), ==myasthénie==, troubles fonctionnels.
-- Atteinte bilatérale ==paramédiane du cerveau== (méningiome de la faux, thrombose du sinus longitudinal).
+Déficit moteur bilatéral des membres inférieurs
 
-## IV- DIAGNOSTIC ÉTIOLOGIQUE
-### IV.1- Enquête étiologique
-- Interrogatoire : ==mode d'installation==, douleurs rachidiennes ou radiculaires, traumatisme, fièvre, altération de l'état général, bain en eau douce, antécédents (cancer, tuberculose, VIH).
-- Examen : ==niveau lésionnel== (syndrome radiculaire en ceinture), ==syndrome rachidien== (douleur, raideur, déformation), syndrome sous-lésionnel ; examen général.
-- ==IRM médullaire en urgence== (ou scanner, myélographie) ; radiographies du rachis ; puis ==ponction lombaire== (après avoir éliminé une compression) ; sérologies (==VIH==, HTLV-1, syphilis, bilharziose), ==vitamine B12==, bilan inflammatoire.
-### IV.2- Paraplégies d'installation aiguë
-- ==Traumatismes du rachis== (fractures-luxations).
-- ==Compressions médullaires aiguës== : ==épidurite infectieuse== (staphylocoque : douleur, fièvre), ==hématome épidural== (anticoagulants), ==hernie discale== volumineuse, tassement métastatique.
-- ==Myélites aiguës transverses== : infectieuses (virales, ==bilharziose==, tuberculose, syphilis), post-infectieuses, inflammatoires (==sclérose en plaques==, ==neuromyélite optique==, lupus).
-- ==Infarctus médullaire== (artère spinale antérieure : dissociation thermo-algique, sensibilité profonde conservée) ; malformations vasculaires.
-- ==Polyradiculonévrite aiguë== de Guillain-Barré (périphérique, ascendante).
-- ==Poliomyélite== antérieure aiguë (enfant non vacciné, paralysie flasque asymétrique sans trouble sensitif).
-### IV.3- Paraplégies d'installation progressive
-- ==Compressions médullaires lentes== :
-  - ==extradurales== (les plus fréquentes) : ==mal de Pott== (première cause en Afrique : spondylodiscite, abcès), ==métastases vertébrales== et épidurales (sein, prostate, poumon, rein), ==myélome==, lymphomes, hernie discale, myélopathie cervicarthrosique ;
-  - ==intradurales extramédullaires== : ==neurinome==, ==méningiome== (femme) ;
-  - ==intramédullaires== : gliomes, épendymomes, ==syringomyélie==.
-- ==Non compressives== :
-  - infectieuses : ==paraparésie spastique tropicale à HTLV-1==, ==myélopathie vacuolaire du VIH==, syphilis (tabès, méningo-myélite), ==bilharziose== ;
-  - carentielles et toxiques : ==sclérose combinée de la moelle== (carence en ==vitamine B12==), ==neurolathyrisme== (gesse) et ==konzo== (manioc mal préparé : cyanure) ;
-  - dégénératives : ==sclérose latérale amyotrophique==, paraplégies spastiques héréditaires ;
-  - inflammatoires : formes progressives de sclérose en plaques.
+### 2. Intérêt
+- **Épidémiologique** : urgence neurochirurgicale fréquente en pratique
+- **Diagnostique** : diagnostic clinique, étiologies multiples dominées par les causes traumatiques
+- **Pronostique** : engage le PF par séquelles invalidantes, et le PV par les complications de de décubitus
 
-## V- TRAITEMENT
-- Buts : ==lever une compression en urgence==, traiter la cause, prévenir les complications, rééduquer et réinsérer.
-- ==Étiologique== :
-  - compression : ==décompression chirurgicale urgente== (laminectomie, exérèse tumorale, stabilisation) ; ==antituberculeux== + immobilisation ± chirurgie (Pott) ; ==radiothérapie== et corticoïdes (métastases) ; antibiotiques et drainage (épidurite) ;
-  - ==praziquantel + corticoïdes== (bilharziose médullaire) ; ==vitamine B12== parentérale ; corticoïdes à forte dose (myélites inflammatoires) ; immunoglobulines ou échanges plasmatiques (Guillain-Barré).
-- ==Symptomatique et nursing== : ==prévention des escarres== (changements de position toutes les 3 heures, matelas adapté), ==sondages vésicaux== (intermittents), prévention des ==thromboses== (héparine), des rétractions (kinésithérapie, postures), de la constipation ; traitement de la ==spasticité== (baclofène) et des douleurs neuropathiques ; nutrition.
-- ==Rééducation== : verticalisation, appareillage, fauteuil roulant, autonomie vésico-sphinctérienne, soutien psychologique, réinsertion sociale et professionnelle.
+## II. DIAGNOSTIC
 
-## VI- CONCLUSION
-- Devant une paraplégie, l'urgence est d'éliminer une compression médullaire par l'IRM ; le niveau sensitif situe la lésion.
-- Mal de Pott, métastases, myélites infectieuses et carences dominent les causes en Afrique ; la prévention des escarres et la rééducation sont indispensables.
+### 1. Diagnostic positif
 
-@@explications
-## L'idée en mots simples
-La moelle épinière est le câble qui relie le cerveau aux jambes. Si elle est écrasée ou malade, les deux jambes se paralysent, le malade ne sent plus en dessous d'un certain niveau et ne contrôle plus ses urines. Si on enlève à temps ce qui l'écrase, elle peut récupérer.
+#### 1.1. CDD
+- Installation rapide dans un contexte traumatique +++, ou hors traumatisme
+- Pathologie générale connue
 
-## Centrale ou périphérique ?
-Centrale : réflexes vifs, Babinski, niveau sensitif, troubles urinaires. Périphérique : réflexes abolis, muscles qui fondent, pas de Babinski.
+#### 1.2. Examen clinique
+- **Interrogatoire**
+- **Examen physique**
+  - **Examen du système nerveux** : motricité, sensibilité, tonicité, réflexes
+  - **Examen des autres appareils et systèmes** : appareil vésico-sphinctérien, génito-sexuel, digestif, respiratoire, cutanéo-phanarien…Dans tous les cas examen complet
+- **Manifestations cliniques syndromiques**
+  - ==Paraplégies d’origine cérébrale== (lésion bilatérale de la voie pyramidale)
+  - **Syndrome d’interruption médullaire brutale**
+    - **Forme complète** : 2 phases
+      - **Phase initiale ou de choc spinal** : tableau de paralysie flasque avec paraplégie, abolition des réflexes (RCP, RCA, crémastériens), déficit sensitif complet, troubles sphinctériens
+      - **Phase d’état ou d’automatisme médullaire** : passage à la spasticité avec hypertonie de type pyramidale (élastique), ROT vifs, diffus, polycinétiques, avec clonus rotule et trépidation épileptoïde du pied, signe de Babinski. Le déficit moteur, sensitif, et troubles sphinctériens persistent
+    - **Formes incomplètes** : **syndrome central moelle (syndrome syringomyélique), syndrome antérieur de la moelle (artère spinale ventrale)**
+  - **Syndrome de compression médullaire lente**
+    - ==Syndrome lésionnel== (douleurs radiculaires) & ==syndrome rachidien== (douleurs rachidiennes fixes)
+    - **Syndrome sous-lésionnel** : ==syndrome pyramidal +++==, claudication intermittente médullaire (fatigabilité anormale), troubles sensitifs (paresthésies, anesthésie), troubles génito-sphinctériens (tardifs). Évolution vers la ==paralysie flasque irréversible==
+    - **Pas d’atteinte supra-lésionnelle**
+  - **Syndrome de la queue de cheval** : paraplégie flasque + anesthésie en selle + troubles sphinctériens + abolition réflexes anal et rotuliens
+  - **Syndrome de sclérose combinée**
 
-## Les pièges
-- Une paraplégie brutale est d'abord flasque (choc spinal) même si elle est centrale.
-- Pas de ponction lombaire avant d'avoir éliminé une compression.
-- Un jeune qui s'est baigné dans le fleuve et se paralyse en quelques jours : bilharziose médullaire.
+### 2. Diagnostic topographique
+- **Atteinte cérébrale**
+- ==Atteinte cervicale haute== (C1 à C4) : quadriplégie, névralgie d’Arnold, paralysie phrénique
+- ==Atteinte cervicale basse== (C5 à D1) : névralgie cervico-brachiale + paraplégie
+- **Atteinte dorsale** : douleur thoraco-abdominale en ceinture + anesthésie en bande + paraplégie
+- **Atteinte lombo-sacrée** : paralysie du quadriceps, rotuliens abolis, achilléens vifs, Babinski bilatéral, troubles sphinctériens
+- **Atteinte du cône terminal** : syndrome lésionnel au niveau des MI, troubles sphinctériens sévères, abolition réflexe crémastérien, rotulien, ou achilléen
+- ==Atteinte de la queue de cheval== (de L2 à S5)
 
-## Lien avec tes cours
-M2 S9 · Neurochirurgie : « Compression médullaire lente et queue de cheval » ; M2 S9 · Neurologie : « Myélopathies non compressives » ; L3 S5 · Sémiologie neurologique : « Syndrome de compression médullaire lente ».
+### 3. Diagnostic de gravite : complications de décubitus
+- ==Maladie veineuse thrombo-embolique== (thrombophlébite/ embolie pulmonaire)
+- ==Infections== (urinaires, pulmonaires)
+- ==Encombrement broncho-pulmonaires== favorisées par les fausses routes alimentaires
+- **Escarres**
+- **Neuroalgodystrophie/ amyotrophie/ enraidissement d’un membre avec risque de rétraction et de complications ostéoarticulaires**
+
+→ ==CAT== : prévenir ces complications par des mobilisations et stimulations mécaniques du retour veineux, kinésithérapie douce indolore, modifications régulières du positionnement au lit, ou mieux utiliser des matelas alternating massages cutanés pluriquotidiens ± une anticoagulation à doses isocoagulantes (MTEV)
+
+### 4. Diagnostic différentiel
+- Hystérie de conversion
+- Claudication d’origine artérielle
+- Claudication par sténose du canal lombaire
+
+### 5. Diagnostic étiologique
+
+#### 5.1. Enquête étiologique
+- **Interrogatoire** : état civil, ATCD, mode d’installation (brutal, progressif), circonstances d’apparition (traumatisme), signes associés
+- **Examen physique** : général, neurologique, complet (autres appareils)
+- **Examens complémentaires**
+  - **Biologie** : NFS, VS, IDRT, ECBE, ECBU, PL (blocage partiel ou total de l’épreuve manométrique, dissociation albumino-cytologique)
+  - **Imagerie**
+    - ==Radio== rachis F/P, ¾ droit et gauche, centrés sur le niveau de la lésion : recherche lyse vertébrale, tassement vertébral, ostéocondensation, géodes, pincement discal
+    - **IRM** : coupes pondérées en T1 (sans et avec injection de gadolinium), T2 : permet d’étudier la moelle : montre la lésion, son siège, son étendue en hauteur et en largeur, le retentissement médullaire, la taille de la moelle
+    - ==Myélographie== (recherche un arrêt du PDC +/- complet), ==myéloscanner==
+    - **Autres** : TDM, ENMG, artériographie médullaire
+
+#### 5.2. Étiologies
+
+##### 5.2.1. Causes traumatiques
+- **Représentent 70% des causes de paraplégie**
+- **Contexte** : AVP, chutes, blessures (par balle, par arme blanche), explosifs, ankylose
+- **Terrain** : prédomine chez l’adulte jeune de sexe masculin
+
+##### 5.2.2. Causes non traumatiques : 30%
+
+###### 5.2.2.1. Compressions médullaires
+- **Causes extradurales**
+  - **Tumorales**
+    - ==Métastases== vertébrales et épidurales d’un caner primitif : sein, rein, prostate, poumon, Hodgkin, myélome
+    - ==Tumeurs osseuses primitives malignes== (ostéosarcome, sarcome d’Ewing), bénignes (chondrome, kystes, angiomes)
+    - **Neuroblastome**
+  - **Hématome extra dural**
+  - **Infectieuses**
+    - Spondylodiscite infectieuse : Mal de Pott++
+    - Épidurites infectieuses
+    - Abcès épiduraux
+  - **Discales** : hernies discales, névralgies cervicarthrosique
+  - **Autres causes rares** : cyphoscoliose, maladie de Paget, malformation de la charnière cervico-occipital
+- **Causes intradurales et extra-médullaires** : neurinome, méningiome
+- **Causes intramédullaires** : tumeurs intra médullaires (épendymome, astrocytome, hémangioblastome, lipome médullaire), métastases intra médullaires
+
+###### 5.2.2.2. Myélopathies
+- **Sclérose en plaque** : sujet jeune, femme le plus souvent, évolution par poussées successives
+- ==SLA== = sclérose latérale amyotrophique (maladie de Charcot) : atteinte motrice périphérique et centrale +/- atteinte bulbaire
+- **Syringomyélie** : sujet jeune présentant un syndrome moteur mixte, un syndrome sensitif suspendu et dissocié (avec conservation du tact épicritique et perte sensibilité thermo-algique), des troubles trophiques + atteinte bulbaire
+- **Sclérose combinée de la moelle** : souvent due à une maladie de Biermer ; associe syndrome cordonal postérieur + paraplégie spasmodique et abolition des réflexes
+
+###### 5.2.2.3. Paraplégie d’origine centrale
+- Syndrome de Little chez l’enfant
+- Syndrome pseudo bulbaire chez sujet âgé
+
+*Lire : Internat 2, cours sémio (Dr Atoumane, cours 2013, cours 2019), EMC, univ-oran*

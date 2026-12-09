@@ -1,75 +1,217 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M3 EMN HYPOGLYCEMIES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- DIAGNOSTIC POSITIF
-III- CONDUITE À TENIR EN URGENCE
-IV- DIAGNOSTIC ÉTIOLOGIQUE
-  IV.1- Chez le diabétique
-  IV.2- Chez le non-diabétique
-  IV.3- Chez l'enfant et le nouveau-né
-V- TRAITEMENT ET PRÉVENTION
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Hypoglycémie organique sévère due à un insulinome chez le sujet non diabétique
+    1. CDD
+    2. Examen clinique
+    3. Examens complémentaires
+    4. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes étiologiques
+    3. Formes selon le terrain : hypoglycémie chez le diabétique
+III. DIAGNOSTIC
+  1. Diagnostic positif : Triade de Whipple
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique cf. formes étiologiques
+IV. TRAITEMENT
+  1. But
+  2. Moyens
+    2.1. Mesures générales
+    2.2. Moyens symptomatiques
+    2.3. Moyens spécifiques
+  3. Indications
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Hypoglycémie== : ==glycémie veineuse inférieure à 0,50 g/L== (2,8 mmol/L) chez le non-diabétique, ==inférieure à 0,70 g/L== (3,9 mmol/L) chez le diabétique traité ; associée à des signes cliniques corrigés par le resucrage : ==triade de Whipple==.
-### I.2- Intérêt
-- ==Urgence métabolique fréquente== : surtout chez le ==diabétique traité== (insuline, sulfamides).
-- Le cerveau dépend du glucose : risque de ==coma==, de convulsions, de ==séquelles neurologiques== et de décès.
-- En Afrique : ==paludisme grave==, quinine, malnutrition, sepsis, nouveau-né.
-- ==Glycémie capillaire devant tout trouble de conscience==.
+## I. INTRODUCTION
 
-## II- DIAGNOSTIC POSITIF
-- ==Signes adrénergiques== (réaction de défense) : ==sueurs==, ==tremblements==, ==palpitations==, tachycardie, ==faim impérieuse==, pâleur, anxiété.
-- ==Signes neuroglucopéniques== (souffrance cérébrale) :
-  - troubles du ==comportement== (agressivité, conduite d'apparence ivre), troubles de la concentration, ==confusion== ;
-  - troubles ==visuels== (diplopie), paresthésies péribuccales, ==déficits focaux== (hémiplégie transitoire) ;
-  - ==convulsions==, ==coma== : coma ==agité==, avec ==sueurs profuses==, ==signe de Babinski== bilatéral, hypothermie, ==sans signe de déshydratation==.
-- Confirmation : ==glycémie capillaire== immédiate, puis ==glycémie veineuse== (sans retarder le resucrage) ; prélèvement pour ==insulinémie, peptide C== au moment de la crise chez le non-diabétique.
+### 1. Définition
 
-## III- CONDUITE À TENIR EN URGENCE
-- Patient ==conscient== : ==resucrage oral== : 15 à 20 g de sucre rapide (3 morceaux de sucre, un verre de jus ou de soda), puis ==sucres lents== (pain) ; contrôle après 15 minutes.
-- Patient ==inconscient== ou incapable d'avaler : ==sérum glucosé à 30 %== intraveineux (30 à 50 mL ; enfant : glucosé 10 % 2 à 5 mL/kg), puis ==perfusion de glucosé à 10 %== ; ou ==glucagon== 1 mg en intramusculaire ou sous-cutané (inefficace si réserves hépatiques vides : alcool, jeûne, sulfamides).
-- ==Vitamine B1== avant le glucose chez l'alcoolique ou le dénutri.
-- ==Hypoglycémie aux sulfamides== : ==hospitalisation== et perfusion glucosée prolongée (24 à 72 heures : récidives), octréotide.
-- Rechercher et traiter la cause ; surveillance de la glycémie.
+Glycémie veineuse < 0,5 g/L chez le non diabétique, et < 0,6 g/L chez le diabétique
 
-## IV- DIAGNOSTIC ÉTIOLOGIQUE
-### IV.1- Chez le diabétique
-- ==Insuline== ou ==sulfamides hypoglycémiants== (glibenclamide, gliclazide), glinides.
-- Facteurs : ==repas sauté ou insuffisant==, ==effort physique== inhabituel, ==erreur de dose==, ==alcool==, ==insuffisance rénale== (accumulation), interactions médicamenteuses, ==jeûne du Ramadan==, gastroparésie.
-### IV.2- Chez le non-diabétique
-- ==Médicamenteuses et toxiques== : ==quinine== (paludisme), ==alcool== (à jeun), salicylés, ==bêtabloquants==, cotrimoxazole à forte dose, pentamidine, ==prise cachée d'insuline ou de sulfamides== (peptide C bas avec insuline exogène).
-- ==Paludisme grave== (consommation par le parasite, quinine).
-- Défaillances d'organes : ==insuffisance hépatique==, ==insuffisance rénale==, ==sepsis==, ==dénutrition sévère==, ==insuffisance surrénale== et ==hypopituitarisme==.
-- ==Tumorales== : ==insulinome== (tumeur pancréatique sécrétant de l'insuline : hypoglycémies ==à jeun== et à l'effort, insulinémie et peptide C ==inappropriés== ; ==épreuve de jeûne de 72 heures== ; localisation : scanner, écho-endoscopie ; traitement chirurgical), tumeurs mésenchymateuses volumineuses (IGF-2).
-- ==Hypoglycémies fonctionnelles== post-prandiales (après chirurgie gastrique : dumping).
-### IV.3- Chez l'enfant et le nouveau-né
-- ==Nouveau-né== : ==prématuré==, ==hypotrophe==, ==enfant de mère diabétique==, hypothermie, asphyxie, sepsis.
-- Enfant : ==malnutrition==, jeûne, paludisme, erreurs innées du métabolisme, intoxications.
+### 2. Intérêt
+- **Épidémiologique** : symptôme fréquent
+- **Diagnostique** : triade de Whipple +++, polymorphisme clinique (grande simulatrice)
+- **Pronostique** : ==urgence extrême== mettant en jeu le PV (coma hypoglycémique), PF (séquelles nerveuses)
+- **Thérapeutique** : resucrage immédiat (intérêt diagnostique et thérapeutique), préventif chez le diabétique (éducation ++)
 
-## V- TRAITEMENT ET PRÉVENTION
-- Traitement de la crise (voir conduite à tenir) puis ==étiologique== : adaptation du traitement du diabète (réduction des doses, ==changer de sulfamide== chez l'insuffisant rénal), arrêt de l'alcool, ==chirurgie de l'insulinome==, hydrocortisone, ==perfusion glucosée sous quinine==.
-- ==Éducation du diabétique== : reconnaître les signes, ==toujours avoir du sucre sur soi==, autosurveillance glycémique, adapter l'insuline à l'activité et aux repas, prudence avec l'alcool, ==Ramadan== préparé avec le médecin ; entourage formé au ==glucagon==.
-- Nouveau-né à risque : ==alimentation précoce==, surveillance glycémique.
+## II. SIGNES
 
-## VI- CONCLUSION
-- L'hypoglycémie est une urgence fréquente, à évoquer devant tout trouble neurologique ou de conscience : la glycémie capillaire fait le diagnostic et le resucrage le traitement.
-- Elle complique surtout le traitement du diabète ; chez le non-diabétique, elle impose une enquête (médicaments, paludisme, défaillances d'organes, insulinome).
+### A. TDD : Hypoglycémie organique sévère due à un insulinome chez le sujet non diabétique
 
-@@explications
-## L'idée en mots simples
-Le cerveau ne vit que de sucre. Quand le sucre du sang baisse trop, le corps sonne l'alarme (sueurs, tremblements, faim), puis le cerveau se dérègle (comportement bizarre, convulsions, coma). Un peu de sucre suffit à tout corriger.
+#### 1. CDD
 
-## Le réflexe universel
-Devant tout malade confus, agité, comateux ou qui convulse : glycémie capillaire. Si elle est basse : sucre (bouche) ou glucosé 30 % (veine).
+Il s’agit le plus souvent d’un malade admis aux urgences pour altération brutale de la conscience pouvant aller du syndrome confusionnel au coma hypoglycémique, il s’agit généralement d’un coma
 
-## Les pièges
-- Une hypoglycémie due aux sulfamides revient pendant 1 à 3 jours : hospitaliser.
-- Sous quinine, perfuse du glucosé.
-- Un « ivre » agressif et en sueur est peut-être en hypoglycémie.
+- De survenue brutale +++, quelques fois progressive, et de profondeur variable
+- ± agité pouvant être entrecoupé de crises convulsives
+- Accompagné de signes d’irritation pyramidale à type d’hypertonie avec hyperréflexivité ostéo-tendineuse et un signe de Babinski bilatéral, sans SLN
+- Accompagné de sueurs profuses, sans fièvre
 
-## Lien avec tes cours
-L3 S5 · Sémiologie endocrinienne : « Hyperglycémies et hypoglycémies » ; D1 S11 · Thérapeutique : « Prise en charge du diabète » ; M1 S8 · Réanimation : « Comas ».
+**NB** : chez tout patient présentant des troubles de la conscience de quelque profondeur que ce soit, il faut ==mesurer immédiatement la glycémie== et procéder au resucrage en urgence. La réversibilité rapide après resucrage confirme quasiment l’hypoglycémie
+
+- **CAT en urgence**
+  - Injection en IVD de SG 30% : 50 ml à visée diagnostique et thérapeutique
+  - Mise en place d’une perfusion de SG 10% pour maintenir une glycémie autour de 2g/l
+  - Éliminer une autre cause de coma
+
+#### 2. Examen clinique
+- ==Interrogatoire== de l’entourage ou des témoins
+  - Recherche de facteurs déclenchants, d’ATCD d’épisodes similaires, lister les médicaments pris, rechercher des signes évocateurs d’hypoglycémie ayant précédé le tableau
+
+M.Seye.408 1
+
+  - Rechercher des signes orientant vers une hypoglycémie organique : malaises survenant à distance des repas, aggravation à l’effort physique, aggravation des épisodes dans le temps
+- **Examen physique** : souvent normal, sauf en cas de métastases où il peut y avoir une hépatomégalie
+
+#### 3. Examens complémentaires
+
+##### 3.1. Biologie
+- **Glycémie** : capillaire, puis veineuse pour confirmation veineuse < 0,5 g/L
+- **Épreuve de jeune**
+  - **Modalités**
+    - Patient hospitalisé sous surveillance médicale et paramédicale
+    - Pose de VVP
+    - Jeûne total de 72h (en l’absence d’hypoglycémie) : (apports suffisants en boisson non calorique) incluant un arrêt des traitements médicamenteux non essentiels
+    - Bilan initial : GC, GV, insulinémie et peptide C
+    - GV toutes les 4h ou en cas de malaise
+    - Lors d’une GV < 0,5g/l, doser insulinémie et peptide C
+
+NB : interrompre l’épreuve en cas de malaise sévère
+
+  - **Interprétation** : si l’hypoglycémie est associée de manière concomitante à une insulinémie détectable, elle est en relation avec un hyperinsulinisme. Pour confirmer le caractère endogène de l’hyperinsulinisme, il faut que le peptide C soit aussi élevé
+
+##### 3.2. Imagerie
+- **Échographie abdominale** : faible sensibilité en raison de la surcharge pondérale habituelle des patients atteints d’insulinome
+- **TDM abdominale** : tumeurs hypervasculaires prenant fortement le PDC en phase artérielle et capillaire
+- **IRM abdominale** : hypointenses en T1 et hyperintenses en T2
+- **Scintigraphie à l’octréotide** : les tumeurs endocrines expriment pour la plupart des récepteurs de la somatostatine
+- **Echoendoscopie** : tumeur bien délimitée, hypoéchogène, homogène
+- **Échographie abdominale peropératoire** : permet de mettre en évidence des insulinomes à partir de 5mm dans l’ensemble du pancréas, complète la palpation et permet de bien repérer les rapports de l’insulinome
+
+#### 4. Évolution
+
+##### 4.1. EDS
+- **Clinique** : conscience, constantes, examen physique
+- **Paraclinique** : glycémie veineuse
+
+##### 4.2. Modalités évolutives
+
+l’évolution ne se conçoit que sous traitement M.Seye.408 2
+
+- **Favorable** : disparition rapide des symptômes après resucrage
+- **Défavorable** : décès, séquelles neurologiques
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- ==Syndrome neuro-végétatif== (signes adrénergiques)
+  - Pâleur, tremblements, sueurs
+  - Céphalées, anxiété, irritabilité
+  - Palpitations, tachycardie voire angor chez le coronarien
+  - Faim douloureuse
+- **Syndrome neuroglucopénique**
+  - Ophtalmoplégie avec diplopie et troubles de l’accommodation
+  - Troubles sensitifs : paresthésie des extrémités et de la région péribuccale
+  - Troubles moteurs : hémiparésie voire hémiplégie transitoire, paralysie faciale
+  - Manifestations psychiatriques : sanglot, propos incohérent, cris
+  - Crises comitiales : tous les types sont possibles
+
+#### 2. Formes étiologiques
+- **Hypoglycémies fonctionnelles** : 3-4H après un repas, terrain (gastrectomie, obèse)
+- **Autres hypoglycémies organiques**
+  - Hépatite aiguë ou chronique
+  - Insuffisance surrénalienne, antéhypophysaire, thyroïdienne
+  - Insuffisance rénale
+  - Neuropaludisme et sepsis sévères
+  - Tumeur mésenchymateuse (insuline libre)
+  - Dénutrition sévère
+  - Hypoglycémies auto-immunes, NIPHS
+- **Hypoglycémies toxiques et médicamenteuses**
+  - Éthylisme +++
+  - Quinine et ses dérivées
+  - Aspirine et autres AINS
+
+#### 3. Formes selon le terrain : hypoglycémie chez le diabétique
+- ==Survient== chez les patients sous insulino-sécrétagogues (sulfamides hypoglycémiants et glinides) et sous insuline
+- **Clinique** : syndrome neurovégétatif/ syndrome neuroglucopénique/ coma hypoglycémique
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif : Triade de Whipple
+- Signes ou symptômes compatibles avec une hypoglycémie
+
+M.Seye.408 3
+
+- Glycémie veineuse < 0,5 g/L (0,6 g/L chez le diabétique)
+- Disparition des symptômes et signes après correction de l’hypoglycémie
+
+**NB : On ne parle d’hypoglycémie qu’en présence de la triade de Whipple**
+
+### 2. Diagnostic différentiel
+- **Au stade d’accès hypoglycémique**
+  - Malaise vagal (bradycardie)
+  - Angor (douleur thoracique non calmées par le resucrage)
+  - Crise d’angoisse
+- **Au stade de coma : coma acido-cétosique** : pas de sueurs, ni agitation (coma calme) glycémie capillaire, glucosurie et cétonurie (+++)
+
+### 3. Diagnostic étiologique cf. formes étiologiques
+
+## IV. TRAITEMENT
+
+### 1. But
+- Corriger l’hypoglycémie
+- Prévenir les récidives
+- Éradiquer la cause
+
+### 2. Moyens
+
+#### 2.1. Mesures générales
+- Alimentation fractionnée, diminution de l’apport d’aliments avec index glycémique élevé et de ceux avec index glycémique bas et les fibres
+- Conseils de resucrage rapide et lent en cas de malaise
+- Éducation d’une personne de confiance dans l’entourage immédiat du patient à reconnaitre et à traiter l’hypoglycémie
+- Soutien psychologique parfois anxiolytique
+- Donner les numéros de téléphone des soignants
+- L’interdiction de conduire sera discutée
+
+#### 2.2. Moyens symptomatiques
+- Sérum glucosé 30% et 10%
+- Diazoxide
+- Analogue de la somatostatine
+- Glucagon IM ou SC chez les diabétiques insulino-traités
+- B bloquants
+- Acarbose
+
+#### 2.3. Moyens spécifiques
+- Chirurgie
+- Radiothérapie
+
+M.Seye.408 4
+
+- Chimiothérapie systémique, chimio-embolisation hépatique
+- Thérapies ciblées
+
+### 3. Indications
+- **Prise en charge en urgence** : 3 situations
+  - **Patient conscient et calme**
+    - Administration per os de sucre ou de boissons sucrées 15g
+    - Contrôle à 15min si insuffisant : encore 15g de glucose
+    - Puis administration d’un glucose à index glycémique faible pour prévenir un nouveau malaise
+  - **Patient conscient mais agité**
+    - Administration de glucose IV ou per os : 20g
+    - Injection IM ou SC de 1 à 2mg de glucagon chez les diabétiques sous insuline
+  - **Patient inconscient**
+    - Injection en IVD de solution glucosée 30% (50ml)
+    - Mise en place d’une perfusion de SG 10%
+- **Prise en charge spécifique**
+  - Insulinome : mesure générale et chirurgie, ensuite Diazoxide en 1ere intention et analogue somatostatine en 2ème intention ; si métastase : chimio-embolisation, radiothérapie métabolique, thérapies ciblées…
+  - Hypoglycémies fonctionnelles : mesures générales, Acarbose, b-bloquants
+  - Hypoglycémies iatrogènes : arrêt traitement
+  - Hypoglycémie chez le diabétique : planifier les efforts adapter le traitement par rapport aux besoins
+
+M.Seye.408 5

@@ -1,101 +1,137 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B3 METABOLISME ET ACTION PHYSIOLOGIQUE DES HORMONES PROGESTATIVES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- NATURE ET MÉTABOLISME
-  II.1- Nature
-  II.2- Lieux de production
-  II.3- Biosynthèse
-  II.4- Taux circulants, transport, catabolisme
-III- RÉGULATION
-  III.1- En dehors de la grossesse
-  III.2- Pendant la grossesse : relais lutéo-placentaire
-IV- ACTIONS PHYSIOLOGIQUES
-  IV.1- Sur le tractus génital
-  IV.2- Pendant la grossesse
-  IV.3- Autres actions
-  IV.4- Mécanisme d'action
-V- EXPLORATION
-VI- APPLICATIONS PATHOLOGIQUES ET THÉRAPEUTIQUES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. NATURE ET MÉTABOLISME
+  1. Nature : structure et corps actifs
+  2. Métabolisme
+    2.1. Biosynthèse
+    2.2. Métabolisme intermédiaire
+    2.3. Le catabolisme
+III. ACTIONS PHYSIOLOGIQUES
+  1. Mode d’action cellulaire
+  2. Actions
+    2.1. Actions au niveau du tractus génitale
+    2.2. Autres actions de la progestérone
+IV. RÉGULATION DU MÉTABOLISME
+  1. En dehors de la grossesse
+  2. Pendant la grossesse
+V. APPLICATIONS
+  1. Applications pathologiques
+  2. Applications thérapeutiques
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Hormones progestatives== : hormones qui préparent et maintiennent la ==gestation== ; la principale est la ==progestérone==, ==stéroïde à 21 atomes de carbone==.
-### I.2- Intérêt
-- Hormone de la ==2e moitié du cycle== et du ==maintien de la grossesse==.
-- Clinique : ==insuffisance lutéale==, ==fausses couches==, ==contraception==, menace d'accouchement prématuré.
+## I. INTRODUCTION
 
-## II- NATURE ET MÉTABOLISME
-### II.1- Nature
-- ==Progestérone== ; dérivés (17-hydroxyprogestérone) et ==progestatifs de synthèse==.
-### II.2- Lieux de production
-- ==Corps jaune== (cellules lutéales issues de la granulosa), en ==phase lutéale== du cycle et au début de la grossesse.
-- ==Placenta== à partir de la 8e à 10e semaine de grossesse.
-- Accessoirement : ==corticosurrénale== et testicule (comme intermédiaire de synthèse).
-### II.3- Biosynthèse
-- ==Cholestérol== → ==prégnénolone== → ==progestérone== (3-bêta-hydroxystéroïde déshydrogénase).
-- Le placenta la fabrique à partir du ==cholestérol maternel==, sans dépendre du fœtus.
-### II.4- Taux, transport, catabolisme
-- Phase folliculaire : < 1 ng/mL ; ==phase lutéale : 10 à 20 ng/mL== (pic vers ==J21-J22==) ; hausse progressive jusqu'au terme de la grossesse.
-- Transport : transcortine et albumine.
-- Catabolisme ==hépatique== en ==prégnanediol==, éliminé dans l'urine.
+### 1. Définition
 
-## III- RÉGULATION
-### III.1- En dehors de la grossesse
-- La ==LH== induit et entretient le ==corps jaune== ; sans fécondation, il régresse en 14 jours : chute de la progestérone et ==règles==.
-### III.2- Pendant la grossesse
-- L'==hCG== sécrétée par le trophoblaste maintient le ==corps jaune gravidique== ; puis le ==placenta prend le relais== (==relais lutéo-placentaire==, vers la 8e-10e semaine).
+Hormones stéroïdiennes qui provoquent la transformation pré gravidique de l'endomètre après imprégnation œstrogénique
 
-## IV- ACTIONS PHYSIOLOGIQUES
-### IV.1- Sur le tractus génital (après imprégnation œstrogénique)
-- ==Endomètre== : ==transformation sécrétoire== (glandes tortueuses chargées de ==glycogène==, œdème du stroma) puis ==décidualisation== : préparation à la ==nidation==.
-- ==Myomètre== : ==relâchement==, baisse de la contractilité et de la sensibilité à l'ocytocine.
-- ==Col== : ==glaire rare, épaisse==, imperméable aux spermatozoïdes.
-- ==Seins== : développement des ==acini==, avec les œstrogènes.
-### IV.2- Pendant la grossesse
-- ==Maintien de la grossesse== : quiescence utérine, fermeture du col.
-- Préparation des seins à la lactation.
-### IV.3- Autres actions
-- ==Thermogène== : hausse de la température de ==0,3 à 0,5 °C== après l'ovulation (courbe thermique ==biphasique==).
-- ==Antigonadotrope== : rétrocontrôle négatif (base de la contraception progestative).
-- ==Natriurétique== (antagoniste de l'aldostérone), stimulation de la ventilation (baisse de la PaCO2 pendant la grossesse), effet sédatif.
-### IV.4- Mécanisme d'action
-- ==Récepteurs nucléaires de la progestérone== ; leur synthèse est induite par les œstrogènes.
+### 2. Intérêt
+- **Physiologique** : rôle dans le cycle menstruel, indispensable au déroulement normal de la grossesse, intermédiaire dans la synthèse des autres hormones stéroïdiennes
+- **Pathologies** : ↑ ou ↓ progestéronémie dans certaines pathologies
+- **Exploration** : dosage de la progestérone
+- **Thérapeutique** : contraception hormonale
 
-## V- EXPLORATION
-- ==Dosage de la progestérone== en ==J21-J22== : une valeur élevée prouve l'==ovulation==.
-- ==Courbe de température== (plateau thermique de 12 à 14 jours).
-- ==Test aux progestatifs== dans l'exploration des aménorrhées ; biopsie d'endomètre (aspect sécrétoire).
+## II. NATURE ET MÉTABOLISME
 
-## VI- APPLICATIONS
-- ==Insuffisance lutéale== : cycles courts, ==infertilité==, fausses couches précoces.
-- ==Contraception== : progestatifs seuls (pilule, implant, injectables, DIU hormonal) et associations œstroprogestatives.
-- ==Menace d'accouchement prématuré== : progestérone vaginale chez certaines femmes à risque.
-- Traitement des ==hyperplasies de l'endomètre== et de certains troubles du cycle.
-- ==Mifépristone== (anti-progestérone) : interruption de grossesse, prise en charge des fausses couches.
+### 1. Nature : structure et corps actifs
+- Dérive du ==noyau pregnane à 21 C==
+  - **Progestérone** : double liaison ==C4=C5==, fonctions ==cétones en 3 & 20==
+  - **Dérivés** : 20α, 20β, 17 OH-Progestérone
 
-## VII- CONCLUSION
-- La progestérone, sécrétée par le corps jaune puis par le placenta, transforme l'endomètre pour la nidation et maintient la grossesse en mettant l'utérus au repos.
-- Son dosage et la courbe thermique prouvent l'ovulation ; ses dérivés sont à la base de la contraception.
+### 2. Métabolisme
 
-@@explications
-## L'idée en mots simples
-Après l'ovulation, le follicule vide devient le corps jaune et fabrique la progestérone : elle transforme la muqueuse de l'utérus en « nid » nourricier et calme l'utérus. S'il y a grossesse, elle reste élevée ; sinon, elle chute et les règles arrivent.
+#### 2.1. Biosynthèse
 
-## Œstrogènes et progestérone, la paire à opposer
-- Glaire : abondante et filante (œstrogènes) contre rare et épaisse (progestérone).
-- Endomètre : prolifération (œstrogènes) contre sécrétion (progestérone).
-- Utérus : sensibilisé à l'ocytocine (œstrogènes) contre au repos (progestérone).
+##### 2.1.1. Lieux de production
+- **Corps jaune** : cellules lutéinisées de la granulosa
+- **Placenta** : cellules trophoblastiques à partir du 2ème mois de grossesse
+- **Autres** : corticosurrénale, testicule
 
-## Prouver une ovulation
-Progestérone élevée vers le 21e jour d'un cycle de 28 jours, ou plateau de température de 12 à 14 jours.
+##### 2.1.2. Précurseurs
+- Dans le corps jaune : ==cholestérol==, mais synthèse possible à partir de ==l’acétate==
+- Dans le placenta : ==prégnénolone d’origine fœtale==
 
-## Les pièges
-- La progestérone n'agit sur l'endomètre que s'il a d'abord été préparé par les œstrogènes.
-- Le relais lutéo-placentaire se fait vers 8 à 10 semaines : avant, la grossesse dépend du corps jaune.
-- La hausse de température suit l'ovulation, elle ne la prédit pas.
+##### 2.1.3. Voies de synthèse
+- **Dans le corps jaune**
+  - Cholestérol → Δ5 – prégnénolone : ==20-22 hydroxylase==, et rupture de la chaine latérale par une ==20-22 desmolase==
+  - Prégnénolone → progestérone : ==3 β OH déshydrogénase==
+  - Les 20α et 20β progestérone se forment par réduction du groupement cétone en 20, et la 17-OH-progestérone se forme sous l’action d’une ==17-hydroxylase==
+- **Dans le placenta** : Prégnénolone → progestérone : ==3 β OH déshydrogénase==
 
-## Lien avec tes cours
-L2 S4 · Physiologie : « Reproduction » ; M2 S10 · Gynécologie-obstétrique : « Contraception », « Menace d'accouchement prématuré », « Infertilité du couple ».
+#### 2.2. Métabolisme intermédiaire
+
+##### 2.2.1. Sécrétion
+
+~ 20 mg / 24h pendant la phase lutéale, elle augmente durant la grossesse et peut atteindre 200 mg/j
+
+##### 2.2.2. Transport
+- ==En grande partie== liée à la transcortine +++ (==CBG==) et à ==l’albumine== +
+- ==En faible partie== ==libre et active==
+
+##### 2.2.3. Dosages
+- **Méthodes** : biologique, radio-immuno compétition, chimique (chromatographie en phase gazeuse couplée à la spectrométrie de masse = technique de référence)
+- **Résultats** : ==faible== en phase folliculinique ; ==plus élevée== en phase lutéale
+
+#### 2.3. Le catabolisme
+- **Dégradation** : hépatique : la progestérone subit 3 réductions successives et → ses catabolites que sont essentiellement le prégnandiol +++, mais aussi la prégnénolone, et les dérivés 5α et 5β ; qui sont glucurono-conjugués dans le foie
+- **Élimination** : essentiellement urinaire +++, et accessoirement biliaire
+- **Demi-vie** : ~ 30 min
+
+## III. ACTIONS PHYSIOLOGIQUES
+
+### 1. Mode d’action cellulaire
+
+Progestérone réagit avec un récepteur intra cellulaire, le complexe progestérone - récepteur qui en résulte est transféré au noyau et réagit avec l’ADN pour modifier la transcription génique, entraînant la production de l’ARNm spécifique, puis la synthèse de protéines qui induisent des réponses physiologiques
+
+### 2. Actions
+
+#### 2.1. Actions au niveau du tractus génitale
+
+##### 2.1.1. En dehors de la grossesse
+- **Action sur l’épithélium vaginal** : ↓ Cellules acidophiles, ↑ Cellules basophiles
+- **Action sur le col utérin** : la glaire cervicale devient épaisse et collante
+- **Action sur le myomètre** : inhibition de la contractilité du muscle utérin
+- **Action sur l’endomètre** : prépare l’endomètre à la nidation : synergie de succession, ou de simultanéité avec les œstrogènes
+  - Glandes endométriales deviennent sinueuses, tortueuses, se chargent de glycogène
+  - L’épithélium se soulève réalisant un aspect de dentelle utérine
+  - Développent artères spiralées avec nombreuses anastomoses artérioveineuses
+- **Action sur les trompes** : ↑ sécrétion des cellules tubaires, ↑ motilité ciliaire facilitant la progression de l'ovule
+- **Action sur la glande mammaire** : développement lobulo-alvéolaire
+
+##### 2.1.2. Au cours de la grossesse
+- **Au niveau des trompes** : permet la migration tubaire de l’œuf fécondé
+- **Au niveau de l’utérus** : nidation œuf fécondé
+- **Au niveau de la glande mammaire** : prolifération lobulo-alvéolaire et inhibition de la lactogénèse
+
+#### 2.2. Autres actions de la progestérone
+- **Action hyperthermisante** : ↑ température > à 37°C (2ème partie du cycle menstruel)
+- **Effets métaboliques**
+  - **Métabolisme protidique** : catabolisme
+  - **Métabolisme hydrominéral** : excrétion d’eau et d’électrolytes (natriurétique)
+
+## IV. RÉGULATION DU MÉTABOLISME
+
+### 1. En dehors de la grossesse
+- Durant la phase folliculinique : la progestérone est sécrétée en quantité négligeable
+- Durant la phase lutéale, après ovulation, la sécrétion de progestérone est entretenue sous l’action de la LH hypophysaire dont la libération dépend de l'activité d'une releasing factor : LH-RH hypothalamique
+- La progestérone exerce un RC – sur le CHH
+
+### 2. Pendant la grossesse
+- Durant les 2 premiers mois, la progestérone est produite par le corps jaune gestatif sous l’action des gonadotrophines chorioniques (HCG)
+- Après le 3e mois, les HCG ne sont plus sécréteurs qu’en quantité modérée et le corps jaune gravidique dégénère, la sécrétion revient alors au placenta
+- La progestérone exerce un RC – sur la sécrétion de FSH et LH, et un RC + sur la sécrétion de prolactine
+
+## V. APPLICATIONS
+
+### 1. Applications pathologiques
+- **Hyper progestéronémie** : certains déficits congénitaux des enzymes du métabolisme des stéroïdes, certaines tumeurs sécrétantes ovariennes ou surrénaliennes
+- **Hypo progestéronémie** : insuffisance hypothalamo-hypophysaire, insuffisance lutéale, SOPK, contraception orale…
+
+### 2. Applications thérapeutiques
+
+progestatifs utilisés dans la contraception

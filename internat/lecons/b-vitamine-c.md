@@ -1,86 +1,126 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B3 VITAMINE C » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- STRUCTURE, PROPRIÉTÉS, DOSAGE
-III- ORIGINE, BESOINS, MÉTABOLISME
-  III.1- Sources alimentaires
-  III.2- Besoins
-  III.3- Absorption, répartition, élimination
-IV- RÔLES BIOLOGIQUES
-  IV.1- Synthèse du collagène : tissu conjonctif
-  IV.2- Glandes endocrines et neurotransmetteurs
-  IV.3- Absorption du fer et hématopoïèse
-  IV.4- Rôle antioxydant et anti-infectieux
-  IV.5- Autres métabolismes
-V- CARENCE : LE SCORBUT
-VI- EXCÈS ET TRAITEMENT
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. NATURE
+  1. Structure
+  2. Propriétés physicochimiques
+    2.1. Propriétés physiques
+    2.2. Propriétés chimique
+    2.3. Dosage
+III. ORIGINES – BESOINS - MÉTABOLISME
+  1. Origine - Apports - Besoins
+    1.1. Origine
+    1.2. Apports
+    1.3. Besoins
+  2. Métabolisme
+    2.1. Absorption
+    2.2. Répartition
+    2.3. Élimination
+IV. EFFETS PHYSIOLOGIQUES
+V. INTERRELATION VITAMINIQUE
+VI. APPLICATIONS : CARENCE EN VITAMINE C
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Vitamine C== (==acide ascorbique==) : ==vitamine hydrosoluble==, puissant ==réducteur==, que l'homme ==ne sait pas synthétiser== (il lui manque une enzyme) : elle doit être apportée par l'alimentation.
-### I.2- Intérêt
-- Rôle majeur dans la ==synthèse du collagène== et la défense antioxydante.
-- Clinique : ==scorbut== (malnutrition, sujet âgé isolé, alcoolique, nourrisson nourri au lait bouilli), carences associées à l'==anémie ferriprive==.
+## I. INTRODUCTION
 
-## II- STRUCTURE, PROPRIÉTÉS, DOSAGE
-- ==Lactone== dérivée d'un sucre à 6 carbones ; couple redox ==ascorbate / déhydroascorbate==.
-- ==Fragile== : détruite par la ==chaleur==, l'air (oxydation), la lumière, le milieu alcalin et le cuivre ; perdue à la cuisson et au stockage.
-- Dosage : ==ascorbémie== (normale > 5 mg/L ; carence < 2 mg/L), vitamine C leucocytaire.
+### 1. Définition
 
-## III- ORIGINE, BESOINS, MÉTABOLISME
-### III.1- Sources alimentaires
-- ==Fruits frais== : agrumes, goyave, mangue, papaye, ==pain de singe== (fruit du baobab, très riche) ; ==légumes frais== crus (piment, chou, tomate).
-### III.2- Besoins
-- Environ ==75 à 110 mg/jour== ; augmentés chez le ==fumeur==, pendant la grossesse, l'allaitement, les ==infections== et le stress.
-### III.3- Absorption, répartition, élimination
-- Absorption ==active== dans l'intestin grêle.
-- Concentrée dans les ==leucocytes==, les ==surrénales==, l'hypophyse, le cristallin ; réserve totale d'environ 1,5 g (carence en 1 à 3 mois sans apport).
-- Élimination ==urinaire== (ascorbate, ==oxalate==) au-delà de la saturation.
+La vitamine C est une vitamine hydrosoluble, douée d’une action anti scorbutique
 
-## IV- RÔLES BIOLOGIQUES
-### IV.1- Synthèse du collagène
-- Coenzyme des ==hydroxylases== de la ==proline== et de la ==lysine== : collagène solide.
-- Intégrité des ==vaisseaux==, de la ==peau==, des ==gencives==, des os, des dents ; ==cicatrisation==.
-### IV.2- Glandes endocrines et neurotransmetteurs
-- Synthèse de la ==noradrénaline== (dopamine bêta-hydroxylase), des stéroïdes surrénaliens, de la ==carnitine==.
-### IV.3- Fer et hématopoïèse
-- Augmente l'==absorption du fer non héminique== (réduction de Fe3+ en Fe2+) ; intervient dans le métabolisme des ==folates==.
-### IV.4- Rôle antioxydant et anti-infectieux
-- Piège les ==radicaux libres==, régénère la ==vitamine E== ; soutient les fonctions des ==leucocytes==.
-### IV.5- Autres métabolismes
-- Transferts d'hydrogène et d'électrons, métabolisme de la tyrosine.
+### 2. Intérêt
+- **Physiologique** : antioxydant et plus puissant réducteur physiologique, maturation du tissu conjonctif, défense immunitaire, métabolisme du fer
+- **Pathologies** : scorbut chez l’adulte, et maladie de Barlow chez le nourrisson
+- **Exploration** : dosage enzymatique, chromatographie
+- **Thérapeutique** : traitement de maladies comme la grippe, scorbut
 
-## V- CARENCE : LE SCORBUT
-- ==Asthénie== intense, ==gingivorragies== (gencives gonflées et saignantes), ==purpura périfolliculaire== et ecchymoses, ==hématomes== musculaires.
-- ==Hémorragies sous-périostées== : douleurs osseuses ; chez le nourrisson, ==maladie de Barlow== (pseudo-paralysie des membres).
-- Retard de ==cicatrisation==, ==anémie==, infections, poils en tire-bouchon.
-- Terrain : ==malnutrition==, ==sujet âgé isolé==, ==alcoolisme==, régimes sans fruits ni légumes frais.
+## II. NATURE
 
-## VI- EXCÈS ET TRAITEMENT
-- Fortes doses : ==lithiase oxalique==, diarrhée.
-- Traitement du scorbut : vitamine C 500 mg à 1 g/jour : guérison rapide ; ==prévention== par les fruits et légumes frais.
+### 1. Structure
+- **Molécule** : gamma lactone d’un acide hexuronique de formule brute ==C6H8O6==
+- **Corps actifs**
+  - **Acide ascorbique** : forme réduite (majoritairement circulante)
+  - **Acide dehydroascorbique** : forme oxydée (prédomine dans les tissus)
+- **Particularités chimiques nécessaires à l’activité vitaminique**
+  - Groupement fonctionnel diénol : 2 carbones hydroxylés séparés par une double liaison
+  - Configuration spatiale du carbone 5, le dérivé actif appartient à la série L
 
-## VII- CONCLUSION
-- La vitamine C, apportée par les fruits et légumes frais, est indispensable à la synthèse du collagène, à l'absorption du fer et à la défense antioxydante.
-- Sa carence, le scorbut, se manifeste par des hémorragies et se prévient facilement.
+### 2. Propriétés physicochimiques
 
-@@explications
-## L'idée en mots simples
-La vitamine C sert à « souder » le collagène, la protéine qui tient les vaisseaux, la peau et les gencives. Sans elle, les petits vaisseaux cassent : les gencives saignent, des bleus apparaissent partout. L'homme doit la trouver dans les fruits et légumes frais.
+#### 2.1. Propriétés physiques
 
-## Le fruit du baobab
-Le pain de singe est parmi les fruits les plus riches en vitamine C : un bon exemple local de prévention.
+blanc, solide, cristalline, hydrosoluble, non liposoluble, acide, thermo et photosensible, présente une bande d’absorption dans l’UV
 
-## Pourquoi la vitamine C aide à corriger une anémie
-Elle transforme le fer des végétaux en une forme mieux absorbée : un jus de fruit avec le repas améliore l'absorption du fer.
+#### 2.2. Propriétés chimique
+- Le caractère ==réducteur== : dû à la libération d’ions H+ par le groupement diénol, l’oxydation ménagée est réversible et aboutit à l’acide dehydroascorbique, par contre l’oxydation prolongée (comme air, chaleur) est irréversible
+- Le caractère ==acide== : dû également à la libération des ions H+ par le groupement diénol
 
-## Les pièges
-- La cuisson longue et le stockage détruisent la vitamine C.
-- Chez le nourrisson nourri au lait bouilli sans fruits, le scorbut se révèle par des douleurs osseuses (il refuse de bouger les jambes).
-- De très fortes doses peuvent favoriser les calculs d'oxalate.
+#### 2.3. Dosage
 
-## Lien avec tes cours
-L1 S2 · Biochimie : « Vitamines » ; M2 S10 · Pédiatrie : « Malnutrition », « Anémies de l'enfant » ; L3 S5 · Hématologie : « Physiologie de l'hémostase » (vaisseaux).
+Les propriétés physiques et chimiques sont à la base du dosage de la vitamine C
+
+- **Méthodes**
+  - **Dosage chimique** : fluorimétrie, spectrophotométrie UV, chromatographie phase gazeuse, chromatographie phase liquide haute performance (CLHP)
+  - **Dosage biologique** : dosage enzymatique par une oxydase
+- **Résultats** : ascorbémie normale : 5-16mg/l
+
+## III. ORIGINES – BESOINS - MÉTABOLISME
+
+### 1. Origine - Apports - Besoins
+
+#### 1.1. Origine
+- Les végétaux synthétisent l’acide ascorbique à partir du glucose et du galactose
+- La plupart des animaux synthétisent la vitamine C à partir de l’UDP Glucose
+- L’homme ne synthétise pas la vit C par défaut de la 2- cétogluconolactone oxydase
+
+#### 1.2. Apports
+
+Les apports sont exclusivement alimentaires ; on trouve la vit C dans les fruits (orange, citron, pamplemousse), légumes (choux, salades, haricots, tomates), produits animaux (viande fraiche, foie, lait)
+
+#### 1.3. Besoins
+
+Variables, chez l’adulte ~ ==110mg==/j : les besoins augmentent en cas de grossesse ou d’allaitement, chez le sportif, en cas de maladies infectieuse, d’intervention chirurgicale
+
+### 2. Métabolisme
+
+#### 2.1. Absorption
+
+La vitamine C est absorbée au niveau de l’intestin grêle par transport actif saturable, et diffusion facilitée sous forme d’acide dehydroascorbique
+
+La vitamine C traverse la barrière placentaire
+
+#### 2.2. Répartition
+
+Les proportions relatives d’AA et d’A dehydroascorbique sont respectivement 90% et 10% du fait de la protection de la forme réduite par le glutathion et les composés à SH
+
+La vitamine C est abondante dans les leucocytes, le foie, la corticosurrénale, l’hypophyse…
+
+#### 2.3. Élimination
+- **Urinaire** : fonction de l’ascorbémie avec un TM de réabsorption
+- **Fécale** : faible, augmente en cas de diarrhée et en cas d’effort musculaire
+- **Sudorale**
+
+## IV. EFFETS PHYSIOLOGIQUES
+- **Action anti-oxydante** : l’acide ascorbique est le plus puissant réducteur physiologique et le couple AA/AD intervient dans de nombreuses réactions d’oxydoréduction et participe à la dégradation des radicaux libres oxygénés, il protège l’organisme des agents oxydants, directement et indirectement par régénération de la vitamine E
+- **Action sur le tissu conjonctif** : synthèse et entretien du collagène et par conséquent la résistance de tous les tissus dans lequel celui-ci est impliqué : peau, vaisseaux sanguins, tissu osseux, cartilagineux, ligaments, cicatrisation des plaies…
+- **Action endocrinienne** : participe à la synthèse de catécholamines (noradrénaline, dopamine), et favorise la synthèse hépatique de carnitine
+- **Action immunitaire** : intervient dans les défenses immunitaires en augmentant la mobilité des PNN par augmentation de la synthèse d’interféron, stimule la phagocytose et augmente la synthèse d’Ac, action bactéricide
+- **Action métabolique**
+  - Favorise la transformation de l’acide folique en acide folinique, du tryptophane en sérotonine, du cholestérol en acides biliaires
+  - Augmente l’absorption intestinale du fer en le maintenant à l’état ferreux
+  - Métabolisme des acides aminés : hydroxylation de la phénylalanine en tyrosine, puis de la tyrosine en dopamine
+  - Favorise l’assimilation et la fixation de Ca dans les os
+  - Maintient le taux cytoplasmique du cytochrome P 450
+- **Action anticancéreuse** : inhibition de la formation des nitrosamines
+- **Rôle hématopoïétique** : stimule la formation érythrocytaire + action antihémorragique
+
+## V. INTERRELATION VITAMINIQUE
+
+Action bénéfique sur les autres avitaminoses (B et E), protège l’oxydation des vitamines A, D, E et K
+
+## VI. APPLICATIONS : CARENCE EN VITAMINE C
+- **Chez l’adulte : le scorbut** : rare il représente la forme la + grave de carence en vit C : syndrome hémorragique avec purpura hémorragique sous cutanées, gingivite douloureuse et hémorragique avec altération dentaire et retard de cicatrisation des plaies. La guérison est rapide sous vitaminothérapie
+- **Chez l’enfant entre 6 mois et 2 ans : maladie de Barlow** : la forme complète est rare, les formes frustes sont plus fréquentes

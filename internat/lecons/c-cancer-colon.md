@@ -1,161 +1,238 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C1 D CANCER DU CÔLON » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Rappels anatomiques et anatomopathologiques
-II- SIGNES
-  II.1- TDD : cancer du côlon sigmoïde non compliqué
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-    II.1.4- Bilan
-  II.2- Formes cliniques
-    II.2.1- Formes topographiques
-    II.2.2- Formes compliquées
-    II.2.3- Formes selon le terrain
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel
-  III.3- Diagnostic étiologique : facteurs de risque
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens et méthodes
-  IV.3- Indications
-  IV.4- Surveillance
-  IV.5- Résultats
-  IV.6- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Cancer du côlon sigmoïde non compliqué
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Formes topographiques
+    2. Formes compliquées
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique (facteurs étiologiques)
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens et méthodes
+    1.3. Indications
+    1.4. Résultats
+  2. Prévention
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Tumeur maligne primitive== développée aux dépens de la ==muqueuse colique==, du cæcum à la jonction recto-sigmoïdienne ; ==adénocarcinome lieberkühnien== dans 95 % des cas.
-### I.2- Intérêt
-- Un des cancers les plus fréquents dans le monde ; en Afrique, moins fréquent mais en hausse, chez des sujets ==plus jeunes==, souvent découvert à un ==stade avancé== (==occlusion==).
-- Diagnostic : ==coloscopie avec biopsies==.
-- Traitement : ==colectomie carcinologique== ± ==chimiothérapie== selon le stade.
-- Pronostic lié au ==stade TNM== ; ==dépistage== possible.
-### I.3- Rappels anatomiques et anatomopathologiques
-- ==Côlon droit== (artère ==mésentérique supérieure==) et ==côlon gauche== (artère ==mésentérique inférieure==) ; drainage ==lymphatique== le long des artères : l'exérèse emporte le ==mésocôlon== avec ==ligature des vaisseaux à leur origine==.
-- Macroscopie : forme ==bourgeonnante==, ==ulcérée==, ==infiltrante== (==sténose en virole== du côlon gauche).
-- ==Filiation adénome-cancer== : polypes adénomateux (risque si ==taille supérieure à 1 cm==, composante ==villeuse==, ==dysplasie de haut grade==).
-- Extension : ==pariétale==, ==lymphatique==, ==veineuse portale== → ==foie== (premier site métastatique), puis poumon ; ==péritonéale== (carcinose).
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : cancer du côlon sigmoïde non compliqué
-#### II.1.1- Clinique
-##### II.1.1.1- Signes fonctionnels
-- ==Troubles du transit récents== : ==constipation récente== ou ==alternance diarrhée-constipation== après 50 ans.
-- ==Rectorragies== (sang rouge mêlé aux selles), glaires.
-- ==Douleurs abdominales== ; ==syndrome de König== (douleurs calmées par une débâcle de gaz et de selles : subocclusion).
-##### II.1.1.2- Signes généraux
-- ==Altération de l'état général== (asthénie, anorexie, ==amaigrissement==), ==anémie==.
-##### II.1.1.3- Signes physiques : pauvres
-- ==Masse== de la fosse iliaque gauche (rare), ==toucher rectal== (tumeur basse, nodules de carcinose).
-- Signes d'extension : ==hépatomégalie nodulaire==, ==ascite==, ==ganglion de Troisier==.
-#### II.1.2- Paraclinique
-##### II.1.2.1- Biologie
-- ==Anémie ferriprive microcytaire== ; ==ACE== (antigène carcino-embryonnaire) : ==sans valeur diagnostique==, utile au ==pronostic== et à la ==surveillance== ; bilan hépatique.
-##### II.1.2.2- Endoscopie et imagerie
-- ==Coloscopie totale== (examen clé) : localise la tumeur, ==biopsies== (diagnostic histologique), recherche des ==lésions synchrones== (polypes, second cancer).
-- ==Coloscanner== si la coloscopie est incomplète ; lavement baryté : sténose courte, irrégulière, en ==trognon de pomme==.
-#### II.1.3- Évolution
-##### II.1.3.1- Éléments de surveillance
-- Transit, poids, hémoglobine, ACE, imagerie.
-##### II.1.3.2- Modalités évolutives
-- Sans traitement : ==occlusion==, ==perforation== (==péritonite stercorale==), hémorragie, ==fistules== (colo-vésicale : ==pneumaturie==, ==fécalurie==), abcès, ==métastases== (foie, poumon, péritoine), décès.
-- Traité : guérison possible ; ==récidives== surtout dans les 3 premières années.
-#### II.1.4- Bilan
-##### II.1.4.1- Bilan de la maladie : bilan d'extension
-- Examen clinique, ==scanner thoraco-abdomino-pelvien==, ==ACE==, coloscopie totale.
-- ==Classification TNM== :
-  - T1 sous-muqueuse, T2 musculeuse, T3 sous-séreuse, ==T4== séreuse ou organes voisins ;
-  - N1 : 1 à 3 ganglions, N2 : 4 ou plus (au moins ==12 ganglions== examinés) ;
-  - M1 : métastases.
-- Stades : ==I== (T1-T2 N0), ==II== (T3-T4 N0), ==III== (N+), ==IV== (M1).
-##### II.1.4.2- Bilan du malade : bilan d'opérabilité
-- Âge, ==état général==, ==état nutritionnel== (albumine), ==comorbidités== (cœur, poumon, rein, diabète), ==score ASA==.
+### 1. Définition
 
-### II.2- Formes cliniques
-#### II.2.1- Formes topographiques
-- ==Côlon droit== : tumeur volumineuse, ==anémie ferriprive== isolée révélatrice, ==masse de la fosse iliaque droite==, altération de l'état général ; occlusion tardive.
-- ==Côlon transverse== : masse épigastrique, envahissement de l'estomac (fistule gastro-colique).
-- ==Côlon gauche== : ==sténosant== : troubles du transit, rectorragies, ==occlusion== fréquente.
-#### II.2.2- Formes compliquées
-- ==Occlusion== (mode de révélation fréquent en Afrique), ==perforation== (tumorale ou ==diastatique du cæcum==), abcès (forme pseudo-inflammatoire), hémorragie, ==fistules==.
-- **CAT en urgence :** ==réanimation==, aspiration, ==chirurgie== si malade apte (côlon gauche : ==Hartmann== ou ==colostomie de décharge== ; côlon droit : ==hémicolectomie droite== avec anastomose).
-- Forme ==métastatique d'emblée== (foie).
-#### II.2.3- Formes selon le terrain
-- ==Sujet jeune== (moins de 40 ans) : penser aux formes ==héréditaires== : ==syndrome de Lynch==, ==polypose adénomateuse familiale== (centaines de polypes).
-- Sujet âgé : comorbidités.
+Néoformations malignes primitives développées aux dépens du colon
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- Clinique + ==coloscopie== + ==biopsies== : ==adénocarcinome==.
-### III.2- Diagnostic différentiel
-- Autres tumeurs (lymphome, tumeur villeuse bénigne), ==sigmoïdite diverticulaire==.
-- ==Tuberculose iléo-cæcale== et ==amoebome== (pseudo-tumeurs fréquentes en Afrique), ==maladie de Crohn==, bilharziose colique.
-- Compression extrinsèque (tumeur gynécologique) ; ==hémorroïdes== : ne jamais leur attribuer un saignement sans coloscopie après 50 ans.
-### III.3- Diagnostic étiologique : facteurs de risque
-- ==Âge supérieur à 50 ans== ; alimentation riche en ==viande rouge== et ==graisses animales==, pauvre en ==fibres== ; ==obésité==, ==sédentarité==, alcool, tabac.
-- ==Polypes adénomateux==, ==maladies inflammatoires chroniques de l'intestin== (rectocolite hémorragique, Crohn colique anciens).
-- ==Antécédents personnels ou familiaux== de cancer colorectal ou d'adénome.
-- ==Formes héréditaires== : ==polypose adénomateuse familiale== (gène APC), ==syndrome de Lynch== (gènes de réparation).
+### 2. Intérêt
+- **Épidémiologique** : 1er cancer tout sexe confondu, et 1er cancer digestif dans le monde, plus rare en Afrique, il est plus fréquent chez l’homme de plus de 50 ans
+- **Diagnostique** : coloscopie + biopsie et étude histologique : ==ADK lieberkühnien +++==
+- **Pronostique** : grave car pouvant mettre en jeu le PV par ses métastases, et ses complications occlusives
+- **Thérapeutique** : traitement curatif essentiellement chirurgical, mais également préventif par dépistage précoce et traitement des lésions précancéreuses
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Exérèse carcinologique== (tumeur + mésocôlon + ganglions), ==prévenir la récidive==, traiter les complications, ==pallier== les formes avancées.
-### IV.2- Moyens et méthodes
-#### IV.2.1- Moyens médicaux
-- ==Préparation du malade== : correction de l'anémie et de la ==dénutrition==, prise en charge des comorbidités, ==antibioprophylaxie==, prévention thrombo-embolique.
-#### IV.2.2- Chirurgie
-- Laparotomie ou ==cœlioscopie== ; ==colectomie carcinologique== avec ==marges suffisantes== et curage ganglionnaire (au moins 12 ganglions) :
-  - ==hémicolectomie droite== ;
-  - colectomie transverse ;
-  - ==hémicolectomie gauche== ;
-  - ==sigmoïdectomie== (ligature de l'artère mésentérique inférieure).
-- ==Anastomose== immédiate ou ==intervention de Hartmann== (urgence) ; colectomie totale (lésions multiples, formes héréditaires).
-- ==Résection des métastases hépatiques== si possible ; dérivations palliatives.
-#### IV.2.3- Moyens endoscopiques
-- ==Polypectomie== (cancer superficiel), ==prothèse colique== (occlusion).
-#### IV.2.4- Chimiothérapie et thérapies ciblées
-- ==5-fluorouracile== + acide folinique, ==capécitabine==, ==oxaliplatine== (FOLFOX, XELOX), ==irinotécan== (FOLFIRI).
-- Thérapies ciblées : ==bévacizumab== (anti-VEGF), anti-EGFR (cétuximab, si gène ==RAS== non muté).
-### IV.3- Indications
-- Décision en ==réunion de concertation pluridisciplinaire==.
-- ==Stade I== : ==colectomie seule==.
-- ==Stade II== : colectomie ; chimiothérapie discutée si facteurs de mauvais pronostic (T4, occlusion, perforation, moins de 12 ganglions).
-- ==Stade III== : ==colectomie + chimiothérapie adjuvante== (FOLFOX ou XELOX).
-- ==Stade IV== : ==chimiothérapie== ± thérapie ciblée ; résection de la tumeur et des métastases si possible ; ==soins palliatifs==.
-- Formes compliquées : voir la conduite en urgence.
-### IV.4- Surveillance
-- Examen clinique et ==ACE== tous les 3 mois pendant 3 ans puis tous les 6 mois ; ==imagerie== (scanner, échographie hépatique) ; ==coloscopie== à 1 an puis selon les résultats.
-### IV.5- Résultats
-- ==Survie à 5 ans== : stade I supérieure à 90 %, stade II environ 80 %, stade III environ 60 %, stade IV faible ; moins bonne en cas de diagnostic tardif.
-### IV.6- Prévention
-- ==Primaire== : alimentation riche en ==fibres==, fruits et légumes, ==activité physique==, moins de viande rouge, d'alcool et de tabac.
-- ==Secondaire== : ==dépistage== (==test immunologique de sang dans les selles== entre 50 et 74 ans ; ==coloscopie== chez les sujets à risque élevé), ==ablation des polypes==.
+## II. SIGNES
 
-## V- CONCLUSION
-- Le cancer du côlon se manifeste par des troubles du transit récents, des rectorragies ou une anémie ; la coloscopie avec biopsies fait le diagnostic et le scanner le bilan d'extension.
-- La colectomie carcinologique, complétée par la chimiothérapie au stade III, guérit une grande partie des malades ; le dépistage et l'ablation des polypes en sont la meilleure prévention.
+### A. TDD : Cancer du côlon sigmoïde non compliqué
 
-@@explications
-## L'idée en mots simples
-Le cancer du côlon naît presque toujours d'un polype qui grossit lentement pendant des années. Le découvrir au stade de polype, c'est l'enlever avant qu'il devienne cancer. Une fois cancer, on retire le morceau de côlon avec ses ganglions.
+#### 1. Signes cliniques
 
-## Droite ou gauche
-- À droite, le côlon est large : la tumeur saigne en silence → anémie, fatigue, masse.
-- À gauche, il est étroit : la tumeur le rétrécit → constipation, alternance, occlusion.
+##### 1.1. Signes fonctionnels
+- **Trouble du transit** : d’apparition ou d’aggravation récente à type de diarrhée, constipation ou alternance de diarrhée/ constipation
+- **Rectorragies** : émission de sang rouge par l’anus ± abondante, avec ou sans selles
+- **Douleurs abdominales** : de siège, et de caractères variables
+  - Tantôt pesanteur ou gêne abdominale gauche
+  - Tantôt crampes vives paroxystiques
+  - Tantôt un syndrome de Koenig : douleurs abdominales paroxystiques entrecoupées d’accalmie, épousant le trajet du cadre colique avec ballonnement, et cédant brusquement par l’émission de gaz et de selles → bien-être retrouvé
 
-## Le stade guide tout
-Sans ganglion envahi : la chirurgie suffit souvent. Ganglions envahis (stade III) : chirurgie + chimiothérapie. Métastases : chimiothérapie, chirurgie si on peut tout enlever.
+##### 1.2. Signes généraux
 
-## Les pièges
-- Une anémie ferriprive chez un homme ou une femme ménopausée impose une coloscopie.
-- Une rectorragie après 50 ans ne s'explique pas par des hémorroïdes avant la coloscopie.
-- L'ACE ne fait pas le diagnostic : il sert au suivi.
-- Un cancer avant 40 ans fait chercher une forme héréditaire et dépister la famille.
+absents au début, puis AEG (asthénie, anorexie, amaigrissement+++), anémie clinique ±
 
-## Lien avec tes cours
-M1 S7 · Chirurgie digestive : « Cancers colorectaux », « Occlusion intestinale aiguë » ; M1 S8 · Oncologie fondamentale : « Diagnostic des cancers », « Chimiothérapie des cancers » ; L3 S6 · Anatomie pathologique : « Tumeurs malignes ou cancers ».
+##### 1.3. Signes physiques
+- **Examen de l’abdomen**
+  - **Technique de Mondor** : l’examen se fait chez un patient dévêtu jusqu’à la ceinture, en décubitus dorsal, tête à plat, membres inférieurs semi-fléchis, bras le long du corps, abdomen respire bien, muscles bien relâchés. L’examinateur, les mains réchauffées, se place à droite du patient
+  - **Résultats**
+    - **Inspection** : léger ballonnement
+    - **Palpation** : peut réveiller la douleur abdominale, trouver une masse (profonde, irrégulière, bosselée, dure, peu mobilisable, et mate à la percussion)
+- **Toucher rectal** : temps essentiel, il est incontournable
+  - **Technique** : patient informé du geste, vessie et rectum vides, est installé en position genou-pectorale, l’examinateur commence par l’inspection de la marge anale puis déplisse progressivement les plis de l’anus, l’index muni d’un gant lubrifié est introduit délicatement dans l’anus
+  - **Résultats** : retrouve la lésion (si elle est accessible) sous la forme d’une masse bourgeonnante, irrégulière, indurée, saignant au moindre contact. Le TR donne le siège précis de la lésion, taille, mobilité, extensions, et son caractère sténosant ou non, nodules du cul de sac de Douglas, aspect du doigtier…
+- **Examen complet** : palpation du foie (hépatomégalie), des aires ganglionnaires (ganglion de troisier), tous les appareils
+
+#### 2. Signes paracliniques
+
+##### 2.1. Biologie
+- **Marqueurs tumoraux** : ACE +++, CA 19-9 : ils ont plus un intérêt pronostique que diagnostique ; utiles à la surveillance
+- ==Bilan de retentissement== (NFS, VS, CRP…) peut être normale ou montre une anémie ferriprive, syndrome inflammatoire biologique non spécifique
+
+##### 2.2. Imagerie
+- **Coloscopie totale**
+  - C’est à la fois l’examen de référence et de 1ère intention devant la suspicion d’un cancer colique non compliqué, elle doit être complète et explorer tout le cadre colique
+  - Elle visualise la tumeur et précise son siège et ses caractères : ulcéro-bourgeonnant, ± sténosant, saignant au contact, elle recherche des lésions associées (polypes…)
+  - Elle Permet de faire des biopsies
+- **Lavement baryté (aux hydrosolubles)** : simple ou double contraste
+  - Utile en cas de CI de la coloscopie (sténose), mais il peut méconnaitre certains cancers de petite taille, et permet pas de faire des biopsies
+  - Montre la tumeur sous forme d’un défilé tortueux, irrégulier, rigide, excentré réalisant la classique image en trognon de pomme avec angles de raccordements irréguliers
+- **Autres examens** : colo-scanner, coloscopie virtuelle
+
+##### 2.3. Histologie :
+- Confirme le diagnostic et précise le type histologique : ADK lieberkühnien +++, carcinome épidermoïde, ADK en bague à chaton, mélanomes, sarcomes, lymphomes, tumeurs endocrines
+- Précise le degré de différenciation : haut, moyen, faible
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : trouble de transit, rectorragie, syndrome de Koenig, examen complet
+- **Paraclinique** : NFS, ACE, Ca19-9, coloscopie
+
+##### 3.2. Modalités évolutives
+- Sous traitement bien conduit et précoce, l’évolution est favorable
+- Ailleurs il peut évoluer vers des complications avec extension tumorale aux organes de voisinage et à distance
+
+##### 3.3. Bilan d’extension
+- **Clinique**
+  - Examen digestif
+    - Examen abdominal : recherche hépatomégalie d’allure tumorale, ascite traduisant une carcinose péritonéale
+    - Touchers pelviens : recherche une infiltration pariétale
+  - Palpation des aires ganglionnaires : rechercher un ganglion de Troisier au niveau sus-claviculaire
+  - Examen complet de tous les appareils
+- **Paraclinique**
+  - Échographie abdominale : ADP profondes, métastases hépatiques
+  - Radiographie du thorax : métastases pulmonaires
+  - TDM thoraco-abdomino-pelvienne : examen de référence : recherche extension ganglionnaire, des métastases pulmonaires et hépatiques, des ganglions médiastinaux, compression urétérale…
+  - Écho-endoscopie rectale : permet d’évaluer l’extension pariétale
+  - Autres : IRM, Pet-Scan, scintigraphie osseuse, TDM cérébrale
+
+==→ A l’issue faire la== ==Classification== ==TNM==
+
+### B. Formes cliniques
+
+#### 1. Formes topographiques
+- **Cancer du côlon droit**
+  - Méléna +++, anémie ferriprive
+  - La masse est palpable car le colon droit est superficiel
+  - Cancer souvent infecté
+- **Cancer du côlon gauche**
+  - Formes souvent sténosantes révélées par une occlusion intestinale
+  - Envahissement gastrique et pancréatique
+
+#### 2. Formes compliquées
+- **Occlusion intestinale** : urgence chirurgicale
+  - Surtout cancer du côlon gauche
+  - Réalise une occlusion mécanique basse par obstruction : douleur abdominale + vomissements tardifs fécaloïdes + arrêt transit net et précoce + météorisme
+  - ASP : niveaux hydro-aériques de type colique (moins nombreux, plus hauts que larges, périphériques), la TDM permet de visualiser la tumeur
+- **Péritonite par perforation colique** : urgence chirurgicale
+  - 2 mécanismes : perforation tumorale ou diastatique
+  - Tableau de PAG : douleur en coup de poignard, contracture généralisée (TRIDIP)
+  - ASP : pneumopéritoine
+  - Évolution spontanée : choc septique grave → DMV
+- **Autres complications**
+  - Hémorragies digestives abondantes → choc hémorragique
+  - Fistules colo-gastriques, colo-duodénales, colo-vésicales
+  - Compressions des organes de voisinage : névralgies, OMI, urétéro-hydronéphrose
+  - Métastases à distance : foie, péritoine, ganglions, poumons, os, cerveau…
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- Évoqué devant : âge ≥ 50 ans, troubles du transit, rectorragies, Koenig
+- Confirmé par l’histologie après coloscopie + biopsie
+
+### 2. Diagnostic différentiel
+- **Devant un Cancer du côlon gauche** : sigmoïdite diverticulaire
+- **Devant un cancer du côlon droit**
+  - Appendicite pseudo-tumorale
+  - Diverticule de Meckel
+  - Tuberculose iléo-caecale
+  - Amœbose
+- **Devant le cancer colique en général** : éliminer
+  - MICI : RCH/ Crohn
+  - Tumeurs bénignes : lipome, tumeur villeuse, polype
+  - Localisations secondaires coliques d’une tumeur primitive
+  - Troubles fonctionnels intestinaux/ endométriose colique
+
+### 3. Diagnostic étiologique (facteurs étiologiques)
+- **Pathologie colique favorisante**
+  - Polypes adénomateux +++
+  - MICI (RCH, maladie de Crohn) : au-delà de 20 ans d’évolution
+  - ATCD de cancer ou d’adénome colique
+  - Les anastomoses urétéro-sigmoïdiennes
+- **Facteurs génétiques**
+  - Polypose adénomateuse familiale (mutation du gène APC+++)
+  - Syndrome de Lynch (ou CCR héréditaire sans polypose = HNPCC) : critères d’Amsterdam II : (3 sujets atteints dont au moins 1 est apparenté de 1er degré aux 2 autres ; 2 générations successives atteintes ; cancer avant 50 ans)
+  - Cas familiaux sporadiques : risque multiplié de 2-3 chez les apparentés de 1er degré
+- **Facteurs alimentaires**
+  - Apport calorique élevé, sédentarité, obésité, graisses animales
+  - Tabac : chez les hommes à partir de 30-40 PA, et les femmes au-delà de 45 PA
+- **Facteurs environnementaux** : plus fréquent en occident+++
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Arrêt de la prolifération tumorale
+- Éviter/ traiter les complications
+- Améliorer la survie et la qualité de vie du patient
+
+#### 1.2. Moyens et méthodes
+
+##### 1.2.1. Moyens médicaux
+- **Non spécifiques**
+  - RAM, transfusion isogroupe-isorhésus, rééquilibration hydro-électrolytique
+  - ATB, antalgiques, vitaminothérapie, fer
+- **Spécifiques**
+  - **Chimiothérapie adjuvante (ou palliative)**
+    - Bilan pré chimio : ECG + consultation cardiologie, bilan hépatique, bilan rénal, consultation neurologie
+    - Protocoles : FUFOL/ FOLFOX/ FOLFIRI
+  - **Thérapie ciblée** : anti-EGF/ anti-VEGF
+
+##### 1.2.2. Moyens endoscopiques
+- Résection à l’anse diathermique
+- STENT colique
+
+##### 1.2.3. Chirurgie
+- **Bilan préopératoire** : NFS, GSRh, TP, TCK, IS, urée-créat, GDS, ECG
+- **Chirurgie curative**
+  - **Voie d’abord** : laparotomie ou cœlioscopie
+  - **Exploration** : diagnostic lésionnel per-opératoire
+  - **Gestes**
+    - Hémi colectomie droite + anastomose iléo-colique
+    - Hémi colectomie gauche + anastomose colo-rectale
+    - Colectomie segmentaire + anastomose colo-colique ou colorectale
+    - Colectomie totale + iléostomie définitive ou anastomose iléo-rectale
+- **Chirurgie palliative** : colostomies ou iléostomie/ dérivations internes
+
+##### 1.2.4. Psychothérapie de soutien
+
+#### 1.3. Indications
+- **Cancer superficiel de petite taille** : résection à l’anse diathermique
+- **Pour toute tumeur n’atteignant pas la séreuse de l’organe**
+  - Si malade opérable, la chirurgie seule suffit
+    - Cancer du côlon droit : hémicolectomie droite
+    - Cancer du côlon gauche : colectomie segmentaire ou hémicolectomie gauche
+    - Polyadénomatose familiale : colectomie totale
+  - Si malade non opérable : chimiothérapie
+- Dès qu’il y a atteinte de la séreuse (T4) ou atteinte des ganglions (N+) ou en présence de métastases (M+) : la chirurgie seule ne suffit pas
+  - Si la tumeur est extirpable : chirurgie est associée à un traitement adjuvant : chimiothérapie
+  - Si la tumeur n’est pas extirpable : chirurgie curative n’a pas sa place : chirurgie palliative ±, chimiothérapie, stent si occlusion
+
+#### 1.4. Résultats
+- **EDS** : examen clinique tous les 3 mois, puis tous les 6 mois, échographie abdominale, Radio thorax, coloscopie (après 3 ans puis tous les 5 ans)
+- **Morbidité** : cicatrice, séquelles de chirurgie, et complications (troubles érectiles, diarrhées, troubles de la continence anale, récidives)
+- **Mortalité** : réduite par la chirurgie curative, survie globale ~ 70 %
+
+### 2. Prévention
+- Conseils diététiques : fibres (fruits, légumes) ↑, apport calorique ↓, activité physique ↑
+- Dépistage et traitement des lésions précancéreuses
+- Dépistage du cancer par Hémoccult et PEC précoce
+
+*Lire : cours Pr M. Cissé 2014, KB ECN*

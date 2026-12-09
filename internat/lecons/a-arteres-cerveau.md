@@ -1,81 +1,241 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A1 ARTERES CEREBRALES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ORIGINE : LES DEUX SYSTÈMES ARTÉRIELS
-  II.1- Système carotidien interne
-  II.2- Système vertébro-basilaire
-III- LE CERCLE ARTÉRIEL DE LA BASE (POLYGONE DE WILLIS)
-IV- LES ARTÈRES CÉRÉBRALES
-  IV.1- Artère cérébrale antérieure
-  IV.2- Artère cérébrale moyenne (sylvienne)
-  IV.3- Artère cérébrale postérieure
-  IV.4- Artère choroïdienne antérieure
-V- SYSTÈMES DE DISTRIBUTION : CORTICAL ET CENTRAL
-VI- APPLICATIONS CLINIQUES
-VII- CONCLUSION
+ARTÈRE CÉRÉBRALE ANTÉRIEURE
+  I. INTRODUCTION
+    1. Définition
+    2. Intérêt
+  II. ANATOMIE DESCRIPTIVE
+    1. Origine
+    2. Trajet et rapports
+    3. Terminaison
+  III. BRANCHES COLLATÉRALES ET TERRITOIRES
+    1. Branches collatérales
+    2. Territoires vasculaires
+  IV. ANASTOMOSES
+  V. APPLICATIONS – EXPLORATION
+    1. Applications
+    2. Exploration
+ARTÈRE CÉRÉBRALE MOYENNE
+  I. INTRODUCTION
+    1. Définition
+    2. Intérêt cf. ACA
+  II. ANATOMIE DESCRIPTIVE
+    1. Origine
+    2. Trajet et rapports
+    3. Terminaison
+  III. BRANCHES COLLATÉRALES ET TERRITOIRES
+    1. Branches collatérales
+    2. Territoires vasculaires
+  IV. APPLICATIONS - EXPLORATION
+ARTÈRE CÉRÉBRALE POSTÉRIEURE
+  I. INTRODUCTION
+    1. Définition
+    2. Intérêt : cf. ACA
+  II. ANATOMIE DESCRIPTIVE
+    1. Origine
+    2. Trajet et rapports
+    3. Terminaison
+  III. BRANCHES COLLATÉRALES ET TERRITOIRES
+    1. Branches collatérales
+    2. Territoires
+  IV. ANASTOMOSES
+  V. APPLICATIONS - EXPLORATION
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-Les artères du cerveau sont les artères qui irriguent les ==hémisphères cérébraux== et le ==diencéphale==. Elles proviennent de ==deux systèmes== : le ==système carotidien interne== en avant et le ==système vertébro-basilaire== en arrière, réunis à la base du cerveau par le ==polygone de Willis==.
-### I.2- Intérêt
-- Anatomique : le cerveau reçoit environ 15 % du débit cardiaque et ne tolère que quelques minutes d'ischémie.
-- Clinique : les ==accidents vasculaires cérébraux== (AVC) sont fréquents et graves ; chaque artère a un ==territoire== qui donne un tableau clinique précis.
+## ARTÈRE CÉRÉBRALE ANTÉRIEURE
 
-## II- ORIGINE : LES DEUX SYSTÈMES
-### II.1- Système carotidien interne
-Chaque ==artère carotide interne== se termine sous la substance perforée antérieure en quatre branches : ==cérébrale antérieure==, ==cérébrale moyenne==, ==choroïdienne antérieure== et ==communicante postérieure==.
-### II.2- Système vertébro-basilaire
-Les deux ==artères vertébrales== (branches des subclavières) s'unissent au bord inférieur du pont pour former le ==tronc basilaire==, qui se termine au bord supérieur du pont en deux ==artères cérébrales postérieures==.
+### I. INTRODUCTION
 
-## III- LE POLYGONE DE WILLIS
-- C'est un ==cercle anastomotique== situé dans la ==citerne interpédonculaire==, autour du ==chiasma optique== et de la tige pituitaire.
-- Constitution : en avant, les deux cérébrales antérieures unies par la ==communicante antérieure== ; latéralement, les carotides internes et les ==communicantes postérieures== ; en arrière, les deux cérébrales postérieures.
-- Rôle : ==suppléance== en cas d'occlusion d'un gros tronc. Il est souvent incomplet (variations fréquentes).
+#### 1. Définition
 
-## IV- LES ARTÈRES CÉRÉBRALES
-### IV.1- Artère cérébrale antérieure
-- Trajet : en avant et en dedans, au-dessus du nerf optique, puis dans la ==scissure interhémisphérique==, autour du ==genou du corps calleux== et sur sa face supérieure (artère ==péricalleuse==).
-- Territoire : ==face médiale== des lobes frontal et pariétal jusqu'à la scissure pariéto-occipitale, une bande de la face latérale le long du bord supérieur, les 4/5 antérieurs du corps calleux ; en profondeur, l'artère récurrente de ==Heubner== (tête du noyau caudé).
-### IV.2- Artère cérébrale moyenne (sylvienne)
-- La plus volumineuse ; elle prolonge la carotide interne vers le dehors, dans la ==vallée sylvienne==, sur l'==insula==, puis s'épanouit sur la face latérale.
-- Branches profondes : les ==artères lenticulo-striées==, pour les ==noyaux gris centraux== et la ==capsule interne==.
-- Territoire cortical : presque toute la ==face latérale== de l'hémisphère, avec les aires motrice et sensitive de la face et du membre supérieur et les ==aires du langage== (Broca, Wernicke) de l'hémisphère dominant.
-### IV.3- Artère cérébrale postérieure
-- Elle contourne le ==pédoncule cérébral== et gagne la face inférieure et médiale des lobes temporal et occipital.
-- Territoire : ==lobe occipital== (==cortex visuel== de la scissure calcarine), face inférieure du lobe temporal (==hippocampe==), ==thalamus== par ses branches perforantes, splénium du corps calleux.
-### IV.4- Artère choroïdienne antérieure
-Branche grêle de la carotide interne : plexus choroïde de la corne temporale, bandelette optique, partie inférieure du bras postérieur de la capsule interne.
+Branche de division antéro-interne de l’ACI, destinée principalement à la face interne des hémisphères
 
-## V- DEUX SYSTÈMES DE DISTRIBUTION
-- ==Système cortical== (superficiel) : branches anastomosées entre elles dans la pie-mère ; les zones de jonction entre deux territoires sont des ==zones jonctionnelles==, sensibles aux chutes de pression.
-- ==Système central== (profond) : ==artères perforantes terminales==, sans anastomose ; leur occlusion donne des ==lacunes==, leur rupture une ==hémorragie cérébrale==.
+#### 2. Intérêt
+- **Physiologique** : artères nourricières du cerveau, territoires vasculaires importants +++
+- **Anatomique** : participe au polygone de Willis
+- **Pathologique** : AVC, siège de malformations vasculaires
+- **Exploration** : Artériographie, TDM, Angio-TDM, Angio-IRM
 
-## VI- APPLICATIONS CLINIQUES
-- Infarctus sylvien : ==hémiplégie à prédominance brachio-faciale==, hémianesthésie, ==aphasie== si l'hémisphère dominant est atteint, hémianopsie.
-- Infarctus de la cérébrale antérieure : hémiplégie à ==prédominance crurale==, troubles du comportement, troubles sphinctériens.
-- Infarctus de la cérébrale postérieure : ==hémianopsie latérale homonyme==, syndrome thalamique.
-- ==Hémorragie cérébrale== de l'hypertendu dans le territoire des lenticulo-striées.
-- ==Anévrismes== du polygone de Willis (communicante antérieure, carrefour carotide-communicante postérieure) : cause principale d'==hémorragie méningée==.
-- Exploration : ==Doppler transcrânien==, ==angio-scanner==, ==angio-IRM==, artériographie.
+### II. ANATOMIE DESCRIPTIVE
 
-## VII- CONCLUSION
-Deux systèmes, un cercle d'anastomose, trois grandes artères aux territoires précis : leur connaissance permet de reconnaître le vaisseau en cause devant un AVC.
+#### 1. Origine
 
-@@explications
-## L'idée en mots simples
-Le cerveau est nourri par quatre tuyaux : deux carotides internes devant, deux vertébrales derrière (qui fusionnent en un tronc basilaire). À la base du cerveau, ces tuyaux sont reliés par un rond-point, le polygone de Willis, d'où partent les trois artères de chaque hémisphère.
+elle nait de la partie antéro-interne de l’ACI à hauteur de l’apophyse clinoïde antérieur
 
-## Les territoires en une image
-Imagine l'hémisphère comme un casque : la cérébrale antérieure couvre la face interne, de l'avant jusqu'à l'arrière du pariétal ; la sylvienne couvre la face externe ; la cérébrale postérieure couvre l'arrière (occipital) et le dessous (temporal).
+#### 2. Trajet et rapports
+- **Dans sa portion basale (pré communicante)** : elle passe au-dessus du nerf optique, se dirige en avant et en dedans, puis s’engage dans la scissure inter hémisphérique, à ce niveau, elle partage une anastomose latéro-latérale avec l’ACA controlatérale, c’est l’artère communicante antérieure
 
-## Pourquoi la sylvienne donne une hémiplégie « brachio-faciale »
-Sur l'homoncule moteur, la face et le bras sont sur la face latérale (territoire sylvien), la jambe est sur la face médiale (territoire de la cérébrale antérieure).
+**AC** : *l’artère communicante antérieure est le siège fréquent des anévrysmes du cerveau*
 
-## Les pièges
-- Les communicantes ne sont pas des branches de la cérébrale antérieure et de la postérieure : l'antérieure relie les deux cérébrales antérieures, les postérieures relient carotide et cérébrale postérieure.
-- Les artères perforantes sont terminales : pas de suppléance possible.
+- **Dans sa portion inter-hémisphérique (post communicante)** : elle se dirige en haut, en avant puis en arrière, contournant le corps calleux et longe la face interne de l’hémisphère cérébrale le long de la circonvolution péricalleuse
 
-## Lien avec tes cours
-L2 S4 · Neuro-anatomie : « Vascularisation du système nerveux central » ; M2 S9 : « Infarctus cérébraux », « Hémorragies méningées », imagerie des AVC.
+#### 3. Terminaison
+
+près du bourrelet du corps calleux par sa branche terminale : l’artère péricalleuse postérieure
+
+### III. BRANCHES COLLATÉRALES ET TERRITOIRES
+
+#### 1. Branches collatérales
+- **Branches de la partie pré communicante**
+  - Artères striées médiales proximales
+  - Artères pré optiques
+  - Artère supra-optique
+  - Artères perforantes antérieures
+- **Branches de la partie post communicante**
+  - Artère striée médiale distale = artère récurrente de Heubner = artère centrale longue
+  - Artères : fronto-basale-médiale, et fronto-polaire
+  - Artère calloso-marginale qui donne les branches frontales médiales (antérieure, moyenne, postérieure), branche cingulaire, et branches paracentrales
+  - Artère péricalleuse qui donne des branches précunéennes
+
+#### 2. Territoires vasculaires
+- **Territoire central (profond)** : rostrum du corps calleux, septum pellucidum, partie antérieure du putamen, tête du noyau caudé, partie antéro-inférieure de la capsule interne
+- **Territoire cortical (superficiel)**
+  - Face inférieure (orbitaire) du lobe frontal
+  - Gyrus frontal médial, partie supérieure des gyrus précentral, et postcentral
+  - Gyrus cingulaire, corps calleux, lobule paracentral, precuneus
+
+**AC** : *ces 2 territoires cortical et profond, sont parfaitement indépendants l’un de l’autre*
+
+### IV. ANASTOMOSES
+- **Au niveau de la base** : par l’intermédiaire du polygone de Willis avec 2 segments
+  - Le segment antérieur formé par les 2 artères cérébrales antérieure réunies par la communicante antérieure
+  - Le segment postérieur formé par les 2 artères cérébrales postérieures
+
+Les 2 segments antérieur et postérieur sont réunis par l’artère communicante postérieure
+
+- **Au niveau hémisphérique**
+  - Au niveau cortical : entre les artères voisines → *revascularisation lors des AVC*
+  - Au niveau central : pas d’anastomoses → *pas de revascularisation en cas d’AVC*
+
+### V. APPLICATIONS – EXPLORATION
+
+#### 1. Applications
+
+En cas d’infarctus de l’ACA
+
+- Unilatéral : hémiplégie controlatérale à prédominance crurale, syndrome frontal, aphasie si atteinte hémisphère dominant
+- Bilatéral : tétraplégie à prédominance crurale, syndrome frontal
+
+#### 2. Exploration
+
+Artériographie, TDM, Angio-TDM, Angio-IRM
+
+## ARTÈRE CÉRÉBRALE MOYENNE
+
+### I. INTRODUCTION
+
+#### 1. Définition
+
+ACM = artère sylvienne, branche de division (la plus volumineuse) postéro-externe de l’ACI
+
+#### 2. Intérêt cf. ACA
+
+### II. ANATOMIE DESCRIPTIVE
+
+#### 1. Origine
+
+nait de la partie postéro-externe de l’ACI semblant continuer son trajet, et partageant avec elle son obliquité et son calibre
+
+**AC** : *cette caractéristique anatomique explique la plus grande fréquence des AVCI dans ce territoire*
+
+#### 2. Trajet et rapports
+- **Segment basal ou sphénoïdal** : horizontal, passe entre le lobe frontal et le pôle temporal de l’hémisphère
+- **Segment insulaire** : situé dans la fosse latérale du cerveau, se dirige en haut et en arrière pour se terminer en branches supérieures et inférieures
+
+#### 3. Terminaison
+
+elle se termine par ses branches terminales
+
+- **Branches terminales supérieures**
+  - Artère fronto-basale latérale
+  - Artère du sillon précentral & artère du sillon postcentral
+  - Artères pariétales antérieure et postérieure
+- **Branches terminales inférieures**
+  - Branches temporales : antérieure, moyenne, postérieure
+  - Branche tempo-occipitale
+  - Branche du gyrus angulaire
+
+### III. BRANCHES COLLATÉRALES ET TERRITOIRES
+
+#### 1. Branches collatérales
+- **Branches de la partie sphénoïdale**
+  - Artères centrales antérolatérales formées des branches striées latérales proximales, et branches striées latérales distales
+  - Artère uncale
+  - Artère temporale polaire
+  - Artère temporale antérieure
+- **Branches de la partie insulaire** : artères insulaires pour le lobe insulaire
+
+#### 2. Territoires vasculaires
+- **Superficiel (cortical)** : gyrus orbitaires, face latérale des lobes frontal, pariétal, et temporal entourant le sillon latéral (aire visuelle frontale, aire du langage, aire sensitive et motrice de la face et du bras)
+- **Profond (central)** : putamen, noyau caudé, partie antérieure de la capsule interne
+
+### IV. APPLICATIONS - EXPLORATION
+
+En cas d’infarctus de l’ACM
+
+- Hémiplégie capsulaire si infarctus sylvien profond, ou à prédominance brachio-faciale si infarctus sylvien superficiel
+- Si infarctus sylvien superficiel postérieur : hémianesthésie, HLH, aphasie si atteinte hémisphère dominant
+
+## ARTÈRE CÉRÉBRALE POSTÉRIEURE
+
+### I. INTRODUCTION
+
+#### 1. Définition
+
+Branche terminale, paire et volumineuse du tronc basilaire irrigant principalement le cortex visuel et une grande partie du thalamus
+
+#### 2. Intérêt : cf. ACA
+
+### II. ANATOMIE DESCRIPTIVE
+
+#### 1. Origine
+
+C’est par bifurcation du tronc basilaire : À hauteur du sillon ponto pédonculaire (sur la ligne médiane, à la face antérieure du TC)
+
+#### 2. Trajet et rapports
+- L’artère se dirige transversalement au-dessus des nerfs III et IV, qui la séparent de l’artère cérébelleuse supérieure
+- Elle contourne le pédoncule cérébral pour rejoindre la tente du cervelet puis la face médiale du lobe temporal
+
+**Au cours de son trajet, son anastomose avec l’artère communicante postérieure la divise en 2 parties : pré communicante, et post communicante**
+
+#### 3. Terminaison
+
+Au niveau de la face inférieure de l’hémisphère où elle se divise en ses 2 branches terminales
+
+- Artère occipitale médiale
+- Artère occipitale latérale
+
+### III. BRANCHES COLLATÉRALES ET TERRITOIRES
+
+#### 1. Branches collatérales
+- **Branches de la partie pré communicante**
+  - Artères centrales postéro-médiales
+  - Artères circonférentielles courtes
+  - Artère perforante du thalamus
+  - Artère colliculaire
+- **Branches de la partie post communicante : artères centrales postéro-latérales**
+  - Artère thalamo-géniculée
+  - Branches pédonculaires
+  - Artère choroïdienne postéro-latérale
+  - Artère choroïdienne postéro-médiale
+  - Artère de l’hippocampe
+
+#### 2. Territoires
+- **Centrale** : thalamus, région sous-thalamique
+- **Corticale** : cortex temporal inféro-interne contenant l’hippocampe, lobe occipital, gyrus angulaire, bourrelet du corps calleux
+
+### IV. ANASTOMOSES
+
+Polygone de Willis avec 2 segments antérieur et postérieur réunis par l’artère communicante postérieure
+
+- Le segment antérieur formé par les 2 artères cérébrales antérieure réunies par la communicante antérieure
+- Le segment postérieur formé par les 2 artères cérébrales postérieures
+
+### V. APPLICATIONS - EXPLORATION
+
+Si infarctus ACP
+
+- Infarctus profond : syndrome thalamique
+- Infarctus superficiel : unilatéral (HLH controlatérale), bilatérale (cécité corticale)

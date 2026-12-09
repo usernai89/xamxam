@@ -1,86 +1,113 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B4 RÔLE DES GLANDES ENDOCRINES DANS LA CROISSANCE OSSEUSE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Rappels : structure, formation et croissance des os
-II- RÔLE DES GLANDES ENDOCRINES
-  II.1- Hypophyse : hormone de croissance et IGF-1
-  II.2- Thyroïde : T3, T4
-  II.3- Glandes génitales : androgènes et œstrogènes
-  II.4- Corticosurrénale : cortisol
-  II.5- Pancréas endocrine : insuline
-  II.6- Parathormone, calcitonine, vitamine D
-III- EXPLORATION DE LA CROISSANCE
-IV- APPLICATIONS PATHOLOGIQUES
-V- CONCLUSION
+I. GÉNÉRALITÉS
+  1. Définition
+  2. Intérêt
+  3. Rappels
+    3.1. Structure de l’os
+    3.2. Types morphologiques des os
+    3.3. Ostéogenèse
+    3.4. Croissance osseuse
+II. RÔLE DES GLANDES ENDOCRINES
+  1. Hypophyse
+  2. Thyroïde
+  3. Glandes génitales
+  4. Autres glandes endocrines intervenant sur la croissance osseuse
+III. EXPLORATIONS - APPLICATIONS
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Croissance osseuse== : augmentation de la ==longueur== et de l'==épaisseur== des os, de la vie fœtale à la fin de la puberté, sous le contrôle de plusieurs ==hormones==.
-### I.2- Intérêt
-- Détermine la ==taille adulte== ; suivie par les ==courbes de croissance==.
-- Clinique : ==retards de croissance==, ==gigantisme==, ==puberté précoce==, nanismes.
-### I.3- Rappels
-- Os longs : ==épiphyses==, ==métaphyses==, ==diaphyse== ; ==cartilage de croissance== (plaque épiphysaire) entre épiphyse et métaphyse.
-- Croissance en ==longueur== : ==ossification enchondrale== au niveau du cartilage de croissance (zones de réserve, de prolifération, d'hypertrophie, d'ossification).
-- Croissance en ==épaisseur== : ==ossification périostée==.
-- Vitesse : maximale la 1re année (25 cm), environ 5 à 6 cm/an dans l'enfance, ==pic pubertaire==, puis ==soudure des cartilages== en fin de puberté.
+## I. GÉNÉRALITÉS
 
-## II- RÔLE DES GLANDES ENDOCRINES
-### II.1- Hypophyse : hormone de croissance
-- ==GH== (somatotrope), sous le contrôle de la ==GHRH== (+) et de la ==somatostatine== (−) ; sécrétion pulsatile, surtout pendant le ==sommeil==.
-- Agit surtout par l'==IGF-1== (somatomédine C) produite par le foie et localement : ==prolifération des chondrocytes== du cartilage de croissance.
-- Effets métaboliques : anabolisant protéique, lipolyse, hyperglycémiant.
-- Rôle surtout ==après la 1re année== (la croissance fœtale dépend peu de la GH).
-- **AC :** déficit → ==nanisme harmonieux== ; excès avant la soudure → ==gigantisme== ; après → ==acromégalie==.
-### II.2- Thyroïde
-- ==T3 et T4== : indispensables à la ==maturation osseuse== et à la croissance, dès la vie fœtale ; elles agissent aussi sur le ==développement cérébral==.
-- Elles potentialisent la GH.
-- **AC :** ==hypothyroïdie congénitale== → nanisme ==dysharmonieux== avec ==retard mental== (crétinisme) : intérêt du ==dépistage néonatal== ; ==retard de l'âge osseux==.
-### II.3- Glandes génitales
-- ==Androgènes== (testicule, surrénale) et ==œstrogènes== : accélèrent la croissance à la ==puberté== (pic pubertaire) puis provoquent la ==soudure des cartilages de croissance== (les œstrogènes surtout, y compris chez le garçon).
-- **AC :** ==puberté précoce== → grand enfant mais ==petit adulte== ; hypogonadisme → croissance prolongée, grande taille.
-### II.4- Corticosurrénale
-- ==Cortisol== en excès : ==freine la croissance== (inhibe la GH, l'IGF-1 et les chondrocytes) ; ==corticothérapie prolongée== de l'enfant.
-### II.5- Pancréas endocrine
-- ==Insuline== : hormone anabolisante, nécessaire à la croissance ; le diabète mal équilibré la ralentit.
-### II.6- Parathormone, calcitonine, vitamine D
-- Elles règlent la ==minéralisation== de l'os.
-- ==Vitamine D== : absorption du calcium et du phosphore ; sa carence donne le ==rachitisme== (os mous, déformations, retard de croissance).
+### 1. Définition
 
-## III- EXPLORATION DE LA CROISSANCE
-- ==Mesures répétées== de la taille et du poids, ==courbes de croissance==, vitesse de croissance, taille cible parentale.
-- ==Âge osseux== : radiographie de la ==main et du poignet gauches== (atlas de Greulich et Pyle).
-- Dosages : ==IGF-1==, TSH et T4, ==tests de stimulation de la GH==, cortisol, stéroïdes sexuels.
-- ==IRM hypothalamo-hypophysaire==, caryotype (fille : ==syndrome de Turner==).
+Étude de l’effet des hormones sécrétées par les glandes endocrines sur la croissance osseuse
 
-## IV- APPLICATIONS PATHOLOGIQUES
-- Retards de croissance : ==causes nutritionnelles== (==malnutrition==, fréquente), maladies chroniques, ==déficit en GH==, hypothyroïdie, ==syndrome de Turner==, corticothérapie, retard simple de croissance et de puberté.
-- Excès : gigantisme, puberté précoce.
-- Traitements : ==hormone de croissance== recombinante, ==hormones thyroïdiennes==, freinage de la puberté précoce (analogues de la GnRH), ==vitamine D== dans le rachitisme.
+### 2. Intérêt
+- **Physiologique** : croissance des os, qui jouent un rôle important dans l’organisme : protection, soutien, hématopoïèse, métabolisme
+- **Pathologies** : nanisme/ gigantisme
+- **Exploration** : courbe de croissance, âge osseux de Rosser, dosages hormonaux
+- **Thérapeutique** : hormonothérapie substitutive
 
-## V- CONCLUSION
-- La croissance osseuse dépend de la GH-IGF-1, des hormones thyroïdiennes et des stéroïdes sexuels qui accélèrent puis arrêtent la croissance ; l'excès de cortisol la freine.
-- La courbe de croissance et l'âge osseux sont les premiers outils pour la surveiller.
+### 3. Rappels
 
-@@explications
-## L'idée en mots simples
-Les os des enfants grandissent grâce à une plaque de cartilage près de chaque extrémité. Plusieurs hormones règlent cette plaque : l'hormone de croissance la fait travailler, la thyroïde la fait mûrir, les hormones sexuelles donnent un coup d'accélérateur à la puberté puis la ferment définitivement.
+#### 3.1. Structure de l’os
+- **Macroscopique** : os compact, os spongieux, périoste, endoste
+- **Microscopie**
+  - Matrice minérale
+  - Matrice organique
+  - Cellules (remodelage osseux)
+    - **Ostéoclastes** : résorbent le tissu osseux
+    - **Ostéoblastes** : élaborent la matrice organique osseuse et contrôlent la calcification
+    - **Ostéocytes & cellules bordantes**
 
-## Retenir qui fait quoi
-- GH (par l'IGF-1) : la longueur.
-- Thyroïde : la maturation (et le cerveau).
-- Hormones sexuelles : le pic pubertaire, puis la soudure.
-- Cortisol en excès : le frein.
+#### 3.2. Types morphologiques des os
+- **Os longs** : 1 dimension plus longue que les 2 autres, formés par 1 diaphyse (os compact), 2 épiphyses (os spongieux), 2 métaphyses (situées entre diaphyse et épiphyses siège de l’ossification endochondrale, responsable de la croissance en longueur de l’os)
+- **Os courts** : 3 dimensions sensiblement égales
+- ==Os plats== (1 dimension nettement plus courte que les 2 autres : sternum, scapula…)
 
-## Pourquoi une puberté précoce rend petit
-Les hormones sexuelles accélèrent la croissance mais ferment aussi la plaque de croissance plus tôt : l'enfant grandit vite puis s'arrête trop tôt.
+#### 3.3. Ostéogenèse
 
-## Les pièges
-- La croissance du fœtus dépend peu de la GH, mais beaucoup des hormones thyroïdiennes et de la nutrition.
-- Un nanisme avec retard mental doit faire penser à l'hypothyroïdie congénitale.
-- En Afrique, la malnutrition est la première cause de retard de croissance.
+endochondrale & endomembraneuse
 
-## Lien avec tes cours
-L1 S2 · Histologie : « Tissu osseux », « Tissu cartilagineux » ; M2 S10 · Pédiatrie : « Croissance somatique normale », « Hypothyroïdies de l'enfant », « Rachitisme carentiel ».
+#### 3.4. Croissance osseuse
+
+Vitesse de croissance appréciée au moyen de courbes de croissance (rapportées à l’âge, au sexe)
+
+- Phase de croissance rapide : 0 – 6 ans (1er pic de croissance)
+- Phase de croissance linéaire (6 ans - puberté)
+- Phase de croissance pubertaire (2ème pic de croissance)
+
+## II. RÔLE DES GLANDES ENDOCRINES
+
+### 1. Hypophyse
+
+sécrétion de l’hormone somatotrope ou ==STH ou GH==
+
+- **Nature** : hormone peptidique de 191 acides aminés avec 2 ponts disulfure, sécrétée de façon pulsatile par les somatocytes de l’antéhypophyse
+- **Actions sur la croissance osseuse** : par l’intermédiaire d’un facteur de croissance : IGF1 = somatomédine-C (sécrétée par le foie), elle stimule
+  - **Croissance en longueur** : ==multiplication chondrocytes dans cartilage de conjugaison==
+  - **Croissance en épaisseur** : ==augmente l’activité des ostéoblastes dans le périoste==
+- **Régulation**
+  - **Facteurs stimulant sécrétion GH** : GH-RH hypothalamique (sécrétion favorisée par sommeil +++, stress, hypoglycémie…)
+  - **Facteurs inhibiteurs** : SIF hypothalamique
+
+### 2. Thyroïde
+
+agit par 2 hormones : ==T3 et T4==
+
+- **Nature** : hormones mono-aminées (T3 : 1 molécule de tyrosine + 3 atomes d’iode & T4 : 1 molécule de tyrosine + 4 atomes d’iode), sécrétées par les thyréocytes sous le contrôle de la TSH antéhypophysaire, elle-même sous le contrôle de la TRH hypothalamique
+- ==Actions sur la croissance osseuse== (agissent dès la vie fœtale : 4è mois)
+  - **Stimulation prolifération et maturation du cartilage de conjugaison**
+  - **Stimulation ossification des os de membranes et des épiphyses**
+- **Régulation**
+  - **Facteurs stimulant** : déficit iode
+  - **Facteurs inhibiteurs** : RC- HT sur le CHH, surcharge iodée (effet Wolff-Chaikoff)
+
+### 3. Glandes génitales
+
+testicules (==testostérone==) et ovaires (==œstrogènes==)
+
+- **Nature** : hormones stéroïdiennes : ==testostérone== (sécrétée par les cellules de Leydig du testicule) chez l’homme et ==œstrogènes== (sécrétés par follicule ovarien et corps jaune) chez la femme, sous l’action de la FSH et LH antéhypophysaires, elles-mêmes sous la dépendance de la GnRH hypothalamique
+- **Effets sur la croissance osseuse**
+  - ==Maturation osseuse==
+  - ==Transformation cartilage en tissu osseux==
+- **Régulation**
+  - **Facteur stimulant** : RC+ des œstrogènes en début de cycle
+  - **Facteurs inhibiteurs** : RC- de ces hormones sexuelles sur le CHH
+
+### 4. Autres glandes endocrines intervenant sur la croissance osseuse
+- **Corticosurrénale** : agit par le ==cortisol== qui inhibe la croissance à des doses supra physiologiques
+- **Pancréas endocrine** : agit par ==l’insuline== qui stimule la sécrétion IGF, favorise donc la croissance osseuse
+
+==NB : parathormone== *(sécrétée par les parathyroïdes) et* ==calcitonine== *(sécrétée par les cellules claires de la glande thyroïde) ne modifient pas la taille de l’os, mais les troubles qui les affectent retentissent sur la qualité de l’os formé !!*
+
+## III. EXPLORATIONS - APPLICATIONS
+- **Exploration de la croissance**
+  - Clinique : courbe de croissance
+  - Paraclinique : âge osseux de Rosser, dosages hormonaux
+- **Pathologies**
+  - ↓ Croissance : nanisme
+  - ↑ Croissance : gigantisme
+- **Applications thérapeutiques** : hormonothérapie substitutive

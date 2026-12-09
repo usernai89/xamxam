@@ -1,84 +1,210 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M1 P DILATATION DES BRONCHES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie
-II- SIGNES
-  II.1- TDD : dilatation des bronches diffuse de l'adulte jeune
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition : DDB (bronchectasie) : associe
+  2. Intérêt
+II. SIGNES
+  A. TDD : DDB bronchorréique primitive de l’adulte jeune non compliquée
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes selon le terrain
+    3. Formes compliquées
+    4. Formes étiologiques : cf. diagnostic étiologique
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+    3.1. DDB acquises
+    3.2. DDB congénitales
+    3.3. DDB idiopathique
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens
+    2.1. Moyens médicamenteux
+    2.2. Moyens instrumentaux
+    2.3. Moyens chirurgicaux
+    2.4. Kinésithérapie de drainage
+    2.5. Mesures associées
+  3. Indications
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Suppurations bronchiques chroniques== : affections caractérisées par une ==bronchorrhée purulente chronique== ; elles sont dominées par la ==dilatation des bronches== (DDB ou bronchectasies) : augmentation ==permanente et irréversible== du calibre des bronches, avec destruction de leur paroi.
-### I.2- Intérêt
-- Fréquentes en Afrique, comme ==séquelles== de la ==tuberculose== et des infections respiratoires sévères de l'enfance (==rougeole==, ==coqueluche==).
-- Évolution chronique émaillée de ==surinfections==, d'==hémoptysies== et d'==insuffisance respiratoire==.
-- Diagnostic par le ==scanner thoracique== en coupes fines ; traitement fondé sur le ==drainage bronchique==.
-### I.3- Physiopathologie
-- ==Cercle vicieux de Cole== : agression de la muqueuse → altération de la ==clairance mucociliaire== → ==stase des sécrétions== → ==colonisation bactérienne== → inflammation (neutrophiles, protéases) → destruction de la paroi → dilatation.
-- ==Hypervascularisation bronchique systémique== (artères bronchiques) : source des ==hémoptysies==.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : dilatation des bronches diffuse de l'adulte jeune
-- ==Toux chronique== avec ==bronchorrhée== : expectoration ==abondante== (parfois plusieurs centaines de mL/jour), ==quotidienne==, ==ancienne== (depuis l'enfance), maximale le ==matin== (« toilette bronchique »), purulente ; elle ==sédimente en plusieurs couches== dans un verre.
-- ==Hémoptysies== (crachats striés ou hémoptysie abondante) ; ==dyspnée== d'effort ; ==surinfections== fréquentes (fièvre, majoration des crachats).
-- État général longtemps conservé.
-- Examen : ==râles bronchiques== (ronchi) et ==crépitants== aux bases, persistants ; ==hippocratisme digital== ; examen ORL (sinusite).
-- ==Radiographie thoracique== : normale ou ==clartés tubulées== (« en rails »), images ==aréolaires== (kystiques), niveaux liquides, atélectasies.
-- ==Scanner thoracique en coupes fines== (examen de référence) : bronche de ==diamètre supérieur à celui de l'artère voisine== (==signe de la bague à chaton==), absence de réduction de calibre vers la périphérie, bronches visibles sous la plèvre ; types ==cylindrique==, ==variqueux==, ==kystique== ; étendue.
-- ==Examen cytobactériologique des crachats== : ==Haemophilus influenzae==, pneumocoque, puis ==Pseudomonas aeruginosa== (tournant évolutif), staphylocoque ; ==recherche de BK==.
-- ==Explorations fonctionnelles respiratoires== : trouble ventilatoire ==obstructif== ou mixte ; gaz du sang.
-- ==Fibroscopie bronchique== (formes localisées, hémoptysie : obstacle, origine du saignement).
-- Bilan étiologique : ==test de la sueur==, dosage des immunoglobulines, sérologies (VIH, aspergillaire), alpha-1-antitrypsine, scanner des sinus.
-- Évolution : par poussées ; complications : ==hémoptysie massive==, ==insuffisance respiratoire chronique== et ==cœur pulmonaire==, abcès, pleurésie purulente, abcès cérébral, ==amylose== rénale.
+### 1. Définition : DDB (bronchectasie) : associe
+- Augmentation permanente et irréversible du calibre des bronches par destruction de leur paroi fibro-élastique et cartilagineuse
+- Troubles de la sécrétion et de l’excrétion bronchique
+- Inflammation très importante du chorion, siège d’une néovascularisation à pression systémique
 
-### II.2- Formes cliniques
-- ==Localisées== (un lobe ou un segment) : séquelle de ==tuberculose== (lobes supérieurs : formes « sèches » hémoptoïques), obstruction bronchique (==corps étranger==, tumeur, compression ganglionnaire : syndrome du lobe moyen).
-- ==Diffuses== : séquelles d'infections de l'enfance ; ==mucoviscidose== (enfant, atteinte digestive, test de la sueur) ; ==dyskinésie ciliaire primitive== (==syndrome de Kartagener== : DDB + sinusite + ==situs inversus==) ; ==déficits immunitaires== (hypogammaglobulinémie, VIH) ; aspergillose broncho-pulmonaire allergique ; polyarthrite rhumatoïde, maladies inflammatoires de l'intestin.
-- Autres suppurations bronchiques chroniques : ==bronchite chronique== surinfectée du fumeur, kystes bronchogéniques, fistules.
+### 2. Intérêt
+- **Épidémiologique** : affection fréquente à prédominance féminine, sous-diagnostiquée
+- **Diagnostique** : polymorphisme clinique, TDM thoracique +++, étiologies multiples
+- **Pronostique** : IRC, cœur pulmonaire chronique
+- **Thérapeutique** : place de la kinésithérapie respiratoire ++, la chirurgie a des indications bien codifiées
 
-## III- DIAGNOSTIC
-- Positif : bronchorrhée chronique + ==scanner==.
-- Différentiel : ==tuberculose pulmonaire== (toujours éliminée), ==BPCO== et bronchite chronique, ==asthme==, abcès du poumon, cancer bronchique, poumon cardiaque.
-- Étiologique : voir les formes cliniques ; souvent aucune cause retrouvée.
+## II. SIGNES
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Drainer les sécrétions==, ==traiter les surinfections==, prévenir les exacerbations, ralentir la dégradation respiratoire, traiter les complications.
-### IV.2- Moyens
-- ==Kinésithérapie respiratoire quotidienne== (drainage, accélération du flux expiratoire) : traitement ==fondamental== ; hydratation.
-- ==Antibiotiques== lors des exacerbations (10 à 14 jours, adaptés à l'ECBC : amoxicilline-acide clavulanique ; ciprofloxacine si Pseudomonas) ; ==macrolides au long cours== (azithromycine) et antibiotiques inhalés chez les exacerbateurs fréquents.
-- Bronchodilatateurs ; ==arrêt du tabac== ; ==vaccinations== antigrippale et antipneumococcique ; traitement des foyers ORL et dentaires.
-- Hémoptysie grave : repos, oxygène, vasoconstricteurs (terlipressine), ==embolisation des artères bronchiques==.
-- ==Chirurgie d'exérèse== (lobectomie) ; oxygénothérapie de longue durée, transplantation.
-- ==Contre-indiqués== : antitussifs, sédatifs.
-### IV.3- Indications
-- Toutes les formes : kinésithérapie + traitement des exacerbations + vaccinations.
-- ==Forme localisée== mal contrôlée ou hémoptoïque, fonction respiratoire correcte : ==chirurgie==.
-- Prévention : ==vaccination== de l'enfant (rougeole, coqueluche, BCG), traitement correct de la tuberculose et des pneumopathies, extraction rapide des corps étrangers.
+### A. TDD : DDB bronchorréique primitive de l’adulte jeune non compliquée
 
-## V- CONCLUSION
-- La dilatation des bronches se traduit par une bronchorrhée purulente chronique, des surinfections et des hémoptysies ; le scanner en coupes fines l'affirme.
-- Le drainage bronchique quotidien et l'antibiothérapie des poussées sont la base du traitement ; la prévention passe par la vaccination et le traitement des infections respiratoires de l'enfant.
+#### 1. Signes cliniques
 
-@@explications
-## L'idée en mots simples
-Après une grosse infection (tuberculose, rougeole, coqueluche), des bronches restent élargies et abîmées. Elles ne se nettoient plus : le mucus stagne, s'infecte, et le malade crache du pus tous les matins depuis des années, parfois du sang.
+##### 1.1. Signes fonctionnels
+- ==Toux== quinteuse, volontiers matinale, déclenchée par certaines positions du patient, chronique et récidivante, productive ramenant une ==expectoration +++== (==bronchorrhée ou toilette matinale des bronches==) caractérisée (en l’absence de surinfection) par
+  - ==Abondance== variable : 100-300 cc
+  - **Odeur** : fade « plâtre frais »
+  - **Aspect** : sédimente en 4 couches (après recueil dans un verre gradué) qui sont de haut en bas : ==séreuse, séro-muqueuse, muqueuse, purulente==
+- ==Dyspnée== rarement révélatrice, type de polypnée superficielle, intensité variable en fonction du degré d’encombrement bronchique
 
-## Le traitement numéro 1
-Pas un médicament : la kinésithérapie de drainage tous les jours, pour vider les bronches.
+##### 1.2. Signes généraux : AEG ±
 
-## Les pièges
-- En Afrique, crachats chroniques et sang dans les crachats : on élimine d'abord une tuberculose active.
-- Jamais de sirop antitussif : il faut que le malade crache.
-- L'arrivée du Pseudomonas dans les crachats marque une aggravation.
+##### 1.3. Signes physiques
+- **En dehors des poussées** : examen physique le plus souvent normal
+- **Lors des poussées** : MV ↓ + râles bronchiques (ronflants++), crépitants/sous crépitants, sibilants associés ou dissociés **dont le caractère fixe serait de grande valeur diagnostique**
 
-## Lien avec tes cours
-M1 S7 · Pneumologie : « Dilatation des bronches », « Bronchopneumopathie chronique obstructive », « Tuberculose : diagnostic ».
+#### 2. Signes paracliniques
+
+##### 2.1. Imagerie
+- **Radiographie du thorax** : incidences de face et de profil
+  - **Normal dans 30% des cas** : n’élimine pas le diagnostic
+  - ==Anormal le plus souvent== avec des signes directs de syndrome bronchique
+    - **Épaississement pariétal** : parois épaisses et irrégulières avec clartés tubulées
+    - **Bronchectasies variqueuses** : images aréolaires de taille variable
+    - ==Bronchectasies kystiques==
+    - **Bronchectasies cylindriques** : opacités tubulées à bords nets, en « ==doigt de gant== » ou en « ==grappes de raisin== », les bronches sont pleines (==impaction mucoïde==)
+- ==TDM thoracique== haute résolution coupes fines : imagerie de référence (clé diagnostic)
+  - **Épaississement pariétal bronchique**
+    - ==Diamètre bronchique > celui artère associée== *(aspect en bague à chaton*)
+    - **Absence de réduction progressive du calibre bronchique**
+    - **Bronches visibles au 1/3 externe du parenchyme pulmonaire**
+  - **Types scanographiques** : bronchectasies cylindriques, variqueuses, kystiques
+
+##### 2.2. Fibroscopie bronchique
+
+précise provenance bronchorrhée et permet des prélèvements pour analyse bactériologique des sécrétions, recherche de cause endobronchique
+
+##### 2.3. EFR
+
+**syndrome mixte** : restrictif et obstructif à réaliser à distance d’une surinfection
+
+##### 2.4. Examen cytobactériologique des expectorations (ECBE)
+- **Cytologie** : nombreuses cellules bronchiques + recherche de polynucléaires altérés
+- **Bactériologie** : souvent négative, retrouve des germes si surinfection
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : courbe expectorations, température, FR, FC, SpO2
+- **Paraclinique** : NFS, CRP, ECBE, Imagerie
+
+##### 3.2. Modalités évolutives
+- ==Favorable== sous traitement bien conduit : stabilisation et espacement des exacerbations
+- **Défavorable** : complications : *cf. formes compliquées*
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- **Formes frustes** : découverte radiologique
+- **Formes hémoptoïques sèches** : hémoptysies contemporaines des épisodes infectieux, absence d’expectoration
+- **Formes dyspnéisantes** : dyspnée paroxystique asthmatiforme
+
+#### 2. Formes selon le terrain
+- ==Forme de l’enfant== (âge scolaire) : cassure courbe staturo-pondérale
+- **Forme du nourrisson** : détresse respiratoire, période néonatale
+
+#### 3. Formes compliquées
+- **Infectieuses**
+  - **Surinfections respiratoires** : fréquentes +++, germes les plus fréquemment rencontrés : Haemophilus influenzae, Pseudomonas aeruginosa, Streptococcus pneumoniae, Staphylococcus aureus : les expectorations deviennent ==plus abondantes et fétides==, fièvre présente
+  - **Abcès du poumon**
+  - **Pleurésie** : purulente ou sérofibrineuse
+  - **Greffe aspergillaire**
+- **Hémorragies bronchiques**
+- **Insuffisance respiratoire chronique** : surtout dans formes étendues
+  - **Clinique** : dyspnée ++, ==hippocratisme digital==
+  - **GDS** : hypoxémie ± hypercapnie
+- **Cœur pulmonaire chronique** : signes d’insuffisance cardiaque droite chronique
+
+#### 4. Formes étiologiques : cf. diagnostic étiologique
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Arguments cliniques** : toux + bronchorrhée chronique matinale
+- **Arguments paracliniques** : TDM thoracique
+
+### 2. Diagnostic différentiel
+- Tuberculose pulmonaire évolutive
+- Abcès du poumon
+- Bronchite chronique/ BPCO
+- Asthme sécrétant
+- Cancer broncho-pulmonaire
+
+### 3. Diagnostic étiologique
+
+#### 3.1. DDB acquises
+- **Post-infectieuses**
+  - **Bactériennes** : tuberculose pulmonaire, pneumopathie à germes non spécifiques
+  - **Virales** : rougeole, coqueluche, VRS
+- **Post-obstructives**
+  - Corps étranger trachéo-bronchique
+  - Sténose bronchique malformative
+  - Tumeur bronchique endoluminale bénigne ou maligne
+  - Autres : RGO, inhalation produits toxiques, aspergillose broncho-pulmonaire allergique, maladies du système (polyarthrite rhumatoïde)
+
+#### 3.2. DDB congénitales
+- **Mucoviscidose** : maladie génétique autosomique récessive
+- **Déficit immunitaire** : agammaglobulinémie, déficit en alpha 1antitrypsine, en IgA sécrétoires
+- **Syndrome de William-Campbell**
+- **Anomalies de la fonction ciliaire** : syndrome de Kartagener, de Young, de Mounier-Kuhn
+
+#### 3.3. DDB idiopathique
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Soulager le patient
+- Juguler les poussées
+- Éviter / traiter les complications
+- Améliorer la qualité de vie du patient
+
+### 2. Moyens
+
+#### 2.1. Moyens médicamenteux
+- Fluidifiants ou expectorants
+- Antibiothérapie : amoxicilline + acide clavulanique, aminosides, quinolones, par voie IV ou PO, durée minimale de 10-14 jours
+- Hémostatiques : vasoconstricteurs (glypressine, nébulisation à l’adrénaline)
+- Oxygénothérapie
+
+#### 2.2. Moyens instrumentaux
+- Hémostase locale par fibroscopie
+- Embolisation des artères bronchiques
+
+#### 2.3. Moyens chirurgicaux
+- Segmentectomie, lobectomie, pneumonectomie, greffe pulmonaire
+- Embolisation chirurgicale
+
+#### 2.4. Kinésithérapie de drainage
+
+drainage de posture, efficace, quotidienne voire pluriquotidienne, même en dehors des surinfections
+
+#### 2.5. Mesures associées
+- Éducation du patient, nutrition et hydratation
+- Sevrage tabagique, et éviction produits irritants ou toxiques
+- Éradication de tout foyer infectieux : dentaire, ORL
+- Vaccination antigrippale et anti-pneumococcique
+- PEC psychologique, réinsertion familiale et sociale
+
+### 3. Indications
+- **Lors des poussées**
+  - Drainage bronchique + fluidifiants
+  - Kinésithérapie respiratoire
+  - Antibiothérapie si surinfection bactérienne
+- **En dehors des poussées** : mesures associées
+- **Indications du traitement chirurgical**
+  - Formes localisées avec mauvaise réponse au traitement médical
+  - Exacerbations fréquentes retentissant sur la scolarité ou la vie socioprofessionnelle
+- **Traitement étiologique** : compression, corps étranger, exérèse tumorale
+- **Hémoptysies massives récurrentes** : embolisation endoscopique/ chirurgicale

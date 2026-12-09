@@ -1,108 +1,185 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M3 I RHUMATISME ARTICULAIRE AIGU » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie
-II- SIGNES
-  II.1- TDD : polyarthrite aiguë fébrile avec cardite de l'enfant de 5 à 15 ans
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-  III.1- Diagnostic positif : critères de Jones
-  III.2- Diagnostic différentiel
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Maladie de Bouillaud : forme polyarticulaire non compliquée de l’enfant
+    1. Clinique
+    2. Biologie
+    3. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes compliquées
+    3. Formes de l’adulte
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+  2. Traitement préventif
+    2.1. Prévention primaire
+    2.2. Prévention secondaire
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Rhumatisme articulaire aigu== (RAA, maladie de Bouillaud) : maladie ==inflammatoire== non suppurée, complication ==retardée== d'une ==infection pharyngée à streptocoque bêta-hémolytique du groupe A==, touchant les ==articulations==, le ==cœur==, le système nerveux et la peau.
-### I.2- Intérêt
-- Reste fréquent en Afrique (pauvreté, promiscuité) ; ==enfant de 5 à 15 ans==.
-- Gravité ==cardiaque== : « lèche les articulations, ==mord le cœur== » : ==valvulopathies rhumatismales==, première cause de cardiopathie acquise du sujet jeune.
-- Maladie ==évitable== : traitement des ==angines== et ==prophylaxie== par la pénicilline.
-### I.3- Physiopathologie
-- Mécanisme ==immunologique== : ==mimétisme moléculaire== entre des antigènes du streptocoque (protéine M) et des tissus humains (myocarde, valves, synoviale, noyaux gris).
-- Intervalle libre de ==2 à 3 semaines== après l'angine.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : polyarthrite aiguë avec cardite de l'enfant
-#### II.1.1- Clinique
-- Antécédent d'==angine== 2 à 3 semaines plus tôt (inconstant).
-- ==Fièvre== à 38-39 °C, pâleur, sueurs, tachycardie.
-- ==Polyarthrite== : des ==grosses articulations== (genoux, chevilles, coudes, poignets), ==inflammatoire== (rouges, chaudes, gonflées, très douloureuses), ==mobile, fugace et migratrice==, guérissant ==sans séquelle== ; très sensible aux salicylés.
-- ==Cardite== (fait le pronostic ; recherchée par l'auscultation quotidienne) :
-  - ==endocardite== : ==souffle systolique d'insuffisance mitrale==, souffle diastolique d'insuffisance aortique ;
-  - ==myocardite== : tachycardie, assourdissement des bruits, galop, insuffisance cardiaque, cardiomégalie ;
-  - ==péricardite== : douleur, frottement ;
-  - ==pancardite== dans les formes graves.
-- Signes cutanés (rares) : ==érythème marginé de Besnier==, ==nodosités sous-cutanées de Meynet==.
-#### II.1.2- Paraclinique
-- Syndrome inflammatoire : ==VS== très accélérée, ==CRP== élevée, hyperleucocytose, anémie.
-- Preuve de l'infection streptococcique : ==ASLO== élevés (> 200-400 UI, ascension à deux dosages à 15 jours d'intervalle), antistreptodornases ; prélèvement de gorge.
-- ==ECG== : ==allongement de l'espace PR== (bloc auriculo-ventriculaire du 1er degré), troubles du rythme, signes de péricardite.
-- ==Radiographie thoracique== (cardiomégalie) ; ==échocardiographie-Doppler== (fuites valvulaires, y compris infracliniques, épanchement, fonction).
-#### II.1.3- Évolution
-- La crise dure 6 à 12 semaines ; guérison articulaire complète.
-- ==Rechutes== fréquentes sans prophylaxie, chacune aggravant le cœur.
-- ==Séquelles valvulaires== : ==insuffisance mitrale==, ==rétrécissement mitral==, insuffisance et rétrécissement aortiques ; insuffisance cardiaque, endocardite infectieuse.
+### 1. Définition
 
-### II.2- Formes cliniques
-- ==Chorée de Sydenham== : manifestation tardive (plusieurs mois), surtout chez la fille : ==mouvements involontaires==, brusques, anarchiques, hypotonie, troubles de l'humeur ; syndrome inflammatoire souvent absent.
-- Formes articulaires : monoarthrite, polyarthralgies simples.
-- ==Cardite sévère== d'emblée (rhumatisme cardiaque évolutif), formes malignes.
-- Formes de l'==adulte== (articulaires), formes frustes, syndrome post-streptococcique mineur.
+Atteinte inflammatoire non suppurative des synoviales articulaires au décours d’une infection pharyngée par le streptocoque bêta hémolytique du groupe A (qui confère une immunité de type et non de groupe)
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif : critères de Jones
-- ==Critères majeurs== : ==cardite==, ==polyarthrite==, ==chorée==, ==érythème marginé==, ==nodosités sous-cutanées==.
-- ==Critères mineurs== : ==fièvre==, ==arthralgies==, ==syndrome inflammatoire== (VS, CRP), ==allongement de PR==, antécédent de RAA.
-- Diagnostic : ==2 majeurs==, ou ==1 majeur + 2 mineurs==, avec ==preuve d'une infection streptococcique récente== (ASLO, prélèvement de gorge, scarlatine).
-### III.2- Diagnostic différentiel
-- ==Arthrite septique== et ==ostéomyélite==, ==drépanocytose== (crises ostéo-articulaires), ==arthrite juvénile idiopathique== (maladie de Still), ==lupus==, ==leucémie aiguë==, purpura rhumatoïde, arthrites réactionnelles et virales.
-- Devant un souffle : ==endocardite infectieuse==, cardiopathie congénitale, souffle anorganique ; myocardite virale.
+### 2. Intérêt
+- **Épidémiologique** : maladie ==auto-immune==, PSP dans les PED par sa fréquence, et sa morbi-mortalité, plus fréquent chez l’enfant et l’adolescent, rare chez l’adulte
+- **Diagnostique** : critères de ==Jones==
+- **Pronostique** : engage le PV par l’atteinte cardiaque, et le PF par les douleurs articulaires invalidantes : « **Le RAA lèche les articulations et mord le cœur** »
+- **Thérapeutique** : essentiellement ==préventif +++== ; passant par la PEC correcte de toute angine streptococcique, et l’amélioration des conditions de vie socio-économiques
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Éradiquer le streptocoque==, ==éteindre l'inflammation== (protéger le cœur), ==prévenir les rechutes==.
-### IV.2- Moyens
-- ==Repos au lit== pendant la phase aiguë (prolongé si cardite).
-- ==Antibiotique== : ==pénicilline V== orale 10 jours ou ==benzathine-pénicilline== intramusculaire (macrolide si allergie).
-- ==Anti-inflammatoires== : ==aspirine== à forte dose (formes articulaires pures) ; ==corticoïdes== (==prednisone 2 mg/kg/jour== puis décroissance, relais par aspirine) en cas de ==cardite==.
-- Traitement de l'insuffisance cardiaque ; chorée : halopéridol, valproate.
-- ==Chirurgie valvulaire== ou commissurotomie percutanée au stade de séquelles.
-### IV.3- Indications
-- Forme articulaire sans cardite : pénicilline + ==aspirine== 4 à 6 semaines.
-- ==Cardite== : pénicilline + ==corticoïdes== 8 à 12 semaines, repos prolongé.
-- Surveillance : clinique (auscultation), VS chaque semaine (arrêt du traitement après normalisation ; attention au rebond).
-### IV.4- Prévention
-- ==Primaire== : ==traitement antibiotique de toute angine== de l'enfant (pénicilline ou amoxicilline).
-- ==Secondaire== : ==benzathine-pénicilline toutes les 3 à 4 semaines== (1,2 million d'unités ; 600 000 si moins de 30 kg) :
-  - sans cardite : pendant 5 ans ou jusqu'à 21 ans ;
-  - avec cardite ou séquelles valvulaires : jusqu'à ==40 ans ou à vie==.
-- Hygiène bucco-dentaire, prophylaxie de l'endocardite ; amélioration des conditions de vie.
+## II. SIGNES
 
-## V- CONCLUSION
-- Le RAA est une complication immunologique de l'angine streptococcique, dont le pronostic est cardiaque ; son diagnostic repose sur les critères de Jones.
-- Pénicilline, anti-inflammatoires et surtout prévention des rechutes par la benzathine-pénicilline évitent les valvulopathies qui pèsent sur la jeunesse africaine.
+### A. TDD : Maladie de Bouillaud : forme polyarticulaire non compliquée de l’enfant
 
-@@explications
-## L'idée en mots simples
-Une angine mal soignée chez un enfant ; deux à trois semaines plus tard, les défenses de l'organisme, trompées, attaquent ses propres articulations et surtout son cœur. Les articulations guérissent toujours, les valves du cœur gardent des cicatrices.
+#### 1. Clinique
 
-## Pour retenir les critères majeurs
-Cœur, articulations, chorée, érythème marginé, nodules.
+##### 1.1. Début
 
-## Les pièges
-- Une arthrite qui reste fixée sur une seule articulation avec forte fièvre : pense d'abord à l'infection, pas au RAA.
-- Chez l'enfant drépanocytaire, les douleurs articulaires viennent souvent de la maladie.
-- Arrêter la pénicilline retard trop tôt, c'est exposer à la rechute qui abîmera les valves.
+Il s’agit généralement d’un enfant qui 10 à 15 jours (intervalle libre) après une angine érythémateuse ou érythématopultacée (streptococcique) non ou mal traitée présente : asthénie + fébricule + polyarthralgies erratiques +++
 
-## Lien avec tes cours
-M2 S10 · Pédiatrie : « Rhumatisme articulaire aigu » ; M1 S7 · Cardiologie : « Cœur rhumatismal » ; L3 S6 · Bactériologie : « Streptocoques », « ASLO et ASDOR ».
+##### 1.2. Phase d’état
+- **Syndrome général**
+  - **Fièvre** : constante, élevée ≥ 39ºC qui s’élève en marches d’escaliers (clochers) et à chaque pic fébrile correspond une prise articulaire
+  - ==AEG== (asthénie, anorexie), pâleur, sueurs abondantes
+- **Syndrome articulaire : polyarthrite aiguë**
+  - **Type** : douleur d’horaire inflammatoire (nocturnes, persistent au repos, raideur matinale avec temps de dérouillage long, calmée par l’aspirine) + tuméfaction + chaleur + rougeur
+  - **Siège** : grosses articulations (hanches, genoux, chevilles, épaules, coudes, poignets) + tissus péri-articulaires
+  - ==Fugaces, mobiles, migratrices, capricieuses==
+- **Syndrome cutané** : rare mais de grande valeur diagnostique
+  - **Érythème discoïde marginé en plaque de Bernier**
+    - **Lésion** : macules ==rose cuivré ou chamois==, polycycliques s’étendant en placard
+    - **Siège** : membres et tronc (respecte la face et les muqueuses)
+    - **Caractéristiques** : ==fugaces, mobiles, migratrices, capricieuses==, ==non prurigineuses, non indurées, et non cicatricielles==
+  - **Nodosités sous cutanées de Meynet**
+    - **Lésion** : nodules arrondis, de la taille d’un petit pois
+    - ==Siège== péri-articulaire, essentiellement au niveau de la face d’extension des membres, et le long de la colonne vertébrale
+    - **Caractéristiques** : ==fermes, mobiles, indolores, fugaces, et non cicatricielles==
+
+→ ==Examen clinique complet== en insistant sur l’examen cardio-vasculaire+++ (auscultation de tous les foyers), examen neurologique++…
+
+#### 2. Biologie
+- **SIBNS** : hyperleucocytose à PNN, anémie inflammatoire, VS accélérée, CRP (+), hyperfibrinémie, hyper α2 et γ-globulinémie
+- **Stigmates d’infection streptococcique**
+  - ASLO élevés ˃ 200 UI/ml ; ascension du taux entre 2 prélèvements distant 15 jrs
+  - ASDOR et ASK élevés
+- **Prélèvement de gorge** : recherche du streptocoque (souvent négatif en ce moment)
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Cliniques** : constantes (T°+++, Pouls, TA, diurèse), polyarthrites, auscultation cardiaque biquotidienne
+- **Paracliniques** : NFS, VS, CRP, ASLO, ECG, Écho-cœur
+
+##### 3.2. Modalités évolutives
+- **Sous traitement** : évolution favorable avec chute de la T° en lysis et guérison sans séquelles articulaires
+- **Mal traité** : l’évolution se fera vers des complications (*cf. formes cliniques*)
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- **Formes monoarticulaires** : touche 1 seule articulation
+- **Formes atypiques** : petites articulations, rachis
+
+#### 2. Formes compliquées
+
+##### 2.1. Cardite rhumatismale
+- **Endocardite rhumatismale** : le cœur gauche est plus touché, la mitrale plus que l’aorte, l’insuffisance plus que le rétrécissement
+  - L’IM : souffle systolique apexien
+  - L’IAo : souffle diastolique latéro-sternal gauche (foyer d’Herb)
+- **Myocardite rhumatismale** : ==souvent associée à une endocardite → endomyocardite==
+  - ==Forme asymptomatique== +++ : traduction purement électrique : BAV de type 1
+  - **Forme patente** : dyspnée, bruit de galop, assourdissement des bruits du cœur, tachycardie, cardiomégalie radiologique
+- **Péricardite rhumatismale**
+  - Bruyante fébrile, sèche puis avec épanchement
+  - Évolution : généralement favorable sous traitement, tamponnade exceptionnelle, constriction jamais
+- **Pancardite** : atteinte des 3 tuniques cardiaques réalisant le ==cœur rhumatismal malin de Trousseau==
+- **Risques de la cardite rhumatismale**
+  - **Cœur rhumatismal évolutif de Rivière et Pichon**
+  - **Endocardite d’Osler**
+  - **Autres**
+    - ==Insuffisance cardiaque== → OAP, CCV, choc cardiogénique
+    - **TDR cardiaque** : fibrillation auriculaire
+    - ==Accidents thromboemboliques==
+
+##### 2.2. Complications neurologiques
+
+**chorée de Sydenham** : rare, valeur diagnostique +++ mouvements amples, involontaires, désorganisés, augmentant avec l’émotion et l’effort, diminuant avec le repos et disparaissant pendant le sommeil, évolue vers la disparition lente sans séquelle neurologique, mais risque de récidive
+
+#### 3. Formes de l’adulte
+
+polyarthrite souvent atypique, lésions cardiaques seraient moins fréquentes
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Éléments du diagnostic** : repose sur les critères de ==Duckett Jones== modifiés et la preuve de l’infection streptococcique
+  - **Critères majeurs** : Polyarthrite, Érythème marginé, Nodosités sous cutanées, Cardite, Chorée
+  - **Critères mineurs** : ATCD rhumatismaux personnels ou ATCD de cardiopathie post streptococcique, Fièvre, Arthralgie, Hyperleucocytose, VS accélérée, CRP (+), Allongement de PR
+  - **Preuve de l’infection streptococcique** : Élévation significative du taux d’ASLO, Prélèvement de gorge positif
+- **Diagnostic** : posé si
+  - 2 critères majeurs + preuve infection streptococcique récente / ou
+  - 1 critère majeur + 2 critères mineurs + preuve infection streptococcique récente
+
+### 2. Diagnostic différentiel
+- **Polyarthrite chronique juvénile ou maladie de Still** : répond aux 3 critères suivants
+  - Avant l’âge de 16 ans
+  - Évoluant depuis plus de 3 mois
+  - Sans étiologie connue
+- **Drépanocytose** : crise vaso-occlusive, TE (+)
+- **Autres : ostéomyélite aiguë, tumeur osseuse, LES**
+
+### 3. Diagnostic étiologique
+- **Germe** : Streptocoque β-hémolytique du groupe A ; sérotype M18 ; Cocci gram +
+- **Porte d’entrée** : angine++, scarlatine, érysipèle
+- **Terrain**
+  - Enfant et adolescent
+  - Prédisposition familiale et génétique : HLA-DR2 ; HLA-DR4
+  - Conditions socio-économiques défavorables
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Traiter la poussé rhumatismale
+- Stériliser le foyer streptococcique
+- Éviter/ traiter les complications
+
+#### 1.2. Moyens
+- **MHD** : hospitalisation ; repos au début puis levée progressive, ± régime hyposodé
+- **Moyens médicaments**
+  - **Les antibiotiques**
+    - **Pénicilline G** : 50 000 - 100 000 UI/kg/j pendant 10 jours, IM
+    - ==Macrolides== si allergie aux Peni G : Érythromycine 50 mg/kg/j pendant 10 j
+  - **Les corticoïdes** : prednisone 2mg/kg/j en 3 ou 4 prises au milieu des repas sans dépasser 80mg/24h ; + adjuvants
+  - **Autres** : digitaliques, diurétiques, ATC, acide acétyl salicylique, valproate de sodium, halopéridol
+
+#### 1.3. Indications
+- **RAA défini** : repos au lit pendant 3 semaines, corticothérapie, pénicillothérapie
+- **RAA probable ou possible** : aspirine, pénicillothérapie
+- **Complications**
+  - **Cardite** : prednisone : 2 sem d’attaque + 6-9 sem d’entretien selon sévérité ; en cas d’IC : régime hyposodé, digitaliques, diurétiques, ATC
+  - **Chorée de Sydenham** : halopéridol, valproate de sodium
+
+### 2. Traitement préventif
+
+#### 2.1. Prévention primaire
+- Traitement correct des angines streptococciques par antibiothérapie adaptée pendant 10 j
+- Amélioration du niveau de vie des populations
+
+#### 2.2. Prévention secondaire
+- Antibiothérapie antistreptococcique prolongée
+- Amygdalectomie : enfants présentant de grosses amygdales et qui font des poussées aiguës sur fond d’amygdalite chronique

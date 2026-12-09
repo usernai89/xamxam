@@ -1,100 +1,131 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B4 REGULATION DE LA GLYCEMIE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- SOURCES ET UTILISATION DU GLUCOSE
-  II.1- Entrées : alimentation, glycogénolyse, néoglucogenèse
-  II.2- Sorties : utilisation par les tissus
-III- RÉGULATION PHYSICO-CHIMIQUE
-  III.1- Rôle du foie
-  III.2- Rôle du rein
-IV- RÉGULATION HORMONALE
-  IV.1- L'insuline, hormone hypoglycémiante
-  IV.2- Hormones hyperglycémiantes à court terme : glucagon, adrénaline
-  IV.3- Hormones hyperglycémiantes à long terme : cortisol, hormone de croissance
-  IV.4- Rôle de l'AMP cyclique
-  IV.5- Contre-régulation de l'hypoglycémie
-V- RÉGULATION SELON LES ÉTATS : REPAS, JEÛNE, EFFORT
-VI- EXPLORATION
-VII- APPLICATIONS : DIABÈTE, HYPOGLYCÉMIES
-VIII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. RÉGULATION PHYSICO-CHIMIQUE DE LA GLYCÉMIE
+  1. Autorégulation chimique pure
+    1.1. Au niveau hépatique
+    1.2. Au niveau du tissu adipeux
+    1.3. Dans le muscle
+  2. Autorégulation physique pure (Situations pathologiques)
+    2.1. Le rein
+    2.2. Le milieu interstitiel
+III. RÉGULATION HORMONALE DE LA GLYCÉMIE
+  1. Rôle de l’AMP cyclique
+  2. L’insuline
+  3. Les hormones hyperglycémiantes
+IV. RÉGULATION NERVEUSE DE LA GLYCÉMIE
+V. SCHEMA GLOBAL DE RÉGULATION GLYCÉMIQUE
+VI. APPLICATIONS CLINIQUES ET EXPLORATION
+  1. Applications : Diabète/ Hypoglycémie
+  2. Exploration
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Glycémie== : concentration du ==glucose dans le plasma== ; à jeun, ==0,70 à 1,10 g/L== (3,9 à 6,1 mmol/L).
-- Sa régulation est l'ensemble des mécanismes qui la maintiennent ==dans des limites étroites==.
-### I.2- Intérêt
-- Le ==cerveau== dépend presque exclusivement du glucose (environ 120 g/jour) ; les globules rouges aussi.
-- Clinique : ==diabète sucré== (fréquent), ==hypoglycémies== (urgence).
+## I. INTRODUCTION
 
-## II- SOURCES ET UTILISATION
-### II.1- Entrées
-- ==Alimentation== (absorption intestinale).
-- ==Glycogénolyse hépatique== (réserves pour environ 24 h).
-- ==Néoglucogenèse== (foie, rein) à partir du ==lactate== (cycle de Cori), de l'==alanine== et du ==glycérol==.
-### II.2- Sorties
-- Tissus ==insulino-indépendants== : cerveau, globules rouges, foie.
-- Tissus ==insulino-dépendants== : ==muscle== et ==tissu adipeux== (transporteur GLUT4).
-- Mise en réserve : glycogène, triglycérides.
+### 1. Définition
 
-## III- RÉGULATION PHYSICO-CHIMIQUE
-### III.1- Rôle du foie
-- Le foie capte le glucose quand la glycémie monte (==glucokinase==) et en libère quand elle baisse : ==autorégulation== (mise en évidence par Claude Bernard).
-### III.2- Rôle du rein
-- Réabsorbe tout le glucose filtré jusqu'au ==seuil rénal== (environ ==1,80 g/L==) ; au-delà, ==glycosurie== qui limite l'hyperglycémie extrême ; participe à la néoglucogenèse.
+Ensemble des mécanismes permettant de maintenir la glycémie (taux de glucose libre circulant dans le sang) dans les limites physiologiques (0,8-1,1g/L)
 
-## IV- RÉGULATION HORMONALE
-### IV.1- Insuline
-- ==Seule hormone hypoglycémiante== (cellules bêta) : entrée du glucose dans le muscle et la graisse, ==glycogénogenèse==, lipogenèse ; freine la ==glycogénolyse== et la ==néoglucogenèse==.
-- Sécrétion stimulée par l'==hyperglycémie== (et les incrétines, les acides aminés).
-### IV.2- Hyperglycémiantes à court terme
-- ==Glucagon== (cellules alpha) : ==glycogénolyse== et ==néoglucogenèse== hépatiques, cétogenèse ; stimulé par l'==hypoglycémie==, freiné par le glucose et l'insuline.
-- ==Adrénaline== : glycogénolyse (foie, muscle), lipolyse, ==freinage de l'insuline== ; libérée par le ==stress== et l'hypoglycémie.
-### IV.3- Hyperglycémiantes à long terme
-- ==Cortisol== : ==néoglucogenèse==, insulinorésistance.
-- ==Hormone de croissance== : insulinorésistance, lipolyse.
-- Hormones thyroïdiennes.
-### IV.4- Rôle de l'AMP cyclique
-- Second messager du ==glucagon== et de l'adrénaline dans le foie : active la ==phosphorylase== (glycogénolyse) et freine la glycogène synthase ; l'insuline s'y oppose.
-### IV.5- Contre-régulation de l'hypoglycémie
-- Ordre de mise en jeu : ==baisse de l'insuline== (vers 0,80 g/L) → ==glucagon== et ==adrénaline== (vers 0,65-0,70 g/L) → cortisol et hormone de croissance.
-- Signes ==adrénergiques== (sueurs, tremblements, palpitations, faim) puis ==neuroglucopéniques== (confusion, convulsions, ==coma==) sous 0,50 g/L.
+### 2. Intérêt
+- **Physiologique** : glucose = principal substrat énergétique de l’organisme (surtout pour le cerveau), foie et pancréas sont les organes clés de sa régulation
+- **Pathologies** : diabète/ hypoglycémie
+- **Exploration** : glycémie veineuse (à jeun), HGPO, glycémie capillaire (Dextro), HbA1c
 
-## V- RÉGULATION SELON LES ÉTATS
-- ==Après un repas== : insuline élevée, stockage (glycogène, graisses).
-- ==Jeûne court== : glucagon, ==glycogénolyse==.
-- ==Jeûne prolongé== : ==néoglucogenèse==, puis ==corps cétoniques== qui épargnent le glucose.
-- ==Effort== : adrénaline et glucagon ; captation du glucose par le muscle même sans insuline (contraction).
+## II. RÉGULATION PHYSICO-CHIMIQUE DE LA GLYCÉMIE
 
-## VI- EXPLORATION
-- ==Glycémie à jeun== ; ==hyperglycémie provoquée par voie orale== (75 g : valeur à 2 h ≥ 2 g/L = diabète, 1,40 à 2 g/L = intolérance).
-- ==Hémoglobine glyquée== (HbA1c ≥ 6,5 % = diabète ; suivi sur 3 mois).
-- Insulinémie, ==peptide C==, ==épreuve de jeûne== (hypoglycémies).
+**Expérience** : l’animal privé de toutes ses glandes endocrines conserve une glycémie stable à l’état basal → il existe une régulation non hormonale de la glycémie (c’est la régulation physico-chimique)
 
-## VII- APPLICATIONS
-- ==Diabète== : glycémie à jeun ==≥ 1,26 g/L== à deux reprises, ou ≥ 2 g/L à tout moment avec des signes ; types 1, 2, gestationnel.
-- ==Hypoglycémies== : ==insuline== et ==sulfamides==, ==insulinome==, insuffisance surrénale ou hypophysaire, ==insuffisance hépatique==, ==alcool==, jeûne, nouveau-né de mère diabétique, ==paludisme grave== (quinine).
-- Traitement de l'hypoglycémie : ==sucre par voie orale== si conscient, ==glucosé intraveineux== ou ==glucagon== sinon.
+### 1. Autorégulation chimique pure
 
-## VIII- CONCLUSION
-- La glycémie est maintenue par l'équilibre entre l'insuline, seule hormone hypoglycémiante, et plusieurs hormones hyperglycémiantes, avec le foie comme organe central.
-- Ce schéma explique le diabète, les hypoglycémies et leur prise en charge.
+#### 1.1. Au niveau hépatique
 
-@@explications
-## L'idée en mots simples
-Le sucre du sang doit rester stable, car le cerveau s'en nourrit sans réserve. Une seule hormone le fait baisser (l'insuline, après le repas) ; plusieurs le font monter (glucagon, adrénaline, cortisol, hormone de croissance) pour éviter le manque.
+Le foie, par sa situation dans le système porte, est le 1er organe que rencontre le glucose absorbé par l’intestin après digestion alimentaire, il régule la glycémie par 3 mécanismes
 
-## La règle des seuils
-Diabète : à jeun ≥ 1,26 g/L (deux fois). Normal : 0,70 à 1,10 g/L. Hypoglycémie : sous environ 0,50-0,60 g/L avec des signes.
+- **La glycogénosynthèse** : polymérisation du glucose en excès sous forme de glycogène grâce au ==glycogène-synthétase==, il sera stocké dans les hépatocytes. Il exerce donc un effet tampon indispensable pour parer aux fluctuations dues aux apports alimentaires
+- **La glycogénolyse**
+  - Lorsque la glycémie ↓ la dégradation du glycogène se produit grâce à une ==glycogène phosphorylase== : ainsi on obtient du glucose-1-phosphate qui sera converti en glucose-6-P qui est captif, et ne peut traverser la membrane cellulaire des hépatocytes
+  - Cependant, le foie contient une enzyme unique : ==glucose-6 phosphatase== qui enlève le groupement phosphate et donne le glucose capable de passer dans la circulation
+- **La néoglucogenèse**
+  - Lorsque les sources et les réserves s’épuisent, le foie est capable de synthétiser du glucose à partir de composés non glucidiques et protéger ainsi l’organisme et surtout le SNC contre les effets de l’hypoglycémie
+  - Ces composés sont : le glycérol provenant de la dégradation des TG (lipolyse), les AA glucoformateurs issus de la protéolyse, l’acide lactique provenant des muscles
 
-## Pourquoi une hypoglycémie donne des sueurs avant le coma
-Le corps libère d'abord de l'adrénaline pour remonter le sucre : sueurs, tremblements, faim. Si le sucre continue de baisser, le cerveau manque de carburant : confusion, convulsions, coma.
+#### 1.2. Au niveau du tissu adipeux
 
-## Les pièges
-- Tout coma chez un diabétique traité impose une glycémie capillaire immédiate.
-- La quinine du paludisme grave provoque des hypoglycémies : surveille la glycémie.
-- Le glucagon est inefficace si le foie n'a plus de glycogène (alcoolique, dénutri).
+2èmeréservoir de stockage glucidique de l’organisme
 
-## Lien avec tes cours
-L1 S2 · Biochimie : « Glycolyse », « Métabolisme du glycogène » ; L3 S5 : « Hyperglycémies et hypoglycémies » ; M2 S9 · Endocrinologie.
+- Lorsque la glycémie ↑, l’excès de glucose est utilisé par les adipocytes pour synthétiser et stocker des TG (lipogenèse)
+- Lorsque la glycémie ↓, les TG sont retransformés en glucose, qui sera libéré
+
+#### 1.3. Dans le muscle
+- Lorsque la glycémie ↑, transformation du glucose en glycogène
+- Lorsque la glycémie ↓, le glycogène est transformé en acide lactique (car absence de glucose-6-phosphatase dans le muscle), qui repris par le foie, peut fournir du glucose (cycle des Cori)
+
+### 2. Autorégulation physique pure (Situations pathologiques)
+
+#### 2.1. Le rein
+
+Réabsorption totale du glucose filtré pour les glycémies inférieures à 1,80g/l : c’est le seuil rénal du glucose. Au-delà, le glucose est excrété dans les urines avec augmentation parallèle de la glycosurie si la glycémie est supérieure à 3g/l
+
+#### 2.2. Le milieu interstitiel
+
+Il exerce un stockage lacunaire du glucose. Le glucose sanguin est en équilibre avec le glucose du milieu interstitiel, ainsi toute élévation du glucose sanguin va se répartir sur l’ensemble des espaces intercellulaires. Ce système intervient cependant que quand les autres systèmes sont débordés
+
+## III. RÉGULATION HORMONALE DE LA GLYCÉMIE
+
+### 1. Rôle de l’AMP cyclique
+- L’AMPc active la glycogénolyse et inhibe la glycogénosynthèse par stimulation de la protéine kinase
+- Beaucoup d’hormones hyperglycémiantes augmentent le taux intracellulaire d’AMPc, par contre l’insuline diminue le taux intracellulaire d’AMPc
+
+### 2. L’insuline
+- **Nature**
+  - La seule hormone hypoglycémiante, synthétisée et sécrétée par les cellules β des îlots de Langerhans du pancréas
+  - Hormone polypeptidique de PM = 6000 daltons, composée de 2 chaînes A et B reliées par 2 ponts disulfure interchaines
+- **Actions**
+  - Elle ↑ la pénétration intracellulaire du glucose
+  - Elle ↓ la glycogénolyse et néoglucogenèse & ↑ la glycogénosynthèse et glycolyse
+  - Les autres actions
+    - Elle stimule la lipogenèse, et diminue la lipolyse
+    - Elle favorise la synthèse protéique et diminue le catabolisme protidique
+- **Régulation de la sécrétion**
+  - **Facteurs stimulants** : ==glucose==, certains ==acides aminés essentiels== (lysine, arginine, leucine, alanine), les ==corps cétoniques==, certaines ==hormones== (GH, glucagon, Hormones thyroïdiennes, GIP)
+  - **Facteurs inhibiteurs** : ==adrénaline==, ==somatostatine==
+
+### 3. Les hormones hyperglycémiantes
+- **Intervenant à court terme**
+  - **Glucagon** : hormone hyperglycémiante produite par les cellules α des îlots de Langerhans, ses effets s’opposent à ceux de l’insuline
+    - Stimule glycogénolyse et néoglucogenèse & inhibe glycogénogenèse et glycolyse
+    - Favorise la lipolyse et protéolyse, freine la lipogenèse et la synthèse protidique
+    - Favorise la sortie du glucose hors des cellules
+  - **Adrénaline**
+- **Intervenant à long terme : ACTH, GH, hormones thyroïdiennes** (agissent en augmentant le taux d’AMPc), et ==cortisol==
+
+## IV. RÉGULATION NERVEUSE DE LA GLYCÉMIE
+- ==Rôle du sympathique : hyperglycémiant== en stimulant la libération d’adrénaline, et en inhibant la libération d’insuline
+- **Rôle du parasympathique** : participe à la coordination des réponses hyper et hypoglycémiques : il est insulino-sécréteur, et à faible degré glucagono-sécréteur
+
+## V. SCHEMA GLOBAL DE RÉGULATION GLYCÉMIQUE
+- **Après un repas** : la tendance à l’hyperglycémie est compensée par
+  - Sécrétion d’insuline
+  - Autorégulation hépatique dans le sens de la glycogénosynthèse
+- **À distance d’un repas**
+  - Le rapport insuline /glucagon ↓
+  - L’autorégulation hépatique s’inverse (glycogénolyse, néoglucogenèse)
+- **Lors d’un jeun court**
+  - Les hormones hyperglycémiantes sont sécrétées en excès
+  - La glycogénolyse et la néoglucogenèse hépatiques s’intensifient
+  - Le glucose est orienté de façon préférentielle vers cerveau ; le reste de l’organisme utilise des AGL et des corps cétoniques
+- **Lors d’un jeun prolongé**
+  - La néoglucogenèse s’intensifie
+  - Le cerveau devient capable d’utiliser les corps cétoniques
+
+## VI. APPLICATIONS CLINIQUES ET EXPLORATION
+
+### 1. Applications : Diabète/ Hypoglycémie
+
+### 2. Exploration
+
+GAJ, glycémie post-prandiale, HGPO, HbA1C, tests aux différentes hormones

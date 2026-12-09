@@ -1,89 +1,200 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A3 DUODENO-PANCREAS » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ANATOMIE DESCRIPTIVE
-  II.1- Situation
-  II.2- Duodénum : quatre portions
-  II.3- Pancréas : tête, col, corps, queue ; canaux excréteurs
-  II.4- Moyens de fixité
-III- RAPPORTS
-IV- VASCULARISATION ET INNERVATION
-V- APPLICATIONS CLINIQUES
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définitions
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  A. Duodénum
+    1. Situation
+    2. Configuration externe
+    3. Configuration interne
+    4. Structure
+  B. Pancréas
+    1. Situation
+    2. Configuration externe
+    3. Structure
+  C. Bloc duodéno-pancréatique
+    1. Constitution
+    2. Fixité
+III. RAPPORTS
+  1. Rapports du bloc duodéno-pancréatique
+    1.1. Rapports péritonéaux
+    1.2. Rapports dans la loge duodéno-pancréatique
+    1.3. Rapports en dehors de la loge
+  2. Rapports du pancréas gauche (corps et queue du pancréas)
+    2.1. Rapports dans la loge
+    2.2. Rapports en dehors de la loge
+IV. VASCULARISATION - INNERVATION
+  1. Artères
+  2. Veines
+  3. Lymphatiques
+  4. Innervation
+V. EXPLORATION
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-Le duodéno-pancréas est un ==ensemble anatomique et chirurgical== formé par le ==duodénum==, premier segment de l'intestin grêle, et le ==pancréas==, glande mixte ==exocrine== (suc pancréatique) et ==endocrine== (==îlots de Langerhans== : insuline, glucagon). Ils sont unis par la ==tête du pancréas==, enchâssée dans le ==cadre duodénal==, par une ==vascularisation commune== et par l'abouchement des canaux biliaire et pancréatique.
-### I.2- Intérêt
-- Anatomique : carrefour bilio-pancréatique et vasculaire, ==organe profond== appliqué sur le rachis.
-- Clinique : ==pancréatites==, ==cancer de la tête du pancréas==, ulcères duodénaux ; la chirurgie impose une exérèse en bloc (==duodéno-pancréatectomie céphalique==).
+## I. INTRODUCTION
 
-## II- ANATOMIE DESCRIPTIVE
-### II.1- Situation
-==Profond==, ==rétropéritonéal==, en avant de ==L1 à L3==, à cheval sur l'étage sus- et sous-mésocolique.
-### II.2- Duodénum
-Anneau incomplet de 25 cm, ouvert en haut et à gauche, en quatre portions :
-- ==D1== (horizontale supérieure) : le ==bulbe==, mobile, depuis le pylore en L1 ;
-- ==D2== (descendante) : le long du flanc droit de L1 à L3 ; sur sa paroi médiale s'ouvrent la ==papille majeure== (==ampoule de Vater== : ==conduit cholédoque== et ==conduit de Wirsung==, ==sphincter d'Oddi==) et, au-dessus, la ==papille mineure== (conduit de Santorini) ;
-- ==D3== (horizontale inférieure) : elle croise ==L3== entre l'==aorte== en arrière et les ==vaisseaux mésentériques supérieurs== en avant (==pince aorto-mésentérique==) ;
-- ==D4== (ascendante) : jusqu'à l'==angle duodéno-jéjunal== en L2, suspendu par le ==muscle de Treitz==.
-### II.3- Pancréas
-Glande de 15 cm et 80 g environ :
-- ==tête== dans le cadre duodénal, prolongée par le ==processus unciné== en arrière des vaisseaux mésentériques supérieurs ;
-- ==col== (isthme) en avant de la naissance de la ==veine porte== ;
-- ==corps== en avant de l'aorte, en L1 ;
-- ==queue== vers le ==hile de la rate==.
-Canaux : ==conduit de Wirsung== (principal), de la queue à la papille majeure ; ==conduit de Santorini== (accessoire), vers la papille mineure.
-### II.4- Moyens de fixité
-==Fascia d'accolement de Treitz== en arrière, muscle de Treitz, vaisseaux, continuité avec l'estomac et le jéjunum ; le bulbe et la queue sont mobiles.
+### 1. Définitions
+- **Duodénum** : segment initial intestin grêle, profond, fixé, intercalé entre pylore et jéjunum
+- **Pancréas** : volumineuse glande amphicrine, impaire, annexée au tube digestif, et solidaire du duodénum et des voies biliaires extra-hépatiques
+- **Bloc duodéno-pancréatique** : ensemble formé par la tête du pancréas et le cadre duodénal (D1, D2 et D3)
 
-## III- RAPPORTS
-- Tête : en avant, l'==antre== et la ==racine du mésocôlon transverse== ; en arrière, la ==veine cave inférieure== et le ==cholédoque==, logé dans la face postérieure de la tête ; à droite, D2.
-- Corps : en avant, l'estomac par la bourse omentale ; en arrière, l'==aorte==, l'origine de l'artère mésentérique supérieure, la ==veine rénale gauche==, le rein et la surrénale gauches, la ==veine splénique== ; le long du bord supérieur, l'==artère splénique== ; au-dessus, le ==tronc cœliaque==.
-- Queue : ==rate==, angle colique gauche, rein gauche.
-- Duodénum : D1 a en arrière l'==artère gastro-duodénale== et le cholédoque ; D2 est en avant du ==rein droit== ; D3 est pris dans la pince aorto-mésentérique.
+### 2. Intérêt
+- **Physiologique**
+  - Duodénum : digestion (péristaltisme & brassage) et absorption des aliments
+  - Pancréas : exocrine (sécrétion suc pancréatique), endocrine (régulation glycémie)
+- **Anatomo-chirurgicale** : bloc duodéno-pancréatique = entité anatomo-chirurgicale profondément située → exposition opératoire difficile
+- **Pathologies**
+  - Duodénum : ulcère, sténose duodénale
+  - Pancréas : pancréatites, cancer du pancréas
+- **Exploration**
+  - Duodénum : FOGD, TOGD
+  - Pancréas : Échographie, TDM, IRM, CPRE
 
-## IV- VASCULARISATION ET INNERVATION
-- Deux sources :
-  - le ==tronc cœliaque== par l'==artère gastro-duodénale==, qui donne les ==artères pancréatico-duodénales supérieures== ;
-  - l'==artère mésentérique supérieure==, qui donne les ==artères pancréatico-duodénales inférieures==.
-  Elles forment des ==arcades pancréatico-duodénales== antérieure et postérieure, anastomose entre les deux systèmes.
-- Corps et queue : branches de l'==artère splénique==.
-- Veines vers la ==veine porte==, la mésentérique supérieure et la splénique.
-- Lymphatiques vers les nœuds pancréatico-duodénaux, mésentériques supérieurs et cœliaques.
-- Nerfs : nerfs vagues et ==plexus cœliaque== ; la douleur pancréatique est ==transfixiante==, irradiée dans le dos.
+## II. ANATOMIE DESCRIPTIVE
 
-## V- APPLICATIONS CLINIQUES
-- ==Pancréatite aiguë== : migration d'un ==calcul biliaire== dans l'ampoule de Vater, ou ==alcool==.
-- ==Cancer de la tête du pancréas== : ==ictère par rétention== progressif, ==grosse vésicule palpable== (loi de ==Courvoisier-Terrier==).
-- ==Ulcère du bulbe== : perforation (face antérieure) ou ==hémorragie== par l'artère gastro-duodénale (face postérieure).
-- Pince aorto-mésentérique, pancréas annulaire, ==rupture traumatique== du pancréas contre le rachis.
-- ==Cathétérisme de la papille== (sphinctérotomie endoscopique), écho-endoscopie, scanner.
-- ==Duodéno-pancréatectomie céphalique== (intervention de Whipple) : exérèse en bloc, car tête du pancréas et duodénum ont la même vascularisation.
-- Pancréas endocrine : ==diabète==.
+### A. Duodénum
 
-## VI- CONCLUSION
-Bloc profond et solidaire, le duodéno-pancréas est un carrefour biliaire, pancréatique et vasculaire ; ses rapports expliquent l'ictère des cancers de la tête et la difficulté de sa chirurgie.
+#### 1. Situation
 
-@@explications
-## L'idée en mots simples
-Le duodénum forme un C qui enserre la tête du pancréas comme une main tient une balle. Bile et suc pancréatique arrivent au même point, au milieu de D2, par la papille.
+profonde dans la région épigastrique, sus puis sous mésocolique il est plaqué contre le rachis de L1-L4
 
-## Le schéma à savoir dessiner
-Dessine le C du duodénum, la tête dans sa concavité, le col en avant de la veine porte, puis le corps et la queue qui filent vers la rate. Place le cholédoque derrière la tête et le Wirsung qui le rejoint à la papille.
+#### 2. Configuration externe
+- **Morphologie** : forme d’un « C » ou d’un anneau incomplet ouvert en haut et à gauche
+  - **4 parties** : supérieure = D1 (L1), descendante =D2 (entre L1-L4), horizontale = D3 (croise en avant L4), ascendante = D4 (de L4 à L2)
+  - **3 angles** : supérieur, inférieur, angle de Treitz (entre D4 et jéjunum)
 
-## Pourquoi on enlève les deux ensemble
-La tête du pancréas et le duodénum sont nourris par les mêmes arcades. On ne peut pas enlever l'un sans dévasculariser l'autre.
+**AC** : *D1 = siège plus fréquent des ulcères duodénaux & Angle de Treitz = limite entre hémorragies digestives haute et basse*
 
-## Pourquoi la grosse vésicule fait penser au cancer
-Un cancer bouche lentement le cholédoque : la vésicule saine se distend. Un calcul, lui, survient sur une vésicule malade et fibreuse, qui ne se distend pas.
+- ==Dimensions moyennes : longueur== ~ 25 cm ; ==calibre== ~ 4 cm
 
-## Les pièges
-- D3 passe derrière les vaisseaux mésentériques supérieurs, pas devant.
-- Le pancréas est rétropéritonéal, sauf la queue.
-- L'artère gastro-duodénale est derrière D1 : c'est elle qui saigne dans l'ulcère bulbaire postérieur.
+#### 3. Configuration interne
 
-## Lien avec tes cours
-L1 S1 · Anatomie : « Duodéno-pancréas » ; M1 S7 · Chirurgie digestive : « Pancréatites aiguës », « Cancer du pancréas exocrine ».
+étudiée par la fibroscopie
+
+- Muqueuse rosée avec de nombreux replis : valvule pylorique (en regard du pylore), plis longitudinaux, plis transversaux
+- 2 saillies sur le versant gauche de D2
+  - Papille duodénale mineure : abouchement canal pancréatique accessoire (Santorini)
+  - Papille duodénale majeure : présente l’orifice de l’ampoule hépatopancréatique (Vater) : abouchement du canal pancréatique principal (Wirsung) et du canal cholédoque ; l’ampoule hépatopancréatique présente le sphincter d’Oddi
+
+**AC** : *siège de calculs, de pancréatite, et de tumeurs (ampullome vatérien)*
+
+#### 4. Structure
+
+4 tuniques de dehors en dedans
+
+- **Séreuse** : péritoine viscéral
+- **Musculeuse** : 2 couches : externe (longitudinale) et interne (circulaire)
+- **Sous-muqueuse** : lâche
+- **Muqueuse** : valvules et villosités avec 2 types de glandes : Lieberkühn et Brunner
+
+### B. Pancréas
+
+#### 1. Situation
+
+profonde dans la région épigastrique, sus mésocolique dans sa quasi-totalité, plaqué contre rachis L1-L2 → *possibilités d’atteinte du pancréas dans les traumatismes du rachis*
+
+#### 2. Configuration externe
+
+##### 2.1. Morphologie
+- **Caractères** : couleur blanc-jaunâtre, consistance ferme et friable
+- **Forme** : triangulaire à base droite et à sommet gauche avec 4 parties
+  - **Tête** : 2 faces : antérieure et postérieure et 4 bords : supérieur, inférieur, droit et gauche, et l’uncus = petit pancréas de Winslow
+  - ==Isthme ou col== du pancréas : segment rétréci, sépare tête et corps
+  - ==Corps== du pancréas : allongé transversalement
+  - ==Queue== du pancréas : mince
+
+##### 2.2. Dimensions moyennes
+- ==Longueur== = 15 cm
+- ==Hauteur== = 6 cm (tête), 4 cm (corps), 2 cm (queue)
+- ==Épaisseur== = 2 cm
+- ==Poids== = 80 g
+
+#### 3. Structure
+- Trame conjonctive avec 2 parenchymes disséminés : exocrine (acini regroupés en lobules), et endocrine : îlots de Langerhans (cellules α : glucagon, cellules β : insuline, cellules δ : somatostatine)
+- Les canaux excréteurs (principal et accessoire) font suite aux canalicules drainant les acini et déversent dans D2 la sécrétion exocrine
+
+### C. Bloc duodéno-pancréatique
+
+#### 1. Constitution
+
+tête du pancréas et cadre duodénal (D1, D2, D3) à la manière d’un pneu dans sa jante
+
+#### 2. Fixité
+
+le bloc est indissociable, fixé par le ==pédicule mésentérique supérieur== et le ==ligament suspenseur du duodénum==
+
+**AC** : *duodénopancréatectomie céphalique (bloc duodénopancréatique = unité chirurgicale indissociable), rétablissement de la continuité digestive, pancréatique, et biliaire*
+
+## III. RAPPORTS
+
+### 1. Rapports du bloc duodéno-pancréatique
+
+#### 1.1. Rapports péritonéaux
+
+racine du mésocolon transverse, racine du mésentère
+
+#### 1.2. Rapports dans la loge duodéno-pancréatique
+- Canal cholédoque
+- Origine de la veine porte
+- Vaisseaux mésentériques supérieurs et arcades vasculaires
+
+**AC** : *fistules et anastomoses cholédoco-duodénales, cancer tête du pancréas, ampullome vatérien, cholestase & danger lors des duodénopancréatectomies céphaliques*
+
+#### 1.3. Rapports en dehors de la loge
+- **En avant**
+  - **En sus-mésocolique** : face inférieure du foie et vésicule biliaire
+  - **En sous-mésocolique** : anses grêles
+- **En arrière** : aorte abdominale, VCI, vaisseaux mésentériques, lymphatiques, pédicule et hile rénal droit, pédicule génital droit, flanc droit du rachis lombaire
+
+**AC** : *atteinte du bloc lors des traumatismes du rachis*
+
+### 2. Rapports du pancréas gauche (corps et queue du pancréas)
+
+#### 2.1. Rapports dans la loge
+
+pédicule splénique, veine mésentérique inférieure et les lymphatiques
+
+**AC** : *ligature du pédicule splénique, et splénectomie dans la pancréatectomie gauche*
+
+#### 2.2. Rapports en dehors de la loge
+- **En avant** : corps de l’estomac
+- **En arrière** : aorte abdominale, veine rénale gauche, rachis
+
+**AC** : *atteinte du pancréas gauche dans les traumatismes du rachis*
+
+## IV. VASCULARISATION - INNERVATION
+
+### 1. Artères
+- **Duodénum et tête du pancréas**
+  - ==Tronc cœliaque== → artère hépatique commune → artère gastroduodénale →
+    - **Artère pancréatico-duodénale supéro-postérieure & supéro-antérieure**
+    - **Autres** : artère supraduodénale & rétroduodénale
+  - ==Artère mésentérique supérieure== → **artère pancréatico-duodénale inféro-postérieure & inféro-antérieure**
+- **Corps et queue** : tronc cœliaque → artère splénique qui donne : artère pancréatique dorsale, artère grande pancréatique, artère de la queue du pancréas
+
+**AC** : *on peut opposer : pancréas droit (richement vascularisé), pancréas gauche (moins bien vascularisé)*
+
+### 2. Veines
+
+grossièrement satellites des artères : veines pancréatico duodénales supérieure et inférieure qui se drainent dans la veine porte
+
+**AC** : *ceci explique les métastases hépatiques lors des cancers du pancréas*
+
+### 3. Lymphatiques
+
+4 chaines principales : hépatique, splénique, mésentérique supérieure, latéro-aortique
+
+### 4. Innervation
+- **Origine** : plexus cœliaque, et plexus mésentérique supérieur
+- **Fibres** : sympathique (nerfs splanchniques véhiculent la sensibilité douloureuse) et parasympathique (nerfs vagues sont sécrétoires)
+
+**AC** : *section des nerfs splanchniques pour traitement palliatif de cancers douloureux du pancréas*
+
+## V. EXPLORATION
+- **Clinique** : organes profonds inaccessibles à l’examen physique
+- **Paraclinique**
+  - Duodénum : TOGD, FOGD
+  - Pancréas : Échographie abdominale, TDM, IRM, CPRE

@@ -1,91 +1,176 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M2 N2 GLOMERULONEPHRITES AIGUES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie
-II- SIGNES
-  II.1- TDD : glomérulonéphrite aiguë post-streptococcique de l'enfant
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications et prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : GNA post angine streptococcique de l’adolescent
+    1. Début
+    2. Phase d’état
+    3. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes selon le terrain
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+  2. Traitement préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Glomérulonéphrites aiguës== (GNA) : inflammations aiguës ==non suppuratives== des glomérules, le plus souvent ==post-infectieuses== (==post-streptococciques==), réalisant un ==syndrome néphritique aigu==.
-- Histologie : ==glomérulonéphrite proliférative endocapillaire== diffuse, exsudative, avec dépôts (« humps »).
-### I.2- Intérêt
-- Fréquentes chez l'==enfant d'âge scolaire== en milieu défavorisé (infections cutanées et pharyngées).
-- Évolution habituellement ==bénigne== chez l'enfant ; mais ==complications aiguës== : ==œdème pulmonaire==, ==encéphalopathie hypertensive==, insuffisance rénale.
-- Évitables par le traitement des infections streptococciques.
-### I.3- Physiopathologie
-- Infection par un ==streptocoque bêta-hémolytique du groupe A== de souche néphritogène (==angine== ou ==pyodermite==, impétigo) → ==complexes immuns== déposés dans les glomérules → activation du ==complément== → inflammation → baisse de la filtration → ==rétention hydrosodée== (œdèmes, HTA).
-- ==Intervalle libre== : 1 à 3 semaines après l'angine, 3 à 6 semaines après l'infection cutanée.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : GNA post-streptococcique de l'enfant
-- Début ==brutal==, après l'intervalle libre :
-  - ==œdèmes== : bouffissure du ==visage== et des paupières le matin, puis des membres inférieurs, blancs, mous, indolores, prenant le godet ; prise de poids ;
-  - ==hématurie macroscopique== : urines ==« bouillon sale »== ou « coca-cola », sans caillots ;
-  - ==oligurie== ;
-  - ==hypertension artérielle== (céphalées) ;
-  - parfois fébricule, douleurs lombaires, pâleur.
-- Biologie urinaire : ==protéinurie== modérée (inférieure à 3 g/24 h), ==hématurie== avec ==cylindres hématiques== et hématies déformées, urines concentrées, natriurèse basse.
-- Sang : créatinine normale ou modérément élevée ; ==baisse du complément== (==C3== et CH50), se normalisant en ==6 à 8 semaines== ; preuve streptococcique : ==ASLO== (angine), ==antistreptodornases B== (peau), prélèvement de gorge ou de peau.
-- ==Radiographie thoracique== (surcharge), ECG ; ==ponction-biopsie rénale== non indiquée dans la forme typique.
-- Évolution : favorable en 1 à 2 semaines (reprise de la diurèse, fonte des œdèmes, normalisation de la tension) ; l'hématurie microscopique peut durer plusieurs mois ; guérison dans plus de 95 % des cas chez l'enfant.
+### 1. Définition
 
-### II.2- Formes cliniques
-- ==Compliquées== :
-  - ==surcharge cardiovasculaire== : ==œdème aigu du poumon== ;
-  - ==encéphalopathie hypertensive== : céphalées, vomissements, troubles visuels, ==convulsions==, coma ;
-  - ==insuffisance rénale aiguë== anurique.
-- Formes ==frustes== (hématurie microscopique isolée), formes avec ==syndrome néphrotique==.
-- ==Glomérulonéphrite rapidement progressive== (prolifération ==extracapillaire==, croissants) : insuffisance rénale s'aggravant en quelques semaines : urgence, biopsie.
-- Formes de l'==adulte== : plus sévères, séquelles possibles (HTA, protéinurie, insuffisance rénale chronique).
-- Autres GNA post-infectieuses : ==endocardite==, suppurations profondes, néphrite de shunt, infections virales et parasitaires.
+Ensemble des manifestations cliniques et paracliniques secondaires à une atteinte inflammatoire aiguë non suppurative, exclusive ou prédominante des glomérules rénaux
 
-## III- DIAGNOSTIC
-- Positif : ==syndrome néphritique aigu== (œdèmes, hématurie, HTA, oligurie, protéinurie) après une infection streptococcique, avec ==C3 abaissé==.
-- Indications de la ==biopsie rénale== : insuffisance rénale sévère ou prolongée, anurie de plus de 3 à 5 jours, syndrome néphrotique durable, ==C3 bas au-delà de 8 semaines==, protéinurie ou hématurie macroscopique persistantes, signes extrarénaux, adulte.
-- Différentiel :
-  - autres œdèmes : ==syndrome néphrotique== (protéinurie massive, pas d'hématurie macroscopique ni d'HTA), insuffisance cardiaque, ==kwashiorkor== ;
-  - autres hématuries : ==bilharziose==, lithiase, ==drépanocytose== ;
-  - autres glomérulopathies : ==maladie de Berger== (hématurie contemporaine de l'infection ORL, complément normal), ==lupus== (complément bas), purpura rhumatoïde, glomérulonéphrite membrano-proliférative.
+### 2. Intérêt
+- **Épidémiologique** : affection fréquente dans les PED, surtout chez l’enfant, avec un impact socio-économique élevé
+- **Diagnostique** : étiologie infectieuse (streptocoque+++), et non infectieuse (auto-immune)
+- **Pronostique** : forme infectieuse favorable, forme non infectieuse : urgence diagnostique et thérapeutique
+- **Thérapeutique** : essentiellement préventif pour la forme infectieuse, corticoïdes et immunosuppresseurs pour la forme auto-immune
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Passer le cap aigu==, prévenir et traiter les complications, éradiquer le streptocoque.
-### IV.2- Moyens
-- ==Repos==, ==restriction hydrosodée== (régime sans sel, apports hydriques limités), surveillance (poids, diurèse, tension, bandelette).
-- ==Diurétiques de l'anse== (furosémide 1 à 2 mg/kg) ; antihypertenseurs (==inhibiteurs calciques==) ; anticonvulsivants ; ==dialyse== si anurie ou surcharge réfractaire.
-- ==Antibiothérapie== : pénicilline V ou amoxicilline 10 jours (éradication du germe ; ne modifie pas l'évolution rénale).
-- Pas de corticoïdes dans la forme commune.
-### IV.3- Indications et prévention
-- Forme commune : repos + régime désodé + pénicilline ± furosémide.
-- OAP : furosémide intraveineux, oxygène, dialyse si échec ; encéphalopathie hypertensive : antihypertenseur injectable (nicardipine), diazépam.
-- Surveillance prolongée : tension, protéinurie, hématurie, créatinine, C3 à 8 semaines.
-- Prévention : ==traitement des angines et des pyodermites==, hygiène cutanée, traitement de la gale surinfectée.
+## II. SIGNES
 
-## V- CONCLUSION
-- La GNA post-streptococcique de l'enfant associe œdèmes, urines bouillon sale et hypertension, avec un C3 abaissé transitoirement.
-- Bénigne le plus souvent, elle exige de dépister les complications de la surcharge et de vérifier la normalisation du complément.
+### A. TDD : GNA post angine streptococcique de l’adolescent
 
-@@explications
-## L'idée en mots simples
-Deux à trois semaines après une angine ou des boutons infectés, les filtres du rein s'enflamment : l'enfant urine peu, ses urines sont foncées comme du thé, son visage gonfle le matin et sa tension monte. Dans la grande majorité des cas, tout rentre dans l'ordre en deux semaines.
+**Tableau de syndrome néphritique aigu**
 
-## Néphritique ou néphrotique ?
-Néphritique : sang dans les urines + tension élevée + œdèmes modérés. Néphrotique : énormes œdèmes, protéinurie massive, pas de sang visible, tension normale.
+#### 1. Début
+- Progressif après un intervalle libre de 8-15 jrs
+- Marqué par une bouffissure du visage, des céphalées et des urines rares et foncées
 
-## Les pièges
-- Le danger immédiat est la surcharge : poumons (OAP) et cerveau (convulsions).
-- Un C3 encore bas après 8 semaines : ce n'est pas une GNA banale, biopsie.
-- L'antibiotique soigne la gorge ou la peau, pas le rein.
+#### 2. Phase d’état
 
-## Lien avec tes cours
-M2 S10 · Néphrologie : « Glomérulonéphrite aiguë », « Glomérulonéphrite rapidement progressive » ; M2 S10 · Pédiatrie : « Glomérulonéphrite aiguë post-infectieuse » ; L3 S5 · Sémiologie néphrologique : « Les syndromes glomérulaires ».
+##### 2.1. Signes cliniques
+- **Syndrome œdémateux de type rénal** : ce sont des œdèmes « blancs », mous, prenant le godet, indolores, bilatéraux et symétriques, déclives : siégeant le matin au visage (paupières+++) → bouffissure matinale du visage, sur le dos des mains et aux lombes ; et le soir aux membres inférieurs → déformation des jambes « en poteau » ; extension aux séreuses → ascite, hydrothorax, hydrocèle, hydropéricarde, au maximum état d’anasarque
+- ==HTA== sévère
+- **Troubles de la diurèse** : avec urines en « bouillon sale », ou franchement hématique donnant un aspect « coca-cola »
+- ==BU== montre des croix de Pu, Hu
+- ==Examen de la gorge== normal à ce stade, l’examen est toutefois complet
+
+##### 2.2 Signes paracliniques
+
+###### 2.2.1. Biologie
+- **Dans le sang**
+  - SIBNS : VS↑, CRP (+)
+  - Stigmates d’infection streptococcique
+    - Directs : prélèvement de gorge : en général négatif
+    - ASLO +++, antihyaluronidase, antistreptodornase, Ac antizymogènes
+  - Fonction rénale altérée avec élévation : urée et créatinine
+  - Hypocomplémentémie : C3↓, CH50↓, C4 normal
+  - Ionogramme sanguin recherche : hyperkaliémie, hyponatrémie, et GDS recherche : acidose métabolique
+- **Dans les urines**
+  - Protéinurie des 24h montre une Pu d’importance variable, en général non néphrotique
+  - EP urinaires montre une protéinurie non sélective
+  - Sédiment urinaire
+    - Culot urinaire (cytologie) : cylindres hématiques
+    - Compte d’Addis montre une hématurie microscopique
+  - Ionogramme urinaire
+
+###### 2.2.2. Échographie rénale
+
+reins globuleux d’échostructure normale
+
+###### 2.2.3. Histologie : pas obligatoire
+- **MO**
+  - Prolifération endocapillaire diffuse et non suppurative de cellules mésangiales
+  - Infiltrat de cellules inflammatoires
+  - Humps
+- **IF** : dépôts d’Ig G et C3
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : œdèmes, poids, diurèse et aspect des urines, TA, BU, examen complet
+- **Paraclinique** : urée, créatinine, ionogramme sanguin, PU 24h, complément, HLM
+
+##### 3.2. Modalités évolutives
+- L’évolution spontanée se fait dans 90% des cas vers la guérison en 2 étapes
+  - Phase d’amélioration rapide : reprise de la diurèse, fonte des œdèmes, normalisation de la fonction rénale
+  - Phase d’amélioration lente : disparition de la Pu (6 mois), de l’hématurie (6 mois), et normalisation du complément (6 semaines)
+- Critères de guérison : PU (-), Hu (-), IR (-), HTA (-) ; guérison ne peut être prononcée qu’après 1 an d’évolution
+- Des complications sont possibles
+  - Complications liées à l’IRA anurique : troubles hydro-électrolytiques sévères : hyperkaliémie, hyponatrémie, acidose métabolique → rééquilibration hydro-électrolytique en urgence
+  - Complications liées à la rétention hydrosodée : OAP, œdème cérébral
+  - Complications liées à l’HTA : encéphalopathie hypertensive
+  - Complications évolutives : GNC : exceptionnelle
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- **Forme pauci-symptomatique** : elle se traduit par une protéinurie isolée ou une HTA isolée ou une hématurie isolée
+- **Forme suraiguë** : oligo-anurie persistante avec une IR sévère pouvant donner une GN rapidement progressive
+
+#### 2. Formes selon le terrain
+- **Forme de l’enfant** : crise convulsive, PBR non systématique
+- **Forme de l’adulte** : PBR est systématique
+- **Forme du sujet âgé** : rare, HTA + IVG aiguë
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Épidémiologique et anamnestique** : fréquence dans les PVD, notion d’angine récente
+- **Clinique** : syndrome néphritique aigu
+- **Paraclinique**
+  - Biologie : IRA, Pu, hypocomplémentémie surtout C3, Hu
+  - Histologie : prolifération endocapillaire diffuse non suppurative
+
+### 2. Diagnostic différentiel
+- **GN extra capillaire** : SNA atypique
+- **Néphropathie à dépôts mésangiaux d’Ig A ou maladie de Berger** : pas d’intervalle libre
+- **GNMP** : problème de diagnostic délicat avec la GNA
+
+### 3. Diagnostic étiologique
+- **Glomérulonéphrites aiguës post-infectieuses**
+  - **Germes**
+    - Bactéries : streptocoque β hémolytique du groupe A +++, staphylocoque
+    - Virus : VIH, VHB, VHC
+    - Parasites : paludisme…
+  - **Porte d’entrée** : rhinopharyngée, dentaire, cutanée
+  - **Terrain** : enfant, adolescent
+- **Glomérulonéphrites aiguës non infectieuses** : présence de signes extra-rénaux,
+
+PBR en urgence
+
+  - Lupus
+  - Cryoglobulinémie mixte
+  - Vascularite à ANCA
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Éviter/ traiter les complications
+- Améliorer le pronostic
+
+#### 1.2. Moyens
+- **Mesures hygiéno-diététiques** : repos au lit, régime hydrosodé
+- **Médicaments**
+  - Diurétiques : Furosémide
+  - Antihypertenseurs (inhibiteurs calciques) : Nicardipine (Loxen®)
+  - Antibiotiques : Péni G, macrolides
+  - Corticothérapie : prednisone en per os ou en bolus
+  - Immunosuppresseurs : cyclophosphamide
+  - Résines échangeuses d’ions : Kayexalate
+- **Autres moyens** : Épuration Extra-rénale (dialyse)
+
+#### 1.3. Indications
+- **GNA post- infectieuse**
+  - Mesures hygiéno-diététiques
+  - Traitement diurétique : en cas d’œdèmes importants, en per os ou par voie IV : furosémide en urgence si tableau de surcharge circulatoire
+  - Antihypertenseurs si HTA sévère (inhibiteurs calciques)
+  - Antibiotiques si foyer infectieux détecté
+- **GNA non infectieuses** : corticothérapie seule si corticosensible, sinon associée aux immunosuppresseurs
+
+### 2. Traitement préventif
+- **GNA post infectieuses** : amélioration de l’hygiène, éradication de tout foyer infectieux
+- **GNA non infectieuses** : PBR en urgence permet une amélioration du pronostic rénal

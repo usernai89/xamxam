@@ -1,79 +1,87 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A1 FAISCEAU PYRAMIDAL » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ANATOMIE DESCRIPTIVE
-  II.1- Origine : cortex moteur
-  II.2- Trajet : centre ovale, capsule interne, pédoncule, pont, bulbe, moelle
-  II.3- Terminaison
-III- SYSTÉMATISATION : SOMATOTOPIE, DÉCUSSATION, FAISCEAU GÉNICULÉ
-IV- VASCULARISATION
-V- ANATOMIE FONCTIONNELLE
-VI- APPLICATIONS CLINIQUES : SYNDROME PYRAMIDAL SELON LE NIVEAU
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  1. Origine
+  2. Trajet et rapports
+  3. Terminaison
+III. VASCULARISATION
+IV. EXPLORATION
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-Le faisceau pyramidal est la ==voie de la motricité volontaire==. Il relie le ==cortex moteur== aux ==motoneurones== des ==noyaux moteurs des nerfs crâniens== (faisceau ==cortico-nucléaire== ou ==géniculé==) et de la ==corne antérieure de la moelle== (faisceau ==cortico-spinal==). Il est formé par l'axone d'un seul neurone : le ==motoneurone central==.
-### I.2- Intérêt
-- Anatomique : il traverse tout le névraxe et ==croise la ligne médiane==.
-- Clinique : son atteinte donne le ==syndrome pyramidal==, dont la topographie permet de localiser la lésion.
+## I. INTRODUCTION
 
-## II- ANATOMIE DESCRIPTIVE
-### II.1- Origine
-- ==Aire motrice primaire== (aire 4), sur la ==circonvolution frontale ascendante== (gyrus précentral), avec les ==cellules pyramidales géantes de Betz== ; aussi l'aire prémotrice (aire 6) et le lobe pariétal.
-- Somatotopie : l'==homoncule moteur== ; face en bas près de la scissure de Sylvius, membre supérieur au milieu, ==membre inférieur sur la face médiale== (lobule paracentral).
-### II.2- Trajet
-- ==Centre ovale== (corona radiata) : les fibres convergent.
-- ==Capsule interne== : le faisceau géniculé passe au ==genou==, le faisceau cortico-spinal dans le ==bras postérieur==, entre le ==thalamus== en dedans et le ==noyau lenticulaire== en dehors.
-- ==Pédoncule cérébral== : les 3/5 moyens du pied.
-- ==Pont== : les fibres sont dissociées en faisceaux par les noyaux du pont.
-- ==Bulbe== : elles se regroupent dans les ==pyramides bulbaires==, qui donnent son nom au faisceau.
-- ==Décussation pyramidale==, à la jonction bulbo-médullaire : 75 à 90 % des fibres croisent.
-- Moelle : ==faisceau pyramidal croisé== (cortico-spinal latéral) dans le ==cordon latéral== ; ==faisceau pyramidal direct== (de Türck) dans le ==cordon antérieur==, qui croise au niveau de chaque segment avant de se terminer.
-### II.3- Terminaison
-Sur les ==motoneurones alpha et gamma== de la corne antérieure, le plus souvent par des interneurones ; directement pour les muscles de la main.
+### 1. Définition
 
-## III- SYSTÉMATISATION
-- La voie est ==croisée== : un hémisphère commande la moitié opposée du corps.
-- Le faisceau géniculé quitte le faisceau principal tout au long du tronc cérébral pour les noyaux des nerfs III, IV, V, VI, VII, IX, X, XI et XII. La plupart reçoivent une ==innervation bilatérale==, sauf la ==partie inférieure du noyau facial== et le noyau de l'hypoglosse, surtout commandés par l'hémisphère opposé.
+Le faisceau pyramidal (*corticospinal*) comprend un ensemble de fibres nerveuses (protoneurones et deutoneurones) conduisant les influx moteurs induits par l’encéphale jusqu’aux motoneurones de la moelle
 
-## IV- VASCULARISATION
-- Cortex : artères ==cérébrale moyenne== (face, membre supérieur) et ==cérébrale antérieure== (membre inférieur).
-- Capsule interne : ==artères lenticulo-striées== (cérébrale moyenne), ==choroïdienne antérieure==, récurrente de Heubner.
-- Tronc cérébral : branches du ==tronc basilaire== et des ==artères vertébrales== ; moelle : ==artère spinale antérieure==.
+Il appartient à la voie motrice principale (voie directe et descendante qui assure la motricité volontaire)
 
-## V- ANATOMIE FONCTIONNELLE
-Motricité volontaire, surtout la ==motricité fine== des extrémités ; il freine aussi les réflexes médullaires, d'où l'exagération des réflexes quand il est lésé.
+### 2. Intérêt
+- **Physiologique** : responsable du mouvement volontaire
+- **Pathologique**
+  - Sa lésion entraine un déficit moteur (syndrome pyramidal)
+  - Sa connaissance permet de faire un diagnostic topographique des atteintes
+- **Exploration** : clinique par l’examen de la motricité
 
-## VI- APPLICATIONS CLINIQUES
-- ==Syndrome pyramidal== : déficit moteur à prédominance distale, ==hypertonie spastique== (« en lame de canif »), ==réflexes ostéotendineux vifs, diffusés, polycinétiques==, ==clonus==, ==signe de Babinski==, abolition des réflexes cutanés abdominaux. Au début, la paralysie peut être ==flasque==.
-- Selon le niveau :
-  - cortex : ==monoplégie==, hémiplégie non proportionnelle, crises motrices ;
-  - capsule interne : ==hémiplégie proportionnelle== massive (hémorragie capsulo-lenticulaire) ;
-  - tronc cérébral : ==syndromes alternes== : ==Weber== (III du côté de la lésion, hémiplégie opposée), ==Millard-Gubler== (VII et VI), atteinte du XII au bulbe ;
-  - moelle : hémiplégie ou paraplégie du ==même côté== que la lésion, en dessous d'elle, ==tétraplégie== par lésion cervicale haute, syndrome de ==Brown-Séquard==.
-- Paralysie faciale centrale : seule la partie inférieure de la face est touchée.
-- Exploration : examen clinique, ==IRM==, potentiels évoqués moteurs.
+## II. ANATOMIE DESCRIPTIVE
 
-## VII- CONCLUSION
-Le faisceau pyramidal est une longue voie croisée ; le syndrome pyramidal et ses signes associés permettent de situer la lésion du cortex à la moelle.
+### 1. Origine
 
-@@explications
-## L'idée en mots simples
-L'ordre de bouger part du cortex et descend jusqu'à la moelle par un seul long câble, qui change de côté dans le bas du bulbe. C'est pour cela qu'un AVC de l'hémisphère gauche paralyse la moitié droite du corps.
+==couche V du cortex== : ==aire 4== (aire motrice primaire) située dans le ==gyrus précentral== (circonvolution frontale ascendante) qui contient des cellules pyramidales parmi lesquelles les ==cellules géantes de Betz==
 
-## Retenir le trajet
-« Centre ovale, capsule, pédoncule, pont, pyramide, décussation, moelle. » Dans la capsule interne, le genou porte la face, le bras postérieur porte les membres.
+**NB** : La commande motrice est topographiquement organisée dans le cortex moteur, cette somatotopie forme l’homonculus de Penfield : La surface représentative dépend de la multiplicité et de la délicatesse des mouvements de la zone considérée. De haut en bas, et de dedans en dehors, on distingue des sous centres commandant aux mouvements
 
-## Les syndromes alternes
-Quand la lésion est dans le tronc cérébral, elle touche à la fois un nerf crânien de son côté (pas encore croisé) et le faisceau pyramidal destiné à l'autre côté : le nerf crânien est paralysé du côté de la lésion, les membres de l'autre côté.
+- Du membre inférieur
+- Du thorax
+- Du membre supérieur : (main+++)
+- De la face
 
-## Les pièges
-- Le signe de Babinski est le signe le plus fiable ; il peut manquer à la phase aiguë.
-- La spasticité est élastique (« lame de canif ») ; la rigidité extrapyramidale est plastique (« tuyau de plomb »).
-- Une paralysie faciale centrale épargne le front.
+**AC** : *Une lésion corticale unilatérale donnera une hémiplégie incomplète, non proportionnelle, prédominant selon la localisation de la lésion*
 
-## Lien avec tes cours
-L2 S4 · Neuro-anatomie : « Voies motrices » ; L3 S5 · Sémiologie neurologique : « Syndrome pyramidal », « Motilité volontaire, tonus et réflexes ».
+### 2. Trajet et rapports
+
+==Les cylindraxes issus des cellules pyramidales traversent==
+
+- ==La couronne rayonnante de Reil== (corona radiata) au niveau du centre ovale (substance blanche sous-corticale) où ils sont disposés en éventail
+- ==La capsule interne== à l’intérieur de laquelle toutes les fibres passent (manche de l’éventail) : le faisceau cortico-spinal occupe le bras postérieur de la capsule interne, et répond en dedans au ==thalamus== et ==noyau caudé== ; en dehors au ==noyau lenticulaire==
+- **Dans le tronc cérébral**
+  - **Au niveau du mésencéphale** : le faisceau cortico-spinal continue son trajet où il occupe les 2/3 moyen. Il chemine dans le pied du mésencéphale, en avant du ==locus niger==, et en dehors du ==faisceau cortico-nucléaire==
+  - ==Dans le pont==, les fibres sont dispersées par les noyaux du pont qui leur font obstacle
+  - **Dans la moelle allongée** : les fibres se regroupent formant un faisceau dense (pyramide bulbaire). Dans la partie inférieure du bulbe 80% des fibres du FCS décussent, aboutissant à la formation d’un ==faisceau pyramidal croisé== qui descend dans le cordon latéral opposé de la moelle spinale ; et d’un ==faisceau pyramidal direct== (20%) qui ne décusse pas (reste homolatérale) et descend le cordon antérieur de la moelle
+
+### 3. Terminaison
+
+Le faisceau cortico-spinal se termine dans les colonnes des motoneurones de la moelle, et empruntent les plexus nerveux (brachial, lombaire, sacré) puis les nerfs périphériques jusqu’aux muscles effecteurs
+
+- FPD : muscles axiaux (tronc) et muscles des segments proximaux des membres
+- FPC : muscles distaux des membres
+
+**AC** : *on voit que toutes les voies pyramidales sont croisées soit au niveau du tronc cérébral, soit au niveau de la moelle spinale. Cela veut dire que le cerveau droit assure la motricité de l’hémicorps gauche et inversement*
+
+## III. VASCULARISATION
+- **Cortex** : ACA, ACM
+
+**AC** : *ischémie de l’ACM entraine une hémiplégie controlatérale à prédominance brachio-faciale, et celle de l’ACA : une hémiplégie controlatérale à prédominance crurale*
+
+- **Capsule interne**
+  - Artère putamuno-capsulo-caudée, pour le bras antérieur et la partie supérieure du bras postérieur
+  - Artère choroïdienne antérieure pour la partie postéro inférieure du bras postérieur
+
+**AC** : *ischémie dans ce territoire entraine une hémiplégie totale proportionnelle*
+
+- **Tronc cérébral** : artères para médianes
+
+**AC** : *atteintes à ce niveau donne les syndromes alternes*
+
+- **Moelle** : axe anastomotique spinal antérieur
+
+**AC** : *atteinte à ce niveau donne le syndrome de Brown-Séquard : hémiplégie et troubles proprioceptifs homolatéraux ; troubles sensitifs thermo-algésiques controlatéraux*
+
+## IV. EXPLORATION
+
+essentiellement clinique : examens de la force musculaire, du tonus, des réflexes

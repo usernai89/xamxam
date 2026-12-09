@@ -1,83 +1,101 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « A5 ARTERE FEMORALE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- ANATOMIE DESCRIPTIVE
-  II.1- Origine
-  II.2- Trajet : trigone fémoral, canal des adducteurs
-  II.3- Terminaison
-III- RAPPORTS SEGMENT PAR SEGMENT
-IV- DISTRIBUTION
-  IV.1- Branches collatérales
-  IV.2- Artère fémorale profonde
-  IV.3- Anastomoses
-V- APPLICATIONS CLINIQUES
-VI- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. ANATOMIE DESCRIPTIVE
+  1. Artère fémorale commune
+  2. Artère fémorale superficielle
+  3. Artère fémorale profonde
+  4. Anastomoses
+III. RAPPORTS
+  1. Rapports musculaires
+    1.1. Dans le trigone fémoral (triangle de Scarpa)
+    1.2. Dans le canal des adducteurs (canal de Hunter)
+  2. Rapports vasculo-nerveux
+IV. EXPLORATION
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-L'artère fémorale est l'==artère principale de la cuisse==. Elle prolonge l'==artère iliaque externe== sous le ==ligament inguinal== et devient l'==artère poplitée== à l'==hiatus du muscle grand adducteur==. On distingue souvent la ==fémorale commune==, jusqu'à la naissance de la fémorale profonde, puis la ==fémorale superficielle==.
-### I.2- Intérêt
-- Anatomique : artère ==superficielle== au trigone fémoral, ==palpable==.
-- Clinique : ==ponction artérielle== et cathétérisme, ==artériopathie des membres inférieurs==, ==plaies du Scarpa==, ==ischémie aiguë==.
+## I. INTRODUCTION
 
-## II- ANATOMIE DESCRIPTIVE
-### II.1- Origine
-Derrière le ==ligament inguinal==, au ==point mi-inguinal== (milieu de la ligne qui joint l'épine iliaque antéro-supérieure à la symphyse pubienne), dans la ==lacune vasculaire==.
-### II.2- Trajet
-Oblique en bas, en dedans et en arrière, à la face antéro-médiale de la cuisse, en deux segments :
-- le ==trigone fémoral== (de ==Scarpa==), limité par le ligament inguinal en haut, le ==muscle sartorius== en dehors et le ==muscle long adducteur== en dedans ; son plancher est formé par l'==ilio-psoas== et le ==pectiné== ; l'artère y est ==superficielle==, sous le fascia criblé ;
-- le ==canal des adducteurs== (canal de Hunter), entre le ==vaste médial== en dehors, les adducteurs en arrière et la ==membrane vasto-adductrice== en avant, recouverte par le sartorius.
-### II.3- Terminaison
-À l'==hiatus du grand adducteur==, à l'union des tiers moyen et inférieur de la cuisse, où elle devient l'artère poplitée.
+### 1. Définition
 
-## III- RAPPORTS
-**Au trigone fémoral**
-- De dehors en dedans : ==nerf, artère, veine== ; le ==nerf fémoral== est en dehors, hors de la gaine vasculaire ; la ==veine fémorale== est en dedans de l'artère.
-- La ==gaine fémorale== contient, de dehors en dedans, l'artère, la veine et le ==canal fémoral== (avec un nœud lymphatique), siège de la ==hernie crurale==.
-- En avant : la peau, les ==nœuds inguinaux superficiels==, la ==crosse de la grande veine saphène== qui rejoint la veine fémorale à travers le fascia criblé.
+Artère principale de la cuisse, gros tronc artériel, faisant suite à ==l’artère iliaque externe== et se divisant après un court trajet en
 
-**Dans le canal des adducteurs**
-- Le ==sartorius== la recouvre : c'est son ==muscle satellite==.
-- La veine fémorale passe en arrière de l'artère.
-- Le ==nerf saphène== l'accompagne puis quitte le canal en traversant la membrane vasto-adductrice.
+- Artère fémorale profonde : artère nourricière de la cuisse
+- Artère fémorale superficielle : tronc de passage à la cuisse qui deviendra l’artère poplitée destinée à la jambe et au pied
 
-## IV- DISTRIBUTION
-### IV.1- Branches collatérales
-- Au trigone : ==artère épigastrique superficielle==, ==artère circonflexe iliaque superficielle==, ==artères pudendales externes==.
-- Dans le canal : ==artère descendante du genou==, pour le réseau articulaire du genou, et rameaux musculaires.
-### IV.2- Artère fémorale profonde
-- Née de la face postéro-latérale de l'artère, 3 à 5 cm sous le ligament inguinal.
-- Elle donne les ==artères circonflexes fémorales médiale et latérale== (l'artère circonflexe médiale nourrit la ==tête du fémur==) et les ==artères perforantes== pour les muscles de la cuisse.
-### IV.3- Anastomoses
-Avec les branches de l'==artère iliaque interne== (glutéales, obturatrice) autour de la hanche, avec l'artère poplitée par les perforantes et le ==réseau du genou== : ce sont des voies de ==circulation collatérale== dans l'artériopathie.
+### 2. Intérêt
+- **Physiologique** : nourrit la cuisse
+- **Chirurgical** : pontages, circulation extra corporelle
+- **Pathologies** : anévrysmes, traumatismes, FAV, ACOMI
+- **Exploration** : clinique (pouls fémoral), paraclinique (échographie, artériographie, scanner, IRM, cathétérisme)
 
-## V- APPLICATIONS CLINIQUES
-- ==Pouls fémoral== : palpé au point mi-inguinal ; il est absent dans l'occlusion aorto-iliaque, faible et retardé dans la ==coarctation de l'aorte==.
-- ==Ponction artérielle== (gaz du sang) et ==cathétérisme== (coronarographie, artériographie) ; complications : ==hématome==, ==faux anévrisme==, fistule artério-veineuse.
-- ==Artériopathie oblitérante== : la fémorale superficielle se bouche souvent dans le ==canal des adducteurs== ; ==claudication du mollet== ; ==angioplastie==, ==pontage fémoro-poplité==.
-- ==Ischémie aiguë== par ==embolie== à la bifurcation fémorale : ==embolectomie== par sonde de Fogarty par abord fémoral.
-- ==Plaies du Scarpa== : hémorragie massive, ==compression== immédiate.
-- ==Hernie crurale==, adénopathies inguinales ; ponction de la veine fémorale en dedans de l'artère.
+## II. ANATOMIE DESCRIPTIVE
 
-## VI- CONCLUSION
-Artère superficielle du trigone fémoral puis profonde dans le canal des adducteurs, l'artère fémorale est la grande voie d'accès vasculaire et un site majeur de l'athérome des membres inférieurs.
+### 1. Artère fémorale commune
+- **Origine**
 
-@@explications
-## L'idée en mots simples
-Sous le pli de l'aine, l'artère du membre inférieur passe juste sous la peau : on y sent le pouls. Elle s'enfonce ensuite sous le muscle sartorius, dans un tunnel musculaire, puis passe derrière le genou.
+Elle nait sous le ligament inguinal, dans la lacune vasculaire, à mi-distance entre EIAS et symphyse pubienne, en dehors de la veine et en dedans du nerf
 
-## Retenir l'ordre au pli de l'aine
-« NAV » de dehors en dedans : Nerf, Artère, Veine. Et le canal fémoral (siège de la hernie crurale) encore plus en dedans.
+**AC** : *perçue à son origine (pouls fémoral)* & *l’hémostase par compression de l’artère s’effectue au niveau du pli inguinal et dans le trigone fémoral*
 
-## Pourquoi le canal des adducteurs se bouche
-L'artère y est serrée et fixée entre des muscles et un tendon : l'athérome s'y dépose volontiers. La gêne apparaît dans le mollet, qui est en aval.
+- **Trajet** : court (~ 4 cm) verticale dans le trigone fémoral (triangle de Scarpa)
+- **Terminaison** : par bifurcation en artère fémorale superficielle, et artère fémorale profonde
+- **BC**
+  - Artère épigastrique superficielle
+  - Artère circonflexe iliaque superficielle
+  - Artères pudendales externes (honteuses externes)
 
-## Les pièges
-- La fémorale profonde naît en arrière et en dehors, pas en dedans.
-- La veine fémorale est en dedans de l'artère au pli de l'aine, puis passe en arrière d'elle.
-- Après une ponction fémorale, une masse battante avec souffle doit faire chercher un faux anévrisme.
+### 2. Artère fémorale superficielle
+- **Origine** : fait suite à l’AFC semblant la prolonger
+- **Trajet** : descend dans le canal des adducteurs, oblique en bas, en dedans, en arrière devenant plus profonde ; c’est une artère de passage
+- **Terminaison** : hiatus du muscle grand adducteur, devenant l’artère poplitée
+- **BC** : artère descendante du genou
 
-## Lien avec tes cours
-L3 S6 · Sémiologie chirurgicale (CCTV) : « Artériopathie des membres inférieurs », « Ischémie aiguë des membres » ; M1 S7 · CCTV : « Artériopathies des membres inférieurs ».
+**AC** : *possibilité d’anastomoses entre artère fémorale et poplitée (pontage fémoro-poplité) & Ischémie en distalité en cas de sténose artérielle*
+
+### 3. Artère fémorale profonde
+- **Trajet** : descend en arrière de l’artère fémorale superficielle entre muscle court et long adducteur, puis entre muscle long et grand adducteur
+- **Terminaison** : perfore le muscle grand adducteur
+- **BC** : artère circonflexe médiale et latérale de la cuisse, puis artères perforantes
+
+### 4. Anastomoses
+- **Artères proximales** : relient l’artère fémorale à l’artère iliaque interne homolatérale ou à l’artère fémorale controlatérale
+- **Artères moyennes et distales**
+  - **Dans la loge fémorale antérieure** : elles comprennent les anastomoses entre l’artère descendante du genou et le réseau péri-articulaire du genou
+  - **Anastomoses musculaires**
+
+**AC** : *en cas d’interruption du flux artériel dans l’artère fémorale, ces anastomoses musculaires peuvent être capables d’assurer une circulation de dérivation efficace évitant l’ischémie*
+
+  - **Dans la loge fémorale postérieure** : l’anastomose cruciforme relie l’artère fémorale profonde aux artères obturatrice, glutéale inférieure et poplitée
+
+**AC** : *saignement important en cas de traumatisme (perte pouvant aller jusqu’à 3 litres de sang → importance de la revascularisation de l’artère profonde de la cuisse dans la chirurgie artérielle restauratrice du MI*
+
+## III. RAPPORTS
+
+### 1. Rapports musculaires
+
+#### 1.1. Dans le trigone fémoral (triangle de Scarpa)
+- **En avant** : fascia criblé
+- **En arrière** : muscle ilio-psoas et pectiné
+- **Médialement** : muscle long adducteur
+- **Latéralement** : muscle sartorius (couturier)
+
+#### 1.2. Dans le canal des adducteurs (canal de Hunter)
+- **En avant** : muscle vaste médial
+- **En arrière** : muscles long et grand adducteurs
+- **Médialement** : fascia subsartorial (recouvert par le muscle sartorius)
+
+### 2. Rapports vasculo-nerveux
+- **La veine fémorale** : médiale à l’artère dans le trigone fémoral, latérale à l’artère dans le canal des adducteurs
+- **Le nerf fémoral** : latéral à l’artère
+- **Les nœuds lymphatiques inguinaux profonds** : situés contre le bord médial de la veine fémorale
+
+**AC** : *Peuvent être lésés lors de la chirurgie responsable de la lymphorhée*
+
+## IV. EXPLORATION
+- **Clinique** : palpation du pouls fémoral
+- **Paraclinique** : Écho doppler artériel, artériographie, angioscanner, angio-IRM

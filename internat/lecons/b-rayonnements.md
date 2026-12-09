@@ -1,118 +1,126 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B4 ACTIONS BIOLOGIQUES DES RADIATIONS IONISANTES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- LES RAYONNEMENTS IONISANTS
-  II.1- Rayonnements électromagnétiques
-  II.2- Rayonnements particulaires
-  II.3- Unités en radiobiologie
-III- MÉCANISMES DES EFFETS BIOLOGIQUES
-  III.1- Étape physique
-  III.2- Étape chimique : radiolyse de l'eau
-  III.3- Étape biologique : lésions de l'ADN
-IV- RADIOSENSIBILITÉ CELLULAIRE ET TISSULAIRE
-  IV.1- Facteurs de radiosensibilité
-  IV.2- Classement des tissus
-V- ACTION SUR LES DIFFÉRENTS TISSUS ET ORGANES
-VI- EFFETS SUR L'ORGANISME ENTIER
-  VI.1- Effets déterministes : syndrome d'irradiation aiguë
-  VI.2- Effets stochastiques
-  VI.3- Irradiation de l'embryon
-VII- APPLICATIONS : RADIOTHÉRAPIE ET RADIOPROTECTION
-VIII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. GÉNÉRALITÉS SUR LES RAYONNEMENT IONISANTS
+  1. Types de rayonnements
+  2. Modes d’irradiations
+  3. Notion de dosimétrie
+III. MÉCANISMES D’ACTION DES RAYONNEMENTS IONISANTS
+  1. Étape physique
+  2. Étape chimique
+IV. ACTIONS BIOLOGIQUES DES RAYONNEMENTS IONISANTS
+  1. Effets moléculaires
+  2. Effets cellulaires
+  3. Effets tissulaires
+    3.1. Effets déterministes
+    3.2. Effets stochastiques
+V. APPLICATIONS
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Rayonnements ionisants== : rayonnements assez énergétiques pour arracher des ==électrons== aux atomes (==ionisation==) de la matière traversée.
-- Leur action biologique dépend de la ==dose==, du ==débit==, du type de rayonnement et de la ==radiosensibilité== des tissus.
-### I.2- Intérêt
-- Usage médical : ==imagerie== (radiographie, ==scanner==), ==médecine nucléaire==, ==radiothérapie== des cancers.
-- Risques : effets ==précoces== et ==tardifs== (cancers) : base de la ==radioprotection== des patients et du personnel.
+## I. INTRODUCTION
 
-## II- LES RAYONNEMENTS IONISANTS
-### II.1- Rayonnements électromagnétiques
-- ==Rayons X== (produits par un tube) et ==rayons gamma== (noyaux radioactifs) : photons sans masse ni charge, ==très pénétrants==.
-### II.2- Rayonnements particulaires
-- ==Alpha== (noyaux d'hélium : très ionisants, peu pénétrants, dangereux par ==contamination interne==), ==bêta== (électrons), ==neutrons==, protons.
-### II.3- Unités
-- ==Activité== : ==becquerel== (une désintégration par seconde).
-- ==Dose absorbée== : ==gray== (Gy = 1 joule par kilogramme).
-- ==Dose équivalente== et ==dose efficace== : ==sievert== (Sv), qui tiennent compte du type de rayonnement et de la sensibilité des organes.
-- ==Transfert d'énergie linéique== (TEL) : énergie cédée par unité de longueur ; ==efficacité biologique relative== (EBR) plus grande pour les rayonnements à TEL élevé (alpha, neutrons).
+### 1. Définition
+- **Rayonnement ionisant** : rayonnement capable d’arracher un électron à une structure moléculaire biologique
+- **ABRI** : résultat final d’événements physiques initiaux (excitation et ionisation) provoqués par le rayonnement sur le milieu irradié (ce sont des effets variables allant jusqu’à la mort)
 
-## III- MÉCANISMES DES EFFETS BIOLOGIQUES
-### III.1- Étape physique
-- Très brève : ==ionisations== et ==excitations== des molécules.
-### III.2- Étape chimique
-- ==Radiolyse de l'eau== (==effet indirect==, prédominant) : formation de ==radicaux libres== (radical ==hydroxyle==), qui attaquent les molécules ; ==effet direct== : ionisation de l'ADN lui-même.
-- ==Effet oxygène== : l'oxygène augmente les dégâts ; les cellules ==hypoxiques== (centre des tumeurs) sont ==radiorésistantes==.
-- Modificateurs : ==radioprotecteurs== (thiols), ==radiosensibilisants==.
-### III.3- Étape biologique
-- Lésions de l'==ADN== : altérations des bases, ==cassures simple brin== et surtout ==double brin== (les plus graves).
-- Devenir : ==réparation== fidèle, réparation fautive (==mutations==, ==aberrations chromosomiques==), ou ==mort cellulaire== (==mort mitotique== surtout, apoptose).
+### 2. Intérêt
+- **Moyens diagnostiques en médecine** : radiographie, TDM, scintigraphie
+- **Moyens thérapeutiques (cancer+++)** : radiothérapie externe, et interne (curiethérapie), développement des moyens de radioprotection
 
-## IV- RADIOSENSIBILITÉ
-### IV.1- Facteurs
-- ==Loi de Bergonié et Tribondeau== : un tissu est d'autant plus radiosensible que ses cellules se ==divisent activement== et sont ==peu différenciées==.
-- Phase du cycle : ==G2/M== très sensible, fin de phase S résistante.
-- Oxygénation, ==fractionnement== et ==débit== de dose, âge (enfant et fœtus plus sensibles).
-### IV.2- Classement des tissus
-- Très radiosensibles : ==moelle hématopoïétique==, ==lymphocytes==, ==gonades==, ==épithélium intestinal==, couche basale de l'==épiderme==, ==cristallin==.
-- Moyennement : peau, vaisseaux, poumon, rein, foie.
-- Peu radiosensibles : ==os== adulte, ==muscle==, ==tissu nerveux== adulte.
+## II. GÉNÉRALITÉS SUR LES RAYONNEMENT IONISANTS
 
-## V- ACTION SUR LES DIFFÉRENTS TISSUS ET ORGANES
-- ==Moelle osseuse== : ==lymphopénie précoce== (marqueur de la dose), puis neutropénie et ==thrombopénie== : ==aplasie médullaire==.
-- ==Tube digestif== : nausées, vomissements, ==diarrhée==, ulcérations (destruction des cryptes).
-- ==Peau== : érythème, ==épilation==, ==radiodermite== sèche puis exsudative, nécrose ; tardivement radiodermite chronique et ==cancers cutanés==.
-- ==Muqueuses== : ==mucite== (radiothérapie ORL).
-- ==Gonades== : ==stérilité== temporaire ou définitive (testicule très sensible).
-- ==Cristallin== : ==cataracte== radio-induite.
-- ==Poumon== : pneumopathie radique puis ==fibrose== ; ==rein== : néphrite radique ; ==foie== : hépatite radique.
-- ==Système nerveux== : ==nécrose cérébrale== ou ==myélite== radique à fortes doses localisées.
-- ==Thyroïde== de l'enfant : ==cancers== après exposition à l'==iode radioactif== (Tchernobyl).
+### 1. Types de rayonnements
+- **Rayonnements électromagnétiques** : Photons X et gamma : pénétration élevée, faible densité d’ionisation
+- **Rayonnements particulaires (corpusculaires)**
+  - **Particules chargées** : directement ionisants
+    - Rayon α : très peu pénétrants dans les tissus, haute densité d’ionisation
+    - Rayon β+ (positron) ou β−(électron): pénétration moyenne, densité d’ionisation moyenne
+  - **Particule neutre** : neutron : indirectement ionisant
 
-## VI- EFFETS SUR L'ORGANISME ENTIER
-### VI.1- Effets déterministes
-- Apparaissent au-dessus d'un ==seuil== ; ==gravité proportionnelle à la dose== ; souvent ==précoces==.
-- ==Syndrome d'irradiation aiguë== du corps entier :
-  - forme ==hématopoïétique== (au-delà de 1 Gy) ;
-  - forme ==digestive== (au-delà d'environ 8 à 10 Gy) ;
-  - forme ==neurovasculaire== (doses très élevées : mort rapide) ;
-  - ==dose létale 50== d'environ ==4 à 5 Gy== sans traitement.
-### VI.2- Effets stochastiques
-- ==Sans seuil== ; c'est la ==probabilité== (pas la gravité) qui augmente avec la dose ; ==tardifs==.
-- ==Cancers== (==leucémies== dès quelques années, cancers solides après 10 ans et plus) et effets ==héréditaires== (mutations des cellules germinales).
-### VI.3- Irradiation de l'embryon
-- ==Mort de l'œuf== (début de grossesse : loi du tout ou rien), ==malformations== (organogenèse), ==retard mental== (8e-15e semaine), cancers de l'enfant.
+### 2. Modes d’irradiations
+- **Irradiation externe** : source de l’irradiation est à l’extérieur et à distance de l’organisme avec temps de contact réduit
+- **Contamination externe** : source de l’irradiation en contact avec la peau
+- **Contamination interne** : source de l’irradiation incorporée dans l’organisme
 
-## VII- APPLICATIONS
-- ==Radiothérapie== : détruit les tumeurs en épargnant les tissus sains grâce au ==fractionnement== (réparation des tissus sains, ==réoxygénation== des tumeurs).
-- ==Radioprotection== :
-  - trois principes : ==justification==, ==optimisation== (==ALARA== : aussi bas que raisonnablement possible), ==limitation des doses== (public : ==1 mSv/an== ; travailleurs : ==20 mSv/an==) ;
-  - règles pratiques : ==temps==, ==distance==, ==écran== (tablier plombé), ==dosimètre== pour le personnel, ==question de la grossesse== avant tout examen irradiant.
-- Accidents : ==iodure de potassium== pour protéger la thyroïde ; décontamination.
+### 3. Notion de dosimétrie
+- **Dose absorbée (D)** : D = énergie déposée par le rayonnement par unité de masse (s’exprime en Joule/Kg ou en Gray)
+- **Dose équivalente (H)** : prend en compte la nature du rayonnement, s’exprime en Sievert (Sv)
+- **Dose efficace** : prend en compte la nature du rayonnement et la sensibilité du tissu affecté, s’exprime également en Sv
 
-## VIII- CONCLUSION
-- Les rayonnements ionisants agissent surtout par les radicaux libres issus de la radiolyse de l'eau et lèsent l'ADN ; les tissus qui se divisent (moelle, intestin, gonades, peau, cristallin) sont les plus sensibles.
-- Leurs effets sont déterministes (avec seuil) ou stochastiques (cancers, sans seuil), ce qui justifie les règles de radioprotection.
+## III. MÉCANISMES D’ACTION DES RAYONNEMENTS IONISANTS
 
-@@explications
-## L'idée en mots simples
-Les rayons X et gamma cassent des molécules sur leur passage, surtout l'eau, ce qui libère des radicaux agressifs qui abîment l'ADN. Les cellules qui se divisent beaucoup (moelle, intestin, peau, gonades) meurent les premières : c'est pour ça qu'on a des aplasies, des diarrhées et des brûlures de la peau.
+### 1. Étape physique
+- **L’excitation** : transfert d’énergie (qui est insuffisante) à un atome provoquant le passage d’un électron à une orbite d’énergie supérieure
+- **L’ionisation** : transfert d’énergie (qui est suffisante) à un atome provoquant l’expulsion d’un électron avec la création d’un vide dans le cortège électronique
 
-## Deux familles d'effets
-- Déterministes : il y a un seuil, plus la dose est forte plus c'est grave (brûlure, aplasie, cataracte).
-- Stochastiques : pas de seuil, c'est le risque qui augmente (cancer, leucémie).
+### 2. Étape chimique
 
-## Pourquoi le fractionnement en radiothérapie
-On donne la dose en petites séances : les tissus sains réparent entre deux séances, et la tumeur se réoxygène, ce qui la rend plus sensible.
+Une RI provoque une réaction chimique par 2 mécanismes
 
-## Les pièges
-- La lymphopénie est le signe biologique le plus précoce d'une irradiation.
-- Le gray mesure l'énergie absorbée ; le sievert mesure le risque.
-- Chez toute femme en âge de procréer, on pose la question de la grossesse avant un examen irradiant.
+- **Action directe** : transfert d’énergie directe sur les macromolécules
+- ==Action indirecte== (mécanisme prépondérant)
+  - Radiolyse des molécules d’eau → formation de radicaux libres : H (réducteur) et OH (oxydant) pouvant se recombiner et donner H2O, mais également H2 et H2O2 qui sont très toxiques
+  - Les effets de ces irradiations peuvent être atténués par des radioprotecteurs (atténuent les dommages des RL : exemples : glutathion, vitamine C), ou augmentés par les radio-sensibilisateurs (renforcent l’effet délétère des RL : exemple : O2)
 
-## Lien avec tes cours
-L2 S3 · Biophysique : « Radiobiologie, radiopathologie et radioprotection », « Dosimétrie », « Interactions rayonnements-matière » ; M1 S8 · Oncologie fondamentale : « Radiothérapie ».
+## IV. ACTIONS BIOLOGIQUES DES RAYONNEMENTS IONISANTS
+
+### 1. Effets moléculaires
+- Lésions ==membranaires== : lipides (canaux ioniques, œdèmes)
+- Lésions ==cytoplasmiques== (protéines, cytosquelette, enzymes)
+- Lésions ==nucléiques== (ADN) : cassure d’un brin d’ADN, altération des bases azotées, destruction de désoxyribose
+
+### 2. Effets cellulaires
+- **Mort cellulaire**
+  - Soit Immédiate (dose d’irradiation unique considérable) : mort par nécrose cellulaire avec phénomène inflammatoire important
+  - Soit différée : perte de la capacité de prolifération
+  - Soit indirecte
+- ==Altérations du cycle cellulaire== (dose plus faible) : troubles perméabilité et mobilité cellulaire, ↓ synthèse ARN et protéines, arrêt ou retard de mitose avec retard de croissance cellulaire
+- **Mutations** : lésions non ou mal réparés du matériel génétique
+
+### 3. Effets tissulaires
+
+#### 3.1. Effets déterministes
+- **Critères**
+  - Effet obligatoire
+  - Apparait au-delà de la dose seuil avec une sévérité proportionnelle à la dose
+  - Survient à court ou moyen terme
+  - Lésions caractéristiques
+- **Irradiation aiguë globale**
+  - **Phase prodromique** : signes neurologiques (céphalées, apathie, asthénie), signes digestifs (nausées, vomissements, diarrhées)
+  - **Phase de latence** : latence clinique de durée variable selon l’intensité de l’irradiation
+  - **Phase d’état : 3 syndromes en fonction de la dose**
+    - Syndrome hématologique (dose > 1Gy) : aplasie médullaire avec pancytopénie
+    - Syndrome intestinal (> 6Gy) : ulcère digestif, troubles hydroélectrolytiques
+    - Syndrome nerveux central (> 20Gy) : TC → coma, syndrome méningé
+- **Irradiation localisée**
+  - **Peau**
+    - Précoce : érythème, radiodermite sèche ou exsudative, radionécrose
+    - Tardive : fibrose, atrophie, sclérose, télangiectasies
+  - **Gonades** : stérilité
+  - **Yeux** : cataracte
+  - **Poumons** : fibrose diffuse avec Insuffisance respiratoire sévère
+  - **Reins** : radionéphrite avec HTA et IR
+  - **Os** : radionécrose avec fractures spontanées
+  - **Thyroïde** : hypothyroïdie
+- **Effets sur l’embryon et le fœtus**
+  - **8 premiers jours** : loi du tout ou rien : fausse couche ou poursuite normale grossesse
+  - **Phase embryonnaire** : radiosensibilité élevée avec risque MIU ou malformations
+  - **Phase fœtale** : radiosensibilité moindre : risque de RCIU, risque carcinogène
+
+#### 3.2. Effets stochastiques
+- **Critères**
+  - Effet aléatoire
+  - Pas de dose seuil établi avec sévérité indépendante de la dose
+  - Survient à long terme
+  - Lésions non caractéristiques
+- **Effets**
+  - Sur les cellules somatiques : risque de cancers radio-induits
+  - Sur les cellules germinales : risque de transmission d’anomalies génétiques
+
+## V. APPLICATIONS
+- **Personnel** : respect du principe : distance, temps d’exposition, utilisation d’écrans, et utilisation d’équipements de protection (blouses, gants)
+- **Patient** : application des principes de justification pour toute prescription et des principes d’optimisation (respect du protocole)

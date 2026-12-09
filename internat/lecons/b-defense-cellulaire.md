@@ -1,94 +1,126 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B5 I PROCESSUS CELLULAIRES DE DEFENSE CONTRE LES AGENTS INFECTIEUX » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- PROCESSUS PRÉCOCES NON SPÉCIFIQUES : IMMUNITÉ INNÉE
-  II.1- Revêtement cutanéo-muqueux
-  II.2- Réaction inflammatoire
-  II.3- Phagocytose
-  II.4- Cellules NK et autres cellules
-III- PROCESSUS RETARDÉS SPÉCIFIQUES : IMMUNITÉ CELLULAIRE
-  III.1- Anatomie fonctionnelle du système lymphoïde
-  III.2- Présentation et reconnaissance de l'antigène
-  III.3- Activation lymphocytaire
-  III.4- Phase effectrice
-  III.5- Mémoire et régulation
-IV- APPLICATIONS
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. PROCESSUS PRÉCOCES NON SPÉCIFIQUES : IMMUNITÉ NATURELLE
+  1. Barrière anatomique
+  2. Réaction inflammatoire et étapes de la phagocytose : 2ème ligne de défense
+  3. Cellules tueuses naturelles : cellules NK (Natural Killer)
+III. PROCESSUS RETARDES, SPÉCIFIQUES : IMMUNITÉ ADAPTATIVE
+  1. Organes lymphoïdes
+  2. Cellules
+  3. Mécanismes de la réponse cellulaire
+    3.1. Présentation et reconnaissance de l’antigène
+    3.2. Activation – prolifération - différenciation
+    3.3. Phase effectrice de la réponse cellulaire
+IV. APPLICATIONS
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- Ensemble des ==mécanismes cellulaires== par lesquels l'organisme empêche la pénétration et assure la ==destruction des agents infectieux== :
-  - processus ==précoces, non spécifiques== : ==immunité innée== (barrières, inflammation, ==phagocytose==, cellules NK) ;
-  - processus ==retardés, spécifiques== : ==immunité à médiation cellulaire== portée par les ==lymphocytes T==.
-### I.2- Intérêt
-- Contrôle des infections ==intracellulaires== (tuberculose, virus, leishmanies).
-- Clinique : ==déficits immunitaires== (==VIH==, neutropénies), ==intradermoréaction à la tuberculine==, vaccination ==BCG==.
+## I. INTRODUCTION
 
-## II- PROCESSUS PRÉCOCES NON SPÉCIFIQUES
-### II.1- Revêtement cutanéo-muqueux
-- ==Peau== : ==couche cornée== et desquamation, pH acide, sébum, ==flore commensale==.
-- ==Muqueuses== : ==mucus==, ==tapis mucociliaire== respiratoire, péristaltisme, flux urinaire, larmes, ==acidité gastrique==, flore vaginale.
-- Une ==brèche== (plaie, brûlure, cathéter) ouvre la porte aux germes.
-### II.2- Réaction inflammatoire
-- Reconnaissance des motifs microbiens par des récepteurs (==récepteurs Toll==) des cellules sentinelles.
-- Phase ==vasculaire== : vasodilatation, perméabilité, ==œdème== (rougeur, chaleur, tuméfaction, douleur).
-- Phase ==cellulaire== : ==diapédèse== des polynucléaires (roulement par les ==sélectines==, adhérence par les ==intégrines==, passage entre les cellules endothéliales), guidée par le ==chimiotactisme== (C5a, interleukine 8), puis arrivée des ==monocytes==.
-- ==Cytokines== (IL-1, ==TNF-alpha==, ==IL-6==) : ==fièvre==, protéines de la phase aiguë (==CRP==).
-### II.3- Phagocytose
-- Cellules : ==polynucléaires neutrophiles== (première ligne, vie courte), ==monocytes-macrophages== (cellules de Kupffer, macrophages alvéolaires, microglie).
-- Étapes : ==chimiotactisme==, ==adhérence== facilitée par l'==opsonisation== (C3b, IgG), ==ingestion== (phagosome), fusion avec les lysosomes (==phagolysosome==), ==destruction==.
-- Destruction : ==explosion oxydative== (NADPH oxydase : anion superoxyde, eau oxygénée, ==myéloperoxydase== → hypochlorite) ; enzymes, ==lysozyme==, ==défensines==, lactoferrine, pH acide.
-### II.4- Cellules NK et autres cellules
-- ==Cellules NK== : tuent sans immunisation préalable les cellules ==infectées par des virus== et tumorales ayant perdu leurs molécules ==HLA de classe I== (==perforine==, ==granzymes==) ; sécrètent l'==interféron gamma==.
-- ==Éosinophiles== : parasites (helminthes) ; ==mastocytes== et basophiles : allergie ; ==cellules dendritiques== : capturent l'antigène et le portent au ganglion.
+### 1. Définition
 
-## III- PROCESSUS RETARDÉS SPÉCIFIQUES : IMMUNITÉ CELLULAIRE
-### III.1- Anatomie fonctionnelle du système lymphoïde
-- Organes ==centraux== : ==moelle osseuse== (lymphocytes B), ==thymus== (maturation des T, ==sélection positive et négative==).
-- Organes ==périphériques== : ==ganglions==, ==rate==, tissu lymphoïde des muqueuses (amygdales, ==plaques de Peyer==).
-- Expériences fondamentales : ==thymectomie néonatale== chez la souris (perte de l'immunité cellulaire, greffes non rejetées) ; ablation de la ==bourse de Fabricius== chez le poulet (perte des anticorps).
-### III.2- Présentation et reconnaissance de l'antigène
-- Le ==lymphocyte T== ne reconnaît que des ==peptides présentés par les molécules HLA== (complexe majeur d'histocompatibilité), grâce à son ==récepteur T== associé au CD3.
-- ==HLA de classe I== (toutes les cellules nucléées, peptides ==endogènes==, viraux) → ==T CD8== ; ==HLA de classe II== (cellules dendritiques, macrophages, lymphocytes B) → ==T CD4==.
-### III.3- Activation lymphocytaire
-- ==Double signal== : récepteur T-peptide-HLA + ==costimulation== (CD28-B7).
-- Sécrétion d'==interleukine 2== → ==expansion clonale== et différenciation :
-  - ==T CD4 auxiliaires== : ==Th1== (interféron gamma, active les macrophages), ==Th2== (IL-4, IL-5 : aide aux B, helminthes, allergie), Th17 (champignons, bactéries extracellulaires), ==T régulateurs== ;
-  - ==T CD8 cytotoxiques==.
-### III.4- Phase effectrice
-- ==Lymphocytes T cytotoxiques== : tuent les cellules infectées par ==perforine-granzymes== et ==Fas-Fas ligand== (==apoptose==).
-- ==Macrophages activés== par les Th1 : destruction des germes intracellulaires, formation du ==granulome== (==tuberculose==).
-- ==Hypersensibilité retardée== (type IV) : ==intradermoréaction à la tuberculine== lue à ==72 heures==.
-### III.5- Mémoire et régulation
-- ==Lymphocytes T mémoire== : réponse secondaire plus rapide et plus forte (base de la ==vaccination==).
-- Régulation par les T régulateurs (IL-10, TGF-bêta).
+Ensemble des mécanismes cellulaires mis en jeu par l’organisme pour neutraliser ou éliminer les agents infectieux. Ils peuvent être classés en deux groupes
 
-## IV- APPLICATIONS
-- Déficits congénitaux : ==déficit immunitaire combiné sévère==, ==syndrome de DiGeorge== (aplasie thymique), ==granulomatose septique chronique== (déficit de la NADPH oxydase).
-- Déficits acquis : ==VIH== (destruction des ==T CD4== : ==tuberculose==, ==pneumocystose==, ==toxoplasmose cérébrale==, cryptococcose), ==corticoïdes==, immunosuppresseurs, ==malnutrition==, diabète.
-- **AC :** ==Neutropénie== sous chimiothérapie : risque d'infections bactériennes et fongiques graves (antibiothérapie urgente si fièvre).
-- Exploration : ==numération formule sanguine==, ==numération des CD4==, ==IDR==, tests de fonction des phagocytes.
+- Processus précoces ou non spécifiques (innés)
+- Processus retardés ou spécifiques (acquis) = immunité adaptative
 
-## V- CONCLUSION
-- La défense cellulaire associe une ligne innée immédiate (barrières, inflammation, phagocytes, NK) et une ligne spécifique retardée, portée par les lymphocytes T qui reconnaissent les peptides présentés par le HLA.
-- Leur défaillance, surtout dans le VIH, explique les infections opportunistes.
+### 2. Intérêt
+- **Physiologique** : rôle important dans la défense de l’organisme
+- **Pathologies** : déficit immunitaire congénital ou acquis, MAI
+- **Exploration** : NFS, Immunophénotypage, base de l’IDRT
+- **Thérapeutique** : développement de vaccins, greffe, immunosuppresseurs
 
-@@explications
-## L'idée en mots simples
-Deux armées. La première (innée) est toujours prête : peau, muqueuses, polynucléaires et macrophages qui avalent les microbes, cellules NK. La seconde (spécifique) arrive en quelques jours : les lymphocytes T, entraînés contre un microbe précis, qui gardent ensuite la mémoire.
+## II. PROCESSUS PRÉCOCES NON SPÉCIFIQUES : IMMUNITÉ NATURELLE
 
-## Le point clé : la présentation par le HLA
-Le lymphocyte T ne voit jamais un microbe entier : il voit un petit morceau présenté sur une molécule HLA. Classe I → CD8 (tueurs), classe II → CD4 (chefs d'orchestre).
+Ensemble des mécanismes mis en jeu par l’organisme, suite au contact avec un antigène, elle est immédiate et identique quel que soit l’Ag (non spécifique), et sans mémoire
 
-## Pourquoi le VIH est si grave
-Il détruit les T CD4, chefs d'orchestre : les macrophages ne sont plus activés et les germes intracellulaires (bacille tuberculeux, pneumocystis, toxoplasme) prolifèrent.
+### 1. Barrière anatomique
 
-## Les pièges
-- L'IDR est une hypersensibilité retardée (cellulaire), pas une réaction d'anticorps : lecture à 72 heures.
-- Le granulome tuberculeux est le fruit de l'immunité cellulaire.
-- Les NK n'ont pas besoin d'immunisation préalable.
+(==revêtement cutanéo-muqueux) : 1ère ligne de défense==
 
-## Lien avec tes cours
-L3 S6 · Anatomie pathologique : « Formes anatomo-cliniques de l'inflammation », « Inflammation tuberculeuse » ; M1 S7 · Rhumatologie : « Réaction inflammatoire » ; M2 S10 · Pédiatrie : « Vaccination ».
+- **Mécanique** : peau et muqueuse par leur continuité, mouvements des cils…
+- **Chimique** : ph acide maintenu au niveau de la peau par les sécrétions sudorales et sébacées et au niveau des muqueuses (gastrique…)
+- **Biologique** : flore commensale ou saprophyte (muqueuse vaginale, flore bactérienne intestinale…)
+
+### 2. Réaction inflammatoire et étapes de la phagocytose : 2ème ligne de défense
+
+La RI est déclenchée dès que les agents infectieux virulents franchissent ces barrières naturelles. Elle empêche la propagation des agents toxiques dans les tissus environnants
+
+- **Phases de la réaction inflammatoire**
+  - **Congestion locale** : dilatation des vaisseaux sanguins
+  - **Exsudation œdémateuse** : augmentation de la perméabilité des vaisseaux sanguins
+  - **Afflux de cellules phagocytaires** : les leucocytes, attirés, se collent à la paroi des vaisseaux (==margination==), et se faufilent pour traverser la paroi des vaisseaux (==diapédèse==)
+
+**AC** : *syndrome cardinal de l’inflammation : rougeur, chaleur, douleur, tuméfaction*
+
+- **Phagocytose** : dernière étape de cette réaction inflammatoire, qui consiste à l’ingestion de particules étrangères solides par une cellule qui peut être un PN (neutrophile+++, basophile, ou éosinophile), un monocyte/ macrophage, ou une cellule dendritique (rôle de phagocyte et de CPA)
+  - **Phase d’adhésion** : fixation entre cellule phagocyte et bactérie
+  - **Phase d’ingestion** : englobement de la bactérie dans une poche
+  - ==Phase de digestion== du corps étranger
+  - **Phase de rejet** : le corps étranger est digéré, la cellule phagocyte meurt (l’ensemble des débris constitue le pus)
+
+### 3. Cellules tueuses naturelles : cellules NK (Natural Killer)
+
+Elles reconnaissent et éliminent les cellules infectées par un virus
+
+## III. PROCESSUS RETARDES, SPÉCIFIQUES : IMMUNITÉ ADAPTATIVE
+
+Ensemble des mécanismes mis en jeu par l’organisme, si la réponse non spécifique est débordée, elle est
+
+- **Spécifique**
+- Douée d’une ==mémoire== immunitaire : certains lymphocytes spécifiques de l’Ag se souviennent de leur 1ère rencontre et la réponse secondaire vis-à-vis de cet Ag (à la 2ème rencontre) est plus rapide, plus efficace, plus intense
+
+### 1. Organes lymphoïdes
+- **Organes lymphoïdes primaires** : lieu de maturation et de différenciation des cellules lymphoïdes, acquisition de la diversité de reconnaissance Ag, et de la tolérance du soi
+  - **Moelle osseuse** : production des cellules lymphoïdes, maturation des LB
+  - **Thymus** : maturation des LT
+- **Organes lymphoïdes secondaires** : organes de stockage des lymphocytes, site de déclenchement de la RIS : rate, ganglions…
+
+### 2. Cellules
+- **CPA (CPA professionnelles)**
+  - Expriment à leur surface le CMH II
+  - Représentées par les macrophages, les cellules dendritiques, LB…
+  - Interviennent dans les présentations des peptides exogènes (viral, bactérien, fongique)
+- **Cellules cibles (cellules nucléées de l’organisme)**
+  - Expriment à leur surface le CMH I
+  - Représentées par l’ensemble des cellules nucléées de l’organisme
+  - Interviennent dans la présentation des peptides endogènes (viral)
+- **Lymphocytes T** : leur récepteur pour l’Ag est le TCR, ne reconnaissent que les Ag qui leur sont présentés (cellule nucléée ou CPA)
+  - **LT4 = LT auxiliaire = LTH** : : activent la réaction immunitaire
+  - **LT8 = LTC** : lysent les cellules infectées
+  - **LT suppresseurs** : ce sont les régulateurs de la réponse cellulaire
+
+### 3. Mécanismes de la réponse cellulaire
+
+#### 3.1. Présentation et reconnaissance de l’antigène
+- **Reconnaissance par les LT 8** : les LT 8 ne reconnaissent que les peptides associés au CMH I qui est exprimé à la surface de toutes les cellules nucléées de l’organisme, ces dernières présentent l’Ag situé au niveau de la molécule CMH I de la cellule, au récepteur TCR du LT ; les 2 cellules sont liées grâce au corécepteur CD8
+- **Reconnaissance par les LT4** : les LT 4 ne reconnaissent que les peptides associés au CMH II qui n’est exprimé qu’à la surface de quelques cellules immunitaires (macrophages, cellules dentritiques) qui sont alors les CPA, ces dernières présentent l’Ag situé au niveau de la molécule CMH II de la cellule, au récepteur TCR du LT ; les 2 cellules sont liées grâce au corécepteur CD4
+
+#### 3.2. Activation – prolifération - différenciation
+- ==Activation== ==lymphocytaire== : elle nécessite 2 signaux
+  - 1er signal = liaison LT naïf et CPA (reconnaissance Ag par le TCR du lymphocyte)
+  - 2ème signal = signal de costimulation
+
+La CPA sécrète des interleukines qui activent la cellule T
+
+- **Prolifération** : la cellule T activée sécrète des cytokines qui stimulent la prolifération clonale lymphocytaire
+- **Différenciation**
+  - Les LT4 se différencient en LT4 effecteurs et en LT4 mémoires, (les LT4 effecteurs vont à leur tour se différencier en LTH1 et LTH2)
+  - Les LT8 se différencient en LT8 effecteurs et en LT8 mémoires
+
+#### 3.3. Phase effectrice de la réponse cellulaire
+- Les LT8 au contact de la cellule cible libère des enzymes (perforine, granzyme) qui vont entrer dans la cellule et déclencher un signal d’apoptose
+- Les LT4
+  - Les LTH1 sécrètent des cytokines qui activent les macrophages
+  - Les LTH2 sécrètent des cytokines qui activent les LB
+- À la fin de la phase effectrice, les LT suppresseurs interviennent pour éliminer les LT activés, et ne persisteront que les LT mémoires
+
+## IV. APPLICATIONS
+- **Hypersensibilité retardée (type IV)** : met en jeu uniquement les LT et cellules mononuclées
+  - Hypersensibilité tuberculinique : base de l’IDRT, injection intradermique de tuberculine, puis mesure 72 h après du diamètre de l’induration
+  - Hypersensibilité granulomateuse : délai d’apparition long, aspect histologique particulier
+- **Autres** : Immunité anti-cancéreuse/ Déficits immunitaires/ MAI/ Rejet de greffe

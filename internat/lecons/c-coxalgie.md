@@ -1,101 +1,204 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 TOR COXALGIE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie et anatomie pathologique
-II- SIGNES
-  II.1- TDD : coxalgie de l'enfant à la phase d'état
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Coxalgie non compliquée de l’enfant immunocompétent
+    1. Signes clinique
+    2. Examens complémentaires
+    3. Bilan d’évolutivité
+    4. Évolution
+  B. Formes cliniques
+    1. Formes compliquées
+    2. Formes selon le terrain
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Étiologique
+IV. TRAITEMENT
+  1. Curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+  2. Préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Coxalgie== : ==ostéo-arthrite tuberculeuse de la hanche== (tuberculose de l'articulation coxo-fémorale).
-### I.2- Intérêt
-- ==Deuxième localisation ostéo-articulaire== de la tuberculose après le mal de Pott ; touche l'==enfant== et l'adulte jeune en zone d'endémie.
-- Évolution ==insidieuse== : diagnostic souvent tardif, au stade de ==destruction articulaire==.
-- Séquelles lourdes : ==ankylose==, attitude vicieuse, ==raccourcissement==, luxation.
-- Traitement : ==antituberculeux== prolongés, immobilisation, chirurgie des séquelles.
-### I.3- Physiopathologie et anatomie pathologique
-- Dissémination ==hématogène== à partir d'un foyer primitif (pulmonaire, ganglionnaire).
-- Début ==synovial== (synovite) ou ==osseux== (cotyle, col, tête) → ==pannus== détruisant le ==cartilage== → géodes, ==caséum==, ==abcès froids== → fistules ; destruction de la tête et du cotyle, ==luxation pathologique==.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : coxalgie de l'enfant à la phase d'état
-#### II.1.1- Clinique
-- Début ==lent== (semaines à mois) : ==boiterie== d'esquive, fatigabilité, ==douleur de la hanche== ou ==projetée au genou== (gonalgie trompeuse), d'horaire ==mixte==, réveils nocturnes (« cris nocturnes » de l'enfant).
-- Signes généraux : ==fébricule vespérale==, ==sueurs nocturnes==, ==amaigrissement==, anorexie.
-- Examen (comparatif, enfant déshabillé) :
-  - ==attitude antalgique== puis ==vicieuse== : d'abord ==flexion, abduction, rotation externe==, puis ==flexion, adduction, rotation interne== (raccourcissement apparent) ;
-  - ==amyotrophie== de la fesse et du quadriceps ;
-  - ==limitation douloureuse== de tous les mouvements (surtout abduction et rotations) ;
-  - ==adénopathie== inguinale ou iliaque ; ==abcès froid== (triangle de Scarpa, fesse, cuisse), parfois ==fistule==.
-- Recherche d'un ==contage==, de l'absence de BCG, d'une autre localisation (poumon, rachis, ganglions).
-#### II.1.2- Paraclinique
-- Biologie : ==VS== et CRP modérément élevées, ==IDR à la tuberculine== positive, lymphocytose ; ==sérologie VIH==.
-- ==Radiographie du bassin de face== et hanche de profil (signes tardifs) : ==déminéralisation== régionale, ==pincement global de l'interligne==, ==érosions== et ==géodes== de la tête et du cotyle ; puis destruction, ==protrusion== ou ==luxation==.
-- ==Échographie== (épanchement, abcès), ==IRM== (précoce : synovite, œdème osseux, abcès), scanner.
-- Preuve : ==ponction articulaire== ou d'abcès (liquide lymphocytaire ; ==BAAR==, ==GeneXpert==, culture) et surtout ==biopsie synoviale== : ==granulome épithélioïde et gigantocellulaire avec nécrose caséeuse==.
-- ==Radiographie du thorax==, recherche de BK (crachats, tubage gastrique).
-#### II.1.3- Évolution
-- Traitée tôt (stade synovial) : guérison avec hanche mobile.
-- Tardivement ou sans traitement : ==destruction articulaire==, ==abcès== et fistules (surinfection), ==luxation==, ==ankylose== (fibreuse douloureuse ou osseuse) en ==attitude vicieuse==, ==raccourcissement== et troubles de croissance, dissémination (méningite, miliaire).
+### 1. Définition
 
-### II.2- Formes cliniques
-- Selon le stade : ==synovite== (hydarthrose, radiographie normale), ==arthrite==, ==destruction==, séquelles.
-- Selon l'âge : ==enfant== (troubles de croissance), ==adulte== (formes sèches, destructrices ; ==carie sèche==).
-- Formes ==aiguës== pseudo-septiques ; formes avec abcès révélateur ; formes associées (mal de Pott, tuberculose pulmonaire, VIH).
-- Autres ostéo-arthrites tuberculeuses : ==genou== (tumeur blanche), sacro-iliaque, cheville, poignet.
+Ostéoarthrite tuberculeuse de la hanche, le plus souvent par dissémination hématogène du bacille de Koch à partir d’un foyer primitif
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- ==Monoarthrite chronique de la hanche== + contexte tuberculeux + imagerie + ==preuve bactériologique ou histologique==.
-### III.2- Diagnostic différentiel
-- Chez l'enfant : ==synovite aiguë transitoire== (rhume de hanche), ==ostéochondrite primitive== (Legg-Perthes-Calvé), ==épiphysiolyse== fémorale supérieure (adolescent), ==arthrite septique== à pyogènes (aiguë, fièvre élevée), ==ostéomyélite== du col, ==ostéonécrose drépanocytaire==, arthrite juvénile idiopathique, tumeurs.
-- Chez l'adulte : ==coxarthrose==, ==ostéonécrose aseptique==, coxite rhumatismale (spondylarthrite), arthrite à germes banals, synovite villo-nodulaire, métastase.
+### 2. Intérêt
+- **Épidémiologique** : 2ème localisation (la plus fréquente) de la tuberculose ostéo-articulaire, plus fréquent chez l’enfant +++, regain d’intérêt avec le VIH
+- **Diagnostique** : diagnostic difficile, souvent tardif
+- **Pronostique** : peut engager le PV par les septicémies, et le PF par les séquelles vicieuses
+- ==Thérapeutique : curatif== par la chimiothérapie anti tuberculeuse + traitement chirurgical mais surtout ==préventif== par la vaccination au BCG et le traitement correct des PIT
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Stériliser le foyer==, ==soulager==, ==préserver la mobilité== ou, à défaut, obtenir une hanche ==indolore en bonne position==.
-### IV.2- Moyens
-- ==Antituberculeux== : 2 mois de quadrithérapie (rifampicine, isoniazide, pyrazinamide, éthambutol) puis bithérapie ; durée totale ==prolongée (9 à 12 mois)==.
-- ==Repos== et ==traction== (lutte contre la douleur et l'attitude vicieuse), ==immobilisation plâtrée== en bonne position, puis ==rééducation== et appui progressif ; antalgiques ; nutrition ; traitement du VIH.
-- ==Chirurgie== : ==ponction-évacuation ou drainage des abcès==, ==synovectomie== et curetage ; au stade de séquelles : ==ostéotomie== de correction, ==arthrodèse==, ==prothèse totale de hanche== (infection éteinte), allongement.
-### IV.3- Indications
-- ==Stade précoce== : antituberculeux + traction puis mobilisation prudente.
-- ==Abcès== : évacuation ; ==destruction évolutive== : synovectomie-curetage sous couverture antituberculeuse.
-- ==Séquelles== : chirurgie orthopédique à distance.
-- Prévention : ==BCG==, dépistage et traitement des tuberculeux contagieux.
+## II. SIGNES
 
-## V- CONCLUSION
-- La coxalgie est une arthrite tuberculeuse chronique de la hanche, à évoquer devant toute boiterie douloureuse traînante de l'enfant en zone d'endémie.
-- Diagnostiquée au stade synovial et traitée par antituberculeux prolongés, elle guérit sans séquelle ; tardive, elle laisse ankylose et raccourcissement.
+### A. TDD : Coxalgie non compliquée de l’enfant immunocompétent
 
-@@explications
-## L'idée en mots simples
-Le bacille de la tuberculose s'installe dans la hanche et la ronge lentement, sur des mois. L'enfant boite, se plaint parfois du genou, maigrit, transpire la nuit. Si on attend, l'articulation est détruite et se bloque en mauvaise position.
+#### 1. Signes clinique
 
-## Le piège classique
-Un enfant qui se plaint du genou avec un genou normal : examine la hanche.
+##### 1.1. Signes fonctionnels
+- **Douleur de la hanche**
+  - **Topographie** : unilatérale (région inguinale ou fesse)
+  - **Intensité** : appréciée par l’EVA
+  - **Horaire** : inflammatoire (exagérée par la marche et efforts, cédant peu ou pas au repos, maximale le soir et insomniante)
+- ==Impotence fonctionnelle== avec boiterie douloureuse
+- ==Compléter l’interrogatoire== à la recherche de : PIT récente, statut vaccinal (BCG), notion de contage tuberculeux
 
-## Aiguë ou chronique ?
-Hanche bloquée avec forte fièvre depuis 2 jours : arthrite à pyogènes (urgence). Boiterie depuis 2 mois avec petite fièvre le soir : tuberculose.
+##### 1.2. Signes généraux
 
-## Les pièges
-- La radio est en retard : l'IRM et la biopsie synoviale font le diagnostic précoce.
-- Chez le drépanocytaire, pense aussi à la nécrose de la tête fémorale.
-- La prothèse de hanche ne se discute qu'une fois l'infection éteinte.
+signes d’imprégnation tuberculeuse : fièvre vespérale, sueurs nocturnes, AEG
 
-## Lien avec tes cours
-M1 S7 · Traumatologie-orthopédie : « Tuberculose ostéo-articulaire » ; L3 S6 · Sémiologie chirurgicale : « Ostéo-arthrite », « Infections ostéo-articulaires » ; L3 S6 · Anatomie pathologique : « Inflammation tuberculeuse ».
+##### 1.3. Signes physiques
+- **Examen de l’appareil locomoteur**
+  - **Technique** : méthodique et comparatif chez un enfant dévêtu, en station debout, à la marche puis en décubitus. Commencer par l’examen de la hanche non douloureuse
+  - **Résultats**
+    - **En station debout** : attitude vicieuse du côté atteint : flexion-abduction-rotation externe ou flexion-adduction-rotation interne, avec appui à cloche pied impossible du côté atteint, et appui normal du côté sain
+    - **À la marche** : signe de ==maquignon== : claudication visible et audible avec marche esquivant l’appui sur le côté atteint
+    - **En décubitus**
+      - **Inspection** : hanche infiltrée, pâle cireuse, ==amyotrophie== quadriceps, fessier
+      - **Palpation**
+      - Douleur provoquée de la région inguinale
+      - Mobilité douloureuse du côté atteint ou ankylose totale de la hanche
+      - **Abcès** : sous forme d’un empâtement profond de la région fessière ou du Scarpa
+      - ==Adénopathie rétro-crurale==, profonde, de grande valeur diagnostique
+    - **Percussion** : hydarthrose
+- **Examen complet**
+
+#### 2. Examens complémentaires
+
+##### 2.1. Biologie
+- **SIBNS** : Hyperleucocytose avec hyperlymphocytose, VS accélérée, CRP +
+- **En rapport avec la tuberculose**
+  - ==IDRT== positive : induration > 8 mm/ ==détection INF== γ (TB SPOT, Quantiferon TB)
+  - **Bactériologie** : liquide de ponction articulaire
+    - Examen direct avec coloration de Ziehl-Nielsen : rarement positif / mise en évidence bacilles acido-alcoolo-résistants (BAAR)
+    - Culture sur milieu de Löwenstein-Jensen
+    - PCR / GeneXpert : plus sensible
+- **Terrain** : SRV négative
+
+##### 2.2. Imagerie
+- **Radiographie standard**
+  - **Technique** : clichés face et profil de la hanche atteinte + cliché du bassin de face
+  - **Résultats** : ==triade Phemister== : pincement de l’interligne articulaire, ostéoporose juxta-articulaire, érosions ou géodes : ==classification de Martini== ==en 4 stades==
+    - **Stade I** : synovite pure : discrète ostéoporose épiphysaire
+    - **Stade II** : atteinte osseuse débutante
+      - Une ou plusieurs géodes ou érosions osseuses juxta-articulaires
+      - Discret pincement de l’interligne articulaire
+    - **Stade III** : atteintes destructrices : articulation toute entière envahie
+      - Nombreuses géodes et érosions osseuses
+      - Important pincement de l’interligne articulaire
+    - **Stade IV** : destruction complète avec déformation articulaire
+- **Échographie de la hanche** : objective un épanchement synovial, et guide la ponction articulaire
+- **TDM** : montre plus nettement les lésions ostéoarticulaires, calcifications en goutte au sein de l’abcès
+- **IRM** : érosion osseuse, destruction cartilagineuse, épanchement articulaire
+
+##### 2.3. Histologie
+
+Biopsie synoviale + examen histologique : granulome épithélioïde et gigantocellulaire avec nécrose caséeuse
+
+#### 3. Bilan d’évolutivité
+- **Clinique** : examen clinique complet : pleuro-pulmonaire, spléno-ganglionnaire, cardiaque, digestif, neurologique, locomoteur (mal de pott), urogénital à la recherche de signes évocateurs
+- **Paraclinique**
+  - **Radiographie thorax**
+  - **Radio rachis**
+  - ==FO== (tubercules de Bouchut), ==PL== (méningite lymphocytaire avec hypoglycorachie)
+  - ==Bilan== ==cardiaque==, ==rénal== (ECBU, UIV), ==hépatique==
+  - ==Échographie abdominale== (rein, foie)
+  - **PCR** : crachats, sang, liquide pleural, péritonéal, urines
+
+#### 4. Évolution
+
+##### 4.1. Éléments de surveillance
+- **Clinique** : douleur, constantes, examen locomoteur, examen complet
+- **Paraclinique** : NFS, Bactériologie, Rx thorax
+
+##### 4.2. Modalités évolutives
+- ==Favorable== sous traitement précoce et adapté avec soit une ankylose providentielle en bonne position, soit une restitution ad integrum
+- **Défavorable** : en cas de retard de prise en charge ou de traitement mal conduit → complications *cf. formes compliquées*
+
+### B. Formes cliniques
+
+#### 1. Formes compliquées
+- Abcès deviennent volumineux, avec tendance à la fistulisation sous forme d’ulcérations à bords irréguliers, laissant sourdre du caséum (liquide blanc-laiteux avec présence de grumeaux) → pouvant secondairement se surinfecter avec des quantités de pus plus importantes → surinfections (septicémie voire choc septique)
+- Luxation septique de la hanche
+- Destruction du cartilage de conjugaison avec inégalité de longueur des membres
+- Troubles de la statique du bassin et du rachis
+
+#### 2. Formes selon le terrain
+- **Adulte** : rare, de diagnostic difficile, abcès fréquent
+- **Sujet âgé** : insidieuse, noyée dans un contexte d’ostéoporose et d’arthrose
+- **Immunodéprimé** : tendance à la généralisation, anergie à l’IDRT
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Arguments épidémiologiques** : notion de contage tuberculeux, absence de vaccination au BCG
+- **Arguments cliniques** : signes d’imprégnation tuberculeuse, douleur de la hanche, déformations
+- **Arguments paracliniques**
+  - Lésions ostéoarticulaires à la radiographie de la hanche
+  - Bactériologie du liquide de ponction articulaire
+  - Biopsie synoviale + examen histologique
+
+### 2. Diagnostic différentiel
+- Ostéoarthrite septique à germes non spécifiques (staphylocoque, streptocoque)
+- Ostéonécrose aseptique de la hanche : conservation interligne articulaire
+- Coxarthrose : douleur de type mécanique
+- Épiphysiolyse
+
+### 3. Étiologique
+- **Germe** : Mycobacterium tuberculosis ou bacille de Koch (BK), BAAR
+- **Porte d’entrée** : dissémination hématogène secondaire à la localisation pulmonaire
+- **Terrain** : immunodéprimé, transplanté (sous immunosuppresseurs), sujet non vacciné
+
+## IV. TRAITEMENT
+
+### 1. Curatif
+
+#### 1.1. Buts
+- Stériliser le foyer infectieux
+- Stabilisation des lésions
+- Éviter / traiter les complications
+
+#### 1.2. Moyens
+
+##### 1.2.1. Moyens médicamenteux
+- **Chimiothérapie antituberculeuse** : après bilan pré-thérapeutique : fonctions rénale et hépatique, uricémie, examen ophtalmologique
+  - Isoniazide (H) : 5mg/kg/j : toxicité hépatique, risque de polynévrite
+  - Rifampicine (R) : 10 mg/kg/j : toxicité hépatique
+  - Éthambutol (E) : 15 mg/kg/j : risque de névrite optique rétrobulbaire
+  - Pyrazinamide (Z) : 30 mg/kg/j, effets secondaires : hyperuricémie
+
+Schéma thérapeutique : RHZE pendant 2 mois puis RH pendant 4 à 6 mois avec une surveillance rigoureuse de l’observance du traitement et de la survenue d’effets secondaires
+
+- **Moyens adjuvants** : régime équilibré, vitamine B, ATG, ATB
+
+##### 1.2.2. Moyens orthopédiques
+
+immobilisation : traction continue de la hanche, attelle plâtrée
+
+##### 1.2.3. Moyens chirurgicaux
+- Drainage chirurgical
+- Arthrodèse
+- Ostéotomie
+- Nécrosectomie
+- Prothèse totale de hanche
+
+##### 1.2.4. Rééducation fonctionnelle
+
+#### 1.3. Indications
+- **Stades I et II** : mesures hygiéno-diététiques, antituberculeux, immobilisation, rééducation
+- **Stades III et IV** : mesures hygiéno-diététiques, antituberculeux, chirurgie / prothèse totale de hanche, rééducation
+- **Surinfection** : antibiothérapie prolongée et adaptée
+
+### 2. Préventif
+- **Prévention primaire** : vaccination au BCG
+- **Prévention secondaire** : PEC adéquate foyer pulmonaire, dépistage sujets à risque
+- **Prévention tertiaire** : PEC complications

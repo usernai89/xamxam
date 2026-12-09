@@ -1,117 +1,120 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B5 I BASES THEORIQUES DE L'IMMUNITE DE GREFFE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définitions
-  I.2- Intérêt
-II- IMMUNOGÉNÉTIQUE : LE SYSTÈME HLA
-  II.1- Expériences fondamentales
-  II.2- Antigènes d'histocompatibilité
-  II.3- Gènes HLA : organisation et transmission
-  II.4- Structure et distribution des molécules HLA
-III- MÉCANISMES DU REJET
-  III.1- Reconnaissance des alloantigènes
-  III.2- Effecteurs cellulaires
-  III.3- Effecteurs humoraux
-IV- LES TYPES DE REJET
-  IV.1- Rejet hyperaigu
-  IV.2- Rejet aigu
-  IV.3- Rejet chronique
-  IV.4- Réaction du greffon contre l'hôte
-V- PRÉVENTION ET TRAITEMENT DU REJET
-  V.1- Sélection du donneur
-  V.2- Immunosuppression
-VI- APPLICATIONS
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définitions
+  2. Intérêt
+II. IMMUNOGÉNÉTIQUE
+  1. Expériences de Snell
+  2. Allo antigènes
+    2.1. Ag majeurs d’histocompatibilité
+    2.2. Ag mineurs d’histocompatibilité
+    2.3. Ag du groupe sanguin
+III. REJET DE GREFFE
+  1. Mécanismes immunologiques de rejet de greffe
+    1.1. Mise en évidence
+    1.2. Mécanismes d’alloréactivité
+    1.3. Mécanismes effecteurs du rejet de greffe
+  2. Syndromes cliniques de rejet de greffe
+  3. Prévention des rejets de greffe
+IV. RÉACTION DU GREFFON CONTRE L’HÔTE
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définitions
-- ==Greffe== : transfert d'un tissu ou d'un organe (==transplantation== si l'organe est revascularisé) d'un ==donneur== à un ==receveur==.
-- Selon la relation donneur-receveur :
-  - ==autogreffe== : même individu (peau des brûlés) : pas de rejet ;
-  - ==isogreffe== (syngénique) : ==jumeaux vrais== : pas de rejet ;
-  - ==allogreffe== : même espèce, génétiquement différents : ==rejet== sans traitement ;
-  - ==xénogreffe== : espèces différentes : rejet ==hyperaigu==.
-- ==Immunité de greffe== : réponse immunitaire du receveur contre les ==alloantigènes== du greffon.
-### I.2- Intérêt
-- Le ==rejet== est le principal obstacle aux greffes de ==rein==, de foie, de cœur, de ==moelle osseuse==.
-- Le système ==HLA== intervient aussi dans la ==présentation des antigènes== et dans la prédisposition à certaines maladies.
+## I. INTRODUCTION
 
-## II- IMMUNOGÉNÉTIQUE : LE SYSTÈME HLA
-### II.1- Expériences fondamentales
-- ==Medawar== : une allogreffe de peau est rejetée en ==10 à 12 jours== ; une ==deuxième greffe== du même donneur est rejetée ==plus vite== (6 jours) : le rejet est ==spécifique==, a une ==mémoire==, et se transfère par les ==lymphocytes== (pas par le sérum).
-- ==Snell== : souris congéniques → complexe ==H-2== de la souris ; ==Dausset== : découverte du ==HLA== chez l'homme (anticorps antileucocytaires des polytransfusés).
-### II.2- Antigènes d'histocompatibilité
-- ==Majeurs== : molécules ==HLA== (complexe majeur d'histocompatibilité), responsables des rejets rapides et intenses.
-- ==Mineurs== : nombreux (antigène H-Y...), rejets plus lents.
-- Antigènes des ==groupes sanguins ABO==, présents sur l'==endothélium== : leur incompatibilité donne un ==rejet hyperaigu==.
-### II.3- Gènes HLA
-- Sur le ==bras court du chromosome 6== :
-  - ==classe I== : HLA-A, B, C ;
-  - ==classe II== : HLA-DR, DQ, DP ;
-  - ==classe III== : protéines du ==complément==, TNF.
-- Caractères :
-  - ==polymorphisme== extrême (des milliers d'allèles) ;
-  - ==codominance== (les deux allèles s'expriment) ;
-  - transmission en bloc : ==haplotype== (un de chaque parent) ;
-  - ==déséquilibre de liaison==.
-- Conséquence : deux frères et sœurs ont ==1 chance sur 4== d'être ==HLA-identiques==, 1/2 d'être semi-identiques ; parent-enfant : ==haplo-identiques==.
-### II.4- Structure et distribution
-- ==Classe I== : chaîne lourde + ==bêta-2-microglobuline== ; sur ==toutes les cellules nucléées== ; présente les peptides aux ==T CD8==.
-- ==Classe II== : chaînes alpha et bêta ; sur les ==cellules présentatrices d'antigène== (cellules dendritiques, macrophages, lymphocytes B) ; présente aux ==T CD4==.
+### 1. Définitions
+- **Greffe** : remplacement d’un tissu, d’un fragment d’organe ou d’un organe malade par son équivalent sain chez ce même individu (==autogreffe==), ou un individu différent (==hétérogreffe==)
+- **Transplantation** : greffe d’un organe en totalité
+- **Isogreffe** : donneur et receveur appartiennent à la même lignée pure (jumeaux monozygotes) chez l’Homme
+- **Homogreffe (Allogreffe)** : donneur et receveur appartiennent à la même espèce, mais non à la même lignée pure
+- **Xénogreffe** : entre individus d’espèces différents
+- **Greffon** : organe ou fragment de tissu greffé
 
-## III- MÉCANISMES DU REJET
-### III.1- Reconnaissance des alloantigènes
-- ==Directe== : les T du receveur reconnaissent les molécules HLA ==intactes== du donneur sur les cellules présentatrices du greffon (réponse très forte : jusqu'à ==10 % des lymphocytes T==).
-- ==Indirecte== : les cellules présentatrices du receveur présentent des ==peptides== issus du HLA du donneur.
-### III.2- Effecteurs cellulaires
-- ==T CD8 cytotoxiques== (lyse des cellules du greffon), ==T CD4 Th1== (hypersensibilité retardée, activation des ==macrophages==), cellules NK.
-### III.3- Effecteurs humoraux
-- ==Anticorps préformés== (ABO, ==anti-HLA== acquis par ==transfusions==, ==grossesses==, greffes antérieures) ou néoformés : ==complément==, cytotoxicité, lésions de l'==endothélium== du greffon.
+### 2. Intérêt
+- **Physiologique** : comprendre les mécanismes de greffe et de rejet
+- **Pathologique** : rejet de greffe
+- **Thérapeutique** : transplantation, greffe de + en + réalisées (cœur, rein, MO, foie)
 
-## IV- LES TYPES DE REJET
-### IV.1- Rejet hyperaigu
-- En ==minutes à heures== ; dû aux ==anticorps préformés== ; ==thromboses== des vaisseaux du greffon, irréversible.
-- Prévenu par la ==compatibilité ABO== et le ==cross-match==.
-### IV.2- Rejet aigu
-- De ==quelques jours à quelques mois== (surtout les 3 premiers mois) ; surtout ==cellulaire== (infiltrat lymphocytaire), parfois humoral.
-- Souvent ==réversible== (==bolus de corticoïdes==) ; diagnostic par ==biopsie du greffon==.
-### IV.3- Rejet chronique
-- Après des ==mois ou des années== : lésions ==vasculaires== (épaississement de l'intima) et ==fibrose== ; perte progressive de fonction ; peu sensible au traitement.
-### IV.4- Réaction du greffon contre l'hôte
-- Après ==greffe de moelle allogénique== : les ==lymphocytes T du donneur== attaquent le receveur (==peau==, ==tube digestif==, ==foie==).
-- Conditions (Billingham) : greffon ==immunocompétent==, receveur incapable de le rejeter, différence d'histocompatibilité.
+## II. IMMUNOGÉNÉTIQUE
 
-## V- PRÉVENTION ET TRAITEMENT DU REJET
-### V.1- Sélection du donneur
-- ==Compatibilité ABO==, ==typage HLA== (surtout A, B, DR), recherche d'==anticorps anti-HLA==, ==cross-match lymphocytaire== avant la greffe ; donneur ==apparenté== de préférence.
-### V.2- Immunosuppression
-- ==Corticoïdes==, ==inhibiteurs de la calcineurine== (==ciclosporine==, ==tacrolimus==), antiprolifératifs (==azathioprine==, ==mycophénolate==), inhibiteurs de mTOR, ==anticorps== antilymphocytaires et anti-récepteur de l'IL-2.
-- **AC :** Complications : ==infections opportunistes== (==cytomégalovirus==, pneumocystose, ==tuberculose==), ==cancers== (peau, lymphomes liés à l'EBV), ==néphrotoxicité== de la ciclosporine.
+### 1. Expériences de Snell
+- **Expériences** : soient 2 lignées pures de souris A et B : A x B → F1 et F1x F1→ F2
+  - Greffe de A à un sujet de F1: prend
+  - Greffe de B à un sujet de F1: prend
+  - Greffe de A ou B à un sujet de F2 prend dans une faible proportion
+- **Résultats** : 3 conclusions
+  - ==Détermination génétique== des facteurs conditionnant le succès des greffes
+  - ==Codominance== des gènes en cause
+  - ==Multiplicité== des gènes en cause
 
-## VI- APPLICATIONS
-- Greffes de ==rein== (insuffisance rénale chronique terminale), foie, cœur, ==cornée== (site ==privilégié== peu vascularisé), ==cellules souches hématopoïétiques== (leucémies, aplasies, ==drépanocytose==).
-- ==Grossesse== : le fœtus est une greffe ==semi-allogénique== tolérée (trophoblaste sans HLA classique, tolérance locale).
-- ==Transfusion== : compatibilité ABO et rhésus ; allo-immunisation anti-HLA des polytransfusés.
-- ==HLA et maladies== : ==B27== et ==spondylarthrite ankylosante==, ==DR3 et DR4== et diabète de type 1, ==DQ2== et maladie cœliaque, B51 et maladie de Behçet.
+### 2. Allo antigènes
 
-## VII- CONCLUSION
-- Le rejet est une réponse immunitaire spécifique, surtout cellulaire, dirigée contre les molécules HLA du donneur, codées par des gènes très polymorphes du chromosome 6 transmis en haplotypes.
-- La compatibilité ABO et HLA, le cross-match et l'immunosuppression permettent le succès des greffes, au prix d'infections et de cancers à surveiller.
+#### 2.1. Ag majeurs d’histocompatibilité
+- Représentés par le système HLA
+- Ce sont les 1ers Ag responsable de l’allo-réponse
+- C’est un système polymorphe et très immunogène formé de 2 classes d’Ag
+  - **CMH I** : présent à la surface de toutes les cellules nucléées ; présente les peptides aux LT8
+  - **CMH II** : présent à la surface des CPA professionnelles : cellules dendritiques, LB, macrophages ; présente les peptides aux LT4
 
-@@explications
-## L'idée en mots simples
-Chaque personne porte sur ses cellules une « carte d'identité » : les molécules HLA. Le système immunitaire d'un receveur voit les cellules du greffon avec une autre carte et les attaque : c'est le rejet. Plus les cartes se ressemblent, mieux la greffe tient.
+#### 2.2. Ag mineurs d’histocompatibilité
+- Fragments peptidiques issus de la dégradation des protéines intracellulaires pour les quelles il existe un polymorphisme génétique, mais appartiennent pas au CMH
+- Ces Ag mineurs, dans un contexte de greffes HLA identique, explique les phénomènes de réaction greffon contre l’hôte
 
-## Pourquoi chercher dans la fratrie
-Les gènes HLA se transmettent en bloc (haplotype). Un frère ou une sœur a une chance sur quatre d'avoir exactement les mêmes : c'est le donneur idéal pour une greffe de moelle.
+#### 2.3. Ag du groupe sanguin
+- Importance des Ag de groupes sanguins ABO en transplantation, car ils sont présents à la surface de plusieurs types cellulaires dont les cellules endothéliales
+- Si incompatibilité ABO donneur-receveur → risque de rejet du greffon
 
-## Les trois rejets en une phrase
-Hyperaigu = anticorps déjà présents (minutes). Aigu = lymphocytes T (semaines, réversible). Chronique = vaisseaux qui s'épaississent (années).
+## III. REJET DE GREFFE
 
-## Les pièges
-- Dans la greffe de moelle, c'est le greffon qui attaque le receveur (réaction du greffon contre l'hôte).
-- Les transfusions et grossesses antérieures peuvent créer des anticorps anti-HLA : d'où le cross-match.
-- La cornée se greffe facilement parce qu'elle est peu vascularisée.
+### 1. Mécanismes immunologiques de rejet de greffe
 
-## Lien avec tes cours
-M1 S8 · Hématologie : « Transfusion sanguine », « Traitements immunosuppresseurs » ; M2 S10 · Néphrologie : « Traitements de suppléance rénale » ; M1 S7 · Rhumatologie : « Spondylarthrite ankylosante ».
+#### 1.1. Mise en évidence
+- **Expériences de greffe**
+  - 1ère allogreffe : rejet du greffon en 10 jours
+  - 2ème allogreffe : provenant du même donneur : rejet accéléré en 3 jours ==Conclusion== : Il existe une ==mémoire immunologique==
+  - 3ème allogreffe provenant d’un donneur différent : rejet en 10 jours
+
+**Conclusion** : il existe une ==spécificité immunologique==
+
+- **Intervenants** : LT, Ac
+
+#### 1.2. Mécanismes d’alloréactivité
+- **Alloréactivité directe** : LT du receveur reconnaissent directement le CMH I ou CMH II présent à la surface des CPA du donneur
+- **Alloréactivité indirecte** : CPA du receveur internalise des peptides allo-antigéniques du donneur, les exprime sur le CMH I ou II et les présente aux LT du receveur
+
+#### 1.3. Mécanismes effecteurs du rejet de greffe
+- **Lymphocytes T**
+  - **Cytotoxicité à médiation cellulaire** : LTCD8 alloréactifs (HLA I) → cytotoxicité directe vis-à-vis des cellules du greffon
+  - **Hypersensibilité retardée** : LTCD4 alloréactifs (HLA II) → sécrétion de cytokines & recrutement + activation de macrophages
+- **Ac**
+  - Cytotoxicité dépendante du complément
+  - Cytotoxicité anticorps dépendante
+  - Opsonisation → phagocytose
+
+### 2. Syndromes cliniques de rejet de greffe
+- **Rejet suraigu**
+  - Survient dans les 24 premières heures après la greffe
+  - Présence chez le receveur d’Ac cytotoxiques dirigés contre les Ag de l’organe du donneur. C’est un rejet humoral dû aux Ac anti ABO ou anti HLA préformés
+  - Entraine une ==thrombose des vaisseaux== quelques heures après rétablissement de la vascularisation
+- **Rejet aigu**
+  - Survient dans les jours ou semaines après la greffe
+  - Rejet
+    - Vasculaire : nécrose de l’endothélium vasculaire par des Ac
+    - Cellulaire : nécrose cellulaire du parenchyme par infiltrat inflammatoire
+- **Rejet chronique**
+  - Survient plusieurs mois ou années après la greffe
+  - Dégradation irréversible et progressive de la fonction du greffon
+  - Phénomène mixte cellulaire et humorale
+
+### 3. Prévention des rejets de greffe
+- **Respect de la compatibilité**
+  - **Receveur** : typage HLA, recherche d’Ac anti HLA, groupage sanguin
+  - **Donneur** : typage HLA, groupage sanguin
+  - **Cross match +++**
+- **Traitements immunosuppresseurs** : corticoïdes, azathioprine, MTX, cyclophosphamide…
+
+## IV. RÉACTION DU GREFFON CONTRE L’HÔTE
+- Destruction des tissus du receveur par les cellules immunocompétentes (LT+++) contenues dans le greffon
+- Surtout observée au cours des greffes de moelle osseuse hématopoïétique
+- Elle se manifeste par : AEG, atteinte hépatique, digestive et cutanée

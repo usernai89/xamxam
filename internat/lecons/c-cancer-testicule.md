@@ -1,146 +1,194 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C1 U CANCER DU TESTICULE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- SIGNES
-  II.1- TDD : tumeur germinale à localisation scrotale unilatérale de l'homme jeune
-    II.1.1- Circonstances de découverte
-    II.1.2- Examen clinique
-    II.1.3- Paraclinique
-    II.1.4- Évolution
-    II.1.5- Bilan
-  II.2- Formes cliniques
-    II.2.1- Formes symptomatiques
-    II.2.2- Formes topographiques
-    II.2.3- Formes histologiques
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel
-  III.3- Diagnostic étiologique : facteurs de risque
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Surveillance et pronostic
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Cancer testiculaire à localisation scrotale unilatérale
+    1.1. Signes fonctionnels
+    1.2. Signes généraux
+    1.3. Signes physiques
+    2. Signes paracliniques
+    3. Évolution
+    4. Bilan d’extension
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes topographiques
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique : facteurs étiologiques
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens
+    2.1. Bilan préthérapeutique : pré-opératoire et pré-chimiothérapie
+    2.2. Méthodes thérapeutiques
+  3. Indications
+  4. Surveillance/ Résultats
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Tumeur maligne du testicule== : plus de 95 % sont des ==tumeurs germinales== : ==séminomes== et ==tumeurs germinales non séminomateuses== (carcinome embryonnaire, tumeur du sac vitellin, choriocarcinome, tératome, formes mixtes).
-- Plus rarement : tumeurs ==non germinales== (Leydig, Sertoli), ==lymphome== (sujet âgé).
-### I.2- Intérêt
-- Rare, mais ==premier cancer de l'homme jeune== (15 à 35 ans) ; moins fréquent chez les hommes noirs africains.
-- Diagnostic : ==clinique + échographie + marqueurs tumoraux== (AFP, hCG, LDH).
-- Traitement : ==orchidectomie par voie inguinale== (jamais scrotale), puis surveillance, chimiothérapie ou radiothérapie.
-- Un des cancers solides ==les plus curables== (plus de 95 % de guérison) ; enjeu de ==fertilité== : ==autoconservation du sperme==.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : tumeur germinale scrotale unilatérale de l'homme jeune
-#### II.1.1- Circonstances de découverte
-- ==Augmentation de volume indolore== d'une bourse ou ==nodule testiculaire== découvert par le malade (==autopalpation==) ou sa partenaire ; ==pesanteur== scrotale.
-- Douleur (rare : hémorragie dans la tumeur), ==gynécomastie== (hCG), ==infertilité==, traumatisme révélateur.
-- ==Métastases révélatrices== : ==lombalgies== (ganglions rétropéritonéaux), masse abdominale, toux, dyspnée, adénopathie sus-claviculaire gauche.
-#### II.1.2- Examen clinique
-##### II.1.2.1- Interrogatoire
-- ==Cryptorchidie== (même opérée), ==cancer du testicule controlatéral==, antécédents ==familiaux==, infertilité, ==atrophie testiculaire==, syndrome de Klinefelter, VIH.
-##### II.1.2.2- Examen physique
-- Malade debout puis couché, ==bilatéral et comparatif==.
-- Testicule ==augmenté de volume==, ==dur==, ==lourd==, ==irrégulier==, ==indolore== ; ==épididyme normal== et séparable ; ==transillumination négative== ; cordon normal ; testicule controlatéral.
-- ==Ganglions sus-claviculaires gauches==, ==masse abdominale== (rétropéritonéale), ==gynécomastie==, poumons.
-#### II.1.3- Paraclinique
-##### II.1.3.1- Biologie : marqueurs tumoraux sériques
-- À doser ==avant l'orchidectomie== puis après :
-  - ==AFP== (alpha-fœtoprotéine) : élevée dans les tumeurs ==non séminomateuses== ; ==jamais dans le séminome pur== (une AFP élevée fait traiter la tumeur comme non séminomateuse) ;
-  - ==hCG totale== : très élevée dans le ==choriocarcinome== ; modérée possible dans le séminome ;
-  - ==LDH== : reflet de la masse tumorale.
-- Utiles au diagnostic, au ==pronostic== et à la ==surveillance== (décroissance attendue après chirurgie).
-##### II.1.3.2- Échographie scrotale : examen de référence
-- ==Masse intratesticulaire hypoéchogène== (homogène dans le séminome, hétérogène dans les non séminomateuses), ==vascularisée== au Doppler ; testicule controlatéral.
-- Toute ==masse solide intratesticulaire== de l'homme jeune est un ==cancer jusqu'à preuve du contraire==.
-##### II.1.3.3- Examen anatomopathologique
-- Sur la ==pièce d'orchidectomie== : type histologique, ==invasion vasculaire==, envahissement du rete testis ; stade pT.
-- ==Pas de biopsie par voie scrotale== (dissémination).
-#### II.1.4- Évolution
-##### II.1.4.1- Éléments de surveillance
-- Marqueurs, imagerie, examen clinique, testicule controlatéral.
-##### II.1.4.2- Modalités évolutives
-- Extension ==lymphatique== vers les ==ganglions rétropéritonéaux lombo-aortiques== (le long des vaisseaux testiculaires, ==pas inguinaux==), puis médiastinaux et ==sus-claviculaires gauches== ; ==hématogène== (==poumon==, foie, cerveau, os ; précoce dans le choriocarcinome).
-- Traité : ==guérison dans la grande majorité des cas== ; rechutes surveillées ; ==second cancer testiculaire== possible ; toxicités tardives de la chimiothérapie.
-#### II.1.5- Bilan
-##### II.1.5.1- Bilan de la maladie : bilan d'extension
-- ==Scanner thoraco-abdomino-pelvien== (ganglions rétropéritonéaux, métastases pulmonaires), ==marqueurs après orchidectomie==, IRM cérébrale si symptômes ou hCG très élevée.
-- ==Classification TNM et S== (taux des marqueurs) ; stades : ==I== (testicule), ==II== (ganglions rétropéritonéaux), ==III== (au-dessus du diaphragme, viscères) ; groupes pronostiques (bon, intermédiaire, mauvais).
-##### II.1.5.2- Bilan du malade
-- État général, fonction ==rénale== (cisplatine), ==respiratoire== (bléomycine), ==audiogramme== ; ==spermogramme et autoconservation du sperme==, testostérone.
+### 1. Définition
 
-### II.2- Formes cliniques
-#### II.2.1- Formes symptomatiques
-- Forme ==aiguë douloureuse== (hémorragie ou nécrose tumorale : simule une orchi-épididymite ou une torsion → échographie).
-- Forme avec ==hydrocèle== qui masque la tumeur : ==échographie systématique== devant toute hydrocèle de l'homme jeune.
-- Forme ==métastatique révélatrice==, forme avec ==gynécomastie==, forme ==bilatérale==.
-#### II.2.2- Formes topographiques
-- ==Testicule cryptorchide== (inguinal ou abdominal : masse) ; ==tumeurs germinales extragonadiques== (médiastin, rétropéritoine : examiner les testicules).
-#### II.2.3- Formes histologiques
-- ==Séminome== : 30 à 45 ans, évolution lente, ==très radiosensible et chimiosensible==, ==AFP normale== ; excellent pronostic.
-- ==Tumeurs non séminomateuses== : 15 à 30 ans, plus agressives ; ==choriocarcinome== (hCG très élevée, métastases précoces pulmonaires et cérébrales), tumeur du sac vitellin (AFP), carcinome embryonnaire, ==tératome== (chimiorésistant : exérèse des masses résiduelles).
-- ==Non germinales== (Leydig : puberté précoce, gynécomastie) ; ==lymphome== (plus de 60 ans, souvent bilatéral).
+Néoformations malignes primitives développées aux dépens du parenchyme testiculaire
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- ==Clinique + échographie + marqueurs== ; confirmation par l'==histologie de l'orchidectomie inguinale==.
-### III.2- Diagnostic différentiel
-#### III.2.1- Devant une grosse bourse chronique
-- ==Hydrocèle== (==transillumination positive==, testicule mal perçu : échographie), ==kyste de l'épididyme== (séparé du testicule), ==varicocèle==, ==hernie inguino-scrotale== (impulsive, réductible).
-- ==Orchi-épididymite chronique== : ==tuberculose== (épididyme ==en chapelet==, déférent, prostate), ==bilharziose==, syphilis ; ==filariose== (hydrocèle) ; hématocèle post-traumatique ; tumeurs paratesticulaires.
-#### III.2.2- Devant une grosse bourse aiguë
-- ==Torsion du cordon spermatique== (adolescent, ==urgence chirurgicale==), ==orchi-épididymite aiguë== (fièvre, brûlures mictionnelles, urétrite), ==orchite ourlienne==, hématome traumatique, ==hernie étranglée==.
-### III.3- Diagnostic étiologique : facteurs de risque
-- ==Cryptorchidie== (risque multiplié, y compris du côté opposé), antécédent personnel ou ==familial==, ==dysgénésie testiculaire== (hypospadias, infertilité), atrophie testiculaire, Klinefelter, VIH ; ==néoplasie germinale in situ== (lésion précurseur).
+### 2. Intérêt
+- **Épidémiologique** : cancer de l’adulte jeune (20-35 ans), rare surtout chez le noir ; (mais reste le cancer le plus fréquent de l’adulte jeune)
+- **Diagnostique**
+  - Orienté par la clinique (palpation) et l’imagerie (échographie bourses)
+  - Confirmé par l’histologie, type histologique le plus fréquent : séminome +++
+- **Pronostique** : cancer de bon pronostic mais reste la 1ère cause de mortalité par cancer chez l’adulte jeune ; meilleur pronostic pour les tumeurs séminomateuses
+- **Thérapeutique** : cancer curable (même aux stades avancés) ; radio et chimio sensibles
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Guérir== (exérèse + traitement des métastases), ==préserver la fertilité== et la fonction hormonale, limiter les ==toxicités==, surveiller les rechutes.
-### IV.2- Moyens
-#### IV.2.1- Conservation du sperme
-- ==Autoconservation== (au moins 2 recueils) avant la chirurgie si possible et ==obligatoirement avant chimiothérapie ou radiothérapie==.
-#### IV.2.2- Chirurgie
-- ==Orchidectomie par voie inguinale== avec ==ligature première du cordon== à l'orifice inguinal profond ; ==jamais par voie scrotale== ; prothèse testiculaire.
-- ==Curage ganglionnaire rétropéritonéal== et ==exérèse des masses résiduelles== après chimiothérapie (tumeurs non séminomateuses).
-#### IV.2.3- Chimiothérapie
-- Protocole ==BEP== (==bléomycine, étoposide, cisplatine==), 3 ou 4 cycles selon le pronostic ; EP si bléomycine contre-indiquée ; ==carboplatine== (séminome stade I).
-- Toxicités : ==fibrose pulmonaire== (bléomycine), ==néphrotoxicité==, ==ototoxicité==, ==neuropathie== (cisplatine), aplasie, infertilité, risque cardiovasculaire tardif.
-#### IV.2.4- Radiothérapie
-- ==Séminome== (radiosensible) : irradiation ==lombo-aortique== ± iliaque homolatérale à faible dose ; ==inefficace sur les non séminomateuses==.
-### IV.3- Indications
-- Toujours : ==autoconservation du sperme + orchidectomie inguinale + marqueurs + bilan d'extension== ; décision en réunion de concertation.
-- ==Séminome stade I== : ==surveillance== ou ==carboplatine== (1 cycle) ; stade II peu volumineux : radiothérapie ou chimiothérapie ; stades avancés : ==BEP==.
-- ==Non séminomateuse stade I== : ==surveillance== (sans invasion vasculaire) ou ==BEP 1 cycle== (invasion vasculaire).
-- ==Métastatique== : ==BEP 3 ou 4 cycles== selon le groupe pronostique, puis ==exérèse des masses résiduelles== (marqueurs normalisés).
-- Rechute : chimiothérapie de rattrapage.
-### IV.4- Surveillance et pronostic
-- Examen clinique, ==marqueurs==, ==scanner thoraco-abdomino-pelvien== : rapprochés les 2 premières années, puis espacés jusqu'à 5 ans et au-delà ; ==autopalpation== du testicule restant ; testostérone, risque cardiovasculaire.
-- Guérison : plus de 95 % au stade I, plus de 90 % dans les formes métastatiques de bon pronostic.
+## II. SIGNES
 
-## V- CONCLUSION
-- Le cancer du testicule est une masse dure et indolore d'un testicule chez un homme jeune ; échographie et marqueurs (AFP, hCG, LDH) orientent, l'orchidectomie inguinale confirme et traite.
-- Grâce à la chimiothérapie à base de cisplatine, il guérit dans l'immense majorité des cas ; l'autoconservation du sperme doit précéder tout traitement.
+### A. TDD : Cancer testiculaire à localisation scrotale unilatérale
 
-@@explications
-## L'idée en mots simples
-Chez un homme jeune, un testicule qui devient dur et gros sans faire mal est un cancer jusqu'à preuve du contraire. Bonne nouvelle : c'est l'un des cancers qui guérit le mieux, même quand il a déjà fait des métastases.
+#### 1.1. Signes fonctionnels
+- Augmentation de volume testiculaire
+- Pesanteur/ gêne scrotale
 
-## Pourquoi par l'aine et pas par la bourse
-Le testicule descend de l'abdomen pendant la vie fœtale : ses ganglions sont près des reins, pas dans l'aine. Si on ouvre la bourse, on crée un nouveau chemin pour le cancer vers la peau et les ganglions de l'aine.
+#### 1.2. Signes généraux
 
-## Les marqueurs en une ligne
-AFP = jamais dans le séminome pur. hCG très élevée = choriocarcinome. LDH = quantité de tumeur. Après l'opération, ils doivent baisser.
+EG conservé au début puis AEG
 
-## Les pièges
-- Une hydrocèle chez un homme jeune peut cacher une tumeur : échographie.
-- Une « orchite » qui ne guérit pas sous antibiotiques : échographie.
-- Avant la chimiothérapie, propose toujours de congeler le sperme.
-- Un homme jeune avec des lombalgies et une masse rétropéritonéale : palpe les testicules.
+#### 1.3. Signes physiques
+- **Examen des bourses**
+  - **Technique** : méthodique, bilatéral et comparatif : résultats consignés sur schéma daté et signé
+  - **Résultats**
+    - **Inspection** : augmentation de volume de la bourse
+    - **Palpation** : temps capital +++, elle doit être rigoureuse : retrouve
+      - **Typiquement** : une tumeur de taille variable, irrégulière, indolore, consistance dure voire pierreuse, développée aux dépens du testicule (masse surmontée par l’épididyme dont elle est séparée par le sillon épididymo-testiculaire = ==signe de Chevassu==), opaque à la transillumination, et la vaginale se laisse pincée (==signe de Sébilleau==)
+      - **Parfois** : cordon épaissi, hydrocèle réactionnelle associée, fungus malin
+- **Examen physique complet** : rechercher gynécomastie, palpation des aires ganglionnaires superficielles, examen complet des appareils et systèmes (recherche métastases viscérales)
 
-## Lien avec tes cours
-M2 S10 · Urologie : « Cancers du testicule », « Diagnostic des grosses bourses », « Dystopies testiculaires ».
+#### 2. Signes paracliniques
+
+##### 2.1. Biologie
+
+dosage des marqueurs tumoraux : utile pour le suivi thérapeutique
+
+- HCG totale ou β−HCG
+- AFP
+- LDH : reflet du volume tumoral
+
+##### 2.2. Échographie-Doppler du contenu scrotal
+
+imagerie de référence +++
+
+- Confirme que la masse est testiculaire en la montrant sous forme d’une image hypoéchogène, d’échostructure hétérogène, et hypervascularisée au doppler
+- Précise les caractéristiques de la masse : topographie, taille, envahissement local
+- Apprécie le parenchyme testiculaire controlatéral
+
+##### 2.3. Examen anatomopathologique
+
+==Orchidectomie + examen anapath de la pièce opératoire== confirme le diagnostic, et précise le type histologique
+
+- **Tumeurs germinales (90-95%)**
+  - Séminomes (35%) +++
+  - Tumeurs non séminomateuses : choriocarcinome, carcinome embryonnaire, tératomes, tumeurs mixtes…
+- **Tumeurs non germinales** : tumeurs cellules de Leydig, tumeurs cellules de Sertoli
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : constantes, examen des bourses, examen complet
+- **Paraclinique** : marqueurs tumoraux, Écho des bourses, TDM
+
+##### 3.2. Modalités évolutives
+- ==Favorable== si traitement précoce : cancer curable
+- ==Défavorable== si diagnostic tardif : extension ganglionnaire et viscérale (métastases)
+
+#### 4. Bilan d’extension
+- **Clinique**
+  - Examen enveloppes bourses et annexes testiculaires (épididyme, cordon spermatique)
+  - Aires ganglionnaires superficielles (inguinales, sus claviculaires)
+  - Autres appareils
+- **Paraclinique**
+  - Échographie abdominale : ADP rétropéritonéales, métastases hépatiques
+  - TDM thoraco-abdomino-pelvienne : examen de référence +++ : recherche extension ganglionnaire lombo-aortique, des métastases pulmonaires et hépatiques, des ganglions médiastinaux, compression urétérale…
+  - IRM (si TDM contre-indiquée)
+  - Autres : TEP-scan, TDM cérébrale, scintigraphie osseuse
+
+**→ A l’issue classification TNM**
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- **Formes asymptomatiques** : de découverte fortuite lors d’un bilan d’infertilité, ou d’un examen systématique
+- ==Formes aiguës, trompeuses== avec douleur aiguë : l’échographie et l’exploration chirurgicale doivent être réalisées au moindre doute
+- **Formes masquées par une hydrocèle** : échographie +++
+
+#### 2. Formes topographiques
+- ==Formes sur testicule non descendu== (cryptorchidie ou ectopie) : diagnostic souvent tardif, masse abdominale + vacuité d’une bourse ; le risque de cancer du testicule est plus élevé chez un sujet aux ATCD de cryptorchidie, l’abaissement du testicule ne diminue pas ce risque, mais permet une meilleure surveillance
+- **Forme bilatérale simultanée** : pas toujours le même type histologique
+- **Forme sur testicule restant** : un sujet aux ATCD de cancer du testicule a plus de risque de développer un cancer sur le testicule restant
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- Masse testiculaire/ marqueurs tumoraux/ Échographie
+- Orchidectomie + examen anapath de la pièce opératoire confirme le diagnostic
+
+### 2. Diagnostic différentiel
+- **Devant une grosse bourse chronique**
+  - **Tumeurs bénignes**
+  - **Tumeurs para-testiculaires** : kyste épididymaire, cordon spermatique…
+  - **Hydrocèle** : transilluminable, échographie +++
+  - **Autres** : tuberculose épididymo-testiculaire, hernie inguino-scrotale, hématocèle, orchiépididymite chronique
+- **Devant une grosse bourse aiguë** : orchiépididymite aiguë, torsion du cordon spermatique
+
+### 3. Diagnostic étiologique : facteurs étiologiques
+- Cryptorchidie : risque 12 à 48 fois (l’abaissement ne réduit pas le risque mais permet une meilleure surveillance)
+- Ectopie testiculaire
+- ATCD personnel de cancer testiculaire (risque d’atteinte du testicule controlatéral) ; ou ATCD familial de 1er degré
+- Atrophie testiculaire (orchite ourlienne, traumatique), infertilité
+- Dysgénésie gonadique : syndrome de klinefelter
+- Trisomie 21
+- Infection VIH
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Guérir le malade
+- Préserver la fonction de reproduction
+- Éviter et/ou traiter les récidives et les métastases
+
+### 2. Moyens
+
+#### 2.1. Bilan préthérapeutique : pré-opératoire et pré-chimiothérapie
+- Antécédents médicaux et chirurgicaux, tares, bilan nutritionnel, constantes
+- Biologie : NFS, GSRh, TP, TCK, ionogramme sanguin, urée-créat, GDS, ECG, EFR
+- Cryoconservation du sperme (au moins 2 prélèvements) et VPA
+
+#### 2.2. Méthodes thérapeutiques
+- **Chirurgie**
+  - **Abord** : inguinal
+  - **Gestes**
+    - Clampage premier du cordon + orchidectomie ± pose de prothèse testiculaire
+    - Curage ganglionnaire par lymphadénectomie rétropéritonéale
+  - **Envoi de la pièce opératoire en anapath**
+- **Chimiothérapie adjuvante**
+  - **Protocole** : 2-4 cycles de BEP : ==Bléomycine – Étoposide – Cisplatine==
+  - **Effets secondaires** : Bléomycine (toxicité pulmonaire), Étoposide (toxicité allergique et risque leucémie secondaire), Cisplatine (toxicité digestive, neurologique, rénale auditive)
+- ==Radiothérapie externe== des aires lombo-aortiques : 20-30 Gy 5 jours/ semaine sur une durée de 2-3 semaines
+- **Moyens adjuvants** : antalgiques, psychothérapie de soutien…
+
+### 3. Indications
+
+**Le choix thérapeutique se décidera en réunion de concertation pluridisciplinaire (RCP)**
+
+- **Dans tous les cas** : conservation de sperme + orchidectomie +/- prothèse + psychothérapie de soutien
+- **Séminome localisé** : surveillance simple ou radiothérapie sur les aires ganglionnaires/ chimiothérapie
+- **Séminome non localisé** : radiothérapie lombo-aortique ou chimiothérapie adjuvante
+- **Tumeur non séminomateuse localisée** : surveillance simple ou chimiothérapie
+- **Tumeur non séminomateuse avancées** : chimiothérapie
+
+### 4. Surveillance/ Résultats
+- **Surveillance** : palpation testicule controlatéral, palpation aires ganglionnaires, examen complet, tolérance et effets secondaires de la chimiothérapie/ radiothérapie adjuvante, marqueurs tumoraux, TDM TAP
+- **Résultats** : en cas de PEC adéquate, le cancer du testicule est de bon pronostic même aux stades avancés ; la survie à 5 ans est proche de 100% au stade I, et ~ 50% au stade III
+
+*Lire : KB ECN, cours fac 2018 & 2019*

@@ -1,104 +1,143 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « B3 METABOLISME ET ACTION PHYSIOLOGIQUE DES HORMONES MÂLES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- NATURE ET MÉTABOLISME
-  II.1- Nature
-  II.2- Lieux de production
-  II.3- Biosynthèse
-  II.4- Transport, catabolisme, élimination
-III- RÉGULATION DE LA SÉCRÉTION
-  III.1- Axe hypothalamo-hypophyso-testiculaire
-  III.2- Rétrocontrôle
-  III.3- Androgènes surrénaliens et ACTH
-IV- ACTIONS PHYSIOLOGIQUES
-  IV.1- Pendant la vie fœtale
-  IV.2- À la puberté
-  IV.3- Chez l'adulte
-  IV.4- Effets métaboliques
-  IV.5- Mécanisme d'action cellulaire
-V- EXPLORATION
-VI- APPLICATIONS PATHOLOGIQUES ET THÉRAPEUTIQUES
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. NATURE ET MÉTABOLISME
+  1. Nature
+    1.2. Corps actifs
+  2. Métabolisme
+    2.1. Biosynthèse
+    2.2. Métabolisme intermédiaire
+    2.3. Catabolisme
+III. ACTIONS PHYSIOLOGIQUES
+  1. Mécanisme d’action cellulaire
+  2. Actions
+    2.1. Rôle des androgènes durant la vie fœtale
+    2.2. Rôle des androgènes à la puberté
+    2.3. Effets métaboliques des androgènes
+IV. RÉGULATION DE LA SÉCRÉTION D’ANDROGÈNES
+V. EXPLORATION – APPLICATIONS
+  1. Exploration
+  2. Applications pathologiques
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Hormones mâles== (==androgènes==) : ==stéroïdes à 19 atomes de carbone== qui assurent la ==différenciation sexuelle masculine== et les ==caractères sexuels masculins== ; la principale est la ==testostérone==.
-### I.2- Intérêt
-- Rôle dans la ==vie fœtale==, la ==puberté==, la fertilité et le métabolisme.
-- Clinique : ==hypogonadismes==, ==ambiguïtés sexuelles==, ==hirsutisme== chez la femme, ==cancer de la prostate==.
+## I. INTRODUCTION
 
-## II- NATURE ET MÉTABOLISME
-### II.1- Nature
-- ==Testostérone== ; ==dihydrotestostérone== (DHT), plus active, formée dans les tissus cibles par la ==5-alpha-réductase== ; androgènes surrénaliens faibles (==DHEA==, sulfate de DHEA, androstènedione).
-### II.2- Lieux de production
-- ==Testicule== : ==cellules de Leydig== (environ 95 % de la testostérone de l'homme, 6 à 7 mg/jour).
-- ==Corticosurrénale== (zone réticulée), ovaire (faibles quantités), conversion périphérique.
-### II.3- Biosynthèse
-- ==Cholestérol== → ==prégnénolone== → (voie delta 5) ==DHEA== ou (voie delta 4) ==androstènedione== → ==testostérone==.
-- Testostérone → ==DHT== (5-alpha-réductase) ou → ==œstradiol== (==aromatase==, tissu adipeux).
-### II.4- Transport, catabolisme, élimination
-- Transport : ==SHBG== (environ 50 %), albumine, fraction libre (2 %).
-- Catabolisme ==hépatique== ; élimination urinaire sous forme de ==17-cétostéroïdes== conjugués.
+### 1. Définition
 
-## III- RÉGULATION
-### III.1- Axe hypothalamo-hypophyso-testiculaire
-- ==GnRH pulsatile== → ==LH== (stimule les cellules de Leydig : ==testostérone==) et ==FSH== (stimule les ==cellules de Sertoli== : ==spermatogenèse==, inhibine, protéine de liaison des androgènes).
-### III.2- Rétrocontrôle
-- ==Rétrocontrôle négatif== de la testostérone (et de l'œstradiol issu de sa conversion) sur la GnRH et la LH ; l'==inhibine== freine la FSH.
-### III.3- Androgènes surrénaliens
-- Sous le contrôle de l'==ACTH== ; rôle surtout chez la femme (pilosité pubienne et axillaire) et à l'adrénarche.
+Les androgènes (hormones mâles) sont des hormones qui stimulent le développement des caractères sexuels masculins
 
-## IV- ACTIONS PHYSIOLOGIQUES
-### IV.1- Pendant la vie fœtale
-- ==Testostérone== : développement des ==canaux de Wolff== (épididyme, canal déférent, vésicules séminales).
-- ==DHT== : ==organes génitaux externes masculins== (pénis, scrotum) et ==prostate==.
-- L'==hormone anti-müllérienne== (cellules de Sertoli) fait régresser les canaux de Müller.
-- Participation à la ==descente des testicules==.
-### IV.2- À la puberté
-- Réactivation de l'axe gonadotrope.
-- ==Caractères sexuels secondaires== : croissance du pénis et des testicules, ==pilosité== (pubienne, axillaire, faciale), ==mue de la voix==, ==acné== (glandes sébacées), développement ==musculaire==.
-- ==Poussée de croissance== puis ==soudure des cartilages== (par l'œstradiol issu de l'aromatisation).
-- Début de la ==spermatogenèse== et de la ==libido==.
-### IV.3- Chez l'adulte
-- Maintien de la ==spermatogenèse== (testostérone intratesticulaire élevée + FSH), de la libido, de la fonction érectile, de la masse musculaire et osseuse.
-- Stimulation de l'==érythropoïèse== (hémoglobine plus élevée chez l'homme).
-### IV.4- Effets métaboliques
-- Effet ==anabolisant protéique== (rétention d'azote, muscle), action sur l'os, baisse du HDL-cholestérol.
-### IV.5- Mécanisme d'action
-- Fixation sur le ==récepteur des androgènes== (intracellulaire) → transcription de gènes ; la DHT s'y fixe avec plus d'affinité.
+### 2. Intérêt
+- **Physiologique** : rôle important dans la différenciation sexuelle durant la vie fœtale, développement des caractères sexuels secondaires, spermatogenèse
+- **Pathologies** : hypogonadisme
+- **Exploration** : dosage des androgènes
 
-## V- EXPLORATION
-- ==Testostérone== totale le matin, ==LH== et ==FSH==, SHBG, sulfate de DHEA (origine surrénalienne).
-- ==Spermogramme==, test de stimulation à l'hCG, caryotype.
+## II. NATURE ET MÉTABOLISME
 
-## VI- APPLICATIONS
-- ==Hypogonadismes== : central (gonadotrophines basses : syndrome de ==Kallmann== avec anosmie) ou périphérique (gonadotrophines élevées : ==syndrome de Klinefelter== 47,XXY).
-- ==Anomalies du développement sexuel== : insensibilité aux androgènes (sujet 46,XY de phénotype féminin), déficit en 5-alpha-réductase.
-- Chez la femme : ==hirsutisme== et virilisation (==syndrome des ovaires polykystiques==, tumeurs, hyperplasie congénitale des surrénales).
-- ==Cancer de la prostate== hormonodépendant : ==castration== chimique (analogues de la GnRH) et ==anti-androgènes== ; ==hypertrophie bénigne de la prostate== : inhibiteurs de la 5-alpha-réductase.
-- Abus d'anabolisants (dopage) : atrophie testiculaire, infertilité.
+### 1. Nature
+- Dérivés de l’androstane : stéroïdes à 19 atomes de carbone
+- La ==testostérone== est l’androgène circulant majeur avec une double liaison C4=C5, une fonction cétone en C3 et une fonction alcool en C17 ; les autres androgènes circulants ==androstènedione== (AD), ==déhydroépiandrostérone== (DHA) possèdent un pouvoir androgénique plus faible
 
-## VII- CONCLUSION
-- Produits surtout par les cellules de Leydig sous l'effet de la LH, les androgènes masculinisent le fœtus, transforment l'adolescent et entretiennent la fonction sexuelle de l'adulte.
-- Leur exploration associe testostérone et gonadotrophines pour situer l'origine d'un hypogonadisme.
+#### 1.2. Corps actifs
 
-@@explications
-## L'idée en mots simples
-La testostérone, fabriquée par le testicule, « construit » le garçon : avant la naissance, elle forme les organes génitaux masculins ; à la puberté, elle donne la barbe, la voix grave et les muscles. Dans certains tissus, elle est transformée en une forme encore plus forte (la DHT).
+les androgènes les plus actifs sont des dérivés de la testostérone : ==5α- dihydrotestérone== (5α-DHT) et ==5α-androstanediol==
 
-## LH ou FSH ?
-- LH → cellules de Leydig → testostérone.
-- FSH → cellules de Sertoli → spermatozoïdes.
+### 2. Métabolisme
 
-## Raisonner devant un hypogonadisme
-Testostérone basse avec LH haute : le testicule est malade (Klinefelter, orchite). Testostérone basse avec LH basse : l'hypophyse ou l'hypothalamus ne commandent plus.
+#### 2.1. Biosynthèse
 
-## Les pièges
-- C'est la DHT, pas la testostérone, qui forme les organes génitaux externes et la prostate.
-- La soudure des cartilages de croissance chez le garçon dépend de l'œstradiol formé à partir de la testostérone.
-- Un anabolisant pris par un sportif rend infertile en freinant la LH et la FSH.
+##### 2.1.1. Lieux
+- Les cellules de Leydig du testicule élaborent la testostérone
+- Le cortex ovarien sécrète surtout de l’androstènedione
+- La corticosurrénale élabore essentiellement de la DHA
 
-## Lien avec tes cours
-L1 S2 · Embryologie : « Gamétogenèse » ; L2 S3 · Biochimie : « Axe gonadotrope » ; M2 S10 · Urologie : « Infertilité masculine » ; M2 S10 · Pédiatrie : « Anomalies du développement sexuel ».
+##### 2.1.2. Précurseur
+
+cholestérol, mais synthèse possible à partir de l’acétate
+
+##### 2.1.3. Voies de synthèse
+- La voie de la progestérone (prédominante au niveau du testicule)
+  - Cholestérol → prégnénolone : **20-22 hydroxylase & rupture de la chaine latérale par 20-22 desmolase**
+  - La prégnénolone → Progestérone : ==3β-OH-déshydrogénase & Δ4-Δ5 isomérase==
+  - Progestérone → 17-OH-progestérone : ==17 hydroxylase==
+  - 17-OH-progestérone → androstènedione : ==17-20 desmolase==
+  - Androstènedione → testostérone : ==17 β-OH-déshydrogénase==
+- La voie de la DHA (prédominante au niveau de la surrénale)
+  - Cholestérol → prégnénolone : **20-22 hydroxylase & rupture de la chaine latérale par 20-22 desmolase**
+  - Prégnénolone → 17-OH-prégnénolone : ==17-hydroxylase==
+  - 17-OH-prégnénolone → DHA : ==17-20 desmolase==
+  - DHA → androstanediol : ==17 β-OH-déshydrogénase==
+  - Androstanediol → testostérone
+- Au niveau de l’ovaire : Le stroma ovarien synthétise l’androstènedione et de la testostérone qui sont immédiatement aromatisés en œstrone et œstradiol
+
+**NB** : *Il existe des possibilités de passage : 17-OH-prégnénolone* → *17-OH-progestérone ; DHA* → *androstènedione*
+
+#### 2.2. Métabolisme intermédiaire
+
+##### 2.2.1. Sécrétion
+- Chez l’homme : le testicule sécrète de façon continue 7 mg/24h de testostérone
+- Chez la femme : 0.2 mg/j de testostérone sont produits essentiellement par conversion périphérique de l’androstènedione ovarienne
+
+##### 2.2.2. Transport plasmatique
+
+la testostérone circule en grande partie liée à la SBG +++ (ou TeBG), à la transcortine et l’albumine ; en faible partie libre et active
+
+##### 2.2.3. Dosage
+- **Méthodes** : biologique, radioimmunologique
+- **Résultats** : taux plasmatiques de testostérone : 7 γ/l (homme) et 0,4 γ/l (femme)
+
+#### 2.3. Catabolisme
+- **Dégradation**
+  - Dégradation hépatique : la testostérone et la DHA sont convertis en androstènedione qui subit deux réductions successives et aboutit à des dérivés 3α qui seront glucurono-conjugués, et 3β qui seront sulfo-conjugués
+  - Dégradation dans les organes cibles : testostérone réduite en 5α-dihydrotestostérone (DHT) +++ (puissant androgène) qui sera ensuite métabolisée donnant l’androstanediol 3α ou 3β
+- **Élimination** : urines ++++, bile ++, selles +
+- **Demi-vie** : rapide sauf pour la DHA dont la demi-vie est plus longue
+
+## III. ACTIONS PHYSIOLOGIQUES
+
+### 1. Mécanisme d’action cellulaire
+
+Les androgènes réagissent avec un récepteur intra cellulaire, le complexe androgène - récepteur qui en résulte est transféré au noyau et réagit avec l’ADN pour modifier la transcription génique, entraînant la production de l’ARNm spécifique, puis la synthèse de protéines qui induisent des réponses physiologiques
+
+### 2. Actions
+
+#### 2.1. Rôle des androgènes durant la vie fœtale
+- Différenciation de l’hypothalamus
+- Différenciation sexuelle : stimule le développement des canaux de Wolff → conduits génitaux et organes génitaux externes
+- Stimule la migration des testicules vers le scrotum
+
+#### 2.2. Rôle des androgènes à la puberté
+- **Action sur les organes génitaux**
+  - **OGI** : augmentation de volume des voies excrétrices, de la prostate, des vésicules séminales
+  - **OGE** : augmentation volume pénis, déplissement et pigmentation du scrotum
+- **Apparition des caractères sexuels secondaires** : développement de la musculature, pilosité de type masculin, changement tonalité voix qui devient grave, peau séborrhéique
+- **Autres actions**
+  - La testostérone favorise la spermatogenèse en agissant sur la maturation des cellules germinales
+  - Elle a sous sa dépendance la libido et le comportement masculin agressif
+
+#### 2.3. Effets métaboliques des androgènes
+- **Métabolisme protidique** : anabolisme
+- **Métabolisme lipidique** : stockage des graisses au niveau de la partie supérieure du corps (obésité androïde)
+- **Métabolisme phosphocalcique** : fixation Ca2+ sur l’os
+- **Croissance** : stimulent la croissance mais accélèrent la soudure des cartilages de conjugaison
+- **Érythropoïèse** : action stimulante
+
+## IV. RÉGULATION DE LA SÉCRÉTION D’ANDROGÈNES
+- L’hypothalamus sécrète la GnRH qui agit sur l’hypophyse pour stimuler la sécrétion de LH, cette dernière agit au niveau des cellules de Leydig du testicule pour stimuler la sécrétion de testostérone
+- La testostérone exerce un RC – sur le CHH
+- L’ACTH stimule la production d’androgènes surrénaliens mais ceux-ci n’ont pas d’effet de RC - sur l’ACTH
+
+## V. EXPLORATION – APPLICATIONS
+
+### 1. Exploration
+- **Dosages statiques**
+  - Plasmatique : testostérone plasmatique, LH
+  - Urinaire : 17 cétostéroïdes urinaires
+- **Dosage dynamique** : test au LHRH
+
+### 2. Applications pathologiques
+
+**Hypogonadisme** : taux bas d’androgènes dans le sang avec altération des CSS ; causes : syndrome de Kallman, de Klinefelter…

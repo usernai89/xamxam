@@ -1,94 +1,170 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 TOR ELEPHANTIASIS DES MEMBRES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie
-II- SIGNES
-  II.1- TDD : éléphantiasis filarien du membre inférieur
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Éléphantiasis filarien unilatéral du pied et de la jambe
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Formes topographiques
+    2. Formes étiologiques
+III. DIAGNOSTIC
+  1. Positif
+  2. Différentiel
+  3. Étiologique : cf. formes étiologiques
+IV. TRAITEMENT
+  1. Curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+  2. Préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Éléphantiasis== : stade ultime du ==lymphœdème chronique== : augmentation ==énorme et irréversible== du volume d'un membre, avec ==épaississement et sclérose de la peau== et du tissu sous-cutané (aspect de patte d'éléphant).
-### I.2- Intérêt
-- Fréquent en zone tropicale : ==filariose lymphatique== (maladie tropicale négligée visée par un programme d'élimination), ==podoconiose==, séquelles d'==érysipèles==.
-- ==Handicap== fonctionnel, esthétique et social majeur.
-- Traitement difficile : surtout ==préventif== et ==conservateur== (hygiène, compression) ; chirurgie dans les formes évoluées.
-### I.3- Physiopathologie
-- ==Obstruction ou insuffisance lymphatique== → stase de lymphe riche en ==protéines== → inflammation chronique, ==fibrose==, prolifération du tissu adipeux, épaississement cutané.
-- Les ==surinfections bactériennes== (lymphangites, érysipèles à répétition) aggravent les lésions : cercle vicieux.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : éléphantiasis filarien du membre inférieur
-#### II.1.1- Clinique
-- Antécédents : séjour en ==zone d'endémie==, ==crises de lymphangite aiguë== fébriles récidivantes (lymphangite ==centrifuge==, de la racine vers l'extrémité), adénites.
-- Stades :
-  - ==lymphœdème mou==, prenant le ==godet==, réversible au repos ;
-  - ==lymphœdème dur==, ne prenant plus le godet, irréversible ;
-  - ==éléphantiasis== : membre ==énorme==, déformé, peau ==épaissie==, ==pachydermique==, ==plis profonds==, ==papillomatose== verruqueuse, fissures, ulcérations, suintement de lymphe.
-- ==Signe de Stemmer== : impossibilité de pincer la peau du dos du 2e orteil.
-- ==Indolence==, lourdeur ; souvent ==unilatéral== ou asymétrique.
-- Rechercher une ==porte d'entrée== (intertrigo interorteils), une atteinte ==génitale== (hydrocèle, scrotum).
-#### II.1.2- Paraclinique
-- Filariose : ==microfilaires== dans le sang prélevé ==la nuit== (souvent absentes au stade d'éléphantiasis), ==antigène circulant== (test rapide), ==échographie scrotale== (« danse des filaires »), ==hyperéosinophilie==.
-- ==Écho-Doppler veineux== (éliminer une cause veineuse), ==lymphoscintigraphie== (confirme l'atteinte lymphatique), scanner pelvien (compression).
-- Bilan des surinfections ; glycémie.
-#### II.1.3- Évolution
-- Aggravation par poussées (==dermo-hypodermites== bactériennes), ==impotence==, surinfections mycosiques, ulcérations chroniques ; rarement ==lymphangiosarcome== ; retentissement psychosocial.
+### 1. Définition
 
-### II.2- Formes cliniques
-- Topographiques : ==membres inférieurs== ; ==organes génitaux== (==éléphantiasis du scrotum==, hydrocèle, ==chylurie==) ; membres supérieurs ; sein.
-- Étiologiques :
-  - ==filariose lymphatique== (==Wuchereria bancrofti==, transmise par des ==moustiques==) ;
-  - ==podoconiose== (éléphantiasis non filarien des sujets marchant pieds nus sur des sols volcaniques) ;
-  - ==infectieuses== : érysipèles récidivants, tuberculose ganglionnaire, maladie de Nicolas-Favre ;
-  - ==néoplasiques== et ==iatrogènes== : envahissement ganglionnaire, ==curage== et ==radiothérapie== (gros bras après cancer du sein) ;
-  - ==lymphœdèmes primitifs== (congénitaux, précoces) ; maladie de Kaposi ; lèpre, onchocercose.
+Stade terminal du lymphœdème chronique : atteinte des vaisseaux lymphatiques drainant les membres, responsable d’une extravasation chronique de la lymphe dans les tissus sous-cutanés entrainant une hypertrophie scléro-fibreuse dermo-hypodermique des membres (pachydermie)
 
-## III- DIAGNOSTIC
-- Positif : ==clinique== (gros membre dur, peau pachydermique, signe de Stemmer).
-- Différentiel : ==œdèmes veineux== (thrombose, insuffisance veineuse : godet, varices, dermite ocre), œdèmes ==généraux== (cardiaques, rénaux, hépatiques : bilatéraux, mous), ==lipœdème==, ==myxœdème==, ==mycétome==, tumeurs.
-- Étiologique : contexte, examens parasitologiques, imagerie pelvienne.
+### 2. Intérêt
+- **Épidémiologique** : relativement fréquent
+- **Diagnostique**
+  - Le diagnostic est clinique, confirmé par la lymphoscintigraphie isotopique
+  - Étiologies dominées par la filariose lymphatique
+- **Pronostique** : engage le PV par ses complications (infectieuses), et le PF (altération qualité de vie)
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Réduire le volume==, ==prévenir les surinfections==, améliorer la fonction et la qualité de vie, traiter la cause.
-### IV.2- Moyens
-- ==Hygiène rigoureuse== : lavage quotidien à l'eau et au savon, séchage des plis, soins des portes d'entrée (antifongiques), port de ==chaussures==.
-- ==Physiothérapie décongestive== : ==surélévation== du membre, ==drainage lymphatique manuel==, ==bandages== et ==contention élastique==, exercices.
-- Médicaments : ==antibiotiques== des poussées (pénicilline, amoxicilline) et ==pénicilline retard== en prévention des récidives ; antifilariens (==ivermectine==, ==albendazole==, ==diéthylcarbamazine== selon les zones) ; ==doxycycline== (bactéries symbiotiques des filaires).
-- ==Chirurgie== : ==dérivations lympho-veineuses== (formes précoces), ==résections== du tissu pathologique avec couverture par ==greffes de peau== (opération de Charles) ou lambeaux ; cure d'hydrocèle, plastie du scrotum.
-### IV.3- Indications
-- Tous les stades : ==hygiène + contention + prévention des infections==.
-- Filariose évolutive : antifilariens.
-- Formes ==monstrueuses==, invalidantes, ou éléphantiasis du scrotum : ==chirurgie de réduction==.
-- Prévention collective : ==traitement de masse== annuel, lutte contre les ==moustiques== (moustiquaires), chaussures.
+## II. SIGNES
 
-## V- CONCLUSION
-- L'éléphantiasis est le stade ultime et irréversible du lymphœdème, dominé en zone tropicale par la filariose lymphatique.
-- Le traitement est avant tout préventif et conservateur : hygiène, contention, lutte contre les surinfections ; la chirurgie de réduction s'adresse aux formes évoluées.
+### A. TDD : Éléphantiasis filarien unilatéral du pied et de la jambe
 
-@@explications
-## L'idée en mots simples
-La lymphe est le liquide qui draine les tissus. Si les canaux lymphatiques sont bouchés (par des vers filaires, une infection répétée ou un curage), le membre gonfle. Avec les années et les infections, la peau devient épaisse et dure comme celle d'un éléphant, et ça ne revient plus en arrière.
+#### 1. Signes cliniques
 
-## Ce qui marche vraiment
-Laver, sécher, soigner les petites plaies, surélever, bander : ces gestes simples évitent les infections qui font grossir le membre à chaque poussée.
+##### 1.1. Signes fonctionnels
+- Lourdeur permanente du membre inférieur gênant la marche
+- Impotence fonctionnelle relative du membre inférieur
 
-## Les pièges
-- Au stade d'éléphantiasis, les microfilaires sont souvent absentes du sang.
-- Un gros bras après un cancer du sein est un lymphœdème du curage.
-- Un œdème qui prend le godet des deux côtés fait d'abord chercher le cœur, le rein ou le foie.
+##### 1.2. Signes généraux
 
-## Lien avec tes cours
-L3 S5 · Parasitologie : « Les filarioses » ; M2 S9 · Dermatologie : « Dermo-hypodermites bactériennes » ; M2 S10 · Urologie : « Diagnostic des grosses bourses ».
+absents (en l’absence de complications)
+
+##### 1.3. Signes physiques
+- **Technique** : examen bilatéral et comparatif, toujours faire les mensurations et consigner les résultats sur un schéma daté et signé
+- **Résultats**
+  - **Inspection** : grosse jambe : aspect de ==patte d’éléphant==
+    - ==Hypertrophie== du membre inférieur, avec bouffissure orteils et dos du pied
+    - **Pachydermie** : lésions dermo-hypodermiques avec peau desséchée, craquelée, rugueuse et hyperkératosique
+  - **Palpation** : œdème de dureté ligneuse, ne prenant pas le godet, signe de ==Stemmer== + (impossible de pincer la peau du 2ème orteil), indolore à caractère non inflammatoire
+
+#### 2. Signes paracliniques
+
+##### 2.1. Biologie
+- **NFS** : hyperéosinophilie
+- **Goutte épaisse, frottis sanguin** : mise en évidence de microfilaires
+- **Sérologie filarienne** : positive
+
+##### 2.2. Imagerie
+- **Lymphoscintigraphie** : avec injection de PDC iodé
+  - Actuellement le meilleur examen (référence++), a supplanté la lymphographie directe (douloureuse, techniquement difficile, et potentielle aggravation de la maladie)
+  - Montre un ==ralentissement circulatoire==, permet un ==diagnostic aux stades précoces==
+- **Autres examens**
+  - **Radiographie sans préparation** : calcifications filariennes, épaississement des parties molles
+  - **Échographie du MI** : montre l’œdème sous forme d’image hétérogène sous-cutanée
+  - **TDM/ IRM**
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : Constantes (T), examen locorégional avec mensurations
+- **Paraclinique** : lymphoscintigraphie
+
+##### 3.2. Modalités évolutives
+- **Sous traitement** : évolution peut être favorable
+- ==Ailleurs== l’évolution est défavorable avec des complications
+  - ==Ulcération== avec lymphorragie faite d’un écoulement blanc crémeux
+  - **Surinfection**
+    - **Lymphangite aiguë** : infection bactérienne (le plus souvent streptococcique)
+      - Fièvre à 38-39°C, frissons
+      - Membre inférieur augmenté de volume, lourd, douloureux, tendu
+      - Adénopathie inguinale
+    - **Érysipèle du MI** : placard inflammatoire : rouge, douloureux, chaud
+    - **Fasciite nécrosante** : rare
+    - **Tétanos**
+    - ==Mycoses== fréquentes avec intertrigos par ↑ macération des plis cutanés
+  - **Complications tumorales** : angiosarcome de Stewart Treves : rare
+  - **Complications artérioveineuses** : thrombose veineuse profonde
+  - **Atteintes radiculaires** : cruralgies, sciatalgies
+
+### B. Formes cliniques
+
+#### 1. Formes topographiques
+- ==Forme prenant tout le MI== (pied, jambe et cuisse)
+- **Forme bilatérale**
+- **Formes localisées aux membres supérieurs** : le plus souvent secondaires à un curage ganglionnaire axillaire d'un cancer du sein
+
+#### 2. Formes étiologiques
+
+##### 2.1. Lymphœdèmes primaires
+- **Aplasie ou hypoplasie lymphatique**
+- **Anomalie congénitale des lymphatiques** : maladie de Milroy
+- **Anomalie non congénitale des lymphatiques** : maladie de Meige
+
+##### 2.2. Lymphœdèmes secondaires
+- **Obstructifs**
+  - Métastases de cancer
+  - Tuberculose ganglionnaire
+- **Iatrogènes**
+  - Section tronc lymphatique par curage ganglionnaire axillaire/ inguinal
+  - Radiothérapie des aires ganglionnaires
+
+## III. DIAGNOSTIC
+
+### 1. Positif
+- **Épidémiologie** : zone d’endémie filarienne
+- **Clinique** : œdème de dureté ligneuse, indolore, d’extension progressive avec hypertrophie du derme et du tissu sous-cutané
+- **Paraclinique** : lymphoscintigraphie isotopique
+
+### 2. Différentiel
+- **Aux membres inférieurs**
+  - **Forme unilatérale** : mycétome du dos du pied, érysipèle de la jambe
+  - **Forme bilatérale** : il s’agit des causes générales : œdèmes mous prenant le godet, bilatérale et symétrique, indolore…
+    - Insuffisance cardiaque
+    - Œdèmes de type rénal (syndrome néphrotique)
+    - Cirrhose
+    - Dénutrition sévère par hypoprotidémie
+- **Aux membres supérieurs** : thrombose veineuse du membre supérieur : écho-doppler du MS ++
+
+### 3. Étiologique : cf. formes étiologiques
+
+## IV. TRAITEMENT
+
+### 1. Curatif
+
+#### 1.1. Buts
+- Ramener volume du membre à la normale (en favorisant le drainage lymphatique)
+- Éviter / traiter les complications
+- Traitement étiologique si possible
+
+#### 1.2. Moyens
+- **Mesures hygiéno-diététiques** : éviter station debout prolongée, surélévation du membre, éviter la chaleur et le soleil, nettoyage régulier aux antiseptiques, pas de prise de sang ou de tension artérielle du côté malade
+- **Moyens médicamenteux** : Antibiotiques, Filaricides, SAT-VAT
+- **Moyens instrumentaux** : moyens regroupés sous le terme de physiothérapie décongestive avec : **bandage élastique réducteurs, drainage manuel, pressothérapie**
+- **Moyens chirurgicaux**
+  - ==Exérèse tissu sous-cutané==
+  - ==Opération fonctionnelle courcircuitant l’obstacle==
+- **Psychothérapie de soutien**
+
+#### 1.3. Indications
+- **Dans tous les cas** : MHD, SAT/ VAT, psychothérapie de soutien
+- **Éléphantiasis filarien** : filaricides + physiothérapie décongestive
+- **Complications infectieuses** : érysipèle ou lymphangite : ATB : Péni G par voie IV dans 500 cc de sérum physiologique ; associer aminoside et métronidazole en cas de fasciite nécrosante
+- ==Chirurgie== si absence d’amélioration au traitement médical, lymphangite fréquente
+
+### 2. Préventif
+- Lutte anti-vectorielle : élimination des gîtes larvaires et moustiquaires imprégnées d'insecticides
+- Chimioprophylaxie de masse
+- Port de chaussures adaptées

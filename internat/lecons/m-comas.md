@@ -1,87 +1,203 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M2 N1 COMAS NON TRAUMATIQUES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-II- CONDUITE À TENIR EN URGENCE
-III- DIAGNOSTIC POSITIF ET DE PROFONDEUR
-IV- DIAGNOSTIC DIFFÉRENTIEL
-V- DIAGNOSTIC ÉTIOLOGIQUE
-  V.1- Démarche
-  V.2- Comas métaboliques et toxiques
-  V.3- Comas infectieux
-  V.4- Comas avec signes de localisation
-VI- TRAITEMENT
-VII- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic de gravité
+  3. Diagnostic différentiel
+  4. Diagnostic étiologique
+    4.1. Enquête étiologique
+    4.2. Principales étiologies
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Coma== : ==altération de la conscience== (vigilance) dont le patient ne peut être éveillé par des stimulations, avec ==yeux fermés== ; il traduit une atteinte de la ==substance réticulée activatrice ascendante== du tronc cérébral ou des deux hémisphères.
-- Non traumatique : causes ==métaboliques, toxiques, infectieuses, vasculaires, tumorales, épileptiques==.
-### I.2- Intérêt
-- ==Urgence== diagnostique et thérapeutique : risque vital (voies aériennes, respiration, circulation).
-- Causes très fréquentes en Afrique : ==paludisme grave==, ==méningites==, ==hypoglycémie==, ==diabète==, ==AVC==, ==intoxications==, éclampsie.
-- Certaines causes sont ==immédiatement curables== (hypoglycémie).
+## I. INTRODUCTION
 
-## II- CONDUITE À TENIR EN URGENCE
-- ==Libérer les voies aériennes==, ==position latérale de sécurité==, aspiration, ==oxygène== ; intubation si ==Glasgow ≤ 8== ou détresse respiratoire.
-- ==Circulation== : voie veineuse, remplissage si collapsus.
-- ==Glycémie capillaire immédiate== : si basse, ==sérum glucosé hypertonique 30 %== (+ ==vitamine B1== chez l'alcoolique ou le dénutri).
-- Température, ==goutte épaisse== (zone d'endémie), prélèvements ; traitement des ==convulsions== ; sonde gastrique et urinaire ; nursing.
+### 1. Définition
 
-## III- DIAGNOSTIC POSITIF ET DE PROFONDEUR
-- ==Score de Glasgow== : ouverture des yeux (1 à 4), réponse verbale (1 à 5), réponse motrice (1 à 6) ; coma si ≤ 8 ; chez l'enfant : ==score de Blantyre== (paludisme).
-- Examen ==neurologique== :
-  - ==pupilles== (taille, symétrie, réflexe photomoteur) ; ==réflexes du tronc== (cornéen, oculocéphalique, oculo-cardiaque) ;
-  - ==réactions motrices== : orientées, non orientées, ==décortication== (flexion), ==décérébration== (extension) ;
-  - ==signes de localisation== (hémiplégie, asymétrie des pupilles), ==raideur méningée== ;
-  - ==respiration== (Cheyne-Stokes, Kussmaul, ataxique).
-- Examen général : constantes, ==haleine== (alcool, acétone, foetor hepaticus, urémie), peau (ictère, ==purpura==, traces d'injection, morsure), langue (morsure : épilepsie), signes de traumatisme, ==déshydratation==.
+Altération globale et prolongée de la vigilance et conscience non immédiatement réversible avec rupture de la vie de relation associée ou non à des troubles des fonctions végétatives en dehors de tout traumatisme
 
-## IV- DIAGNOSTIC DIFFÉRENTIEL
-- ==Syncope== (perte de connaissance brève), ==hypersomnie==, ==mutisme akinétique==, ==état de mal non convulsivant==, ==locked-in syndrome== (éveillé, mouvements oculaires verticaux conservés), ==simulation et troubles conversifs== (résistance à l'ouverture des yeux), ==mort encéphalique==.
+### 2. Intérêt
+- **Épidémiologique** : fréquent en pratique quotidienne
+- **Diagnostique** : le diagnostic est clinique, les étiologies multiples dominées dans nos régions par les causes infectieuses et métaboliques
+- **Pronostique** : urgence vitale +++ évaluation et PEC immédiates
 
-## V- DIAGNOSTIC ÉTIOLOGIQUE
-### V.1- Démarche
-- ==Interrogatoire de l'entourage== (mode d'installation, antécédents : diabète, épilepsie, HTA, alcool, VIH, médicaments, toxiques), contexte (fièvre, grossesse).
-- Examens : ==glycémie==, ionogramme, urée, créatinine, calcémie, gaz du sang, bilan hépatique, NFS, ==goutte épaisse==, hémocultures, toxiques ; ==scanner cérébral== ; ==ponction lombaire== (si pas de signe d'hypertension intracrânienne ni de localisation, ou après scanner) ; EEG.
-### V.2- Comas métaboliques et toxiques (sans signe de localisation, pupilles réactives)
-- ==Hypoglycémie== (sueurs, agitation : insuline, sulfamides, paludisme, alcool).
-- ==Diabète== : ==acidocétose== (déshydratation, haleine acétonique, Kussmaul), ==coma hyperosmolaire== (sujet âgé, déshydratation majeure), ==acidose lactique== (metformine).
-- ==Encéphalopathie hépatique== (astérixis, ictère), ==urémique==, ==respiratoire== (hypercapnie), ==hyponatrémie==, hypercalcémie, ==hypothyroïdie== (coma myxœdémateux), insuffisance surrénale.
-- ==Intoxications== : ==benzodiazépines==, ==barbituriques==, ==alcool==, opiacés (myosis serré), ==monoxyde de carbone==, ==organophosphorés== (myosis, hypersécrétion), plantes et produits traditionnels.
-- ==Hypothermie==, ==coup de chaleur== ; ==encéphalopathie de Gayet-Wernicke==.
-### V.3- Comas infectieux (fébriles)
-- ==Paludisme grave== (neuropaludisme : ==urgence numéro 1 en zone d'endémie==), ==méningites== bactériennes et tuberculeuse, ==méningo-encéphalites== (herpès), abcès cérébral, ==toxoplasmose cérébrale== et cryptococcose (VIH), ==septicémies==, trypanosomiase, rage, typhoïde.
-### V.4- Comas avec signes de localisation
-- ==AVC== : ==hématome== (HTA), infarctus étendu ou du tronc ; ==hémorragie méningée== ; ==thrombophlébite cérébrale== (post-partum).
-- ==Tumeurs cérébrales==, ==abcès==, ==hématome sous-dural chronique==.
-- ==Éclampsie== (femme enceinte : HTA, protéinurie, convulsions).
-- ==Coma post-critique== ou état de mal épileptique.
+## II. DIAGNOSTIC
 
-## VI- TRAITEMENT
-- Buts : ==maintenir les fonctions vitales==, ==traiter la cause==, prévenir les complications.
-- Symptomatique : ==liberté des voies aériennes==, oxygène, ventilation, maintien de la pression artérielle, lutte contre l'==hypertension intracrânienne== (tête à 30°, osmothérapie), contrôle de la ==glycémie==, de la ==température== et de la ==natrémie==, anticonvulsivants.
-- ==Nursing== : retournements, prévention des ==escarres==, soins des yeux et de la bouche, sonde urinaire, ==nutrition entérale==, prévention des ==thromboses== et des pneumopathies d'inhalation, kinésithérapie.
-- ==Étiologique== : glucosé (hypoglycémie), ==insuline + réhydratation== (acidocétose), ==artésunate intraveineux== (paludisme), ==antibiotiques== (méningite), ==antidotes== (naloxone pour les opiacés, flumazénil prudent, oxygène hyperbare pour le CO, atropine et pralidoxime pour les organophosphorés), sulfate de magnésium et extraction fœtale (éclampsie), neurochirurgie (hématome, tumeur).
+### 1. Diagnostic positif
 
-## VII- CONCLUSION
-- Devant un coma, on assure d'abord les fonctions vitales et on fait une glycémie capillaire, puis on cherche la cause : présence ou non de fièvre et de signes de localisation guide l'enquête.
-- En Afrique, le paludisme grave, les méningites, l'hypoglycémie et les AVC dominent : goutte épaisse, glycémie et scanner sont les examens clés.
+L’examen des fonctions supérieures (plus précisément de la ==conscience==) permet d’affirmer le coma et d’apprécier la profondeur
 
-@@explications
-## L'idée en mots simples
-Le malade ne se réveille pas, même quand on le secoue ou qu'on le pince. Avant de chercher pourquoi, on vérifie qu'il respire, que le cœur tient, et on mesure son sucre : une hypoglycémie se guérit en une minute avec du sucré dans la veine.
+- Échelle de Glasgow : avec 3 items : E + V+ M : côté de 3 à 15
+  - **Ouverture des yeux (E)**
 
-## Les trois questions de l'enquête
-1. Fièvre ? → paludisme, méningite.
-2. Signe d'un côté (hémiplégie, pupille dilatée) ? → AVC, tumeur, hématome.
-3. Ni l'un ni l'autre ? → sucre, toxique, foie, rein, sel.
+|   | • Spontanée | 4 |
+| --- | --- | --- |
+|   | • A l’appel | 3 |
+|   | • A la stimulation Douloureuse | 2 |
+|   | • Absente | 1 |
+| ü | Réponse verbale (V) |   |
+|   | • Orientée | 5 |
+|   | • Confuse | 4 |
+|   | • Inappropriée | 3 |
+|   | • Incompréhensible | 2 |
+|   | • Absente | 1 |
+| ü | Réponse motrice (M) |   |
+|   | • Sur Ordre | 6 |
+|   | • Réactivité aux stimulus douloureux |   |
+|   | o Localisée | 5 |
+|   | o Retrait (évitement) | 4 |
+|   | o Flexion (décortication) | 3 |
+|   | o Extension (décérébration) | 2 |
+|   | o Absente | 1 |
 
-## Les pièges
-- Toujours glycémie et goutte épaisse.
-- Un comateux alcoolique peut avoir un traumatisme crânien ou une hypoglycémie.
-- Pupilles en tête d'épingle : opiacés ou organophosphorés (ou lésion du pont).
+**Coma = Glasgow ≤ 7/ 15** : la baisse du Glasgow est corrélée à la profondeur du coma
 
-## Lien avec tes cours
-L3 S5 · Sémiologie neurologique : « Sémiologie des comas non traumatiques » ; M1 S8 · Réanimation : « Comas » ; M1 S8 · Stage au service des maladies infectieuses : « Coma fébrile : conduite à tenir ».
+- **Score de Liège**
+  - Réflexe fronto-orbiculaire 5
+  - Réflexe oculo-céphalogyre vertical 4
+  - Réflexe photomoteur 3
+  - Réflexe oculo-céphalogyre horizontal 2
+  - Réflexe oculo-cardiaque 1
+- **Score de Glasgow-Liège** : association des 2 précédents (4-20)
+
+**Classification en stades**
+
+  - **Stade 1** : coma vigile (léger)
+  - **Stade 2** : coma proprement dit (modéré)
+  - **Stade 3** : coma profond
+  - **Stade 4** : coma dépassé
+
+### 2. Diagnostic de gravité
+- ==Évaluer les fonctions végétatives== (état cardio-circulatoire et respiratoire) : TA, FC, FR, T° (++). Toute défaillance d’une de ces fonctions cardiaques et ou respiratoire constitue une situation d’urgence
+  - Baisse importante de la PA (choc ou CCV)
+  - Irrégularité fréquence ou pauses respiratoires, encombrement des voies aériennes
+  - Hypothermie
+- **Rechercher des complications de décubitus** : pneumopathie d’inhalation avec détresse respiratoire aiguë, escarres, accidents thrombo-emboliques, complications ophtalmologiques (kératite)
+
+**CAT**
+
+- **Libération des voies aériennes supérieures**
+  - Désobstruction, aspiration
+  - Intubation et ventilation artificielle si dépression respiratoire
+- **Voies veineuses de bon calibre**
+  - Prélèvement d’urgence : NFS, GSRH, TP, TCK, glycémie, ionogramme sanguin, GDS
+  - Remplissage vasculaire si collapsus
+  - SG 30% en IVD (Dextro) si hypoglycémie
+- **Mesures non spécifiques**
+  - Nursing, mobilisation, matelas alternating, kinésithérapie
+  - Prévention des phlébites
+  - Protection cornéenne
+  - Pansement gastrique
+- **Surveillance régulière horaire** : Glasgow, constantes (pouls, TA, FR, T°, diurèse)
+
+### 3. Diagnostic différentiel
+- **Coma traumatique** : notion de traumatisme à l’interrogatoire, examen en faveur d’un TCE ou dans le cadre d’un polytraumatisme.
+- **Mutisme akinétique** : absence de parole et de mouvements mais ouverture des yeux possible avec clignement à la menace
+- **Pseudo-coma hystérique ou non réactivité psychogène** : patient yeux fermés, ne bouge pas, ne parle pas.
+- **Locked-in syndrome** : paralysie du visage, des 4 membres et des mouvements oculaires latéraux, mouvements oculaires verticaux sont possibles
+- **Autres** : hypersomnies, confusion mentale
+
+### 4. Diagnostic étiologique
+
+#### 4.1. Enquête étiologique
+- **Interrogatoire** : temps capital +++ ; (entourage)
+  - État civil
+  - Mode d’installation brutal ou progressif et circonstance de survenue
+  - Notion de traumatisme crânien
+  - Signes ayant précédés le coma : céphalées, déficit focal…
+  - Antécédents : métaboliques (HTA, diabète), neurologiques (épilepsies) cirrhose, psychiatrique, néphrologique
+  - Mode de vie : Alcool, tabac, toxique, profession
+  - Traitement en cours
+- **Examen général** : outre l’atteinte des fonctions végétatives ; recherchera
+  - Syndrome infectieux
+  - Signe d’une affection endocrinienne ou viscérale
+  - Signes d’intoxication : point de piqure, odeur acétonique de l’haleine
+- **Examen physique**
+  - **Examen neurologique** : recherchera
+    - **Signes de localisation neurologique**
+      - Réponse inadaptée aux stimulations douloureuses
+      - Rigidité de décortication : flexion MS, extension MI
+      - Rigidité de décérébration : extension pronation MS, extension MI
+      - Hémiplégie
+      - Asymétrie motrice d’un hémicorps
+      - Hypotonie avec chute + lourdeur d’un membre atteint
+      - Babinski unilatéral
+      - Paralysie faciale
+      - Spontanée : hypotonie joue paralysée (malade fume la pipe)
+      - MEE par manœuvre de Pierre Marie Foix
+    - **Signes méningés** : raideur de la nuque, signe de Kernig, signe de Brudzinski
+    - **Signes oculaires**
+      - Déviation conjuguée tête et yeux vers le côté opposé HMP
+      - Déviation d’un œil : strabisme divergent…
+      - Pupilles : diamètre, symétrie, RPM : myosis ou mydriase uni ou bilatérale, réactive ou aréactive
+      - Réflexe cornéen
+    - **Mouvements anormaux** : crises brèves (épilepsies) myoclonies diffuses, …
+    - **ROT, RCP**
+    - L’examen neurologique est complet : sensibilité, tonicité…
+  - **Respiration**
+    - Dyspnée de Cheynes-Stokes
+    - Hyperventilation neurogène centrale
+    - Respiration apneustique : pause à chaque mouvement respiratoire
+    - Respiration ataxique : anarchique, irrégulière
+  - **Examen complet de tous les appareils** : cutanéo-phanarien, digestif (haleine)…
+- **Examens complémentaires** : fonction de l’orientation étiologique
+  - **Biologie**
+    - NFS, VS, GSRH, GDS, TP, TCK
+    - IS, urée, créatininémie, bilan hépatique, glycémie, calcémie
+    - Recherche de toxique, alcoolémie
+    - Hémoculture, PL
+  - **Imagerie** : ECG, EEG, Rx thorax, TDM/IRM
+
+#### 4.2. Principales étiologies
+
+##### 4.2.1. Causes infectieuses (fébriles)
+- **Causes bactériennes**
+  - **Méningite purulente ou tuberculeuse**
+    - Syndrome méningé + syndrome infectieux
+    - PL→ LCR trouble avec PNA dans les MP et clair avec lymphocytose dans la tuberculose
+  - **Abcès cérébral** : triade de Bergman
+- **Causes virales : méningo-encéphalite herpétique**
+- **Causes parasitaires**
+  - **Neuropaludisme**
+    - Fièvre, coma et/ou convulsion, troubles du tonus, signes méningés
+    - GE (+) à P. falciparum avec densité parasitaire ˃ 5%
+    - **Toxoplasmose** : terrain VIH
+- **Cause mycosique** : cryptococcose
+
+##### 4.2.2. Causes métaboliques
+- **Troubles de la glycémie**
+  - Coma hypoglycémique
+  - Coma acido-cétosique
+  - Coma hyperosmolaire
+- **Encéphalopathies**
+  - Hépatique : cirrhose
+  - Rénale : coma urémique
+- **Endocrinopathies**
+  - Crise aiguë thyrotoxique
+  - Insuffisance surrénale aiguë
+  - Hypothyroïdie = coma myxœdémateux
+  - Hypercalcémie aiguë dans hyperparathyroïdie
+- **Autres**
+  - Encéphalopathie de Gayet Wernicke : carence en vitamine B1
+  - Hypothermie profonde
+  - Trouble hydro-électrolytique majeur : hypo ou hypernatrémie, déshydratation ou hyperhydratation
+
+##### 4.2.3. Causes neurologiques
+- **Causes vasculaires** : coma d’installation brutale
+  - Avec signes de localisation neurologique : AVC ischémique ou hémorragique
+  - Sans signes de localisation neurologique
+    - Hémorragie méningée
+    - Encéphalopathie hypertensive
+    - Thrombophlébite cérébrale
+- **Causes tumorales** : installation progressive : déficit en tâche d’huile + comitialité + syndrome d’HIC
+- **Causes comitiales** : coma postcritique, état de mal épileptique généralisé
+
+##### 4.2.4. Causes toxiques
+- Intoxication alcoolique
+- Intoxication médicamenteuse : benzodiazépine, barbiturique, antidépresseur
+- Surdosage en opiacé : morphine, héroïne
+- Intoxication au CO, organophosphorés

@@ -1,91 +1,181 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C2 TOR MYCETOMES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Épidémiologie et agents
-II- SIGNES
-  II.1- TDD : mycétome du pied à la phase d'état
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Mycétome dorso-plantaire du pied polyfistulisé (pied de Madura)
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes topographiques
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens et méthodes
+    1.3. Indications
+  2. Prévention
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Mycétome== : ==pseudo-tumeur inflammatoire chronique== des tissus sous-cutanés, puis des os, due à des agents ==fongiques== (==eumycétomes==) ou ==bactériens== (==actinomycétomes==), qui émettent des ==grains== par des ==fistules==.
-### I.2- Intérêt
-- Maladie ==tropicale négligée==, fréquente dans la bande ==sahélienne== (Sénégal, Mauritanie, Soudan).
-- Atteint le ==paysan== et l'éleveur ; évolution lente et ==indolore== : consultation tardive, ==atteinte osseuse==, ==amputation==.
-- Le traitement dépend de l'agent : ==médical== pour les actinomycétomes, ==médico-chirurgical== pour les eumycétomes.
-### I.3- Épidémiologie et agents
-- Agents présents dans le ==sol== et sur les ==épineux== ; inoculation par ==piqûre== ou blessure (marche ==pieds nus==).
-- Homme adulte jeune, rural ; zone à longue saison sèche.
-- ==Eumycétomes== : ==Madurella mycetomatis== (==grains noirs==), Leptosphaeria (noirs), Scedosporium (blancs).
-- ==Actinomycétomes== : ==Actinomadura madurae== (grains blancs), ==Actinomadura pelletieri== (==grains rouges==), ==Streptomyces somaliensis== (jaunes), ==Nocardia== (blancs, très petits).
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : mycétome du pied à la phase d'état (« pied de Madura »)
-#### II.1.1- Clinique
-- Début : ==nodule sous-cutané indolore== après une piqûre oubliée, évoluant sur des mois ou des années.
-- Phase d'état : ==tuméfaction== du pied, ==polyfistulisée==, déformante ; ==fistules== à orifice bourgeonnant laissant sourdre du pus contenant des ==grains== (noirs, blancs, rouges ou jaunes).
-- ==Indolence== relative et ==état général conservé== ; pas de fièvre.
-- Peau épaissie, cicatrices d'anciennes fistules ; ==adénopathies== inguinales possibles (actinomycétomes).
-#### II.1.2- Paraclinique
-- ==Examen des grains== (recueillis au pansement ou par biopsie) : ==couleur==, taille ; ==examen direct== : filaments ==mycéliens larges== (champignon) ou ==fins== (actinomycète) ; ==culture== (Sabouraud, Löwenstein).
-- ==Histologie== d'une ==biopsie profonde== : grains au centre d'un granulome à polynucléaires.
-- ==Radiographie== : ==ostéite== : géodes, lacunes, périostite, ostéolyse, ostéocondensation.
-- ==Échographie== (grains hyperéchogènes), ==IRM== (signe du « point dans le cercle ») : extension aux parties molles et à l'os.
-#### II.1.3- Évolution
-- Lente, par contiguïté : ==peau → muscles → os== ; destruction du pied, ==surinfections== bactériennes, extension ganglionnaire (actinomycétomes).
-- Sans traitement : ==invalidité==, amputation ; récidives après traitement insuffisant.
+### 1. Définition
 
-### II.2- Formes cliniques
-- Topographiques : ==pied== (70 %), jambe, genou, ==main==, fesse, dos, nuque et ==cuir chevelu== (port de charges ; risque d'atteinte crânienne), thorax (Nocardia : atteinte pleuro-pulmonaire).
-- Étiologiques :
-  - ==eumycétome== : évolution lente, bien limité, ==peu de fistules==, atteinte osseuse tardive (lacunes rondes) ;
-  - ==actinomycétome== : plus ==inflammatoire==, ==fistules nombreuses==, ==atteinte osseuse précoce== et étendue, adénopathies.
-- Formes de début (nodule), formes osseuses primitives.
+Tout processus pathologique au cours duquel des agents fongiques ou actinomycosiques d’origine ==exogène== produisent des grains parasitaires
 
-## III- DIAGNOSTIC
-- Positif : ==tuméfaction + fistules + grains== ; identification de l'agent par examen direct, culture, histologie.
-- Différentiel : ==ostéomyélite chronique== fistulisée, ==tuberculose ostéo-articulaire==, ==maladie de Kaposi==, ==botryomycose==, sporotrichose, chromomycose, ==éléphantiasis==, tumeurs (sarcome, carcinome épidermoïde sur fistule).
-- Étiologique : distinguer ==champignon== et ==bactérie==, car le traitement en dépend.
+### 2. Intérêt
+- **Épidémiologique** : fréquent dans les régions tropicales et sub-tropicales sèches semi-désertiques « la bande de mycétome »
+- **Diagnostique** : facile dans les formes fistulisées, plus difficile dans les formes encapsulées, intérêt de l’imagerie mais doit être précoce
+- **Pronostique** : grave pouvant engager le PF (atteinte osseuse), et PV (atteinte viscérale)
+- **Thérapeutique** : le traitement curatif est médical pour la forme actinomycosique, et chirurgical pour la forme fongique ; la prévention passe par la désinfection des plaies, et le port de chaussures protectrices
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Éradiquer l'agent==, conserver le membre et sa ==fonction==, éviter les récidives.
-### IV.2- Moyens
-- Actinomycétomes : ==antibiotiques prolongés== : ==cotrimoxazole== (plusieurs mois à plus d'un an), associé selon la gravité à l'==amikacine== (cures), à la rifampicine, à l'amoxicilline-acide clavulanique.
-- Eumycétomes : ==antifongiques== prolongés (==itraconazole==, kétoconazole, voriconazole ; terbinafine) : efficacité partielle.
-- ==Chirurgie== : ==exérèse large en bloc== (passant en tissu sain, sans ouvrir la lésion), ==amputation== dans les formes osseuses étendues.
-- Soins locaux, traitement des surinfections, appareillage, rééducation.
-### IV.3- Indications
-- ==Actinomycétome== : ==traitement médical== ; chirurgie rarement nécessaire.
-- ==Eumycétome== : ==antifongique + exérèse chirurgicale== (antifongique avant et après) ; ==amputation== si l'os est très atteint ou en cas d'échec.
-- Prévention : ==port de chaussures==, soin des plaies, ==consultation précoce== au stade de nodule.
+## II. SIGNES
 
-## V- CONCLUSION
-- Le mycétome est une infection chronique du sous-cutané et de l'os, typique du paysan sahélien marchant pieds nus : tuméfaction, fistules et grains.
-- Identifier l'agent est essentiel : antibiotiques pour les actinomycétomes, antifongiques et chirurgie pour les eumycétomes ; le diagnostic précoce évite l'amputation.
+### A. TDD : Mycétome dorso-plantaire du pied polyfistulisé (pied de Madura)
 
-@@explications
-## L'idée en mots simples
-Une épine pique le pied d'un cultivateur et y dépose un microbe du sol. Pendant des années, sans faire mal, une boule grossit, se perce de petits trous par où sortent du pus et des grains. Sans soins, l'os est rongé.
+#### 1. Signes cliniques
 
-## La couleur des grains oriente
-Noirs : champignon (Madurella). Rouges : bactérie (Actinomadura pelletieri). Blancs ou jaunes : l'un ou l'autre, le laboratoire tranche.
+##### 1.1. Incubation
+- Longue : quelques semaines à plusieurs mois voire des années
+- Silencieuse, parfois notion de piqure (épines+++) chez un paysan ou pasteur, marchant pieds nus
 
-## Les pièges
-- Ce n'est pas douloureux : le malade vient tard.
-- Bactérie = médicaments ; champignon = médicaments + chirurgie. Ne pas opérer un actinomycétome d'emblée.
-- Une exérèse qui ouvre la lésion la dissémine : on passe au large.
+##### 1.2. Invasion ou phase de début
+- Prurit au niveau de la zone de piqure avec douleur/ pesanteur gênant la marche
+- Zone infiltrée avec une ou plusieurs tuméfactions ± inflammatoires : petites, fermes, douloureuses, surmontées d’une petite fistule
 
-## Lien avec tes cours
-M2 S9 · Dermatologie : « Mycétomes » ; M1 S7 · Traumatologie-orthopédie : « Mycétome : aspects orthopédiques », « Ostéomyélites et ostéites ».
+##### 1.3. Phase d’état
+- **Examen local**
+  - Pied déformé, pseudo tumoral avec volumineuse tuméfaction inflammatoire ± douloureuse, surmontée de nodosités dermiques et hypodermiques polyfistulisées donnant un aspect en ==pomme d’arrosoir==
+  - Ces fistules peuvent s’ouvrir, se fermer, se rouvrir → = « ==Fourmilière d’André== » ; elles laissent soudre un liquide contenant des grains de couleur variable
+    - Grains noirs toujours fongiques
+    - Grains rouges toujours actinomycosiques
+    - Grains blancs, jaunes pouvant être fongiques ou actinomycosiques
+  - La plante du pied est convexe avec perte de l’appui des orteils
+
+**NB** : mensuration comparative des pieds et consigner les résultats sur un schéma daté et signé
+
+- **Examen loco-régional** : rechercher ADP inguinales satellites
+- **Examen complet** : examen de tous les appareils (rechercher des atteintes viscérales)
+
+#### 2. Signes paracliniques
+
+##### 2.1. Biologie
+- **SIBNS** : HL, ↑ VS, ↑CRP, ↑fibrinémie, anémie inflammatoire, ↑γ-globulines
+- **Mycologie**
+  - ==Prélèvement== pus en profondeur : lésions jeunes, micro-abcès non encore fistulisés
+  - ==Macroscopie== (après lavage à eau physiologique stérile) note caractères (taille-couleur)
+  - **Examen au microscope**
+    - Grains actinomycosiques : filaments fins < 1µm de diamètre
+    - Grains fongiques : filaments septés 0,5-2 mm de diamètre, ± vésiculés
+  - **Culture**
+    - Milieu de Löwenstein : grains actinomycosiques
+    - Milieu de Sabouraud : grains fongiques
+
+##### 2.2. Histopathologie
+- **Technique** : biopsie d’un micro-abcès ou d’une fistule
+- **Résultats** : granulome inflammatoire centré par un grain spécifique à chaque espèce
+
+##### 2.3. Imagerie : recherche une extension
+- **Radiographie osseuse du membre atteint** : image de destruction (érosions/ géodes) ou de reconstruction osseuse (ostéocondensation)
+- **TDM/ IRM** : degré d’extension aux tissus mous et localisation grains
+- **Échographie** : recherche de métastases viscérales
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : constantes, mensuration, examen loco-régional et général
+- **Paraclinique** : radio standard, TDM
+
+##### 3.2. Modalités évolutives
+- **Sous traitement précoce** : favorable vers la guérison mais les récidives sont possibles
+- **Spontanément** : l’évolution est défavorable
+  - Chronique sur plusieurs années avec le tableau historique de « pied de Madura », la maladie devient alors très invalidante avec impotence fonctionnelle du membre
+  - Complications
+    - Atteinte osseuse +++ (ostéite séquestrante)
+    - Extensions ganglionnaires (ADP), viscérale
+    - Surinfection/ gangrène
+    - Artérite/ phlébite
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- **Formes anatomo-cliniques**
+  - Formes encapsulées : non fistulisées, pseudo-kystique
+  - Formes sèches
+  - Formes pédiculées
+- **Formes selon le type**
+  - Forme fongique : peu inflammatoire, peu fistulisée, d’évolution lente (peu ostéophile, extension viscérale rare)
+  - Forme actinomycosique : très inflammatoire, plus de fistules, d’évolution plus rapide (extension osseuse, ganglionnaire, ou viscérale plus rapide)
+
+#### 2. Formes topographiques
+- Formes podales
+  - Forme dorsale isolée : le plus souvent encapsulée → diagnostic tardif
+  - Forme plantaire isolée : malade consulte tôt car la marche est gênée
+- Formes extrapodales
+  - Main : envahissement rapide des tendons et des os
+  - Cuir chevelu : essentiellement dermatophytique
+  - Tronc : grave car peut pénétrer dans le canal rachidien et entrainer un syndrome de compression médullaire lente
+- Formes multifocales
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Épidémiologique** : bande mycétomique, mode de vie et profession
+- **Clinique** : Lésions pseudo-tumorales, polyfistulisées avec émission de grains
+- **Paraclinique** : mycologie et histologie
+
+### 2. Diagnostic différentiel
+- Maladie de Kaposi
+- Pied lépreux dans lèpre lépromateuse
+- Tuberculose scrofuloderme avec atteinte ostéo-articulaire
+- Ostéite chronique fistulisée
+- Actinomycose à Actinomyces israelli
+
+### 3. Diagnostic étiologique
+- **Germes** : principaux agents pathogènes (responsables de plus de 80% des mycétomes)
+  - Fongiques : Madurella mycetomatis : évolution à bas bruit, complications osseuses
+  - Actinomycosiques
+    - Grains rouges : Actinomadura pelletieri +++
+    - Grains blancs et jaune : Actinomadura madurae, Streptomyces somaliensis, Nocardia Astéroïdes et brasiliensis
+- **Porte d’entrée** : transcutanée : piqure d’épine +++ ou d’arête de poisson
+- **Terrain** : paysans ou pasteurs, sujets ayant l’habitude de marcher pieds nus
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Stériliser le foyer infectieux
+- Préserver fonction et anatomie du membre
+- Éviter les complications et récidives
+
+#### 1.2. Moyens et méthodes
+- **Médicaux**
+  - **Antibactériens**
+    - Cotrimoxazole fort (sulfaméthoxazole-triméthoprime) : 480 mg : 2cp x 3/ j
+    - Streptomycine : IM
+    - Amoxicilline-acide clavulanique : 500-125 : 1 cp x 3/j
+  - **Antifongiques**
+    - Kétoconazole : 200-400 mg/j pendant 6 mois à 1 an
+    - Autres : itraconazole/ terbinafine
+- **Chirurgicaux**
+  - Véritable chirurgie carcinologique : exérèse (sans laisser de grains sinon risque de récidives) + curage ganglionnaire
+  - Chirurgie des complications : résection osseuse voire amputation, greffe de peau
+- **Rééducation + appareillage orthopédique**
+
+#### 1.3. Indications
+- Mycétomes actinomycosiques : le traitement est toujours médical : cotrimoxazole pendant 1 an, si échec → associer streptomycine, ou amoxicilline-acide clavulanique
+- Mycétomes fongiques : le traitement est essentiellement chirurgical, mais le traitement médical rend chirurgie plus aisée, moins mutilante, moindre risque de récidive
+- Traitement adéquat des complications
+
+### 2. Prévention
+
+désinfection minutieuse des plaies à l’alcool iodé lors de blessures par épines, port de chaussures et gants de protection par paysans et pasteurs en zones d’endémies

@@ -1,112 +1,156 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C1 G COMPLICATIONS DES AVORTEMENTS » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Classification
-II- TABLEAUX CLINIQUES
-  II.1- Circonstances de découverte
-  II.2- Complications immédiates
-    II.2.1- Hémorragies
-    II.2.2- Choc vagal
-    II.2.3- Traumatismes
-    II.2.4- Accidents toxiques
-  II.3- Complications secondaires
-    II.3.1- Infections locales
-    II.3.2- Infections régionales
-    II.3.3- Infections générales
-    II.3.4- Thrombophlébites
-  II.4- Complications tardives
-III- PRISE EN CHARGE : LES SOINS APRÈS AVORTEMENT
-IV- PRÉVENTION
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. TABLEAUX CLINIQUES
+  A. TDD Hémorragie de grande abondance au décours d’un avortement provoqué clandestin par manœuvres endo-utérines
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Autres complications des APC
+    2. Complications des avortements spontanés
+    3. Complications des avortements thérapeutiques
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Avortement== : interruption de la grossesse ==avant l'âge de viabilité fœtale== (==moins de 22 semaines d'aménorrhée== ou fœtus de moins de 500 g selon l'OMS).
-- ==Complications des avortements== : ensemble des accidents ==locaux, régionaux ou généraux==, ==immédiats, secondaires ou tardifs==, d'un avortement ==spontané== ou ==provoqué== ; dominées par celles des ==avortements clandestins==.
-### I.2- Intérêt
-- ==Fréquentes== là où l'avortement est restreint : au Sénégal, l'avortement n'est autorisé que pour ==sauver la vie de la mère== ; les avortements clandestins sont réalisés dans de ==mauvaises conditions==.
-- ==Gravité== : une des ==premières causes de mortalité maternelle== (hémorragie, ==infection==, perforations).
-- ==Urgences== médico-chirurgicales ; ==séquelles== : ==infertilité==, GEU.
-- Réponse : les ==soins après avortement== (aspiration manuelle intra-utérine, ==misoprostol==, antibiotiques, ==contraception==).
-### I.3- Classification
-- ==Avortement spontané== (fausse couche), isolé ou à répétition.
-- ==Avortement provoqué thérapeutique== : décidé médicalement, en conditions sûres.
-- ==Avortement provoqué clandestin== : par des personnes non qualifiées, avec des ==instruments== (sondes, tiges, aiguilles, racines), des ==plantes==, des ==produits caustiques== (permanganate de potassium, eau de Javel) ou des ==médicaments à doses toxiques== (quinine, chloroquine).
-- ==Avortement septique== : compliqué d'infection.
+## I. INTRODUCTION
 
-## II- TABLEAUX CLINIQUES
-### II.1- Circonstances de découverte
-- Femme jeune après une ==aménorrhée==, avec ==métrorragies==, douleurs pelviennes, ==fièvre== ou ==état de choc==.
-- Interrogatoire souvent ==difficile== (dissimulation) : rechercher des ==lésions traumatiques du col== (traces de pince), des ==corps étrangers==, des ==brûlures caustiques== du vagin.
-- Examen : état ==hémodynamique==, température, abdomen, ==spéculum==, ==toucher vaginal== (utérus, col, culs-de-sac).
-### II.2- Complications immédiates
-#### II.2.1- Hémorragies
-- Causes : ==rétention de débris ovulaires== (avortement incomplet), ==atonie utérine==, ==traumatismes== (déchirure du col, ==perforation utérine==), ==troubles de la coagulation== (==CIVD== : rétention prolongée, sepsis).
-- Signes : ==métrorragies abondantes== avec caillots, ==choc hémorragique==.
-- **CAT :** ==deux voies veineuses==, ==remplissage==, ==transfusion==, ==évacuation utérine== (==aspiration manuelle intra-utérine==), ==utérotoniques== (ocytocine, misoprostol), suture des lésions, hémostase chirurgicale si besoin.
-#### II.2.2- Choc vagal
-- Lors de la dilatation du col : malaise, ==bradycardie==, hypotension ; ==atropine==, jambes surélevées.
-#### II.2.3- Traumatismes
-- ==Déchirures du col et du vagin==, ==perforation utérine== (instrument qui s'enfonce sans résistance, douleur, hémorragie), avec risque de ==lésions intestinales== (anse dans le vagin, péritonite) ou ==vésicales== ; ==brûlures chimiques==.
-- **CAT :** perforation simple, sans hémorragie ni lésion d'organe : ==surveillance==, ==repos au lit==, ==vessie de glace==, ==antibiothérapie==, utérotoniques ; perforation compliquée : ==laparotomie== (suture utérine, résection intestinale, ==hystérectomie== si délabrement).
-#### II.2.4- Accidents toxiques
-- ==Quinine== et ==chloroquine== à fortes doses (troubles du rythme, cécité), produits caustiques (ulcérations, ==fistules==), injections intra-utérines (==embolie gazeuse==, hémolyse, insuffisance rénale aiguë).
-### II.3- Complications secondaires
-#### II.3.1- Infections locales : endométrite
-- ==Fièvre==, douleurs pelviennes, ==pertes purulentes fétides==, utérus ==gros, mou, douloureux==, col ouvert.
-- **CAT :** ==antibiothérapie== active sur les ==bacilles Gram négatif et les anaérobies== (amoxicilline-acide clavulanique, ou céphalosporine de 3e génération + ==métronidazole== ± aminoside), puis ==évacuation utérine== des débris, utérotoniques.
-#### II.3.2- Infections régionales
-- ==Salpingite== aiguë, ==abcès tubo-ovarien==, ==pelvipéritonite== (défense sous-ombilicale, ==Douglas douloureux==) : ==antibiothérapie==, ==vessie de glace==, repos ; ==abcès du Douglas== : drainage par ==colpotomie postérieure==.
-- ==Péritonite généralisée== (contracture, perforation) : réanimation, ==laparotomie==, ==toilette péritonéale==, ==drainage==, antibiothérapie ; ==hystérectomie== si utérus nécrosé.
-#### II.3.3- Infections générales
-- ==Septicémie== et ==choc septique== (bacilles Gram négatif, anaérobies).
-- ==Septicémie à Clostridium perfringens== (gangrène gazeuse utérine) : ==hémolyse massive==, ==ictère==, urines « porto », ==insuffisance rénale aiguë==, CIVD : extrême gravité.
-- ==Tétanos post-abortum== (instruments souillés).
-- **CAT :** ==réanimation== (remplissage, ==amines vasopressives==), antibiothérapie à large spectre (avec ==pénicilline G== à forte dose si Clostridium), ==hystérectomie d'exérèse== de l'utérus infecté, ==épuration extrarénale==, ==sérum et vaccin antitétaniques==.
-#### II.3.4- Thrombophlébites
-- ==Thrombophlébite pelvienne== (fièvre persistante sous antibiotiques), des ==membres inférieurs==, ==embolie pulmonaire==.
-- **CAT :** ==anticoagulants== + antibiotiques ; prévention par le ==lever précoce==.
-### II.4- Complications tardives
-- ==Synéchies utérines== (syndrome d'==Asherman== : aménorrhée ou hypoménorrhée, infertilité, avortements ; traitement hystéroscopique).
-- ==Stérilité tubaire==, ==grossesse extra-utérine==, ==douleurs pelviennes chroniques==.
-- ==Béance cervico-isthmique== (avortements tardifs, accouchement prématuré : ==cerclage==), ==fistules== vésico- ou recto-vaginales.
-- ==Allo-immunisation rhésus== (femme rhésus négatif sans anti-D).
-- ==Troubles psychologiques== ; problèmes ==médico-légaux== et sociaux.
+### 1. Définition
 
-## III- PRISE EN CHARGE : LES SOINS APRÈS AVORTEMENT
-- ==Évaluation rapide== : hémodynamique, infection, traumatisme.
-- ==Réanimation== si besoin ; ==antibiotiques== ; ==prévention antitétanique== ; ==immunoglobulines anti-D== si rhésus négatif.
-- ==Évacuation utérine== : ==aspiration manuelle intra-utérine== (méthode de choix au premier trimestre) ou ==misoprostol== ; éviter le curetage à la curette.
-- Traitement chirurgical des complications.
-- ==Counseling==, ==contraception post-abortum immédiate==, dépistage des IST et du VIH, soutien psychologique, sans jugement.
+C’est l’ensemble des manifestations évolutives défavorables survenant au décours d’une interruption spontanée ou volontaire d’une grossesse évolutive avant la 22 SA ou d’un produit de conception de moins de 500g (si le terme de la grossesse n’est pas connu)
 
-## IV- PRÉVENTION
-- ==Planification familiale== : accès à la ==contraception==, éducation sexuelle des adolescents et des jeunes.
-- Prise en charge des grossesses non désirées, respect de l'==asepsie==, disponibilité des ==soins après avortement== dans toutes les structures.
-- Lutte contre les ==avortements clandestins==.
+### 2. Intérêt
+- **Épidémiologique** : fréquentes dans nos régions mais sous estimées
+- **Diagnostique** : polymorphisme clinique
+- **Pronostique** : graves pouvant engager le PV (choc hémorragique), et le PF (risque de stérilité)
+- **Thérapeutique** : passe par l’accès aux soins d’urgence obstétricaux et surtout par la prévention (contraception permettant d’éviter les grossesses non désirées)
 
-## V- CONCLUSION
-- Les complications des avortements, surtout clandestins, sont hémorragiques, traumatiques, infectieuses et thrombo-emboliques, puis tardives (synéchies, stérilité, GEU) ; elles restent une cause majeure de mortalité maternelle.
-- Les soins après avortement (réanimation, antibiotiques, aspiration manuelle intra-utérine, contraception) et la planification familiale en sont les réponses essentielles.
+## II. TABLEAUX CLINIQUES
 
-@@explications
-## L'idée en mots simples
-Un avortement fait dans de mauvaises conditions (instruments sales, produits toxiques, personne non formée) peut faire saigner, perforer l'utérus ou l'infecter. La femme peut en mourir ou devenir stérile. Le rôle du médecin : soigner vite, sans juger, et proposer une contraception.
+### A. TDD Hémorragie de grande abondance au décours d’un avortement provoqué clandestin par manœuvres endo-utérines
 
-## Les trois urgences
-1. Elle saigne : remplir, vider l'utérus (aspiration), faire contracter l'utérus.
-2. Elle a de la fièvre : antibiotiques contre les germes digestifs et anaérobies, puis vider l'utérus.
-3. Le ventre est dur : perforation ou péritonite → bloc.
+#### 1. Signes cliniques
 
-## Le germe à redouter
-Clostridium perfringens : fièvre, jaunisse, urines couleur porto, reins qui lâchent. C'est une gangrène de l'utérus : réanimation, pénicilline à forte dose et souvent hystérectomie.
+Il s’agit en général d’une femme non mariée, célibataire, ayant pratiqué des manœuvres endo-utérines au décours d’une grossesse non désirée, reçue en urgence pour →
 
-## Les pièges
-- La femme cache souvent l'avortement : cherche les lésions du col et les signes d'infection.
-- N'oublie pas les anti-D chez une femme rhésus négatif, ni la prévention du tétanos.
-- Une fièvre qui persiste sous antibiotiques fait penser à une thrombophlébite pelvienne ou à un abcès.
+##### 1.1. Signes fonctionnels
+- Métrorragies abondantes faites de sang rouge avec expulsions de caillots
+- Douleur pelvienne type de coliques expulsives
+- Aménorrhée secondaire avec disparition des signes sympathiques de grossesse
 
-## Lien avec tes cours
-M2 S10 · Gynécologie-obstétrique : « Hémorragies du premier trimestre », « Mortalité maternelle », « Contraception », « Santé de la reproduction des adolescents et des jeunes » ; M1 S8 · Réanimation : « États de choc ».
+##### 1.2. Signes généraux
+- ==Tableau de choc hémorragique +++== avec : hypotension artérielle, tachycardie avec un pouls rapide filant et faible, polypnée superficielle, oligurie, peau froide aux extrémités froides, cyanosée, avec des marbrures cutanés, troubles de la conscience
+- **Devant ce tableau une CAT en urgence s’impose**
+  - Hospitalisation
+  - Mise en condition : position de Trenlenbourg, règle des 4 VOIES (VVP, oxygénothérapie aux lunettes ou masque, SNG, SU)
+  - Remplissage vasculaire avec des macromolécules
+  - Bilan biologique d’urgence : NFS, GSRh, bilan d’hémostase (TP-TCA), glycémie, urée-créatininémie, ionogramme sanguin
+
+M.Seye.408 1
+
+  - Transfusion sanguine iso groupe iso-Rh
+
+##### 1.3. Signes physiques
+- **Inspection** : vulve souillée de sang
+- **Spéculum** : col violacé gravidique, précise l’origine endo-utérine des saignements, éventuelle lésion de préhension
+- **Toucher vaginal** : col ouvert, le doigt introduit dans l’utérus permet de percevoir le produit de conception (s’il n’est pas déjà expulsé), combiné au palper abdominal, il permet d’apprécier la taille de l’utérus. Le doigtier revient souillé de sang et de débris placentaires
+- **Terminer par un examen complet**
+
+#### 2. Signes paracliniques
+
+##### 2.1. Biologie
+
+en plus du bilan d’urgence déjà demandé
+
+- β-HCG
+- Hémoculture +++
+- PV, ECBU
+
+##### 2.2. Échographie : peut montrer
+- Débris ovulaires dans la cavité utérine
+- Ou un embryon sans activité cardiaque
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : constantes (pouls, TA, FR, diurèse…), métrorragies, examen complet
+- **Paraclinique** : hémogramme, urée-créatinémie ; échographie
+
+##### 3.2. Modalités évolutives
+
+l’évolution ne se conçoit que sous traitement
+
+- ==Favorable== avec préservation du PV si PEC précoce et adaptée
+- **Défavorable** : mort par choc hémorragique
+
+### B. Formes cliniques
+
+#### 1. Autres complications des APC
+
+##### 1.1 Autres complications immédiates
+- **Traumatismes**
+  - **Perforations utérines**
+    - **Intra-péritonéale** : réalise un tableau de péritonite aiguë généralisée avec douleurs abdominales intenses et diffuses, contracture abdominale TRIDIP réalisant le ventre de bois, à l’ASP : grisaille diffuse, pneumopéritoine
+    - **Sous-péritonéales** : douleur pelvienne, défense abdominale
+
+M.Seye.408 2
+
+  - **Lésions cervico-vaginales** : donnant des hémorragies +/- abondantes ; l’examen au spéculum objective l’origine vaginale ou cervicale du saignement et montre les lésions
+- **Choc vagal** : perte de connaissance, convulsions, hypotonie musculaire secondaire à la douleur occasionnée par la pénétration utérine de l’objet utilisé. Le malade « pousse un cri, convulse, et succombe en quelques instants »
+- **Embolies gazeuses** : le tableau clinique associe
+  - Insuffisance respiratoire aiguë avec dyspnée, tirage intercostal, cyanose
+  - Crises convulsives généralisées ou localisées, confusion voire coma, hémiplégie
+- **Infarctus utérin**
+  - Secondaire à l’injection intra-utérine d’eau savonneuse ou de javel
+  - Douleurs pelviennes vives, persistantes, métrorragies
+
+##### 1.2. Complications secondaires
+- **Anémie chronique par spoliation sanguine**
+  - Clinique : syndrome anémique
+  - Biologie : anémie hypochrome microcytaire hyposidérémique
+  - Complications : cœur anémique, encéphalopathie anoxique
+- **Infections locales**
+  - Infections ovulaires
+  - Endométrite
+  - Gangrènes utérines
+- **Infections régionales**
+  - **Pelvipéritonite**
+    - SF : douleurs abdomino-pelviennes + troubles digestifs (nausées, vomissements, troubles du transit)
+    - SG : fièvre élevée, pouls accéléré
+    - SP : défense abdominale, utérus douloureux à la mobilisation des CDS empâtés
+    - Échographie : masse annexielle hétérogène
+  - **Salpingite** : en l’absence de traitement de la pelvipéritonite
+    - Douleurs pelviennes uni ou bilatérales, syndrome infectieux sévère, leucorrhées,
+    - Légère défense hypogastrique, au TV on retrouve une douleur importante à la mobilisation du col et un empâtement douloureux des CDS latéraux
+    - SIBNS, échographie objective une collection liquidienne et un épaississement de la paroi de la trompe
+  - **Abcès pelvien (Douglas)** : douleur pulsatile, masse fluctuante, douloureuse bombant le CDS de Douglas
+- **Infections générales**
+  - **Septicémies** : syndrome infectieux sévère, choc septique, peut évoluer vers CIVD, IRA, les hémocultures sont positives surtout à BGN
+  - **Thrombophlébite pelvienne** : de diagnostic souvent difficile
+  - **Tétanos**
+
+M.Seye.408 3
+
+##### 1.3. Complications tardives
+- Douleurs pelviennes chroniques : pesanteur pelvienne - dyspareunie
+- Troubles menstruels : dysménorrhées de tout type
+- Stérilité
+- Troubles psychiques
+- Accidents obstétricaux
+  - GEU
+  - Béance cervico-isthmique
+  - Anomalies de la dilatation lors du travail
+  - Anomalies de la délivrance
+  - Allo-immunisation Rh
+
+#### 2. Complications des avortements spontanés
+- Hémorragies : de grande abondance, souvent dues à une expulsion incomplète du produit de conception, impose une évacuation utérine d’urgence
+- Rétention du produit de conception : hémorragies, crampes, utérus sensible
+- Infections : salpingite, endométrite
+
+#### 3. Complications des avortements thérapeutiques
+
+rares en dehors d’une expulsion incomplète du produit de conception M.Seye.408 4

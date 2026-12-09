@@ -1,102 +1,203 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M1 C THROMBOPHLEBITES DES MEMBRES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie
-II- SIGNES
-  II.1- TDD : thrombose veineuse profonde surale du membre inférieur
-    II.1.1- Clinique
-    II.1.2- Paraclinique
-    II.1.3- Évolution
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Prévention
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Phlébite surale profonde, symptomatique, non compliquée
+    1. Phase de début = phase de phlébo-thrombose
+    2. Phase d’état = phase de thrombophlébite
+    3. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Formes topographiques
+    3. Formes compliquées : Cf. complications
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+  2. Traitement préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Thrombophlébite== (thrombose veineuse profonde, TVP) : ==oblitération d'une veine profonde par un thrombus== fibrino-cruorique, le plus souvent aux ==membres inférieurs==.
-### I.2- Intérêt
-- Fréquente (chirurgie, alitement, post-partum, cancers).
-- Risque vital immédiat : ==embolie pulmonaire== ; risque à distance : ==maladie post-thrombotique==.
-- Diagnostic : probabilité clinique, ==D-dimères==, ==écho-Doppler veineux== ; traitement ==anticoagulant== ; ==prévention== efficace.
-### I.3- Physiopathologie
-- ==Triade de Virchow== : ==stase veineuse==, ==lésion de la paroi==, ==hypercoagulabilité==.
-- Le thrombus naît dans les veines du ==mollet==, s'étend vers le haut ; non adhérent au début (==phlébothrombose==, emboligène) puis adhérent.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : thrombose veineuse profonde surale
-#### II.1.1- Clinique
-- Contexte favorisant (alitement, chirurgie, plâtre, post-partum).
-- Signes fonctionnels : ==douleur du mollet==, spontanée ou à la marche, lourdeur.
-- Signes généraux (« pancarte ») : ==fébricule==, ==pouls grimpant de Mahler== (tachycardie dissociée de la température), angoisse.
-- Signes physiques (examen ==bilatéral et comparatif==) :
-  - ==douleur provoquée== à la palpation du mollet et à la ==dorsiflexion du pied== (signe de ==Homans==) ;
-  - ==diminution du ballottement du mollet== ;
-  - ==œdème== (périmètre mesuré), ==chaleur== locale, ==dilatation des veines superficielles==, discrète cyanose.
-- Signes ==inconstants et peu spécifiques== : d'où le ==score de probabilité de Wells==.
-- Recherche de signes d'==embolie pulmonaire== (dyspnée, douleur thoracique, tachycardie).
-#### II.1.2- Paraclinique
-- ==D-dimères== : ==valeur prédictive négative== (normaux : pas de thrombose si probabilité faible ou intermédiaire) ; non spécifiques.
-- ==Écho-Doppler veineux== (examen de référence) : veine ==incompressible==, thrombus visible, absence de flux ; siège et extension.
-- Bilan avant traitement : numération-==plaquettes==, TP, TCA, ==créatinine== ; angioscanner thoracique si suspicion d'embolie.
-- Bilan étiologique orienté : recherche d'un ==cancer==, bilan de ==thrombophilie== (sujet jeune, thrombose non provoquée ou récidivante, antécédents familiaux).
-#### II.1.3- Évolution
-- Sous traitement : régression ; reperméabilisation variable.
-- Complications : ==extension== (poplitée, fémorale, iliaque, cave), ==embolie pulmonaire==, ==récidive==, ==maladie post-thrombotique== (œdème, varices, dermite ocre, ==ulcère de jambe==), complications des anticoagulants.
+### 1. Définition
 
-### II.2- Formes cliniques
-- Topographiques : ==ilio-fémorale== (==phlegmatia alba dolens== : gros membre blanc, douloureux), ==phlébite bleue== (ischémique : urgence), ==veine cave inférieure==, ==pelvienne== (post-partum, chirurgie), ==membre supérieur== (cathéter, effort), thromboses ==cérébrales==, portes, ==veineuses superficielles== (cordon rouge et douloureux sur varice).
-- ==Asymptomatiques== (révélées par une embolie pulmonaire).
-- Selon le terrain : ==grossesse et post-partum==, ==cancer== (thromboses récidivantes, migratrices), postopératoire, ==thrombophilie==, maladie de ==Behçet==, ==drépanocytose==, VIH.
+Inflammation de la paroi d’une veine avec oblitération +/- complète et étendue de la lumière de la veine par un thrombus le plus souvent fibrino-cruorique
 
-## III- DIAGNOSTIC
-- Positif : ==probabilité clinique== (Wells) → D-dimères ou ==écho-Doppler== d'emblée si probabilité forte.
-- Différentiel : ==érysipèle==, ==rupture d'un kyste poplité==, ==hématome== ou déchirure musculaire, lymphœdème, sciatique, œdèmes cardiaque, rénal ou hépatique (bilatéraux), insuffisance veineuse chronique.
-- Étiologique (facteurs de risque) :
-  - ==transitoires== : ==chirurgie== (orthopédique, carcinologique), ==immobilisation==, plâtre, traumatisme, ==grossesse et post-partum==, ==contraception œstroprogestative==, voyage prolongé, infection aiguë ;
-  - ==persistants== : ==cancer==, âge, obésité, antécédents de thrombose, insuffisance cardiaque, syndrome néphrotique, ==thrombophilies== (déficits en antithrombine, protéine C, protéine S ; facteur V Leiden ; ==syndrome des antiphospholipides==).
+### 2. Intérêt
+- **Épidémiologique** : urgence médicale fréquente
+- **Diagnostique** : Le diagnostic a bénéficié des progrès technologiques (l’Echodoppler veineux)
+- **Pronostique** : grave pouvant mettre en jeu le PV par l’embolie pulmonaire et le PF par la maladie post-phlébitique
+- **Thérapeutique** : Traitement repose sur l’anticoagulation, avec des avancées thérapeutiques (NACO), mais aussi la prévention surtout chez les sujets à risque
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Empêcher l'extension== du thrombus et l'==embolie pulmonaire==, prévenir la récidive et la maladie post-thrombotique.
-### IV.2- Moyens
-- ==Anticoagulants== :
-  - ==héparines de bas poids moléculaire== (énoxaparine 100 UI/kg × 2/jour, tinzaparine), fondaparinux ; ==héparine non fractionnée== (insuffisance rénale sévère) ; surveillance des ==plaquettes== ;
-  - ==antivitamines K== en relais précoce (==INR entre 2 et 3==) ;
-  - ==anticoagulants oraux directs== (rivaroxaban, apixaban) d'emblée.
-- ==Contention élastique== (bas de classe 2 ou 3), ==lever précoce== sous anticoagulants.
-- Exceptionnels : ==filtre cave== (contre-indication absolue aux anticoagulants, récidive sous traitement bien conduit), thrombolyse, thrombectomie (phlébite bleue).
-### IV.3- Indications
-- TVP confirmée : ==anticoagulation curative== au moins ==3 mois== :
-  - facteur ==transitoire== : 3 mois ;
-  - TVP ==non provoquée== : 6 mois ou plus ;
-  - ==cancer== : héparine de bas poids moléculaire ou anticoagulant oral direct tant que le cancer est actif ;
-  - ==grossesse== : héparine de bas poids moléculaire (antivitamines K contre-indiquées).
-- Surveillance : clinique, INR, plaquettes, signes hémorragiques.
-### IV.4- Prévention
-- ==Lever précoce==, mobilisation, contention, ==héparine préventive== dans les situations à risque (chirurgie, alitement médical, plâtre, post-partum à risque).
+## II. SIGNES
 
-## V- CONCLUSION
-- La thrombose veineuse profonde est fréquente, trompeuse et dangereuse par l'embolie pulmonaire ; le diagnostic repose sur la probabilité clinique, les D-dimères et l'écho-Doppler.
-- Le traitement anticoagulant bien conduit et, surtout, la prévention dans les situations à risque en limitent les conséquences.
+### A. TDD : Phlébite surale profonde, symptomatique, non compliquée
 
-@@explications
-## L'idée en mots simples
-Un caillot se forme dans une veine profonde du mollet, souvent chez quelqu'un qui est resté couché ou qui vient d'être opéré. Le danger : un morceau se détache et file jusqu'aux poumons (embolie pulmonaire).
+#### 1. Phase de début = phase de phlébo-thrombose
 
-## La démarche
-Signes cliniques peu fiables → on calcule une probabilité. Faible : D-dimères (normaux = on arrête là). Forte : écho-Doppler directement.
+##### 1.1. Signes fonctionnels
+- ==Douleur== du mollet irradiant parfois vers la cuisse, spontanée, modérée à type de crampe, voire fruste réduite à une simple sensation de lourdeur, de plénitude du membre
+- **Signes accompagnants** : impotence fonctionnelle du membre, paresthésies, impression de chaleur
 
-## Les pièges
-- Un mollet douloureux après un accouchement ou une opération est une phlébite jusqu'à preuve du contraire.
-- Une phlébite sans cause chez un adulte de plus de 50 ans fait chercher un cancer.
-- Sous héparine, surveille les plaquettes ; chez la femme enceinte, pas d'antivitamines K.
+##### 1.2. Signes généraux
+- Fièvre modérée 38 - 38,5°C
+- Accélération du pouls plus que ne le voudrait la température créant une dissociation du pouls et de la T° (pouls grimpant de Mahler)
+- Malaise, angoisse
 
-## Lien avec tes cours
-M1 S7 · Cardiologie : « Thrombophlébites », « Embolie pulmonaire » ; D1 S11 · Thérapeutique : « Maladie veineuse thromboembolique : thérapeutique ».
+##### 1.3. Signes physiques
+- **Examen local**
+  - **Technique** : l’examen des MI bilatéral et comparatif, résultats à consigner sur un schéma daté et signé
+  - **Résultats** : symptomatologie unilatérale
+    - **Inspection** : dilatation veineuse superficielle avec peau tendue luisante
+    - **Palpation** : retrouve
+      - Douleur à la dorsiflexion du pied : ==signe de HOMANS==
+      - Diminution voire perte du ballottement du mollet
+      - Œdème discret et augmentation de la chaleur locale
+- **Examen clinique complet** : compléter l’interrogatoire à la recherche d’antécédents thromboemboliques, de notion d’immobilisation prolongée, examiner tous les axes vasculaires, tous les appareils (cardio-vasculaire+++, pulmonaire+++) en plus des touchers pelviens ; à l’issue utiliser un score de probabilité clinique comme celui de Wells
+
+#### 2. Phase d’état = phase de thrombophlébite
+
+œdème phlébitique ou Phlegmatia Alba Dolens
+
+##### 2.1. Signes cliniques
+- ==Signes fonctionnels== et ==généraux== : plus intenses
+- **Signes physiques**
+  - Œdème unilatéral du membre, dur, ne prenant pas le godet, douloureux, « blanc cireux », extensif (pré tibial puis remontant à toute la jambe), peau en regard chaude et luisante, avec une impotence fonctionnelle totale
+  - Diminution du ballottement du mollet et signe de Homans positif
+  - Hydarthrose du genou, mis en évidence par le choc rotulien
+  - Adénopathie inguinale homolatérale
+  - Examen général de tous les appareils (en particulier recherchant une étiologie ou une complication), touchers pelviens systématiques
+
+##### 2.2. Signes paracliniques
+- **Biologie**
+  - SIBNS : ↑GB, ↑VS, ↑fibrinémie, ↑CRP
+  - Augmentation des D-dimères (≥ 500 ng/ml) ; Si négatif (< 500 ng/ml) = pas de thrombose dans 95% des cas (excellente valeur prédictive négative)
+- **L’écho-doppler veineux** : examen non invasif qui permet de visualiser
+  - Une image directe d'un thrombus (étendue, et siège du pôle supérieur) et/ou
+  - Une image indirecte : dilatation de la veine qui est hyperéchogène et incompressible++, un flux veineux altéré au doppler couleur
+- **Autres examens**
+  - **À visée diagnostique**
+    - **La phléboscanner** : examen semi invasif, montre : hypodensité intraluminale se rehaussant avec le PDC, élargissement de la veine
+    - **La phlébographie** : examen invasif, montre : arrêt en cupule, non opacification d'un segment veineux, circulation veineuse collatérale
+  - **À visée étiologique**
+    - Bilan de thrombophilie et test au fibrinogène
+    - Bilan rénal : urée, créatininémie ; et général : glycémie, uricémie
+  - **À la recherche de complications ou retentissement**
+    - Radiographie pulmonaire au lit du malade, ECG, GDS
+    - Et en fonction du résultat : angio-TDM, angiographie, scintigraphie pulmonaire
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : douleur du mollet, pouls, T°, FR, mensuration, examen clinique complet
+- **Paraclinique** : NFS, CRP, ECG, Echodoppler veineux, Angio-TDM
+
+##### 3.2. Modalités évolutives
+- Favorable sous traitement anticoagulant efficace (récidive possible)
+- Ailleurs l’évolution peut se faire vers des complications
+  - **Complications précoces**
+    - **Embolie pulmonaire**
+      - Risque majeur de toute thrombophlébite, urgence médicale
+      - **Clinique** : dyspnée, douleur thoracique, toux, tachycardie
+      - **Paraclinique** : Angio-TDM thoracique multibarettes +++ pose le diagnostic
+      - **CAT en urgence** : hospitalisation + mise en condition, anticoagulation ± thrombolyse (si EP à risque haut)
+    - **Extension de la thrombose**
+      - Extension controlatérale : œdème bilatéral
+      - Extension en amont à la VCI (œdème de la partie < du corps) et aux veines rénales (douleurs rénales)
+  - **Complications tardives**
+    - Maladie post-phlébitique : œdème permanent, varices de suppléance, troubles trophiques (peau sèche souvent eczémateuse, dermite ocre, ulcère variqueux)
+    - Récidive : fréquente en l’absence d’une bonne contention
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- **Formes latentes** : souvent révélées par l’embolie pulmonaire
+- ==Phlébite bleue : phlegmatia cœrulea== ==dolens== : urgence ++ : signes de phlébite + signes d’ischémie artérielle : douleur intense, IFA, membre œdématié, froid, cyanosé et pouls périphériques absents
+
+#### 2. Formes topographiques
+- **Phlébite fémoro-iliaque** : intéresse tout le MI avec risque d’extension à la VCI, aux veines rénales
+- **Phlébite à bascule** : extension au membre controlatéral
+- **Phlébite du membre supérieur** : rare, œdème inflammatoire douloureux du bras et de l’avant-bras
+
+#### 3. Formes compliquées : Cf. complications
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Argument épidémiologique** : contexte évocateur
+- **Argument clinique** : œdème douloureux inflammatoire fébrile du membre, HOMANS, score de WELLS
+- **Arguments paracliniques** : D-dimères ˃ 500 ng/ml, écho doppler veineux des MI, phlébographie
+
+### 2. Diagnostic différentiel
+- **Érysipèle**
+  - Dermo-hypodermite aiguë bactérienne à streptocoque bêta hémolytique du groupe A+++
+  - Il se traduit par un placard (inflammatoire) érythémateux, douloureux, chaud, tuméfié, limité par un bourrelet périphérique
+  - Porte d’entrée retrouvée dans la plupart du temps
+- **Autres** : cellulite nécrosante, lymphangite, hématome, rupture de kyste poplité, affections musculo-tendineuses
+
+### 3. Diagnostic étiologique
+- **Facteurs prédisposant** : âge avancé, obésité, insuffisance veineuse chronique, alitement, immobilisation prolongée, sédentarité
+- **Facteurs obstétricaux** : post-partum immédiat, post-abortum
+- **Facteurs chirurgicaux**
+  - Interventions à haut risque : Pelviennes, Orthopédiques Carcinologiques
+  - Interventions à moindre risque : Abdominales ; ophtalmologique, ORL…
+- **Facteurs médicaux**
+  - Infectieuses : septicémies, fièvre typhoïde, tuberculose
+  - Hémopathies : leucémies, polyglobulie, anémies
+  - Cardiopathies : ICD ou globale, valvulopathies mitrales, IDM à la phase aiguë
+  - Cancers : pancréas, bronches, estomac, prostate, ovaire, sein, thyroïde
+  - Cirrhose, maladies métaboliques : goutte, diabète…
+- **Facteurs iatrogènes** : contraception, cathétérisme veineux
+- **Anomalies biologiques de l’hémostase** : déficit en ATIII, cofacteur II, en protéine C et S
+- **Thromboses veineuses primitives**
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Soulager le patient
+- Reperméabiliser les vaisseaux
+- Éviter et/ou traiter les complications et les récidives
+
+#### 1.2. Moyens
+- **Mesures hygiéno-diététiques** : repos au début, puis levée précoce, surélévation du membre, régime pauvre en vitamine K au besoin
+- **Médicaments**
+  - **Anticoagulants**
+    - HNF
+    - HBPM : (énoxaparine) 0,1 ml/kg x 2 /j en SC ; avec surveillance des plaquettes
+    - Antivitamines K (acénocoumarol 4mg) : 1cp /jr à débuter dès le 1er jour, avec surveillance TP/INR
+    - Les nouveaux anticoagulants oraux (NACO) = anticoagulants oraux directs (AOD) : Dabigatran (Pradaxa®), Rivaroxaban (Xarelto®), Apixaban (Eliquis®)
+  - **Thrombolytiques** : streptokinase, urokinase
+  - **Adjuvants** : antalgiques, veinotoniques
+- **Moyens physiques et instrumentaux**
+  - **Compression élastique** : bande pour compression élastique, bas de contention
+  - **Filtre cave**
+- **Moyens chirurgicaux** : thrombectomie veineuse, embolectomie
+
+#### 1.3. Indications
+- **Thrombophlébite non compliquée**
+  - MHD + contention pendant 2 ans
+  - Héparine, relais AVK (qu’il faut initier dès le 1er jour pour que le relais se fasse à temps, du fait de leur action retardée) pendant au minimum 3 mois ; ou AOD : *cf. cours EP*
+- **Phlébite bleue ischémique de Grégoire** : Thrombectomie
+- **Embolie pulmonaire** : oxygénothérapie, HNF et AVK, thrombolyse éventuellement
+- **TVP proximale et CI aux anticoagulants, extension du thrombus malgré traitement anticoagulant bien conduit** : Filtre Cave
+- **Maladie post-phlébitique** : veinotonique, contention élastique, traitement chirurgical des varices, soins d’ulcère de jambe
+- **Traitement étiologique**
+
+### 2. Traitement préventif
+- Lever précoce après chirurgie
+- Mobilisation et surélévation des membres si alitement prolongé
+- Contention veineuse élastique si varices
+- Héparinothérapie à dose préventive : 0,1 ml/kg/j si FDR
+
+*Lire* : *Cours : Pr M Bodian*, *KB ECN cardiologie 2018*

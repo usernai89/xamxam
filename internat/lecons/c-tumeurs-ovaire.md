@@ -1,166 +1,195 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « C1 G TUMEUR KYSTIQUE DE L'OVAIRE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Classification
-II- SIGNES
-  II.1- TDD : cancer épithélial de l'ovaire de la femme ménopausée
-    II.1.1- Circonstances de découverte
-    II.1.2- Examen clinique
-    II.1.3- Paraclinique
-    II.1.4- Évolution
-    II.1.5- Bilan
-  II.2- Formes cliniques
-    II.2.1- Formes selon le terrain
-    II.2.2- Formes topographiques
-    II.2.3- Formes compliquées
-    II.2.4- Formes histologiques
-III- DIAGNOSTIC
-  III.1- Diagnostic positif
-  III.2- Diagnostic différentiel
-  III.3- Diagnostic étiologique : facteurs de risque
-IV- TRAITEMENT
-  IV.1- Buts
-  IV.2- Moyens
-  IV.3- Indications
-  IV.4- Surveillance et pronostic
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. SIGNES
+  A. TDD : Kyste de l’ovaire bénin à développement abdomino-pelvien non compliqué, chez la femme jeune en dehors de la grossesse
+    1. Signes cliniques
+    2. Signes paracliniques
+    3. Évolution
+  B. Formes cliniques
+    1. Formes topographiques
+    2. Formes compliquées
+    3. Formes selon le terrain
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Diagnostic étiologique
+IV. TRAITEMENT
+  1. Buts
+  2. Moyens
+    2.1. Moyens médicaux
+    2.2. Chirurgicaux
+  3. Indications
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Tumeurs de l'ovaire== : proliférations ==bénignes== (kystes organiques) ou ==malignes== (cancers) de l'ovaire, à distinguer des ==kystes fonctionnels== (physiologiques, qui régressent).
-- ==Cancer de l'ovaire== : surtout ==épithélial== (85 à 90 %), dominé par l'==adénocarcinome séreux de haut grade==.
-### I.2- Intérêt
-- Kystes et tumeurs bénignes ==fréquents== ; complications ==urgentes== (==torsion==, rupture, hémorragie).
-- Cancer : ==deuxième cancer gynécologique== par la mortalité ; « ==tueur silencieux== » : diagnostiqué à un ==stade avancé== (carcinose péritonéale) dans 3 cas sur 4 ; ==pas de dépistage efficace==.
-- Diagnostic : ==échographie== + ==CA 125== ; certitude ==histologique== (chirurgie).
-- Traitement : ==chirurgie de réduction tumorale complète== + ==chimiothérapie== (carboplatine-paclitaxel) ; prédisposition ==génétique== (BRCA).
-### I.3- Classification
-- ==Kystes fonctionnels== : folliculaire, du ==corps jaune==.
-- ==Tumeurs bénignes== : ==cystadénomes== séreux et mucineux, ==tératome mature== (==kyste dermoïde==), ==endométriome==, fibrome ovarien.
-- ==Tumeurs malignes== : ==épithéliales== (séreuses, mucineuses, endométrioïdes, à cellules claires ; ==tumeurs frontières==), ==germinales== (dysgerminome, tumeur du sac vitellin, tératome immature : femme jeune), ==des cordons sexuels== (tumeur de la ==granulosa==), ==métastatiques== (==tumeur de Krukenberg==).
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : cancer épithélial de l'ovaire de la femme ménopausée
-#### II.1.1- Circonstances de découverte
-- ==Augmentation du volume de l'abdomen== (==ascite==), ==pesanteur== ou douleurs pelviennes.
-- ==Troubles digestifs== (ballonnement, satiété précoce, constipation, ==subocclusion==), troubles urinaires, métrorragies (rares).
-- ==Altération de l'état général== ; épanchement pleural (dyspnée) ; masse découverte à l'examen ou à l'échographie ; complication (torsion, occlusion).
-#### II.1.2- Examen clinique
-##### II.1.2.1- Interrogatoire
-- Âge (50 à 70 ans), ==antécédents familiaux== (cancers du ==sein==, de l'==ovaire==, du côlon), antécédent de cancer du sein, ==nulliparité==, infertilité, ==endométriose==, contraception, traitement hormonal.
-##### II.1.2.2- Examen physique
-- État général (amaigrissement, cachexie).
-- Abdomen : distension, ==ascite== (matité des flancs), ==masse abdomino-pelvienne== ferme, irrégulière ; ==gâteau épiploïque== (masse sus-ombilicale dure), hépatomégalie.
-- ==Toucher vaginal et rectal== : ==masse latéro-utérine==, séparée de l'utérus par un ==sillon== ou fixée, ==dure==, ==irrégulière==, souvent ==bilatérale== ; ==nodules du cul-de-sac de Douglas== (carcinose).
-- Ganglion de ==Troisier==, épanchement pleural, ==examen des seins==.
-#### II.1.3- Paraclinique
-##### II.1.3.1- Biologie
-- ==CA 125== : élevé dans 80 % des cancers épithéliaux, ==non spécifique== (endométriose, infection pelvienne, grossesse, cirrhose, toute irritation péritonéale) ; utile au ==suivi==.
-- ==ACE==, CA 19-9 (tumeurs mucineuses, origine digestive) ; ==AFP==, ==hCG==, ==LDH== (tumeurs germinales de la femme jeune), inhibine (granulosa).
-- Numération, ==créatinine==, ==albumine==, bilan hépatique.
-##### II.1.3.2- Imagerie
-- ==Échographie pelvienne endovaginale et sus-pubienne avec Doppler== : signes de malignité :
-  - ==taille supérieure à 10 cm==, composante ==solide== ou mixte ;
-  - ==cloisons épaisses==, ==végétations== endo- ou exokystiques ;
-  - ==bilatéralité==, vascularisation centrale, ==ascite==.
-- Signes de bénignité : kyste ==uniloculaire==, ==anéchogène==, à ==paroi fine==, de moins de 10 cm.
-- ==IRM pelvienne== (masses indéterminées), ==scanner thoraco-abdomino-pelvien== (==carcinose péritonéale==, ascite, ganglions, foie, plèvre).
-##### II.1.3.3- Autres
-- ==Ponction d'ascite== et ==pleurale== (cytologie), ==cœlioscopie exploratrice== (biopsies, ==résécabilité==).
-- ==Fibroscopie et coloscopie== (éliminer un cancer digestif), ==mammographie==.
-- ==Histologie== : seule certitude (pièce opératoire, biopsies).
-#### II.1.4- Évolution
-##### II.1.4.1- Éléments de surveillance
-- Ascite, masse, état général, ==CA 125==, imagerie.
-##### II.1.4.2- Modalités évolutives
-- Extension surtout ==péritonéale== (==carcinose==, ascite, épiploon), ==ganglionnaire== (pelvienne, lombo-aortique), puis à distance (plèvre, foie, poumon).
-- Complications : ==occlusion intestinale== (cause majeure de décès), ascite massive, épanchement pleural, ==cachexie==, thromboses.
-- ==Récidives fréquentes== : d'abord ==chimiosensibles==, puis chimiorésistantes.
-#### II.1.5- Bilan
-##### II.1.5.1- Bilan de la maladie : bilan d'extension
-- ==Classification FIGO== (chirurgicale) :
-  - ==I== : limité aux ovaires (IC : rupture, atteinte de surface, cytologie positive) ;
-  - ==II== : extension pelvienne (utérus, trompes, péritoine pelvien) ;
-  - ==III== : ==péritoine abdominal== au-delà du pelvis et/ou ==ganglions rétropéritonéaux== ;
-  - ==IV== : métastases à distance (==épanchement pleural malin==, foie, extra-abdominales).
-##### II.1.5.2- Bilan du malade : bilan d'opérabilité
-- Âge, ==état général==, ==état nutritionnel== (albumine), comorbidités, fonction rénale ; ==consultation d'oncogénétique== (recherche de mutation BRCA).
+### 1. Définition
 
-### II.2- Formes cliniques
-#### II.2.1- Formes selon le terrain
-- ==Femme jeune== : ==tumeurs germinales== (==dysgerminome== : LDH ; ==tumeur du sac vitellin== : AFP ; ==choriocarcinome== : hCG) : ==chirurgie conservatrice== et chimiothérapie très efficace (BEP).
-- ==Fillette== : puberté précoce (tumeur de la granulosa).
-- ==Femme enceinte== : tumeurs souvent bénignes (kyste du corps jaune, dermoïde), risque de ==torsion==.
-- ==Porteuses de mutation BRCA== : ==annexectomie préventive== vers 40-45 ans.
-#### II.2.2- Formes topographiques
-- Unilatérales, ==bilatérales== ; ==tumeur de Krukenberg== : métastases ovariennes bilatérales d'un cancer ==digestif== (estomac).
-#### II.2.3- Formes compliquées
-- ==Torsion d'annexe== : douleur pelvienne ==brutale==, vomissements, masse latéro-utérine douloureuse : ==urgence chirurgicale== (détorsion, conservation de l'ovaire si possible).
-- ==Rupture== (hémopéritoine, péritonite chimique du kyste dermoïde), ==hémorragie intrakystique==, ==infection==, compression, occlusion.
-- ==Syndrome de Demons-Meigs== : ==fibrome ovarien bénin + ascite + épanchement pleural==, disparaissant après l'exérèse.
-#### II.2.4- Formes histologiques
-- Épithéliales : ==séreuses== (haut grade, bas grade), ==mucineuses== (pseudomyxome péritonéal), endométrioïdes, à cellules claires (==endométriose==) ; ==tumeurs frontières== (femme jeune, bon pronostic).
-- ==Germinales== ; ==des cordons sexuels== (==granulosa== : sécrétion d'œstrogènes, ==métrorragies post-ménopausiques== ; Sertoli-Leydig : ==virilisation==) ; ==métastatiques==.
+Néoformations à contenu au moins partiellement liquidien, développées aux dépens du tissu ovarien
 
-## III- DIAGNOSTIC
-### III.1- Diagnostic positif
-- Orientation par l'==échographie== et le ==CA 125== ; certitude ==histologique==.
-### III.2- Diagnostic différentiel
-- ==Kystes fonctionnels== (femme en activité génitale, uniloculaires, anéchogènes, moins de 8-10 cm) : ==régression spontanée== en 2 à 3 cycles : ==contrôle échographique en début de cycle==.
-- Tumeurs ==bénignes== : ==kyste dermoïde== (graisse, dents, calcifications), ==cystadénomes==, ==endométriome== (kyste « chocolat », dysménorrhée, infertilité).
-- Masses non ovariennes : ==fibrome utérin sous-séreux pédiculé==, ==hydrosalpinx==, ==abcès tubo-ovarien== (fièvre), ==grossesse extra-utérine== (==bêta-HCG==), kyste para-ovarien, ==tumeurs digestives==, rein pelvien, ==globe vésical==.
-- Devant une ascite : ==tuberculose péritonéale== (femme jeune ; CA 125 élevé ; biopsies par cœlioscopie : fréquente en Afrique), ==cirrhose==.
-### III.3- Diagnostic étiologique : facteurs de risque
-- ==Âge== (plus de 50 ans), ==mutations BRCA1 et BRCA2==, ==syndrome de Lynch==, antécédents familiaux.
-- ==Nulliparité==, ==infertilité==, premières règles précoces et ménopause tardive (==ovulation ininterrompue==), ==endométriose==, obésité.
-- Facteurs protecteurs : ==contraception œstroprogestative==, ==multiparité==, ==allaitement==, ligature des trompes, salpingectomie.
+### 2. Intérêt
+- **Épidémiologique** : fréquence élevée
+- **Diagnostique** : très souvent asymptomatique, diagnostic repose principalement sur l’échographie (et l’IRM), histologie pour la certitude
+- **Pronostique** : complications nombreuses (compressives…), hantise de cancer
+- **Thérapeutique** : traitement révolutionné par la cœlioscopie
 
-## IV- TRAITEMENT
-### IV.1- Buts
-- ==Exérèse tumorale maximale== (==résidu tumoral nul==), chimiothérapie, prévenir les récidives, ==préserver la fertilité== chez la femme jeune quand c'est possible, pallier (ascite, occlusion).
-### IV.2- Moyens
-#### IV.2.1- Médicaux
-- ==Chimiothérapie== : ==carboplatine + paclitaxel== (6 cycles), adjuvante ou ==néoadjuvante== (3 cycles avant une chirurgie d'intervalle) ; ==bévacizumab== ; ==inhibiteurs de PARP== en entretien (mutation BRCA) ; ==BEP== pour les tumeurs germinales.
-- Symptomatiques : ==ponctions d'ascite évacuatrices==, drainage pleural, nutrition, antalgiques, ==soins palliatifs==.
-#### IV.2.2- Chirurgicaux
-- ==Laparotomie médiane== : cytologie péritonéale, ==hystérectomie totale + annexectomie bilatérale== + ==omentectomie== + appendicectomie (tumeurs mucineuses) + ==lymphadénectomies pelvienne et lombo-aortique== + ==biopsies péritonéales multiples== ; ==exérèse de toute lésion visible== (péritonectomies, résections digestives).
-- ==Chirurgie conservatrice== (annexectomie unilatérale + stadification) chez la femme jeune (stade IA de bas grade, tumeurs germinales).
-- ==Cœlioscopie== : diagnostic, évaluation, tumeurs bénignes (==kystectomie== ou annexectomie avec extraction ==en sac==).
-- Chirurgie palliative (colostomie) ; ==annexectomie préventive== (BRCA).
-### IV.3- Indications
-- Décision en ==réunion de concertation pluridisciplinaire==.
-- ==Kyste fonctionnel== : ==surveillance échographique== 2 à 3 mois.
-- ==Tumeur bénigne== : ==kystectomie cœlioscopique== (conservation ovarienne) ou annexectomie (après la ménopause).
-- Masse ==suspecte== : ==chirurgie avec examen extemporané== ; ==ne jamais ponctionner ni rompre une masse suspecte==.
-- ==Stades précoces== (I-IIA) : ==chirurgie de stadification complète== + chimiothérapie (sauf IA-IB de bas grade).
-- ==Stades avancés== (IIB-IV) : ==chirurgie de réduction complète d'emblée== si possible + ==6 cycles de carboplatine-paclitaxel== (± bévacizumab, inhibiteurs de PARP) ; sinon ==chimiothérapie néoadjuvante== → chirurgie d'intervalle → chimiothérapie.
-- ==Tumeurs germinales== : ==chirurgie conservatrice + BEP==.
-- ==Torsion== : ==cœlioscopie en urgence== (détorsion, conservation).
-### IV.4- Surveillance et pronostic
-- Examen clinique et ==CA 125== tous les 3 à 4 mois pendant 2 ans, puis tous les 6 mois jusqu'à 5 ans ; imagerie si symptômes ou ascension du CA 125.
-- Survie à 5 ans : stade I supérieure à 85 %, stade III environ 30 %, stade IV inférieure à 20 % ; facteur pronostique majeur modifiable : le ==résidu tumoral==.
+## II. SIGNES
 
-## V- CONCLUSION
-- Les tumeurs de l'ovaire vont du kyste fonctionnel qui disparaît seul au cancer épithélial, longtemps silencieux et découvert au stade de carcinose péritonéale ; l'échographie et le CA 125 orientent, l'histologie tranche.
-- Le cancer impose une chirurgie de réduction tumorale complète associée à la chimiothérapie, et une consultation d'oncogénétique ; la torsion d'annexe est l'urgence des tumeurs bénignes.
+### A. TDD : Kyste de l’ovaire bénin à développement abdomino-pelvien non compliqué, chez la femme jeune en dehors de la grossesse
 
-@@explications
-## L'idée en mots simples
-L'ovaire fabrique chaque mois un petit kyste normal (le follicule) qui disparaît : c'est le kyste fonctionnel, à surveiller seulement. Une vraie tumeur, elle, ne disparaît pas. Le cancer de l'ovaire est sournois : il s'étale sur le péritoine et donne de l'ascite avant de faire mal.
+#### 1. Signes cliniques
 
-## Kyste bénin ou suspect ?
-Bénin : une seule poche, liquide, paroi fine, moins de 10 cm. Suspect : parties solides, végétations, cloisons épaisses, les deux côtés, ascite.
+##### 1.1. Signes fonctionnels
+- ==Douleurs pelviennes== unilatérales généralement modérées à type de pesanteur hypogastrique
+- **Troubles des règles et du cycle** : métrorragies, dysménorrhée, oligoménorrhée, aménorrhée
 
-## Le principe de la chirurgie
-Ne rien laisser : l'objectif est de ne laisser aucune lésion visible dans le ventre. C'est le facteur qui change le plus la survie.
+##### 1.2. Signes généraux : EG conservé
 
-## Les pièges
-- Ne ponctionne jamais un kyste suspect : on disperse les cellules.
-- Une ascite avec CA 125 élevé chez une femme jeune en Afrique peut être une tuberculose péritonéale.
-- Une douleur pelvienne brutale avec vomissements et masse annexielle : torsion, urgence.
-- Pense à un cancer digestif devant des tumeurs ovariennes bilatérales (Krukenberg).
+##### 1.3. Signes physiques
+- **Examen gynécologique**
+  - **Technique** : l’examen se déroule dans un local fermé, la patiente est informée et rassurée, vessie et rectum vides, elle est dévêtue, en position gynécologique sur table gynécologique, sous bon éclairage, l’examinateur est muni du matériel complet d’examen gynécologique
+  - **Résultats**
+    - **Inspection** : augmentation ± nette du volume abdominal
+    - **Palpation** : masse arrondie, régulière, de volume variable, rénitente, indolore
+    - **Percussion** : matité convexe vers le haut
+    - **Examen au spéculum** : apprécier l’aspect du col utérin, permet de faire des prélèvements (FCV)
+    - **TV + palper abdominal** : masse latéro-utérine rénitente, régulière, déviant le col, arrondie, indolore, mobile, indépendante de la mobilisation utérine, dont elle est séparée par un sillon
+    - **TR** : explore les paramètres
+- ==Examen complet== de tous les appareils
 
-## Lien avec tes cours
-M2 S10 · Gynécologie-obstétrique : « Tumeurs de l'ovaire », « Douleurs pelviennes » ; M1 S8 · Oncologie spéciale : « Cancer de l'ovaire ».
+#### 2. Signes paracliniques
+
+##### 2.1. Échographie-Doppler abdomino-pelvienne
+
+par ==voie abdominale puis endovaginale==, examen d’imagerie de ==1ère intention==, ==affirme== l’existence d’une tumeur ovarienne, et montre les signes de ==bénignité== +++
+
+- Taille ≤ 6 cm
+- Parois fines à contours réguliers
+- Échostructure : homogène
+- Pas de cloisons, ni de végétations
+- Doppler : pas de néovascularisation anarchique
+- Signes associés : absence d’autres signes de malignité associés
+
+##### 2.2. IRM
+
+L’IRM complète le bilan dans certaines situations
+
+- IRM très utile en cas de kyste volumineux
+- Retrouve les informations fournies par l’échographie
+
+##### 2.3. Histologie
+- **Types histologiques de kyste fonctionnel** : kyste lutéinique, kyste folliculaire
+- ==Types histologiques de kyste organique== (par ordre de fréquence)
+  - ==Tumeurs== ==épithéliales== : cystadénome séreux, cystadénome mucineux, endométriome, tumeur bénigne de Brenner
+  - ==Tumeur== ==germinale== : tératome mature = kyste dermoïde
+  - ==Tumeurs== ==stromales== : thécome
+
+#### 3. Évolution
+
+##### 3.1. Éléments de surveillance
+- **Clinique** : SF, constantes, examen physique
+- **Paraclinique** : échographie
+
+##### 3.2. Modalités évolutives : évolution capricieuse
+- ==Favorable== sous traitement (kystectomie)
+- **Défavorable** : complications (*cf. formes compliquées*)
+
+### B. Formes cliniques
+
+#### 1. Formes topographiques
+- **Kyste à développement pelvien** : la masse est pelvienne, peut-être palpé ou non, mais on la retrouve au TV + palper abdominal
+- **Kyste enclavé dans le Douglas** : perçu au TV, refoule l’utérus en avant
+
+#### 2. Formes compliquées
+- **Torsion du kyste de l’ovaire** : urgence chirurgicale +++
+  - Douleurs pelviennes aiguës, intenses, rebelles aux antispasmodiques, souvent associées à des nausées et des vomissements
+  - Défense localisée puis généralisée
+  - TV : masse latéro-utérine sensible, peu mobile
+- **Rupture du kyste ovarien** : tableau d’hémopéritoine : douleur, choc, contracture
+- **Hémorragie intra-kystique** : souvent associée un tableau d’hémopéritoine
+- **Infection** : tableau de pyosalpinx avec : douleur & fièvre
+- **Compression**
+  - Vessie : dysurie, pollakiurie
+  - Uretère : urétérohydronéphrose
+  - Rectum : trouble du transit (constipation), épreintes
+  - Vasculaire : OMI
+  - Nerveux : névralgie
+- **Dégénérescence maligne** : diagnostic soupçonné devant
+  - Douleurs continues, AEG, ascite
+  - Perte de mobilité ou induration de la masse
+  - Écho : végétation, irrégularité des contours
+  - Augmentation CA 125
+
+#### 3. Formes selon le terrain
+- **Jeune fille avant la puberté** : tumeur volumineuse, compressive avec AEG, faisant suspecter la malignité ; les tumeurs germinales sont le plus souvent retrouvées à cet âge
+- **Femme ménopausée** : il faut le considérer comme un cancer jusqu’à preuve du contraire
+- **Grossesse** : échange de mauvais procédés
+  - Kyste peut entrainer : avortements à répétition, présentation anormale, obstacle prævia, MAP
+  - Grossesse risque d’entrainer une torsion du kyste, rupture de kyste
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- Clinique : SF, TV + palper abdominal
+- Paraclinique : échographie, anapath +++
+
+### 2. Diagnostic différentiel
+- Cancer de l’ovaire : histologie fait le diagnostic
+- En dehors de l’ovaire
+  - Masse abdominale : kyste du mésentère, ascite
+  - Masse pelvienne : fibrome utérin, grossesse, GEU, lésion tubaire
+  - Hydrosalpinx
+
+### 3. Diagnostic étiologique
+- **Kyste fonctionnel de l’ovaire**
+  - Fréquent chez la femme en activité génitale, lié au cycle menstruel
+  - Habituellement asymptomatique (parfois douleurs pelviennes)
+  - Disparait dans 3 mois en général
+- **Kyste organique** : persistent après 3 mois (non lié au cycle menstruel) histologie +++
+
+## IV. TRAITEMENT
+
+### 1. Buts
+- Ablation du kyste organique
+- Préserver la fertilité
+- Éviter et/ou traiter les complications
+
+### 2. Moyens
+
+#### 2.1. Moyens médicaux
+- Réanimation : macromolécules, sang
+- Antispasmodiques, ATB
+- Tocolyse : β2-mimétiques, œstro-progestatifs, progestatifs macro-dosés
+
+#### 2.2. Chirurgicaux
+- **Abord** : cœlioscopie (référence+++) ou laparotomie
+- **Gestes**
+  - Kystectomie
+  - Ovariectomie
+  - Annexectomie
+  - Détorsion, Toilette péritonéale
+
+### 3. Indications
+- **Kyste fonctionnel**
+  - **Kystes asymptomatiques** : abstention thérapeutique et surveillance échographique
+  - **Kystes symptomatiques** : abstention thérapeutique ou traitement œstro-progestatif pendant 3 mois et contrôle échographique
+
+**NB** : *ce traitement médical n’a pas montré de meilleure efficacité par rapport à l’abstention thérapeutique*
+
+    - Disparition → kyste fonctionnel confirmé
+    - Persistance → histologie
+- **Kyste organique**
+  - **Femme non ménopausée** : kystectomie
+  - **Femme ménopausée ou kyste de grande taille** : ovariectomie ou mieux annexectomie
+- **Traitement des complications**
+  - **Infection** : ATB
+  - **Hémorragie** : RAM (macromolécules, sang ± chirurgie)
+  - **Torsion** : antispasmodique, détorsion chirurgicale
+  - **Rupture** : RAM, toilette péritonéale
+
+*Lire KB ECN 2019, cours gynéco fac 2019*

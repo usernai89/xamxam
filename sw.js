@@ -1,9 +1,9 @@
 // XamXam : fonctionnement hors ligne.
 // Changer VERSION à chaque mise à jour de l'appli pour rafraîchir le cache.
-const VERSION = 'xamxam-v81';
+const VERSION = 'xamxam-v82';
 // Ces caches-là sont gardés d'une version à l'autre : les bibliothèques (lecture des PDF et des photos, environ 10 Mo)
 // et les polices ne sont pas retéléchargées à chaque mise à jour.
-const LIB = 'xamxam-lib-1', FONTS = 'xamxam-fonts-1', SHARE = 'xamxam-share', LESSONS = 'xamxam-internat-1';
+const LIB = 'xamxam-lib-1', FONTS = 'xamxam-fonts-1', SHARE = 'xamxam-share', LESSONS = 'xamxam-internat-2';
 // Photos de l'examen clinique : gardées sur l'appareil après la première ouverture, d'une version à l'autre.
 const MEDIA = 'xamxam-media-1';
 const KEEP = [VERSION, LIB, FONTS, SHARE, LESSONS, MEDIA];

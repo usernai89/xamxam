@@ -1,74 +1,178 @@
+@@source
+Sujet de M. Seye (Santé militaire) : fichier « M1 P TUBERCULOSE MILIAIRE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+
 @@plan
-I- INTRODUCTION
-  I.1- Définition
-  I.2- Intérêt
-  I.3- Physiopathologie
-II- SIGNES
-  II.1- TDD : miliaire aiguë généralisée de l'adulte jeune (forme typhoïde)
-  II.2- Formes cliniques
-III- DIAGNOSTIC
-IV- TRAITEMENT
-V- CONCLUSION
+I. INTRODUCTION
+  1. Définition : purement radiologique
+  2. Intérêt :
+II. SIGNES
+  A. TDD : Miliaire chaude dans sa forme aiguë généralisée et typique du sujet jeune
+    1. Clinique
+    2. Paraclinique
+    3. Bilan de dissémination
+    4. Évolution
+  B. Formes cliniques
+    1. Formes symptomatiques
+    2. Miliaire bronchogène ou miliaire froide
+    3. Formes selon le terrain
+III. DIAGNOSTIC
+  1. Diagnostic positif
+  2. Diagnostic différentiel
+  3. Étiologique
+IV. TRAITEMENT
+  1. Traitement curatif
+    1.1. Buts
+    1.2. Moyens
+    1.3. Indications
+  2. Traitement préventif
 
 @@lecon
-## I- INTRODUCTION
-### I.1- Définition
-- ==Tuberculose miliaire== : forme aiguë et grave de tuberculose, due à la ==dissémination hématogène== du bacille de Koch, avec constitution de multiples ==granulomes de la taille d'un grain de mil== (1 à 3 mm) dans les poumons et de nombreux organes.
-### I.2- Intérêt
-- ==Urgence diagnostique et thérapeutique== : mortelle sans traitement.
-- Fréquente chez le ==nourrisson non vacciné==, le sujet ==VIH==, le malnutri, le sujet âgé.
-- Le diagnostic repose sur la ==radiographie== ; il ne faut pas attendre la preuve bactériologique pour traiter.
-- Localisation ==méningée== à rechercher systématiquement.
-### I.3- Physiopathologie
-- ==Érosion d'un vaisseau== par un foyer caséeux (primo-infection récente, ou réactivation d'un foyer ancien ganglionnaire, osseux, uro-génital) → embolisation bacillaire massive dans la circulation → granulomes dans le ==poumon, foie, rate, moelle, méninges, rétine, reins, séreuses==.
+## I. INTRODUCTION
 
-## II- SIGNES
-### II.1- TDD : miliaire aiguë généralisée, forme typhoïde
-- Début progressif ou rapide : ==fièvre élevée en plateau== (39-40 °C), ==altération profonde de l'état général== (asthénie, amaigrissement, anorexie), sueurs, céphalées.
-- Signes respiratoires discrets : toux sèche, ==dyspnée== parfois ; ==examen pulmonaire pauvre==, contrastant avec l'importance des images.
-- Signes de dissémination : ==hépato-splénomégalie==, adénopathies, signes ==méningés==.
-- ==Radiographie thoracique== : ==micronodules== de 1 à 3 mm, ==diffus, bilatéraux, symétriques, régulièrement répartis== des sommets aux bases (aspect en « grains de mil ») ; peut être normale au début ; ==scanner== : micronodules de distribution aléatoire.
-- ==Fond d'œil== : ==tubercules choroïdiens de Bouchut== (taches jaunâtres près de la papille) : très évocateurs.
-- ==Ponction lombaire systématique== (même sans signe méningé) : méningite lymphocytaire, hypoglycorachie, hyperprotéinorachie.
-- Biologie : leucopénie ou pancytopénie, anémie, VS élevée, ==cholestase== anictérique, hyponatrémie ; ==IDR souvent négative== (anergie).
-- Preuve : ==BK== dans les crachats ou le tubage gastrique (souvent négatif), urines, LCR ; ==GeneXpert== ; hémocultures sur milieu spécial (VIH) ; ==biopsies== hépatique, médullaire, ganglionnaire (==granulome avec nécrose caséeuse==) ; ==sérologie VIH==.
-- Évolution : sous traitement, apyrexie en 2 à 3 semaines, nettoyage radiologique en plusieurs mois ; sans traitement : ==détresse respiratoire== (SDRA), ==méningite==, défaillance multiviscérale, décès.
+### 1. Définition : purement radiologique
 
-### II.2- Formes cliniques
-- Symptomatiques : forme ==suffocante== (asphyxique, dyspnée et cyanose majeures), forme ==méningée==, forme ==pleurale== ou polysérite, formes ==hématologiques== (pancytopénie, syndrome d'activation macrophagique), forme ==septicémique== du sujet âgé ou immunodéprimé (sans granulome).
-- Formes ==subaiguës ou chroniques== (miliaire froide : fièvre prolongée inexpliquée, images discrètes).
-- Selon le terrain : ==nourrisson== (grave, méningite fréquente), ==VIH== (atypique, IDR négative), sujet âgé, femme enceinte, patients sous ==corticoïdes== ou anti-TNF.
+Semis d’opacités micronodulaires de la taille d’un grain de mil donnant un aspect de granité ± bien distribué dans les 2 champs pulmonaires, en rapport avec la dissémination ==bronchogène== (miliaire froide), ou ==hématogène== (miliaire chaude) de bacilles de Koch à partir d’un foyer pulmonaire
 
-## III- DIAGNOSTIC
-- Positif : ==fièvre + altération de l'état général + image miliaire== ; confirmé par la bactériologie ou l'histologie ; contexte (contage, absence de BCG, VIH).
-- Différentiel :
-  - devant le tableau clinique : ==fièvre typhoïde==, ==paludisme==, septicémies, endocardite, brucellose, hémopathies ;
-  - devant une image miliaire : ==miliaire carcinomateuse== (métastases : thyroïde, rein, sein), lymphangite carcinomateuse, ==pneumoconioses== (silicose), ==sarcoïdose==, pneumocystose et autres pneumopathies interstitielles, miliaire à pyogènes (staphylocoque), histoplasmose, hémosidérose (rétrécissement mitral).
+### 2. Intérêt :
+- **Épidémiologique** : ==urgence médicale==, ==relativement rare==, en recrudescence avec le VIH
+- **Diagnostique** : difficile en raison du polymorphisme clinique et retard Rx sur la clinique
+- **Pronostique** : souvent sévère, grave par son évolution ; engage le PV par IRA et atteinte méningée, PF par les séquelles
+- **Thérapeutique** : essentiellement préventif +++ vaccination BCG/ traitement correct PIT
 
-## IV- TRAITEMENT
-- Buts : stériliser les lésions, traiter les défaillances, prévenir les séquelles.
-- ==Urgence== : traitement débuté ==sans attendre== les résultats bactériologiques, après les prélèvements.
-- ==Antituberculeux== : ==2 mois de rifampicine, isoniazide, pyrazinamide, éthambutol==, puis rifampicine + isoniazide : durée totale de ==6 mois== ; ==9 à 12 mois== en cas d'atteinte ==méningée== ou osseuse ; vitamine B6 ; surveillance hépatique.
-- ==Corticoïdes== (prednisone 0,5 à 1 mg/kg, quelques semaines) : forme ==suffocante==, ==méningée==, péricardique.
-- ==Oxygène==, ventilation si détresse ; nutrition ; transfusion si besoin.
-- VIH : antirétroviraux débutés ==2 semaines après== les antituberculeux (8 semaines si méningite), surveillance du syndrome de reconstitution immunitaire.
-- Prévention : ==BCG à la naissance==, dépistage et traitement des tuberculeux contagieux et du VIH, traitement préventif des jeunes contacts.
+## II. SIGNES
 
-## V- CONCLUSION
-- La miliaire est une septicémie tuberculeuse : fièvre prolongée, altération de l'état général et micronodules diffus à la radiographie.
-- Fond d'œil et ponction lombaire font partie du bilan ; le traitement antituberculeux est urgent, sans attendre la preuve.
+### A. TDD : Miliaire chaude dans sa forme aiguë généralisée et typique du sujet jeune
 
-@@explications
-## L'idée en mots simples
-Un foyer tuberculeux s'ouvre dans un vaisseau : les bacilles sont semés par le sang dans tout le corps. Les poumons se couvrent de milliers de petits grains, visibles à la radio comme des grains de mil.
+#### 1. Clinique
+- **Signes fonctionnels**
+  - **Respiratoires** : toux sèche, quinteuse, douloureuse ; dyspnée à type de polypnée superficielle modérée
+  - **Digestifs** : douleurs abdominales, nausées ou vomissements, diarrhée
+  - **Compléter l’interrogatoire** : notion de contage, statut vaccinal, ATCD de PIT, terrain d’immunodépression (VIH)
+- **Signes généraux**
+  - ==AEG== (asthénie, anorexie, amaigrissement)
+  - **Fièvre** : élevée : 40°C, en plateau ; ==sueurs== nocturnes
+- **Signes physiques** : ==signes inconstants==
+  - ==Examen pulmonaire== peut être normal, parfois MV↓ en rapport avec un épanchement pleural liquidien modéré, parfois râles crépitants ± sibilants, ronflants
+  - **Hépatomégalie et/ou splénomégalie**
 
-## Le contraste typique
-Un malade très fiévreux et épuisé, des poumons presque normaux à l'auscultation, et une radio couverte de grains.
+#### 2. Paraclinique
 
-## Les pièges
-- L'IDR est souvent négative : cela n'élimine rien.
-- On fait une ponction lombaire même sans raideur de nuque (la méningite change la durée du traitement).
-- On traite avant d'avoir la preuve.
+##### 2.1. Radiographie du thorax
+- **Technique +++** : clichés face et profil, lecture des clichés sur négatoscope : critique et méthodique, après vérification des critères de validité
+- **Résultats : image miliaire** : semis d’opacités de 1 à 3 mm de diamètre, à bords flous, disséminés, régulièrement répartis sur les 2 champs pulmonaires
 
-## Lien avec tes cours
-M1 S7 · Pneumologie : « Tuberculose : diagnostic », « Tuberculose : traitement », « Poumon et VIH » ; D1 S11 · Thérapeutique : « Traitement de la tuberculose ».
+##### 2.2. Biologie
+- **SIBNS** : hyperleucocytose avec hyperlymphocytose, anémie inflammatoire, VS ↑
+- **IDRT** : souvent négative (==anergie==)
+- **Bacilloscopie** : recherche de bacilles de Koch (BK crachats, BK tubages) parfois +
+- ==Sérologie VIH== proposée au patient
+
+##### 2.3. Histologie
+
+granulome tuberculoïde et giganto-cellulaire avec nécrose caséeuse
+
+#### 3. Bilan de dissémination
+- **Clinique** : examen clinique complet : pleuro-pulmonaire, spléno-ganglionnaire, cardiaque, digestif, neurologique +++, locomoteur, urogénital à la recherche de signes de dissémination
+- **Paraclinique**
+  - ==FO== (tubercules de Bouchut), ==PL== (méningite lymphocytaire avec hypoglycorachie)
+  - ==Bilan== ==cardiaque==, ==rénal== (ECBU, UIV), ==hépatique==
+  - ==Échographie abdominale== (rein, foie)
+  - **Radio ostéo-articulaire**
+  - **PCR** : crachats, sang, liquide pleural, péritonéal, urines
+
+#### 4. Évolution
+
+##### 4.1. Éléments de surveillance
+- **Clinique** : constantes et mensuration, EG, examen pleuro-pulmonaire, examen complet
+- **Paraclinique** : NFS, VS, crachats BAAR, Rx thorax
+
+##### 4.2. Modalités évolutives
+- **Favorable** : sous traitement précoce et adapté
+- **Défavorable** : complications
+  - ==DRA== (miliaire asphyxiante) fébrile avec polypnée intense, cyanose, signes de lutte ventilatoire
+
+**CAT en urgence** : oxygénothérapie, corticothérapie
+
+  - ==Complications liées à la dissémination== (coma, comitialité : par atteinte méningée)
+  - **Séquelles** : IRC par fibrose, emphysème bulleux para cicatriciel
+
+### B. Formes cliniques
+
+#### 1. Formes symptomatiques
+- **Fébrile pure**
+- **Forme subaiguë** : tableau clinique fruste, en général de découverte fortuite
+- **Catarrhale** : expectoration abondante + râles bronchiques
+- **Hémoptoïque** : rare, en rapport avec des lésions excavées, demande une prudence dans l'interprétation du granité post-hémoptoïque ++
+- **Formes atypiques radiographiques** : miliaire gros grains (> 3 mm), images réticulonodulaires, image en verre dépoli, aspect de radio sablonneuse
+
+#### 2. Miliaire bronchogène ou miliaire froide
+- **Clinique** : tableau de tuberculose pulmonaire commune
+- **Radiographie thoracique** : infiltrat réticulo-nodulaire hétérogène ± étendu dans le territoire de la bronche
+
+#### 3. Formes selon le terrain
+- **Nourrisson** : atteinte méningée fréquente et mortelle : FO, et PL systématiques
+- **Sujet âgé** : cachexie profonde faisant évoquer un cancer ; souvent aspect de miliaire à gros grains à la radio
+- **Immunodéprimé** : AEG profonde, dissémination +++, mauvais pronostic
+
+## III. DIAGNOSTIC
+
+### 1. Diagnostic positif
+- **Arguments épidémiologiques** : zone d’endémie, notion de contage tuberculeux, absence de vaccination par le BCG
+- **Arguments cliniques** : signes d’imprégnation tuberculeuse, signes respiratoires, signes en rapport avec autres atteintes viscérales
+- **Arguments paracliniques** : Radio thorax, anergie à l’IDRT, bacilloscopie, histologie
+
+### 2. Diagnostic différentiel
+- **Miliaire chaude**
+  - Autres miliaires infectieuses : bactérienne (staphylocoque, pneumocoque), virale (MNI), mycosiques, et parasitaires
+  - Miliaire carcinomateuse et hémopathies malignes
+  - Alvéolite allergique extrinsèque
+- **Miliaire froide**
+  - Pneumoconioses : silicose pulmonaire : antécédents professionnels
+  - Sarcoïdose : granulome sans nécrose caséeuse
+
+### 3. Étiologique
+- **Germes** : Mycobacterium tuberculosis ou bacille de Koch, BAAR appartenant au complexe Mycobacterium
+- **Portes d’entrée** : aérienne à partir des gouttelettes de Pflügge émises lors de la toux ou de la parole
+- **Terrain** : enfant d’âge scolaire, immunodéprimés, absence de vaccination par le BCG, mauvaises conditions socio-économiques : habitat précaire, promiscuité
+
+## IV. TRAITEMENT
+
+### 1. Traitement curatif
+
+#### 1.1. Buts
+- Stériliser foyers infectieux
+- Éviter / traiter les complications
+- Interrompre la chaine de transmission
+
+#### 1.2. Moyens
+- **Antituberculeux**
+  - **Bilan pré thérapeutique** : hépatique (TA, PAL, bilirubinémie), uricémie, rénale (créatininémie, azotémie), ophtalmologique (vision des couleurs, campimétrie), auditif (otogramme)
+  - **Médicaments ère**
+    - **1 ligne**
+      - Isoniazide (H) : 5 mg/kg/j (risque de polynévrite, toxicité hépatique)
+      - Rifampicine (R) : 10 mg/kg/j (toxicité hépatique)
+      - Éthambutol (E) : 15 mg/kg/j (risqué de névrite optique rétrobulbaire)
+      - Pyrazinamide (Z) : 30 mg/kg/j (hépatotoxicité)
+
+**ème**
+
+    - **2 ligne**
+      - Streptomycine (S) : 15mg/kg/j (toxicité auditive, toxicité rénale)
+      - Antituberculeux mineurs : quinolones…
+- **Corticothérapie** : prednisone : 0,5-1 mg/kg/j / Mesures adjuvantes à la corticothérapie (déparasitage, supplémentation vit D…)
+
+#### 1.3. Indications
+- **Traitement antituberculeux**
+  - Durée 6 mois : RHZE pendant 2 mois, puis RH pendant 4 mois
+  - Si atteinte méningée : durée 9 à 12 mois
+- **Corticothérapie indiquée dans**
+  - Forme suraiguë
+  - Atteinte péricardique
+  - Atteinte méningée
+
+**NB** : surveillance toxicité
+
+### 2. Traitement préventif
+- Vaccination au BCG dès la naissance : maladie cible du PEV
+- Amélioration du niveau de vie des populations et éducation sanitaire
+- Dépistage et traitement correct de toutes les PIT
