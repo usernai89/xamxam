@@ -1,16 +1,16 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « C1 G CANCER DU CORPS DE L'UTERUS » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « C1 G CANCER DU CORPS DE L'UTERUS » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
   1. Définition
   2. Intérêt
 II. SIGNES
-  A. TDD : Carcinome endomètrioïde de la femme ménopausée
+  A. TDD : Carcinome endométrioïde de la femme ménopausée
     1. Signes cliniques
     2. Signes paracliniques
     3. Évolution – Pronostic
-    4. Bilan d’extension
+    4. Bilan d'extension
   B. Formes cliniques
     1. Formes histologiques
     2. Formes selon le terrain
@@ -32,137 +32,143 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-Néoformations malignes primitives développées aux dépens du corps de l’utérus, essentiellement de la muqueuse utérine (endomètre)
+Tumeurs malignes primitives développées aux dépens du corps de l'utérus, essentiellement de la muqueuse utérine (==endomètre==), plus rarement du myomètre (sarcomes).
 
 ### 2. Intérêt
-- **Physiopathologique** : cancer hormono-dépendant (rôle initiateur des œstrogènes et protecteur de la progestérone)
-- **Épidémiologique** : plus fréquent chez la femme ménopausée +++/ incidence augmente
-- **Diagnostique** : échographie/ hystéroscopie ; carcinome endomètrioïde +++
-- **Pronostique** : pronostic reste encore péjoratif (évolution lente)
-- **Thérapeutique** : PEC multidisciplinaire, chirurgie/ radiothérapie
+- **Physiopathologique** : cancer ==hormono-dépendant== (rôle initiateur des œstrogènes, protecteur de la progestérone) pour le type 1 (endométrioïde, 80 %) ; le type 2 (séreux, à cellules claires) n'est pas hormono-dépendant et plus agressif
+- **Épidémiologique** : cancer de la ==femme ménopausée== +++ ; incidence en augmentation (obésité, vieillissement) ; au Sénégal, moins fréquent que le cancer du col
+- **Diagnostique** : échographie endovaginale, biopsie d'endomètre, hystéroscopie ; carcinome endométrioïde +++
+- **Pronostique** : plutôt bon, car les métrorragies le révèlent tôt (évolution lente) ; sombre pour le type 2 et les stades avancés
+- **Thérapeutique** : PEC multidisciplinaire : chirurgie, radiothérapie adjuvante selon les facteurs de risque
 
 ## II. SIGNES
 
-### A. TDD : Carcinome endomètrioïde de la femme ménopausée
+### A. TDD : Carcinome endométrioïde de la femme ménopausée
 
 #### 1. Signes cliniques
 
 ##### 1.1. Signes fonctionnels
-- **Métrorragies** : maitre symptôme (signe d’alarme) : post ménopausiques, peu abondantes, indolores, irrégulières, récidivantes, spontanées ou provoquées par rapports sexuels ; faites de sang rouge ou noirâtre
-- ==Pyorrhée== (écoulement purulent) ou ==hydrorrhée== (écoulement séreux)
+- **Métrorragies** : maître symptôme (signe d'alarme) : post-ménopausiques, peu abondantes, indolores, irrégulières, récidivantes, spontanées ou provoquées par les rapports sexuels ; faites de sang rouge ou noirâtre
+- ==Pyorrhée== (écoulement purulent, pyométrie) ou ==hydrorrhée== (écoulement séreux)
 - ==Douleurs pelviennes== à type de pesanteur (signe tardif)
 
 ##### 1.2. Signes généraux
 
-pâleur des muqueuses, AEG
+Pâleur des muqueuses, AEG (tardive) ; terrain fréquent : obésité, HTA, diabète.
 
 ##### 1.3. Signes physiques : souvent pauvres
 - **Examen gynécologique**
-  - **Technique** : l’examen se déroule dans un local fermé, la patiente est informée et rassurée, vessie et rectum vides, elle est dévêtue, en position gynécologique sur table gynécologique, sous bon éclairage, l’examinateur est muni du matériel complet d’examen gynécologique
+  - **Technique** : dans un local fermé ; patiente informée et rassurée, vessie et rectum vides, dévêtue, en position gynécologique sur table gynécologique, sous bon éclairage ; l'examinateur est muni du matériel complet d'examen gynécologique
   - **Résultats**
-    - ==Examen au spéculum== adapté : montre l’origine endo-utérine du saignement
+    - ==Examen au spéculum== : col sain ; montre l'origine endo-utérine du saignement
     - **Touchers pelviens**
-      - **TV** : utérus gros et mou (absence d’involution)
+      - **TV** : utérus gros et mou (absence d'involution) ou de taille normale
       - **TR** : apprécie les paramètres
-- ==Examen physique complet== des autres appareils et systèmes
+- ==Examen physique complet== des autres appareils et systèmes (seins, abdomen)
 
 #### 2. Signes paracliniques
 
-##### 2.1. Échographie abdomino-pelvienne
+##### 2.1. Échographie pelvienne
 - **Technique** : voie ==abdominale== ou mieux voie ==endovaginale==
 - **Résultats**
-  - Utérus augmenté de volume (épaisseur endomètre > 5mm et > 8mm si THM), avec une image tissulaire hyperéchogène, à limites irrégulières dilatant la cavité utérine
-  - Doppler : néo-vascularisation anarchique, baisse des résistances des artères utérines avec disparition du Notch
-  - Apprécie l’invasion locorégionale (myomètre, paramètres, annexes)
-  - Peut-être complétée par l’hystérosonographie
+  - Endomètre épaissi : ==épaisseur > 4-5 mm== chez la femme ménopausée sans THM (> 8 mm sous THM), image tissulaire hyperéchogène à limites irrégulières, dilatant la cavité utérine ; utérus augmenté de volume
+  - Doppler : néovascularisation anarchique, baisse des résistances des artères utérines avec disparition du notch
+  - Apprécie l'invasion locorégionale (myomètre, paramètres, annexes)
+  - Peut être complétée par une hystérosonographie
 
 ##### 2.2. Hystéroscopie (examen endoscopique)
-- **Technique** : exploration de la cavité utérine à l’aide d’un endoscope sous AG ou AL
-- **Résultats** : visualise directement la lésion et précise aspect, siège, extension en surface
+- **Technique** : exploration de la cavité utérine à l'aide d'un endoscope, sous AG ou AL
+- **Résultats** : visualise directement la lésion et précise son aspect, son siège et son extension en surface
   - Lésion bourgeonnante, irrégulière, cérébriforme, ulcérée, nécrotique
   - Hypertrophie endométriale saignant au contact
   - Lésion polypoïde saignant au contact
-- **Permet de faire des biopsies**
+- **Permet des biopsies dirigées**
 
-##### 2.3. Biopsie endomètre + Examen anatomo-pathologique
-- **Techniques de biopsie** : pipelle de Cornier, canule de Novak
+##### 2.3. Biopsie de l'endomètre + examen anatomo-pathologique
+- **Techniques de biopsie** : ==pipelle de Cornier==, canule de Novak ; une biopsie négative n'élimine pas le cancer → hystéroscopie avec curetage biopsique
 - **Résultats**
   - Affirme le diagnostic
-  - Donne le type histologique : carcinome endomètrioïde (= ADK endométrioïde) +++
+  - Donne le type histologique : carcinome endométrioïde (ADK endométrioïde) +++
   - Détermine le grade histopronostique
-    - Grade I : bien différentié
-    - Grade II : moyennement différentié
-    - Grade III : peu ou indifférencié
-- **Permet de réaliser l’immunohistochimie** : présence ou non de récepteurs hormonaux
+    - Grade 1 : bien différencié
+    - Grade 2 : moyennement différencié
+    - Grade 3 : peu différencié ou indifférencié
+- **Permet l'immunohistochimie** : récepteurs hormonaux ; protéines MMR et p53 (dépistage du syndrome de Lynch, classification moléculaire)
 
 #### 3. Évolution – Pronostic
 
 ##### 3.1. Évolution
 
 ###### 3.1.1. Éléments de surveillance
-- **Clinique** : métrorragies++, état général, constantes, examen gynéco et complet
+- **Clinique** : métrorragies ++, état général, constantes, examen gynécologique et complet
 - **Paraclinique** : échographie
 
 ###### 3.1.2. Modalités évolutives
 - Favorable si traitement précoce
-- Défavorable le cas échéant, et survenue de complications : ==infections, hémorragies, compressions, métastases, décès==
+- Défavorable dans le cas contraire, avec survenue de complications : ==infections, hémorragies, compressions, métastases, décès==
 
 ##### 3.2. Facteurs pronostiques
 
-âge > 60 ans, terrain, type histologique et grade histopronostique, stade de FIGO
+Âge > 60 ans, terrain, type histologique et grade, ==stade FIGO==, profondeur d'infiltration du myomètre (≥ 50 %), emboles lymphovasculaires, atteinte ganglionnaire.
 
-#### 4. Bilan d’extension
+#### 4. Bilan d'extension
 - **Clinique**
   - Spéculum, TV, TR
-  - Palper les aires ganglionnaires superficielles
-  - Examen complet : sein, abdomen…
+  - Palpation des aires ganglionnaires superficielles
+  - Examen complet : seins, abdomen…
 - **Paraclinique**
-  - **Locorégional** : FCV, colposcopie, UIV-cystoscopie, rectosigmoïdoscopie, TDM pelvienne ou mieux IRM pelvienne (meilleur examen++)
-  - **Général (recherche de métastases)** : Radio thorax, écho hépatique, TDM cérébrale, scintigraphie osseuse, CA 125 (suspecte extension extra-utérine si taux > 35UI/ml)
+  - **Locorégional** : ==IRM pelvienne== (meilleur examen ++ : infiltration du myomètre, atteinte du col, ganglions) ; à défaut TDM ; FCV ; cystoscopie et rectoscopie si suspicion d'envahissement
+  - **Général (recherche de métastases)** : TDM thoraco-abdominale (ou radiographie du thorax et échographie hépatique) ; TDM cérébrale ou scintigraphie osseuse selon les signes d'appel ; CA 125 (extension extra-utérine suspectée si > 35 UI/mL)
 
-→ ==Classification== FIGO 2009
+→ ==Classification FIGO== 2009 (révisée en 2023, qui intègre le type histologique et la biologie moléculaire) :
+- **Stade I** : tumeur limitée au corps utérin
+- **Stade II** : envahissement du stroma cervical
+- **Stade III** : extension locorégionale (séreuse, annexes, vagin, paramètres, ganglions pelviens ou lombo-aortiques)
+- **Stade IV** : vessie, rectum ou métastases à distance
 
 ### B. Formes cliniques
 
 #### 1. Formes histologiques
 - ==Carcinome à cellules claires== (mauvais pronostic)
-- **Carcinome séro-papillaire** : même pronostic que cancer ovaire
-- ==Carcinosarcome==, ==adénocanthome==
+- **Carcinome séreux (séro-papillaire)** : même pronostic et même dissémination péritonéale que le cancer de l'ovaire
+- ==Carcinosarcome==, ==adénocanthome== (ADK endométrioïde avec métaplasie malpighienne)
+- **Sarcomes** (léiomyosarcome) : rares, développés aux dépens du myomètre
 
 #### 2. Formes selon le terrain
-- **Femme jeune** : surtout HNPCC ou syndrome de Lynch
-- **Périménopause** : métrorragies peuvent prêter à confusion avec les troubles du cycle, nécessitant une exploration échographique avant le diagnostic d’hémorragies fonctionnelles
+- **Femme jeune** : surtout syndrome de Lynch (HNPCC), SOPK, obésité
+- **Périménopause** : les métrorragies peuvent être confondues avec des troubles du cycle ; une exploration échographique s'impose avant de conclure à des hémorragies fonctionnelles
 
 #### 3. Formes topographiques
-- **Isthme** : propagation plus fréquente au col, et extension lymphatique (lymphophile)
-- **Fond** : longtemps localisé, s’étend au péritoine, métastases latéro-aortiques
+- **Isthme** : propagation plus fréquente au col et extension lymphatique (lymphophile)
+- **Fond** : longtemps localisé, s'étend au péritoine ; métastases latéro-aortiques
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
 - **Clinique**
-  - **Interrogatoire** : FDR et métrorragies post-ménopausiques
+  - **Interrogatoire** : facteurs de risque et métrorragies post-ménopausiques
   - **Examen physique** : spéculum + TV
-- **Paraclinique** : l’échographie suspecte, l’histologie confirme le diagnostic, et donne le type histologique
+- **Paraclinique** : l'échographie suspecte, l'histologie confirme le diagnostic et donne le type histologique
 
-**Toute métrorragie chez une femme ménopausée est un cancer de l’endomètre jusqu’à preuve du contraire**
+**Toute métrorragie chez une femme ménopausée est un cancer de l'endomètre jusqu'à preuve du contraire**
 
 ### 2. Diagnostic différentiel
-- **Atrophie de l’endomètre** : échographie montre un endomètre d’épaisseur < 3mm
-- **Polypes de la muqueuse** : examen anatomo-pathologique montre une lésion bénigne
-- **Cancer de l’endocol** : hystéroscopie montre une muqueuse utérine normale
-- **Cancer de l’ovaire** : hystéroscopie montre une muqueuse utérine normale, et l’échographie objective la tumeur ovarienne
+- **Atrophie de l'endomètre** (1re cause de métrorragies post-ménopausiques) : l'échographie montre un endomètre fin (< 3 à 4 mm)
+- **Polypes de la muqueuse, hyperplasie de l'endomètre, myome sous-muqueux** : l'examen anatomo-pathologique montre une lésion bénigne
+- **Cancer de l'endocol** : l'hystéroscopie montre une muqueuse utérine normale
+- **Cancer de l'ovaire** : l'hystéroscopie montre une muqueuse utérine normale et l'échographie objective la tumeur ovarienne
 - **Autres** : endométrite, hémorragies fonctionnelles sous THS
 
 ### 3. Diagnostic étiologique : facteurs de risque
-- **Facteurs génétiques** : ATCD familiaux de cancer du côlon, de l’endomètre, du sein, de l’estomac. Syndrome de Lynch, mutation P53
-- **Facteurs hormonaux** : climat d’hyperoestrogénie
-  - **Endogènes** : puberté précoce, ménopause tardive, nulliparité, infertilité ; tumeurs ovariennes oestrogéno-sécrétantes, insuffisance lutéale avant 40 ans, SOPK, syndrome prémenstruel, obésité
-  - **Exogènes** : pilule séquentielle, tamoxifène, THM avec oestrogénothérapie isolée
+- **Facteurs génétiques** : antécédents familiaux de cancer du côlon, de l'endomètre, du sein, de l'estomac ; ==syndrome de Lynch== ; les cancers de type 2 portent une mutation (acquise) de p53
+- **Facteurs hormonaux** : climat d'==hyperœstrogénie==
+  - **Endogènes** : puberté précoce, ménopause tardive, nulliparité, infertilité ; tumeurs ovariennes œstrogéno-sécrétantes, insuffisance lutéale avant 40 ans, SOPK, syndrome prémenstruel, ==obésité== (aromatisation périphérique)
+  - **Exogènes** : pilule séquentielle, ==tamoxifène==, THM par œstrogènes seuls
 - **Facteurs pathologiques**
   - Diabète, HTA
-  - ATCD d’irradiation pelvienne
-  - Lésion précancéreuse : hyperplasie de l’endomètre
+  - Antécédent d'irradiation pelvienne
+  - Lésion précancéreuse : ==hyperplasie atypique de l'endomètre==
+- **Facteurs protecteurs** : contraception œstroprogestative, multiparité
 
 ## IV. TRAITEMENT
 
@@ -170,45 +176,49 @@ pâleur des muqueuses, AEG
 
 #### 1.1. Buts
 - Contrôler la prolifération tumorale
-- Éviter / traiter les complications et récidives
+- Éviter / traiter les complications et les récidives
 - Améliorer la survie et la qualité de vie
 
 #### 1.2. Moyens
 
 ##### 1.2.1. Chirurgicaux
-- **Bilan pré-opératoire** : NFS, GSRh, TP/TCA/INR, ECG, VPA
-- **Voies d’abord** : laparotomie, cœlioscopie, ou vaginale si paramètres accessibles
+- **Bilan préopératoire** : NFS, groupage sanguin ABO-Rh, TP, TCA, INR, ECG, VPA
+- **Voies d'abord** : laparotomie, cœlioscopie, ou voie vaginale si les paramètres sont accessibles
 - **Gestes**
-  - HTR totale simple ou avec annexectomie bilatérale
-  - CHL
+  - ==Hystérectomie totale avec annexectomie bilatérale== + cytologie péritonéale
+  - Stadification ganglionnaire : ganglion sentinelle ou curage pelvien ± lombo-aortique
+  - Colpohystérectomie élargie (CHL)
   - Exentération pelvienne
 
 ##### 1.2.2. Radiothérapie
-- **Curiethérapie** : utérovaginale ou vaginale simple à haut débit ; prévient les métastases
-- **Radiothérapie externe** : 45 Gy en 5 semaines
+- **Curiethérapie** utéro-vaginale, ou vaginale simple à haut débit de dose : prévient les récidives vaginales
+- **Radiothérapie externe** pelvienne : 45 Gy en 5 semaines
 
 ##### 1.2.3. Chimiothérapie
-- Drogues : Doxorubicine, cisplatine, taxanes
-- Protocole : CAP : cisplatine-doxorubicine-cyclophosphamide…
+- Drogues : carboplatine-paclitaxel (protocole de référence actuel), doxorubicine, cisplatine
+- Protocole ancien : CAP (cisplatine, doxorubicine, cyclophosphamide)
 
-##### 1.2.4. Psychothérapie de soutien
+##### 1.2.4. Hormonothérapie
+
+Progestatifs (médroxyprogestérone, mégestrol), tamoxifène : tumeurs avec récepteurs hormonaux.
+
+##### 1.2.5. Psychothérapie de soutien
 
 #### 1.3. Indications
 
-Le choix thérapeutique se fera en RCP
-
-- **Stade I** : Hystérectomie totale + annexectomie vaginale +/-Curiethérapie vaginale post-op + RTE (si atteinte du myomètre ou si envahissement ganglionnaire N+)
-- **Stade II** : Colpohystérectomie + RT pelvienne et/ou curiethérapie vaginale
-- **Stade III** : chirurgie de réduction tumorale + hormonothérapie si récepteurs hormonaux
-- **Stades IV** : radio-chimiothérapie concomitante / hormonothérapie/ exentération pelvienne
+Le choix thérapeutique se fait en RCP :
+- **Stade I** : hystérectomie totale + annexectomie bilatérale ± stadification ganglionnaire ; curiethérapie vaginale postopératoire ± RTE selon les facteurs de risque (infiltration du myomètre ≥ 50 %, grade 3, emboles, N+)
+- **Stade II** : colpohystérectomie + RT pelvienne et/ou curiethérapie vaginale
+- **Stade III** : chirurgie de réduction tumorale + chimiothérapie ± radiothérapie ; hormonothérapie si récepteurs hormonaux
+- **Stade IV** : radio-chimiothérapie concomitante, hormonothérapie, exentération pelvienne ; soins palliatifs
 
 #### 1.4. Résultats
 
-Marge de survie de 5 ans après chirurgie : > 80 % au stade précoce et < 50 % au stade tardif
+Survie à 5 ans après chirurgie : > 80 % aux stades précoces et < 50 % aux stades tardifs.
 
 ### 2. Prévention
 - **Primaire**
-  - Identifier situations d’hyperoestrogénie, et rééquilibrer la balance oestrogénique
-  - Traitement systématique par progestatif si : hyperplasie de l’endomètre, polype, THS
-  - Traitement HTA, diabète, obésité
-- **Secondaire** : échographie pelvienne annuelle à la ménopause, et FCV
+  - Identifier les situations d'hyperœstrogénie et rééquilibrer la balance œstrogénique
+  - Associer un progestatif aux œstrogènes en cas de THM chez la femme non hystérectomisée ; traiter une hyperplasie de l'endomètre
+  - Traitement de l'HTA, du diabète, de l'obésité
+- **Secondaire** : pas de dépistage de masse validé ; exploration sans délai de toute métrorragie post-ménopausique ; surveillance échographique des femmes à risque (Lynch, tamoxifène) ; FCV (cancer du col)
