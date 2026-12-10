@@ -1,5 +1,5 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « C1 D VOLVULUS DU COLON PELVIEN » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « C1 D VOLVULUS DU COLON PELVIEN » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES CHIRURGICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
@@ -31,113 +31,114 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-Torsion de la boucle sigmoïdienne autour de son propre axe (organo-axial), ou de son axe mésentérique (mésentérico-axial)
+Torsion de la boucle sigmoïdienne autour de son propre axe (==organo-axial==) ou de son axe mésentérique (==mésentérico-axial==).
 
 ### 2. Intérêt
-- **Épidémiologique** : 1ère cause d’occlusion colique du sujet jeune en Afrique, et 2ème cause d’OIA au CHU HALD
-- **Diagnostique** : le diagnostic est clinique, complété par l’imagerie (ASP+++/ TDM)
-- **Pronostique** : urgence médico-chirurgicale grave
-- **Thérapeutique** : le traitement est médico-chirurgical : détorsion instrumentale +++
+- **Épidémiologique** : ==1re cause d'occlusion colique du sujet jeune en Afrique==, et 2e cause d'OIA au CHU HALD
+- **Diagnostique** : le diagnostic est clinique, complété par l'imagerie (ASP +++, TDM)
+- **Pronostique** : urgence médico-chirurgicale grave (nécrose, perforation) ; récidives fréquentes
+- **Thérapeutique** : le traitement est médico-chirurgical : ==détorsion instrumentale== +++, puis sigmoïdectomie
 
 ## II. SIGNES
 
 ### A. TDD : VCP mésentérico-axial aigu non compliqué
 
-⇒ Réalise une occlusion mécanique du colon sigmoïde par strangulation
+Il réalise une ==occlusion mécanique du côlon sigmoïde par strangulation==.
 
 #### 1. Signes cliniques
 
 ##### 1.1. Signes fonctionnels
-- **Douleur abdominale** : d’apparition brutale, intense sans tendance à l’accalmie, siégeant à la FIG, puis diffuse
+- **Douleur abdominale** : d'apparition brutale, intense, sans tendance à l'accalmie, siégeant à la FIG, puis diffuse
 - **Vomissements** : tardifs, bilieux, puis fécaloïdes
-- **Arrêt des matières et des gaz** : net et précoce
+- ==Arrêt des matières et des gaz== : net et précoce
+- **Antécédents** : constipation chronique, épisodes antérieurs de crises subocclusives résolutives
 
 ##### 1.2. Signes généraux
 
-EG conservé/ Constantes normales
+EG conservé, constantes normales.
 
 ##### 1.3. Signes physiques
-- **Technique de Mondor** : l’examen se fait chez un patient dévêtu jusqu’à la ceinture, en décubitus dorsal, tête à plat, membres inférieurs semi-fléchis, bras le long du corps, abdomen respire bien, muscles bien relâchés. L’examinateur, les mains réchauffées, se place à droite du patient
+- **Technique de Mondor** : l'examen se fait chez un patient dévêtu jusqu'à la ceinture, en décubitus dorsal, tête à plat, membres inférieurs semi-fléchis, bras le long du corps, abdomen respirant bien, muscles bien relâchés ; l'examinateur, les mains réchauffées, se place à droite du patient
 - **Résultats**
-  - **Inspection** : météorisme abdominal asymétrique, et immobile
-  - **Palpation** : orifices herniaires libres
-  - **Percussion** : tympanisme (classique signe du ballon de Von Wahl)
-  - **TR** : Au toucher rectal : ampoule rectale vide et parfois, perception du pôle inférieur de la boucle sigmoïdienne distendue
+  - **Inspection** : ==météorisme abdominal asymétrique et immobile==, oblique de la FIG vers l'hypocondre droit
+  - **Palpation** : abdomen souple ; orifices herniaires libres
+  - **Percussion** : tympanisme (classique ==signe du ballon de Von Wahl==)
+  - **TR** : ampoule rectale vide, et parfois perception du pôle inférieur de la boucle sigmoïdienne distendue
+- **Examen complet** des appareils
 
-→ Il faudra terminer par un examen complet des appareils
-
-**NB** : *la triade fonctionnelle (arrêt des matières et des gaz, vomissements, douleurs abdominales) + météorisme = syndrome occlusif*
+**NB** : la triade fonctionnelle (arrêt des matières et des gaz, vomissements, douleurs abdominales) + météorisme = ==syndrome occlusif==.
 
 #### 2. Signes paracliniques
 
 ##### 2.1. Biologie
 
-normale à ce stade : NFS, GSRh, IS, créatininémie, TP-TCA
+Normale à ce stade : NFS, GSRh, IS, créatininémie, TP-TCA ; lactates (ischémie).
 
 ##### 2.2. Imagerie
 - **ASP**
-  - **Technique** : cliché face debout, ou couché prenant les coupoles diaphragmatiques
-  - **Résultats** : volumineux NHA :
-    - Image en arceau ou en « U » renversé
-    - Image en grain de café
-- **Lavement aux hydrosolubles (LHS)** : image d’arrêt effilée en bec d’oiseau. Utilisé pour dévolvuler (but thérapeutique)
-- **TDM abdomino-pelvienne injectée** :
+  - **Technique** : cliché de face debout, ou couché, prenant les coupoles diaphragmatiques
+  - **Résultats** : volumineux NHA (souvent 2 niveaux décalés)
+    - Image en ==arceau== ou en « ==U renversé== »
+    - Image en ==grain de café==
+- **Lavement aux hydrosolubles (LHS)** : image d'arrêt effilée en ==bec d'oiseau== ; utilisé aussi pour dévolvuler (but thérapeutique) ; contre-indiqué en cas de signes de nécrose ou de perforation
+- ==TDM abdomino-pelvienne injectée== (examen de référence)
   - Distension de la boucle sigmoïdienne
   - Image en arceau
-  - Double signe du bec = diminution progressive de calibre des 2 jambages de l’arceau jusqu’au niveau de la strangulation
-  - Whirl sign = signe du tourbillon : enroulement des vaisseaux mésentériques et des mésos convergeant vers le point de torsion mésentérique
-  - Rectum plat, pas de signe de souffrance intestinale
+  - ==Double signe du bec== : diminution progressive du calibre des 2 jambages de l'arceau jusqu'au niveau de la strangulation
+  - ==Signe du tourbillon== (whirl sign) : enroulement des vaisseaux mésentériques et des mésos convergeant vers le point de torsion
+  - Rectum plat ; pas de signe de souffrance intestinale
 
 #### 3. Évolution
 
 ##### 3.1. Éléments de surveillance
-- Clinique : constantes, examen de l’abdomen
-- Paraclinique : Biologie, ASP
+- **Clinique** : constantes, examen de l'abdomen
+- **Paraclinique** : biologie, ASP
 
 ##### 3.2. Modalités évolutives
-- Elle peut être favorable avec détorsion et débâcle de gaz et de selles
-- Récidives possibles
-- En cas de retard diagnostique ou thérapeutique, l’évolution peut se faire vers des complications : cf. formes compliquées
+- Elle peut être favorable, avec détorsion et ==débâcle de gaz et de selles==
+- ==Récidives== fréquentes après simple détorsion (d'où la sigmoïdectomie à froid)
+- En cas de retard diagnostique ou thérapeutique, l'évolution peut se faire vers des complications (cf. formes compliquées)
 
 ### B. Formes cliniques
 
 #### 1. Forme anatomique : volvulus organo-axial
 
-ASP + TDM : signe du bec unique
+ASP + TDM : signe du bec unique.
 
 #### 2. Formes compliquées
 - **Formes évoluées** : AEG, état de choc hypovolémique ou septique
 - **VCP nécrosé : signes de gravité**
-  - **Cliniques** : fièvre, défense
-  - **Biologiques** : hyperleucocytose, hyperlactémie
+  - **Cliniques** : fièvre, tachycardie, défense, contracture
+  - **Biologiques** : hyperleucocytose, hyperlactatémie, acidose métabolique
   - **TDM** : absence de rehaussement pariétal, pneumopéritoine, pneumatose pariétale, aéroportie, aéromésentère
+- **Perforation** : péritonite stercorale
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
 
-OIA basse par strangulation
+OIA basse par strangulation :
 
 - **Clinique** : syndrome occlusif avec signe de Von Wahl
-- **Paraclinique** : image en arceau (ASP/ TDM)
+- **Paraclinique** : image en arceau (ASP, TDM)
 
 ### 2. Diagnostic différentiel
 - **OIA du grêle** : vomissements précoces, arrêt du transit tardif, météorisme central, ASP (NHA grêliques)
 - **Hernie étranglée** : OIA + tuméfaction pariétale douloureuse et irréductible
-- **Autres volvulus** : caecum, grêle, colon transverse
-- **Cancer colorectal en occlusion** : OIA d’installation progressive, AEG, alternance diarrhées/constipation ; tumeur palpable si bas ou moyen rectum
-- **Autres** : occlusions fonctionnelles, fécalome, sigmoïdite
+- **Autres volvulus** : cæcum, grêle, côlon transverse
+- **Cancer colorectal en occlusion** : OIA d'installation progressive, AEG, alternance diarrhée-constipation ; tumeur palpable au TR si bas ou moyen rectum
+- **Autres** : occlusions fonctionnelles (syndrome d'Ogilvie), fécalome, sigmoïdite
 
 ### 3. Diagnostic étiologique : facteurs étiologiques
-- Prédisposition anatomique : absence d’accolement du sigmoïde, dolichosigmoïde, mésosigmoïde long, mésosigmoïdite rétractile
+- **Prédisposition anatomique** : absence d'accolement du sigmoïde, ==dolichosigmoïde==, mésosigmoïde long à pied étroit, mésosigmoïdite rétractile
 - Constipation chronique (sujets âgés)
-- Régime riche en fibres, laxatifs, anticholinergiques…
+- ==Régime riche en fibres== (céréales), laxatifs, anticholinergiques…
 - Post-partum, maladie de Chagas
 
 ## IV. TRAITEMENT
 
 ### 1. Buts
-- Lever l’obstacle
+- Lever l'obstacle
 - Rétablir le transit intestinal
 - Traiter les complications, éviter les récidives
 
@@ -145,36 +146,36 @@ OIA basse par strangulation
 
 #### 2.1. Moyens médicaux
 - ==Hospitalisation== en USI ou en milieu chirurgical
-- **MHD** : arrêt alimentation orale
+- **MHD** : arrêt de l'alimentation orale
 - **Réanimation**
-  - VVP de gros calibre : remplissage vasculaire rapide utilisant les cristalloïdes et des électrolytes (SSI 500cc + 2g NaCl + 1g KCl) à raison de 40 cc/kg ou les macromolécules (Haemacel®) 20 cc/kg
-  - SNG (pour la vidange gastrique),
-  - Sonde oxygénation nasale 5L/min
-  - Sonde urinaire
+  - VVP de gros calibre : remplissage vasculaire rapide par les cristalloïdes (sérum salé isotonique, Ringer lactate) à raison de 20 à 40 mL/kg, ou les macromolécules (Haemacel®) 20 mL/kg en cas de choc ; puis apports d'entretien (SG 5 % 500 mL + 2 g NaCl + 1 g KCl) ; le potassium n'est jamais perfusé rapidement
+  - SNG en aspiration (vidange gastrique)
+  - Oxygénothérapie nasale 5 L/min
+  - Sonde urinaire (diurèse)
 - **Médicaments**
-  - ATB : amoxicilline-acide clavulanique : 60 mg/kg/j IV puis per os, métronidazole 40mg/kg/j IV puis per os
-  - Antalgiques : paracétamol 60mg/kg/j en IV
-  - Antispasmodiques : Phloroglucinol (Spasfon® 1amp de 100 ml x3/j en IV)
+  - **ATB** (si souffrance colique ou nécrose ; sinon antibioprophylaxie peropératoire) : amoxicilline-acide clavulanique 60 mg/kg/j IV, ou C3G + métronidazole 40 mg/kg/j IV
+  - **Antalgiques** : paracétamol 60 mg/kg/j IV
+  - **Antispasmodiques** : phloroglucinol (Spasfon®), 1 ampoule dans 100 mL × 3/j IV
 
 #### 2.2. Instrumentaux
-- Détorsion endoscopique par sonde rectale de FAUCHER
+- ==Détorsion endoscopique== (rectosigmoïdoscopie) ou par ==sonde rectale de Faucher==, laissée en place 24 à 48 heures
 - Détorsion radiologique par lavement aux hydrosolubles sous faible pression
 
 #### 2.3. Moyens chirurgicaux
-- **Voies d’abord** : laparotomie ou laparoscopie
-- **Exploration** : diagnostic lésionnel peropératoire
-- **Gestes** : détorsion chirurgicale, sigmoïdectomie à chaud/ à froid + rétablissement de la continuité et envoi de la pièce opératoire en anapath ; toilette péritonéale et drainage
+- **Voies d'abord** : laparotomie ou cœlioscopie
+- **Exploration** : diagnostic lésionnel peropératoire ; vitalité du côlon
+- **Gestes** : détorsion chirurgicale ; ==sigmoïdectomie== à chaud ou à froid avec rétablissement de la continuité (anastomose colorectale), ou ==intervention de Hartmann== (colostomie iliaque gauche et fermeture du moignon rectal) ; envoi de la pièce opératoire en anatomopathologie ; toilette péritonéale et drainage
 
 ### 3. Indications
-- RAM dans tous les cas
-- Patient vu tôt (absence de complications) : détorsion instrumentale
-  - Si succès : sigmoïdectomie à froid et rétablissement continuité (8-10 j)
-  - Si échec : sigmoïdectomie à chaud et colostomie
-- Formes compliquées : sigmoïdectomie à chaud + colostomie + toilette/ drainage
+- ==Réanimation dans tous les cas==
+- **Patient vu tôt (absence de complications)** : détorsion instrumentale
+  - Si succès : ==sigmoïdectomie à froid== avec rétablissement de la continuité, au cours de la même hospitalisation (J8-J10), après préparation colique
+  - Si échec : sigmoïdectomie à chaud et colostomie (anastomose immédiate possible si le côlon est viable et le patient stable)
+- **Formes compliquées** (nécrose, perforation, péritonite) : sigmoïdectomie à chaud + colostomie (Hartmann) + toilette et drainage ; la détorsion instrumentale est contre-indiquée
 
 ### 4. Résultats
-- EDS : examen clinique complet, NFS, CRP, ASP
-- Mortalité globale : 14%, majorée en cas de nécrose, succès détorsion endoscopique : 83%
-- Complications post-opératoires possibles : suppuration cutanée, iléus, fistule, péritonite, éviscération, éventrations
+- **EDS** : examen clinique complet, NFS, CRP, ASP
+- **Mortalité globale** : 14 %, majorée en cas de nécrose ; succès de la détorsion endoscopique : 83 %
+- **Complications postopératoires possibles** : suppuration pariétale, iléus, fistule anastomotique, péritonite, éviscération, éventration
 
 *Lire : KB ECN/ Cours fac 2019 & 2021*
