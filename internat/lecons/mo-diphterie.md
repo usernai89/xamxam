@@ -34,7 +34,7 @@ VI- CONCLUSION
 - ==Sérothérapie antidiphtérique== (antitoxine) ==en urgence== dès la suspicion (méthode de Besredka : test de tolérance au sérum hétérologue), dose selon la gravité.
 - ==Antibiotiques== : ==pénicilline== G ou V, ou ==macrolides== (érythromycine, azithromycine) 14 jours ; contrôle de l'éradication du portage.
 - Croup : oxygène, corticoïdes, ==intubation== ou ==trachéotomie== ; myocardite : repos, stimulation temporaire si bloc.
-- Prévention : ==vaccination== (anatoxine diphtérique dans le vaccin pentavalent du programme élargi, rappels) ; ==vaccination== du malade guéri (la maladie n'immunise pas) ; contacts : prélèvement, antibioprophylaxie, mise à jour vaccinale ; déclaration.
+- Prévention : ==vaccination== (anatoxine diphtérique dans le vaccin hexavalent du programme élargi, rappels) ; ==vaccination== du malade guéri (la maladie n'immunise pas) ; contacts : prélèvement, antibioprophylaxie, mise à jour vaccinale ; déclaration.
 
 ## VI- CONCLUSION
 - La diphtérie est une angine à fausses membranes adhérentes, extensives, grave par le croup et par la toxine (myocardite, paralysies).

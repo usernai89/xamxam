@@ -211,7 +211,7 @@ Devant un ictère avec cytolyse > 10 N, on élimine :
 - **Prévention sexuelle** : préservatif
 - **Vaccination**
   - **Hépatite A** : vaccin inactivé (Havrix), 1 injection IM puis rappel 6 à 12 mois plus tard
-  - **Hépatite B** : vaccin recombinant (==AgHBs==) ; adulte : ==J0, M1, M6== ; PEV au Sénégal : ==dose à la naissance== dans les 24 h puis vaccin pentavalent à 6, 10 et 14 semaines ; contrôle des anti-HBs chez les soignants (protection si ≥ 10 mUI/mL)
+  - **Hépatite B** : vaccin recombinant (==AgHBs==) ; adulte : ==J0, M1, M6== ; PEV au Sénégal : ==dose à la naissance== dans les 24 h puis vaccin hexavalent (depuis juillet 2025) à 6, 10 et 14 semaines ; contrôle des anti-HBs chez les soignants (protection si ≥ 10 mUI/mL)
 - **Prévention de la transmission mère-enfant** : dépistage de l'AgHBs pendant la grossesse ; ==ténofovir== à partir de 24-28 SA si ADN ≥ 200 000 UI/mL (ou AgHBe +) ; chez le nouveau-né de mère AgHBs + : ==sérovaccination== (vaccin + immunoglobulines anti-HBs) dans les 12 premières heures
 - **Hépatite C** : pas de vaccin ; dépistage et traitement de tous les patients infectés
 

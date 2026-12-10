@@ -216,7 +216,7 @@ Début brutal : malaise intense, fièvre à 39-40 °C avec frissons répétés, 
 - **Méningite à S. pneumoniae**
   - Traitement correct des infections respiratoires aiguës courantes et des portes d'entrée ORL
   - **Vaccination** : vaccin conjugué (VPC13) inclus dans le PEV au Sénégal ; vaccin polysaccharidique 23-valent chez les sujets à risque (drépanocytaires, splénectomisés)
-- **Méningite à H. influenzae b** : vaccin anti-Hib : à partir de la 6e semaine, inclus dans le PEV au Sénégal (vaccin pentavalent)
+- **Méningite à H. influenzae b** : vaccin anti-Hib : à partir de la 6e semaine, inclus dans le PEV au Sénégal (vaccin hexavalent depuis juillet 2025)
 
 @@explications
 ## L'idée en mots simples
