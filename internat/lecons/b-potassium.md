@@ -1,16 +1,16 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « B2 I REPARTITION DU POTASSIUM DANS L'ORGANISME » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « B2 I REPARTITION DU POTASSIUM DANS L'ORGANISME » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
   1. Définition
   2. Intérêt
-II. RÉPARTITION DU POTASSIUM DANS L’ORGANISME
+II. RÉPARTITION DU POTASSIUM DANS L'ORGANISME
   1. Potassium total
   2. Répartition
     2.1. Potassium intracellulaire
     2.2. Potassium extracellulaire
-III . BILAN DU POTASSIUM
+III. BILAN DU POTASSIUM
   1. Apports
   2. Besoins
   3. Absorption
@@ -18,142 +18,157 @@ III . BILAN DU POTASSIUM
 IV. RÉGULATION DE LA KALIÉMIE
   1. Balance interne
   2. Balance externe
-    2.1. Filtration et transferts tubulaires de K+
-    2.2. Mécanismes
+    2.1. Filtration et transferts tubulaires du K+
+    2.2. Mécanisme de la sécrétion
     2.3. Facteurs de régulation
 V. APPLICATIONS PATHOLOGIQUES
-  1. Carences en potassium
-  2. Surcharges potassiques
+  1. Hypokaliémies (carences en potassium)
+  2. Hyperkaliémies (surcharges potassiques)
 
 @@lecon
 ## I. INTRODUCTION
 
 ### 1. Définition
 
-Le potassium (K+) est le principal cation du compartiment intracellulaire
+Le ==potassium== (K+) est le principal ==cation du compartiment intracellulaire==.
 
 ### 2. Intérêt
-- **Physiologique** : métabolisme, excitabilité neuromusculaire, fonction nerveuse
-- **Pathologiques** : hyperkaliémies/ hypokaliémies
-- **Exploration** : kaliémie (ionogramme sanguin)/ kaliurèse (ionogramme urinaire)
+- **Physiologique** : ==potentiel de repos== des membranes, ==excitabilité neuromusculaire== et cardiaque, métabolisme cellulaire
+- **Pathologique** : ==hyperkaliémies== et ==hypokaliémies==, menaçantes par leurs troubles du rythme cardiaque
+- **Exploration** : kaliémie (ionogramme sanguin), kaliurèse (ionogramme urinaire), ==ECG==
 
-## II. RÉPARTITION DU POTASSIUM DANS L’ORGANISME
+## II. RÉPARTITION DU POTASSIUM DANS L'ORGANISME
 
 ### 1. Potassium total
 
-~ ==3300 mEq== (130g) : 85% échangeable, et 15% non échangeable
+≈ ==3 300 mEq== (130 g) : 85 % échangeable et 15 % non échangeable.
 
 ### 2. Répartition
 
 #### 2.1. Potassium intracellulaire
-- ==Concentration== ~ ==140 mEq/l==, soit 98% du potassium total (muscles, le myocarde, le foie et les hématies)
-- **Formes** : ==libre== (rôle osmotique), ==liée aux protéines et au glycogène==
+- Concentration ≈ ==140 mEq/L==, soit ==98 %== du potassium total (muscles surtout, myocarde, foie, hématies)
+- **Formes** : ==libre== (rôle osmotique) et ==liée== aux protéines et au glycogène
 
 #### 2.2. Potassium extracellulaire
 
-2% du potassium total, ~ ==4 mEq/l==
+==2 %== du potassium total, ≈ 4 mEq/L :
 
-##### 2.2.1. Potassium plasmatique
+- **Plasma** : la ==kaliémie== normale est de ==3,5 à 5 mEq/L==
+- **Liquide interstitiel** : concentration voisine de celle du plasma
+- **Secteur transcellulaire** : les ==liquides digestifs== sont plus riches en K+ que le plasma (surtout les sécrétions coliques), le LCS l'est moins
 
-la kaliémie normale varie de ==3,5 à 5,3 mEq/l==
-
-##### 2.2.2. Potassium des liquides interstitiels
-
-voisine de celle du plasma
-
-##### 2.2.3. Potassium du secteur trans cellulaire
-
-Les liquides digestifs ont une teneur en potassium supérieure à celle du plasma, le LCR en a moins que le plasma
-
-## III . BILAN DU POTASSIUM
+## III. BILAN DU POTASSIUM
 
 ### 1. Apports
-- Apports sont alimentaires, très variables : 2-4g/ j en moyenne
-- K+ est largement répandu (légumes et fruits) → carence d’apport exceptionnelle
+- Alimentaires, très variables : ==2 à 4 g/j== en moyenne
+- Le K+ est très répandu (==fruits, légumes==, viande) : la carence d'apport est exceptionnelle, sauf dans la ==malnutrition== sévère
 
 ### 2. Besoins
 
-estimés à 2g/ j, généralement couverts par les apports
+Estimés à 2 g/j, généralement couverts par les apports.
 
 ### 3. Absorption
 
-essentiellement dans le grêle (absorption passive), et active dans le colon
+Surtout dans le grêle (passive) ; le côlon sécrète ou absorbe le K+ selon les besoins.
 
 ### 4. Sorties
-- **Élimination essentiellement rénale** : 90% du K+ absorbé
-- **Élimination extra-rénale accessoire** : pertes fécales et sudorales normalement faibles
+- **Rénales** surtout : ==90 %== du K+ absorbé
+- **Extrarénales**, accessoires : selles et sueur, normalement faibles
 
 ## IV. RÉGULATION DE LA KALIÉMIE
 
-La régulation passe par la balance interne : régulation rapide (à court terme), et la balance externe plus lente
+Elle repose sur une ==balance interne== rapide (transferts entre les cellules et le milieu extracellulaire) et une ==balance externe== plus lente (élimination rénale).
 
 ### 1. Balance interne
 
-Il s’agit des déplacement de K+ entre le milieu extracellulaire, et le milieu intracellulaire à travers la membrane cellulaire, permet de préserver la kaliémie, malgré des variations en apports et pertes
+Les transferts de K+ à travers la membrane cellulaire préservent la kaliémie malgré les variations des apports et des pertes : après un repas riche en K+, l'excès est rapidement capté par les cellules ; en cas de privation, le K+ sort des cellules.
 
-Après un repas riche en K+, il se produit une surcharge en K+ dans le milieu extracellulaire, qui est rapidement transféré dans le milieu intracellulaire, en cas de privation, il ya un mouvement de K+ dans le sens inverse → kaliémie varie peu
+- **La pompe Na+/K+-ATPase** fait sortir 3 Na+ et entrer 2 K+ (pompe électrogène) ; elle est stimulée par
+  - ==L'insuline== ++ : entrée de K+ dans les cellules
+  - ==L'aldostérone==
+  - ==Les catécholamines== (adrénaline), par les ==récepteurs β2== : d'où l'effet hypokaliémiant des β2-mimétiques
+- **Autres facteurs**
+  - **Équilibre acide-base** : l'==acidose== fait sortir le K+ (==hyperkaliémie==) ; l'==alcalose== le fait entrer (==hypokaliémie==)
+  - **Hyperosmolarité du LEC** : l'eau sort des cellules et entraîne le K+ → ==hyperkaliémie==
+  - **Lyse cellulaire** (rhabdomyolyse, hémolyse, lyse tumorale) → ==hyperkaliémie==
+  - **Exercice intense** → hyperkaliémie transitoire
 
-- **La pompe Na+/K+ ATPasique** : assure la sortie de 3 Na+ et l’entrée dans la cellule de 2 K+ (pompe électrogène), son activité est stimulée directement ou indirectement par
-  - ==L’insuline ++== : stimule entrée de K+ dans la cellule
-  - ==L’aldostérone== : stimule entrée de K+ dans la cellule
-  - ==Les catécholamines== (adrénaline+++) → entrée de K+ dans la cellule par activation des récepteurs β2 adrénergiques
-- **Autres facteurs intervenant**
-  - ==Équilibre acide-base : acidose== → ==hyperkaliémie== (sortie de K+), alors que ==alcalose== → ==hypokaliémie== (entrée K+ dans la cellule)
-  - ==Augmentation osmolarité LEC== → sortie d’eau vers le LEC → [K+] cellulaire ↑ → sortie de K+ vers le LEC → ==hyperkaliémie==
-  - ==Lyse cellulaire== (hémolyse…) → ==hyperkaliémie==
-  - ==Exercice intense== → ==hyperkaliémie==
+**AC** : *une hyperkaliémie sur un prélèvement hémolysé (garrot prolongé, transport tardif) est une fausse hyperkaliémie : refaire le dosage*
 
 ### 2. Balance externe
 
-Annule le bilan de K+, plus lente, avec 2 sorties : ==digestives== (5-10 %), ==urinaires== (90-95 % ++)
+Plus lente, elle équilibre le bilan par 2 sorties : ==digestive== (5 à 10 %) et surtout ==urinaire== (90 à 95 %).
 
-#### 2.1. Filtration et transferts tubulaires de K+
+#### 2.1. Filtration et transferts tubulaires du K+
 
-##### 2.1.1. K+ filtrée
-- Stable à 756mEq/ 24h
-- Baisse du DFG entraine rétention de K+ → ==hyperkaliémie==
+##### 2.1.1. K+ filtré
+- Environ ==750 mEq/24 h== (180 L × 4,2 mEq/L)
+- Une baisse du DFG entraîne une rétention de K+ → ==hyperkaliémie==
 
-##### 2.1.2. Transferts tubulaires de K+
-- **Dans le TCP** : 65% du K+ réabsorbés
-- **AH** : 25-30% réabsorbés (BAL : co-transport: Na+/K+/2Cl-)
-- **TCD & TC** : K+ réabsorbé ou sécrété en fonction des besoins de l’homéostasie
-  - Apport important de K+ → augmentation de l’excrétion par sécrétion accrue
-  - Apport faible de K+ → excrétion diminuée par baisse de sécrétion
-  - Si baisse extrême des apports → excrétion diminuée, par baisse sécrétion et réabsorption nette
+##### 2.1.2. Transferts tubulaires du K+
+- **Tube contourné proximal** : ==65 %== du K+ filtré est réabsorbé
+- **Anse de Henle** : 25 à 30 % réabsorbés (branche ascendante large : cotransport ==Na+/K+/2Cl-==)
+- **Tube distal et tube collecteur** : le K+ est ==sécrété ou réabsorbé selon les besoins== ; c'est là que se règle l'excrétion
+  - Apports élevés → excrétion accrue par hausse de la sécrétion
+  - Apports faibles → baisse de la sécrétion
+  - Carence sévère → réabsorption nette par les cellules intercalaires (H+/K+-ATPase)
 
-#### 2.2. Mécanismes
+#### 2.2. Mécanisme de la sécrétion
 
-**La sécrétion de K+ par les cellules principales des TCD et TC se fait en 2 étapes**
+La sécrétion de K+ par les ==cellules principales== du tube distal et du tube collecteur se fait en 2 étapes :
 
-- Passage de K+ de l’interstitium vers la cellule grâce à la pompe Na+/K+ ATPase
-- Diffusion passive de K+ de la cellule vers la lumière à travers la membrane apicale qui est très perméable au K+ en raison des canaux (==canal ionique ROMK==, cotransport apical K+/Cl-)
+- Entrée du K+ de l'interstitium dans la cellule par la ==pompe Na+/K+-ATPase== basolatérale
+- Sortie passive vers la lumière par les canaux potassiques apicaux (==ROMK==) et le cotransport K+/Cl-, favorisée par la ==négativité de la lumière== créée par la réabsorption de Na+ (canal ENaC)
 
 #### 2.3. Facteurs de régulation
-- **Kaliémie** : exerce une action directe sur la Na+/K+/ATPase, et indirecte par son action sur la sécrétion de l’aldostérone
-  - ==Hypokaliémie== → ==sécrétion de K+== ↓
-  - ==Hyperkaliémie== → ==sécrétion de K+== ↑
-- **Aldostérone** : stimule l’activité de la Na+/K+ ATPase au niveau basolatéral, et stimule les canaux sélectifs K+ au niveau apical, donc au final → ==augmentation de la sécrétion de K+==
-- **Équilibre acide-base** : action sur la Na+/K+ ATPase, et sur les canaux sélectifs K+
-  - ==Acidose aiguë diminue la sécrétion de K+==
-  - ==Alcalose augmente la sécrétion de K+==
-- **ADH** : ==stimule la sécrétion de K+== directement en augmentant la perméabilité apicale des canaux potassiques, et indirectement en potentialisant les effets de l’aldostérone
-- **Débit de Na+ et de HCO3- dans le tubule** : un débit de Na+ élevé délivré dans le tubule distal ==stimule la sécrétion de K+==, la bicarbonaturie ==stimule la sécrétion de K+==
+- **Kaliémie** : action directe sur la pompe Na+/K+-ATPase et indirecte par la sécrétion d'aldostérone
+  - ==Hypokaliémie== → sécrétion de K+ diminuée
+  - ==Hyperkaliémie== → sécrétion de K+ augmentée
+- **Aldostérone** : stimule la pompe Na+/K+-ATPase basolatérale, les canaux ENaC et les canaux K+ apicaux → ==augmentation de la sécrétion de K+==
+- **Équilibre acide-base**
+  - ==L'acidose aiguë diminue la sécrétion de K+==
+  - ==L'alcalose l'augmente==
+- **ADH** : ==stimule la sécrétion de K+==, directement (perméabilité des canaux apicaux) et en potentialisant l'aldostérone
+- **Débit tubulaire distal de Na+ et de HCO3-** : un débit élevé de Na+ (==diurétiques== de l'anse et thiazidiques) ou une bicarbonaturie ==stimulent la sécrétion de K+==
 
 ## V. APPLICATIONS PATHOLOGIQUES
 
-### 1. Carences en potassium
-- Carence d’apport : exceptionnelle
-- Fuites digestives : vomissements, diarrhées, abus de laxatifs
-- Fuites rénales
-- Certaines affections endocriniennes, notamment le syndrome de Conn
+### 1. Hypokaliémies (carences en potassium)
+- **Causes**
+  - Carence d'apport : exceptionnelle (malnutrition)
+  - ==Pertes digestives== : vomissements, ==diarrhées== (choléra), abus de laxatifs
+  - ==Pertes rénales== : ==diurétiques==, hyperaldostéronismes (==syndrome de Conn==), hypomagnésémie
+  - ==Transferts== : insuline, alcalose, β2-mimétiques
+- **Conséquences** : faiblesse et ==paralysies musculaires==, ==iléus paralytique==, anomalies ECG (onde T plate, ==onde U==, sous-décalage ST, QT long), troubles du rythme (surtout sous digitaliques), alcalose métabolique, polyurie
+- **Traitement** : ==chlorure de potassium== per os, ou IV lente à la seringue électrique, jamais en IV directe ; corriger le magnésium
 
-Les hypokaliémies sont responsables de : paralysie musculaire, iléus paralytique, anomalies ECG, alcalose métabolique
+### 2. Hyperkaliémies (surcharges potassiques)
+- **Causes**
+  - ==Insuffisance rénale==
+  - ==Insuffisance surrénale== (déficit en aldostérone)
+  - Lyse cellulaire (choc, rhabdomyolyse, hémolyse), acidose
+  - Médicaments : ==IEC/ARA2==, spironolactone, AINS
+- **Conséquences** : paresthésies, abolition des réflexes, faiblesse musculaire ; à l'ECG, ==ondes T amples, pointues et symétriques==, puis élargissement des QRS, blocs, fibrillation ventriculaire ou asystolie
+- **Traitement** : ==gluconate de calcium== IV (protège le cœur sans baisser la kaliémie), ==insuline + glucose==, β2-mimétiques, bicarbonate en cas d'acidose, résines échangeuses d'ions, diurétiques, ==épuration extrarénale== si besoin
 
-### 2. Surcharges potassiques
-- Insuffisance rénale
-- Insuffisance surrénalienne
-- États de choc par souffrance cellulaire
-
-Les hyperkaliémies sont responsables de : paresthésies, abolition de réflexes, troubles de la conduction et de l’excitabilité
+**AC** : *dans l'acidocétose, la kaliémie peut être normale alors que le potassium total est effondré : l'insulinothérapie impose un apport de K+*
 
 *Lire : cours résidanat dyskaliémies, cours rein F.B.S.Sarr, http://cuen.fr/lmd/IMG/pdf/5-Potassium_court_HF- 01-07-13v2.pdf*
+
+@@explications
+## L'idée en mots simples
+Presque tout le potassium est dans les cellules. Le sang n'en contient qu'un tout petit peu, mais ce petit peu est vital pour le cœur : un peu trop ou un peu trop peu, et le cœur peut s'arrêter.
+
+## Ce qui fait entrer le potassium dans les cellules
+Insuline, adrénaline (bêta-2), alcalose. Ce qui le fait sortir : acidose, manque d'insuline, destruction des cellules. C'est pourquoi on traite une hyperkaliémie avec insuline + glucose et salbutamol.
+
+## L'ECG à reconnaître
+Hyperkaliémie : T pointues comme une tente. Hypokaliémie : T plates et ondes U.
+
+## Les pièges
+- Une hyperkaliémie sur un prélèvement hémolysé est fausse : refais-la.
+- Dans l'acidocétose, la kaliémie peut être normale alors que le potassium total est effondré : l'insuline la fera chuter.
+- Le calcium ne baisse pas la kaliémie : il protège le cœur en attendant.
+
+## Lien avec tes cours
+L3 S5 : « Troubles ioniques » ; M1 S8 · Réanimation : « Dyskaliémies » ; M2 S10 · Néphrologie : « Dyskaliémies ».
