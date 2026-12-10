@@ -1,15 +1,15 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M1 D HEPATITES VIRALES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M1 D HEPATITES VIRALES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
   1. Définition
   2. Intérêt
 II. SIGNES
-  A. TDD : Hépatite aiguë virale B dans sa forme commune dite ictérique de l’adulte immunocompétent
+  A. TDD : Hépatite aiguë virale B dans sa forme commune ictérique de l'adulte immunocompétent
     1. Incubation
-    2. Phase de début ou phase pré-ictérique
-    3. Phase d’état ou phase ictérique
+    2. Phase de début ou phase pré-ictérique (1 à 2 semaines)
+    3. Phase d'état ou phase ictérique
     4. Évolution
   B. Formes cliniques
     1. Formes symptomatiques
@@ -32,167 +32,209 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-Atteintes inflammatoires diffuses du foie, causées par des virus ayant un hépato-tropisme prédominant appelés virus alphabétiques avec des manifestations hépatiques au premier plan Ils sont au nombre de 5 : A, B, C, D, E
+Atteintes inflammatoires diffuses du foie dues à des ==virus hépatotropes==, dits virus « alphabétiques », dont les manifestations hépatiques sont au premier plan. Ils sont au nombre de 5 : ==A, B, C, D, E==.
 
 ### 2. Intérêt
-- **Épidémiologique** : PSP par sa fréquence et sa morbi-mortalité surtout dans les PED
-- **Diagnostique** : sérologies
-- **Pronostique** : grave par ses complications : hépatite fulminante, cirrhose et CHC
-- **Thérapeutique** : essentiellement préventif par la vaccination pour les virus A, B ; nouvelles molécules révolutionnaires dans le traitement du VHC
+- **Épidémiologique** : PSP par sa fréquence et sa morbi-mortalité dans les PED ; le ==Sénégal== est une zone de ==haute endémie du VHB== (≥ 8 % de porteurs de l'AgHBs), avec une contamination surtout dans l'enfance
+- **Diagnostique** : repose sur les ==marqueurs sérologiques== et virologiques (ADN, ARN)
+- **Pronostique** : grave par ses complications : ==hépatite fulminante==, ==cirrhose== et ==CHC==
+- **Thérapeutique** : surtout ==préventif== par la vaccination (virus A et B ; ==vaccin VHB dès la naissance== dans le PEV) ; l'hépatite B chronique est ==contrôlée== par les analogues, l'hépatite C ==guérie== dans plus de 95 % des cas par les antiviraux à action directe
 
 ## II. SIGNES
 
-### A. TDD : Hépatite aiguë virale B dans sa forme commune dite ictérique de l’adulte immunocompétent
+### A. TDD : Hépatite aiguë virale B dans sa forme commune ictérique de l'adulte immunocompétent
 
 #### 1. Incubation
 
-silencieuse : 3 mois en moyenne
+Silencieuse : ==6 semaines à 6 mois== (3 mois en moyenne).
 
-#### 2. Phase de début ou phase pré-ictérique
+#### 2. Phase de début ou phase pré-ictérique (1 à 2 semaines)
 - **Clinique**
-  - **Syndrome pseudo-grippal** : SF (céphalées, arthralgie, myalgie) ; SG (fièvre modérée, asthénie physique intense, anorexie)
-  - **Troubles digestifs** : douleurs abdominales, nausées, rarement de vomissements
+  - **Syndrome pseudo-grippal** : SF (céphalées, arthralgies, myalgies) ; SG (fièvre modérée, asthénie physique intense, anorexie)
+  - **Troubles digestifs** : douleurs abdominales, nausées, rarement vomissements
   - ==Manifestations allergiques== (parfois) : urticaire, érythème maculo-papuleux
 
-*Céphalées + arthralgies + urticaire = triade de Caroli très évocatrice de cette phase*
+*Céphalées + arthralgies + urticaire = ==triade de Caroli==, très évocatrice de cette phase*
 
-- **Biologie** : cytolyse présente dès ce stade
+- **Biologie** : ==cytolyse== déjà présente à ce stade
 
-#### 3. Phase d’état ou phase ictérique
+#### 3. Phase d'état ou phase ictérique
 - **Clinique**
-  - **Symptomatologie** : disparition de la fièvre, et installation progressive d’un ictère cutanéomuqueux franc, généralement modéré associé de façon variable à des urines foncées, mousseuses, peu abondantes, des selles ± décolorées et parfois un prurit, asthénie et anorexie persistent
-  - **Examen** : normal ou retrouve une hépatomégalie modérée, sensible, à bord inférieur mousse, surface antérieure régulière sans grosse vésicule
+  - **Symptomatologie** : la fièvre disparaît ; ==ictère cutanéo-muqueux== d'installation progressive, généralement modéré, avec urines foncées, mousseuses et peu abondantes, selles ± décolorées, parfois prurit ; asthénie et anorexie persistent
+  - **Examen** : normal ou hépatomégalie modérée, sensible, à bord inférieur mousse, à surface régulière, sans grosse vésicule
 - **Biologie**
-  - **Signes d’atteintes hépatiques**
-    - ==Cytolyse== intense avec transaminases (ASAT et surtout ALAT) élevées 10 à 100 N
-    - **Cholestase** : hyperbilirubinémie à prédominance conjuguée, PAL↑ GGT ↑
-    - ==TP== (> 60%) et ==facteur V== sont à surveiller
-  - **Sérologie** : Ag HBs (+) : positivité très précoce ; Ac anti HBc IgM (+) ; sérologie delta et sérologie VIH proposées au patient
-- **Échographie** : montre un foie de morphologie normale et absence de dilatation des VBIH/EH
+  - **Signes d'atteinte hépatique**
+    - ==Cytolyse== intense : transaminases (ALAT > ASAT) à ==10 à 100 N==
+    - **Cholestase** : hyperbilirubinémie à prédominance conjuguée, PAL et GGT modérément élevées
+    - ==TP== et ==facteur V== : normaux ou peu abaissés dans la forme commune, à surveiller : un ==TP < 50 %== définit l'hépatite aiguë ==sévère==
+  - **Marqueurs viraux** : ==AgHBs== positif (très précoce) et ==anticorps anti-HBc de type IgM== (signent l'infection aiguë) ; AgHBe et ADN du VHB positifs ; sérologies ==delta==, VIH et VHC proposées au patient
+- **Échographie** : foie de morphologie normale, pas de dilatation des voies biliaires intra- et extra-hépatiques
 
 #### 4. Évolution
 
 ##### 4.1. Éléments de surveillance
-- **Clinique** : constantes, EG, ictère, urines et selles, examen foie, neuro, complet
-- **Paraclinique** : transaminases, marqueurs biologiques d’infection, TP, αFP, écho
+- **Clinique** : constantes, état général, ictère, urines et selles, examen du foie, examen neurologique (astérixis, confusion), examen complet
+- **Paraclinique** : transaminases, ==TP==, marqueurs viraux (AgHBs à 6 mois), échographie
 
 ##### 4.2. Modalités évolutives
-- **Spontanément favorable**
-  - Guérison spontanée avec disparition de l’ictère et de l’anorexie en quelques semaines annoncée par une crise polyurique, l’asthénie peut persister quelques mois
-  - Disparition de l’AgHBs avec apparition Ac anti HBs = guérison ; normalisation des transaminases
-- **Défavorable** : évolution vers les formes évolutives redoutables ou vers la chronicité
+- **Favorable** dans la majorité des cas
+  - Disparition de l'ictère et de l'anorexie en quelques semaines, annoncée par une ==crise polyurique== ; l'asthénie peut persister quelques mois ; normalisation des transaminases
+  - Disparition de l'AgHBs puis apparition des ==anticorps anti-HBs== = ==guérison==
+- **Défavorable** : forme grave (sévère, fulminante) ou passage à la ==chronicité==, dont le risque dépend de l'âge à la contamination : ==≈ 90 % chez le nouveau-né==, 30 % chez l'enfant de 1 à 5 ans, < 5 % chez l'adulte
 
 ### B. Formes cliniques
 
 #### 1. Formes symptomatiques
-- **Formes asymptomatiques** : sont plus fréquentes (80-90%), passent inaperçues, découverte fortuite lors de la sérologie
-- **Formes anictériques** : asthénie et arthralgies au 1er plan
-- **Formes cholestatiques** : accentuation du syndrome de cholestase, élévation franche de la bilirubine, PAL, GGT
+- **Formes asymptomatiques** : les plus fréquentes (70 à 90 %), passent inaperçues, découverte fortuite lors d'une sérologie
+- **Formes anictériques** : asthénie et arthralgies au premier plan
+- **Formes cholestatiques** : ictère intense et prolongé, prurit, élévation franche de la bilirubine, des PAL et des GGT
 - **Formes avec manifestations extra-hépatiques**
-  - Cardio-pulmonaires (myocardite, péricardite, pleurésies)
+  - Cardio-pulmonaires : myocardite, péricardite, pleurésie
   - Neurologiques : méningite, neuropathie périphérique
-  - Hématologique : anémie hémolytique, aplasie médullaire
-  - Rénales : glomérulonéphrites
+  - Hématologiques : anémie hémolytique, aplasie médullaire
+  - Rénales : glomérulonéphrite (extramembraneuse)
+  - Vasculaires : ==périartérite noueuse==
   - Articulaires : simples arthralgies ou polyarthrite vraie
 
 #### 2. Formes évolutives
 - **Formes graves**
-  - **Hépatite fulminante** : maladie de Rokitanski, forme grave avec IHC sévère
-    - Associe dans les 2 semaines après le début de l’ictère
-      - Encéphalopathie hépatique : astérixis, syndrome confusionnel, coma
-      - Syndrome hémorragique cutanéomuqueux
-      - Diminution importante du TP
-    - Évolution mortelle dans 80% des cas
-  - **Hépatite sub fulminante** : délai entre l’encéphalopathie et l’ictère > 2 semaines
-- **Formes chroniques** : sont l’apanage des hépatites B, C et D
-  - ==HVB chronique === persistance Ag HBs > 6 mois
-  - ==Clinique== pauvre ou patient le plus souvent asymptomatique et le diagnostic se fait lors d’un dépistage, don de sang ou bilan de grossesse
-  - **Biologie** : cytolyse modérée fluctuante associée à Ag HBs positive
-  - ==Ponction biopsie hépatique (PBH)== permet d’apprécier le degré de fibrose et d’inflammation grâce au score de METAVIR : (A0-A3/ F0-F4)
-  - **Types**
-    - Souche virale sauvage à niveau de réplication élevée : Ag Hbe + / Ac anti Hbe -
-    - Souche virale dite mutante de la région pré C (porteurs précores, ou mutants précores) à faible niveau de réplication : Ag Hbe (-) / Ac anti Hbe (+)
-  - **Évolution** : inactive, cirrhose, CPF
+  - **Hépatite aiguë sévère** : TP < 50 % sans encéphalopathie
+  - **Hépatite fulminante** (==atrophie jaune aiguë de Rokitansky==) : insuffisance hépatocellulaire grave associant, dans les ==2 semaines== suivant le début de l'ictère
+    - ==Encéphalopathie hépatique== : astérixis, syndrome confusionnel, coma
+    - Syndrome hémorragique cutanéo-muqueux
+    - Effondrement du ==TP (< 50 %)== et du facteur V, hypoglycémie
+    - Mortalité jusqu'à ==80 % sans transplantation==
+  - **Hépatite subfulminante** : encéphalopathie survenant ==2 à 12 semaines== après le début de l'ictère
+- **Formes chroniques** : apanage des hépatites ==B, C et D== (et E chez l'immunodéprimé)
+  - ==Hépatite B chronique== = persistance de l'==AgHBs > 6 mois==
+  - **Clinique** : pauvre ; patient le plus souvent asymptomatique, diagnostic lors d'un dépistage, d'un don de sang ou d'un bilan de grossesse
+  - **Biologie** : cytolyse modérée et fluctuante, AgHBs positif, ==charge virale (ADN du VHB)==
+  - **Évaluation de la fibrose** : ==tests non invasifs== en 1ère intention : élastométrie (==FibroScan==), Fibrotest, score ==APRI== (simple, peu coûteux, recommandé par l'OMS) ; la ==ponction biopsie hépatique== (score ==METAVIR== : activité A0-A3, fibrose F0-F4) est réservée aux cas douteux
+  - **Profils**
+    - **Virus sauvage** : AgHBe +, anti-HBe −, réplication élevée
+    - **Mutant pré-C** : AgHBe −, anti-HBe +, réplication moindre mais fluctuante, hépatite active
+    - ==Porteur inactif== : AgHBe −, ADN < 2 000 UI/mL, transaminases normales, peu de fibrose
+  - **Évolution** : portage inactif, ==cirrhose==, ==CHC== (possible même ==sans cirrhose== avec le VHB, favorisé par l'==aflatoxine== des arachides mal conservées), réactivation sous immunosuppresseurs
 
 #### 3. Formes selon le terrain
-- **Formes du nouveau-né & formes de l’immunodéprimé** : risque accru d’évolution vers la chronicité
-- **Formes de la femme enceinte** : pas de risque d’embryopathie ou de fœtopathie mais risque de transmission materno-fœtale croissant durant l’évolution de la grossesse
+- **Nouveau-né et immunodéprimé** (VIH +++) : forme souvent asymptomatique, risque élevé de ==chronicité==
+- **Femme enceinte** : pas d'embryopathie ni de fœtopathie, mais risque de ==transmission mère-enfant==, surtout ==à l'accouchement== (jusqu'à 90 % si AgHBe positif, sans prévention) ; d'où le dépistage de l'AgHBs pendant la grossesse
 
 #### 4. Formes étiologiques : cf. diagnostic étiologique
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
-- **Épidémiologique** : zone d’endémie +++, notion de contage, absence de vaccination, comportement sexuel à risque, toxicomanie intraveineuse, transfusion sanguine, ATCD familiaux d’hépatite virale
-- **Clinique** : triade de Caroli + ictère d’installation progressive + asthénie
-- **Biologie** : cytolyse hépatique, cholestase et positivité des marqueurs biologiques de l’infection
-- **Écho hépatique** : échostructure hépatique homogène, absence de dilatation des VB
+- **Épidémiologique** : zone d'endémie +++, notion de contage, absence de vaccination, rapports sexuels à risque, toxicomanie intraveineuse, transfusion, matériel non stérile (==tatouage traditionnel des gencives et des lèvres==, scarifications, circoncision ou excision traditionnelles), ATCD familiaux d'hépatite B (mère +++)
+- **Clinique** : triade de Caroli puis ictère d'installation progressive avec asthénie
+- **Biologie** : cytolyse > 10 N, cholestase et positivité des ==marqueurs viraux==
+- **Échographie hépatique** : échostructure homogène, pas de dilatation des voies biliaires
+
+**Interprétation des marqueurs du VHB**
+
+| AgHBs | Anti-HBc | Anti-HBs | Interprétation |
+| --- | --- | --- | --- |
+| + | IgM + | − | Hépatite B ==aiguë== |
+| + (> 6 mois) | IgG + | − | Hépatite B ==chronique== |
+| − | IgG + | + | ==Guérison== (immunité naturelle) |
+| − | − | + | ==Vaccination== |
+| − | IgG + | − | Infection ancienne ou hépatite B « occulte » (rechercher l'ADN) |
 
 ### 2. Diagnostic différentiel
-- Devant ictère + cytolyse > 10N ; on élimine les hépatites aiguës non virales
-  - **Hépatite toxique et médicamenteuse** : notion de prise médicamenteuse hépatotoxique, manifestations immuno-allergiques : rash, éruption cutanée ; régression des signes à l’arrêt du médicament
-  - **Hépatite alcoolique** : consommation chronique d’alcool avec des signes d’intoxication alcoolique : pituite, hypertrophie parotidienne, dénutrition …
-- **Syndrome de Budd-Chiari** : évoqué devant HMG + cytolyse aiguë ; et éliminer devant l’absence d’obstruction des veines sus-hépatiques ou de la VCI à l’écho doppler
-- **Virus avec atteintes poly-viscérales et des manifestations hépatiques au second plan appelés virus non alphabétiques** : HSV, EBV, CMV, varicelle-zona, arboviroses…
+
+Devant un ictère avec cytolyse > 10 N, on élimine :
+
+- **Hépatites aiguës non virales**
+  - **Hépatite médicamenteuse ou toxique** : prise d'un médicament hépatotoxique (paracétamol, antituberculeux, névirapine…) ou de ==médicaments traditionnels== ; manifestations immuno-allergiques (rash, éruption cutanée) ; régression à l'arrêt
+  - **Hépatite alcoolique** : consommation chronique d'alcool, signes d'intoxication alcoolique (pituite, hypertrophie parotidienne, dénutrition…), ASAT > ALAT
+  - **Hépatite auto-immune** : femme, hypergammaglobulinémie, auto-anticorps
+  - **Foie de choc** : contexte de collapsus, cytolyse très élevée et rapidement régressive
+- **Syndrome de Budd-Chiari** : hépatomégalie douloureuse, ascite et cytolyse ; éliminé par l'absence d'obstruction des veines sus-hépatiques ou de la VCI à l'écho-doppler
+- **Virus non alphabétiques** (atteinte polyviscérale, foie au second plan) : HSV, EBV, CMV, varicelle-zona, arboviroses dont la ==fièvre jaune==
+- **Ictères fébriles infectieux** : ==paludisme grave==, ==leptospirose==, angiocholite
 
 ### 3. Diagnostic étiologique
 
 |   | Nature | Transmission | Manifestations |
 | --- | --- | --- | --- |
-| VHA | Virus à ARN de la famille des picornavirus MB: ARNv, anti VHA Ig M, G | Oro-fécale | + souvent asymptomatique, forme aiguë fréquente, forme fulminante exceptionnelle, jamais d’évolution vers la chronicité |
-| VHB | Virus à ADN de la famille des hepnavirus MB: ADNv, AgHBs/Ac anti HBs, AgHBe/Ac anti HBe, Ag Hbc/Ac anti Hbc (Ig M, G) | Sanguine Sexuelle Materno-foetale | Cf. Signes |
-| VHC | Virus à ARN de la famille des flavivirus MB: ARNv, Ac anti VHC | Parentérale +++ (transfusion, toxicomanie IV…) Sexuelle (exception) Materno-foetale | + souvent asymptomatique, évolution fréquente vers ka chronicité |
-| VHD | Virus à ARN de la famille des viroïdes | Sanguine Sexuelle | Virus défectif hébergé par VHB, co-infection → hépatite fulminante, surinfection → |
-|   | MB: ARNv, Ag D, Ac anti VHD Ig M, G |   | hépatite chronique++, |
-| VHE | Virus à ARN de la famille des calicivirus MB: ARNv, Ac anti VHE | Oro-fécale | Forme fulminante chez la femme enceinte ; évolution exceptionnelle vers la chronicité |
+| VHA | Virus à ARN, famille des ==picornavirus== ; MB : ==IgM anti-VHA== | ==Oro-fécale== (eau, aliments, mains sales) | Incubation 2 à 6 semaines ; souvent asymptomatique chez l'enfant ; forme fulminante exceptionnelle ; ==jamais de chronicité== |
+| VHB | Virus à ADN, famille des ==hépadnavirus== ; MB : AgHBs/anti-HBs, AgHBe/anti-HBe, anti-HBc (IgM, IgG), ADN viral | ==Sanguine==, ==sexuelle==, ==mère-enfant== (périnatale +++), intrafamiliale | Cf. signes |
+| VHC | Virus à ARN, famille des ==flavivirus== ; MB : anticorps anti-VHC, ==ARN viral== (confirme l'infection active) | ==Parentérale== +++ (transfusion, toxicomanie IV, soins), sexuelle et mère-enfant (rares) | Souvent asymptomatique ; ==chronicité fréquente== (70 à 80 %) ; cryoglobulinémie |
+| VHD | ==Virus défectif== à ARN, satellite du VHB ; MB : anticorps anti-VHD (IgM, IgG), ARN viral | Sanguine, sexuelle | Ne se multiplie qu'avec le VHB : ==co-infection== → risque d'hépatite fulminante, chronicité rare ; ==surinfection== d'un porteur du VHB → ==chronicité++== et cirrhose rapide |
+| VHE | Virus à ARN, famille des ==Hepeviridae== (autrefois rangé parmi les calicivirus) ; MB : IgM anti-VHE, ARN viral | Oro-fécale (épidémies hydriques) ; zoonotique (porc) | Forme ==fulminante chez la femme enceinte== (3e trimestre) ; chronicité possible chez l'immunodéprimé |
 
 ## IV. TRAITEMENT
 
 ### 1. Traitement curatif
 
 #### 1.1. Buts
-- Éviter l’évolution vers la chronicité
-- Empêcher la réplication virale des hépatites B et C
-- Prévenir les complications et les traiter éventuellement
+- **Hépatite aiguë** : surveiller, dépister et traiter les formes graves
+- **Hépatite B chronique** : ==contrôler durablement la réplication virale== (ADN indétectable) pour prévenir cirrhose et CHC
+- **Hépatite C chronique** : ==guérison virologique== (ARN indétectable 12 semaines après la fin du traitement)
+- Prévenir la transmission et les complications, et les traiter éventuellement
 
 #### 1.2. Moyens
 - **Mesures hygiéno-diététiques**
-  - Repos
-  - Arrêt alcool, médicaments hépatotoxiques, phytothérapie
-  - Éviction des corticoïdes et traitements immunosuppresseurs
-  - Apports caloriques suffisants
-- **Symptomatiques** : mesures de réanimation et de réhydratation, vit K, cholestramine
+  - Repos selon l'asthénie (pas d'alitement strict)
+  - Arrêt de l'==alcool==, des médicaments hépatotoxiques et de la ==phytothérapie traditionnelle==
+  - Éviction des corticoïdes et des immunosuppresseurs (risque de réactivation)
+  - Apports caloriques suffisants, pas de régime restrictif
+- **Symptomatiques** : mesures de réanimation et de réhydratation, vitamine K, ==cholestyramine== (prurit)
 - **Étiologiques**
-  - **Antiviraux**
-    - **Interféron alpha, interféron pégylé** : (la pégylation prolonge la demi-vie de l’INF α et sa concentration plasmatique), leur action est antivirale et immunostimulante ; injection SC hebdomadaire : effets secondaires (syndrome pseudo-grippal, thrombopénie)
-    - **Analogues nucléosidiques** : entécavir, lamivudine
-    - **Analogues nucléotidiques** : ténofovir, adéfovir
-    - **Antiviraux à action directe**
-      - Inhibiteurs de protéase : ritonavir
-      - Inhibiteurs de NS5A : daclatasvir
-      - Inhibiteurs de NS5B : sofosbuvir
-  - **Chirurgie** : transplantation hépatique
+  - **Antiviraux du VHB**
+    - **Interféron α pégylé** : action antivirale et immunostimulante (la pégylation prolonge sa demi-vie) ; injection SC hebdomadaire ; effets secondaires : syndrome pseudo-grippal, cytopénies, dépression, dysthyroïdie
+    - **Analogues** : ==ténofovir== (nucléotidique) et ==entécavir== (nucléosidique) en 1ère intention : puissants, à forte barrière génétique ; lamivudine et adéfovir ==abandonnés== (résistances)
+  - **Antiviraux du VHD** : interféron pégylé, ==bulévirtide== (inhibiteur de l'entrée du virus)
+  - **Antiviraux à action directe (AAD) du VHC**
+    - Inhibiteurs de protéase NS3/4A : glécaprévir, grazoprévir, voxilaprévir
+    - Inhibiteurs de NS5A : daclatasvir, lédipasvir, velpatasvir, pibrentasvir
+    - Inhibiteurs de NS5B : ==sofosbuvir==
+  - **Chirurgie** : ==transplantation hépatique==
 
 #### 1.3. Indications
-- **Hépatites aiguës communes** : MHD + surveillance clinique et du TP
-- **Formes graves** : RAM, transplantation hépatique en urgence
-- **Formes chroniques** : dans tous les cas : MHD + surveillance par sérologie delta annuelle, test de fibrose (cirrhose), échographie hépatique annuelle (CHC)
-  - **Hépatite virale B**
-    - **Indications de traitement antiviral**
-      - ADN virale B ≥ 2000 UI/mL et/ou élévation persistante de ALAT avec virémie détectable & score de METAVIR A2 et/ou F2
-      - Cirrhose compensée si ADN virale B détectable même si < 2000 UI/mL
-      - Cirrhose décompensée
-    - **Molécules** : Interféron pégylé en SC hebdomadaire pendant 1 an en 1ère intention ; en cas de CI (cirrhose décompensée) : analogues nucléosidiques ou nucléotidiques
-  - **Hépatite virale C** : antiviraux à action directe pendant 3-6 mois
-  - **Hépatite virale D** : interféron alpha ou pégylé à faible dose pendant 1 an
+- **Hépatite aiguë commune** : MHD + surveillance clinique et du ==TP== ; pas d'antiviral
+- **Hépatite aiguë sévère ou fulminante** : hospitalisation, réanimation, ==analogue== (entécavir ou ténofovir) en urgence si hépatite B, contact précoce avec un centre de ==transplantation== (critères de Clichy : encéphalopathie + facteur V < 20 % avant 30 ans, < 30 % après)
+- **Hépatite B chronique** : dans tous les cas MHD, vaccination de l'entourage, dépistage du ==CHC== par ==échographie (± αFP) tous les 6 mois== en cas de cirrhose ou d'autre facteur de risque
+  - **Indications du traitement**
+    - ADN du VHB > 2 000 UI/mL avec ALAT élevées et/ou fibrose ≥ F2 (ou activité ≥ A2)
+    - ==Cirrhose== : traiter dès que l'ADN est détectable ; cirrhose décompensée dans tous les cas
+    - ATCD familial de CHC ou de cirrhose, co-infection VIH ou VHD, manifestations extra-hépatiques, ==prophylaxie== avant chimiothérapie ou immunosuppresseurs
+    - **OMS 2024** (critères simplifiés) : traiter aussi toute ==fibrose significative== (APRI > 0,5 ou FibroScan > 7 kPa) quelle que soit la charge virale ; sans accès à l'ADN, une ALAT élevée de façon persistante suffit
+  - **Molécules** : ==ténofovir== ou ==entécavir== au long cours (souvent à vie) en 1ère intention, avec surveillance de la fonction rénale ; interféron pégylé 48 semaines chez des patients sélectionnés (jeunes, sans cirrhose), ==contre-indiqué== en cas de cirrhose décompensée
+- **Hépatite C chronique** : ==tout patient virémique est traité== ; AAD ==pangénotypiques== pendant ==8 à 12 semaines== (sofosbuvir + velpatasvir 12 semaines, glécaprévir + pibrentasvir 8 semaines, sofosbuvir + daclatasvir 12 semaines) ; guérison > 95 %
+- **Hépatite D chronique** : interféron pégylé pendant au moins 48 semaines et/ou bulévirtide
 
 ### 2. Traitement préventif
-- Lutte contre le péril fécal : virus A et E
-- Utilisation de matériels stériles et à usage unique
-- Surveillance CNTS : détection des virus des dons de sang et élimination des lots contaminés
-- Éviction de rapports sexuels non protégés
-- Vaccination
-  - Hépatite A : vaccin à virus inactivé : Havrix ; 1 injection en IM rappel à 1 an
-  - Hépatite B : J0- M1, M6 : injection d’Ag HBs
+- **Hygiène** : lutte contre le ==péril fécal==, eau potable, lavage des mains (virus A et E)
+- **Sécurité des soins** : matériel stérile et à usage unique, y compris pour les ==tatouages et scarifications traditionnels== ; précautions standard ; prise en charge des accidents d'exposition au sang
+- **Sécurité transfusionnelle** : dépistage systématique des dons de sang par le ==CNTS== et élimination des poches contaminées
+- **Prévention sexuelle** : préservatif
+- **Vaccination**
+  - **Hépatite A** : vaccin inactivé (Havrix), 1 injection IM puis rappel 6 à 12 mois plus tard
+  - **Hépatite B** : vaccin recombinant (==AgHBs==) ; adulte : ==J0, M1, M6== ; PEV au Sénégal : ==dose à la naissance== dans les 24 h puis vaccin pentavalent à 6, 10 et 14 semaines ; contrôle des anti-HBs chez les soignants (protection si ≥ 10 mUI/mL)
+- **Prévention de la transmission mère-enfant** : dépistage de l'AgHBs pendant la grossesse ; ==ténofovir== à partir de 24-28 SA si ADN ≥ 200 000 UI/mL (ou AgHBe +) ; chez le nouveau-né de mère AgHBs + : ==sérovaccination== (vaccin + immunoglobulines anti-HBs) dans les 12 premières heures
+- **Hépatite C** : pas de vaccin ; dépistage et traitement de tous les patients infectés
 
 *Lire - KB ECH HGE 6ème édition - Cours HGE FMPO 2018-2019 - Conférences internat 2020 AB Fall*
+
+@@explications
+## L'idée en mots simples
+Cinq virus s'attaquent au foie. Deux entrent par la bouche (A et E) et ne restent pas (sauf, rarement, E chez l'immunodéprimé). Trois entrent par le sang ou les rapports sexuels (B, C, D) et peuvent s'installer pour la vie.
+
+## Pour retenir
+- Les voyelles A et E : transmission par l'eau et les aliments, pas de chronicité (sauf E chez l'immunodéprimé).
+- Les consonnes B, C, D : transmission par le sang, chronicité possible.
+- D a besoin de B pour exister.
+
+## Lire une sérologie de l'hépatite B
+| Marqueur | Signification |
+| Antigène HBs | Le virus est présent |
+| IgM anti-HBc | Infection récente |
+| Anticorps anti-HBs | Guérison ou vaccination |
+
+## Les pièges
+- Le taux de prothrombine, et non les transaminases, mesure la gravité.
+- La plupart des hépatites aiguës passent inaperçues : l'absence d'ictère n'élimine rien.
+
+## Lien avec ton cours de L3
+Chapitres « Sémiologie des ictères » et « Explorations biochimiques du foie ».

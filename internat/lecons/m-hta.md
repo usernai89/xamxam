@@ -1,5 +1,5 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M1 C HYPERTENSION ARTERIELLE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M1 C HYPERTENSION ARTERIELLE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
@@ -11,8 +11,8 @@ II. DIAGNOSTIC
     1.2. Examen physique : 5 objectifs
   2. Diagnostic de gravité
   3. Diagnostic de retentissement
-    3.1. Bilan minimal OMS
-    3.2. Atteinte des organes
+    3.1. Bilan minimal (OMS, ESH)
+    3.2. Atteinte des organes cibles
   4. Diagnostic différentiel
   5. Diagnostic étiologique
     5.1. Enquête étiologique
@@ -28,149 +28,191 @@ III. TRAITEMENT
 ## I. INTRODUCTION
 
 ### 1. Définition : purement manométrique
-- Toute élévation anormale des chiffres tensionnels au-delà des valeurs considérées comme normales, sur 3 mesures espacées, à 2 consultations réalisées à au moins 1 semaine d’intervalle, chez un sujet au repos, loin de tout stimulus, brassard adapté
-- Selon l’OMS : adulte : PAS ≥ 140mmHg et/ou PAD ≥ 90 mmHg, enfant : PA > 95ème percentile par rapport à la taille et au sexe
+- Élévation ==permanente== des chiffres tensionnels au-delà des valeurs normales, mesurée chez un sujet au repos, loin de tout stimulus, avec un brassard adapté, et ==confirmée== par des mesures répétées (au moins 2 consultations) ou, mieux, par une mesure ==hors du cabinet==
+- **Seuils** (OMS, ISH, ESH)
+  - **Au cabinet** : ==PAS ≥ 140 mmHg et/ou PAD ≥ 90 mmHg==
+  - **Automesure** : ≥ 135/85 mmHg
+  - **MAPA** : ≥ 130/80 mmHg sur 24 h, ≥ 135/85 mmHg le jour, ≥ 120/70 mmHg la nuit
+  - **Enfant** : PA ≥ 95e percentile pour l'âge, le sexe et la taille
 
 ### 2. Intérêt
-- **Épidémiologique** : PSP par sa fréquence (pathologie cardio-vasculaire la plus répandue, 1ère affection chronique dans le monde), et sa morbi-mortalité
-- **Diagnostique** : le diagnostic est clinique, les étiologies multiples dominées par l’HTA essentielle
-- **Pronostique** : grave, pouvant mettre en jeu le PV et le PF par ses complications
-- **Thérapeutique** : le traitement est à vie pour l’HTA essentielle, et en perpétuel développement, curatif dans les causes secondaires, la prévention passe par la lutte contre les facteurs de risque cardio-vasculaire
+- **Épidémiologique** : PSP par sa fréquence (1er facteur de risque de décès dans le monde ; ==près d'un adulte sur trois au Sénégal==, souvent méconnue) et par sa morbi-mortalité ; plus précoce et plus sévère chez le ==sujet noir==
+- **Diagnostique** : le diagnostic est clinique ; les étiologies sont dominées par l'==HTA essentielle== (90 %)
+- **Pronostique** : grave par ses complications cardiaques, cérébrales (==AVC==) et rénales, qui engagent le PV et le PF
+- **Thérapeutique** : traitement ==à vie== de l'HTA essentielle, curatif dans certaines causes secondaires ; la prévention passe par la lutte contre les facteurs de risque (==sel== +++)
 
 ## II. DIAGNOSTIC
 
 ### 1. Diagnostic positif
 
 #### 1.1. Circonstances de découverte
-- Devant des signes neurosensoriels de Dieulafoy : céphalées, vertiges, acouphènes, flou visuel, bourdonnement des oreilles
-- Fortuite à l’examen clinique systématique
-- Parfois révélée par une complication : crise hypertensive …
+- Signes neurosensoriels de Dieulafoy : céphalées (occipitales, matinales), vertiges, bourdonnements d'oreilles (acouphènes), phosphènes, flou visuel ; épistaxis
+- Fortuite, lors d'un examen systématique (consultation, médecine du travail, grossesse)
+- Parfois révélée par une complication : AVC, insuffisance cardiaque, insuffisance rénale, urgence hypertensive
 
 #### 1.2. Examen physique : 5 objectifs
-- **Éliminer une fausse HTA**
-- **Affirmer l’HTA par la prise de la TA +++ : plusieurs méthodes**
-  - **Mesure de la TA au repos (au cabinet)**
-    - **Conditions** : patient calme, rassuré, au repos pendant 10 min, à distance d’un repas, café, tabac, alcool, en position assise/ couchée puis debout et aux 2 bras
-    - **Technique** : le bord inférieur du brassard est placé à 2 travers de doigt au-dessus de la fossette anté-cubitale, le pavillon du stéthoscope au niveau de la face antérieure du coude en regard de l’artère humérale, gonfler le brassard à 20 mmHg au-dessus du pouls huméral puis dégonfler lentement : le 1er bruit correspond à la PAS et le dernier bruit entendu à la PAD
-    - **Résultats** : HTA confirmé si à 3 reprises lors d’au moins 2 consultations différentes la TA ≥ 140/90 mmHg chez l’adulte ou > 95ème percentile par rapport à la taille et au sexe chez l’enfant
-  - **Auto-mesure de la PA** : effectué par le patient lui-même et permet de répéter plusieurs fois la mesure dans la journée
-  - **MAPA ou Holter tensionnel +++** : permet d’avoir plus d’une centaine de mesure/ j
+- **Éliminer une fausse HTA** : brassard trop petit (obèse), réaction d'alarme, effet blouse blanche
+- **Affirmer l'HTA par la mesure de la PA +++ : plusieurs méthodes**
+  - **Mesure au cabinet**
+    - **Conditions** : patient calme, assis, au repos depuis ==3 à 5 min==, à distance d'un repas, du café, du tabac et de l'alcool ; brassard adapté au bras, placé au niveau du cœur ; aux ==2 bras== à la 1re consultation (garder le bras le plus élevé) ; puis debout à 1 et 3 min (==hypotension orthostatique==)
+    - **Technique** : bord inférieur du brassard à 2 travers de doigt au-dessus du pli du coude, stéthoscope sur l'artère humérale ; gonfler 20 à 30 mmHg au-delà de la disparition du pouls, puis dégonfler lentement : le 1er bruit correspond à la PAS, la disparition des bruits à la PAD ; au moins 2 mesures à 1-2 min d'intervalle ; appareil électronique validé de préférence
+    - **Résultats** : HTA si PA ≥ 140/90 mmHg à au moins 2 consultations ; dès la 1re consultation si PA ≥ 180/110 mmHg ou atteinte d'organe
+  - **Automesure** : par le patient lui-même, avec un appareil validé ; ==règle des 3== : 3 mesures le matin, 3 le soir, 3 jours de suite
+  - **MAPA ou Holter tensionnel** : une centaine de mesures automatiques sur 24 h ; démasque l'==HTA blouse blanche== et l'==HTA masquée==, apprécie la baisse nocturne
 - **Rechercher une cause secondaire : 4 gestes**
-  - Palper les pouls à la recherche d’abolition d’un ou de plusieurs
-  - Palper l’abdomen à la recherche de gros rein ou tumeur surrénalienne
-  - Ausculter l’abdomen à la recherche de souffle péri-ombilical
-  - Recherche de signes en faveur d’une endocrinopathie
-- **Rechercher un retentissement au niveau des organes cibles** : examen cardiovasculaire, neurologique et FO
-- **Évaluer la surcharge pondérale** : par l’IMC
+  - Palper ==tous les pouls==, fémoraux compris (abolition : coarctation, Takayasu)
+  - Palper l'abdomen : gros rein (polykystose), masse surrénalienne
+  - Ausculter l'abdomen : ==souffle péri-ombilical== (sténose de l'artère rénale)
+  - Rechercher des signes d'endocrinopathie : Cushing, acromégalie, ==triade de Ménard== du phéochromocytome (céphalées, sueurs, palpitations)
+- **Rechercher un retentissement sur les organes cibles** : examen cardiovasculaire, neurologique, fond d'œil
+- **Évaluer le risque cardiovasculaire** : IMC, tour de taille, autres facteurs de risque
 
-**NB** : Faire un examen clinique complet et terminer par la classification OMS des chiffres tensionnels de l’adulte
+**NB** : faire un examen clinique complet et terminer par la classification des chiffres tensionnels de l'adulte (OMS, ESH) ; si PAS et PAD tombent dans 2 catégories, on retient la plus élevée.
 
-  - HTA grade 1 ou légère : PAS entre 140-159 mmHg, PAD entre 90-99 mmHg
-  - HTA grade 2 ou modérée : PAS 160-179 mmHg, PAD 100-109 mmHg
-  - HTA grade 3 ou sévère : PAS ≥ 180 mmHg, PAD ≥ 110 mmHg
+| Catégorie | PAS (mmHg) | PAD (mmHg) |
+| --- | --- | --- |
+| Optimale | < 120 | et < 80 |
+| Normale | 120-129 | et/ou 80-84 |
+| Normale haute | 130-139 | et/ou 85-89 |
+| HTA grade 1 (légère) | 140-159 | et/ou 90-99 |
+| HTA grade 2 (modérée) | 160-179 | et/ou 100-109 |
+| HTA grade 3 (sévère) | ≥ 180 | et/ou ≥ 110 |
+| HTA systolique isolée | ≥ 140 | et < 90 |
 
 ### 2. Diagnostic de gravité
-- ==HTA sévère== (grade 3) : élévation ==chronique== PAS ≥ 180 mmHg, PAD ≥ 110 mmHg sans atteinte viscérale
-- ==Urgence hypertensive== à différencier d’une poussée hypertensive (élévation rapide et ==transitoire== de la TA, sans souffrance viscérale)
-  - Critères : TA ≥ 180/110 mmHg associée à une souffrance viscérale
-  - CAT en urgence : hospitalisation en USI + scope PA-ECG en continu, pose d’une VVP, repos au lit, régime sans sel, débuter un traitement antihypertenseur intraveineux (Nicardipine : Loxen 5-10mg/h en IV à la PSE) ; rechercher systématiquement un facteur déclenchant
+- ==HTA sévère== (grade 3) : PAS ≥ 180 et/ou PAD ≥ 110 mmHg, ==chronique==, sans atteinte viscérale aiguë
+- ==Urgence hypertensive== : PA ≥ 180/110 mmHg avec ==atteinte viscérale aiguë== (encéphalopathie, AVC, OAP, syndrome coronarien aigu, dissection aortique, insuffisance rénale aiguë, éclampsie) ; à distinguer de la ==poussée hypertensive== simple (élévation rapide et transitoire de la PA, sans souffrance viscérale), traitée par voie orale, sans baisse brutale
+  - **CAT en urgence** : hospitalisation en USI, scope PA-ECG en continu, VVP, repos au lit ; rechercher et traiter un facteur déclenchant (arrêt du traitement, excès de sel, AINS, douleur)
+  - **Traitement IV à la seringue électrique** : ==nicardipine== (Loxen) 5-10 mg/h ou ==labétalol== ; dérivés nitrés + furosémide si OAP ; ==bêta-bloquant IV== en premier si dissection aortique
+  - **Objectif** : baisser la PA de ==20 à 25 % au maximum== dans les premières heures (dissection : PAS < 120 mmHg en 20 min ; AVC ischémique : ne traiter que si PA > 220/120 mmHg, ou > 185/110 mmHg avant thrombolyse) ; une baisse brutale expose à l'ischémie cérébrale et coronaire : ==nifédipine sublinguale proscrite==
 - **HTA maligne** : associe
-  - PAD ≥ 130 mmHg
-  - Rétinopathie stade III ou IV
-  - Atteinte viscérale : Insuffisance rénale rapidement progressive
+  - PAD souvent ≥ 130 mmHg
+  - Rétinopathie hypertensive sévère : hémorragies, exsudats, ==œdème papillaire==
+  - Atteinte viscérale : insuffisance rénale rapidement progressive, ==microangiopathie thrombotique== (anémie hémolytique à schizocytes, thrombopénie)
 
-NB : Crise aiguë hypertensive : TA ≥ 180/110 mmHg avec ou sans retentissement viscéral chez un patient habituellement normotendu (spontanément ou sous l’effet d’un antihypertenseur) ; regroupe les entités ci-dessus
+**NB** : crise aiguë hypertensive = PA ≥ 180/110 mmHg avec ou sans retentissement viscéral, chez un patient habituellement normotendu (spontanément ou sous traitement) ; elle regroupe les entités ci-dessus.
 
 ### 3. Diagnostic de retentissement
 
-#### 3.1. Bilan minimal OMS
-- Prélèvement sanguin à jeun : NFS, ionogramme sanguin, créatininémie, GAJ, bilan lipidique (CT, HDL, LDL et TG)
-- Bandelettes urinaires
-- ECG
+#### 3.1. Bilan minimal (OMS, ESH)
+- **Sang à jeun** : ionogramme (==kaliémie==), ==créatininémie avec DFG estimé==, glycémie à jeun (± HbA1c), bilan lipidique (CT, HDL, LDL, TG), uricémie, NFS
+- **Urines** : bandelette urinaire et ==rapport albuminurie/créatininurie==
+- ==ECG== : HVG, troubles du rythme
+- Selon le contexte : échocardiographie, fond d'œil (HTA grade 2-3, diabète), écho-doppler des troncs supra-aortiques
 
-#### 3.2. Atteinte des organes
+#### 3.2. Atteinte des organes cibles
 - **Retentissement cardiovasculaire**
-  - Direct par élévation de la TA
-    - Hypertrophie ventriculaire gauche
-    - Troubles du rythme et de la conduction
+  - Direct, par l'élévation de la PA
+    - ==Hypertrophie ventriculaire gauche==
+    - Troubles du rythme (==fibrillation atriale==) et de la conduction
     - Insuffisance cardiaque gauche puis globale
-    - Dissection de l’aorte ou anévrisme disséquant de l’aorte
-  - Indirect par l’intermédiaire de l’athérosclérose : insuffisance coronaire (angor, infarctus du myocarde), artérite des membres inférieurs, artérite mésentérique
+    - ==Dissection aortique==, anévrisme de l'aorte
+  - Indirect, par l'athérosclérose : insuffisance coronaire (angor, infarctus du myocarde), artériopathie des membres inférieurs, ischémie mésentérique
 - **Retentissement neurosensoriel**
-  - Rétinopathie : classification de Kirkendal
+  - **Rétinopathie hypertensive : classification de Kirkendall**
     - Stade I : rétrécissement artériel sévère et disséminé
-    - Stade II : SI + hémorragies rétiniennes, exsudats et nodules cotonneux
-    - Stade III : Stade II + thrombose veineuse et engainement artériel ; peut évoluer vers la cécité
-  - Encéphalopathie hypertensive : céphalées intenses, vomissements, syndrome confusionnel, rétinopathie hypertensive stade IV
-  - AVC ischémique ou hémorragique ; TDM pose le diagnostic
-  - Démences
-- **Rein** : néphro-angiosclérose pouvant évoluer vers l’IRC ; PBR pose le diagnostic
+    - Stade II : stade I + hémorragies rétiniennes, exsudats, nodules cotonneux
+    - Stade III : stade II + ==œdème papillaire== (HTA maligne)
+    - À part, l'==artériosclérose rétinienne== (signe du croisement, engainement artériel, occlusion veineuse) témoigne de l'ancienneté de l'HTA ; elle peut évoluer vers la cécité
+  - ==Encéphalopathie hypertensive== : céphalées intenses, vomissements, troubles visuels, confusion, convulsions, œdème papillaire
+  - ==AVC== ischémique ou hémorragique (l'HTA en est le 1er facteur de risque) ; la TDM pose le diagnostic
+  - Lacunes, démence vasculaire
+- **Rein** : ==néphroangiosclérose== (HTA ancienne, protéinurie faible, reins de petite taille) évoluant vers l'IRC, plus fréquente et plus sévère chez le sujet noir ; diagnostic le plus souvent clinique, la PBR n'est faite qu'en cas de doute
 
 ### 4. Diagnostic différentiel
-- **HTA blouse blanche** : élévation de la PA en consultation chez un sujet normotendu
-- **Bradycardie sévère** : augmente la PAS, ECG recadre le diagnostic
-- **IA** : HTA avec élargissement de la différentielle, souffle d’IAo, écho-doppler cardiaque recadre le diagnostic
+- **HTA blouse blanche** : PA élevée en consultation mais normale en automesure ou en MAPA ; à l'inverse, l'==HTA masquée== est normale au cabinet et élevée à domicile
+- **Pseudo-HTA du sujet âgé** : artères rigides, calcifiées, mal comprimées par le brassard
+- **Bradycardie sévère** : augmente la PAS ; l'ECG recadre le diagnostic
+- **Insuffisance aortique** : HTA systolique avec élargissement de la différentielle, souffle d'IAo ; l'écho-doppler cardiaque recadre le diagnostic
 
 ### 5. Diagnostic étiologique
 
 #### 5.1. Enquête étiologique
+- **Rechercher une HTA secondaire** si : sujet ==jeune (< 40 ans)==, HTA sévère ou ==résistante==, aggravation brutale, ==hypokaliémie==, atteinte d'organe disproportionnée, signes d'orientation clinique
+- **Bilan de 1re intention** : kaliémie, créatininémie, bandelette urinaire ; puis selon l'orientation : écho-doppler des artères rénales, rapport aldostérone/rénine, métanéphrines, cortisol, polygraphie du sommeil
 
 #### 5.2. Étiologies
-- **HTA essentielle** : cause inconnue, favorisée par les FDRCV
+- **HTA essentielle** (90 %) : cause inconnue, favorisée par l'âge, l'hérédité et les FDRCV
   - Obésité androïde +++
-  - Diabète, intolérance au glucose
-  - Dyslipidémie
-  - Sédentarité…
+  - ==Excès de sel== (bouillons cubes, poisson salé ou séché)
+  - Diabète, intolérance au glucose, dyslipidémie
+  - Sédentarité, alcool, stress…
 - **HTA secondaires**
   - **Affections rénales**
-    - Sténose de l’artère rénale
-    - Atteintes parenchymateuses rénales : GNA, polykystose rénale, néphropathies tubulo-interstitielles…
+    - ==Sténose de l'artère rénale== : athérome du sujet âgé, dysplasie fibromusculaire de la femme jeune
+    - Atteintes parenchymateuses : glomérulonéphrites, polykystose rénale, néphropathies tubulo-interstitielles, uropathies obstructives (==bilharziose urinaire==)…
   - **Affections vasculaires**
-    - Coarctation de l’aorte (sténose isthme de l’aorte) : HTA aux membres supérieurs, hypotension aux membres inférieurs avec diminution ou abolition pouls fémoraux
-    - Maladie de TAKAYASU : maladie de la femme sans pouls
-  - **Affections endocriniennes** : hyperthyroïdie, phéochromocytome, hyperaldostéronisme primaire (CONN), Cushing, acromégalie, hyperparathyroïdie
+    - ==Coarctation de l'aorte== (sténose de l'isthme aortique) : HTA aux membres supérieurs, hypotension aux membres inférieurs avec pouls fémoraux diminués ou abolis
+    - Maladie de ==Takayasu== : « maladie sans pouls » de la femme jeune
+  - **Affections endocriniennes** : ==hyperaldostéronisme primaire== (syndrome de Conn, cause endocrinienne la plus fréquente), phéochromocytome, Cushing, hyperthyroïdie, acromégalie, hyperparathyroïdie
+  - ==Syndrome d'apnées obstructives du sommeil== : cause fréquente d'HTA résistante
   - **Affections neurologiques** : tumeurs, traumatismes crâniens…
-  - **Augmentation du volume circulant** : polyglobulie, SIADH
-  - **Causes toxiques et médicamenteuses** : oestroprogestatifs, AINS, corticoïdes, EPO, ciclosporine… alcool++ …
-  - **Grossesse**
+  - **Causes toxiques et médicamenteuses** : œstroprogestatifs, AINS, corticoïdes (y compris les crèmes ==dépigmentantes : xessal==), EPO, ciclosporine, vasoconstricteurs nasaux, réglisse, cocaïne, ==alcool== ++
+  - **Autres** : polyglobulie
+  - **Grossesse** : HTA gravidique, prééclampsie
 
 ## III. TRAITEMENT
 
 ### 1. Traitement curatif
 
 #### 1.1. Buts
-- Réduire la PA (< 140/90 mmHg)
+- Ramener la PA ==< 140/90 mmHg==, puis ==< 130/80 mmHg== si le traitement est bien toléré (objectif moins strict chez le sujet très âgé ou fragile : PAS 140-150 mmHg)
 - Réduire la morbi-mortalité cardiovasculaire et rénale
 
 #### 1.2. Moyens
 - **Moyens non pharmacologiques (MHD)**
-  - Prise en charge des facteurs de risque : (tabac, surpoids, hyperlipidémie, diabète)
-  - Exercice physique régulier
-  - Régime riche en fruits et légumes, désodé ++
-- **Moyens pharmacologiques**
-  - Diurétiques
-  - Bêta-bloquants
-  - Inhibiteurs du SRAA : IEC, ARA II
-  - Inhibiteurs calciques
-  - Autres : α-bloquants, antihypertenseurs centraux, vasodilatateur direct (hydralazine)
+  - ==Réduction du sel== (< 5 g/j) : limiter les bouillons cubes, le poisson salé ou séché, les plats industriels
+  - Perte de poids, ==activité physique== régulière (30 min, 5 jours par semaine)
+  - Régime riche en fruits et légumes, pauvre en graisses saturées
+  - Arrêt du tabac, limitation de l'alcool
+  - Prise en charge des autres facteurs de risque (diabète, dyslipidémie)
+- **Moyens pharmacologiques : 5 classes de 1ère intention**
+  - ==Diurétiques thiazidiques== et apparentés : hydrochlorothiazide, indapamide
+  - ==Inhibiteurs calciques== : amlodipine, nifédipine LP
+  - ==IEC== : captopril, énalapril, ramipril, périndopril
+  - ==ARA II== : losartan, valsartan, candésartan
+  - ==Bêta-bloquants== : aténolol, bisoprolol, nébivolol
+  - **Autres** : spironolactone, antihypertenseurs centraux (méthyldopa, clonidine), α-bloquants, vasodilatateur direct (hydralazine)
 
 #### 1.3. Indications
-- **HTA essentielle**
-  - **Principe** : le traitement médicamenteux est un traitement à vie
-    - Mesures hygiéno-diététiques toujours de mise
-    - Utiliser 1 ou 2 classes thérapeutiques selon la pression artérielle et le risque CV
-      - Risque élevé : traitement médicamenteux d’emblée + MHD
-      - Risque faible ou modéré : MHD seules au début, si insuffisant monothérapie, si insuffisant augmenter la dose, ou changer de molécule ou bithérapie
+- **HTA essentielle** : traitement ==à vie==, MHD toujours de mise
+  - **Quand traiter**
+    - Grade 2 ou 3, ou grade 1 à risque élevé (diabète, atteinte d'organe, maladie cardiovasculaire ou rénale) : ==traitement médicamenteux d'emblée== + MHD
+    - Grade 1 à risque faible ou modéré : MHD seules pendant 3 à 6 mois, puis médicament si la PA reste ≥ 140/90 mmHg
+  - **Stratégie**
+    - ==Bithérapie d'emblée==, de préférence en ==association fixe== (1 comprimé) : IEC ou ARA II + inhibiteur calcique ou diurétique ; monothérapie seulement si grade 1 à faible risque ou sujet très âgé
+    - Si non contrôlée : ==trithérapie== IEC ou ARA II + inhibiteur calcique + diurétique thiazidique
+    - ==HTA résistante== (non contrôlée sous trithérapie à dose optimale comprenant un diurétique) : vérifier l'observance, le sel, les AINS, une apnée du sommeil, une cause secondaire ; ajouter la ==spironolactone==
+    - **Sujet noir** : débuter par ==inhibiteur calcique + diurétique thiazidique== (ou inhibiteur calcique + ARA II) ; les IEC sont moins efficaces en monothérapie et exposent davantage à l'angio-œdème
   - **Indications privilégiées**
-    - Diurétiques : sujets âgés, insuffisance cardiaque ou rénale
-    - IEC, ARA2 : néphropathie diabétique, insuffisance cardiaque
-    - Inhibiteurs calciques : sujets âgés, angor
-    - Βéta-bloquants : angor, infarctus du myocarde, arythmie, insuffisance cardiaque
+    - Diurétiques : sujet âgé, insuffisance cardiaque (diurétique de l'anse si DFG < 30 mL/min)
+    - IEC, ARA II : néphropathie diabétique ou protéinurique, insuffisance cardiaque, post-infarctus
+    - Inhibiteurs calciques : sujet âgé, sujet noir, angor
+    - Bêta-bloquants : angor, post-infarctus, arythmie, insuffisance cardiaque
+    - **Grossesse** : méthyldopa, labétalol, nifédipine ; ==IEC et ARA II contre-indiqués==
+  - **Surveillance** : consultation toutes les 4 semaines jusqu'à l'objectif, puis tous les 3 à 6 mois ; kaliémie et créatininémie 1 à 2 semaines après l'introduction d'un IEC, d'un ARA II ou d'un diurétique
 - **HTA secondaire** : traitement étiologique
 
 ### 2. Traitement préventif
-- Lutte contre les facteurs de risque cardio-vasculaires
-- Dépistage & Traitement précoce de l’HTA
-- Éducation thérapeutique
+- Lutte contre les facteurs de risque cardiovasculaires ; ==réduction du sel== dans l'alimentation de toute la population
+- ==Dépistage== : mesure de la PA chez tout adulte à chaque consultation, traitement précoce
+- Éducation thérapeutique : traitement à vie, ne pas l'arrêter quand la PA se normalise, ne pas le remplacer par des remèdes traditionnels
 
 *Lire - Cours FMPO 2018 Pr A Kane - KB ECN cardio 2018*
+
+@@explications
+## L'idée en mots simples
+Le sang circule dans des tuyaux. Si la pompe envoie trop de sang, ou si les tuyaux sont trop serrés, la pression monte. Elle use lentement le cœur, le cerveau, les reins et les yeux, sans que le malade ne sente rien.
+
+## Pour retenir
+- Les quatre organes cibles : cœur, cerveau, rein, œil.
+- Les causes d'hypertension secondaire : le rein, les glandes, l'aorte, les médicaments.
+- Sujet jeune avec pouls fémoraux absents : pense à la coarctation de l'aorte.
+
+## Les pièges
+- Une seule mesure ne suffit jamais pour poser le diagnostic.
+- La kaliémie est capitale : basse sans diurétique, elle oriente vers un hyperaldostéronisme.
+- Les seuils et les cibles évoluent avec les recommandations : vérifie ceux de ton cours.
+
+## Lien avec ton cours de L3
+Chapitre « Hypertension artérielle » de sémiologie cardiaque.
