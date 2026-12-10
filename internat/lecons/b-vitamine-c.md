@@ -1,5 +1,5 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « B3 VITAMINE C » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « B3 VITAMINE C » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
@@ -7,12 +7,12 @@ I. INTRODUCTION
   2. Intérêt
 II. NATURE
   1. Structure
-  2. Propriétés physicochimiques
+  2. Propriétés physico-chimiques
     2.1. Propriétés physiques
-    2.2. Propriétés chimique
+    2.2. Propriétés chimiques
     2.3. Dosage
-III. ORIGINES – BESOINS - MÉTABOLISME
-  1. Origine - Apports - Besoins
+III. ORIGINES – BESOINS – MÉTABOLISME
+  1. Origine – Apports – Besoins
     1.1. Origine
     1.2. Apports
     1.3. Besoins
@@ -22,105 +22,138 @@ III. ORIGINES – BESOINS - MÉTABOLISME
     2.3. Élimination
 IV. EFFETS PHYSIOLOGIQUES
 V. INTERRELATION VITAMINIQUE
-VI. APPLICATIONS : CARENCE EN VITAMINE C
+VI. APPLICATIONS
+  1. Carence en vitamine C
+  2. Excès
+  3. Prévention
 
 @@lecon
 ## I. INTRODUCTION
 
 ### 1. Définition
 
-La vitamine C est une vitamine hydrosoluble, douée d’une action anti scorbutique
+La vitamine C (==acide ascorbique==) est une vitamine ==hydrosoluble==, douée d'une action ==antiscorbutique==
 
 ### 2. Intérêt
-- **Physiologique** : antioxydant et plus puissant réducteur physiologique, maturation du tissu conjonctif, défense immunitaire, métabolisme du fer
-- **Pathologies** : scorbut chez l’adulte, et maladie de Barlow chez le nourrisson
+- **Physiologique** : ==antioxydant== et plus puissant réducteur physiologique, maturation du tissu conjonctif (==collagène==), défense immunitaire, métabolisme du ==fer==
+- **Pathologique** : ==scorbut== chez l'adulte, ==maladie de Barlow== chez le nourrisson
 - **Exploration** : dosage enzymatique, chromatographie
-- **Thérapeutique** : traitement de maladies comme la grippe, scorbut
+- **Thérapeutique** : prévention et traitement du scorbut, aide à la correction des carences en fer ; l'efficacité contre la grippe et le rhume n'est pas démontrée
 
 ## II. NATURE
 
 ### 1. Structure
-- **Molécule** : gamma lactone d’un acide hexuronique de formule brute ==C6H8O6==
+- **Molécule** : ==γ-lactone d'un acide hexuronique==, de formule brute ==C6H8O6==
 - **Corps actifs**
-  - **Acide ascorbique** : forme réduite (majoritairement circulante)
-  - **Acide dehydroascorbique** : forme oxydée (prédomine dans les tissus)
-- **Particularités chimiques nécessaires à l’activité vitaminique**
-  - Groupement fonctionnel diénol : 2 carbones hydroxylés séparés par une double liaison
-  - Configuration spatiale du carbone 5, le dérivé actif appartient à la série L
+  - **Acide ascorbique** : forme ==réduite==, largement majoritaire
+  - **Acide déhydroascorbique** : forme ==oxydée==, minoritaire, également active (réduite dans les cellules)
+- **Particularités chimiques nécessaires à l'activité vitaminique**
+  - Groupement fonctionnel ==ènediol== : 2 carbones hydroxylés reliés par une double liaison
+  - Configuration spatiale du carbone 5 : le dérivé actif appartient à la ==série L==
 
-### 2. Propriétés physicochimiques
+### 2. Propriétés physico-chimiques
 
 #### 2.1. Propriétés physiques
 
-blanc, solide, cristalline, hydrosoluble, non liposoluble, acide, thermo et photosensible, présente une bande d’absorption dans l’UV
+Poudre blanche cristalline, ==hydrosoluble==, non liposoluble, acide, ==thermosensible et photosensible== (détruite par la cuisson prolongée, l'air et la lumière), avec une bande d'absorption dans l'UV
 
-#### 2.2. Propriétés chimique
-- Le caractère ==réducteur== : dû à la libération d’ions H+ par le groupement diénol, l’oxydation ménagée est réversible et aboutit à l’acide dehydroascorbique, par contre l’oxydation prolongée (comme air, chaleur) est irréversible
-- Le caractère ==acide== : dû également à la libération des ions H+ par le groupement diénol
+#### 2.2. Propriétés chimiques
+- Le caractère ==réducteur== : dû à la libération d'ions H+ par le groupement ènediol ; l'oxydation ménagée est ==réversible== et aboutit à l'acide déhydroascorbique ; l'oxydation prolongée (air, chaleur) est ==irréversible==
+- Le caractère ==acide== : dû également à la libération des ions H+ par le groupement ènediol
 
 #### 2.3. Dosage
 
 Les propriétés physiques et chimiques sont à la base du dosage de la vitamine C
 
 - **Méthodes**
-  - **Dosage chimique** : fluorimétrie, spectrophotométrie UV, chromatographie phase gazeuse, chromatographie phase liquide haute performance (CLHP)
+  - **Dosage chimique** : fluorimétrie, spectrophotométrie UV, chromatographie en phase gazeuse, chromatographie en phase liquide haute performance (CLHP)
   - **Dosage biologique** : dosage enzymatique par une oxydase
-- **Résultats** : ascorbémie normale : 5-16mg/l
+- **Résultats** : ascorbémie normale ==5–16 mg/L== ; carence franche (scorbut) si < 2 mg/L
 
-## III. ORIGINES – BESOINS - MÉTABOLISME
+## III. ORIGINES – BESOINS – MÉTABOLISME
 
-### 1. Origine - Apports - Besoins
+### 1. Origine – Apports – Besoins
 
 #### 1.1. Origine
-- Les végétaux synthétisent l’acide ascorbique à partir du glucose et du galactose
-- La plupart des animaux synthétisent la vitamine C à partir de l’UDP Glucose
-- L’homme ne synthétise pas la vit C par défaut de la 2- cétogluconolactone oxydase
+- Les végétaux synthétisent l'acide ascorbique à partir du glucose et du galactose
+- La plupart des animaux synthétisent la vitamine C à partir de l'UDP-glucose
+- L'homme ne la synthétise pas, faute de ==L-gulonolactone oxydase==
 
 #### 1.2. Apports
 
-Les apports sont exclusivement alimentaires ; on trouve la vit C dans les fruits (orange, citron, pamplemousse), légumes (choux, salades, haricots, tomates), produits animaux (viande fraiche, foie, lait)
+Exclusivement alimentaires : ==fruits== (orange, citron, pamplemousse, goyave, mangue, ==pain de singe (bouye)==), ==légumes crus== (choux, salades, tomates), et en faible quantité produits animaux (viande fraîche, foie, lait)
 
 #### 1.3. Besoins
 
-Variables, chez l’adulte ~ ==110mg==/j : les besoins augmentent en cas de grossesse ou d’allaitement, chez le sportif, en cas de maladies infectieuse, d’intervention chirurgicale
+Variables : chez l'adulte ==≈ 110 mg/j== ; augmentés pendant la grossesse et l'allaitement, chez le fumeur et le sportif, en cas de maladie infectieuse ou d'intervention chirurgicale
 
 ### 2. Métabolisme
 
 #### 2.1. Absorption
 
-La vitamine C est absorbée au niveau de l’intestin grêle par transport actif saturable, et diffusion facilitée sous forme d’acide dehydroascorbique
+Au niveau de l'==intestin grêle==, par transport actif saturable, et par diffusion facilitée sous forme d'acide déhydroascorbique ; l'absorption diminue aux fortes doses
 
 La vitamine C traverse la barrière placentaire
 
 #### 2.2. Répartition
 
-Les proportions relatives d’AA et d’A dehydroascorbique sont respectivement 90% et 10% du fait de la protection de la forme réduite par le glutathion et les composés à SH
+L'acide ascorbique et l'acide déhydroascorbique représentent respectivement ==90 % et 10 %==, la forme réduite étant protégée par le glutathion et les composés à SH
 
-La vitamine C est abondante dans les leucocytes, le foie, la corticosurrénale, l’hypophyse…
+La vitamine C est abondante dans les leucocytes, le foie, la corticosurrénale, l'hypophyse… ; les réserves couvrent ==1 à 3 mois== sans apport
 
 #### 2.3. Élimination
-- **Urinaire** : fonction de l’ascorbémie avec un TM de réabsorption
-- **Fécale** : faible, augmente en cas de diarrhée et en cas d’effort musculaire
-- **Sudorale**
+- **Urinaire** : fonction de l'ascorbémie, avec un ==Tm de réabsorption== : l'excès est éliminé ; le catabolisme aboutit à l'==oxalate==
+- **Fécale** : faible, augmente en cas de diarrhée
+- **Sudorale** : augmente à l'effort
 
 ## IV. EFFETS PHYSIOLOGIQUES
-- **Action anti-oxydante** : l’acide ascorbique est le plus puissant réducteur physiologique et le couple AA/AD intervient dans de nombreuses réactions d’oxydoréduction et participe à la dégradation des radicaux libres oxygénés, il protège l’organisme des agents oxydants, directement et indirectement par régénération de la vitamine E
-- **Action sur le tissu conjonctif** : synthèse et entretien du collagène et par conséquent la résistance de tous les tissus dans lequel celui-ci est impliqué : peau, vaisseaux sanguins, tissu osseux, cartilagineux, ligaments, cicatrisation des plaies…
-- **Action endocrinienne** : participe à la synthèse de catécholamines (noradrénaline, dopamine), et favorise la synthèse hépatique de carnitine
-- **Action immunitaire** : intervient dans les défenses immunitaires en augmentant la mobilité des PNN par augmentation de la synthèse d’interféron, stimule la phagocytose et augmente la synthèse d’Ac, action bactéricide
+- **Action antioxydante** : l'acide ascorbique est le ==plus puissant réducteur physiologique== ; le couple acide ascorbique/déhydroascorbique intervient dans de nombreuses réactions d'oxydoréduction et participe à la destruction des ==radicaux libres== oxygénés ; il protège l'organisme des agents oxydants, directement et indirectement par ==régénération de la vitamine E==
+- **Action sur le tissu conjonctif** : cofacteur de l'==hydroxylation de la proline et de la lysine==, indispensable à la stabilité du ==collagène== ; d'où la résistance des tissus qui en contiennent : peau, ==vaisseaux==, os, cartilages, ligaments, et la ==cicatrisation== des plaies
+- **Action endocrinienne** : participe à la synthèse des catécholamines (==dopamine → noradrénaline==) et favorise la synthèse hépatique de ==carnitine==
+- **Action immunitaire** : ↑ mobilité et phagocytose des PNN, synthèse d'interféron et d'anticorps ; action bactéricide
 - **Action métabolique**
-  - Favorise la transformation de l’acide folique en acide folinique, du tryptophane en sérotonine, du cholestérol en acides biliaires
-  - Augmente l’absorption intestinale du fer en le maintenant à l’état ferreux
+  - Favorise la transformation de l'acide folique en acide folinique, du tryptophane en sérotonine, du cholestérol en acides biliaires
+  - ==Augmente l'absorption intestinale du fer== (non héminique, d'origine végétale) en le maintenant à l'==état ferreux==
   - Métabolisme des acides aminés : hydroxylation de la phénylalanine en tyrosine, puis de la tyrosine en dopamine
-  - Favorise l’assimilation et la fixation de Ca dans les os
-  - Maintient le taux cytoplasmique du cytochrome P 450
-- **Action anticancéreuse** : inhibition de la formation des nitrosamines
-- **Rôle hématopoïétique** : stimule la formation érythrocytaire + action antihémorragique
+  - Favorise l'assimilation et la fixation du calcium dans les os
+  - Maintient le taux cytoplasmique du cytochrome P450
+- **Action anticancéreuse** : inhibition de la formation des ==nitrosamines== (sans effet curatif démontré)
+- **Rôle hématopoïétique** : stimule la formation des hématies ; action ==antihémorragique== (paroi des vaisseaux)
+
+**AC** : *un jus de fruit au cours du repas améliore l'absorption du fer des végétaux : utile pour corriger une anémie ferriprive*
 
 ## V. INTERRELATION VITAMINIQUE
 
-Action bénéfique sur les autres avitaminoses (B et E), protège l’oxydation des vitamines A, D, E et K
+Action bénéfique sur les autres avitaminoses (B et E) ; protège de l'oxydation les vitamines A, D, E et K
 
-## VI. APPLICATIONS : CARENCE EN VITAMINE C
-- **Chez l’adulte : le scorbut** : rare il représente la forme la + grave de carence en vit C : syndrome hémorragique avec purpura hémorragique sous cutanées, gingivite douloureuse et hémorragique avec altération dentaire et retard de cicatrisation des plaies. La guérison est rapide sous vitaminothérapie
-- **Chez l’enfant entre 6 mois et 2 ans : maladie de Barlow** : la forme complète est rare, les formes frustes sont plus fréquentes
+## VI. APPLICATIONS
+
+### 1. Carence en vitamine C
+- **Chez l'adulte : le scorbut** : rare (alcoolisme, sujet âgé isolé, régimes restrictifs, malnutrition), il représente la forme la plus grave de la carence : asthénie précoce, ==syndrome hémorragique== (purpura ==périfolliculaire==, ecchymoses, hématomes), ==gingivite hypertrophique et hémorragique== avec altération dentaire, ==retard de cicatrisation== des plaies, anémie ; la guérison est ==rapide== sous vitaminothérapie
+- **Chez l'enfant de 6 mois à 2 ans : maladie de Barlow** : nourrisson nourri au lait bouilli ou en poudre sans fruits ; ==douleurs osseuses== (il refuse de bouger les jambes), hématomes sous-périostés ; la forme complète est rare, les formes frustes sont plus fréquentes
+
+### 2. Excès
+
+À très fortes doses (plusieurs grammes par jour) : risque de ==lithiase oxalique==, d'hémolyse en cas de déficit en G6PD
+
+### 3. Prévention
+
+Fruits et légumes ==frais et crus== chaque jour, cuisson courte ; jus de bouye ou de citron
+
+@@explications
+## L'idée en mots simples
+La vitamine C sert à « souder » le collagène, la protéine qui tient les vaisseaux, la peau et les gencives. Sans elle, les petits vaisseaux cassent : les gencives saignent, des bleus apparaissent partout. L'homme doit la trouver dans les fruits et légumes frais.
+
+## Le fruit du baobab
+Le pain de singe est parmi les fruits les plus riches en vitamine C : un bon exemple local de prévention.
+
+## Pourquoi la vitamine C aide à corriger une anémie
+Elle transforme le fer des végétaux en une forme mieux absorbée : un jus de fruit avec le repas améliore l'absorption du fer.
+
+## Les pièges
+- La cuisson longue et le stockage détruisent la vitamine C.
+- Chez le nourrisson nourri au lait bouilli sans fruits, le scorbut se révèle par des douleurs osseuses (il refuse de bouger les jambes).
+- De très fortes doses peuvent favoriser les calculs d'oxalate.
+
+## Lien avec tes cours
+L1 S2 · Biochimie : « Vitamines » ; M2 S10 · Pédiatrie : « Malnutrition », « Anémies de l'enfant » ; L3 S5 · Hématologie : « Physiologie de l'hémostase » (vaisseaux).
