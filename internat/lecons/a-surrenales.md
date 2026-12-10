@@ -1,5 +1,5 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « A4 SURRENALES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « A4 SURRENALES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
@@ -12,115 +12,122 @@ II. ANATOMIE DESCRIPTIVE
   4. Fixité
 III. RAPPORTS
 IV. VASCULARISATION – INNERVATION
-  1. Artères
-  2. Veines
+  1. Artères : 3 sources
+  2. Veines : une veine principale
   3. Lymphatiques
-  4. Nerfs : innervation extrêmement riche
+  4. Nerfs
+V. EXPLORATION – APPLICATIONS
 
 @@lecon
 ## I. INTRODUCTION
 
 ### 1. Définition
 
-Glandes endocrines paires, situées à la partie supéro-médiale du rein correspondant
+Glandes endocrines paires, ==rétropéritonéales==, situées à la partie supéro-médiale du rein correspondant
 
 ### 2. Intérêt
-- **Physiologique** : sécrétion d’hormones importantes au métabolisme
-- **Anatomo-chirurgical** : ==abord chirurgical mal aisé, vascularisation riche==
-- **Pathologique** : insuffisance corticosurrénalienne, syndrome de Cushing, syndrome de Conn, phéochromocytome…
-- **Exploration** : fonctionnelle (dosage des hormones), morphologique (TDM, IRM)
+- **Physiologique** : sécrétion d'hormones vitales : corticostéroïdes par le cortex, catécholamines par la médulla
+- **Anatomo-chirurgical** : situation profonde et haute, d'où un ==abord chirurgical malaisé== ; vascularisation riche
+- **Pathologique** : insuffisance surrénale, syndrome de Cushing, syndrome de Conn, phéochromocytome, incidentalome
+- **Exploration** : fonctionnelle (dosages hormonaux), morphologique (TDM, IRM)
 
 ## II. ANATOMIE DESCRIPTIVE
 
 ### 1. Situation
 
-Glandes thoraco-lombaires hautement situées dans l’espace rétro-péritonéale de part et d’autre de la colonne vertébrale, elles sont médiales par rapport à l’extrémité supérieure du rein correspondant, la gauche étant plus basse et plus antérieure que la droite
-
-**AC** : *abord chirurgical mal aisé*
+Glandes thoraco-lombaires, haut situées dans l'espace rétropéritonéal, de part et d'autre de la colonne vertébrale, en dedans de l'extrémité supérieure du rein correspondant ; la ==gauche est plus basse et plus antérieure== que la droite
 
 ### 2. Configuration externe
-- **Morphologie** : pyramidale pour la droite, allongée en virgule renversée pour la gauche
+- **Morphologie** : ==pyramidale== à droite, allongée en ==virgule renversée== à gauche, avec
   - 2 faces planes : antérieure et postérieure
   - 2 bords : médial et latéral
-  - 2 extrémités : inférieure et supérieure
-- **Dimensions moyennes**
-  - Longueur ~ 5 cm
-  - Largeur ~ 3 cm
-  - Épaisseur ~ 1 cm
-  - Poids ~ 6 g (chacun)
-- **Autres caractéristiques**
-  - Couleur : jaune chamois
-  - Consistance : ferme mais friable, elle s’entoure d’une atmosphère graisseuse molle
-- **Anomalies**
-  - Agénésies surrénaliennes
-  - Fusions surrénaliennes
-  - Glandes surrénales accessoires
+  - 2 extrémités : supérieure et inférieure
+- **Dimensions moyennes** : longueur 5 cm, largeur 3 cm, épaisseur 1 cm ; poids 6 g chacune
+- **Couleur** : jaune chamois
+- **Consistance** : ferme mais friable ; elles sont entourées d'une atmosphère graisseuse molle
+- **Anomalies** : agénésies, fusions, glandes surrénales accessoires
 
 ### 3. Structure
-- **Capsule** : ==mince mais résistante==, entourant le parenchyme glandulaire
-- **Parenchyme** : 2 zones : le cortex (sous la capsule), et la médulla (centre)
-  - **Cortex** : couleur ==jaune==, avec 03 parties : de la superficie vers la profondeur on a : zone glomérulée (secrète des minéralocorticoïdes) et zone fasciculée (glucocorticoïdes), zone réticulée (androgènes)
-
-**AC** : *hyperfonctionnement de ces zones : maladies endocriniennes (syndrome de Cushing, de Conn…), défaut de sécrétion : maladie d’Addison*
-
-  - **Médullaire** : couleur ==rouge foncée==, constituée d’endocrinocytes, produit des catécholamines (adrénaline et noradrénaline)
-
-**AC** : *hyperfonctionnement de cette zone réalisée par une tumeur secrétante phéochromocytome*
+- **Capsule** : ==mince mais résistante==
+- **Cortex**, jaune, sous la capsule, avec 3 zones de la superficie vers la profondeur
+  - ==Zone glomérulée== : minéralocorticoïdes (aldostérone)
+  - ==Zone fasciculée== : glucocorticoïdes (cortisol)
+  - ==Zone réticulée== : androgènes
+  - **AC** : *« sel, sucre, sexe » ; l'hyperfonctionnement donne le syndrome de Conn (HTA avec hypokaliémie) ou de Cushing ; le déficit, la maladie d'Addison (mélanodermie), dont la tuberculose est une cause classique chez nous*
+- **Médulla**, rouge foncé, au centre : cellules chromaffines qui produisent les ==catécholamines== (adrénaline, noradrénaline) ; elle reçoit directement des fibres sympathiques pré-ganglionnaires
+  - **AC** : *une tumeur sécrétante de la médulla, le phéochromocytome, donne une HTA paroxystique avec céphalées, sueurs et palpitations*
 
 ### 4. Fixité
 
-Les surrénales sont extrêmement fixes, maintenues en place par
+Les surrénales sont extrêmement fixes, maintenues par :
 
-- **Filets nerveux**
-- **Loge surrénale** : les surrénales sont situées dans la loge rénale, et séparées des reins par une cloison inter-surrénalo-rénale
-
-**AC** : *elles ne sont donc pas solidaires des reins en cas de ptose, et reste en place en cas de néphrectomie*
-
-- **Ligaments** : surréno-diaphragmatiques, surréno-aortique, surréno-cave et surréno-hépatique
+- Des filets nerveux
+- La ==loge surrénale== : elles sont dans la loge rénale, mais séparées du rein par une cloison inter-surrénalo-rénale
+  - **AC** : *elles ne suivent donc pas le rein dans la ptose, et restent en place après une néphrectomie*
+- Des ligaments : surréno-diaphragmatiques, surréno-aortique, surréno-cave et surréno-hépatique
 
 ## III. RAPPORTS
 
-Les rapports se font par l’intermédiaire de la loge réno-surrénalienne et de la graisse rétro-péritonéale
-
-**AC** : *cette graisse est toujours gênante pour le repérage chirurgical des surrénales*
+Ils se font par l'intermédiaire de la loge et de la graisse rétropéritonéale, toujours gênante pour le repérage chirurgical des surrénales
 
 - **Rapports antérieurs**
-  - Surrénale droite : foie, duodénum
-  - Surrénale gauche : fundus gastrique, pancréas, rate et vaisseaux spléniques
-- **Rapports postérieurs** : d’arrière en avant
-  - 2 dernières cotes
-  - Ligament lombo-costal de Henlé
-  - Récessus pleural costo-diaphragmatique
-  - Diaphragme
-
-**AC** : *Au total la surrénale peut être abordée par voie antérieure, et par voie postérieure*
-
-- **Rapports latéraux** : bord médial du rein correspondant
+  - **Surrénale droite** : foie, VCI, duodénum
+  - **Surrénale gauche** : fundus de l'estomac (par la bourse omentale), pancréas, rate et vaisseaux spléniques
+- **Rapports postérieurs**, d'arrière en avant : 11e et 12e côtes, ligament lombo-costal (de Henle), récessus pleural costo-diaphragmatique, diaphragme
+- **Rapports latéraux** : rein correspondant (extrémité supérieure et bord médial)
 - **Rapports médiaux**
-  - Glande surrénale droite : VCI, plexus solaire
-  - Glande surrénale gauche : aorte abdominale, plexus solaire
+  - **Surrénale droite** : VCI, pilier droit du diaphragme, plexus cœliaque (solaire)
+  - **Surrénale gauche** : aorte abdominale, pilier gauche, plexus cœliaque
+
+**AC** : *la surrénale peut donc être abordée par voie antérieure ou postérieure ; la surrénalectomie se fait aujourd'hui surtout par cœlioscopie*
 
 ## IV. VASCULARISATION – INNERVATION
 
-### 1. Artères
-- **Artères surrénales supérieures** : naissent d’une artère phrénique inférieure
-- **Artère surrénale moyenne** : branche collatérale de l’aorte abdominale
-- **Artère surrénale inférieure** : branche collatérale de l’artère rénale
+### 1. Artères : 3 sources
+- **Artères surrénales supérieures** : branches de l'artère phrénique inférieure
+- **Artère surrénale moyenne** : branche de l'aorte abdominale
+- **Artère surrénale inférieure** : branche de l'artère rénale
 
-### 2. Veines
-- **Veine surrénale droite** : rejoint directement la VCI, au niveau de sa face postérieure
-- **Veine surrénale gauche** : rejoint la veine rénale, au niveau de son bord supérieur ; s’anastomose avec la veine phrénique inférieure gauche, réalisant une voie de dérivation non négligeable, réno-surréno-phrénique
+### 2. Veines : une veine principale
+- **Veine surrénale droite** : courte, elle se jette directement dans la face postérieure de la ==VCI==
+- **Veine surrénale gauche** : elle se jette dans le bord supérieur de la ==veine rénale gauche== ; elle s'anastomose avec la veine phrénique inférieure gauche (voie de dérivation réno-surréno-phrénique)
+
+**AC** : *la brièveté de la veine droite expose à une hémorragie cave ; dans le phéochromocytome, la veine est liée en premier, pour limiter la décharge de catécholamines*
 
 ### 3. Lymphatiques
-- 3 réseaux d’origines : cortical, médullaire et capsulaire
-- 2 groupes de collecteurs principaux : antérieur et postérieur
-- Se drainent dans les ==lymphonoeuds lombaires== (pré-aortiques et latéro-aortiques)
+- 3 réseaux d'origine : cortical, médullaire et capsulaire
+- 2 groupes de collecteurs : antérieur et postérieur
+- Drainage dans les ==nœuds lombaires== (pré-aortiques et latéro-aortiques)
 
-### 4. Nerfs : innervation extrêmement riche
-- ==3 plexus== (==crinière nerveuse de Bleicher==)
-  - Plexus surréno-phrénique (supérieur)
-  - Plexus surréno-rénal (inférieur)
-  - Plexus surréno-solaire (moyen), plus important avec ==2 pédicules==
-    - Postérieur : provenant du nerf grand splanchnique
-    - Médial : provenant du plexus cœliaque
-- **Fibres** : sympathiques et parasympathiques
+### 4. Nerfs
+
+L'innervation est extrêmement riche, en ==3 plexus== (==crinière nerveuse de Bleicher==) :
+
+- Plexus surréno-phrénique (supérieur)
+- Plexus surréno-rénal (inférieur)
+- Plexus surréno-solaire (moyen), le plus important, avec 2 pédicules : postérieur (nerf grand splanchnique) et médial (plexus cœliaque)
+
+Les fibres sont sympathiques et parasympathiques
+
+## V. EXPLORATION – APPLICATIONS
+- **Biologie** : cortisol, test au Synacthène (insuffisance), freinage à la dexaméthasone (Cushing), aldostérone et rénine (Conn), métanéphrines (phéochromocytome)
+- **Imagerie** : ==TDM== (examen de référence), IRM, scintigraphie
+- **Insuffisance surrénale aiguë** : urgence (hydrocortisone par voie veineuse) ; elle peut être provoquée par l'arrêt brutal d'une corticothérapie prolongée, ou par l'hémorragie surrénale bilatérale du purpura fulminans (méningocoque)
+
+@@explications
+## L'idée en mots simples
+Sur chaque rein est posé un petit chapeau : la surrénale. Son écorce fabrique des hormones à partir du cholestérol (sel, sucre, sexe) ; son cœur fabrique l'adrénaline, l'hormone de l'urgence.
+
+## Retenir les zones du cortex
+De la surface vers le centre : glomérulée, fasciculée, réticulée = « sel, sucre, sexe » (aldostérone, cortisol, androgènes). Et la médullaire au centre : adrénaline.
+
+## Trois artères, une veine
+Une artère d'en haut (diaphragmatique), une du milieu (aorte), une d'en bas (rénale). Une seule veine de sortie : à droite elle tombe directement dans la veine cave, d'où le danger d'hémorragie.
+
+## Les pièges
+- La surrénale ne suit pas le rein en cas de ptose : elle a sa propre cloison.
+- La veine surrénale gauche va dans la veine rénale gauche, pas dans la veine cave.
+- Un arrêt brutal des corticoïdes peut provoquer une insuffisance surrénale aiguë.
+
+## Lien avec tes cours
+L2 S4 : « Surrénales » (anatomie et physiologie) ; L3 S5 · Sémiologie endocrinienne : « Hypercorticismes », « Hypocorticismes ».

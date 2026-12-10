@@ -1,194 +1,183 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « A1 NERF RECURRENT » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « A1 NERF RECURRENT » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
-NERF RÉCURRENT DROIT
-  I. INTRODUCTION
-    1. Définition
-    2. Intérêt
-  II. ANATOMIE DESCRIPTIVE
-    1. Origine
-    2. Trajet
-    3. Terminaison : gouttière pharyngolaryngée
-  III. RAPPORTS
-    1. Dans la région SCM
-    2. Dans la gaine viscérale du cou
-  IV. BRANCHES
-    1. Terminales
-    2. Collatérales
-  V. VARIATIONS
-  VI. EXPLORATION ET APPLICATIONS
-NERF RÉCURRENT GAUCHE
-  I. INTRODUCTION
-    1. Définition
-    2. Intérêt (cf. NLD)
-  II. ANATOMIE DESCRIPTIVE
-    1. Origine
-    2. Trajet
-    3. Terminaison
-  III. RAPPORTS
-    1. Segment thoracique
-    2. Segment cervical
-  IV. BRANCHES
-    1. Branches terminales
-    2. Branches collatérales
-  V. SYSTÉMATISATION
-  VI. EXPLORATION (cf. NLD)
+I. INTRODUCTION
+  1. Définition
+  2. Intérêt
+II. NERF RÉCURRENT DROIT
+  1. Origine
+  2. Trajet
+  3. Terminaison
+  4. Rapports
+    4.1. Dans la région sterno-cléido-mastoïdienne
+    4.2. Dans la gaine viscérale du cou
+  5. Variation
+III. NERF RÉCURRENT GAUCHE
+  1. Origine
+  2. Trajet
+  3. Terminaison
+  4. Rapports
+    4.1. Segment thoracique
+    4.2. Segment cervical
+IV. BRANCHES
+  1. Branches terminales
+  2. Branches collatérales
+V. SYSTÉMATISATION
+VI. EXPLORATION – APPLICATIONS
+  1. Exploration
+  2. Applications
 
 @@lecon
-## NERF RÉCURRENT DROIT
+## I. INTRODUCTION
 
-### I. INTRODUCTION
+### 1. Définition
 
-#### 1. Définition
+Les nerfs récurrents (laryngés inférieurs), droit et gauche, sont des ==branches collatérales du nerf vague== ; ce sont les ==nerfs moteurs du larynx==, à trajet récurrent (ils naissent plus bas, puis remontent vers le larynx) et asymétrique
 
-nerf moteur du larynx branche collatérale du nerf vague droit
+### 2. Intérêt
+- **Physiologique** : rôle majeur dans la ==phonation==, mais aussi dans la respiration (ouverture de la glotte) et la protection des voies aériennes
+- **Anatomo-chirurgical** : rapports cervicaux et médiastinaux importants ; repère à respecter dans la chirurgie du cou (==thyroïde== +++)
+- **Pathologique** : ==paralysie récurrentielle== (dysphonie, dyspnée si elle est bilatérale)
+- **Exploration** : clinique (voix) et laryngoscopie
 
-#### 2. Intérêt
-- **Physiologique** : rôle important dans la phonation
-- **Anatomo-chirurgical** : importance des rapports cervicaux et médiastinaux, repère important à respecter dans les chirurgies du cou (thyroïde++)
-- **Pathologique** : paralysie réccurentielle
-- **Exploration** : clinique (phonation) ; paraclinique (laryngoscopie)
+## II. NERF RÉCURRENT DROIT
 
-### II. ANATOMIE DESCRIPTIVE
+### 1. Origine
 
-#### 1. Origine
+Il naît du nerf vague droit à la base de la région sterno-cléido-mastoïdienne, en avant de l'artère subclavière droite, à hauteur de C7-T1
 
-nait du X droit à la base de la région SCM en avant de l’origine de l’artère sous clavière droite à hauteur des vertèbres C7 et D1
+### 2. Trajet
 
-#### 2. Trajet
+Il contourne d'avant en arrière la face inférieure de l'==artère subclavière droite==, passe derrière le pédicule vasculo-nerveux du cou et monte obliquement en haut et en dedans vers l'angle trachéo-œsophagien et le lobe droit de la thyroïde
 
-il contourne d’avant en arrière la face inférieure de l’artère sous-clavière droite, passe derrière le pédicule vasculo-nerveux du cou et monte obliquement en haut et en dedans vers le lobe droit de la thyroïde
+### 3. Terminaison
 
-#### 3. Terminaison : gouttière pharyngolaryngée
+Dans la gouttière pharyngo-laryngée, où il pénètre dans le larynx sous le muscle constricteur inférieur du pharynx
 
-### III. RAPPORTS
+### 4. Rapports
 
-#### 1. Dans la région SCM
-- **À l’origine**
-  - **En dedans** : bifurcation du tronc artériel brachiocéphalique
-  - **En dehors** : artère sous Clavière droite
-  - **En avant** : confluent jugulo-sous clavier de PIROGOFF (veine sous Clavière droite et veine jugulaire interne)
+#### 4.1. Dans la région sterno-cléido-mastoïdienne
+- **À l'origine**
+  - **En dedans** : bifurcation du tronc artériel brachio-céphalique
+  - **En dehors** : artère subclavière droite
+  - **En avant** : confluent veineux jugulo-subclavier (de Pirogoff)
   - **En arrière** : dôme pleural
-- **Au-dessus des vaisseaux sous claviers**
+- **Au-dessus des vaisseaux subclaviers**
   - **En dedans** : axe viscéral du cou
   - **En dehors** : artère thyroïdienne inférieure
   - **En avant** : pédicule vasculo-nerveux du cou
-  - **En arrière** : pédicule vertébral notamment l’artère vertébrale
+  - **En arrière** : pédicule vertébral, notamment l'artère vertébrale
 
-#### 2. Dans la gaine viscérale du cou
-- **À l’intérieur de la gaine** : thyroïde, parathyroïde, artères thyroïdiennes inférieures
+#### 4.2. Dans la gaine viscérale du cou
+- **Dans la gaine** : lobe droit de la thyroïde, parathyroïdes et ==artère thyroïdienne inférieure==, que le nerf croise
+- **En dehors de la gaine** : paquet vasculo-nerveux jugulo-carotidien, pédicule vertébral, chaîne sympathique cervicale
 
-**AC** : *prudence lors de la dissection du bord postéro-interne dans une thyroïdectomie totale sous peine de léser le récurrent droit*
+**AC** : *la dissection du bord postéro-médial du lobe thyroïdien, au croisement de l'artère thyroïdienne inférieure, doit être prudente au cours des thyroïdectomies, sous peine de léser le nerf*
 
-- **En dehors de la gaine** : paquet vasculo-nerveux jugulo-carotidien, pédicule vertébral, chaine sympathique cervicale
+### 5. Variation
 
-### IV. BRANCHES
+Le ==nerf laryngé non récurrent== est une variation rare, qui ne s'observe qu'à droite (sauf situs inversus) : il naît directement du vague dans le cou et s'associe à une artère subclavière droite rétro-œsophagienne
 
-#### 1. Terminales
+**AC** : *la connaissance des variations permet de repérer et de préserver le nerf au cours de la chirurgie thyroïdienne*
 
-2 branches terminales antérieure et postérieure qui **innervent tous les muscles du larynx sauf le crico-thyroïdien**
+## III. NERF RÉCURRENT GAUCHE
 
-#### 2. Collatérales
+### 1. Origine
 
-rameaux ==cardiaques==, ==trachéaux==, ==œsophagiens== et ==pharyngés==
+Il naît du nerf vague gauche ==dans le thorax==, en regard de la face inférieure de la ==crosse de l'aorte==, à gauche du ligament artériel
 
-### V. VARIATIONS
+### 2. Trajet
 
-nerf laryngé non récurrent est une variation anatomique rare : ne survient qu’à droite (sauf en cas de situs inversus)
+Plus long que le droit, il sous-croise la crosse d'avant en arrière, puis monte verticalement dans l'angle œso-trachéal gauche, avec 2 segments : thoracique (médiastin) et cervical (gaine viscérale du cou)
 
-**AC** : *connaissance des variations → repérage et préservation du nerf au cours de la chirurgie thyroïdienne*
+### 3. Terminaison
 
-### VI. EXPLORATION ET APPLICATIONS
-- **Clinique** : la phonation
-- **Paraclinique** : laryngoscopie, IRM, cervicotomie exploratrice
-- **Applications** : paralysie réccurentielle, dysphonie
+Dans la gouttière crico-thyroïdienne, le plus souvent par bifurcation en 2 branches
 
-## NERF RÉCURRENT GAUCHE
+**AC** : *son point de pénétration dans le larynx répond à la jonction laryngo-trachéale : la dissection de cette région doit être prudente*
 
-### I. INTRODUCTION
+### 4. Rapports
 
-#### 1. Définition
-
-nerf moteur du larynx branche collatérale du nerf vague gauche
-
-#### 2. Intérêt (cf. NLD)
-
-### II. ANATOMIE DESCRIPTIVE
-
-#### 1. Origine
-
-il naît du X gauche en regard de la face inférieure de la crosse aortique
-
-#### 2. Trajet
-
-il est verticalement ascendant avec deux segments : thoracique (dans le médiastin postérieur) et cervical (gaine viscérale du cou)
-
-#### 3. Terminaison
-
-dans la gouttière crico-thyroïdienne, le plus souvent par bifurcation en deux branches
-
-**AC** : *Son point de pénétration laryngée répond à la jonction laryngo-trachéale ; la section de cette région doit être prudente*
-
-### III. RAPPORTS
-
-#### 1. Segment thoracique
-- **À l’origine**
-  - **En haut** : crosse aortique que le récurrent sous croise d’avant en arrière
-  - **En bas** : pédicule pulmonaire gauche (bronche souche gauche, branche gauche de l’artère pulmonaire, ganglions lymphatiques pré et sus bronchiques).
-  - **En avant** : ligament artériel, aorte ascendante plus en avant, entre les deux se trouve le ganglion de Wrisberg
+#### 4.1. Segment thoracique
+- **À l'origine**
+  - **En haut** : crosse de l'aorte, que le nerf sous-croise d'avant en arrière
+  - **En bas** : pédicule pulmonaire gauche (bronche principale gauche, artère pulmonaire gauche, nœuds lymphatiques trachéo-bronchiques)
+  - **En avant** : ligament artériel et, plus en avant, aorte ascendante ; entre les deux se trouve le ganglion cardiaque (de Wrisberg)
   - **En arrière** : aorte thoracique descendante
-
-**AC** : *possibilité de compression réccurentielle par des tumeurs bronchiques ou des anévrysmes*
-
-- **Dans le médiastin postérieur**
-  - **En arrière** : face antérieure de l’œsophage
-  - **En avant** : tronc veineux brachiocéphalique gauche
+  - **AC** : *il peut être comprimé par un cancer bronchique, des adénopathies (tuberculose, lymphome), un anévrisme de la crosse ou une grosse oreillette gauche (rétrécissement mitral)*
+- **Dans le médiastin**
+  - **En arrière** : face antérieure de l'œsophage
+  - **En avant** : tronc veineux brachio-céphalique gauche
   - **En dedans** : angle œso-trachéal
-  - **En dehors** : trois plans qui sont de dedans en dehors
-    - **Plan vasculaire** : carotide commune gauche, artère sous-clavière gauche, canal thoracique, veine intercostale supérieure gauche
-    - ==Plan== ==nerveux== : entrecroisement du X gauche et du phrénique gauche
-    - ==Plan== ==séreux== : plèvre médiastinale
+  - **En dehors** : 3 plans, de dedans en dehors
+    - **Plan vasculaire** : carotide commune gauche, artère subclavière gauche, conduit thoracique, veine intercostale supérieure gauche
+    - **Plan nerveux** : croisement des nerfs vague et phrénique gauches
+    - **Plan séreux** : plèvre médiastinale
+  - **AC** : *paralysie récurrentielle des cancers de l'œsophage et, plus généralement, des tumeurs médiastinales*
+- **À l'orifice supérieur du thorax**
+  - **En arrière** : face antérieure de l'œsophage
+  - **En avant** : carotide commune, masquée par le confluent veineux jugulo-subclavier
+  - **En dedans** : angle œso-trachéal gauche
+  - **En dehors** : dôme pleural
 
-**AC** : *paralysie réccurentielle des tumeurs œsophagiennes plus généralement des tumeurs médiastinales*
-
-- **À l’orifice supérieur du thorax**
-  - ==En== ==arrière== : face antérieure de l’œsophage
-  - ==En== ==avant== : carotide primitive masquée par le confluent veineux jugulo-sous-clavier
-  - ==En== ==dedans== : angle œso-trachéal gauche
-  - ==En== ==dehors== : dôme pleural
-
-#### 2. Segment cervical
+#### 4.2. Segment cervical
 - **Segment sous-thyroïdien**
-  - **En arrière** : face antérieure de l’œsophage
-  - **En avant** : paquet vasculo-nerveux du cou avec carotide primitive, veine jugulaire interne et le X gauche
+  - **En arrière** : face antérieure de l'œsophage
+  - **En avant** : paquet vasculo-nerveux du cou (carotide commune, veine jugulaire interne, nerf vague)
   - **En dedans** : angle œso-trachéal gauche
   - **En dehors** : artère thyroïdienne inférieure
 - **Segment rétro-thyroïdien** : axe œso-trachéal, lobe latéral de la thyroïde, artère thyroïdienne inférieure, parathyroïdes
 
-**AC**
+**AC** : *le nerf est menacé dans toute thyroïdectomie, surtout pour un cancer extra-capsulaire ; les adénopathies récurrentielles des cancers thyroïdiens se curent à son contact*
 
-  - *Le récurrent est partiellement menacé dans la chirurgie des cancers extracapsulaires*
-  - *Précautions chirurgicales vis-à-vis du récurrent lors des exérèses thyroïdiennes*
-  - *Adénopathies récurrentielles des cancers thyroïdiens*
+## IV. BRANCHES
 
-### IV. BRANCHES
+### 1. Branches terminales
 
-#### 1. Branches terminales
+2 branches, antérieure et postérieure, qui innervent ==tous les muscles intrinsèques du larynx sauf le crico-thyroïdien==, innervé par le nerf laryngé supérieur
 
-2 branches antérieure et postérieure innervant tous les muscles du larynx sauf le crico-thyroïdien
+**AC** : *le muscle crico-aryténoïdien postérieur est le seul muscle qui ouvre la glotte : une paralysie bilatérale laisse les cordes vocales en position paramédiane, d'où une dyspnée laryngée grave, qui peut imposer une trachéotomie*
 
-#### 2. Branches collatérales
-- **Viscérales** : nerfs cardiaques, rameaux trachéaux, œsophagiens et thyroïdiens
-- **Musculaires** : pour le constricteur inférieur du pharynx
-- ==Anastomotiques== avec le sympathique, le laryngé supérieur, le récurrent droit
+### 2. Branches collatérales
+- **Viscérales** : rameaux cardiaques, trachéaux, œsophagiens, pharyngés et thyroïdiens
+- **Musculaires** : pour le muscle constricteur inférieur du pharynx
+- **Anastomotiques** : avec le sympathique, le nerf laryngé supérieur (anse de Galien) et le récurrent controlatéral
 
-### V. SYSTÉMATISATION
+## V. SYSTÉMATISATION
 
-3 types de filets
+3 types de fibres :
 
-- ==Moteurs== pour l’hémi-larynx gauche
-- ==Sensitifs== pour l’œsophage et la trachée
-- ==Sympathiques== intervenant dans la vasomotricité laryngo-trachéale et la tonicité de la corde vocale
+- ==Motrices== : muscles de l'hémi-larynx homolatéral
+- ==Sensitives== : muqueuse sous-glottique, trachée et œsophage
+- ==Végétatives== : vasomotricité laryngo-trachéale et tonicité de la corde vocale
 
-### VI. EXPLORATION (cf. NLD)
+## VI. EXPLORATION – APPLICATIONS
+
+### 1. Exploration
+- **Clinique** : voix (dysphonie, voix bitonale), dyspnée, fausses routes
+- **Laryngoscopie** (indirecte au miroir, ou nasofibroscopie) : immobilité de la corde vocale du côté atteint
+- **Imagerie** : TDM cervico-thoracique, pour rechercher une cause tout au long du trajet (thyroïde, œsophage, médiastin, poumon, crosse de l'aorte)
+
+### 2. Applications
+- **Paralysie récurrentielle** : plus fréquente à gauche, en raison du long trajet thoracique ; causes : chirurgie thyroïdienne (première cause), cancers (thyroïde, œsophage, poumon), adénopathies médiastinales (tuberculose), rétrécissement mitral, anévrisme de l'aorte
+- **Chirurgie thyroïdienne** : laryngoscopie avant l'intervention (état de référence) et après ; repérage systématique du nerf
+- **Dysphonie** : chez l'adulte, une dysphonie de plus de 3 semaines impose une laryngoscopie
+
+@@explications
+## L'idée en mots simples
+Le vague descend dans le thorax ; en chemin, il lâche un nerf qui fait demi-tour sous une artère et remonte vers le larynx. À droite, le demi-tour se fait sous l'artère subclavière ; à gauche, plus bas, sous la crosse de l'aorte.
+
+## Pourquoi c'est le gauche qui se paralyse le plus souvent
+Son trajet est plus long et passe dans le thorax, au contact de l'aorte, des ganglions et de la bronche gauche. Un cancer bronchique ou une grosse oreillette peuvent l'écraser.
+
+## Le muscle à retenir
+Le crico-aryténoïdien postérieur est le seul muscle qui ouvre la glotte. Paralysie bilatérale = cordes fermées = asphyxie.
+
+## Les pièges
+- Le crico-thyroïdien dépend du nerf laryngé supérieur, pas du récurrent.
+- Avant une thyroïdectomie, on examine les cordes vocales pour avoir un état de référence.
+- Une dysphonie de plus de trois semaines chez un adulte impose une laryngoscopie.
+
+## Lien avec tes cours
+L2 S4 · Neuro-anatomie : « Thyroïde » ; D1 S12 · ORL : « Diagnostic d'une dysphonie », « Diagnostic d'une dyspnée laryngée ».
