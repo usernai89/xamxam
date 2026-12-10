@@ -1,12 +1,12 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M2 N1 HEMORRAGIES MENINGEES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M2 N1 HEMORRAGIES MENINGEES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
   1. Définition
   2. Intérêt
 II. SIGNES
-  A. TDD : HM par rupture d’anévrisme IC dans sa forme typique
+  A. TDD : HM par rupture d'anévrisme intracrânien dans sa forme typique
     1. Signes cliniques
     2. Signes paracliniques
     3. Évolution et pronostic
@@ -16,12 +16,12 @@ II. SIGNES
 III. DIAGNOSTIC
   1. Diagnostic positif
   2. Diagnostic différentiel
-  3. Diagnostic étiologique : Cf. formes étiologiques
+  3. Diagnostic étiologique : cf. formes étiologiques
 IV. TRAITEMENT
   1. Buts
   2. Moyens
     2.1. Médicaux
-    2.2. Chirurgicaux
+    2.2. Chirurgicaux et endovasculaires
   3. Indications
 
 @@lecon
@@ -29,48 +29,49 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-Irruption brutale spontanée de sang dans les espaces sous arachnoïdiens
+Irruption brutale et spontanée (non traumatique) de sang dans les ==espaces sous-arachnoïdiens== ; due dans 85 % des cas à la ==rupture d'un anévrisme intracrânien==.
 
 ### 2. Intérêt
-- **Épidémiologique** : urgence médico chirurgicale relativement fréquente mais sous-évaluée en Afrique
+- **Épidémiologique** : urgence médico-chirurgicale relativement fréquente, mais sous-évaluée en Afrique (accès limité au scanner et à l'angiographie)
 - **Diagnostique**
-  - Étiologies dominées par les ruptures d’anévrysmes intracrâniens
-  - Apport de la neuro-imagerie : TDM, angiographie
-- **Pronostique** : pathologie grave mettant en jeu le PV (mortalité élevée), et le PF
-- **Thérapeutique** : techniques endovasculaires +++
+  - Étiologies dominées par les ruptures d'anévrismes intracrâniens
+  - Apport de la neuro-imagerie : ==TDM== sans injection, angio-TDM, angiographie
+- **Pronostique** : grave : engage le PV (mortalité de 30 à 40 %, dont une partie avant l'hôpital) et le PF (séquelles)
+- **Thérapeutique** : exclusion précoce de l'anévrisme, de préférence par voie ==endovasculaire== +++ ; prévention du vasospasme
 
 ## II. SIGNES
 
-### A. TDD : HM par rupture d’anévrisme IC dans sa forme typique
+### A. TDD : HM par rupture d'anévrisme intracrânien dans sa forme typique
 
 #### 1. Signes cliniques
 - **Signes fonctionnels**
-  - **Céphalées+++** : maitre symptôme
-    - Mode de début : céphalées inhabituelles (sensation d’explosion du crâne) d’apparition brutale ++++ (coup de tonnerre dans un ciel serein)
-    - Circonstances déclenchantes : efforts ± violents, parfois spontanées au repos
+  - ==Céphalée== +++ : maître symptôme
+    - Mode de début : céphalée inhabituelle (sensation d'explosion du crâne), d'apparition ==brutale== ++++ (« coup de tonnerre dans un ciel serein »)
+    - Circonstances déclenchantes : effort plus ou moins violent, parfois au repos
     - Type : coup de poignard
-    - Intensité : très intenses et d’emblée maximale
-    - Siège & irradiations : occipitale puis diffuses, irradiant vers la nuque
+    - Intensité : très intense, d'emblée maximale
+    - Siège et irradiations : occipitale puis diffuse, irradiant vers la nuque
     - Facteurs aggravants : changements de position
-    - Facteurs calmants : peu ou pas calmées par les antalgiques usuels
+    - Facteurs calmants : peu ou pas calmée par les antalgiques usuels
+  - ==Nausées et/ou vomissements== faciles, en jet, ne calmant pas la céphalée
+  - Photophobie, phonophobie
+  - Parfois perte de connaissance initiale, crise convulsive
 
 → **Toute céphalée brutale et intense doit faire suspecter une HM**
 
-  - ==Nausées et/ou vomissements== faciles en jet ne calmant pas les céphalées
-  - **Photophobie/ phonophobie**
-- **Signes généraux** : absence de fièvre, apprécier l’EG et prendre les constantes pour appréciation des fonctions végétatives
+- **Signes généraux** : ==pas de fièvre== au début (fébricule possible après 24–48 h) ; apprécier l'état général, prendre les constantes (fonctions végétatives)
 - **Signes physiques**
-  - **Syndrome méningé franc, éclatant, et apyrétique**
-    - **Hyperesthésie cutanée/ raie méningitique de Trousseau**
-    - ==Contracture méningée== évidente à l’inspection avec attitude en chien de fusil ou discrète et mise en évidence par 3 signes
-      - **Raideur de la nuque** : la tentative de flexion de la tête est limitée par une contracture intense et douloureuse des muscles du cou
-      - **Signe de Brudzinski** : patient couché en décubitus dorsal, la flexion forcée de la nuque entraine une douleur lombaire et une flexion des MI
-      - **Signe de Kernig** : patient couché en décubitus dorsal, d’une main on empaume les deux talons, de l’autre s’oppose à la flexion des genoux, la tentative de ramener les 2 talons à la verticale provoque une douleur lombaire et flexion des jambes sur les cuisses
-  - **Troubles de la vigilance** : variable allant d’un syndrome confusionnel ou agitation au coma : évaluation par le score de Glasgow
-  - **Examen neurologique complet** : recherche de signes d’irritation pyramidale (Babinski, réflexes vifs), des SLN, troubles langage, champ visuel, examen des nerfs crâniens (paralysie du III)
-  - **Examen clinique sera complet** : en insistant sur l’examen ophtalmologique (FO), cardiovasculaire, pulmonaire
+  - **Syndrome méningé franc et apyrétique** (la raideur peut manquer dans les toutes premières heures)
+    - Hyperesthésie cutanée, raie méningitique de Trousseau
+    - ==Contracture méningée==, évidente à l'inspection (attitude en chien de fusil) ou discrète et mise en évidence par 3 signes
+      - ==Raideur de la nuque== : la flexion de la tête est limitée par une contracture intense et douloureuse des muscles du cou
+      - ==Signe de Brudzinski== : patient en décubitus dorsal, la flexion forcée de la nuque entraîne une flexion des membres inférieurs
+      - ==Signe de Kernig== : patient en décubitus dorsal, la tentative de flexion des cuisses sur le bassin, genoux tendus, provoque une douleur lombaire et une flexion des genoux
+  - **Troubles de la vigilance** : variables, de la confusion ou de l'agitation au coma : ==score de Glasgow==
+  - **Examen neurologique complet** : signes d'irritation pyramidale (Babinski, réflexes vifs), signes de localisation, troubles du langage, champ visuel, nerfs crâniens : ==paralysie du III== (anévrisme de la communicante postérieure)
+  - **Examen complet** : examen ophtalmologique (FO : hémorragies rétiniennes), cardiovasculaire, pulmonaire
 
-**À l’issue de l’examen déterminer un score de sévérité clinique**
+**À l'issue de l'examen, déterminer un score de sévérité clinique**
 
 **Échelle internationale WFNS**
 
@@ -82,140 +83,164 @@ Irruption brutale spontanée de sang dans les espaces sous arachnoïdiens
 | IV | 12-7 | Présent ou absent |
 | V | 6-3 | Présent ou absent |
 
-**Grade de Hunt et Hess**
+**Grades de Hunt et Hess**
 
-  - **Grade 0** : anévrisme non rompu
-  - **Grade 1** : Asymptomatique ou céphalée minime
-  - **Grade 2** : céphalée modérée à sévère, raideur de la nuque
-  - **Grade 3** : Déficit focal minime, confusion, somnolence
-  - **Grade 4** : Coma léger, déficit focal, troubles végétatifs
-  - **Grade 5** : Coma avec signes de décérébration
+- **Grade 0** : anévrisme non rompu
+- **Grade 1** : asymptomatique ou céphalée minime
+- **Grade 2** : céphalée modérée à sévère, raideur de la nuque
+- **Grade 3** : déficit focal minime, confusion, somnolence
+- **Grade 4** : coma léger, déficit focal, troubles végétatifs
+- **Grade 5** : coma avec signes de décérébration
 
 **CAT en urgence**
 
-    - Hospitalisation en neurochirurgie
-    - TTT sédatif en urgence (ATG + anxiolytique)
-    - TDM en urgence
+- Hospitalisation en neurochirurgie ou en réanimation
+- Traitement sédatif en urgence (antalgique + anxiolytique) ; pas d'aspirine ni d'anticoagulant
+- Contrôle tensionnel (PAS < 160 mmHg jusqu'à l'exclusion de l'anévrisme)
+- ==TDM cérébrale en urgence==
 
 #### 2. Signes paracliniques
 
 ##### 2.1. À visée diagnostique
-- **TDM cérébrale**
-  - En urgence sans injection de produit de contraste, c’est l’examen de 1ère intention et de référence pour affirmer l’HSA : montre une ==hyperdensité spontanée sous arachnoïdienne==
-
-**À l’issue donner un score de sévérité par l’échelle scanographique de Fischer**
-
-  - **Grade 1** : absence de sang
-  - **Grade 2** : dépôts < 1mm d’épaisseur
-  - **Grade 3** : dépôts > 1mm d’épaisseur
-  - **Grade 4** : hématome parenchymateux ou hémorragie ventriculaire
-- **Ponction Lombaire** : examen de 2ème intention à faire si suspicion d’HM avec TDM normale ; PL doit se faire en dehors de toute contre-indication (FO préalable si TDM non réalisée)
-  - **Macroscopiquement** : liquide hypertendu uniformément rose ou rouge aux 3 tubes de prélèvements, incoagulable, surnageant clair et limpide au début, puis xanthochromique plus tard
-  - **Cytologie** : érythrocytes élevés dans le LCR
+- ==TDM cérébrale sans injection== en urgence : examen de 1ère intention et de référence pour affirmer l'HM : ==hyperdensité spontanée des espaces sous-arachnoïdiens== (citernes, sillons, vallées sylviennes) ; très sensible dans les 6 premières heures, puis de moins en moins ; recherche une hydrocéphalie, un hématome
+  - Score de sévérité scanographique de ==Fisher== :
+    - **Grade 1** : absence de sang visible
+    - **Grade 2** : dépôts de moins de 1 mm d'épaisseur
+    - **Grade 3** : dépôts de plus de 1 mm d'épaisseur
+    - **Grade 4** : hématome intraparenchymateux ou hémorragie intraventriculaire
+- ==Ponction lombaire== : examen de 2e intention si l'HM est suspectée et la TDM normale ; en l'absence de contre-indication (après l'imagerie)
+  - **Macroscopie** : liquide hypertendu, ==uniformément rose ou rouge dans les 3 tubes==, incoagulable ; surnageant clair au début, puis ==xanthochromique== (après 12 heures)
+  - **Cytologie** : nombreuses hématies
   - **Biochimie** : hyperprotéinorachie
 
 ##### 2.2. À visée étiologique
-- **Artériographie des 4 axes** : gold standard pour la confirmation de rupture d’anévrysme, met en évidence l’anévrisme sous forme d’une image d’addition et précise son siège, son volume, ses rapports
-- **Angio TDM cérébrale** : trouve également son intérêt dans la recherche étiologique
-- ==Angio IRM== ± (si contre-indication angio-TDM)
+- ==Angio-TDM cérébrale== : en pratique en 1ère intention, souvent dans la foulée du scanner
+- ==Artériographie cérébrale des 4 axes== : gold standard : l'anévrisme apparaît comme une image d'addition ; précise son siège, son volume, son collet, ses rapports ; permet le traitement endovasculaire dans le même temps ; à répéter si elle est normale
+- **Angio-IRM** : si l'angio-TDM est contre-indiquée
 
 ##### 2.3. Pour évaluer le retentissement
 
-NFS, ionogramme sanguin, glycémie à jeun, doppler transcrânien
+NFS, ionogramme sanguin (natrémie), glycémie, ECG et troponine (atteinte cardiaque), ==doppler transcrânien== (vasospasme)
 
 #### 3. Évolution et pronostic
 
 ##### 3.1. Éléments de surveillance
-- **Clinique** : céphalées, vomissements, constantes, syndrome méningée, examen clinique complet : neurologique +++, ophtalmologique, cardio-pulmonaire
-- **Paraclinique** : NFS, IS, TDM
+- **Clinique** : céphalées, vomissements, constantes, conscience (Glasgow), syndrome méningé, examen clinique complet : neurologique +++, ophtalmologique, cardio-pulmonaire
+- **Paraclinique** : NFS, ionogramme (natrémie), doppler transcrânien, TDM
 
 ##### 3.2. Modalités évolutives
 
-Évolution dans l’immédiat imprévisible → intérêt surveillance+++, souvent favorable si prise en charge correcte en milieu spécialisé, mais peut se faire vers les complications
+L'évolution immédiate est imprévisible → surveillance +++ ; souvent favorable si la prise en charge est correcte en milieu spécialisé, mais elle peut se faire vers les complications.
 
 - **Complications neurologiques**
   - **Complications précoces**
 
-|   | Hydrocéphalie aiguë | Vasospasme artériel & ischémie retardée | Resaignement |
+|   | Hydrocéphalie aiguë | Vasospasme artériel et ischémie retardée | Resaignement |
 | --- | --- | --- | --- |
-| Mécanisme | Obstruction des voies d’écoulement ventriculaire du LCR | Vasoconstriction diffuse | Nouvelle rupture de l’anévrysme |
-| Clinique | Aggravation progressive de TC sans SLN, → HTIC+++ | Installation progressive de TC avec SLN (déficit moteur unilatéral) | Aggravation brutale de TC →mortalité élevée |
-| Paraclinique | TDM → dilatation ventriculaire | TDM → zone hypodense, œdème cérébral | TDM → augmentation de l’hémorragie |
+| Délai | Premiers jours | Entre J4 et J14 (pic vers J7–J10) | Surtout les premières 24 h |
+| Mécanisme | Obstruction de l'écoulement du LCR | Vasoconstriction artérielle diffuse | Nouvelle rupture de l'anévrisme |
+| Clinique | Aggravation progressive de la conscience sans signe de localisation → HTIC +++ | Aggravation progressive de la conscience avec signes de localisation (déficit moteur unilatéral) | Aggravation brutale de la conscience → mortalité élevée |
+| Paraclinique | TDM : dilatation ventriculaire | Doppler transcrânien : accélération des vitesses ; TDM : hypodensité ischémique | TDM : augmentation de l'hémorragie |
 
   - **Complications tardives**
-    - **Récidive hémorragique tardive**
-    - ==Hydrocéphalie chronique== (à pression normale) avec triade de Hakim : syndrome démentiel, troubles sphinctériens, troubles de la marche
-    - **Séquelles neurologiques** : déficit moteur, aphasie, épilepsie++
+    - **Récidive hémorragique tardive** (anévrisme non exclu)
+    - ==Hydrocéphalie chronique== (à pression normale) : ==triade d'Adams et Hakim== : troubles de la marche, troubles sphinctériens, troubles cognitifs (syndrome démentiel)
+    - **Séquelles neurologiques** : déficit moteur, aphasie, épilepsie ++, troubles cognitifs
 - **Complications extra-neurologiques**
-  - **Ophtalmologique** : syndrome de Terson avec hémorragies rétiniennes, vitréennes
-  - **Troubles métaboliques** : hyponatrémie++ (SIADH), hyperglycémie
-  - **Troubles cardiovasculaires** : TDR
-  - **Pneumologiques** : OAP neurogène
+  - **Ophtalmologique** : ==syndrome de Terson== (hémorragies rétiniennes et vitréennes)
+  - **Troubles métaboliques** : ==hyponatrémie== ++ (SIADH ou perte de sel d'origine cérébrale), hyperglycémie
+  - **Cardiovasculaires** : troubles du rythme, troubles de la repolarisation, sidération myocardique
+  - **Pulmonaires** : OAP neurogénique
 
 ##### 3.3. Facteurs pronostiques
-- État de conscience à l’admission (Glasgow, WFNS)
+- ==État de conscience à l'admission== (Glasgow, grade WFNS)
 - Âge du patient
-- Taille de l’anévrysme
+- Abondance du saignement (Fisher)
+- Taille et siège de l'anévrisme
+- Survenue d'un resaignement ou d'un vasospasme
 
 ### B. Formes cliniques
 
 #### 1. Formes symptomatiques
-- **Formes frustes : épistaxis méninge de Vaquez** : signes cliniques atténués et transitoires pouvant se résumer à une simple céphalée
-- **Formes foudroyantes** : mort subite ou rapide, découverte à l’autopsie
-- **Forme psychique ou pseudo psychiatrique ou pseudo ébrieuse** : syndrome confusionnel ++ sujet âgé ++
+- **Formes frustes : épistaxis méningée de Vaquez** : signes atténués et transitoires, parfois une simple céphalée inhabituelle (« ==céphalée sentinelle== »), qui précède souvent une rupture grave : ne pas la méconnaître
+- **Formes foudroyantes** : mort subite ou rapide, découverte à l'autopsie
+- **Formes psychiques, pseudo-psychiatriques ou pseudo-ébrieuses** : syndrome confusionnel ++, sujet âgé ++
+- **Formes comateuses d'emblée**
 
 #### 2. Formes étiologiques
-- MAV cérébrales et angiome
-- Troubles de l’hémostase, ATC, hémopathies : drépanocytose, hémophilie
+- **Anévrismes** : facteurs favorisants : HTA, tabac, alcool, polykystose rénale, ATCD familiaux ; anévrismes mycotiques de l'endocardite infectieuse
+- Malformations artérioveineuses (MAV) cérébrales, angiomes
+- **HM périmésencéphalique non anévrismale** : sang limité autour du tronc cérébral, angiographie normale, bon pronostic
+- Troubles de l'hémostase : anticoagulants, hémopathies (drépanocytose, hémophilie)
+- Dissection artérielle intracrânienne, thrombose veineuse cérébrale, syndrome de vasoconstriction cérébrale réversible (céphalées en coup de tonnerre récidivantes, post-partum, cannabis)
 - Encéphalopathie hypertensive
 - Tumeur cérébrale hémorragique
-- Traumatiques : traumatismes crâniens
-- Post chirurgicale
+- Traumatismes crâniens (HM traumatique)
+- Post-chirurgicales
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
-- **Clinique** : syndrome méningé + céphalées intenses d’apparition brutale
-- **Paraclinique** : hyperdensité spontanée des espaces sous arachnoïdiens à la TDM, liquide hypertendu uniformément rouge aux 3 tubes à la PL
+- **Clinique** : ==céphalée intense d'apparition brutale== + syndrome méningé apyrétique
+- **Paraclinique** : hyperdensité spontanée des espaces sous-arachnoïdiens à la TDM ; à défaut, liquide hypertendu uniformément rouge dans les 3 tubes, incoagulable, à la PL
 
 ### 2. Diagnostic différentiel
-- **Méningite infectieuse** : fièvre ++, PL ramène un liquide trouble ou franchement purulent, ou clair, la culture isole le germe
-- **Crise de migraine** : constitue rarement évènement initial hyper-aiguë
-- **Suppuration intracrânienne** : triade de Bergman, TDM montre la lésion
-- **Thrombophlébite cérébrale** : hyperdensité spontanée du sinus
-- **PL traumatique** : LCR normo tendu de moins en moins sanglant au fur et à mesure du recueil et coagulant
+- **Méningite infectieuse** : fièvre ++ (peut manquer chez le sujet âgé) ; PL : liquide trouble ou purulent, ou clair ; la culture isole le germe
+- **Crise de migraine** : rarement un événement hyperaigu inaugural ; ATCD de crises semblables
+- **Suppuration intracrânienne** : triade de Bergmann ; la TDM montre la lésion
+- **Thrombophlébite cérébrale** : hyperdensité spontanée du sinus, signe du delta à l'injection
+- **Hématome intracérébral, AVC du cervelet**
+- **Syndrome de vasoconstriction cérébrale réversible**
+- **PL traumatique** : LCR normotendu, de moins en moins sanglant d'un tube à l'autre, qui coagule ; surnageant clair
 
-### 3. Diagnostic étiologique : Cf. formes étiologiques
+### 3. Diagnostic étiologique : cf. formes étiologiques
 
 ## IV. TRAITEMENT
 
 ### 1. Buts
 - Soulager le patient
-- Supprimer la cause du saignement pour assurer la survie
-- Éviter/ Traiter les complications
+- Exclure la cause du saignement (anévrisme) pour éviter le resaignement et assurer la survie
+- Éviter et traiter les complications (hydrocéphalie, vasospasme)
 
 ### 2. Moyens
 
 #### 2.1. Médicaux
-- **Hospitalisation avec mise en condition** : chambre calme sans bruit, peu de lumière en neuro chirurgie, arrêt traitement ATC ou antiagrégant
-- **Mesures de réanimation car PV engagé** : VVP, libération des VAS, alimentation parentérale, nursing (prévention d’escarres, soins de bouche, des yeux)
+- **Hospitalisation avec mise en condition** : en neurochirurgie ou en réanimation, chambre calme, peu éclairée ; ==arrêt et antagonisation des anticoagulants==, arrêt des antiagrégants
+- **Mesures de réanimation** (PV engagé) : VVP, liberté des voies aériennes (intubation si Glasgow ≤ 8), apports hydro-électrolytiques et nutrition adaptés (normovolémie, pas de restriction hydrique), nursing (prévention des escarres, soins de bouche et des yeux)
 - **Traitement médicamenteux**
-  - Antalgique : paracétamol (éviter salicylés et AINS, ainsi que les morphiniques)
+  - Antalgique : ==paracétamol== ; morphinique à petite dose si besoin (prudence : il gêne l'évaluation de la conscience) ; ==ni aspirine ni AINS==
   - Sédatifs : anxiolytiques (diazépam)
-  - Laxatifs
-  - Prévention du spasme par nimodipine
-  - IPP pour prévention de l’ulcère de stress
-  - Traitement anti épileptique systématique (dépakine)
-  - Prévention des ACSOS
+  - Laxatifs (éviter les efforts de poussée)
+  - ==Nimodipine per os== (60 mg toutes les 4 h pendant 21 jours) : prévention du vasospasme et de l'ischémie retardée
+  - IPP : prévention de l'ulcère de stress
+  - Antiépileptique (valproate de sodium = Dépakine, lévétiracétam) en cas de crise ; pas de prophylaxie systématique prolongée
+  - Prévention des ==ACSOS== : hypoxie, hypotension, hypercapnie, hyperthermie, hypo- et hyperglycémie, hyponatrémie
 
-#### 2.2. Chirurgicaux
-- **Exclusion anévrysme** : pose d’un clip non ferromagnétique au niveau du collet, ou ligature du collet de l’anévrysme
-- **Traitement endovasculaire** : exclusion de l’anévrysme à l’aide d’un ballonnet gonflable ou micro-coïls
+#### 2.2. Chirurgicaux et endovasculaires
+- **Exclusion chirurgicale de l'anévrisme** : pose d'un ==clip== non ferromagnétique sur le collet
+- ==Traitement endovasculaire== : exclusion de l'anévrisme par ==coils== (microspires), avec au besoin un ballon ou un stent
+- **Dérivation du LCR** : dérivation ventriculaire externe (DVE), dérivation ventriculo-péritonéale
 
 ### 3. Indications
-- **Hospitalisation + Mise en condition + traitement médical**
-- **Traitement de l’anévrisme** : intervention précoce (48h-72h) de l’anévrisme grade I, II, III, sinon retardée l’intervention au-delà de J10 pour grade IV
+- **Hospitalisation + mise en condition + traitement médical** chez tous
+- **Exclusion de l'anévrisme** ==le plus tôt possible== (dans les 24 à 72 h), quel que soit le grade si le patient est récupérable ; ==embolisation par coils== en 1ère intention quand l'anatomie le permet, chirurgie sinon (ou en cas d'hématome compressif à évacuer)
 - **Traitement des complications**
-  - **Hydrocéphalie** : drainage du LCR
-  - **Vasospasme / Ischémie cérébrale** : remplissage vasculaire, antagonistes calciques (nimodipine)
-  - **Resaignement** : exclusion en urgence de l’anévrysme
+  - **Hydrocéphalie aiguë** : ==DVE== en urgence
+  - **Vasospasme / ischémie cérébrale retardée** : nimodipine (en prévention), normovolémie, hypertension artérielle induite, angioplastie ou vasodilatateurs intra-artériels si échec
+  - **Resaignement** : exclusion de l'anévrisme en urgence
+  - **Hyponatrémie** : apports de sel (sérum salé), fludrocortisone ; pas de restriction hydrique
+
+@@explications
+## L'idée en mots simples
+Une petite poche fragile sur une artère du cerveau (anévrisme) éclate : le sang se répand autour du cerveau. Le malade décrit un coup de massue dans la tête, la pire douleur de sa vie, puis vomit et a la nuque raide.
+
+## Méningite ou hémorragie ?
+Méningite : fièvre dès le début, installation en heures. Hémorragie : début en une seconde, pas de fièvre au départ.
+
+## Les pièges
+- Un scanner normal n'élimine pas l'hémorragie : ponction lombaire.
+- Ponction traumatique : le sang s'éclaircit d'un tube à l'autre ; hémorragie méningée : les trois tubes sont pareils.
+- Le danger revient vers le 4e-14e jour : le spasme des artères (nimodipine).
+
+## Lien avec tes cours
+M2 S9 · Neurochirurgie : « Hémorragies méningées » ; M2 S9 · Imagerie : « AVC hémorragiques » ; L3 S5 · Sémiologie neurologique : « Syndrome méningé – ponction lombaire ».
