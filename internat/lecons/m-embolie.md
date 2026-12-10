@@ -1,5 +1,5 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M1 P EMBOLIES PULMONAIRES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M1 P EMBOLIES PULMONAIRES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
@@ -11,6 +11,8 @@ II. SIGNES
     2. Paraclinique
     3. Évolution
   B. Formes cliniques
+    1. Formes selon le risque (stratification ESC)
+    2. Formes selon le terrain
 III. DIAGNOSTIC
   1. Diagnostic positif
   2. Diagnostic différentiel
@@ -27,13 +29,13 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-Oblitération brusque, partielle ou totale du tronc ou d’une des branches de l’artère pulmonaire par un embole (le plus souvent caillot fibrino-cruorique)
+Oblitération brusque, partielle ou totale, du tronc ou d'une branche de l'artère pulmonaire par un embole, le plus souvent un ==caillot fibrino-cruorique== venu d'une ==thrombose veineuse profonde== (TVP) des membres inférieurs : EP et TVP forment la ==maladie thromboembolique veineuse (MTEV)==.
 
 ### 2. Intérêt
-- **Épidémiologique** : ==urgence médicale diagnostique et thérapeutique== posant un PSP par sa fréquence (3ème pathologie cardio-vasculaire aiguë) et sa mortalité
-- **Diagnostique** : polymorphisme clinique : « ==grand mystificateur== » → difficulté diagnostique, cependant diagnostic révolutionné par l’angio-TDM thoracique multibarettes
-- **Pronostique** : pronostic imprévisible, grave pouvant engager le PV
-- **Thérapeutique** : progrès thérapeutiques : nouveaux anticoagulants (AOD), thrombolytiques / prévention +++
+- **Épidémiologique** : ==urgence médicale diagnostique et thérapeutique== ; PSP par sa fréquence (3e pathologie cardiovasculaire aiguë après l'infarctus et l'AVC) et sa mortalité ; dans nos pays, souvent sous-diagnostiquée (accès limité à l'angioscanner), fréquente dans le post-partum
+- **Diagnostique** : polymorphisme clinique : « ==grand mystificateur== » ; diagnostic facilité par les scores de probabilité, les D-dimères et l'==angio-TDM thoracique== multibarrette
+- **Pronostique** : imprévisible, peut engager le PV ; dépend de l'==état hémodynamique== et du ==retentissement sur le ventricule droit==
+- **Thérapeutique** : anticoagulants oraux directs (AOD), thrombolyse dans les formes graves ; prévention +++
 
 ## II. SIGNES
 
@@ -42,162 +44,184 @@ Oblitération brusque, partielle ou totale du tronc ou d’une des branches de l
 #### 1. Clinique
 
 ##### 1.1. Signes fonctionnels
-- **Dyspnée** : à début brusque, spontanée, à type de polypnée à chiffrer, s’aggravant progressivement, contrastant avec un examen clinique souvent normal
-- **Douleur thoracique** : spontanée et prolongée, de siège variable : le plus souvent latéro ou basithoracique, parfois rétrosternale constrictrice, irradiant peu, d’intensité variable : intense à type de coup de poignard, parfois limitée à un point de côté, accentuée par la toux, l’inspiration profonde, les mouvements
-- **Toux** : sèche, quinteuse, et douloureuse (pénible)
+- **Dyspnée** : à début brusque, spontanée, à type de polypnée à chiffrer, contrastant avec un examen pulmonaire souvent normal
+- **Douleur thoracique** : spontanée et prolongée, de siège variable : le plus souvent latéro- ou basithoracique, parfois rétrosternale constrictive, irradiant peu ; d'intensité variable (coup de poignard, ou simple point de côté) ; majorée par la toux, l'inspiration profonde, les mouvements
+- **Toux** : sèche, quinteuse, douloureuse ; parfois ==crachats hémoptoïques==
+- Parfois malaise ou ==syncope==
 
 ##### 1.2. Signes généraux
 - Angoisse avec sensation de mort imminente
-- Fébricule retardé, Pouls accéléré, dissocié avec la température (pouls de Malher)
+- Fébricule retardé ; pouls accéléré, dissocié de la température (==pouls grimpant de Mahler==)
 - Polypnée (FR > 20 cycles/min)
-- Désaturation en oxygène (↓ SpO2 : < 90 %)
-- TA normale pour l’EP à risque intermédiaire
+- Désaturation en oxygène (SpO2 < 90 %)
+- TA normale (EP à risque intermédiaire)
 
 ##### 1.3. Signes physiques
-- L’examen physique doit être précis sans trop mobiliser le patient, l’examen est souvent pauvre, la tachycardie peut être le seul signe, l’examen de l’appareil respiratoire étant le plus souvent normal, cette discordance entre les symptômes respiratoires bruyants, et l’examen pulmonaire souvent normal doit faire évoquer le diagnostic
-- L’examen est toutefois complet : toujours rechercher des signes d’HTAP, d’ICD, rechercher également des signes de phlébites des MI (examen bilatéral et comparatif), les touchers pelviens sont systématiques (TV, TR)
+- L'examen, mené sans trop mobiliser le patient, est souvent pauvre : la ==tachycardie== peut être le seul signe ; la ==discordance== entre des symptômes respiratoires bruyants et un examen pulmonaire normal doit faire évoquer le diagnostic
+- L'examen reste complet : signes d'HTAP et d'==insuffisance cardiaque droite== (turgescence jugulaire, reflux hépato-jugulaire, éclat de B2 au foyer pulmonaire), signes de ==phlébite== des membres inférieurs (examen bilatéral et comparatif), touchers pelviens (TV, TR)
 
-**NB** : Au terme de l’examen clinique, estimation diagnostique par les scores de probabilité clinique comme celui de ==WELLS==, ou de ==GENEVE modifié==
+**NB** : au terme de l'examen, estimer la ==probabilité clinique== par le score de ==Wells== ou de ==Genève révisé== :
 
-  - **Si forte probabilité clinique** : faire directement l’angio-TDM thoracique
-  - **Si probabilité clinique intermédiaire ou faible** : faire les D-Dimères d’abord, si positif → angio-TDM
+- **Probabilité forte** : angio-TDM thoracique directement
+- **Probabilité faible ou intermédiaire** : ==D-dimères== d'abord ; positifs → angio-TDM ; négatifs → EP écartée
+- **Patient instable** : échocardiographie au lit en urgence (dilatation du VD), angio-TDM dès que l'état le permet
 
 #### 2. Paraclinique
 
 ##### 2.1. Biologie
-- **GDS** : hypoxémie, hypocapnie, et alcalose respiratoire avec ==effet shunt== (PaO2 + PaCO2 < 120 mmHg), parfois normale
-- **Dosage des D-Dimères** : indiqué si probabilité clinique faible ou intermédiaire, très sensible mais peu spécifique (excellente valeur prédictive négative), positive si > 500 ng/ mL, sinon négative et → élimination EP dans 95% des cas
-- **Dosages enzymatiques** : [CPK, LDH, Troponine I ou T, BNP et NT-pro BNP] ↑
+- **GDS** : hypoxémie, hypocapnie, alcalose respiratoire avec ==effet shunt== (PaO2 + PaCO2 < 120 mmHg) ; parfois normaux
+- **D-dimères** : seulement si la probabilité clinique est faible ou intermédiaire ; très sensibles mais peu spécifiques (excellente ==valeur prédictive négative==) ; négatifs si < 500 ng/mL (après 50 ans : seuil ajusté à l'âge, âge × 10 ng/mL), ils ==excluent l'EP== ; positifs, ils ne prouvent rien
+- **Marqueurs pronostiques** : ==troponine== I ou T, ==BNP ou NT-proBNP== : élevés = souffrance du VD
+- **Bilan avant traitement** : NFS-plaquettes, TP, TCA, créatininémie (DFG)
 
 ##### 2.2. Imagerie
-- **Examens d’orientation**
-  - ==Radiographie thoracique== (au lit du malade), elle est souvent normale
-    - **Signes en rapport avec l’obstruction de l’AP**
-      - ==Signe de== ==Westermarck== : hyperclarté parenchymateuse
-      - ==Signe de== ==Fleishner== : grosse artère pulmonaire amputée
-    - **Signes en rapport avec la bronchoconstriction**
-      - ==Signe de== ==Zweifel== : ascension de la coupole diaphragmatique du côté embolisé
-      - **Atélectasie en bande**
-  - **ECG** : peut-être normale, les signes sont inconstants et fugaces, le caractère récent est évocateur
+- **Examens d'orientation**
+  - ==Radiographie thoracique== (au lit du malade), souvent normale ; elle aide surtout à écarter un autre diagnostic
+    - **Signes liés à l'obstruction artérielle**
+      - ==Signe de Westermark== : hyperclarté parenchymateuse
+      - ==Signe de Fleischner== : grosse artère pulmonaire amputée
+    - **Signes liés à la bronchoconstriction**
+      - ==Signe de Zweifel== : ascension de la coupole diaphragmatique du côté embolisé
+      - **Atélectasies en bande**
+  - **ECG** : peut être normal ; signes inconstants et fugaces, évocateurs s'ils sont récents
     - **Tachycardie sinusale** : signe le plus fréquent
     - **HAD**
-    - **Signes de souffrance ventriculaire droite** : déviation axiale droite avec aspect S1Q3T3 (signe de ==MacGINN et WHITE==), BBD complet ou incomplet, ondes T négatives d’ischémie sous-épicardique en V1 V2 V3
-- **Examens de confirmation ou d’infirmation**
-  - **Angio-TDM thoracique multibarettes** : devenu l’examen de référence : sensible et spécifique : montre le caillot artériel pulmonaire sous forme d’un défect endoluminal (lacune entourée par le PDC)
-  - ==Angiographie== méthode de référence selon la littérature scientifique : montre
-    - **Signe direct** : défect endoluminal (arrêt cupuliforme du produit de contraste)
-    - **Signe indirect** : hypoperfusion d’aval quantifiée par l’index de Miller (qui associe un score d’obstruction des branches de l’AP et un score perfusionnel à chaque segment ou lobe pulmonaire)
-  - **Scintigraphie pulmonaire de ventilation/ perfusion (SPECT-CT)** : non invasive
-    - Si normale, élimine le diagnostic d’EP (très sensible mais peu spécifique)
-    - Le défaut de perfusion sans anomalie de ventilation ou sans anomalie parenchymateuse est le signe caractéristique de l’EP +++
+    - **Signes de souffrance ventriculaire droite** : déviation axiale droite, aspect ==S1Q3T3== (signe de ==McGinn et White==), BBD complet ou incomplet, ondes T négatives de V1 à V3
+- **Examens de confirmation**
+  - ==Angio-TDM thoracique multibarrette== : examen de ==première intention==, sensible et spécifique : caillot sous forme d'une lacune endoluminale entourée de produit de contraste ; évalue aussi le VD (rapport VD/VG > 1)
+  - **Scintigraphie pulmonaire de ventilation-perfusion** : non invasive, sans produit iodé (insuffisance rénale, allergie, grossesse)
+    - Normale, elle ==élimine l'EP== (très sensible, peu spécifique)
+    - Signe caractéristique : ==défaut de perfusion sans anomalie de ventilation== ni du parenchyme
+  - **Angiographie pulmonaire** : ancienne méthode de référence, invasive, presque abandonnée ; signe direct : lacune ou arrêt cupuliforme du produit de contraste ; signe indirect : hypoperfusion d'aval quantifiée par l'index de Miller
 - **Autres examens**
-  - **Écho-cœur : (ETT)** : évalue le retentissement cardiaque
-  - **Echodoppler des MI (ou phlébographie)** : recherche une thrombophlébite des MI
+  - ==Échocardiographie transthoracique (ETT)== : retentissement sur le VD (dilatation, HTAP) ; examen clé au lit du patient instable
+  - ==Écho-doppler veineux des membres inférieurs== (ou phlébographie) : recherche une TVP ; une ==TVP proximale== chez un patient suspect d'EP suffit à retenir la MTEV
 
 #### 3. Évolution
 
 ##### 3.1. Éléments de surveillance
-- **Clinique** : SF, SG, Constantes (FR, T°, TA, Diurèse), examen clinique répété
-- **Paraclinique** : GDS, ECG, hémostase, Rx thorax, scintigraphie, angiographie
+- **Clinique** : SF, constantes (FR, SpO2, pouls, TA, T°, diurèse), signes de saignement, examen clinique répété
+- **Paraclinique** : GDS, ECG, NFS-plaquettes (sous héparine), TCA ou anti-Xa (HNF), INR (AVK), créatininémie, échocardiographie
 
 ##### 3.2. Modalités évolutives
 
-l’évolution ne se conçoit que sous traitement
+L'évolution ne se conçoit que sous traitement.
 
 - **Favorable** : si traitement bien conduit, avec régression des signes cliniques et électriques
-- ==Défavorable== vers des complications
-  - ==Infarctus pulmonaire de Laennec== ==(alvéolite hémorragique)== : apparait à la 48ème heure avec
-    - **Clinique** : signes initiaux + hémoptysie retardée, noirâtre + signes de condensation pulmonaire avec parfois épanchement pleural homolatéral
-    - **Radio thoracique**
-      - ==Signe ou bosse de== ==Hampton== : opacité parenchymateuse périphérique triangulaire à base pleurale et sommet hilaire
-      - **Épanchement pleural**
-    - **Évolution** : guérison sans séquelles (si traitement approprié), ailleurs, surinfection du foyer d’infarctus → abcédation secondaire
+- ==Défavorable== : complications
+  - ==Infarctus pulmonaire de Laennec== (alvéolite hémorragique) : vers la 48e heure
+    - **Clinique** : hémoptysie retardée, noirâtre ; syndrome de condensation, parfois épanchement pleural homolatéral
+    - **Radiographie** : ==bosse de Hampton== (opacité périphérique triangulaire à base pleurale et sommet hilaire), épanchement pleural
+    - **Évolution** : guérison sans séquelles sous traitement ; sinon surinfection → abcédation
   - **Choc**
-  - **Récidives**
-  - **Mort subite** : surtout lié aux récidives
-  - **Cœur pulmonaire chronique** : complication tardive, résultante d’embolies pulmonaires récidivantes
-    - HTAP puis ICD de constitution progressive
-    - Écho-cœur fait le diagnostic
-    - Évolution vers l’ICD irréductible
+  - **Récidives**, ==mort subite== (surtout liée aux récidives)
+  - **Complications du traitement** : hémorragies, thrombopénie induite par l'héparine (TIH)
+  - ==HTP thromboembolique chronique== (cœur pulmonaire chronique post-embolique) : complication tardive, rare ; dyspnée qui persiste au-delà de 3 mois ; HTAP puis insuffisance cardiaque droite progressive ; diagnostic par scintigraphie de ventilation-perfusion, échocardiographie et cathétérisme cardiaque droit
 
 ### B. Formes cliniques
 
-**Le score PESI permet la stratification du risque**
-
-- **Embolie pulmonaire à haut risque**
-  - Tableau d’insuffisance respiratoire aigüe avec dyspnée sévère + signes de lutte ventilatoire + cyanose
-  - CCV (hypotension artérielle +++, pouls filant) voire choc ; syncope
+#### 1. Formes selon le risque (stratification ESC)
+- **EP à haut risque** : ==instabilité hémodynamique== : arrêt cardiaque, choc (PAS < 90 mmHg malgré le remplissage, avec hypoperfusion), ou hypotension persistante (PAS < 90 mmHg ou chute ≥ 40 mmHg pendant plus de 15 min)
+  - Insuffisance respiratoire aiguë : dyspnée sévère, signes de lutte, cyanose
+  - Pouls filant, syncope
   - Défaillance cardiaque droite aiguë
-- **Embolie pulmonaire à risque faible**
-  - Symptomatologie fruste : point de côté fugace
-  - Retard diagnostique et thérapeutique
+- **EP à risque intermédiaire** : hémodynamique stable, score ==PESI== classe III à V (ou sPESI ≥ 1)
+  - **Intermédiaire-haut** : ==dysfonction du VD== (ETT ou TDM) ==et== troponine élevée
+  - **Intermédiaire-bas** : un seul de ces 2 signes, ou aucun
+- **EP à risque faible** (PESI I–II, sPESI = 0) : symptomatologie fruste (point de côté fugace) ; retard diagnostique ; traitement ambulatoire possible
+
+#### 2. Formes selon le terrain
+- **Grossesse et post-partum** : risque accru (césarienne surtout) ; écho-doppler veineux d'abord, puis angio-TDM ou scintigraphie (irradiation faible) ; traitement par ==HBPM== (AVK et AOD contre-indiqués)
+- **Cancer** : EP fréquente, récidivante ; traitement prolongé
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
-- **Argument épidémiologique** : contexte évocateur (ATCDS de phlébite des MI ou pelvienne)
-- **Arguments cliniques**
-  - **Triade clinique** : dyspnée aiguë brutale, douleur aiguë violente, toux + crachats hémoptoïques
-  - **Score de Wells**
-- **Arguments paracliniques** : D-dimères ˃ 500 ng/ml, Angio-TDM/ angiographie, scintigraphie
+- **Contexte** : facteur de risque de MTEV (chirurgie, alitement, post-partum, cancer, ATCD de phlébite)
+- **Clinique** : dyspnée brutale, douleur thoracique, toux ± crachats hémoptoïques, tachycardie ; probabilité clinique (Wells, Genève révisé)
+- **Paraclinique** : ==angio-TDM thoracique== (ou scintigraphie de ventilation-perfusion), ou TVP proximale à l'écho-doppler ; des D-dimères négatifs excluent l'EP si la probabilité n'est pas forte
 
 ### 2. Diagnostic différentiel
 
-devant dyspnée aiguë +/- douleur, éliminer :
+Devant une dyspnée aiguë ± douleur thoracique, éliminer :
 
-- **Infarctus du myocarde** : douleur angineuse + dosage des enzymes cardiaques (troponine+++) + ECG+++ posent le diagnostic
-- **Péricardite aiguë** : dyspnée + toux sèche + douleur précordiale calmée par l’antéflexion, ECG et écho-cœur posent le diagnostic
-- **Dissection de l’aorte** : douleur thoracique, asymétrie des pouls, souffle diastolique d’IAo ; artériographie pose le diagnostic
-- **Crise d’asthme** : terrain d’atopie connu, sibilants francs et bradypnée expiratoire
-- **OAP** : Orthopnée avec dyspnée inspiratoire, toux quinteuse productive avec des crachats mousseux blanchâtre ou rose saumonée ; Radio : aspect en aile de papillon
+- **Infarctus du myocarde** : douleur angineuse ; ECG +++ et troponine
+- **Péricardite aiguë** : douleur précordiale calmée par l'antéflexion, frottement ; ECG et échocardiographie
+- **Dissection aortique** : douleur thoracique migratrice, asymétrie des pouls, souffle diastolique d'IAo ; angio-TDM aortique ou ETO
+- **Pneumothorax** : abolition du murmure vésiculaire, tympanisme ; radiographie
+- **Pneumopathie aiguë** : fièvre, syndrome de condensation ; radiographie
+- **Crise d'asthme** : terrain atopique, sibilants, bradypnée expiratoire
+- **OAP** : orthopnée, crépitants, toux avec crachats mousseux blanchâtres ou rosés ; radiographie : opacités en ailes de papillon
 
 ### 3. Diagnostic étiologique
-- **Embolie fibrino-cruorique** : en provenance d’une phlébite pelvienne ou des MI, ==facteurs de risque de la MTEV +++== (*cf. thrombophlébite*) : triade de Virchow
-- **Embolies gazeuses** : Pénétration ± importante de gaz dans les vaisseaux par certaines plaies ou maladie des caissons chez les plongeurs de profondeur
-- **Embolies graisseuses** : débris de moelle osseuse en cas de fracture et affections augmentant la lipidémie : diabète, éclampsie …
-- ==Embolies néoplasiques== Cancer du sein, rein, estomac…
-- **Embolie amniotique** : post-partum
-- **Thromboses dans les cavités cardiaques**
+- **Embolie fibrino-cruorique** (la plus fréquente) : TVP des membres inférieurs ou pelvienne ; ==triade de Virchow== (stase, lésion pariétale, hypercoagulabilité) ; ==facteurs de risque de la MTEV== +++ (*cf. thrombophlébites*) : chirurgie (orthopédique surtout), immobilisation, cancer, grossesse et post-partum, contraception œstroprogestative, thrombophilie, insuffisance cardiaque, voyages prolongés
+- **Embolie gazeuse** : pénétration de gaz dans les vaisseaux (plaies, cathéters) ou accident de décompression des plongeurs
+- **Embolie graisseuse** : fractures des os longs et du bassin, chirurgie orthopédique ; plus rarement crise drépanocytaire (nécrose médullaire), pancréatite
+- ==Embolie néoplasique== : cancers du sein, du rein, de l'estomac…
+- **Embolie amniotique** : pendant l'accouchement ou le post-partum immédiat
+- **Embolie septique** : endocardite du cœur droit (toxicomanie IV, cathéter)
+- **Thromboses des cavités cardiaques droites**
 
 ## IV. TRAITEMENT
 
 ### 1. Traitement curatif
 
 #### 1.1. Buts
-- Soulager le patient
-- Dissoudre le caillot
-- Éviter/ traiter les complications
+- Assurer la survie (hémodynamique, oxygénation) et soulager le patient
+- ==Désobstruer== l'artère dans les formes graves
+- Empêcher l'extension du caillot et les ==récidives==
+- Éviter et traiter les complications
 
 #### 1.2. Moyens
-- **Médicaux**
-  - Hospitalisation en USI, repos absolu au lit
-  - RAM : oxygénothérapie au masque, macromolécules
-  - **Anticoagulants**
-    - HNF, HBPM, Fondaparinux (arixtra)
-    - AVK (acénocoumarol 4mg) : avec surveillance TP, INR
-    - AOD : rivoraxaban (xarelto), apixaban (eliquis), dabigatran (pradaxa)
-  - **Thrombolytiques** : streptokinase, urokinase, altéplase
-  - **Adjuvants** : antalgiques, diurétiques (furosémide), amines
-- **Instrumentaux** : filtre cave
-- **Chirurgicaux** : embolectomie, thrombectomie
+- **Mesures générales** : hospitalisation (soins intensifs si risque élevé ou intermédiaire-haut) ; le repos strict au lit n'est plus nécessaire une fois l'anticoagulation efficace
+- **Réanimation** : oxygénothérapie ; remplissage prudent (500 mL au plus : le VD est déjà dilaté) ; noradrénaline, dobutamine ; l'intubation expose au collapsus
+- **Anticoagulants**
+  - **Parentéraux** : HNF (IV, adaptée au TCA ou à l'anti-Xa), ==HBPM== (énoxaparine = Lovenox, 100 UI/kg × 2/j SC), fondaparinux (Arixtra, 1 injection SC/j)
+  - **AVK** : acénocoumarol (Sintrom 4 mg), warfarine ; INR cible ==entre 2 et 3==
+  - ==AOD== : rivaroxaban (Xarelto), apixaban (Eliquis), dabigatran (Pradaxa), édoxaban
+- **Thrombolytiques** : ==altéplase== (rt-PA, 100 mg IV en 2 h), streptokinase, urokinase
+- **Instrumentaux** : filtre cave ; thrombectomie ou thrombolyse par cathéter
+- **Chirurgicaux** : embolectomie chirurgicale (sous CEC) ; endartériectomie pulmonaire (HTP thromboembolique chronique)
+- **Adjuvants** : antalgiques
 
 #### 1.3. Indications
 
-**Le traitement est en fonction du risque : faible, intermédiaire, ou élevé : calculé grâce au score PESIs**
+Le traitement dépend du ==niveau de risque== (hémodynamique, PESI, VD, troponine).
 
-- **Embolies à risque faible ou intermédiaire** : 2 modalités de traitement ATC pour l’EP bien toléré hémodynamiquement
-  - **Traitement classique** : ATC + AVK précoce (J1 jusqu’à 3-6 mois) avec surveillance TP et INR, dosage 72h après le début du traitement, et réajustement posologie jusqu’à INR efficace : entre 2-3
-    - **Si absence d’insuffisance rénale** : préférer fondaparinux (1 inj/ jr SC), ou HBPM (Lovenox : 2 inj / jr SC)
-    - ==En cas d’IR sévère==, utiliser HNF en IVSE
-  - **Traitement par AOD** : pas de nécessité de traitement préalable par HBPM ou HNF, et pas de relais AVK ; mais CI si DFG < (30ml/mn/m2) : **rivoraxaban 15 mg x 2/ j pendant 21 jours puis 20 mg/j**
-- **Embolies à haut risque** : remplissage avec macromolécules, amines cardiotoniques, ==thrombolyse== en l’absence de CI ; relais HBPM/AVK ; si CI thrombolyse ou échec : ==embolectomie==
+- **EP à haut risque** : HNF IV d'emblée + ==thrombolyse== systémique (altéplase) en l'absence de contre-indication ; si contre-indication ou échec : ==embolectomie== chirurgicale ou traitement par cathéter ; soutien hémodynamique ; relais par un anticoagulant oral ensuite
+- **EP à risque intermédiaire-haut** : anticoagulation parentérale (HBPM ou fondaparinux) et ==surveillance en soins intensifs== 2 à 3 jours ; thrombolyse « de sauvetage » seulement en cas d'aggravation hémodynamique
+- **EP à risque intermédiaire-bas ou faible** : ==anticoagulation==
+  - **AOD de préférence**, sans héparine préalable ni relais par AVK : ==rivaroxaban 15 mg × 2/j pendant 21 jours, puis 20 mg/j==, ou apixaban 10 mg × 2/j pendant 7 jours, puis 5 mg × 2/j (dabigatran et édoxaban après 5 jours d'héparine) ; contre-indiqués en cas d'insuffisance rénale sévère, de grossesse ou d'allaitement, de syndrome des antiphospholipides
+  - **Sinon, traitement classique** : HBPM ou fondaparinux (==HNF IVSE si insuffisance rénale sévère==) + ==AVK dès J1== ; INR 72 h après le début, puis posologie ajustée ; l'héparine est arrêtée après au moins 5 jours, quand l'INR est entre 2 et 3 à 2 contrôles successifs
+  - Risque faible : sortie précoce ou traitement ambulatoire possibles
+- **Durée de l'anticoagulation** : au moins ==3 mois== ; 3 mois si facteur déclenchant transitoire majeur (chirurgie) ; prolongée si EP sans facteur déclenchant, facteur persistant (cancer) ou récidive
+- **Filtre cave** : seulement si l'anticoagulation est contre-indiquée, ou en cas de récidive malgré un traitement bien conduit
+- **Cas particuliers** : grossesse : HBPM pendant toute la grossesse et au moins 6 semaines après l'accouchement ; cancer : HBPM ou AOD (rivaroxaban, apixaban, édoxaban), au moins 6 mois
 - **Traitement des complications**
-  - **Cœur pulmonaire chronique embolique** : thrombectomie chirurgicale
-  - **Abcédation infarctus** : amoxicilline + acide clavulanique (augmentin)
+  - **HTP thromboembolique chronique** : endartériectomie pulmonaire ; sinon angioplastie pulmonaire, riociguat ; anticoagulation à vie
+  - **Infarctus pulmonaire abcédé** : amoxicilline + acide clavulanique (Augmentin)
 
 ### 2. Prévention
-- **Prévention phlébite** : par mobilisation, levée précoce, +/- ATC prophylactique chez les opérés, femmes post partum, et cardiaques alités
-- **Dépistage précoce des phlébites** : par surveillance biquotidienne des mollets de tout sujet exposé aux complications thrombo-emboliques
+- **Prévention de la phlébite** : mobilisation et lever précoces, contention élastique, ==HBPM à dose préventive== (énoxaparine 4 000 UI/j SC) chez les opérés, les accouchées (césarienne surtout) et les patients médicaux alités
+- **Dépistage précoce des phlébites** : examen biquotidien des mollets chez tout sujet à risque thromboembolique
+- **Voyages prolongés** (car, avion) : marcher, bouger les jambes, bien s'hydrater
 - **Traitement correct des thrombophlébites**
 
 *Lire - KB ECN cardiologie 2018 - Cours FMPO : 2018-2019-2020*
+
+@@explications
+## L'idée en mots simples
+Un caillot se forme dans une veine de la jambe, se détache, remonte jusqu'au cœur droit et va boucher une artère du poumon. Le sang n'arrive plus aux alvéoles : le malade respire, mais son sang ne s'oxygène plus. Si le caillot est gros, le cœur droit ne peut plus pousser et la pression artérielle s'effondre.
+
+## Pour retenir
+- Triade de Virchow : le sang stagne, la paroi est abîmée, le sang coagule trop.
+- Le paradoxe de l'embolie : malade très essoufflé, poumons normaux à l'auscultation, radiographie presque normale.
+- Trois temps : j'y pense, j'estime la probabilité, je confirme par l'angioscanner.
+
+## Les pièges
+- Les D-dimères ne servent qu'à éliminer : positifs, ils ne prouvent rien.
+- Ne retarde pas l'héparine pour attendre le scanner si la suspicion est forte.
+- Les doses dépendent du poids et de la fonction rénale : vérifie-les dans ton cours.
+
+## Lien avec ton cours de L3
+Chapitres « Douleurs thoraciques » et « Sémiologie des artères et des veines ».
