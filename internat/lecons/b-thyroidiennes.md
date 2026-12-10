@@ -1,5 +1,5 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « B3 BIOSYNTHESE ET EFFETS BIOLOGIQUES DES HORMONES THYROÏDIENNES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « B3 BIOSYNTHESE ET EFFETS BIOLOGIQUES DES HORMONES THYROÏDIENNES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › BIOLOGIE. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
@@ -14,11 +14,11 @@ II. NATURE - MÉTABOLISME
     2.2. Métabolisme intermédiaire
     2.3. Catabolisme
 III. EFFETS BIOLOGIQUES
-  1. Mode d’action cellulaire
+  1. Mode d'action cellulaire
   2. Effets métaboliques
   3. Autres effets des hormones thyroïdiennes
 IV. RÉGULATION DE LA BIOSYNTHÈSE
-  1. Système hypothalamo hypophysaire
+  1. Système hypothalamo-hypophysaire
   2. Autorégulation
 V. EXPLORATION - APPLICATIONS
   1. Exploration
@@ -30,16 +30,16 @@ V. EXPLORATION - APPLICATIONS
 
 ### 1. Définition
 
-Hormones produites et sécrétées par les thyréocytes de la glande thyroïde à partir de l’iode et d’un acide aminé (la tyrosine)
+Hormones produites et sécrétées par les ==thyréocytes== de la glande thyroïde à partir de l'==iode== et d'un acide aminé, la ==tyrosine==
 
-- La tri-iodo-thyronine (T3) et la tétra-iodo-thyronine ou thyroxine (T4) sécrétées par les cellules folliculaires de la paroi vésiculaire de la thyroïde
-- La thyrocalcitonine qui est une hormone hypocalcémiante sécrétée par les cellules claires (para folliculaires) *cf. ne sera pas développée* !
+- La ==tri-iodothyronine (T3)== et la ==tétra-iodothyronine ou thyroxine (T4)==, sécrétées par les cellules folliculaires de la paroi des vésicules thyroïdiennes
+- La ==thyrocalcitonine==, hormone hypocalcémiante sécrétée par les cellules claires (parafolliculaires) : non développée ici
 
 ### 2. Intérêt
-- **Physiologique** : métabolique (métabolisme de base et production de chaleur), et fonctionnel (développement et croissance du cerveau)
-- **Pathologies** : dysthyroïdies (hypothyroïdies, hyperthyroïdies)
-- **Exploration** : dosages hormonaux (T3, T4)
-- **Thérapeutique** : traitement hypothyroïdie
+- **Physiologique** : métabolique (métabolisme de base, production de chaleur) et fonctionnel (développement et croissance du ==cerveau==)
+- **Pathologique** : ==dysthyroïdies== (hypothyroïdies, hyperthyroïdies), goitres par ==carence iodée==
+- **Exploration** : ==TSH== en première intention, T4 libre
+- **Thérapeutique** : lévothyroxine, antithyroïdiens de synthèse ; prévention par le ==sel iodé==
 
 ## II. NATURE - MÉTABOLISME
 
@@ -47,100 +47,125 @@ Hormones produites et sécrétées par les thyréocytes de la glande thyroïde �
 
 #### 1.1. Structure
 
-une molécule de tyrosine + 3 atomes d’iode (T3) ou 4 atomes d’iode (T4)
+==Deux tyrosines couplées== (noyau thyronine) portant ==3 atomes d'iode (T3)== ou ==4 atomes d'iode (T4)==
 
 #### 1.2. Corps actifs
 
-T3 libre ++++ et T4 libre +
+==T3 libre== ++++ et T4 libre + ; la T3 reverse (rT3) est inactive
 
 ### 2. Métabolisme
 
 #### 2.1. Biosynthèse
 
-##### 2.1.1. Lieu : glande thyroïde
+##### 2.1.1. Lieu
+
+Glande thyroïde : thyréocytes des vésicules (follicules), qui entourent la ==colloïde==
 
 ##### 2.1.2. Présynthèse
 
-apport alimentaire en iode qui sera réduit dans l’estomac en ions iodures (I-), puis absorbé au niveau du grêle
+Apport alimentaire en iode (besoins ≈ ==150 µg/j, 250 µg/j pendant la grossesse==), réduit en ions ==iodures (I–)== puis absorbé au niveau du grêle ; sources : ==sel iodé==, produits de la mer
 
 ##### 2.1.3. Étapes de la synthèse
-- **La capture des iodures** : les cellules folliculaires captent les ions iodures dans le sang et les font passer à travers le pôle basal dans le follicule par transport actif grâce à la pompe à iodures
-- **L’oxydation des iodures** : 2 I- → I2 grâce à la ==peroxydase==
-- **Iodation des tyrosines** : l’iode moléculaire (I2) réagit avec les tyrosines qui font partie des molécules de thyroglobuline (glycoprotéine de PM élevée synthétisée par les cellules folliculaires) grâce à ==l’iodine transférase== ; la liaison d’un atome d’iode donne la monoiodotyrosine (MIT), et une seconde iodation donne la diiodotyrosine (DIT)
-- **Couplage** : c’est l’étape où 2 DIT se joignent pour former T4 (tétra-iodo-thyronine) ou un MIT et un DIT se joignent pour former T3 (tri-iodo-thyronine). MIT, DIT, T3, et T4 sont liées à la thyroglobuline qui sera mise en réserve dans la substance colloïde
-- **Pinocytose et digestion du colloïde** : la thyroglobuline revient par pinocytose dans les follicules thyroïdiens où elle fusionne avec des lysosomes contenant des enzymes digestives qui dégradent la TGB, la séparant de T3 et T4, ainsi que de MIT et DIT qui seront désiodés sur place par une ==désiodase==, l’iode libéré sera récupéré par la cellule glandulaire pour un nouveau cycle de synthèse
+- **Captation des iodures** : les thyréocytes captent les iodures du sang au pôle basal par ==transport actif== (la ==pompe à iodures==, symporteur Na+/I–), puis les font passer dans la colloïde au pôle apical
+- **Oxydation des iodures** : 2 I– → I2 grâce à la ==peroxydase (thyroperoxydase, TPO)== et à l'H2O2
+- **Iodation des tyrosines** : l'iode réagit avec les tyrosines de la ==thyroglobuline== (glycoprotéine de haut poids moléculaire synthétisée par les thyréocytes), grâce à l'==iodine transférase== : une iodation donne la ==monoiodotyrosine (MIT)==, une seconde la ==diiodotyrosine (DIT)==
+- **Couplage** : ==DIT + DIT → T4== ; ==MIT + DIT → T3== ; MIT, DIT, T3 et T4, toujours liées à la thyroglobuline, sont mises en réserve dans la ==colloïde== (plusieurs semaines)
+- **Pinocytose et digestion de la colloïde** : la thyroglobuline revient par pinocytose ==dans les thyréocytes==, où elle fusionne avec des lysosomes dont les enzymes la dégradent et libèrent T3 et T4 ; MIT et DIT sont désiodées sur place par une ==désiodase== et l'iode libéré est récupéré pour un nouveau cycle
+- **AC** : *les antithyroïdiens de synthèse (carbimazole) bloquent la TPO mais pas la libération des hormones déjà stockées : leur effet n'est complet qu'après quelques semaines*
 
 #### 2.2. Métabolisme intermédiaire
 
 ##### 2.2.1. Sécrétion
 
-T3 et T4 (liposolubles) passent dans le sang, la T4 est sécrétée en quantité plus importante que la T3, mais cette dernière est plus active, une bonne partie de la T4 est convertie en T3 par perte d’un atome d’iode, T4 serait une pro hormone !
+T3 et T4 (liposolubles) passent dans le sang ; la ==T4 est sécrétée en plus grande quantité==, mais la ==T3 est plus active== ; la plus grande partie de la T3 circulante provient de la ==conversion périphérique de la T4== (perte d'un atome d'iode par les désiodases du foie, du rein, du muscle) : la T4 est une ==prohormone==
 
 ##### 2.2.2. Transport
-- Forme libre : 0,03% de T4total et 0,3 % de T3total : forme libre = seule forme biologiquement active
-- Forme liée : TBG (thyroxin binding globulin), TBPA (thyroxin binding prealbumin), albumine
+- **Forme libre** : ==0,03 % de la T4 totale et 0,3 % de la T3 totale== : seule forme ==biologiquement active==
+- **Forme liée** : ==TBG== (thyroxin binding globulin, la principale), TBPA (thyroxin binding prealbumin), albumine
+- **AC** : *la grossesse et les œstrogènes augmentent la TBG, donc la T4 totale, sans modifier la T4 libre : on dose les formes libres*
 
 ##### 2.2.3. Dosage
-- **Méthode** : radioimmunologique (RIA ou ECLIA)
-- **Résultats** : T3libre ~ 4-8 pmol/L ; T4libre ~12-25 pmol/L
+- **Méthode** : immunologique (radio-immunologie, aujourd'hui électrochimiluminescence)
+- **Résultats** : ==TSH ≈ 0,4–4 mUI/L== ; T3 libre ≈ 4–8 pmol/L ; ==T4 libre ≈ 12–25 pmol/L==
 
 #### 2.3. Catabolisme
-- **Dégradation** : processus de désiodation, de décarboxylation, de désamination oxydative, couplés à des réactions de conjugaison au niveau du foie
+- **Dégradation** : ==désiodation== surtout, décarboxylation, désamination oxydative, couplées à des réactions de ==conjugaison== dans le foie
 - **Élimination**
   - Composés conjugués : éliminés dans la bile et soumis au cycle entéro-hépatique
-  - Iode : recapté par la thyroïde ou éliminé dans les urines
-- **Demi vie** : 2 jours pour T3 et 7 jours pour T4
+  - Iode : recapté par la thyroïde ou éliminé dans les urines (l'==iodurie== reflète les apports)
+- **Demi-vie** : ==1 à 2 jours pour la T3==, ==7 jours pour la T4==
+- **AC** : *la longue demi-vie de la T4 permet une prise quotidienne unique de lévothyroxine, et impose d'attendre 6 semaines avant de contrôler la TSH après un changement de dose*
 
 ## III. EFFETS BIOLOGIQUES
 
-### 1. Mode d’action cellulaire
+### 1. Mode d'action cellulaire
 
-Liaison avec un récepteur intra cellulaire, le complexe HT - récepteur qui en résulte est transféré au noyau et réagit avec l’ADN pour modifier la transcription génique, entraînant la production de l’ARNm spécifique, puis la synthèse de protéines qui induisent des réponses physiologiques
+La T4 entre dans la cellule où elle est convertie en T3 ; la T3 se lie à un ==récepteur nucléaire== ; le complexe hormone-récepteur se fixe sur l'ADN et modifie la ==transcription génique== : production d'ARNm spécifiques, puis synthèse de protéines qui induisent les réponses physiologiques
 
 ### 2. Effets métaboliques
-- **Métabolisme basal** : ↑ consommation d’oxygène, et ↑ chaleur (calorigène)
-- **Métabolisme glucidique** : hormone hyperglycémiante par ↑ de l’absorption digestive du glucose, de la glycogénolyse, et de l’utilisation cellulaire du glucose
-- **Métabolisme protidique** : action anabolique (+ GH) à concentration physiologique, et action catabolique à concentration élevée
-- **Métabolisme lipidique** : ↑ lipolyse
+- **Métabolisme basal** : ↑ ==consommation d'oxygène== et ↑ ==production de chaleur== (calorigène)
+- **Métabolisme glucidique** : ==hyperglycémiant== par ↑ de l'absorption digestive du glucose, de la glycogénolyse et de la néoglucogenèse ; ↑ utilisation cellulaire du glucose
+- **Métabolisme protidique** : ==anabolisant== (avec la GH) à concentration physiologique, ==catabolisant== à concentration élevée
+- **Métabolisme lipidique** : ↑ lipolyse et ==↓ cholestérol== (l'hypothyroïdie donne une hypercholestérolémie)
 - **Métabolisme hydrominéral** : ↑ DFG, ↑ DSR
 
 ### 3. Autres effets des hormones thyroïdiennes
-- **Sur le système cardiovasculaire** : les HT renforcent les effets des catécholamines (adrénaline, noradrénaline), ↑ FC et force de contraction du cœur → HTA (de l’hyperthyroïdie)
-- **Sur le système nerveux**
-  - Chez l’adulte : stimulation de l’état d’éveil et accélération des ROT
-  - Chez le fœtus et l’enfant : maturation du SN, croissance des axones et dendrites avec myélinisation des fibres nerveuses
-- **Sur le système digestif** : ↑ transit intestinal
-- **Sur la croissance osseuse** : contrôle de la maturation et de la différenciation osseuse, en synergie avec la GH
-- **Sur l’unité neuromusculaire** : ↑ vitesse de contraction et décontraction musculaire
-- **Sur l’hématopoïèse** : participent à la régulation de l'érythropoïèse et métabolisme du fer
-- **Sur les gonades** : dysthyroïdies → troubles du cycle menstruel
+- **Système cardiovasculaire** : les HT ==renforcent les effets des catécholamines== : ↑ FC et force de contraction du cœur → tachycardie, HTA systolique de l'hyperthyroïdie
+- **Système nerveux**
+  - Chez l'adulte : stimulation de l'éveil, accélération des ROT
+  - Chez le fœtus et l'enfant : ==maturation du SN== (croissance des axones et dendrites, myélinisation) : l'hypothyroïdie congénitale non traitée donne un ==retard mental== (crétinisme)
+- **Système digestif** : ↑ transit intestinal
+- **Croissance osseuse** : maturation et différenciation osseuses, en synergie avec la GH
+- **Unité neuromusculaire** : ↑ vitesse de contraction et de décontraction musculaires
+- **Hématopoïèse** : participent à la régulation de l'érythropoïèse et du métabolisme du fer
+- **Gonades** : les dysthyroïdies entraînent des troubles du cycle menstruel et de la fertilité
 
 ## IV. RÉGULATION DE LA BIOSYNTHÈSE
 
-### 1. Système hypothalamo hypophysaire
+### 1. Système hypothalamo-hypophysaire
 
-L’hypothalamus sécrète la TRH qui stimule la synthèse et la libération de TSH par l’antéhypophyse, la TSH a une action trophique sur la glande thyroïde et stimule les étapes de la synthèse, ainsi que la libération des HT
+L'hypothalamus sécrète la ==TRH==, qui stimule la synthèse et la libération de ==TSH== par l'antéhypophyse ; la TSH a une ==action trophique== sur la thyroïde (hyperplasie) et stimule toutes les étapes de la synthèse ainsi que la libération des HT
 
-Les HT exercent un RC – sur l’hypothalamus et l’hypophyse
+Les HT exercent un ==RC –== sur l'hypothalamus et l'hypophyse : la TSH varie avant la T4, d'où son dosage en première intention
 
 ### 2. Autorégulation
-- La ↓ des apports d’iode entraîne : une ↑ du captage de l’iode, et orientation de l’hormonosynthèse thyroïdienne vers T3, une ↓ production de T4 qui entraine ↑ TSH avec hyperplasie thyroïdienne (c’est le cas des goitres endémiques par carence iodée)
-- En cas de surcharge iodée : ↓ captation et oxydation des iodures : c’est l’effet Wolff-Chaikoff
+- **Carence en iode** : ↑ du captage de l'iode et orientation de la synthèse vers la T3 ; la ↓ de production de T4 entraîne une ↑ de la TSH avec ==hyperplasie thyroïdienne== : ==goitre endémique== (zones carencées comme le Sénégal oriental) ; prévention : ==iodation du sel==
+- **Surcharge iodée** : ↓ captation et oxydation des iodures : ==effet Wolff-Chaikoff==, transitoire
+  - **AC** : *une surcharge iodée (amiodarone, produits de contraste) peut donner une hypothyroïdie, ou une hyperthyroïdie sur goitre nodulaire*
 
 ## V. EXPLORATION - APPLICATIONS
 
 ### 1. Exploration
-- **Statique** : dosage TSH, T3, T4
-- **Dynamique**
+- **Statique** : ==TSH== d'abord, puis T4 libre (et T3 libre) ; anticorps (anti-TPO, anti-récepteur de la TSH), échographie, scintigraphie
+- **Dynamique** (peu utilisée aujourd'hui)
   - Tests de freinage de la TSH par les hormones thyroïdiennes
   - Tests de stimulation de la thyroïde par la TSH, par la TRH
 
 ### 2. Applications pathologiques
-- Hyperthyroïdies : tachycardie, décontraction rapide, fonte musculaire, nervosité, diarrhées, soif, sueurs, thermophobie…
-- Hypothyroïdies : bradycardie, décontraction lente, crampes, dépression, apathie, constipation, hypothermie, frilosité
+- **Hyperthyroïdies** : ==TSH effondrée==, T4 libre élevée ; tachycardie, décontraction rapide, fonte musculaire, nervosité, diarrhée, soif, sueurs, thermophobie… ; causes : ==maladie de Basedow==, goitre multinodulaire toxique, adénome toxique, surcharge iodée
+- **Hypothyroïdies** : ==TSH élevée==, T4 libre basse ; bradycardie, décontraction lente, crampes, dépression, apathie, constipation, hypothermie, frilosité, ==myxœdème== ; causes : ==thyroïdite de Hashimoto== (anti-TPO), carence iodée, thyroïdectomie, iode 131
+  - **AC** : *dans l'hypothyroïdie d'origine hypophysaire, la TSH est normale ou basse : on se guide sur la T4 libre*
 
 ### 3. Applications thérapeutiques
-
-Hypothyroïdie : traitée par des hormones thyroïdiennes de substitution comme la Lévothyroxine sodique T4 à vie
+- **Hypothyroïdie** : hormones de substitution : ==lévothyroxine sodique (T4) à vie==, à jeun, à dose progressive chez le sujet âgé ou coronarien, adaptée à la TSH
+- **Hyperthyroïdie** : ==antithyroïdiens de synthèse== (risque d'agranulocytose : NFS devant toute fièvre ou angine), ==bêtabloquants==, iode 131, chirurgie
 
 ![Schéma 1](internat/img/b-thyroidiennes-1.jpg)
+
+@@explications
+## L'idée en mots simples
+La thyroïde attrape l'iode du sang, le colle sur une grosse protéine (la thyroglobuline), fabrique la T4 et la stocke. Dans les tissus, la T4 est transformée en T3, la forme vraiment active, qui accélère tout le fonctionnement du corps.
+
+## Les cinq étapes de la synthèse
+Captation de l'iode → oxydation → organification (MIT, DIT) → couplage (T3, T4) → stockage puis sécrétion.
+
+## Pourquoi doser la TSH d'abord
+L'hypophyse est très sensible au moindre manque ou excès d'hormones thyroïdiennes : la TSH bouge avant la T4. TSH haute = la thyroïde ne suit pas ; TSH effondrée = trop d'hormones (sauf atteinte hypophysaire).
+
+## Les pièges
+- La T4 est produite en plus grande quantité, mais la T3 est la forme active.
+- L'amiodarone, très riche en iode, peut donner une hypo- ou une hyperthyroïdie.
+- Un nouveau-né hypothyroïdien paraît souvent normal : seul le dépistage permet de le traiter à temps.
+
+## Lien avec tes cours
+L2 S3 · Biochimie : « Hormones thyroïdiennes » ; L2 S4 · Physiologie : « Thyroïde » ; L3 S5 : « Hyperthyroïdie », « Hypothyroïdie ».
