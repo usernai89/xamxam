@@ -1,22 +1,22 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M2 H LEUCÉMIES AIGUES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M2 H LEUCÉMIES AIGUES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
   1. Définition
   2. Intérêt
 II. SIGNES
-  A. TDD : LAL de l’enfant
+  A. TDD : LAL de l'enfant
     1. Signes cliniques
     2. Signes paracliniques
     3. Évolution-pronostic
   B. Formes cliniques
-    1. Formes selon le type histologique
+    1. Formes selon le type cytologique
     2. Formes selon le terrain
 III. DIAGNOSTIC
   1. Positif
   2. Différentiel
-  3. Étiologique : facteurs étiologiques
+  3. Étiologique : facteurs favorisants
 IV. TRAITEMENT
   1. Buts
   2. Moyens
@@ -30,193 +30,212 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-Hémopathies malignes, caractérisées par une prolifération monoclonale de plus de 20% de cellules immatures de nature lymphoïde (LAL), ou myéloïde (LAM) à différenciation bloquée appelées blastes, infiltrant la moelle osseuse
+Hémopathies malignes caractérisées par une prolifération monoclonale de cellules immatures bloquées dans leur différenciation, les ==blastes==, de lignée lymphoïde (==LAL==) ou myéloïde (==LAM==), envahissant la moelle osseuse (==≥ 20 % de blastes==) puis le sang et parfois d'autres organes. Certaines anomalies génétiques suffisent au diagnostic de LAM même sous ce seuil (OMS 2022).
 
 ### 2. Intérêt
-- **Épidémiologique** : LAL : + fréquente chez l’enfant ; LAM : plus fréquente chez l’adulte
-- **Diagnostique** : médullogramme, et cytogénétique à l’origine de la classification de OMS 2016
-- **Pronostic** : urgence diagnostique et thérapeutique aux complications graves : CIVD, leucostase, lyse tumorale… ; la LAL de l’enfant est de meilleur pronostic
-- **Thérapeutique** : la réponse thérapeutique améliorée par l’acide trans rétinoïque (ATRA)
+- **Épidémiologique** : LAL = cancer le plus fréquent de l'enfant (pic 2-5 ans) ; LAM = la plus fréquente chez l'adulte (80 % des LA de l'adulte)
+- **Diagnostique** : ==myélogramme== + immunophénotypage + cytogénétique / biologie moléculaire, base de la ==classification OMS 2022==
+- **Pronostique** : ==urgence diagnostique et thérapeutique== (CIVD, leucostase, lyse tumorale, neutropénie fébrile) ; la LAL de l'enfant guérit dans 80-90 % des cas dans les pays à ressources élevées, moins en Afrique (diagnostic tardif, abandons, infections)
+- **Thérapeutique** : chimiothérapies intensives, allogreffe, ==ATRA + trioxyde d'arsenic== (LAM3 : guérison > 90 %), thérapies ciblées (ITK si LAL Ph+, inhibiteurs de FLT3, vénétoclax, immunothérapie)
 
 ## II. SIGNES
 
-### A. TDD : LAL de l’enfant
+### A. TDD : LAL de l'enfant
 
 #### 1. Signes cliniques
 
 ##### 1.1. Signes généraux
 - AEG (asthénie, anorexie, amaigrissement)
-- Fièvre > 38°C avec un pouls accéléré
+- Fièvre > 38 °C avec pouls accéléré (blastique ou infectieuse)
 
-##### 1.2. Syndrome d’insuffisance médullaire
-- **Un syndrome anémique** : asthénie, pâleur, céphalées, vertiges, dyspnée d’effort, tachycardie, palpitations, souffle systolique fonctionnel
-- **Un syndrome infectieux** : infections multiples et récidivantes
-- **Syndrome hémorragique** : purpura plaquettaire (vibices, ecchymoses, pétéchies), hémorragies cutanéo-muqueuses (épistaxis, gingivorragies)
+##### 1.2. Syndrome d'insuffisance médullaire
+- **Syndrome anémique** : asthénie, pâleur, céphalées, vertiges, dyspnée d'effort, tachycardie, palpitations, souffle systolique fonctionnel
+- **Syndrome infectieux** : infections multiples et récidivantes (neutropénie)
+- **Syndrome hémorragique** : purpura thrombopénique (vibices, ecchymoses, pétéchies), hémorragies cutanéo-muqueuses (épistaxis, gingivorragies)
 
 ##### 1.3. Syndrome tumoral
-- **Atteinte osseuse** : douleurs osseuses juxta articulaires, fixes, sans tuméfaction, majorées par la pression ; prédominant au niveau des os longs
+- **Atteinte osseuse** : douleurs osseuses juxta-articulaires, fixes, sans tuméfaction, majorées par la pression, prédominant aux os longs ; boiterie, refus de marcher chez le petit enfant
 - **Spléno-ganglionnaire** : résultats à consigner sur un schéma daté et signé
-  - ==Micro-poly-adénopathies== superficielles, de taille moyenne, et non compressives, bilatérales, symétriques, non inflammatoires (fermes mobiles, indolores, non adhérents aux plans superficiel et profond, sans périadénite) ; à consigner sur un schéma daté et signé
-  - ==Splénomégalie== homogène, ferme, de taille variable le plus souvent volumineuse à mesurer en cm sous le grill costal ou classifier selon les stades de HACKETT
-- ==Hépatomégalie== inconstante, ferme, indolore, lisse, de taille variable
-- **Atteinte neuroméningée** : réalise une méningite blastique, une HTIC et une atteinte des nerfs crâniens (V3 avec anesthésie de la houppe du menton+++ = signe de Vincent)
-- **Atteinte des gonades** : avec des tumeurs testiculaires ou ovariennes
+  - ==Micro-polyadénopathies== superficielles, de taille moyenne, non compressives, bilatérales, symétriques, non inflammatoires (fermes, mobiles, indolores, non adhérentes, sans périadénite)
+  - ==Splénomégalie== homogène, ferme, de taille variable, souvent volumineuse, à mesurer en cm sous le gril costal ou à classer selon Hackett
+- ==Hépatomégalie== inconstante, ferme, indolore, lisse
+- **Masse médiastinale** (LAL T ++) : toux, dyspnée, ==syndrome cave supérieur==, risque de compression trachéale (prudence lors des sédations)
+- **Atteinte neuroméningée** : méningite blastique, HTIC, atteinte des nerfs crâniens (V3 avec anesthésie de la houppe du menton = ==signe de Vincent==)
+- **Atteinte des gonades** : infiltration testiculaire (augmentation de volume indolore) ou ovarienne
 
 #### 2. Signes paracliniques
 
 ##### 2.1. Biologie
-- **Élément d’orientation : Hémogramme**
-  - **Numération** : le plus souvent pancytopénie avec anémie normochrome normocytaire arégénérative, thrombopénie, leucopénie ; parfois hyperleucocytose
-  - **Frottis sanguin** : myélémie avec lymphoblastes circulants > 30%
+- **Élément d'orientation : hémogramme**
+  - **Numération** : le plus souvent ==pancytopénie== avec anémie normochrome normocytaire arégénérative, thrombopénie, neutropénie ; leucocytes normaux, bas ou élevés (hyperleucocytose)
+  - **Frottis sanguin** : ==blastes circulants== le plus souvent (parfois absents : forme « aleucémique »), ==hiatus leucémique==
 - **Éléments de confirmation**
-  - **Médullogramme : examen indispensable** : prélèvement de moelle osseuse au niveau de l’os iliaque avec un trocart sous anesthésie locale
-    - ==Analyse cytologique== (frottis médullaire) avec coloration au MGG montre : prolifération monomorphe lymphoblastique > 20% avec hiatus leucémique sans granulations, ni corps d’Auer ; la cytologie est à la base de la classification FAB
-      - LAL1 : population blastique homogène de petite taille, à cytoplasme peu basophile peu abondant centré par noyau volumineux et peu nucléolé
-      - LAL2 : population blastique hétérogène de moyenne et grande taille, à cytoplasme peu basophile, très abondant ; centré par un noyau à chromatine +/- fine, nucléolé
-      - LAL3 (type Burkitt) : population blastique homogène de grande taille à cytoplasme très basophile vacuolisé, centré par un noyau à chromatine dense, et nucléolé
-    - **Analyse biochimique** : coloration peroxydase négative, estérase négative, PAS (periodic acid schiff) positives
+  - **Médullogramme : examen indispensable** : ponction de moelle à l'épine iliaque postéro-supérieure (sternum possible chez l'adulte) sous anesthésie locale
+    - ==Analyse cytologique== (coloration MGG) : prolifération monomorphe de lymphoblastes ==≥ 20 %== (souvent > 80 %), sans granulations ni ==corps d'Auer== ; classification cytologique FAB historique
+      - LAL1 : blastes homogènes de petite taille, cytoplasme peu abondant et peu basophile, noyau volumineux peu nucléolé
+      - LAL2 : blastes hétérogènes de taille moyenne à grande, cytoplasme abondant peu basophile, noyau à chromatine ± fine, nucléolé
+      - LAL3 (type Burkitt) : grands blastes homogènes à cytoplasme très basophile et vacuolé, noyau à chromatine dense et nucléolé ; c'est aujourd'hui un lymphome/leucémie de Burkitt (B mature)
+    - **Analyse cytochimique** : myéloperoxydase négative (< 3 %), estérases négatives, PAS positif
 
-**NB** : adénogramme et biopsie ostéomédullaire ne sont pas indispensables, et ne seront pas réalisés
+**NB** : l'adénogramme n'est pas utile ; la biopsie ostéomédullaire n'est faite que si la moelle n'est pas aspirable (ponction « blanche »)
 
-  - **Étude immunologique** : sur sang périphérique ou médullaire avec un panel d’anticorps reconnaissant des antigènes spécifiques de lignées B (CD10, 19, 20) et T (CD 3, 5, 7). Il s’agit le plus souvent de la LAL B (75 %) que de la LAL T (25 %)
-- **Autres examens**
-  - **Cytogénétique et biologie moléculaire** : intérêt diagnostique et thérapeutique ; recherche d’anomalies structurales et de nombre par 2 techniques (caryotype, FISH) ; marqueurs immunologiques et moléculaires → classification de l’OMS 2016
-  - **Biochimie** : LDH ↑
-  - **Radio thorax** : ADP médiastinales, ==TDM== : ADP rétropéritonéales
+- **Immunophénotypage (cytométrie en flux)** sur sang ou moelle : affirme la lignée et le stade de maturation
+  - Lignée B : CD19, CD22, CD79a, CD10 ; lignée T : CD3 intracytoplasmique, CD7, CD5, CD2 ; immaturité : TdT, CD34
+  - ==LAL B (≈ 80 %)== > LAL T (≈ 20 % : garçon, masse médiastinale, hyperleucocytose)
+- **Cytogénétique et biologie moléculaire** (caryotype, FISH, RT-PCR) : intérêt diagnostique, pronostique et thérapeutique
+  - Favorables : ==hyperdiploïdie==, ==t(12;21) ETV6::RUNX1==
+  - Défavorables : ==t(9;22) BCR::ABL1 (LAL Ph+)==, réarrangement ==KMT2A== (nourrisson), hypodiploïdie
+- **Ponction lombaire** systématique (après correction de la thrombopénie) : blastes dans le LCR ; elle sert aussi à la première injection intrathécale
+- **Biochimie** : ==LDH ↑==, uricémie, kaliémie, phosphatémie, calcémie, créatininémie (lyse) ; bilan d'hémostase (TP, TCA, fibrinogène, D-dimères : CIVD)
+- **Imagerie** : radiographie du thorax (==masse médiastinale==), échographie abdominale et testiculaire, TDM selon le contexte
 
 #### 3. Évolution-pronostic
 
 ##### 3.1. Évolution
 
 ###### 3.1.1. EDS
-- **Clinique** : Syndrome tumoral, Syndrome d’insuffisance médullaire, EG et constantes, examen physique complet
-- **Paraclinique** : Hémogramme, médullogramme, hémocultures, fonctions hépatiques et rénales, SIBNS
+- **Clinique** : syndrome tumoral, syndrome d'insuffisance médullaire, EG et constantes (T° ++), examen physique complet
+- **Paraclinique** : hémogramme, médullogramme, ==maladie résiduelle mesurable (MRD)==, hémocultures, fonctions hépatique et rénale, ionogramme, SIBNS
 
 ###### 3.1.2. Modalités évolutives
 
-l’évolution ne se conçoit que sous traitement
+Spontanément mortelle en quelques semaines, l'évolution ne se conçoit que sous traitement.
 
-- ==Favorable== sous traitement
+- ==Favorable== sous traitement : ==rémission complète (RC)== = < 5 % de blastes médullaires, hémogramme normalisé, plus d'atteinte extramédullaire ; RC moléculaire si MRD négative
 - **Défavorable**
-  - **Rechutes**
+  - **Rechutes** : médullaire, méningée, testiculaire
   - **Complications**
-    - ==Le syndrome de lyse tumorale== associant hyperkaliémie, hyperuricémie, hyperphosphatémie +/- hypocalcémie, augmentation LDH ; acidose lactique ; IRA
-    - **Leucostase pulmonaire et/ou cérébrale** : Il s’observe dans les formes hyperleucocytaires et constitue une urgence il donne un tableau :
-      - Syndrome de DRA par œdème pulmonaire lésionnel : dyspnée, hypoxie, tachycardie ; avec poumon de leucostase (opacités floconneuses pommelées)
-      - Une atteinte neurologique avec : Céphalées, troubles visuels, acouphènes, troubles de la conscience, confusion, coma
-      - **CIVD** : syndrome hémorragique (cutané muqueuse ou viscérale) et manifestations thrombotiques
-      - **Infections à BGN** : graves
-      - **Compressions tumorales** : syndromes médiastinaux (Synd cave sup)
+    - ==Syndrome de lyse tumorale== : hyperkaliémie, hyperuricémie, hyperphosphatémie avec hypocalcémie, LDH ↑ ; risque d'IRA et de troubles du rythme
+    - **Leucostase pulmonaire et/ou cérébrale** : formes hyperleucocytaires (> 100 G/L, plus précoce dans les LAM) ; urgence
+      - Détresse respiratoire par œdème lésionnel : dyspnée, hypoxie, tachycardie ; opacités floconneuses diffuses
+      - Atteinte neurologique : céphalées, troubles visuels, acouphènes, confusion, troubles de la conscience, coma
+    - **CIVD** : syndrome hémorragique (cutanéo-muqueux ou viscéral) et thromboses ; LAM3 ++
+    - **Neutropénie fébrile** : infections graves à BGN, staphylocoques, levures et aspergillus : urgence (antibiothérapie dans l'heure)
+    - **Compressions tumorales** : syndrome médiastinal (syndrome cave supérieur)
 
 ##### 3.2. Pronostic
 
-facteurs de mauvais pronostic
+Facteurs de mauvais pronostic :
 
 - Âge < 1 an ou > 10 ans
-- Syndrome tumoral avec élargissement du médiastin, atteinte neuroméningée
-- Hyperleucocytose majeure sup à 50.000mm3
-- Translocation chromosomique
-- Résistance au traitement
+- Hyperleucocytose ≥ 50 G/L
+- LAL T avec masse médiastinale, atteinte neuroméningée
+- Anomalies cytogénétiques défavorables : t(9;22), réarrangement KMT2A, hypodiploïdie
+- Mauvaise réponse au traitement : corticorésistance à J8 (blastes sanguins ≥ 1 G/L), ==MRD positive== en fin d'induction (principal facteur pronostique)
 
 ### B. Formes cliniques
 
-#### 1. Formes selon le type histologique
-- ==LAM (mauvais pronostic)==, plus fréquente chez l’adulte
-  - **Syndrome tumoral** : avec localisations cutanéomuqueuses blastiques : hypertrophie gingivale, chloromes…
-  - **Myélogramme**
-    - Infiltrat blastique avec présence de granulations caractéristiques, en forme de bâtonnet, appelées corps d’Auer, MPO et estérase positives
-    - Elle permet la classification des LAM en 8 classes
-  - **Immunologie** : CD : 11, 13, 33
-- **Autres formes histologiques** : LA de phénotype mixte ou indifférenciées (mauvais pronostic)
+#### 1. Formes selon le type cytologique
+- ==LAM== (plus grave que la LAL de l'enfant), plus fréquente chez l'adulte
+  - **Syndrome tumoral** : moins marqué ; localisations cutanéo-muqueuses blastiques : ==hypertrophie gingivale== (LAM monocytaires), leucémides, ==chloromes== (sarcomes myéloïdes)
+  - **Médullogramme**
+    - Infiltrat blastique avec granulations et ==corps d'Auer== (bâtonnets azurophiles, signent la lignée myéloïde), ==MPO ≥ 3 %== et estérases positives
+    - Classification FAB historique en 8 classes (LAM0 à LAM7) ; classification OMS 2022 fondée sur la génétique (t(8;21), inv(16), NPM1, CEBPA, t(15;17)…)
+  - **Immunologie** : CD13, CD33, CD117, MPO
+  - ==LAM3 (leucémie aiguë promyélocytaire)== : promyélocytes anormaux avec fagots de corps d'Auer, t(15;17) PML::RARA, ==CIVD avec fibrinolyse== grave → ATRA dès la suspicion, sans attendre la génétique
+- **Autres formes** : LA de phénotype mixte ou indifférenciées (mauvais pronostic)
 
 #### 2. Formes selon le terrain
-- Forme de l’adulte : LAM de pronostic grave
-- Leucémie aigüe néonatale : rare, mais grave
+- **Adulte** : LAM surtout ; LAL de l'adulte plus grave que celle de l'enfant (Ph+ fréquent)
+- **Sujet âgé** : LAM souvent secondaire (myélodysplasie), pronostic sombre, traitements moins intensifs
+- **LA néonatale et du nourrisson** : rare mais grave (réarrangement KMT2A)
+- **Trisomie 21** : risque de LA × 10-20 ; myélopoïèse anormale transitoire du nouveau-né, LAM7
+- **LA secondaires** : après chimiothérapie ou radiothérapie
 
 ## III. DIAGNOSTIC
 
 ### 1. Positif
-- **Clinique** : syndrome d’insuffisance médullaire + syndrome tumoral
-- **Paraclinique** : hémogramme (hyperleucocytose majeure ou pancytopénie), myélogramme (infiltration blastique supérieure à 20% avec hiatus)
+- **Clinique** : syndrome d'insuffisance médullaire ± syndrome tumoral
+- **Paraclinique** : hémogramme (pancytopénie ou hyperleucocytose, blastes circulants), ==médullogramme (blastes ≥ 20 %)==, immunophénotypage (lignée), cytogénétique / biologie moléculaire (classification et pronostic)
 
 ### 2. Différentiel
-
-Il se fera devant les éléments cliniques avec
-
-- **Devant le syndrome d’insuffisance médullaire**
-  - **Aplasie médullaire** : syndrome d’insuffisance médullaire avec moelle pauvre et absence de blastose au médullogramme
-  - **Syndromes myélodysplasiques** : blastose < 20%
-  - **Métastases médullaires d’un cancer primitif**
-- **Devant le syndrome tumoral**
+- **Devant un syndrome d'insuffisance médullaire**
+  - **Aplasie médullaire** : moelle pauvre sans blastes (diagnostic par la BOM)
+  - **Syndromes myélodysplasiques** : blastes < 20 %
+  - **Métastases médullaires** d'un cancer solide, myélofibrose
+  - **Cytopénies périphériques** : paludisme grave, hypersplénisme, carences (B12, folates)
+- **Devant un syndrome tumoral ou des douleurs osseuses**
   - **Tuberculose multifocale** : IDRT, GeneXpert…
   - **Syndromes lymphoprolifératifs**
-    - LLC : hyperlymphocytose, ombres de Grumprecht, Immunophénotypage
-    - Lymphome Hodgkinien : ADP asymétriques, cellules de Reed Sternberg
-  - **Pathologies non tumorales** : MNI, ostéomyélite aiguë
+    - LLC : hyperlymphocytose, ombres de Gumprecht, immunophénotypage
+    - Lymphome hodgkinien : ADP asymétriques, cellules de Reed-Sternberg
+    - Lymphome de Burkitt : tumeur maxillaire ou abdominale de l'enfant
+  - **Causes non tumorales** : ==paludisme== (fièvre, anémie, splénomégalie), ==drépanocytose== (douleurs osseuses, anémie), MNI (lymphocytes hyperbasophiles), ostéomyélite aiguë, arthrite juvénile, RAA
 
-### 3. Étiologique : facteurs étiologiques
-- **Génétiques** : trisomie 21, syndrome de Klinefelter, neurofibromatose de type I, formes familiales
-- **Environnementaux** : tabagisme, exposition professionnelle (pesticides, hydrocarbures, radiations ionisantes)
-- **Hémopathies** : hémopathies malignes (LMC, LLC, lymphomes), états pré-leucémiques (syndromes myélodysplasiques)
-- **Infectieux** : EBV, HTLV1, VIH
-- ==Iatrogènes (==chimiothérapie, radiothérapie)
-- **Auto-immunité**
-- **Idiopathique**
+### 3. Étiologique : facteurs favorisants
+- **Génétiques** : trisomie 21, syndrome de Klinefelter, neurofibromatose de type 1, anémie de Fanconi, ataxie-télangiectasie, formes familiales
+- **Environnementaux** : tabagisme (LAM), benzène, pesticides, radiations ionisantes
+- **Hémopathies** : LMC (acutisation), syndromes myéloprolifératifs, syndromes myélodysplasiques
+- **Infectieux** : EBV (Burkitt), HTLV-1 (leucémie/lymphome T de l'adulte)
+- ==Iatrogènes== : chimiothérapie (alkylants, inhibiteurs de la topo-isomérase II), radiothérapie
+- **Idiopathique** : la majorité des cas
 
 ## IV. TRAITEMENT
 
 ### 1. Buts
-- Obtenir une rémission complète voire guérison
-- Prévenir/ Traiter les complications
+- Obtenir une rémission complète, voire la guérison
+- Prévenir / traiter les complications
 
 ### 2. Moyens
 
 #### 2.1. Moyens spécifiques
-- **Bilan pré-thérapeutique**
-  - Typage HLA patient et fratrie si patient moins de 65ans
-  - Bilan hématologique : NFS, GSRh, RAI
-  - Bilan infectieux : VHB, VHC, HIV ; syphilis
-  - Bilan métabolique : Bilan rénal (créat, urée) ; Bilan hépatique (transaminases, bilirubine, gamma GT, PAL) ; uricémie, glycémie, LDH
-  - Bilan cardiaque : écho-cœur ; ECG
-  - Conservation du sperme, des ovocytes
+- **Bilan préthérapeutique**
+  - Typage HLA du patient et de la fratrie si une allogreffe est envisageable
+  - Bilan hématologique : NFS, groupe sanguin Rh, phénotype, RAI, hémostase
+  - Bilan infectieux : VHB, VHC, VIH, syphilis ; goutte épaisse, examen parasitologique des selles
+  - Bilan métabolique : bilan rénal (créatinine, urée), bilan hépatique (transaminases, bilirubine, gamma-GT, PAL), uricémie, ionogramme, glycémie, LDH
+  - Bilan cardiaque (anthracyclines) : échocardiographie (FEVG), ECG
+  - Conservation du sperme ou d'ovocytes ; pose d'un cathéter central
 - **Molécules de chimiothérapie**
-  - Sels de platine (cisplatine, carboplatine) ; Toxicité (rénale, neurologique)
-  - Antracyclines (Doxorubicine) ; Toxicité : cardiaque
-  - Alkylants (cyclophosphamide) ; Toxicité : neurologique
-  - Anti-métabolites (méthotrexate, 5-FU) ; Toxicité : rénale, hépatique, mucite
-  - Vinca-alcaloïdes (vincristine, vinblastine) ; Toxicité : neurologique, digestive
-  - L-asparaginase
-- **ATRA**
-- **Greffe de moelle osseuse**
+  - ==Anthracyclines== (daunorubicine, idarubicine, doxorubicine) ; toxicité : ==cardiaque==, myélotoxicité, alopécie
+  - Alkylants (cyclophosphamide) ; toxicité : cystite hémorragique (prévention par mesna), myélotoxicité, stérilité
+  - Antimétabolites (méthotrexate, cytarabine ou aracytine, 6-mercaptopurine) ; toxicité : mucite, hépatique, rénale (méthotrexate à forte dose : sauvetage par acide folinique), cérébelleuse (cytarabine à forte dose)
+  - Vinca-alcaloïdes (vincristine) ; toxicité : neuropathie périphérique, constipation ; ==jamais par voie intrathécale== (mortel)
+  - L-asparaginase ; toxicité : allergie, pancréatite, thromboses, hépatotoxicité
+  - ==Corticoïdes== (prednisone, dexaméthasone) : cytotoxiques dans la LAL
+- **Thérapies ciblées** : ==ATRA== et ==trioxyde d'arsenic== (LAM3), inhibiteurs de tyrosine kinase (imatinib, dasatinib, ponatinib) dans la LAL Ph+, inhibiteurs de FLT3 (midostaurine), vénétoclax ; immunothérapie (blinatumomab)
+- ==Allogreffe de cellules souches hématopoïétiques==
 
 #### 2.2. Moyens non spécifiques
-- Hospitalisation en isolement
-- Corticothérapie : prednisone
-- Antibiothérapie
-- Transfusion sanguine iso groupe isorhésus de CGR, PLQ
-- Hyperhydratation, urucolytiques
-- Déparasitage (albendazole)
-- Leucaphérèse
+- Hospitalisation en isolement protecteur
+- Antibiothérapie : neutropénie fébrile → antibiothérapie IV à large spectre en urgence (bêta-lactamine anti-pyocyanique ± aminoside)
+- Transfusion isogroupe isorhésus de CGR et de plaquettes (seuil plaquettaire 10 G/L, plus haut si fièvre, saignement ou geste invasif)
+- Prévention de la lyse : hyperhydratation, allopurinol ou ==rasburicase== (formes hyperleucocytaires ; contre-indiquée si déficit en G6PD)
+- Déparasitage (albendazole, ivermectine contre l'anguillulose avant la corticothérapie)
+- Leucaphérèse (leucostase, sauf LAM3)
 - Psychothérapie de soutien
 
 ### 3. Indications
 - **LAL**
-  - **Préphase** : Corticoïdes : 1-2mg/kg (pendant 1 semaine)
-  - **Induction poly chimiothérapie** : Vincristine, Antracyclines, Asparaginase ; thérapie ciblée, prophylaxie méningée (chimiothérapie intra thécale, irradiation)
-  - **Consolidation** : réduction de la maladie résiduelle : cure séquentielle avec : Étoposide, Méthotrexate, Aracytine.
-
-Selon l’âge, de la réponse et de l’existence de donneur HLA-identique il sera décidé soit
-
-    - Un traitement intensif
-    - Un 2ème traitement de consolidation
-    - Un traitement d’entretien chez le sujet plus âgé
+  - **Préphase** : corticoïdes (prednisone 60 mg/m²/j, soit 1-2 mg/kg/j) pendant 1 semaine + 1re injection intrathécale ; la corticosensibilité à J8 est pronostique
+  - **Induction** : vincristine, anthracycline, asparaginase, corticoïdes ; ITK si LAL Ph+ ; prophylaxie neuroméningée par chimiothérapie intrathécale (méthotrexate ± cytarabine ± corticoïde), irradiation encéphalique réservée aux atteintes méningées
+  - **Consolidation / intensification** : réduction de la maladie résiduelle : méthotrexate à forte dose, cytarabine, étoposide, cyclophosphamide
+  - **Entretien (tous les patients)** : 6-mercaptopurine quotidienne + méthotrexate hebdomadaire per os, pour une durée totale de traitement d'environ 2 ans
+  - **Allogreffe** : formes à haut risque (MRD positive, KMT2A, hypodiploïdie), échec ou rechute, si donneur HLA-compatible
 - **LAM**
-  - **Induction** : Aracytine : J1-J7 ; Doxorubicine : J1-J3
-  - ==Allogreffe== de CSH si donneur HLA compatible
-  - **Consolidation** : ARA-C à forte dose associée à une Antracycline, ou Étoposide
-
-LAM3 : acide trans rétinoïque (ATRA)
+  - **Induction (« 3 + 7 »)** : cytarabine (aracytine) J1-J7 + anthracycline (daunorubicine ou idarubicine) J1-J3 ; + midostaurine si mutation FLT3
+  - **Consolidation** : cytarabine à forte dose (risque favorable) ; ==allogreffe== de CSH en première RC si risque intermédiaire ou défavorable et donneur HLA-compatible
+  - **Sujet âgé ou fragile** : azacitidine + vénétoclax, ou soins de support
+  - **LAM3** : ==ATRA + trioxyde d'arsenic== (± anthracycline si hyperleucocytose) ; correction de la CIVD (plaquettes, fibrinogène) ; surveiller le ==syndrome de différenciation== (fièvre, détresse respiratoire, épanchements → dexaméthasone)
 
 ### 4. Surveillance
-- EDS : clinique et paraclinique
-- Surveiller les complications : digestives (diarrhée), infections, hémorragies, syndrome de lyse tumorale secondaire
+- EDS : clinique et paraclinique (hémogramme, MRD)
+- Complications : neutropénie fébrile, mucite, diarrhée, hémorragies, syndrome de lyse tumorale, cardiotoxicité (FEVG), neuropathie, pancréatite
+- Long terme : rechutes, infertilité, cancers secondaires, séquelles cardiaques
+
+@@explications
+## L'idée en mots simples
+La moelle est l'usine qui fabrique les cellules du sang. Dans la leucémie aiguë, une cellule jeune devient cancéreuse, se multiplie sans mûrir et envahit toute l'usine. Les cellules normales n'ont plus de place : il manque des globules rouges, des globules blancs efficaces et des plaquettes.
+
+## Pour retenir
+- Les trois manques : globules rouges (pâleur), polynucléaires (infections), plaquettes (saignements).
+- Aiguë : cellules jeunes, début brutal, urgence. Chronique : cellules mûres, évolution lente.
+- Chromosome Philadelphie : marque de la leucémie myéloïde chronique, mais on le trouve aussi dans certaines LAL (surtout de l'adulte), où il est de mauvais pronostic.
+
+## Les pièges
+- Les leucocytes ne sont pas toujours élevés : ils peuvent être normaux ou bas.
+- Sans myélogramme, pas de diagnostic de leucémie aiguë.
+- Fièvre chez un malade sans polynucléaires : antibiotiques immédiats, sans attendre les résultats.
+
+## Lien avec ton cours de L3
+Chapitres « Hématopoïèse et sa régulation », « Hémogramme » et « Explorations des organes hématopoïétiques ».
