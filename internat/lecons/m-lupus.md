@@ -1,15 +1,15 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M2 MS LUPUS ERYTHEMATEUX AIGU DISSEMINE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M2 MS LUPUS ERYTHEMATEUX AIGU DISSEMINE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
   1. Définition
   2. Intérêt
 II. SIGNES
-  A. TDD : LEA dans sa forme cutanéo-articulaire de la jeune femme adulte
+  A. TDD : LES dans sa forme cutanéo-articulaire de la femme jeune
     1. Clinique
     2. Signes paracliniques
-    3. Évolution -Pronostic
+    3. Évolution - Pronostic
   B. Formes cliniques
     1. Formes selon les manifestations cutanées
     2. Atteintes des organes
@@ -29,109 +29,109 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-Le lupus érythémateux aigu disséminé (LEAD) ou lupus érythémateux systémique (LES) est une maladie auto-immune systémique, protéiforme (d’expression clinique très variable), caractérisée par une évolution par des poussées successives entrecoupées de rémissions et par la production d’anticorps antinucléaires et plus particulièrement d’anticorps anti-ADN natif
+Le lupus érythémateux aigu disséminé (LEAD) ou ==lupus érythémateux systémique (LES)== est une maladie auto-immune systémique, protéiforme (d'expression clinique très variable), évoluant par ==poussées== entrecoupées de rémissions, et caractérisée par la production d'==anticorps antinucléaires==, en particulier d'==anticorps anti-ADN natif==
 
 ### 2. Intérêt
-- **Épidémiologique** : connectivite fréquente, sa prévalence est plus élevée chez la femme jeune en période d’activité génitale, sujets noirs +++
+- **Épidémiologique** : connectivite fréquente, à nette prédominance féminine (9 femmes pour 1 homme), en période d'activité génitale ; plus fréquente et plus sévère chez les ==sujets noirs== (atteinte rénale ++)
 - **Diagnostique**
   - Polymorphisme clinique → diagnostic difficile
-  - Ac anti DNA natif +++
+  - Anticorps anti-ADN natif +++ ; critères de classification ==EULAR/ACR 2019==
 - **Pronostique**
-  - PV : par ses complications : rénales, iatrogènes…
+  - PV : complications rénales, neurologiques, infectieuses, iatrogènes, cardiovasculaires (athérosclérose)
   - PF : atteintes articulaires invalidantes altérant la qualité de vie
-  - P Esthétique : caractère affichant des lésions, alopécie cicatricielle
-- **Thérapeutique** : difficulté thérapeutique, mais apport bénéfique de la photoprotection, des APS, et surtout des traitements innovants (Rituximab…)
+  - P esthétique : lésions affichantes, alopécie cicatricielle
+- **Thérapeutique** : ==hydroxychloroquine pour tous==, photoprotection, corticoïdes à la plus faible dose possible, immunosuppresseurs et biothérapies (bélimumab, anifrolumab, rituximab)
 
 ## II. SIGNES
 
-### A. TDD : LEA dans sa forme cutanéo-articulaire de la jeune femme adulte
+### A. TDD : LES dans sa forme cutanéo-articulaire de la femme jeune
 
 #### 1. Clinique
 
 ##### 1.1. Signes fonctionnels
 
-Cette jeune femme peut consulter pour des signes cutanés, ou articulaires, l’interrogatoire doit être minutieux et préciser les ATCD personnels (médicaux, chirurgicaux, et gynéco-obstétricaux), et familiaux avec élaboration d’un arbre généalogique
+Cette jeune femme peut consulter pour des signes cutanés ou articulaires ; l'interrogatoire, minutieux, précise les ATCD personnels (médicaux, chirurgicaux, gynéco-obstétricaux : fausses couches, thromboses), la prise de médicaments, et les ATCD familiaux avec élaboration d'un arbre généalogique
 
 ##### 1.2. Signes généraux
-- Fièvre au long cours, mais surtout lors des poussées
+- Fièvre au long cours, surtout lors des poussées
 - AEG : asthénie, anorexie, amaigrissement
 
 ##### 1.3. Signes physiques
 
 ###### 1.3.1. Signes dermatologiques
-- **Lésions spécifiques**
-  - **Peau glabre** : classiquement : érythème, œdème, squames, papules, bulles
-    - **Caractères** : rarement prurigineux, indolore mais légèrement cuisant, à bordure émiettée sans atrophie ni hyperkératose, se groupant en nappes confluentes
+- **Lésions spécifiques (lupus cutané aigu)**
+  - **Peau glabre** : érythème, œdème, squames, papules, parfois bulles
+    - **Caractères** : rarement prurigineuses, indolores ou légèrement cuisantes, à bordure émiettée, sans atrophie ni hyperkératose, se groupant en nappes confluentes ; ==photosensibles==
     - **Topographie**
-      - **Localisée** : visage : donnant la topographie dite en vespertilio (ou en loup de carnaval), par la disposition médio-faciale chevauchant la racine du nez s’étendant sur les pommettes, avec respect des sillons nasogéniens dessinant ainsi un aspect en aile de papillon ; front ; orbite ; cou ; décolleté
-      - **Diffuse** : sur les zones photo-exposées, dos des mains (interarticulaires)
-  - **Muqueuses** : érosions gingivales, palatines, jugales, labiales
+      - **Localisée** : visage, en ==vespertilio== (loup de carnaval) : disposition médio-faciale sur la racine du nez et les pommettes, ==respectant les sillons nasogéniens==, dessinant une ==aile de papillon== ; front, orbites, cou, décolleté
+      - **Diffuse** : zones photo-exposées, dos des mains (entre les articulations, en respectant les articulations)
+  - **Muqueuses** : érosions ou ulcérations buccales (palais ++), souvent indolores
 - **Lésions non spécifiques**
   - **Vasculopathie**
-    - Acrosyndromes précédant les lésions cutanées : syndrome de Raynaud avec sa phase syncopale et sa phase asphyxique
-    - Livédos : diffus, non infiltrés, à mailles fines non fermées, formant des cercles incomplets (livédos racemosa) ; siégeant aux membres et tronc
-    - HTA, valvulopathies
-    - Purpura vasculaire, ulcères de jambes, hémorragies en flammèches (sous unguéales), urticaires avec œdème de Quincke
-    - Thromboses artérielles, nécroses cutanées…
+    - Acrosyndrome : ==syndrome de Raynaud== avec phase syncopale, phase asphyxique puis phase de récupération
+    - Livedo à mailles larges, irrégulières, non fermées (==livedo racemosa==), aux membres et au tronc ; évocateur d'un SAPL associé
+    - Purpura vasculaire, ulcères de jambe, hémorragies sous-unguéales en flammèches, urticaire (vasculite urticarienne), œdème de Quincke
+    - Thromboses artérielles, nécroses cutanées (SAPL)…
   - **Muqueuses** : lésions aphtoïdes buccales ou linguales
-  - **Phanères** : alopécie contemporaine aux poussés
+  - **Phanères** : ==alopécie diffuse non cicatricielle== contemporaine des poussées
 
-###### 1.3.2. Signes rhumatologique
+###### 1.3.2. Signes rhumatologiques
 - ==Arthralgies== des petites articulations distales, migratrices, transitoires, asymétriques
-- ==Oligo ou polyarthrite== en général bilatérale, symétrique, aiguë, fébrile, et non destructrice, souvent non déformante, (sauf rhumatisme de Jaccoud ou on a des déformations rares et réductibles) ; siège : IPP, MCP, genoux, carpes, chevilles
-- ==Ostéonécroses== aseptiques des plus grosses têtes osseuses
+- ==Oligo- ou polyarthrite== en général bilatérale, symétrique, aiguë, fébrile, non destructrice, le plus souvent non déformante (sauf ==rhumatisme de Jaccoud== : déformations réductibles) ; siège : IPP, MCP, genoux, carpes, chevilles
+- ==Ostéonécroses aseptiques== des têtes osseuses (tête fémorale ++), favorisées par la corticothérapie
 - **Ténosynovites, ostéoporose**
 - **Myalgies**
 
-→ ==Au total== : fièvre, manifestations cutanées et articulaires chez cette jeune femme évoque d’emblée le diagnostic de maladie lupique
+→ ==Au total== : fièvre, manifestations cutanées et articulaires chez une femme jeune évoquent d'emblée le diagnostic de maladie lupique
 
-→ Examen clinique complet : recherche d’autres atteintes qui en détermineront le pronostic
+→ Examen clinique complet (TA, BU ++) : recherche d'autres atteintes qui en détermineront le pronostic
 
 #### 2. Signes paracliniques
-- **Examens d’orientation (non spécifiques)**
+- **Examens d'orientation (non spécifiques)**
   - **Biologie**
-    - Hémogramme : pancytopénie : anémie normochrome normocytaire avec test de Coombs souvent (+), leucopénie, thrombopénie
-    - SIBNS : VS accélérée, hyperfibrinémie
-    - Hypocomplémentémie : CH50, C3 et C4
-    - EPS : Hypergammaglobulinémie polyclonale
-    - Immunologie (±) : AAN (les plus sensibles), Anti DNA natif (les plus spécifiques), Anti SSA (Ro) Anti SSB (La), anti Sm, Anti RNP
-  - **Imagerie** : Rx thorax, écho-cœur, TDM, IRM, angiographie
+    - Hémogramme : anémie (inflammatoire, ou hémolytique auto-immune avec test de Coombs positif), leucopénie avec ==lymphopénie==, thrombopénie auto-immune
+    - SIBNS : VS accélérée, hyperfibrinémie ; ==CRP normale ou peu élevée== (une CRP élevée fait chercher une infection ou une sérite)
+    - Hypocomplémentémie : CH50, C3 et C4 bas (consommation : activité, atteinte rénale)
+    - EPS : hypergammaglobulinémie polyclonale
+    - Atteinte rénale systématiquement recherchée : BU, protéinurie (rapport protéinurie/créatininurie), sédiment urinaire, créatininémie
+  - **Imagerie** : Rx thorax, échocardiographie ; TDM, IRM, angiographie selon les atteintes
   - **Électriques** : ECG, ERG, EEG
 - **Examens de meilleure spécificité**
+  - **Immunologie**
+    - ==Anticorps antinucléaires (AAN)== par immunofluorescence indirecte sur cellules HEp-2 : les plus sensibles (positifs dans plus de 95 % des cas ; leur absence rend le LES improbable), peu spécifiques
+    - ==Anti-ADN natif== (test de Farr, ELISA, IFI sur Crithidia) : les plus spécifiques, corrélés à l'activité et à l'atteinte rénale
+    - Anticorps anti-antigènes nucléaires solubles (anti-ECT) : ==anti-Sm== (très spécifiques), anti-SSA (Ro) et anti-SSB (La) (lupus subaigu, lupus néonatal), anti-RNP
+    - Antiphospholipides : anticoagulant circulant lupique, anticardiolipine, anti-β2-glycoprotéine I (SAPL)
   - ==Biopsie== des lésions de lupus cutané aigu avec étude histologique qui montre les lésions ==spécifiques==
-    - Nécrose liquéfiante des cellules basales
+    - Nécrose liquéfiante (dégénérescence vacuolaire) des cellules basales
     - Hyperkératose peu importante et dégénérescence des kératinocytes
     - Œdème du derme superficiel
-    - Infiltrat lymphocytaire mononuclée périvasculaire du derme profond
-  - **Immunofluorescence**
-    - **Directe** : met en évidence des anticorps fixés sur la peau : bande lupique : dépôts d’Ig G, A, et M et/ou du complément à la JDE
-    - **Indirecte** : dans le sérum : met en évidence les anticorps anti-DNA natifs les plus évocateurs, anti-Sm
+    - Infiltrat lymphocytaire mononucléé périvasculaire du derme
+  - **Immunofluorescence directe** : ==bande lupique== : dépôts d'IgG, IgA, IgM et/ou de complément à la jonction dermo-épidermique ; positive en peau lésée, et en peau saine non exposée en cas de lupus systémique
+  - **Ponction-biopsie rénale** : si protéinurie ≥ 0,5 g/24 h, hématurie ou insuffisance rénale
 
-#### 3. Évolution -Pronostic
+#### 3. Évolution - Pronostic
 
 ##### 3.1. Éléments de surveillance
-- **Clinique** : douleur articulaire, manifestations viscérales et cutanées, constantes (T°, TA, Pouls, BU)
-- **Paraclinique** : NFS, VS, CRP, complément, Anti-DNA natifs, anti-ECT
+- **Clinique** : douleurs articulaires, manifestations viscérales et cutanées, constantes (T°, TA, pouls), BU
+- **Paraclinique** : NFS, VS, CRP, complément, anti-ADN natif, anti-ECT, créatininémie, protéinurie
 
 ##### 3.2. Modalités évolutives
 
-l’évolution ne se conçoit que sous traitement
+L'évolution ne se conçoit que sous traitement.
 
-- L’évolution est chronique se faisant par poussées et rémissions déclenchées par les mêmes facteurs
-- Favorable si traitement bien conduit : hyperpigmentation (peau noire) sans cicatrices
-- Ailleurs l’évolution est émaillée par des complications
+- L'évolution est chronique, par poussées et rémissions, déclenchées par les mêmes facteurs (soleil, grossesse, infection, arrêt du traitement)
+- Favorable si le traitement est bien conduit : hyperpigmentation (peau noire) sans cicatrices
+- Ailleurs, l'évolution est émaillée de complications
   - Liées à la corticothérapie
   - Liées aux atteintes viscérales
-  - Complications infectieuses : tuberculose pulmonaire, infections dentaires, urinaires
-  - Hyperkaliémie, acidose métabolique, OAP
-  - Complications thrombo-emboliques, néoplasiques
+  - Infectieuses : ==tuberculose== pulmonaire, pneumocoque, infections dentaires et urinaires
+  - Liées à l'insuffisance rénale : hyperkaliémie, acidose métabolique, OAP
+  - Thrombo-emboliques (SAPL), cardiovasculaires (athérosclérose précoce), néoplasiques (lymphomes)
 
 ##### 3.3. Facteurs pronostiques
-- **Terrain**
-  - Âge de survenu : enfant, sujet âgé
-  - Sexe masculin
-  - Conditions socio-économiques défavorisées
-  - **Clinique** : gravité des lupoviscérites
+- **Terrain** : âge de survenue (enfant, sujet âgé), sexe masculin, sujet noir, conditions socio-économiques défavorisées, mauvaise observance
+- **Clinique** : gravité des atteintes viscérales (néphropathie de classe III ou IV, neurolupus), SAPL, HTA, insuffisance rénale
 
 ### B. Formes cliniques
 
@@ -139,101 +139,125 @@ l’évolution ne se conçoit que sous traitement
 - **Lupus érythémateux discoïde = chronique**
   - **Clinique** : 3 lésions élémentaires
     - Érythème congestif (télangiectasies)
-    - Squames d’épaisseur variable s’enfonçant en clou dans les orifices pilaires
-    - Atrophie cicatricielle prédominant au centre des lésions dépigmentées
-  - **Histologie** : hyperkératose, dégénérescence kératinocytes…
-  - ==IFD== (+) seule sur peau malade, IFI (+)
-  - **Évolution** : dégénérescence en carcinome épidermoïde
-- **Lupus érythémateux subaigu** : forme maculeuse, psoriasiforme (papulo-squameuse) ou annulaire ; hyperpigmentation +++ IFD (+) sur tous les prélèvements ; histologie : intense dégénérescence des kératinocytes, discrète hyperkératose, infiltrat peu abondant
+    - Squames d'épaisseur variable s'enfonçant en clou dans les orifices pilaires
+    - Atrophie cicatricielle prédominant au centre des lésions, dépigmentées sur peau noire ; ==alopécie cicatricielle== au cuir chevelu
+  - **Histologie** : hyperkératose, dégénérescence des kératinocytes…
+  - ==IFD== positive seulement sur la peau malade ; AAN souvent négatifs
+  - **Évolution** : évolution vers un LES dans 5 à 10 % des cas ; dégénérescence possible en carcinome épidermoïde sur lésions anciennes
+- **Lupus érythémateux subaigu** : forme annulaire ou psoriasiforme (papulo-squameuse), photosensible ; guérison sans cicatrice mais avec dyschromie ; ==anti-SSA== très fréquents ; parfois induit par un médicament ; histologie : intense dégénérescence des kératinocytes, discrète hyperkératose, infiltrat peu abondant
 
 #### 2. Atteintes des organes
-- **Atteinte rénale** : évoquée devant SN impur avec : HTA, œdème de type rénal… Classification OMS après PBR : facteur pronostic important +++
-  - **Type I** : glomérule normal
-  - **Type II** : glomérulonéphrite mésangiale
-  - **Type III** : glomérulonéphrite proliférative segmentaire et focale (GSF)
-  - **Type IV** : glomérulonéphrite proliférative diffuse (corps de wire-loop capillaires)
-  - **Type V** : glomérulonéphrite extra-membraneuse (GEM)
-  - **Type VI** : sclérose glomérulaire évolutive
-- **Atteinte neuropsychiatrique** : neurolupus : comitialité, AVC, méningites, neuropathies périphériques, neuromyélite de Devic avec hémi ou paraplégie + NORB
-- **Atteinte cardio-vasculaire** : toutes les tuniques du cœur peuvent être atteintes : péricardite, endocardite dite de Libman-Sachs, myocardite avec TDR
-- **Atteinte pleuro-pulmonaire** : pleurésie sérofibrineuse volontiers bilatérale, HTAP
+- **Atteinte rénale (néphropathie lupique)** : fréquente et grave chez le sujet noir ; évoquée devant un syndrome néphrotique impur (HTA, hématurie, insuffisance rénale) ou une simple protéinurie. Classification ==ISN/RPS== après PBR : facteur pronostique important +++
+  - **Classe I** : lupique mésangiale minime (glomérules normaux en microscopie optique)
+  - **Classe II** : glomérulonéphrite mésangiale proliférative
+  - **Classe III** : glomérulonéphrite proliférative focale (< 50 % des glomérules)
+  - **Classe IV** : glomérulonéphrite proliférative diffuse (≥ 50 % des glomérules), anses capillaires en « fil de fer » (wire loops) ; classes III et IV = les plus graves
+  - **Classe V** : glomérulonéphrite extramembraneuse
+  - **Classe VI** : sclérose glomérulaire avancée (≥ 90 % des glomérules)
+- **Atteinte neuropsychiatrique (neurolupus)** : comitialité, AVC (SAPL), méningite aseptique, myélite transverse, neuropathies périphériques, troubles psychiatriques ; association possible à une neuromyélite optique (NORB + myélite)
+- **Atteinte cardiovasculaire** : toutes les tuniques du cœur peuvent être atteintes : ==péricardite== (la plus fréquente), endocardite de ==Libman-Sacks==, myocardite avec TDR ; coronaropathie précoce
+- **Atteinte pleuro-pulmonaire** : pleurésie sérofibrineuse volontiers bilatérale, pneumopathie lupique, hémorragie alvéolaire (grave), HTAP
 - **Atteinte oculaire** : rétinite dysorique, névrite optique, thrombose des vaisseaux rétiniens
-- **Atteinte abdominale** : hépatique (hépatomégalie), spléno-ganglionnaire (splénomégalie)
+- **Atteinte abdominale** : hépatique (hépatomégalie), spléno-ganglionnaire (splénomégalie, adénopathies)
 
 #### 3. Formes selon le terrain
 - **Maladie lupique et grossesse**
-  - Toute grossesse survenant chez une femme lupique doit être considérée comme une grossesse à haut risque et surveillée
+  - Toute grossesse chez une femme lupique est une ==grossesse à haut risque==, à programmer en période de lupus quiescent (≥ 6 mois) et à surveiller
   - Il y a un échange de mauvais procédés
-    - Influence du lupus sur la grossesse : avortement, hypotrophie, lupus néonatal, risque de myocardite fœtale
+    - Influence du lupus sur la grossesse : avortement, prééclampsie, hypotrophie, prématurité, lupus néonatal
     - Influence de la grossesse sur le lupus : déclenche et aggrave les poussées lupiques
-- **Lupus néonatal** : les 1ère semaines de vie, avec éruption cutanée, plaques arrondies, polycycliques, hypo pigmentées, il se traduit par des TDR (BAV) pouvant entrainer la mort et des lésions de lupus subaigu
-- **Lupus de l’enfant** : forme grave car en règle viscérale : rénale et neurologique
-- **Lupus de l’homme** : il est rare mais grave (mortalité+++), atteinte glomérulaire+++, moindre atteinte articulaire
+- **Lupus néonatal** : lié au passage des ==anticorps anti-SSA== maternels ; éruption des premières semaines de vie (plaques arrondies, polycycliques, hypopigmentées, de lupus subaigu), transitoire ; ==BAV congénital== définitif pouvant entraîner la mort (dépistage par échographie cardiaque fœtale)
+- **Lupus de l'enfant** : forme grave, car en règle viscérale : rénale et neurologique
+- **Lupus de l'homme** : rare mais grave (mortalité +++), atteinte glomérulaire +++, moindre atteinte articulaire
+- **Lupus induit** : médicaments (isoniazide, hydralazine, procaïnamide, minocycline, anti-TNF, interféron, anticonvulsivants ; IPP et terbinafine pour le lupus subaigu) ; atteinte surtout cutanéo-articulaire et séreuse ; ==anticorps anti-histones==, anti-ADN natif rares ; régression à l'arrêt du médicament
 
 #### 4. Formes associées
-- **Syndrome de Sharp** : lupus + sclérodermie + polymyosite + PR
+- **Syndrome de Sharp (connectivite mixte)** : signes de lupus, de sclérodermie, de polymyosite et de PR ; anticorps anti-U1-RNP à titre élevé
 - **Lupus + autres maladies auto-immunes**
-  - Lupus + SAPL
-  - Lupus + PR
+  - Lupus + ==SAPL== : thromboses artérielles ou veineuses, fausses couches répétées ; antiphospholipides persistants à 12 semaines d'intervalle
+  - Lupus + PR (« rhupus »)
   - Lupus + syndrome de Gougerot-Sjögren : anticorps anti-SSA ou anti-SSB
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
-- **Épidémiologique** : femme jeune noire en âge de procréer
-- **Clinique** : lésions cutanées spécifiques ou non, manifestations articulaires et manifestations d’atteinte d’autres appareils : **4 critères sur 11 d’ACR (+) → lupus systémique**
-- **Paraclinique** : IFD et IFI, biopsie cutanée, biopsie rénale
+- **Épidémiologique** : femme jeune, noire, en âge de procréer
+- **Clinique** : lésions cutanées spécifiques ou non, manifestations articulaires et atteintes d'autres appareils
+- **Paraclinique** : AAN, anti-ADN natif, anti-Sm, complément ; biopsie cutanée et IFD, biopsie rénale
+- **Critères de classification**
+  - Anciens critères ACR 1997 : **4 critères sur 11 d'ACR (+) → lupus systémique**
+  - Critères ==EULAR/ACR 2019== : critère d'entrée AAN ≥ 1/80, puis score ≥ 10 avec au moins un critère clinique (ex. : néphropathie de classe III ou IV = 10 ; lupus cutané aigu, arthrite, péricardite aiguë, anti-ADN natif ou anti-Sm = 6 chacun)
 
 ### 2. Diagnostic différentiel
-- **PR** : donne polyarthrite périphérique bilatérale et grossièrement symétrique + raideur matinale + facteur rhumatoïde (+), Ac anti CCP
-- **Dermatomyosite** : papules de gottron, érythème palpébral, anti JO1
-- **Sclérodermie systémique** : achromie mouchetée
-- **Autres** : dermatophytie, eczéma…
+- **PR** : polyarthrite périphérique bilatérale et grossièrement symétrique, raideur matinale, érosions, facteur rhumatoïde, ==anticorps anti-CCP==
+- **Dermatomyosite** : papules de Gottron (sur les articulations), érythème liliacé des paupières, déficit musculaire proximal, CPK élevées
+- **Sclérodermie systémique** : sclérodactylie, achromie mouchetée (« poivre et sel »)
+- **Infections** devant fièvre + arthrites + cytopénies : VIH, hépatites B et C, endocardite
+- **Autres** : lupus induit ; devant l'érythème facial : dermite séborrhéique, rosacée, photosensibilisation ; dermatophytie, eczéma…
 
 ### 3. Diagnostic étiologique
 - Cause inconnue
 - Lupus spontané
-- Lupus induit : AINS, IPP, Anti-HTA, Chimiothérapie, Statines, …
+- Lupus induit *cf. formes selon le terrain*
 
-NB : Facteurs incriminés sont
+**NB** : facteurs incriminés
 
-  - Facteurs génétiques : famille lupique
-  - Facteurs hormonaux : rôle très probable des œstrogènes
-  - Facteurs physiques : photo-exposition, effet de la lumière
+- **Génétiques** : famille lupique, déficits en fractions du complément (C1q, C2, C4)
+- **Hormonaux** : rôle très probable des œstrogènes
+- **Environnementaux** : exposition solaire (UV), infections virales (EBV), tabac
 
 ## IV. TRAITEMENT
 
 ### 1. Buts
 - À court terme : juguler la poussée
-- À moyen terme : limiter la répétition de poussée, éviter la survenue de complications
-- À long terme : tenir compte du risque vasculaire, améliorer la qualité de vie
+- À moyen terme : limiter la répétition des poussées, éviter la survenue de complications
+- À long terme : épargner la corticothérapie, tenir compte du risque vasculaire, améliorer la qualité de vie
 
 ### 2. Moyens
 - **Mesures hygiéno-diététiques**
-  - Repos, photoprotection (éviter exposition solaire), sevrage tabagique
-  - Éducation thérapeutique : expliquer la maladie, le traitement, le suivi
+  - Repos, ==photoprotection== (vêtements couvrants, écran solaire), ==sevrage tabagique== (le tabac diminue l'efficacité de l'hydroxychloroquine)
+  - Sous corticoïdes : régime pauvre en sel (bouillons cubes) et en sucres rapides, calcium et vitamine D
+  - Vaccinations (grippe, pneumocoque) ; vaccins vivants (fièvre jaune) contre-indiqués sous immunosuppresseurs ou forte corticothérapie
+  - Éducation thérapeutique : expliquer la maladie, le traitement, le suivi, la contraception
 - **Moyens médicamenteux**
   - **Traitements locaux**
-    - **Dermatologiques** : photoprotection, dermocorticoïdes, immunosuppresseurs
-    - **Rhumatologiques** : injections articulaires, synoviorthèses, héxacetonide triamcinolone
+    - **Dermatologiques** : photoprotection, dermocorticoïdes, tacrolimus topique
+    - **Rhumatologiques** : infiltrations articulaires, synoviorthèses (hexacétonide de triamcinolone)
   - **Traitements généraux**
-    - **Moyens symptomatiques** : AA, AINS, AAP, ATC, ATB, chirurgie orthopédique
+    - **Moyens symptomatiques** : antalgiques, AINS, aspirine à faible dose (antiphospholipides), anticoagulants (AVK si SAPL thrombotique), antibiotiques, IEC ou ARA2 (protéinurie, HTA), chirurgie orthopédique
     - **Traitement de fond**
-      - ==APS== = Amino 4 Quinoléines
-      - Chloroquine 3.5mg/Kg/j
-      - HQ (Plaquenil) 6.5mg/kg/j ou 400mg/jr
-      - **Glucocorticoïdes** : Prednisone/ Méthylprednisolone
-      - **Autres immunosuppresseurs** : Cyclophosphamide (per os, voie IV), Azathioprine, Mycophénolate mofétil 1g x 2/j per os, Méthotrexate
-      - **Traitements associés** : thalidomide, dapsone, rétinoïde
-      - **Biothérapie** : Rituximab, Belimumab = Ac anti BlyS : perfusion toutes les 02 semaines pendant 1 mois puis tous les 28 jours
+      - ==Antipaludéens de synthèse (APS)== = amino-4-quinoléines
+      - ==Hydroxychloroquine== (Plaquenil) ≤ 5 mg/kg/j de poids réel (souvent 400 mg/j), à tous les patients sauf contre-indication : réduit poussées, thromboses et mortalité ; surveillance ophtalmologique (OCT, champ visuel) au début puis chaque année après 5 ans
+      - Chloroquine (≤ 2,3 mg/kg/j de poids réel) si l'hydroxychloroquine n'est pas disponible ; plus rétinotoxique
+      - **Glucocorticoïdes** : prednisone 0,5 à 1 mg/kg/j selon la gravité, bolus de méthylprednisolone dans les formes graves ; objectif ≤ 5 mg/j au long cours, voire arrêt
+      - **Autres immunosuppresseurs** : cyclophosphamide IV, mycophénolate mofétil 1 g × 2 à 3/j per os, azathioprine (autorisée pendant la grossesse), méthotrexate
+      - **Traitements associés (formes cutanées)** : thalidomide, dapsone, rétinoïdes
+      - **Biothérapies** : bélimumab (anti-BLyS) : perfusion toutes les 2 semaines pendant 1 mois puis tous les 28 jours ; anifrolumab (anti-récepteur de l'interféron de type I) ; rituximab (anti-CD20) dans les formes réfractaires
 
 ### 3. Indications
-- Mesures hygiéno-diététiques dans tous les cas
-- Mesures adjuvants : au besoin
-- Femme enceinte : corticothérapie
-- Formes cutanéo-articulaires non compliquée : hydroxychloroquine + AINS ou corticoïdes faible dose
-- Formes articulaires pures : MTX à faibles doses (initialement)
-- Formes graves (neurologique…) : corticothérapie à fortes doses, cyclophosphamide++, mycophénolate mofétil++
-- Contraception : on préfèrera les micropilules progestatives aux œstrogènes, et au stérilet
+- Mesures hygiéno-diététiques et ==hydroxychloroquine dans tous les cas==
+- Mesures adjuvantes : au besoin
+- **Formes cutanéo-articulaires non compliquées** : hydroxychloroquine + photoprotection + dermocorticoïdes ; AINS ou corticoïdes à faible dose, de courte durée
+- **Formes articulaires persistantes** : méthotrexate à faible dose ; bélimumab ou anifrolumab si échec
+- **Sérites** : AINS ou corticothérapie à dose moyenne
+- **Néphropathie de classe III ou IV (± V)** : induction par bolus de méthylprednisolone puis prednisone + mycophénolate mofétil ou cyclophosphamide IV (faible dose, schéma Euro-Lupus), ± bélimumab ; entretien par mycophénolate mofétil ou azathioprine pendant plusieurs années ; IEC ou ARA2, contrôle de la TA
+- **Formes graves (neurologique, hématologique sévère)** : corticothérapie à fortes doses (bolus), ==cyclophosphamide== ++ ; rituximab si échec
+- **SAPL** : AVK au long cours après une thrombose ; aspirine à faible dose si antiphospholipides sans thrombose
+- **Femme enceinte** : poursuivre l'hydroxychloroquine, corticothérapie à faible dose, azathioprine si besoin ; aspirine à faible dose ; HBPM si SAPL ; ==mycophénolate, cyclophosphamide et méthotrexate contre-indiqués== (tératogènes), à arrêter avant la conception
+- **Contraception** : progestatifs (micropilule, implant) ou stérilet (lévonorgestrel ou cuivre) ; ==œstrogènes contre-indiqués== en cas de lupus actif ou d'antiphospholipides
 
 *Lire : cours dermatologie Pr F Ly 2019, KB ECN +++*
+
+@@explications
+## L'idée en mots simples
+Le système immunitaire se trompe de cible et fabrique des anticorps contre le noyau de ses propres cellules. Ces anticorps forment des amas qui se déposent un peu partout, surtout dans la peau, les articulations et les reins, et y allument une inflammation.
+
+## Pour retenir
+- La malade type : une femme jeune avec de la fièvre, des douleurs articulaires et une rougeur du visage après le soleil.
+- Trois dosages : anticorps antinucléaires (sensibles), anti-ADN natif (spécifiques), complément (bas pendant la poussée).
+- Le rein se surveille à la bandelette urinaire, à chaque visite.
+
+## Les pièges
+- Dans le lupus, la protéine C réactive reste normale ou peu élevée : si elle monte nettement, cherche une infection (ou une sérite).
+- Les articulations sont douloureuses mais ne se détruisent pas, contrairement à la polyarthrite rhumatoïde.
+- Pas de pilule contenant des œstrogènes si le lupus est actif ou s'il y a des antiphospholipides : on préfère un progestatif ou un stérilet.
