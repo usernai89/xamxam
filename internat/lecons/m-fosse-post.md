@@ -1,19 +1,19 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « M2 N1 TUMEURS DE LA FOSSE CEREBRALE POSTERIEURE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « M2 N1 TUMEURS DE LA FOSSE CEREBRALE POSTERIEURE » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › PATHOLOGIES MÉDICALES. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
   1. Définition
   2. Intérêt
 II. SIGNES
-  A. TDD : Médulloblastome de l’enfant
+  A. TDD : Médulloblastome de l'enfant
     1. Clinique
-    2. Signes paraclinique
-    3. Bilan d’extension et de retentissement
+    2. Signes paracliniques
+    3. Bilan d'extension et de retentissement
     4. Évolution
   B. Formes cliniques
     1. Formes topographiques
-    2. Forme du nourrisson
+    2. Formes selon l'âge
 III. DIAGNOSTIC
   1. Diagnostic positif
   2. Diagnostic différentiel
@@ -28,142 +28,166 @@ IV. TRAITEMENT
 
 ### 1. Définition
 
-Néoformations primitives bénignes ou malignes, développées aux dépens des structures de l’étage sous-tentoriel : tronc cérébral, cervelet, nerfs de l’angle ponto-cérébelleux, V4
+Néoformations primitives, bénignes ou malignes, développées aux dépens des structures de l'==étage sous-tentoriel== : cervelet, tronc cérébral, V4, nerfs de l'angle ponto-cérébelleux.
 
 ### 2. Intérêt
-- **Épidémiologique** : fréquent surtout chez l’enfant
+- **Épidémiologique** : fréquentes surtout chez l'==enfant== : environ la moitié de ses tumeurs cérébrales, qui sont ses tumeurs solides les plus fréquentes ; chez l'adulte, dominées par les métastases et le schwannome vestibulaire
 - **Diagnostique**
   - Polymorphisme clinique et anatomopathologique
-  - Apport diagnostic de la neuro-imagerie : diagnostic précoce +++
-- **Pronostique** : grave pouvant engager le PV (engagement, hydrocéphalie aiguë), et le PF (cécité, comitialité)
-- **Thérapeutique** : PEC multidisciplinaire
+  - Apport de la neuro-imagerie (==IRM==) : diagnostic précoce +++ ; la classification est aujourd'hui histologique et ==moléculaire== (OMS 2021)
+- **Pronostique** : grave ; engage le PV (engagement, hydrocéphalie aiguë) et le PF (cécité, séquelles neurologiques et cognitives des traitements)
+- **Thérapeutique** : PEC multidisciplinaire (neurochirurgie, radiothérapie, chimiothérapie) ; accès à l'IRM et à la radiothérapie encore limité dans nos pays
 
 ## II. SIGNES
 
-### A. TDD : Médulloblastome de l’enfant
+### A. TDD : Médulloblastome de l'enfant
 
-Le médulloblastome est une tumeur maligne primitive neuro-ectodermique développé aux dépends du cervelet
+Le médulloblastome est une ==tumeur embryonnaire maligne== (grade 4 de l'OMS) développée aux dépens du ==cervelet==, le plus souvent du ==vermis== ; il touche surtout le garçon de 3 à 10 ans et tend à disséminer dans le LCR.
 
 #### 1. Clinique
 
-##### 1.1. Syndrome d’hypertension intracrânienne
+##### 1.1. Syndrome d'hypertension intracrânienne
 - **Céphalées**
-  - Type : pulsatile, parfois type de broiement ou éclatement du crâne
-  - Topographie : occipitale puis diffuse en casque, irradiant vers la nuque et le rachis
+  - Type : pulsatiles, parfois à type de broiement ou d'éclatement du crâne
+  - Topographie : occipitales puis diffuses en casque, irradiant vers la nuque et le rachis
   - Intensité : atroce
-  - Horaire : surtout matinales ou 2ème moitié de la nuit réveillant le malade
+  - Horaire : surtout matinales ou dans la 2e moitié de la nuit, réveillant le malade
   - Mode évolutif : intermittentes puis permanentes avec paroxysmes
   - Facteurs aggravants : efforts (toux, défécation), changements de position
-  - Facteurs calmants : vomissements (temporairement), rebelles aux antalgiques usuels
-- **Vomissements** : faciles, en jet, à l’acmé des céphalées qu’ils calment partiellement, sans rapport avec l’alimentation et déclenchés par les changements de position
-- **Troubles visuels** : BAV, flou visuel, diplopie
+  - Facteurs calmants : vomissements (temporairement) ; rebelles aux antalgiques usuels
+- **Vomissements** : faciles, en jet, à l'acmé des céphalées qu'ils calment partiellement, sans rapport avec l'alimentation, déclenchés par les changements de position ; chez l'enfant, souvent pris pour une cause digestive (==retard diagnostique==)
+- **Troubles visuels** : flou visuel, BAV, diplopie (paralysie du VI, sans valeur localisatrice) ; ==œdème papillaire== au FO
+- Chez l'enfant : troubles du comportement, baisse des résultats scolaires
 
 ##### 1.2. Syndrome cérébelleux
-- **Troubles de l’équilibre et de la marche (troubles statiques)** : ataxie cérébelleuse : non aggravée par la fermeture des yeux
-  - **En station debout** : élargissement du polygone de sustentation, dense des tendons dans les formes mineures
+- **Troubles de l'équilibre et de la marche (troubles statiques)**, au premier plan dans le médulloblastome (tumeur vermienne) : ==ataxie cérébelleuse==, non aggravée par la fermeture des yeux
+  - **En station debout** : élargissement du polygone de sustentation, danse des tendons dans les formes mineures
   - **Démarche ébrieuse**
-- **Troubles cinétiques** : le + souvent latéralisés
-  - ==Hypermétrie==++, ==dyschronométrie==, ==asynergie==, ==adiadococinésie==
-  - **Autres** : dysarthrie, dysgraphie, hypotonie, ± tremblement d’action ou intentionnel ± nystagmus
+- **Troubles cinétiques** : le plus souvent latéralisés (tumeurs hémisphériques)
+  - ==Hypermétrie== ++, ==dyschronométrie==, ==asynergie==, ==adiadococinésie==
+  - **Autres** : dysarthrie, dysgraphie, hypotonie, ± tremblement d'action ou intentionnel, ± nystagmus
 
-#### 2. Signes paraclinique
-- **TDM** : (==1ère intention==) sans puis avec injection de PDC : visualise la tumeur, précise ses caractères (nombre, volume, topographie, densité), et le retentissement sur les structures voisines
-- **IRM** : (==examen de référence==) sans, puis avec injection de PDC : retrouve les signes de la TDM avec une meilleure sensibilité, meilleur pour l’exploration de la fosse postérieure, dans sa forme typique il s’agit d’une masse compacte, arrondie, aux dépens du cervelet, en hyposignal par rapport au cortex cérébelleux en T1, et hypersignal en T2
-- **Anatomie pathologique (si doute)** : (après biopsie stéréotaxique) confirme le diagnostic de médulloblastome par la mise en évidence de petites cellules arrondies, ou parfois fusiformes, au rapport nucléo-cytoplasmique élevé
+#### 2. Signes paracliniques
+- **TDM** sans puis avec injection : en ==1ère intention== en urgence : masse vermienne médiane, spontanément ==hyperdense==, rehaussée par le contraste, comblant le V4, avec hydrocéphalie ; précise le retentissement sur les structures voisines
+- **IRM** sans puis avec injection de gadolinium : ==examen de référence== : masse arrondie du vermis, en hyposignal T1, de signal T2 variable, rehaussée de façon hétérogène, avec une ==restriction de la diffusion== (tumeur très cellulaire) ; ==IRM de tout le névraxe== (encéphale et moelle) pour rechercher une dissémination
+- **Anatomie pathologique** : sur la ==pièce d'exérèse== (indispensable) : tumeur à petites cellules rondes, au rapport nucléo-cytoplasmique élevé, rosettes de Homer-Wright ; immunohistochimie et biologie moléculaire classent la tumeur en ==4 groupes== : WNT (meilleur pronostic), SHH, groupes 3 et 4
 
-#### 3. Bilan d’extension et de retentissement
+#### 3. Bilan d'extension et de retentissement
 - **Clinique**
   - Examen neurologique et somatique
-  - Examen ophtalmologique
+  - Examen ophtalmologique (FO, acuité visuelle)
   - Examen complet
 - **Paraclinique**
-  - Biologie : NFS, IS
-  - Échographie transfontanellaire +++
-  - EEG : si crise pouvant révéler un état de mal
-  - IRM crâniospinale
-  - TDM thoraco-abdomino-pelvien
-  - Scintigraphie osseuse
+  - Biologie : NFS, ionogramme sanguin
+  - ==IRM crânio-spinale== (avant la chirurgie de préférence)
+  - ==Cytologie du LCR== par PL, 10 à 15 jours après l'exérèse (la PL est contre-indiquée avant, du fait de l'HTIC)
+  - Échographie transfontanellaire chez le nourrisson
+  - EEG si crises
+  - Métastases hors du névraxe (os, moelle osseuse) rares : scintigraphie osseuse, TDM, myélogramme si signes d'appel
+  - Audiogramme et bilan endocrinien avant les traitements
 
 #### 4. Évolution
 
 ##### 4.1. Éléments de surveillance
-- **Clinique** : constantes, examen neurologique complet (HTIC, syndrome cérébelleux)
-- **Paraclinique** : IS, TDM, IRM
+- **Clinique** : constantes, examen neurologique complet (HTIC, syndrome cérébelleux), croissance, scolarité
+- **Paraclinique** : ionogramme, NFS (chimiothérapie), IRM crânio-spinale régulière
 
 ##### 4.2. Modalités évolutives
-- ==Favorable== sous traitement
-- ==Défavorable== vers les ==complications== en l’absence de traitement
-  - **L’hydrocéphalie aiguë** : due à une hyperpression dans le système ventriculaire secondaire à un obstacle sur les voies d’écoulement du LCR
-  - ==Engagement des amygdales cérébelleuses== dans le trou occipital+++ : port guindé de la tête, un torticolis ; sa complication principale est la compression du bulbe qui entraine une déficience respiratoire majeur voire une mort subite ; PL contre-indiquée
-  - **Hémorragie intra tumorale**
-  - **Métastases** : aux espaces sous-arachnoïdiens pouvant entrainer une ==méningite tumorale==
-  - **Séquelles** : cécité par atrophie optique, crises comitiales
+- ==Favorable== sous traitement : survie à 5 ans de 70 à 80 % dans les formes de risque standard ; plus de 90 % dans le groupe WNT
+- ==Défavorable== vers les ==complications== en l'absence de traitement
+  - **Hydrocéphalie aiguë** : hyperpression dans le système ventriculaire due à un obstacle sur l'écoulement du LCR (V4)
+  - ==Engagement des amygdales cérébelleuses== dans le trou occipital +++ : port guindé de la tête, torticolis, crises toniques ; sa complication principale est la compression du bulbe : défaillance respiratoire, mort subite ; ==PL contre-indiquée==
+  - **Hémorragie intratumorale**
+  - **Métastases** dans les espaces sous-arachnoïdiens (encéphale, moelle) : ==méningite tumorale==
+  - **Récidives**
+  - **Séquelles** : cécité par atrophie optique ; séquelles des traitements (troubles cognitifs, retard de croissance, déficits hormonaux, surdité)
 
 ### B. Formes cliniques
 
 #### 1. Formes topographiques
-- **Autre tumeur du cervelet** : ==astrocytome== du cervelet : tumeur bénigne souvent kystique et bien limitée
-- **Tumeurs du tronc cérébral** : ==gliomes== infiltrants du tronc cérébral : haut grade de malignité, pronostic redoutable
-- **Tumeurs de l’angle ponto-cérébelleux** : syndrome alterne : atteinte nucléaire + hémiplégie controlatérale
-  - **Neurinome (schwannome) du VIII** : tumeur bénigne
-    - Syndrome vestibulaire : vertige, nystagmus, Romberg (+)
-    - Déficit cochléaire : surdité de perception, acouphènes
-  - ==Neurinome du V== (tumeur bénigne) : paresthésie hémiface, névralgie faciale, hypoesthésie hémiface, diminution ou abolition réflexe cornéen, déficit moteur des masticateurs
-  - ==Neurinome du VII== (tumeur bénigne)
+- **Autre tumeur du cervelet** : ==astrocytome pilocytique== : tumeur bénigne (grade 1) de l'enfant, hémisphérique, souvent ==kystique avec un nodule mural==, bien limitée ; syndrome cérébelleux cinétique latéralisé
+- **Épendymome du V4** : enfant ; développé à partir du plancher du V4, « plastique », il s'insinue par les trous de Luschka et de Magendie ; grade 2 ou 3 de l'OMS
+- **Tumeurs du tronc cérébral** : ==gliome infiltrant du tronc== (pont) de l'enfant : ==syndrome alterne== (atteinte de nerfs crâniens, surtout VI et VII, + hémiplégie controlatérale), syndrome cérébelleux ; haut grade de malignité, inopérable, pronostic redoutable
+- **Tumeurs de l'angle ponto-cérébelleux** (adulte surtout) : ==syndrome de l'angle== : atteinte du VIII, puis du V et du VII, syndrome cérébelleux homolatéral, puis HTIC
+  - ==Schwannome (neurinome) du VIII== (vestibulaire) : tumeur bénigne, la plus fréquente de l'angle ; bilatéral dans la neurofibromatose de type 2
+    - Déficit cochléaire : ==surdité de perception unilatérale== progressive, acouphènes (signes révélateurs)
+    - Syndrome vestibulaire : instabilité, vertiges, nystagmus, Romberg positif
+    - Diagnostic : audiogramme, potentiels évoqués auditifs, IRM avec gadolinium
+  - ==Neurinome du V== (bénin) : paresthésies, névralgie, hypoesthésie de l'hémiface, diminution ou abolition du ==réflexe cornéen==, déficit des masticateurs
+  - ==Neurinome du VII== (bénin)
     - PFP évidente : asymétrie faciale, signe de Charles Bell
-    - PFP fruste : signe de Souques, signe du peaucier du cou
-  - **Épendymome** : ==bénin== (grade II), ou ==malin== (grade III)
+    - PFP fruste : signe de Souques, signe du peaucier
+  - Méningiome de l'angle
 
-#### 2. Forme du nourrisson
-
-tableau particulier : fontanelle bombée, disjonction des sutures, macrocrânie, regard en coucher de soleil (paupière supérieure rétractée, déviation permanente des globes oculaires vers le bas)
+#### 2. Formes selon l'âge
+- **Nourrisson** : tableau particulier d'HTIC : fontanelle bombée, disjonction des sutures, macrocrânie, regard en ==coucher de soleil== (rétraction de la paupière supérieure, déviation permanente des globes oculaires vers le bas), vomissements, irritabilité
+- **Adulte** : ==métastases== (les plus fréquentes), hémangioblastome du cervelet (maladie de von Hippel-Lindau, polyglobulie), tumeurs de l'angle
 
 ## III. DIAGNOSTIC
 
 ### 1. Diagnostic positif
-- **Arguments cliniques** : HTIC
-- **Arguments paracliniques** : TDM, IRM +++, Anapath
+- **Arguments cliniques** : HTIC + syndrome cérébelleux chez un enfant
+- **Arguments paracliniques** : TDM, IRM +++ ; certitude par l'anatomopathologie de la pièce opératoire
 
 ### 2. Diagnostic différentiel
-- **Tumeurs sus- tensorielles** : gliomes, méningiomes, craniopharyngiome : TDM, IRM : montrent la localisation de la tumeur
-- **Tumeurs secondaires**
-- **Processus expansif de la fosse postérieure non tumoraux**
-  - Abcès du cervelet : HTIC, syndrome cérébelleux, syndrome infectieux
-  - Affections vasculaires : anévrisme artère vertébro-basilaire, hématome intra-cérébelleux spontané
-  - Kyste hydatique
+- **Tumeurs sus-tentorielles** : gliomes, méningiomes, craniopharyngiome : la TDM et l'IRM précisent la localisation
+- **Tumeurs secondaires** (adulte)
+- **Processus expansifs non tumoraux de la fosse postérieure**
+  - Abcès du cervelet (souvent d'origine otitique) : HTIC, syndrome cérébelleux, syndrome infectieux
+  - ==Tuberculome==
+  - Affections vasculaires : anévrisme du tronc vertébro-basilaire, hématome ou infarctus cérébelleux
+  - Kyste hydatique, kyste arachnoïdien, malformation de Dandy-Walker
 
-**L’imagerie redresse le diagnostic**
+**L'imagerie redresse le diagnostic**
 
 ### 3. Diagnostic étiologique
-
-mutations génétiques impliquées
+- Mutations génétiques acquises (groupes moléculaires WNT, SHH, 3 et 4)
+- Syndromes de prédisposition : syndrome de Gorlin, Li-Fraumeni, Turcot ; neurofibromatose de type 2 (schwannomes) ; von Hippel-Lindau (hémangioblastomes)
+- Irradiation antérieure
 
 ## IV. TRAITEMENT
 
 ### 1. Buts
-- Soulager le patient
+- Soulager le patient (lever l'HTIC)
 - Exérèse de la tumeur
-- Éviter/ PEC des complications
+- Contrôler la maladie à distance (récidives, métastases)
+- Éviter et prendre en charge les complications et les séquelles
 
 ### 2. Moyens
 - **Médicaux**
-  - Corticothérapie forte dose
-  - Mannitol
-  - Chimiothérapie : plusieurs protocoles en cours d’évaluation
+  - ==Corticothérapie à forte dose== (œdème péritumoral)
+  - Mannitol (urgence)
+  - Antiépileptiques si crises
+  - ==Chimiothérapie== : cisplatine, vincristine, cyclophosphamide ou lomustine (protocoles pédiatriques)
 - **Chirurgicaux**
   - Exérèse tumorale
-  - Dérivations
+  - Dérivations du LCR : ventriculocisternostomie endoscopique, dérivation ventriculaire externe (DVE) ou ventriculo-péritonéale (DVP)
 - **Radiothérapie**
-  - Proscrite sur l’ensemble du système nerveux avant l’âge de 3ans
-  - 50-55 Gy sur la fosse postérieure
+  - ==Irradiation crânio-spinale== (tout le névraxe) : 23,4 à 36 Gy selon le risque, avec un complément sur la fosse postérieure jusqu'à 54–55 Gy
+  - Évitée sur l'ensemble du système nerveux avant l'âge de 3 ans (séquelles cognitives)
 
 ### 3. Indications
 - **Médulloblastome**
-  - **Chirurgie** : exérèse la plus complète possible en tenant compte du risque d’atteinte des nerfs crâniens, des voies longues et d’un syndrome pseudo-bulbaire transitoire ou d’un mutisme, l’envahissement du tronc cérébral contre-indique l’exérèse totale
-  - **Radiothérapie** : 50-55 Gy
-  - **Chimiothérapie** : protocoles en cours d’évaluation
-- **Astrocytome**
-  - L’exérèse complète entraine une guérison
-  - Radiothérapie justifiée en cas d’exérèse incomplète
-- **Épendymome** : chimiothérapie/ radiothérapie
-- **Hydrocéphalie** : DVE/DVP transitoire à l’absence de risque
+  - **Chirurgie** : exérèse la plus complète possible, en tenant compte du risque d'atteinte des nerfs crâniens et des voies longues ; risque de ==mutisme cérébelleux== (syndrome de la fosse postérieure) transitoire ; l'envahissement du tronc cérébral interdit l'exérèse totale
+  - **Radiothérapie** crânio-spinale + complément sur la fosse postérieure, après 3 ans
+  - **Chimiothérapie** : après la radiothérapie ; seule avant 3 ans, pour retarder l'irradiation
+- **Astrocytome pilocytique** : l'exérèse complète entraîne la ==guérison== ; en cas de reliquat évolutif : réintervention ou chimiothérapie, la radiothérapie étant évitée chez l'enfant
+- **Épendymome** : exérèse la plus complète possible + radiothérapie focale ; chimiothérapie peu efficace
+- **Gliome infiltrant du tronc** : radiothérapie à visée palliative ; pas de chirurgie
+- **Schwannome vestibulaire** : surveillance s'il est petit ; sinon radiochirurgie ou microchirurgie
+- **Hydrocéphalie** : corticoïdes ; dérivation (ventriculocisternostomie, DVE transitoire ou DVP) si elle est mal tolérée ; l'exérèse de la tumeur lève souvent l'obstacle
+
+@@explications
+## L'idée en mots simples
+Sous le cerveau, à l'arrière, se trouve une petite loge (cervelet, tronc cérébral). Une tumeur y bouche vite la sortie du liquide du cerveau : la pression monte (maux de tête le matin, vomissements) et l'enfant marche comme un homme ivre.
+
+## Le piège classique
+Un enfant qui vomit le matin depuis des semaines et qu'on traite pour l'estomac : fond d'œil et imagerie.
+
+## Les pièges
+- Pas de ponction lombaire avant l'imagerie : risque d'engagement mortel.
+- Un torticolis chez un enfant avec HTIC est un signe d'engagement.
+- Surdité d'une oreille qui progresse chez l'adulte : neurinome de l'acoustique.
+
+## Lien avec tes cours
+M2 S9 · Neurochirurgie : « Tumeurs de la fosse postérieure », « Hydrocéphalie », « Tumeurs cérébrales » ; L3 S5 · Sémiologie neurologique : « Syndrome d'hypertension intracrânienne (HTIC) », « Troubles de la marche / syndrome cérébelleux ».
