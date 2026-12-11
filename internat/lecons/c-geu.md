@@ -207,7 +207,7 @@ Elle permet un diagnostic rapide en cas de doute : aspect typique d'hématosalpi
 - Lutte contre les facteurs de risque (dépistage et traitement des IST, tabagisme…)
 - Diagnostic précoce grâce à l'échographie et au dosage des β-hCG
 
-*« Même quand on y pense toujours, on n’y pense jamais assez »* : *Mondor* *« Toute femme en activité génitale avec des douleurs pelviennes et des métrorragies, a une GEU jusqu’à preuve du contraire »*
+*« Même quand on y pense toujours, on n'y pense jamais assez » (Mondor) ; « toute femme en activité génitale qui a des douleurs pelviennes et des métrorragies a une GEU jusqu'à preuve du contraire »*
 
 *Lire : Cours Fac / KB ECN 2019*
 
