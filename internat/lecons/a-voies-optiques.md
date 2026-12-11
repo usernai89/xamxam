@@ -1,21 +1,21 @@
 @@source
-Sujet de M. Seye (Santé militaire) : fichier « A1 VOIES OPTIQUES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Mis en forme sans rien ajouter : titres, listes, fautes de frappe.
+D'après le sujet de M. Seye (Santé militaire) : fichier « A1 VOIES OPTIQUES » du Drive de la promo, dossier INTERNAT › SANTE MILITAIRE › ANATOMIE. Amélioré : erreurs corrigées, données mises à jour, oublis complétés, mots-clés surlignés.
 
 @@plan
 I. INTRODUCTION
   1. Définition
   2. Intérêt
 II. ANATOMIE DESCRIPTIVE
-  1. La rétine
-  2. Le nerf optique
-  3. Le chiasma optique
-  4. Les bandelettes ou tractus optiques
-  5. Les corps genouillés externes
-  6. Les radiations optiques
-  7. Le cortex visuel
+  1. Rétine
+  2. Nerf optique
+  3. Chiasma optique
+  4. Tractus (bandelettes) optiques
+  5. Corps géniculés latéraux (externes)
+  6. Radiations optiques (de Gratiolet)
+  7. Cortex visuel
 III. SYSTÉMATISATION
-  1. Perception rétinienne : présente 3 caractéristiques
-  2. Cheminement dans le faisceau rétino-thalamique
+  1. Perception rétinienne
+  2. Cheminement des fibres
 IV. VASCULARISATION
 V. EXPLORATION
 
@@ -24,113 +24,141 @@ V. EXPLORATION
 
 ### 1. Définition
 
-Les voies optiques sont un ensemble de neurones exclusivement afférents qui transmettent les impressions visuelles depuis la rétine jusqu’aux centres corticaux de la vision
+Les voies optiques sont un ensemble de neurones exclusivement ==afférents== qui transmettent les impressions visuelles de la ==rétine== jusqu'aux ==centres corticaux de la vision==
 
 ### 2. Intérêt
-- **Physiologique** : support de la vision
-- **Pathologique** : cécité, hémianopsie…
-- **Exploration** : fond d’œil, campimétrie, PEV
+- **Physiologique** : support de la vision ; voie afférente du réflexe photomoteur
+- **Pathologique** : cécités, ==hémianopsies== et quadranopsies, dont la topographie localise la lésion ; névrites optiques ; œdème papillaire de l'HTIC ; rétinopathies (diabète, HTA, drépanocytose)
+- **Exploration** : acuité visuelle, champ visuel, fond d'œil, potentiels évoqués visuels (PEV), IRM
 
 ## II. ANATOMIE DESCRIPTIVE
-- **Les voies optiques sont composées de l’articulation de 3 neurones**
-  - Un protoneurone intra rétinien bipolaire
-  - Un deutoneurone rétino-diencéphalique
-  - Et un 3e neurone diencéphalo-cortical
-- **On distingue sur le plan anatomique**
-  - **Voies optiques extra cérébrales** : la rétine, les nerfs optiques, le chiasma et les bandelettes optiques
-  - **Voies optiques intracérébrales** : les corps genouillés externes, les radiations optiques et le centre cortical visuel
-- **On les divise sur le plan fonctionnel en**
+
+Les voies optiques sont formées de ==3 neurones==, après les photorécepteurs (cônes et bâtonnets) :
+
+- Un protoneurone intra-rétinien, la cellule bipolaire
+- Un deutoneurone rétino-diencéphalique, la cellule ganglionnaire, dont l'axone forme le nerf optique, le chiasma et le tractus optique
+- Un 3e neurone diencéphalo-cortical, du corps géniculé latéral au cortex
+
+On distingue :
+
+- **Sur le plan anatomique**
+  - **Voies extra-cérébrales** : rétine, nerfs optiques, chiasma et tractus (bandelettes) optiques
+  - **Voies intra-cérébrales** : corps géniculés latéraux (externes), radiations optiques et cortex visuel
+- **Sur le plan fonctionnel**
   - **Appareil de réception** : rétine
-  - **Appareil de transmission** : nerf optique, chiasma, bandelettes optiques, CGE, RO
-  - **Appareil de perception et d’analyse** : le cortex visuel
+  - **Appareil de transmission** : nerf optique, chiasma, tractus optiques, corps géniculés latéraux, radiations optiques
+  - **Appareil de perception et d'analyse** : cortex visuel
 
-### 1. La rétine
-- Membrane neurosensorielle du globe oculaire, elle présente des cellules visuelles réparties en 10 couches, parmi lesquelles des éléments essentiels
-  - ==Les cônes==, support de la vision discriminative et colorée et les bâtonnets responsables de la vision crépusculaire. Ces photorécepteurs forment la 2e couche et reposent sur l’épithélium pigmentaire de la rétine
-  - ==Les cellules bipolaires== qui forment la 6e couche, très courtes (protoneurone)
-  - ==Les cellules ganglionnaires== (ou multipolaires) qui forment la 8e couche (deutoneurone), constituant un vaste ganglion étalé
-  - ==Les fibres du nerf optique== qui forment la 9e couche et qui convergent au niveau de la papille optique (tache aveugle), émergence du nerf optique
-- La rétine est organisée en 3 faisceaux de fibres
-  - **Faisceau maculaire** : central, en forme de fuseau, tendu de la macula à la papille
-  - **Faisceau temporal** : ensemble des fibres situées en dehors de la papille
-  - **Faisceau nasal** : en dedans de la papille
-- Les fibres optiques convergent toutes vers la papille, accompagnées par les fibres pupillaires qui représentent la voie centripète du réflexe irido-constricteur
+### 1. Rétine
 
-### 2. Le nerf optique
+Membrane neurosensorielle du globe oculaire, organisée en 10 couches, dont :
 
-Il a la forme d’un cordon cylindrique blanchâtre et contient 800 000 fibres nerveuses, constitue le deutoneurone (« faux nerf au sens de la systématisation »)
+- Les ==photorécepteurs== (2e couche), qui reposent sur l'épithélium pigmentaire : les ==cônes==, support de la vision fine et colorée, concentrés dans la macula, et les ==bâtonnets==, responsables de la vision crépusculaire, en périphérie
+- Les ==cellules bipolaires== (6e couche), très courtes : protoneurone
+- Les ==cellules ganglionnaires== (8e couche) : deutoneurone
+- Les ==fibres optiques== (9e couche), axones des cellules ganglionnaires, qui convergent vers la ==papille optique== (tache aveugle), où émerge le nerf optique
+
+Les fibres forment 3 faisceaux, accompagnés des fibres pupillaires (voie afférente du réflexe photomoteur) :
+
+- **Faisceau maculaire** (papillo-maculaire) : central, en fuseau, de la macula à la papille
+- **Faisceau temporal** : fibres situées en dehors de la papille
+- **Faisceau nasal** : fibres situées en dedans de la papille
+
+**AC** : *le faisceau papillo-maculaire est atteint par les neuropathies optiques toxiques ou carentielles, dont celle de l'éthambutol (traitement de la tuberculose) : baisse de la vision centrale, à surveiller*
+
+### 2. Nerf optique
+
+Cordon cylindrique blanchâtre d'environ 800 000 fibres, il constitue le deutoneurone ; c'est un « faux nerf » : une expansion du diencéphale, entourée de méninges
 
 - **Origine**
-  - **Réelle** : axones des cellules ganglionnaires
-  - **Apparente** : papille optique à 3mm en dedans du bulbe oculaire
+  - **Réelle** : cellules ganglionnaires de la rétine
+  - **Apparente** : papille optique, à 3 mm en dedans du pôle postérieur du bulbe oculaire
+  - **AC** : *la papille, visible au fond d'œil, sert de repère ; entouré de méninges, le nerf transmet la pression du LCR : l'œdème papillaire traduit une HTIC*
+- ==Trajet et rapports== : 4 portions
+  - **Intra-bulbaire** : il traverse la choroïde et la sclère
+  - **Intra-orbitaire** : en S allongé, ce qui permet les mouvements du globe, dans le cône des muscles oculomoteurs ; il répond à l'artère ophtalmique, aux veines ophtalmiques, aux nerfs ciliaires longs et au ganglion ciliaire ; l'artère centrale de la rétine y pénètre
+  - **Intra-canalaire** : dans le canal optique, entouré de méninges, accompagné de l'artère ophtalmique, inféro-latérale
+  - **Intra-crânienne** : oblique en arrière et en dedans dans la citerne chiasmatique ; il répond en bas à l'artère ophtalmique, en haut à l'artère cérébrale antérieure et à sa veine
+  - **AC** : *une fracture du canal optique (traumatisme crânio-facial) peut causer une cécité définitive : nerf central, il ne régénère pas*
+- **Terminaison** : angle antéro-latéral du chiasma optique
 
-**AC** : **la papille optique est bien visualisée au fond d’œil et sert de repère**
+### 3. Chiasma optique
 
-- ==Trajet== ==et rapports== : on lui décrit 4 portions
-  - **Portion intra-bulbaire** : traverse la choroïde et la sclérotique
-  - **Portion intra-orbitaire** : chemine dans la cavité orbitaire, en forme de S allongé, et répond à l’artère ophtalmique, veines ophtalmiques, nerfs ciliaires longs, ganglion ciliaire
-  - **Portion intracanalaire ou transcrânienne** : chemine dans le canal optique, le nerf optique entouré de méninges, est accompagné de l’artère ophtalmique qui est inféro-latérale
-  - **Portion intracrânienne** : oblique en arrière et en dedans, chemine dans la citerne chiasmatique, répond en bas à l’artère ophtalmique, en haut à l’ACA et sa veine
-- **Terminaison** : angle antéro-externe du chiasma optique
+Lame blanche quadrilatère, allongée transversalement : à ses angles antéro-latéraux arrivent les 2 nerfs optiques, de ses angles postéro-latéraux partent les 2 tractus optiques. Il est situé à la face inférieure du cerveau, ==au-dessus du diaphragme de la selle turcique== et de l'hypophyse, en avant de l'infundibulum, entre les 2 carotides internes
 
-### 3. Le chiasma optique
+**AC** : *un adénome de l'hypophyse qui s'étend vers le haut comprime le chiasma par en dessous*
 
-C’est une bandelette blanche quadrilatère allongée transversalement, aux angles antérolatéraux de laquelle arrivent les 2 nerfs optiques et des angles postérolatéraux de laquelle partent les 2 bandelettes (tractus) optiques. Il est situé la face inférieure du cerveau, dans le diaphragme de la selle turcique
+### 4. Tractus (bandelettes) optiques
 
-### 4. Les bandelettes ou tractus optiques
+Ils partent des angles postéro-latéraux du chiasma, contournent (« cravatent ») les pédoncules cérébraux et se divisent en 2 racines :
 
-Partent des angles postéro-externes du chiasma puis cravatent les pédoncules cérébraux. Elles se dirigent ensuite vers la lame tectale avant de terminer dans les corps genouillés externes, en se divisant en 2 racines
+- ==Latérale== (externe), volumineuse, formée de fibres visuelles, destinée au corps géniculé latéral ; les fibres pupillaires la quittent pour l'aire prétectale
+- ==Médiale== (interne), grêle, sans fibres visuelles, destinée au corps géniculé médial (voie acoustique)
 
-- ==Externe==, volumineuse, ne contenant que des fibres visuelles, et destinée au CGE
-- ==Interne==, grêle, ne contenant que des fibres acoustiques, et destinée au CGI
+### 5. Corps géniculés latéraux (externes)
 
-### 5. Les corps genouillés externes
+Saillies ovalaires situées sur la face latérale du pédoncule cérébral, sous le pulvinar (pôle postérieur du thalamus) ; ils appartiennent au métathalamus et sont le ==relais== des fibres visuelles
 
-saillie ovalaire allongée, il est situé sur la face latérale du pédoncule cérébral, au-dessous du pulvinar (pôle postérieur du thalamus). Il appartient au méta thalamus et apparaît comme le centre primaire de la vision
+### 6. Radiations optiques (de Gratiolet)
 
-### 6. Les radiations optiques
+3e neurone : nées des corps géniculés latéraux, elles traversent la partie rétro-lenticulaire de la capsule interne, puis s'étalent dans la paroi latérale du ventricule latéral jusqu'au cortex visuel ; leurs fibres inférieures font une boucle autour de la corne temporale : l'==anse de Meyer==
 
-représentent le 3e neurone ; partent des CGE au cortex visuel
+### 7. Cortex visuel
 
-### 7. Le cortex visuel
+Face médiale du lobe occipital, de part et d'autre de la ==scissure calcarine== :
 
-Il est situé sur la face interne du lobe occipital, de part et d’autre de la scissure calcarine. Il comprend 2 aires
-
-- L’aire visuelle ou aire striée ou aire 17 de Brodmann qui occupe les 2 lèvres et le fond de la scissure
-- L’aire visuo-psychique qui entoure l’aire visuelle et composée de 2 parties : l’aire péristriée (ou aire 18) et l’aire parastriée (ou aire 19)
+- L'==aire visuelle== (aire striée, aire 17 de Brodmann), sur les 2 lèvres et le fond de la scissure
+- L'==aire visuo-psychique==, qui l'entoure : aire péristriée (18) et aire parastriée (19)
 
 ## III. SYSTÉMATISATION
 
-### 1. Perception rétinienne : présente 3 caractéristiques
-- Inversion des champs rétiniens par rapport aux champs visuels : champs rétinien temporal (latéral) correspond au champ visuel nasal (médial)
-- Présente 2 zones physiologiquement différentes : la répartition inégale des cônes (vision colorée et fine), et des bâtonnets (vision en noir et blanc, grossière) ; la macula est la zone de vision maximum (tact épicritique rétinien), et la rétine périphérique celle de la vision floue
-- Sur le plan fonctionnel, la rétine est divisée en 4 champs : champs nasaux (sup & inf) champs temporaux (sup & inf)
+### 1. Perception rétinienne
+- **Inversion** : les champs rétiniens sont inversés par rapport aux champs visuels : la rétine temporale voit le champ visuel nasal, la rétine supérieure le champ visuel inférieur
+- **2 zones** : la ==macula==, riche en cônes, zone de vision maximale (fine et colorée), et la rétine périphérique, riche en bâtonnets (vision grossière, crépusculaire)
+- **4 champs** : nasaux (supérieur et inférieur) et temporaux (supérieur et inférieur)
 
-### 2. Cheminement dans le faisceau rétino-thalamique
-- **Sur le nerf optique** : chaque nerf contient toutes les fibres visuelles venant de l’œil correspondant (les fibres rétiniennes nasales et temporales, maculaires, et pupillaires)
-- **Sur le chiasma optique** : les fibres temporales restent homolatérales, les fibres nasales décussent, les fibres maculo-pupillaires sont à la fois directes et croisées
-
-**AC** : *une lésion de la partie latérale détruit le faisceau temporal et entraine une hémianopsie nasale latérale ; une lésion de la partie médiale entraine une hémianopsie bitemporale*
-
-- **Sur le tractus optique** : on a la totalité des fibres temporales homolatérales et la totalité des fibres nasales controlatérales et une partie des fibres maculopupillaires des 2 yeux
-
-**AC** : *c’est ce qui permet la réalisation du réflexe photomoteur consensuel ; l’atteinte de la bandelette optique entraine une hémianopsie nasale homolatérale et une hémianopsie temporale controlatérale*
-
-- **Au niveau des CGE** : Relais des fibres visuelles, mais les fibres pupillaires ne font pas relais, mais gagnent directement la lame prétectale
-- **3ème neurone thalamo-cortical** : Après leur relais dans le CGE, les voies optiques par leur 3ème neurone forment les radiations optiques allant au cortex visuel, ces radiations se dissocient en é faisceaux
-  - Un supérieur, dorsal, qui gagne la lèvre supérieure du sillon calcarin
-  - Un inférieur, ventral, qui gagne la lèvre inférieure du même sillon
+### 2. Cheminement des fibres
+- **Nerf optique** : il contient toutes les fibres de l'œil correspondant (nasales, temporales, maculaires et pupillaires)
+  - **AC** : *sa lésion donne une cécité monoculaire homolatérale (névrite optique, traumatisme)*
+- **Chiasma** : les ==fibres nasales croisent==, les fibres temporales restent directes ; les fibres maculaires sont à la fois directes et croisées
+  - **AC** : *une lésion de sa partie médiane (adénome hypophysaire, craniopharyngiome) détruit les fibres croisées : hémianopsie bitemporale (« vision en œillères ») ; une lésion de sa partie latérale détruit les fibres temporales directes : hémianopsie nasale de l'œil du même côté*
+- **Tractus optique** : il contient les fibres temporales homolatérales et les fibres nasales controlatérales, avec une partie des fibres maculaires des 2 yeux
+  - **AC** : *sa lésion donne une hémianopsie latérale homonyme controlatérale ; après le chiasma, toute lésion donne un déficit homonyme*
+- **Corps géniculés latéraux** : les fibres visuelles y font relais ; les fibres pupillaires n'y font pas relais et gagnent directement l'aire prétectale, puis les noyaux d'Edinger-Westphal des 2 côtés (III) : c'est la base du réflexe photomoteur direct et consensuel
+  - **AC** : *le réflexe photomoteur ne passe pas par le cortex : il est conservé dans la cécité corticale*
+- **Radiations optiques** : elles se divisent en 2 faisceaux
+  - **Supérieur** (pariétal) : vers la lèvre supérieure de la scissure calcarine (cunéus) ; sa lésion donne une quadranopsie inférieure homonyme controlatérale
+  - **Inférieur** (temporal, anse de Meyer) : vers la lèvre inférieure (gyrus lingual) ; sa lésion temporale donne une quadranopsie supérieure homonyme controlatérale (« la tarte dans le ciel »)
+- **Cortex visuel** : sa lésion donne une hémianopsie latérale homonyme controlatérale, souvent avec épargne maculaire ; une lésion bilatérale donne une cécité corticale
 
 ## IV. VASCULARISATION
 - **Rétine et nerf optique**
-  - **Artères** : artère centrale de la rétine, artère ciliaire courte
-  - **Veines** : veine centrale de la rétine
-- **Chiasma optique**
-  - **Artères** : rameaux de l’ACI, de l’ACA, de la communicante antérieure
-  - **Veines** : chiasmatique pour la face supérieure, et infundibulaire pour la face inférieure
-- **CGE, TO, RO** : des branches de l’artère choroïdienne antérieure
-- **Cortex visuel** : ACP
+  - **Artères** : ==artère centrale de la rétine==, branche de l'artère ophtalmique, pour les couches internes ; artères ciliaires courtes postérieures, pour la choroïde (couches externes) et la tête du nerf optique
+  - **Veine** : veine centrale de la rétine
+  - **AC** : *l'occlusion de l'artère centrale de la rétine, artère terminale, donne une cécité brutale et indolore : urgence ophtalmologique*
+- **Chiasma** : rameaux de la carotide interne, de l'artère cérébrale antérieure et de la communicante antérieure ; veines chiasmatique (face supérieure) et infundibulaire (face inférieure)
+- **Tractus, corps géniculés latéraux et début des radiations** : artère choroïdienne antérieure
+- **Radiations optiques** : branches des artères cérébrales moyenne et postérieure
+- **Cortex visuel** : ==artère cérébrale postérieure== (artère calcarine) ; le pôle occipital, où se projette la macula, reçoit aussi l'artère cérébrale moyenne, d'où l'épargne maculaire des infarctus de l'artère cérébrale postérieure
 
 ## V. EXPLORATION
-- **Clinique** : acuité visuelle (optyotype), champs visuels
-- **Paraclinique** : fond d’œil, campimétrie, PEV, électrorétinogramme
+- **Clinique** : acuité visuelle (échelles d'optotypes), champ visuel au doigt, réflexes photomoteurs direct et consensuel, ==fond d'œil==
+- **Paraclinique** : périmétrie (champ visuel), tomographie par cohérence optique (OCT), angiographie rétinienne, PEV, électrorétinogramme, ==IRM== des voies optiques
+
+@@explications
+## L'idée en mots simples
+L'image du monde se projette à l'envers sur la rétine. Au chiasma, les fibres se trient : tout ce qui vient du champ visuel droit (des deux yeux) part dans l'hémisphère gauche, et inversement.
+
+## Retenir le croisement
+Seules les fibres nasales croisent. Comme la rétine nasale voit le champ temporal, une lésion du centre du chiasma supprime les deux champs temporaux : hémianopsie bitemporale, la « vision en œillères ».
+
+## Les trois neurones de la rétine
+Photorécepteur → bipolaire → ganglionnaire. Le relais suivant est le corps genouillé latéral, puis le cortex.
+
+## Les pièges
+- Après le chiasma, toute lésion donne un déficit homonyme (les deux yeux du même côté du champ).
+- L'anse de Meyer est temporale : quadranopsie supérieure, « la tarte dans le ciel ».
+- Le réflexe photomoteur ne passe pas par le cortex : il reste normal dans la cécité corticale.
+
+## Lien avec tes cours
+L2 S4 · Neuro-anatomie : « Voies optiques » ; L2 S3 · Biophysique : « Biophysique de la vision » ; D1 S12 · Ophtalmologie.
