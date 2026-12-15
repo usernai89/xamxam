@@ -39,7 +39,9 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   à partir de ton cours. **Organigramme** : toute la leçon en carte mentale, rien de coupé : la leçon, ses objectifs,
   puis pour chacun son essentiel et son organigramme, dont le type suit son mécanisme (hiérarchique, arborescent, linéaire,
   en cascade, circulaire, fonctionnel, relationnel, comparatif) ; on touche une case pour replier ou déplier sa branche,
-  on zoome avec deux doigts ou les boutons. Une fois les objectifs appris : tes QCM de la fac, faits sur tes propres documents ; tu touches ton score.
+  on zoome avec deux doigts ou les boutons. Une fois les objectifs appris : tes QCM de la fac, faits sur tes propres documents ; tu touches ton score. En sémiologie, l'examen pose des QROC :
+  l'appli te fait répondre par écrit aux questions de tes objectifs traités, corrige élément par élément et note ton score
+  (ou QROC de la promo, des années passées, ou QROC préparées par Claude, sans rien enregistrer).
 - **Cours → une matière → Examens**, ou **Accueil → Mes examens** : ajouter une épreuve datée
   (fichier ou photos). Questions et corrigé repérés automatiquement, modifiables.
 - **Faire l'examen** : chronomètre (durée limite facultative), liste des questions pour naviguer,
