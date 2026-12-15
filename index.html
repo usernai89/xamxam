@@ -452,6 +452,70 @@ button.kpi:disabled{opacity:1;cursor:default}
 .org-k{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--oc);font-size:.75rem;font-weight:800;line-height:1}
 .org-o>details:not([open])>.org-l1{box-shadow:3px 3px 0 0 var(--oc)}
 .org-none{border-style:dashed;color:var(--muted);font-style:italic}
+.ot-g>:first-child{margin-top:0}
+.ot-g>:last-child{margin-bottom:0}
+.ot-org{display:inline-block;margin-top:8px;font-weight:700}
+.dg-o.o0{--oc:var(--xm0)}.dg-o.o1{--oc:var(--xm1)}.dg-o.o2{--oc:var(--xm3)}.dg-o.o3{--oc:var(--xm2)}
+.dg-o{box-shadow:inset 4px 0 0 var(--oc)}
+.dg-o>details>summary{list-style:none;display:flex;gap:10px;align-items:flex-start;cursor:pointer;font-weight:800;line-height:1.3}
+.dg-o>details>summary::-webkit-details-marker{display:none}
+.dg-o>details>summary::after{content:"";flex:none;width:7px;height:7px;margin:6px 2px 0 auto;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg)}
+.dg-o>details[open]>summary::after{transform:rotate(-135deg);margin-top:9px}
+.dg-chip{align-self:flex-start;padding:3px 10px;border-radius:99px;border:1.5px solid var(--oc);font-size:.75rem;font-weight:800;letter-spacing:.02em;background:var(--surface2);background:color-mix(in srgb,var(--oc) 14%,transparent)}
+.dg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.dg-ti{margin:0 0 8px;font-weight:800}
+.dg-st{display:block;font-weight:700;line-height:1.3}
+.dg-sd{display:block;margin-top:2px;font-size:.875rem;line-height:1.4;color:var(--muted)}
+.dg-root{font-size:.9375rem;padding:8px 12px}
+.dg-arbo .org-c.nr{margin:0;padding:0}
+.dg-arbo .org-c.nr>li::before,.dg-arbo .org-c.nr>li::after{display:none}
+.dg-hier{display:flex;flex-direction:column;align-items:center}
+.dg-hb{padding:8px 10px;border-radius:10px;border:2px solid var(--oc);background:var(--surface2);background:color-mix(in srgb,var(--oc) 16%,transparent);font-weight:700;text-align:center;line-height:1.3;overflow-wrap:anywhere}
+.dg-top{position:relative;margin-bottom:16px;max-width:90%}
+.dg-top::after{content:"";position:absolute;left:50%;top:100%;height:16px;border-left:2px solid var(--oc)}
+.dg-hr{align-self:stretch;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px 8px;padding-top:14px;border-top:2px solid var(--oc)}
+.dg-hr.nt{border-top:0;padding-top:0}
+.dg-hc{display:flex;flex-direction:column;gap:6px;min-width:0}
+.dg-hl{margin:0;padding-left:1.1em;font-size:.875rem;line-height:1.4;display:flex;flex-direction:column;gap:3px}
+.dg-hl ul{margin:2px 0 0;padding-left:1em;color:var(--muted)}
+.dg-lin{list-style:none;margin:0;padding:0;counter-reset:dg}
+.dg-lin>li{position:relative;counter-increment:dg;padding:3px 0 16px 42px;min-height:30px}
+.dg-lin>li::before{content:counter(dg);position:absolute;left:0;top:0;width:28px;height:28px;box-sizing:border-box;border-radius:50%;display:grid;place-items:center;border:2px solid var(--oc);background:var(--surface);font-weight:800;font-size:.8125rem}
+.dg-lin>li::after{content:"";position:absolute;left:13px;top:30px;bottom:0;border-left:2px solid var(--oc)}
+.dg-lin>li:last-child{padding-bottom:0}
+.dg-lin>li:last-child::after{display:none}
+.dg-cas{list-style:none;margin:0;padding:0}
+.dg-cas>li{margin-left:calc(min(var(--i),4) * 16px)}
+.dg-cas>li+li::before{content:"↓";display:block;padding-left:8px;color:var(--oc);font-weight:900;font-size:1.125rem;line-height:1.35}
+.dg-cb{padding:8px 11px;border-radius:10px;border:2px solid var(--oc);background:var(--surface2);background:color-mix(in srgb,var(--oc) 14%,transparent)}
+.dg-cir{display:flex;flex-direction:column;gap:12px}
+.dg-ring{position:relative;width:100%;max-width:340px;aspect-ratio:1/1;margin:0 auto}
+.dg-ring::before{content:"";position:absolute;inset:14%;border-radius:50%;border:2px dashed var(--oc)}
+.dg-rc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);max-width:40%;text-align:center;font-family:var(--font-display);font-weight:700;line-height:1.25;font-size:.9375rem}
+.dg-rn{position:absolute;transform:translate(-50%,-50%);width:max-content;max-width:31%;padding:5px 8px;border-radius:10px;border:2px solid var(--oc);background:var(--surface);background:color-mix(in srgb,var(--oc) 18%,var(--surface));font-size:.8125rem;font-weight:700;line-height:1.25;text-align:center;overflow-wrap:anywhere}
+.dg-rn b{display:inline-grid;place-items:center;min-width:1.45em;height:1.45em;margin-right:2px;border-radius:50%;border:1.5px solid var(--oc);font-size:.75em}
+.dg-ra{position:absolute;color:var(--oc);font-size:.9rem;line-height:1}
+.dg-leg{margin:0;padding-left:1.4em;font-size:.875rem;line-height:1.4;display:flex;flex-direction:column;gap:4px}
+.dg-fon{display:flex;flex-direction:column;align-items:center}
+.dg-hub{position:relative;max-width:90%;margin-bottom:18px;padding:11px 18px;border-radius:99px;border:4px double var(--oc);background:var(--surface2);background:color-mix(in srgb,var(--oc) 20%,transparent);font-family:var(--font-display);font-weight:700;text-align:center;line-height:1.25}
+.dg-hub::after{content:"";position:absolute;left:50%;top:100%;height:18px;border-left:2px dashed var(--oc)}
+.dg-fg{align-self:stretch;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px;padding-top:12px;border-top:2px dashed var(--oc)}
+.dg-fi{min-width:0;padding:8px 10px;border-radius:10px;border:1.5px solid var(--oc);font-size:.875rem;line-height:1.4}
+.dg-fi>strong{display:flex;gap:6px;align-items:center;font-size:.9375rem}
+.dg-fi>strong::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--oc)}
+.dg-fi ul{margin:4px 0 0;padding-left:1.1em}
+.dg-rel{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.dg-rel>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(64px,auto) minmax(0,1fr);align-items:center;gap:6px}
+.dg-rn2{padding:7px 9px;border-radius:99px;border:2px solid var(--oc);background:var(--surface2);background:color-mix(in srgb,var(--oc) 14%,transparent);font-weight:700;font-size:.875rem;text-align:center;line-height:1.25;overflow-wrap:anywhere}
+.dg-rl{position:relative;max-width:120px;padding:0 10px 10px 0;text-align:center;font-size:.75rem;font-weight:800;line-height:1.2}
+.dg-rl::after{content:"";position:absolute;left:0;right:8px;bottom:3px;border-top:2px solid var(--oc)}
+.dg-rl::before{content:"";position:absolute;right:0;bottom:-2px;border-style:solid;border-width:6px 0 6px 9px;border-color:transparent transparent transparent var(--oc)}
+.dg-cmp{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1.5px solid var(--oc);border-radius:10px}
+.dg-cmp table{width:100%;min-width:calc(var(--nc) * 84px + 72px);border-collapse:collapse;font-size:.875rem;line-height:1.35}
+.dg-cmp th,.dg-cmp td{padding:7px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.dg-cmp tr:last-child>*{border-bottom:0}
+.dg-cmp thead th{font-weight:800;background:var(--surface2);background:color-mix(in srgb,var(--oc) 18%,transparent);border-bottom:2px solid var(--oc)}
+.dg-cmp tbody th{width:30%;font-weight:700;color:var(--muted)}
 @media (prefers-reduced-motion: reduce){.mq-hi{animation:none}}
 .redo-sample{border-left:3px solid var(--line);padding-left:10px}
 .clist .lvl-h{margin:10px 0 2px;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
@@ -2057,7 +2121,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 86; // à changer avec VERSION dans sw.js
+const APP_VER = 87; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -5687,7 +5751,11 @@ document.addEventListener('click', async e=>{
       UI.mqId=d.id; UI.mq=null; if(mqState(d.id)===1) UI.mqFocus='qcm'; openSheet(mqSheet); if(UI.mqFocus) mqFocusGo(); break; }
     case 'mq-all': UI.mqAll=!UI.mqAll; rerender(); break;
     case 'ob-all': UI.obAll=d.id; paintSheet(true); break;
-    case 'org-open': { if(!CH[d.id]) break; const ss=UI.sheetStack; if(ss.length>1 && ss[ss.length-2]===orgSheet && UI.orgId===d.id){ closeSheet(); break; } UI.orgId=d.id; openSheet(orgSheet); break; }
+    case 'org-open': { if(!CH[d.id]) break; const o=d.o!=null&&d.o!==''?+d.o:null, ss=UI.sheetStack; UI.orgLv=o!=null?'d':(UI.orgId===d.id&&UI.orgLv)||'g';
+      if(ss.length>1 && ss[ss.length-2]===orgSheet && UI.orgId===d.id) closeSheet(); else { UI.orgId=d.id; openSheet(orgSheet); } // déjà ouvert juste derrière : on y revient
+      if(o!=null) mqGo('#dgO'+o); break; }
+    case 'org-lv': UI.orgLv=d.lv==='d'?'d':'g'; paintSheet(true); break;
+    case 'ot-lv': { const U=otState(UI.mqId); U.lv=d.lv==='d'?'d':'g'; paintSheet(true); if(!a.closest('.seg')) mqGo('#mqO'); break; }
     case 'org-fold': { const ds=$$('#orgT details'), open=ds.some(x=>x.open); ds.forEach(x=>{ x.open=!open; }); a.textContent=open?'Tout déplier':'Tout replier'; break; }
     case 'mq-od': { const id=UI.mqId; if(!CH[id]) break; if(statusOf(id)<2){ setStatus(id, 2); if(UI.flow&&UI.flow.learnId===id) UI.flow.learned=true; } // objectifs appris : la leçon est apprise
       mqSet(id, {od:now()}); haptic(); UI.mqFocus='qcm'; paintSheet(true); mqFocusGo(); updateDueDot(); rerender(); break; }
@@ -5700,12 +5768,12 @@ document.addEventListener('click', async e=>{
       mqSet(id, {ob:list}); if(UI.obDraft) delete UI.obDraft[id]; paintSheet(true); rerender(); toast(list.length?plural(list.length,'objectif enregistré','objectifs enregistrés')+'.':"Objectifs effacés : ceux de l'appli reviennent.", 2400); break; }
     case 'mq-ob-reset': { const id=CH[d.id]?d.id:UI.mqId; if(!CH[id]) break; mqSet(id, {ob:[]}); if(UI.obDraft) delete UI.obDraft[id]; paintSheet(true); rerender(); break; }
     case 'ot-fill': otFill(d.id); break;
-    case 'ot-copy': { const id=d.id; if(!CH[id]) break; const U=otState(id), L=chapObjs(id).list, miss=otMiss(id, L); if(!miss.length) break;
-      const text=await otText(id); if(!text){ U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans « Mes notes »."; paintSheet(true); break; }
-      await copyText(otPrompt(id, text, L, miss)); U.copied=true; U.err=''; paintSheet(true); break; }
-    case 'ot-parse': { const id=d.id; if(!CH[id]) break; const U=otState(id), ta=$('[data-input="ot-paste"]'), res=parseLoose(ta?ta.value:U.paste);
-      if(!res.length){ U.err="Je n'ai trouvé aucune réponse dans ce texte. Colle toute la réponse de Claude."; paintSheet(true); break; }
-      U.paste=''; U.err=''; U.copied=false; otSave(id, res); paintSheet(true); rerender(); break; }
+    case 'ot-copy': { const id=d.id; if(!CH[id]) break; const U=otState(id), L=chapObjs(id).list, {miss, adapt}=otTodo(id, L); if(!(miss.length+adapt.length)) break;
+      const text=await otText(id); if(!text && miss.length){ U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans «\u00a0Mes notes\u00a0»."; paintSheet(true); break; }
+      await copyText(otPrompt(id, text, L)); U.copied=true; U.err=''; paintSheet(true); break; }
+    case 'ot-parse': { const id=d.id; if(!CH[id]) break; const U=otState(id), ta=$('[data-input="ot-paste"]'), items=otParse(ta?ta.value:U.paste), r=items.length?otApply(id, items):0;
+      if(!r){ U.err=items.length?"Aucun objectif de cette leçon n'est reconnu dans cette réponse.":"Je n'ai trouvé aucune réponse dans ce texte. Colle toute la réponse de Claude."; paintSheet(true); break; }
+      U.paste=''; U.err=''; U.copied=false; paintSheet(true); rerender(); break; }
     case 'fb-open': UI.fb={id:d.id, lv:[1,2,3].includes(+d.lv)?+d.lv:1, text:'', res:null}; openSheet(fbSheet); break;
     case 'fb-check': { const F=UI.fb; if(!F) break; const t=$('#fbText'); if(t) F.text=t.value; if(!String(F.text||'').trim()){ toast("Écris d'abord ce dont tu te souviens."); break; } fbCheck(); paintSheet(); break; }
     case 'fb-again': if(UI.fb){ UI.fb.res=null; UI.fb.text=''; paintSheet(); } break;
@@ -8351,60 +8419,167 @@ function obTopPanel(id){ // en ouvrant la leçon : ses objectifs d'abord, pour s
     <p class="small muted" style="margin:0">${line}</p>
     ${obEditHTML(id, O, false)}</section>`;
 }
-// Objectifs traités : pour chaque objectif, sa réponse tirée de la leçon (ses cartes) ; Claude traite ceux qui n'en ont pas encore
-const otState = id => { if(!UI.ot||UI.ot.id!==id) UI.ot={id, busy:false, err:'', paste:'', copied:false}; return UI.ot; };
+// Objectifs traités : pour chaque objectif, sa réponse en gros, puis en détail avec les explications, et l'organigramme qui lui va ; Claude traite ceux qui n'en ont pas encore
+const otState = id => { if(!UI.ot||UI.ot.id!==id) UI.ot={id, busy:false, err:'', paste:'', copied:false, lv:'g'}; return UI.ot; };
 const otNotes = id => String((S.notes[id]||{}).text||'').trim();
 async function otText(id){ const n=otNotes(id); return n.length>=200?n:String(await chapCourseText(id)||'').trim(); } // ton cours d'abord
 const otSort = cs => cs.slice().sort((a,b)=>(a.created||0)-(b.created||0)); // dans l'ordre du cours, comme Claude les a écrites
-const otMiss = (id, L) => { const m=otMap(id, L); return L.map((t,i)=>i+1).filter(k=>!m[k-1].length); };
-const otPrompt = (id, text, L, miss) => buildCardPrompt({chap:id, text, objs:L, only:miss.length<L.length?miss:[], types:['qa'], level:UI.gen.level, hint:UI.gen.hint});
-function otSave(id, res){
-  const base=now(); let k=0;
-  for(const r of byLvl(res.filter(r=>!r.off))){ saveCard(newCard({chap:id, type:r.type, front:r.front, back:r.back, hint:r.hint||'', obj:r.obj||'', lvl:r.lvl||0, redo:REDO_V, created:base+(k++)*10, choices:r.choices||[], answer:r.answer||[]})); }
-  if(k && statusOf(id)===0) setStatus(id,1);
-  updateDueDot(); toast(k?plural(k,'réponse ajoutée','réponses ajoutées')+' à la leçon.':'Aucune réponse à ajouter.', 2600); return k;
+const otTodo = (id, L) => { const m=otMap(id, L), miss=[], adapt=[]; m.forEach((cs,i)=>{ if(!cs.length) miss.push(i+1); else if(!cs.some(c=>c.sch) || !cs.some(c=>String(c.gen||'').trim())) adapt.push(i+1); }); return {m, miss, adapt}; };
+const otAns = cs => otSort(cs).map(c=>c.type==='qa'?String(c.back||''):plain(c.front)+'\n'+String(c.back||'')).join('\n\n').trim();
+const LI_RE = /^(?:[-•*]|\d{1,2}[.)])\s+/;
+function otGen(cs){ // la réponse en gros : celle de Claude, sinon l'essentiel, en tête de la réponse
+  const g=cs.find(c=>String(c.gen||'').trim()); if(g) return String(g.gen).trim();
+  return otSort(cs).map(c=>{ if(c.type==='qcm') return (c.choices||[]).filter((x,i)=>(c.answer||[]).includes(i)).map(String).join(' ; ');
+    if(c.type==='cloze') return String(c.front||'').replace(/\{\{(.+?)\}\}/g,'**$1**');
+    const ls=String(c.back||'').split(/\r?\n/).map(x=>x.trim()).filter(Boolean); if(!ls.length) return '';
+    if(LI_RE.test(ls[0])) return ls.filter(x=>LI_RE.test(x)).slice(0,6).map(x=>x.replace(LI_RE,'')).join(' ; ');
+    if(/:\s*$/.test(ls[0])) return ls[0]+' '+ls.slice(1).filter(x=>LI_RE.test(x)).slice(0,5).map(x=>x.replace(LI_RE,'')).join(' ; ');
+    return ls[0]; }).filter(Boolean).join('\n');
 }
-async function otFill(id){ // avec l'accès à Claude : les objectifs non traités, sans quitter la feuille
+const otWhy = cs => otSort(cs).map(c=>{ const m=String(c.back||'').match(/^\s*\*\*\s*Pourquoi\s*(?:\*\*\s*:|:\s*\*\*)\s*(.+)$/im); return m?m[1].trim():''; }).filter(Boolean).join(' ');
+function buildOtPrompt(o){ // traiter les objectifs : en gros, en détail avec les explications, et l'organigramme adapté à chacun
+  const ctx=chapCtx(o.chap), objs=o.objs, only=(o.only||[]).filter(n=>n>=1&&n<=objs.length), have=o.have||[], text=String(o.text||'').trim();
+  const lv=(()=>{ try{ const l=LEVELS.find(x=>x.id===myLvl()); return l?l.name+' ('+l.an+')':'L3'; }catch{ return 'L3'; } })();
+  return `${AI_GO}
+
+Tu es un enseignant de médecine qui traite les objectifs d'un cours pour un étudiant en ${lv} de la Faculté de médecine de l'UCAD à Dakar (Sénégal). Tu réponds UNIQUEMENT avec son cours, donné ci-dessous.
+
+Module : ${ctx.mod}${ctx.sub?' › '+ctx.sub:''}
+${ctx.title?'Leçon : '+ctx.title:''}
+
+${text?`Voici la leçon (le cours de l'étudiant) :
+"""
+${text.slice(0,30000)}
+"""`:"La leçon elle-même n'est pas disponible : appuie-toi seulement sur les réponses déjà écrites, plus bas."}
+
+Les objectifs de ce cours :
+${objs.map((t,i)=>(i+1)+'. '+t).join('\n')}${only.length&&only.length<objs.length?`\n\nTraite SEULEMENT ${only.length>1?'les objectifs':"l'objectif"} ${joinFr(only.map(String))}.`:''}${have.length?`\n\n${have.length>1?'Ces objectifs ont':'Cet objectif a'} déjà ${have.length>1?'leur':'sa'} réponse détaillée, ci-dessous : garde-la telle quelle, ne réécris pas "detail", et tire d'elle "general" et "schema".\n${have.map(([n,a])=>`Objectif ${n} :\n"""\n${String(a).slice(0,4000)}\n"""`).join('\n')}`:''}
+
+Pour chaque objectif, un objet JSON :
+- "obj" : son numéro puis ses mots, exactement comme dans la liste ci-dessus.
+- "question" : l'objectif posé comme une question (« Décrire les signes du syndrome pyramidal » devient « Décris les signes du syndrome pyramidal. »).
+- "general" : la réponse en gros, l'essentiel en 2 à 4 lignes courtes, mots-clés en **gras** : ce qu'il faut retenir avant tout.
+- "detail" : la réponse détaillée et complète, qui explique les mécanismes que donne la leçon : comment et pourquoi (chaque cause, son mécanisme, sa conséquence). Un mécanisme s'écrit en étapes, une par ligne, dans l'ordre où elles s'enchaînent. Rangée, jamais un bloc de texte : rubriques en **gras** suivies de « : », plusieurs éléments en liste dessous avec « - », phrases courtes (20 mots au plus). Termine par une ligne « **Pourquoi** : … » si la leçon explique le pourquoi.
+- "schema" : l'organigramme qui montre le mieux cette réponse. Choisis son "type" selon le mécanisme qu'elle décrit, c'est-à-dire la façon dont ses éléments se rangent, s'enchaînent ou agissent les uns sur les autres :
+  - "hierarchique" : une classification, des stades, des grades ou des niveaux, du plus général au plus particulier ;
+  - "arborescent" : un sujet qui se divise en parties, puis en sous-parties (une définition et ses éléments, des causes rangées) ;
+  - "lineaire" : des étapes qui se suivent dans l'ordre (un examen, une technique, un dosage, une démarche) ;
+  - "cascade" : un mécanisme ou une physiopathologie, où chaque événement entraîne le suivant ;
+  - "circulaire" : un cycle qui revient à son point de départ (cycle cardiaque, cycle d'un parasite, rétrocontrôle) ;
+  - "fonctionnel" : un organe, une cellule, une molécule ou un service, et ses fonctions ou ses rôles ;
+  - "relationnel" : des éléments qui agissent les uns sur les autres (stimule, inhibe, sécrète, active, transforme) ;
+  - "comparatif" : deux entités ou plus à distinguer, critère par critère.
+  Sa forme, selon le type :
+  - hierarchique ou arborescent : {"type":"arborescent","titre":"…","noeuds":[{"t":"…","c":[{"t":"…","c":[]}]}]}
+  - lineaire, cascade ou circulaire : {"type":"cascade","titre":"…","etapes":[{"t":"…","d":"…"}]}
+  - fonctionnel : {"type":"fonctionnel","titre":"…","centre":"…","fonctions":[{"t":"…","c":["…"]}]}
+  - relationnel : {"type":"relationnel","titre":"…","liens":[{"de":"…","lien":"…","vers":"…"}]}
+  - comparatif : {"type":"comparatif","titre":"…","colonnes":["…","…"],"lignes":[{"t":"…","v":["…","…"]}]}
+  Les "t", "de", "vers" et les colonnes : 6 mots au plus. Les explications vont dans "d", dans les sous-nœuds "c" ou dans les cases "v", en une phrase courte. De 3 à 8 étapes, fonctions, liens ou lignes ; 3 niveaux de nœuds au plus.
+
+Règles :
+- Utilise SEULEMENT ce qui est écrit dans la leçon : aucune notion, aucun chiffre, aucun nom ni aucun exemple qui n'y figure pas, même si tu le sais exact. Reprends ses définitions, ses classifications, ses chiffres et ses formulations mot pour mot, ou de très près. Ne la contredis jamais.
+- Si la leçon ne traite pas un objectif, passe-le : ne l'invente pas.
+- Dans le JSON, chaque retour à la ligne s'écrit \\n.
+
+N'écris aucune étape de travail, aucun plan ni commentaire. Réponds uniquement avec un tableau JSON, sans texte autour ni balises de code, de cette forme. ${AI_JSON}
+[{"obj":"1. …","question":"…","general":"**…** : …","detail":"**…** : …\\n\\n**…** :\\n- …\\n- …\\n**Pourquoi** : …","schema":{"type":"cascade","titre":"…","etapes":[{"t":"…","d":"…"},{"t":"…","d":"…"}]}}]`;
+}
+function otPrompt(id, text, L){ const {m, miss, adapt}=otTodo(id, L), only=[...miss, ...adapt].sort((a,b)=>a-b);
+  return buildOtPrompt({chap:id, text, objs:L, only, have:adapt.map(n=>[n, otAns(m[n-1])])}); }
+const OT_TYPES = {hierarchique:'hiérarchique', arborescent:'arborescent', lineaire:'linéaire', circulaire:'circulaire', fonctionnel:'fonctionnel', relationnel:'relationnel', cascade:'en cascade', comparatif:'comparatif'};
+const OT_ALIAS = [['hier','hierarchique'],['arbo','arborescent'],['arbre','arborescent'],['line','lineaire'],['seq','lineaire'],['etap','lineaire'],['circ','circulaire'],['cycl','circulaire'],['fonc','fonctionnel'],['rela','relationnel'],['casc','cascade'],['encasc','cascade'],['compar','comparatif'],['tabl','comparatif']];
+const otTypeName = t => OT_TYPES[t]||'arborescent';
+function otSchNorm(s){ // l'organigramme de Claude, vérifié et borné
+  if(!s||typeof s!=='object'||Array.isArray(s)) return null;
+  const tk=fold(String(s.type||'')).replace(/[^a-z]/g,''), ty=(OT_ALIAS.find(([p])=>tk.startsWith(p))||[])[1]; if(!ty) return null;
+  const S1=(v,n=160)=>String(v==null?'':typeof v==='object'?(v.t||v.titre||v.nom||''):v).replace(/\s+/g,' ').trim().slice(0,n);
+  const arr=(...vs)=>{ for(const v of vs) if(Array.isArray(v)) return v; return []; };
+  const out={type:ty, titre:S1(s.titre||s.title,120)};
+  if(ty==='hierarchique'||ty==='arborescent'){ const nd=(a,dp)=>a.slice(0,12).map(x=>typeof x==='string'?{t:S1(x), c:[]}:x&&typeof x==='object'?{t:S1(x.t||x.titre||x.nom||x.label), c:dp<3?nd(arr(x.c,x.enfants,x.children,x.noeuds),dp+1):[]}:null).filter(x=>x&&x.t);
+    out.noeuds=nd(arr(s.noeuds,s.nodes,s.c,s.enfants),0); return out.noeuds.length?out:null; }
+  if(ty==='lineaire'||ty==='cascade'||ty==='circulaire'){ out.etapes=arr(s.etapes,s.steps).slice(0,10).map(x=>typeof x==='string'?{t:S1(x), d:''}:x&&typeof x==='object'?{t:S1(x.t||x.titre||x.nom), d:S1(x.d||x.detail||x.description,240)}:null).filter(x=>x&&x.t); return out.etapes.length>=2?out:null; }
+  if(ty==='fonctionnel'){ out.centre=S1(s.centre||s.center||out.titre,80); out.fonctions=arr(s.fonctions,s.functions).slice(0,10).map(x=>typeof x==='string'?{t:S1(x), c:[]}:x&&typeof x==='object'?{t:S1(x.t||x.nom||x.titre), c:arr(x.c,x.roles,x.details).slice(0,8).map(y=>S1(typeof y==='string'?y:(y&&(y.t||y.d))||'',200)).filter(Boolean)}:null).filter(x=>x&&x.t); return out.fonctions.length?out:null; }
+  if(ty==='relationnel'){ out.liens=arr(s.liens,s.links,s.relations).slice(0,14).map(x=>x&&typeof x==='object'?{de:S1(x.de||x.source,80), lien:S1(x.lien||x.relation||x.t,60), vers:S1(x.vers||x.a||x.cible||x.target,80)}:null).filter(x=>x&&x.de&&x.vers); return out.liens.length?out:null; }
+  const cols=arr(s.colonnes,s.columns).slice(0,4).map(x=>S1(x,60)).filter(Boolean); out.colonnes=cols;
+  out.lignes=arr(s.lignes,s.rows).slice(0,14).map(x=>x&&typeof x==='object'?{t:S1(x.t||x.critere||x.nom,60), v:cols.map((c,i)=>S1(arr(x.v,x.valeurs,x.values)[i],200))}:null).filter(x=>x&&x.t);
+  return cols.length>=2&&out.lignes.length?out:null;
+}
+function otNorm(v){ // la réponse de Claude : un objet par objectif
+  if(v&&!Array.isArray(v)&&typeof v==='object'){ const k=Object.keys(v).find(k=>Array.isArray(v[k])); v=k?v[k]:[v]; }
+  if(!Array.isArray(v)) return [];
+  const out=[], s=x=>typeof x==='string'?x.trim():'';
+  for(const x0 of v){ if(!x0||typeof x0!=='object') continue; const x={}; for(const k in x0) x[fold(k).replace(/[^a-z]/g,'')]=x0[k];
+    const obj=String(x.obj||x.objectif||'').trim(); if(!obj) continue;
+    out.push({obj, q:s(x.question||x.front), g:s(x.general||x.generale||x.engros||x.essentiel), d:s(x.detail||x.detaille||x.back||x.reponse), sch:otSchNorm(x.schema||x.organigramme||x.org)}); }
+  return out;
+}
+function otParse(text){
+  text=String(text||'').replace(/\r/g,'').replace(/```[a-zA-Z]*\n?/g,'').trim(); if(!text) return [];
+  const a=text.indexOf('['), b=text.lastIndexOf(']');
+  if(a>=0&&b>a){ const r=otNorm(tryJSON(text.slice(a,b+1))); if(r.length) return r; }
+  { const r=otNorm(tryJSON(text)); if(r.length) return r; }
+  const objs=[]; for(const c of jsonChunks(text)){ const v=tryJSON(c); if(v&&typeof v==='object') objs.push(v); } // réponse coupée : les objets complets
+  return otNorm(objs);
+}
+const otIdx = (L, obj) => objCardMap(L, [{obj}]).findIndex(x=>x.length>0);
+function otApply(id, items){ // la réponse existante reste ; l'essentiel et l'organigramme s'y ajoutent, les objectifs sans réponse ont leur carte
+  const L=chapObjs(id).list, m=otMap(id, L), base=now(); let k=0, up=0;
+  for(const it of items){ const i=otIdx(L, it.obj); if(i<0) continue; const cs=otSort(m[i]);
+    if(cs.length){ const c=cs[0], ch={}; if(it.g) ch.gen=it.g; if(it.sch) ch.sch=it.sch; if(!String(c.back||'').trim() && it.d) ch.back=it.d;
+      if(Object.keys(ch).length){ Object.assign(c, ch); saveCard(c); up++; } }
+    else if(it.d||it.g){ const c=newCard({chap:id, type:'qa', front:it.q||L[i], back:it.d||it.g, gen:it.g||'', sch:it.sch||null, obj:(i+1)+'. '+L[i], lvl:1, redo:REDO_V, created:base+(k++)*10}); saveCard(c); m[i].push(c); } }
+  if(k && statusOf(id)===0) setStatus(id,1);
+  if(k||up){ updateDueDot(); toast([k?plural(k,'objectif traité','objectifs traités'):'', up?plural(up,'objectif complété','objectifs complétés'):''].filter(Boolean).join(', ')+'.', 2800); }
+  return k+up;
+}
+async function otFill(id){ // avec l'accès à Claude : sans quitter la feuille
   const U=otState(id); if(U.busy||!AI.sample) return;
-  const L=chapObjs(id).list, miss=otMiss(id, L); if(!L.length||!miss.length) return;
+  const L=chapObjs(id).list, {miss, adapt}=otTodo(id, L); if(!L.length||!(miss.length+adapt.length)) return;
   U.busy=true; U.err=''; paintSheet(true);
   const text=await otText(id);
-  if(!text) U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans « Mes notes ».";
-  else try{ const res=normalizeGenerated(await AI.sample.json(otPrompt(id, text, L, miss), {modelTier:'default'})); if(res.length) otSave(id, res); else U.err='Aucune réponse exploitable. Réessaie.'; }
-  catch(e){ const res=e&&e.code==='invalid_json'&&e.text?parseLoose(e.text):[]; if(res.length) otSave(id, res); else U.err=aiErr(e); }
+  if(!text && miss.length) U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans « Mes notes ».";
+  else try{ const items=otNorm(await AI.sample.json(otPrompt(id, text, L), {modelTier:'default'})); if(!(items.length && otApply(id, items))) U.err='Aucune réponse exploitable. Réessaie.'; }
+  catch(e){ const items=e&&e.code==='invalid_json'&&e.text?otParse(e.text):[]; if(!(items.length && otApply(id, items))) U.err=aiErr(e); }
   U.busy=false; if(UI.sheetStack[UI.sheetStack.length-1]===mqSheet) paintSheet(true); rerender();
 }
-function otFillHTML(id, U, miss, n){
-  const all=miss.length===n, what=all?(n>1?'les '+n+' objectifs':"l'objectif"):(miss.length>1?'les '+miss.length+' objectifs restants':"l'objectif restant");
-  if(U.busy) return `<div class="notice stack" style="gap:4px"><strong>Claude traite ${what}…</strong><p class="small" style="margin:0">À partir du cours de la leçon. Ça prend environ une minute.</p></div>`;
+function otFillHTML(id, U, miss, adapt, n){
+  if(!(miss.length+adapt.length)) return '';
+  if(U.busy) return `<div class="notice stack" style="gap:4px"><strong>Claude traite ${miss.length+adapt.length>1?'les objectifs':"l'objectif"}…</strong><p class="small" style="margin:0">En gros, en détail et l'organigramme de chacun, à partir du cours de la leçon. Ça prend environ une minute.</p></div>`;
   const mine=otNotes(id).length>=200, has=mine||!!otNotes(id)||!!READY[id];
-  const head=`<strong>${all?(n>1?'Objectifs pas encore traités':'Objectif pas encore traité'):(miss.length>1?miss.length+' objectifs pas encore traités':'1 objectif pas encore traité')}</strong>`;
-  if(!has) return `<div class="notice warn stack" style="gap:8px">${head}<p class="small" style="margin:0">Pour que Claude les traite, ajoute d'abord ton cours à la leçon.</p><button class="btn btn-soft" data-act="imp-lesson" data-id="${id}">Importer mon cours</button></div>`;
-  return `<div class="notice warn stack" style="gap:8px" id="otFill">${head}
-    ${AI.sample?`<button class="btn btn-primary" data-act="ot-fill" data-id="${id}">Traiter ${what} avec Claude</button>`
+  const head=miss.length?`<strong>${miss.length===n?(n>1?'Objectifs pas encore traités':'Objectif pas encore traité'):(miss.length>1?miss.length+' objectifs pas encore traités':'1 objectif pas encore traité')}</strong>`
+    :`<strong>En gros et organigramme adapté</strong><p class="small" style="margin:0">Claude peut écrire l'essentiel de ${adapt.length>1?'ces '+adapt.length+' objectifs':'cet objectif'} et choisir pour chacun le type d'organigramme qui lui va.</p>`;
+  if(miss.length && !has) return `<div class="notice warn stack" style="gap:8px">${head}<p class="small" style="margin:0">Pour que Claude les traite, ajoute d'abord ton cours à la leçon.</p><button class="btn btn-soft" data-act="imp-lesson" data-id="${id}">Importer mon cours</button></div>`;
+  return `<div class="notice${miss.length?' warn':''} stack" style="gap:8px" id="otFill">${head}
+    ${AI.sample?`<button class="btn ${miss.length?'btn-primary':'btn-soft'}" data-act="ot-fill" data-id="${id}">${miss.length?'Traiter avec Claude':'Adapter avec Claude'}</button>`
      :`<p class="small" style="margin:0">Copie la consigne, colle-la dans Claude, puis colle ici toute sa réponse.</p>
-      <button class="btn ${U.copied?'btn-ghost':'btn-primary'}" data-act="ot-copy" data-id="${id}">${U.copied?'Consigne copiée ✓ · la copier à nouveau':'Copier la consigne pour Claude'}</button>
-      <textarea data-input="ot-paste" rows="4" placeholder="Colle ici la réponse de Claude">${esc(U.paste||'')}</textarea>
+      <button class="btn ${U.copied?'btn-ghost':miss.length?'btn-primary':'btn-soft'}" data-act="ot-copy" data-id="${id}">${U.copied?'Consigne copiée ✓ · la copier à nouveau':'Copier la consigne pour Claude'}</button>
+      <textarea data-input="ot-paste" rows="3" placeholder="Colle ici la réponse de Claude">${esc(U.paste||'')}</textarea>
       <button class="btn ${U.copied?'btn-primary':'btn-soft'}" data-act="ot-parse" data-id="${id}">Ajouter les réponses</button>`}
     ${U.err?`<p class="small" style="margin:0;color:var(--bad)">${esc(U.err)}</p>`:''}
-    <p class="small muted" style="margin:0">${mine?'Claude répond seulement avec ton cours (tes notes de la leçon).':"Claude répond avec le cours de la promo, des années passées : vérifie avec ton cours. Pour qu'il réponde avec le tien, importe-le dans « Mes notes »."} Les réponses sont gardées dans les cartes de la leçon.</p></div>`;
+    ${miss.length?`<p class="small muted" style="margin:0">${mine?'Claude répond seulement avec ton cours (tes notes de la leçon).':"Claude répond avec le cours de la promo, des années passées : vérifie avec ton cours. Pour qu'il réponde avec le tien, importe-le dans « Mes notes »."} Les réponses sont gardées dans les cartes de la leçon.</p>`:''}</div>`;
 }
-function otListHTML(id, L, m){ // chaque objectif, puis sa réponse tirée de la leçon
+function otListHTML(id, L, m, mode){ // chaque objectif, puis sa réponse : en gros, ou en détail avec ses explications
   const {L:lv}=ficheCards(id);
   return `<ol class="ot-list">${L.map((t,i)=>{ const cs=otSort(m[i]), ok=cs.length>0;
-    const ans=!ok?'<p class="small muted ot-none">Pas encore traité.</p>':cs.length===1&&cs[0].type==='qa'?(String(cs[0].back||'').trim()?`<div class="rt fiche-a">${md(cs[0].back)}</div>`:''):`<ol class="fiche-l">${cs.map(x=>ficheItem(x, lv)).join('')}</ol>`;
+    const ans=!ok?'<p class="small muted ot-none">Pas encore traité.</p>'
+      :mode!=='d'?`<div class="rt ot-g">${md(otGen(cs))}</div>`
+      :(cs.length===1&&cs[0].type==='qa'?(String(cs[0].back||'').trim()?`<div class="rt fiche-a">${md(cs[0].back)}</div>`:''):`<ol class="fiche-l">${cs.map(x=>ficheItem(x, lv)).join('')}</ol>`)
+       +(()=>{ const ss=otSchs(t, cs), ty=[...new Set(ss.map(x=>x.type))]; return `<button class="btn-link ot-org" data-act="org-open" data-id="${id}" data-o="${i}">${ty.length>1?'Ses organigrammes':(ss.length>1?'Ses organigrammes ':'Son organigramme ')+esc(otTypeName(ty[0]))}</button>`; })();
     return `<li><details class="ot-d${ok?' ok':''}" open><summary><span class="ot-n" aria-hidden="true">${i+1}</span><span class="ot-t">${esc(t)}</span></summary><div class="ot-a">${ans}</div></details></li>`; }).join('')}</ol>`;
 }
 function mqSheet(){
   const id=UI.mqId, c=CH[id], top=sheetTop('Objectifs, puis QCM'); if(!c) return top+'<p>Leçon introuvable.</p>';
   const p=mqOf(id), O=chapObjs(id), L=O.list, n=L.length, st=statusOf(id), fl=!!(UI.flow&&UI.flow.on), U=otState(id);
-  const m=n?otMap(id, L):[], miss=L.map((t,i)=>i+1).filter(k=>!m[k-1].length), used=m.reduce((a,x)=>a+x.length,0), loose=n?chapCardsAll(id).filter(x=>!x.suspended).length-used:0;
+  const {m, miss, adapt}=n?otTodo(id, L):{m:[], miss:[], adapt:[]}, used=m.reduce((a,x)=>a+x.length,0), loose=n?chapCardsAll(id).filter(x=>!x.suspended).length-used:0, dm=U.lv==='d';
   const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${st>=2?'Leçon apprise ✓':esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2>
-    <p class="small muted" style="margin:0">D'abord ses objectifs traités, à apprendre. Ensuite, tes QCM de la fac.</p></div>`;
-  const fill=n&&miss.length?otFillHTML(id, U, miss, n):'';
+    <p class="small muted" style="margin:0">D'abord ses objectifs traités, en gros puis en détail. Ensuite, tes QCM de la fac.</p></div>`;
+  const fill=n?otFillHTML(id, U, miss, adapt, n):'';
   const s1=`<section class="panel stack" id="mqO"><div class="section-title"><h3 style="margin:0">1. Tes objectifs traités${n?` <span class="small muted">· ${n}</span>`:''}</h3>${n?`<button class="btn btn-ghost" data-act="org-open" data-id="${id}">Organigramme</button>`:''}</div>
-    ${n?`<p class="small" style="margin:0">Chaque objectif, puis sa réponse tirée de la leçon. Apprends-les.</p>
-     ${miss.length===n?fill:''}${otListHTML(id, L, m)}${miss.length<n?fill:''}
+    ${n?`<div class="seg" role="group" aria-label="Réponses"><button data-act="ot-lv" data-lv="g" aria-pressed="${!dm}">En gros</button><button data-act="ot-lv" data-lv="d" aria-pressed="${dm}">En détail</button></div>
+     <p class="small" style="margin:0">${dm?'Chaque objectif en détail, avec les explications de la leçon.':"L'essentiel de chaque objectif : apprends-le d'abord, puis passe au détail."}</p>
+     ${miss.length===n?fill:''}${otListHTML(id, L, m, U.lv)}${miss.length<n?fill:''}
+     ${!dm&&miss.length<n?`<button class="btn btn-soft" data-act="ot-lv" data-lv="d">Passer au détail</button>`:''}
      ${loose>0?`<p class="small muted" style="margin:0">${loose>1?loose+' autres cartes de cette leçon ne sont rattachées':"1 autre carte de cette leçon n'est rattachée"} à aucun de ces objectifs : <button class="btn-link" data-act="fiche-open" data-id="${id}">Ma fiche</button></p>`:''}
      ${OB_SRC[O.src]?`<p class="small muted" style="margin:0">${esc(OB_SRC[O.src])}</p>`:''}`
     :`<p class="small" style="margin:0">L'appli n'a pas les objectifs de cette leçon. Recopie ceux de ton cours (souvent au début, ou sur la première diapo) : ce sont eux que tes QCM interrogent.</p>`}
@@ -8427,7 +8602,7 @@ function mqSheet(){
 }
 const mqGo = sel => requestAnimationFrame(()=>{ const el=$(sel); if(el) el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth', block:'start'}); });
 function mqFocusGo(){ mqGo('#mqQ'); requestAnimationFrame(()=>{ UI.mqFocus=null; }); }
-// Organigramme de la leçon, comme une carte mentale : la leçon, ses objectifs, puis les points clés de leurs réponses
+// Organigrammes : en gros, la leçon et l'essentiel de ses objectifs ; en détail, pour chaque objectif le type qui lui va
 const orgSplit = t => String(t||'').split(/\s+;\s+/).map(x=>x.trim()).filter(Boolean);
 function orgParse(back){ // « **Rubrique** : … » et les listes « - … » deviennent des branches, le reste des feuilles
   const out=[]; let cur=null;
@@ -8439,25 +8614,80 @@ function orgParse(back){ // « **Rubrique** : … » et les listes « - … » d
   }
   return out;
 }
+const orgGen = g => orgParse(g).flatMap(x=>!x.h&&!(x.c&&x.c.length)?orgSplit(x.t).map(t=>({t, c:[]})):[x]);
 function orgCard(c){ // les branches d'une carte
   if(c.type==='qcm') return (c.choices||[]).filter((x,i)=>(c.answer||[]).includes(i)).map(t=>({t:String(t), c:[]}));
   if(c.type==='cloze') return [{t:String(c.front||'').replace(/\{\{(.+?)\}\}/g,'**$1**'), c:[]}];
   return orgParse(c.back);
 }
 const orgNode = x => `<li><span class="org-n${x.h?' org-h':''}">${inline(esc(x.t))}</span>${x.c&&x.c.length?`<ul class="org-c">${x.c.map(orgNode).join('')}</ul>`:''}</li>`;
+const otSubj = t => { const s=String(t||'').replace(/^\s*\S+\s+(?:les |la |le |l['’]|des |un |une |\d+\s+)?/i,'').trim(); return s?s.charAt(0).toUpperCase()+s.slice(1):String(t||''); };
+function otAuto(t, cs){ // sans organigramme de Claude : le type selon le mécanisme que demande l'objectif (son verbe) et la forme de la réponse
+  const f=fold(t), keep=x=>fold(String(x.t||'')).replace(/[^a-z]/g,'')!=='pourquoi';
+  let nodes=(cs.length===1?orgCard(cs[0]):cs.map(x=>x.type==='cloze'?orgCard(x)[0]:{t:plain(x.front), h:1, c:orgCard(x).filter(keep)})).filter(keep), root='';
+  if(nodes.length===1&&nodes[0].h&&nodes[0].c.length){ root=nodes[0].t; nodes=nodes[0].c; } // une seule rubrique : elle devient le titre
+  const tree=ns=>ns.map(x=>({t:x.t, c:tree(x.c||[])}));
+  const list=k=>{ if(nodes.length===1&&nodes[0].c.length>=k) return nodes[0].c.map(x=>x.t); const lf=nodes.filter(x=>!x.h&&!(x.c&&x.c.length)); return lf.length>=k&&lf.length>=nodes.length-1?lf.map(x=>x.t):null; };
+  const steps=a=>a.slice(0,10).map(x=>{ const m=String(x).match(/^\*\*([^*]{1,60})\*\*\s*:?\s*(.*)$/); return m?{t:m[1], d:m[2]}:{t:x, d:''}; });
+  if(cs.length>=2 && /compar|differenci|distingu|oppos/.test(f)){ const P=cs.slice(0,4).map(c=>orgParse(c.back)), R=P.map(ps=>{ const r={}; for(const x of ps) if(x.h) r[fold(x.t)]={t:x.t, v:x.c.map(y=>y.t).join(' ; ')}; return r; });
+    const ks=[...new Set(R.flatMap(r=>Object.keys(r)))].filter(k=>k!=='pourquoi' && R.filter(r=>r[k]).length>=2);
+    if(ks.length>=2) return {type:'comparatif', titre:'', colonnes:P.map((ps,i)=>{ const h=ps.find(x=>x.h); return (h?h.t:plain(cs[i].front)).slice(0,50); }), lignes:ks.slice(0,12).map(k=>({t:R.find(r=>r[k])[k].t, v:R.map(r=>r[k]?r[k].v:'')}))}; }
+  const mech=nodes.find(x=>x.h && x.c && x.c.length>=2 && /^(?:mecanisme|physiopathologie|pathogenie)/.test(fold(x.t).replace(/[^a-z]/g,'')));
+  if(mech && /expliqu|mecanisme|physiopath|pathogen/.test(f)) return {type:'cascade', titre:mech.t, etapes:steps(mech.c.map(y=>y.t))};
+  let a;
+  if(/cycle|retrocontrole|boucle/.test(f) && (a=list(3))) return {type:'circulaire', titre:root||otSubj(t), etapes:steps(a)};
+  if(/mecanisme|physiopath|pathogen|consequence|complication|evolution|expliqu/.test(f) && (a=list(2))) return {type:'cascade', titre:root, etapes:steps(a)};
+  if(/etape|deroulement|demarche|conduite a tenir|technique|protocole|principe|methode|realis|dosage|prise en charge/.test(f) && (a=list(2))) return {type:'lineaire', titre:root, etapes:steps(a)};
+  if(/\bfonctions\b|\broles?\b|\bfonction (?:de|du|des|d['’])/.test(f) && nodes.filter(x=>x.h).length>=2){ const sub=(t.match(/(?:fonctions?|r[ôo]les?)\s+(?:de la |du |des |de l['’]|de |d['’])(.+)$/i)||[])[1];
+    return {type:'fonctionnel', titre:'', centre:sub?sub.charAt(0).toUpperCase()+sub.slice(1):otSubj(t), fonctions:nodes.filter(x=>x.h).slice(0,10).map(x=>({t:x.t, c:(x.c||[]).map(y=>y.t)}))}; }
+  if(/class|stade|grade|categor|types? d/.test(f) && nodes.length>=2) return {type:'hierarchique', titre:root||otSubj(t), noeuds:tree(nodes)};
+  return {type:'arborescent', titre:root, noeuds:tree(nodes)};
+}
+const otEnt = c => { const h=orgParse(c.back).find(x=>x.h); return h?h.t:plain(c.front).replace(/^(?:d[ée]cris|explique|cite|d[ée]finis|donne|pr[ée]cise|indique|compare)\s+/i,'').replace(/[.?!]\s*$/,''); };
+const otSchs = (t, cs) => { // les organigrammes d'un objectif : celui de Claude, sinon un par entité quand l'objectif en couvre plusieurs
+  const w=cs.filter(x=>x.sch&&OT_TYPES[x.sch.type]).map(x=>x.sch); if(w.length) return w;
+  const one=otAuto(t, cs); if(one.type!=='arborescent'||cs.length<2) return [one];
+  return cs.slice(0,6).map(c=>{ const s=otAuto(t, [c]); if(!s.titre) s.titre=otEnt(c); return s; });
+};
+const dgTxt = t => inline(esc(String(t||'')));
+const dgTree = (ns, cls) => `<ul class="org-c${cls||''}">${ns.map(function f(x){ return `<li><span class="org-n${x.c&&x.c.length?' org-h':''}">${dgTxt(x.t)}</span>${x.c&&x.c.length?`<ul class="org-c">${x.c.map(f).join('')}</ul>`:''}</li>`; }).join('')}</ul>`;
+function dgHtml(s){ // un organigramme, dessiné selon son type
+  const T=s.titre?dgTxt(s.titre):'', ti=T?`<p class="dg-ti">${T}</p>`:'', step=e=>`<span class="dg-st">${dgTxt(e.t)}</span>${e.d?`<span class="dg-sd">${dgTxt(e.d)}</span>`:''}`;
+  switch(s.type){
+    case 'arborescent': return `<div class="dg dg-arbo">${T?`<div class="org-root dg-root">${T}</div>${dgTree(s.noeuds)}`:dgTree(s.noeuds, ' nr')}</div>`;
+    case 'hierarchique': return `<div class="dg dg-hier">${T?`<div class="dg-hb dg-top">${T}</div>`:''}<div class="dg-hr${T?'':' nt'}">${s.noeuds.map(x=>`<div class="dg-hc"><div class="dg-hb">${dgTxt(x.t)}</div>${x.c.length?`<ul class="dg-hl">${x.c.map(y=>`<li>${dgTxt(y.t)}${y.c&&y.c.length?`<ul>${y.c.map(z=>`<li>${dgTxt(z.t)}</li>`).join('')}</ul>`:''}</li>`).join('')}</ul>`:''}</div>`).join('')}</div></div>`;
+    case 'lineaire': return `<div class="dg">${ti}<ol class="dg-lin">${s.etapes.map(e=>`<li>${step(e)}</li>`).join('')}</ol></div>`;
+    case 'cascade': return `<div class="dg">${ti}<ol class="dg-cas">${s.etapes.map((e,i)=>`<li style="--i:${i}"><div class="dg-cb">${step(e)}</div></li>`).join('')}</ol></div>`;
+    case 'circulaire': { const E=s.etapes, n=E.length; if(n>8) return dgHtml({...s, type:'lineaire'});
+      const pos=a=>{ const r=a*Math.PI/180; return `left:${(50+36*Math.cos(r)).toFixed(1)}%;top:${(50+36*Math.sin(r)).toFixed(1)}%`; };
+      return `<div class="dg dg-cir"><div class="dg-ring" role="img" aria-label="${esc('Cycle : '+E.map(e=>plain(e.t)).join(', puis ')+', puis de nouveau '+plain(E[0].t))}"><div class="dg-rc">${T||'Cycle'}</div>
+        ${E.map((e,i)=>{ const a=-90+i*360/n, am=a+180/n; return `<span class="dg-rn" style="${pos(a)}"><b>${i+1}</b> ${dgTxt(e.t)}</span><span class="dg-ra" style="${pos(am)};transform:translate(-50%,-50%) rotate(${Math.round(am+90)}deg)">➜</span>`; }).join('')}</div>
+        <ol class="dg-leg">${E.map(e=>`<li><strong>${dgTxt(e.t)}</strong>${e.d?' : '+dgTxt(e.d):''}</li>`).join('')}</ol></div>`; }
+    case 'fonctionnel': return `<div class="dg dg-fon"><div class="dg-hub">${dgTxt(s.centre||s.titre)}</div><div class="dg-fg">${s.fonctions.map(f=>`<div class="dg-fi"><strong>${dgTxt(f.t)}</strong>${f.c.length?`<ul>${f.c.map(y=>`<li>${dgTxt(y)}</li>`).join('')}</ul>`:''}</div>`).join('')}</div></div>`;
+    case 'relationnel': return `<div class="dg">${ti}<ul class="dg-rel">${s.liens.map(l=>`<li><span class="dg-rn2">${dgTxt(l.de)}</span><span class="dg-rl">${dgTxt(l.lien)}</span><span class="dg-rn2">${dgTxt(l.vers)}</span></li>`).join('')}</ul></div>`;
+    case 'comparatif': return `<div class="dg">${ti}<div class="dg-cmp" style="--nc:${s.colonnes.length}"><table><thead><tr><th scope="col"><span class="dg-sr">Critère</span></th>${s.colonnes.map(c=>`<th scope="col">${dgTxt(c)}</th>`).join('')}</tr></thead>
+      <tbody>${s.lignes.map(r=>`<tr><th scope="row">${dgTxt(r.t)}</th>${r.v.map(v=>`<td>${v?dgTxt(v):'—'}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`;
+  }
+  return '';
+}
 function orgSheet(){
   const id=UI.orgId, c=CH[id], top=sheetTop('Organigramme'); if(!c) return top+'<p>Leçon introuvable.</p>';
-  const O=chapObjs(id), L=O.list, n=L.length;
+  const O=chapObjs(id), L=O.list, n=L.length, dm=UI.orgLv==='d';
   const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2>
-    <p class="small muted" style="margin:0">La leçon d'un coup d'œil : ses objectifs, puis les points clés de leurs réponses. Touche un objectif pour le replier ou le déplier.</p></div>`;
+    <p class="small muted" style="margin:0">${dm?"Chaque objectif en détail, dans l'organigramme qui lui va : hiérarchique, en cascade, circulaire, comparatif…":"La leçon d'un coup d'œil : ses objectifs et l'essentiel de chacun."} Touche un objectif pour le replier ou le déplier.</p></div>`;
   if(!n) return top+head+`<section class="panel stack"><p style="margin:0">L'organigramme se fait à partir des objectifs de la leçon : recopie d'abord ceux de ton cours.</p><button class="btn btn-primary" data-act="mq-open" data-id="${id}">Écrire les objectifs</button></section><button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
-  const m=otMap(id, L), {L:lv}=ficheCards(id), miss=m.filter(x=>!x.length).length;
-  const tree=L.map((t,i)=>{ const cs=otSort(m[i]), kids=cs.length===1?orgCard(cs[0]):cs.map(x=>x.type==='cloze'?orgCard(x)[0]:{t:plain(x.front), h:1, c:orgCard(x)});
-    return `<li class="org-o o${i%4}"><details open><summary class="org-n org-l1"><span class="org-k" aria-hidden="true">${i+1}</span><span>${esc(t)}</span></summary>
-      <ul class="org-c">${kids.length?kids.map(orgNode).join(''):'<li><span class="org-n org-none">Pas encore traité</span></li>'}</ul></details></li>`; }).join('');
-  return top+head+`<div class="row"><button class="btn btn-soft" style="flex:1" data-act="org-fold">Tout replier</button><button class="btn btn-soft" style="flex:1" data-act="mq-open" data-id="${id}">Objectifs traités</button></div>
-    <section class="panel org" id="orgT"><div class="org-root">${esc(c.title)}</div><ul class="org-c org-top">${tree}</ul></section>
+  const m=otMap(id, L), miss=m.filter(x=>!x.length).length, none='<span class="org-n org-none">Pas encore traité</span>';
+  const body=dm?`<div class="stack" id="orgT" style="gap:12px">${L.map((t,i)=>{ const cs=otSort(m[i]), ss=cs.length?otSchs(t, cs):[], why=cs.length?otWhy(cs):'';
+      return `<section class="panel dg-o o${i%4}" id="dgO${i}"><details open><summary><span class="org-k" aria-hidden="true">${i+1}</span><span>${esc(t)}</span></summary>
+        <div class="stack" style="gap:10px;margin-top:10px">${ss.length?ss.map((s,k)=>`${!k||s.type!==ss[k-1].type?`<span class="dg-chip">Organigramme ${esc(otTypeName(s.type))}</span>`:''}${dgHtml(s)}`).join('')+(why?`<p class="small dg-why" style="margin:0"><strong>Pourquoi</strong> : ${dgTxt(why)}</p>`:''):none}</div></details></section>`; }).join('')}</div>`
+   :`<section class="panel org" id="orgT"><div class="org-root">${esc(c.title)}</div><ul class="org-c org-top">${L.map((t,i)=>{ const kids=m[i].length?orgGen(otGen(m[i])):[];
+      return `<li class="org-o o${i%4}"><details open><summary class="org-n org-l1"><span class="org-k" aria-hidden="true">${i+1}</span><span>${esc(t)}</span></summary>
+        <ul class="org-c">${kids.length?kids.map(orgNode).join(''):`<li>${none}</li>`}</ul></details></li>`; }).join('')}</ul></section>`;
+  return top+head+`<div class="seg" role="group" aria-label="Organigramme"><button data-act="org-lv" data-lv="g" aria-pressed="${!dm}">En gros</button><button data-act="org-lv" data-lv="d" aria-pressed="${dm}">En détail</button></div>
+    <div class="row"><button class="btn btn-soft" style="flex:1" data-act="org-fold">Tout replier</button><button class="btn btn-soft" style="flex:1" data-act="mq-open" data-id="${id}">Objectifs traités</button></div>
+    ${body}
     ${miss?`<p class="small muted" style="margin:0">${miss>1?miss+' objectifs ne sont pas encore traités':"1 objectif n'est pas encore traité"} : ${miss>1?'traite-les':'traite-le'} dans « Objectifs traités » pour voir ${miss>1?'leurs':'ses'} branches.</p>`:''}
+    ${!dm&&miss<n?`<button class="btn btn-soft" data-act="org-lv" data-lv="d">Passer au détail</button>`:''}
     <button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
 }
 // ---------- Accueil « tableau de bord » : maquettes A (Néon nuit), B (Sahel nuit) et C (Clair) ----------
