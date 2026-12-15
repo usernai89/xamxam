@@ -32,7 +32,9 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
 ## Cours et examens
 
 - **Cours → un cours** : documents de cours (tout type de fichier, gardé sur l'appareil), notes, cartes.
-- **Une leçon** : ses objectifs s'affichent en premier, pour savoir quoi apprendre. **Objectifs traités** : chaque objectif
+- **Une leçon** : ses objectifs s'affichent en premier, pour savoir quoi apprendre. L'appli les relève dans ton cours
+  dès que tu l'ajoutes (documents PDF, Word, PowerPoint, texte, ou cours importé) ; sinon Claude les relève, et sa réponse
+  collée les donne. **Objectifs traités** : chaque objectif
   en gros (l'essentiel), puis en détail avec l'explication des mécanismes ; Claude traite ceux qui n'ont pas encore de réponse,
   à partir de ton cours. **Organigramme** : toute la leçon sur un seul plan, rien de coupé : chaque objectif,
   son essentiel, puis son organigramme dont le type suit son mécanisme (hiérarchique, arborescent, linéaire, en cascade,

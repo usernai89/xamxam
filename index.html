@@ -2149,7 +2149,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 88; // à changer avec VERSION dans sw.js
+const APP_VER = 89; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2509,9 +2509,10 @@ function lessonObjs(text){ // les objectifs écrits dans le cours : sous « Obje
   for(const b of use) for(let t of b.items){ t=clean(t).replace(/\s+([,.])/g,'$1').replace(/\s{2,}/g,' '); t=t.charAt(0).toUpperCase()+t.slice(1); const k=fold(t).replace(/[^a-z0-9]/g,''); if(!k || seen.has(k)) continue; seen.add(k); out.push(t.slice(0,220)); }
   return out.slice(0,30);
 }
+const OBJ_STOP=new Set('dans pour avec leur leurs sont entre chez sous plus tres elles cette ceux celles aussi selon trois quatre cinq deux principaux principales principaux differents differentes'.split(' '));
 function objCardMap(objs, cards){ // les cartes de chaque objectif (le texte de « obj » d'abord, sinon son numéro)
   const key=t=>fold(String(t||'').replace(/^\s*(?:objectif\s*)?\d{1,2}\s*[.)\-:–]\s*/i,'')).replace(/[^a-z0-9]/g,'');
-  const ks=objs.map(key), out=objs.map(()=>[]), wd=t=>new Set(fold(String(t||'')).split(/[^a-z0-9]+/).filter(w=>w.length>=4)), W=objs.map(wd);
+  const ks=objs.map(key), out=objs.map(()=>[]), wd=t=>new Set(fold(String(t||'')).split(/[^a-z0-9]+/).filter(w=>w.length>=4 && !OBJ_PED.has(w) && !OBJ_STOP.has(w))), W=objs.map(wd);
   for(const c of cards){ const o=String((c&&c.obj)||'').trim(); if(!o) continue;
     const ko=key(o); let best=-1, bl=0, tie=false;
     ks.forEach((k,i)=>{ let n=0; while(n<k.length && n<ko.length && k[n]===ko[n]) n++; if(n>bl){ best=i; bl=n; tie=false; } else if(n===bl && n>0) tie=true; });
@@ -3946,7 +3947,7 @@ function docsSection(id){
 }
 async function addDocs(chap, files){
   try{ const stored=await storeFiles(files); for(const f of stored){ S.docs[f.id]={...f, chap, created:now()}; }
-    saveLocal(); if(statusOf(chap)===0) setStatus(chap,1); toast(plural(stored.length,'document')+' ajouté'+(stored.length>1?'s':'')); }
+    saveLocal(); if(statusOf(chap)===0) setStatus(chap,1); toast(plural(stored.length,'document')+' ajouté'+(stored.length>1?'s':'')+(stored.some(f=>DOC_TK.has(fileKind(f.name, f.type)))?' · je relève les objectifs…':'')); docScan(chap, true); }
   catch{ toast("Impossible d'enregistrer ce fichier (mémoire du téléphone pleine ?)"); }
   paintSheet(true);
 }
@@ -5799,13 +5800,13 @@ document.addEventListener('click', async e=>{
       if(ad){ if(UI.obDraft) delete UI.obDraft[id]; otApply(id, rp, ad); paintSheet(true); rerender(); break; } // la réponse de Claude, collée ici
       const all=v.split('\n').map(x=>x.replace(/^\s*(?:[-•*–]|\d{1,2}\s*[.)\-–:])\s*/,'').trim()).filter(Boolean), list=all.filter(x=>!obJunk(x)).slice(0,30).map(x=>x.slice(0,220)), nj=all.length-all.filter(x=>!obJunk(x)).length;
       if(all.length && !list.length){ toast("Ce texte est celui de l'écran de l'appli, pas celui de ton cours : copie les objectifs depuis ton cours.", 4200); break; }
-      mqSet(id, {ob:list}); if(UI.obDraft) delete UI.obDraft[id]; paintSheet(true); rerender(); toast((list.length?plural(list.length,'objectif enregistré','objectifs enregistrés')+'.':"Objectifs effacés : ceux de l'appli reviennent.")+(nj?' '+plural(nj,"ligne de l'écran de l'appli laissée","lignes de l'écran de l'appli laissées")+' de côté.':''), 3200); break; }
-    case 'mq-ob-reset': { const id=CH[d.id]?d.id:UI.mqId; if(!CH[id]) break; mqSet(id, {ob:[]}); if(UI.obDraft) delete UI.obDraft[id]; paintSheet(true); rerender(); break; }
+      mqSet(id, {ob:list, obs:''}); if(UI.obDraft) delete UI.obDraft[id]; paintSheet(true); rerender(); toast((list.length?plural(list.length,'objectif enregistré','objectifs enregistrés')+'.':"Objectifs effacés : ceux de l'appli reviennent.")+(nj?' '+plural(nj,"ligne de l'écran de l'appli laissée","lignes de l'écran de l'appli laissées")+' de côté.':''), 3200); break; }
+    case 'mq-ob-reset': { const id=CH[d.id]?d.id:UI.mqId; if(!CH[id]) break; mqSet(id, {ob:[], obs:''}); if(UI.obDraft) delete UI.obDraft[id]; paintSheet(true); rerender(); break; }
     case 'ot-fill': otFill(d.id); break;
-    case 'ot-copy': { const id=d.id; if(!CH[id]) break; const U=otState(id), L=chapObjs(id).list, {miss, adapt}=otTodo(id, L); if(!(miss.length+adapt.length)) break;
-      const text=await otText(id); if(!text && miss.length){ U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans «\u00a0Mes notes\u00a0»."; paintSheet(true); break; }
-      await copyText(otPrompt(id, text, L)); U.copied=true; U.err=''; paintSheet(true); break; }
-    case 'ot-parse': { const id=d.id; if(!CH[id]) break; const U=otState(id), ta=$('[data-input="ot-paste"]'), items=otParse(ta?ta.value:U.paste), r=items.length?otApply(id, items):0;
+    case 'ot-copy': { const id=d.id; if(!CH[id]) break; const U=otState(id), L=chapObjs(id).list, {miss, adapt}=otTodo(id, L); if(L.length && !(miss.length+adapt.length)) break;
+      const text=await otText(id); if(!text && (miss.length||!L.length)){ U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans «\u00a0Mes notes\u00a0»."; paintSheet(true); break; }
+      await copyText(otPrompt(id, text, L)); U.copied=true; U.part=L.length>0 && miss.length+adapt.length<L.length; U.err=''; paintSheet(true); break; }
+    case 'ot-parse': { const id=d.id; if(!CH[id]) break; const U=otState(id), ta=$('[data-input="ot-paste"]'), items=otParse(ta?ta.value:U.paste), r=items.length?otApply(id, items, 0, U.part):0;
       if(!r){ U.err=items.length?"Aucun objectif de cette leçon n'est reconnu dans cette réponse.":"Je n'ai trouvé aucune réponse dans ce texte. Colle toute la réponse de Claude."; paintSheet(true); break; }
       U.paste=''; U.err=''; U.copied=false; paintSheet(true); rerender(); break; }
     case 'fb-open': UI.fb={id:d.id, lv:[1,2,3].includes(+d.lv)?+d.lv:1, text:'', res:null}; openSheet(fbSheet); break;
@@ -5903,7 +5904,9 @@ document.addEventListener('click', async e=>{
     case 'imp-lesson': UI.imp.kind='lesson'; UI.imp.chap=d.id; UI.newTab='import'; UI.tab='new'; UI.sheetStack=[]; paintSheet(); window.scrollTo(0,0); render(); break;
     case 'imp-lesson-save': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; } if(!m.chap){ toast('Choisis la leçon du programme à laquelle ce cours correspond.'); break; }
       const old=(S.notes[m.chap]||{}).text||''; saveNote(m.chap, (old?old.trim()+'\n\n':'')+'## '+(m.file?m.file.replace(/\.[a-z0-9]+$/i,''):'Leçon importée')+'\n\n'+m.text.trim());
-      if(statusOf(m.chap)===0) setStatus(m.chap,1); toast('Leçon rangée dans les notes de « '+CH[m.chap].title+' »', 3600); resetImpDoc(); rerender(); break; }
+      { const p=mqOf(m.chap); if(Array.isArray(p.ob) && p.ob.length && !obOk(p.ob).length) mqSet(m.chap, {ob:[], obs:''}); } // le texte de l'écran enregistré par erreur s'en va
+      const O=chapObjs(m.chap), no=O.src==='notes'?O.list.length:0;
+      if(statusOf(m.chap)===0) setStatus(m.chap,1); toast('Leçon rangée dans les notes de « '+CH[m.chap].title+' »'+(no?' · '+plural(no,'objectif relevé','objectifs relevés'):O.list.length?'':" · objectifs pas trouvés : Claude les relèvera dans « Objectifs traités »"), 4200); resetImpDoc(); rerender(); break; }
     case 'imp-lesson-cards': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; }
       UI.gen.chap=m.chap; UI.gen.source='text'; UI.gen.text=m.text; UI.gen.results=null; UI.gen.err=''; UI.newTab='ai'; window.scrollTo(0,0); render(); break; }
     case 'imp-exam-parse': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; } m.items=parseExam(m.text); impRefresh(); const el=$('#impResults'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); break; }
@@ -8413,10 +8416,28 @@ function obJunk(t){
   return OBJ_UI.has(f);
 }
 const obOk = L => { const bad=L.filter(obJunk).length; return !bad?L:bad*3>=L.length?[]:L.filter(t=>!obJunk(t)); }; // surtout du texte de l'écran : toute la liste est écartée
-function chapObjs(id){ // les tiens, sinon ceux relevés dans tes notes, dans tes cartes, ou dans le cours de la promo
+// Tes documents de cours (PDF, Word, PowerPoint, texte) : l'appli lit leur texte et y relève les objectifs, une fois pour toutes
+const DOC_TK=new Set(['pdf','docx','pptx','txt']), DOC_LD=new Set(), DOC_TXT=new Map();
+const docsTxt = id => chapDocs(id).filter(d=>DOC_TK.has(fileKind(d.name, d.type)));
+async function docText(d){ // null : illisible pour l'instant (fichier absent de cet appareil, hors ligne…)
+  if(DOC_TXT.has(d.id)) return DOC_TXT.get(d.id);
+  try{ const b=await fget(d.id); if(!b) return null; const t=String(await textOfBlob(b, d.name)||''); DOC_TXT.set(d.id, t); return t; }catch{ return null; } }
+function docScan(id, say){
+  const todo=docsTxt(id).filter(d=>!Array.isArray(d.obj) && !DOC_LD.has(d.id)); if(!todo.length) return;
+  todo.forEach(d=>DOC_LD.add(d.id));
+  (async()=>{ let n=0, got=0;
+    for(const d of todo){ const t=await docText(d), x=S.docs[d.id]; if(t===null||!x) continue; x.obj=obOk(lessonObjs(t)); x.t=now(); n+=x.obj.length; got++; }
+    if(!got) return; saveLocal();
+    if(say) toast(n?plural(n,'objectif relevé','objectifs relevés')+' dans ton cours.':"Pas d'objectifs écrits trouvés dans ce document : Claude pourra les relever dans « Objectifs traités ».", 3600);
+    if(UI.sheetStack.length) paintSheet(true); rerender(); })();
+}
+const docObjs = id => { const out=[], seen=new Set(); for(const d of docsTxt(id)) for(const t of (Array.isArray(d.obj)?d.obj:[])){ const k=obKey(t); if(!seen.has(k)){ seen.add(k); out.push(t); } } return out.slice(0,30); };
+const otHas = id => !!otNotes(id) || docsTxt(id).length>0 || !!READY[id]; // la leçon a un cours que Claude peut lire
+function chapObjs(id){ // les tiens, sinon ceux relevés dans tes notes, dans tes documents, dans tes cartes, ou dans le cours de la promo
   const p=mqOf(id), mine=Array.isArray(p.ob)?obOk(p.ob):[], junk=Array.isArray(p.ob)&&p.ob.length>mine.length;
-  if(mine.length) return {src:'mine', list:mine, junk};
+  if(mine.length) return {src:p.obs==='claude'?'claude':'mine', list:mine, junk};
   const n=obOk(lessonObjs((S.notes[id]||{}).text||'')); if(n.length) return {src:'notes', list:n, junk};
+  docScan(id); const dl=obOk(docObjs(id)); if(dl.length) return {src:'doc', list:dl, junk};
   const g=obOk(objGroups(Object.values(S.cards).filter(c=>c.chap===id && !c.tmp)).map(x=>x.t).filter(Boolean)), r=READY_DATA[id];
   if(!r && READY[id] && !MQ_LD.has(id)){ MQ_LD.add(id); readyLoad(id).then(()=>{ if(UI.sheetStack.length) paintSheet(true); }).catch(()=>{}); }
   const ro=r&&Array.isArray(r.obj)?r.obj.map(String).filter(t=>t.trim() && !OBJ_NONE.test(t)):[];
@@ -8443,19 +8464,20 @@ function dashTodo(){ // l'appli te dit quoi faire : pour chaque leçon apprise, 
     ${ids.length>3?`<button class="btn btn-ghost" data-act="mq-all">${UI.mqAll?'Réduire la liste':'Voir les '+ids.length+' leçons'}</button>`:''}</section>`;
 }
 const haptic = () => { try{ if(navigator.vibrate) navigator.vibrate(8); }catch{} }; // petit retour au toucher (Android)
-const OB_SRC = {mine:'Les objectifs que tu as notés.', notes:'Relevés dans tes notes de cours.', cards:'Tirés de tes cartes.', promo:"Ceux du cours de la promo, des années passées : garde-les s'ils sont dans ton cours, sinon écris les tiens."};
+const OB_SRC = {mine:'Les objectifs que tu as notés.', claude:"Relevés par Claude dans ton cours : corrige-les s'il le faut.", notes:'Relevés dans tes notes de cours.', doc:'Relevés dans tes documents de cours.', cards:'Tirés de tes cartes.', promo:"Ceux du cours de la promo, des années passées : garde-les s'ils sont dans ton cours, sinon écris les tiens."};
 function obEditHTML(id, O, open){ // recopier ou corriger les objectifs de son cours
   const dr=(UI.obDraft||{})[id];
-  return `<details class="mq-edit"${open?' open':''}><summary class="small">${O.src==='mine'?'Modifier mes objectifs':O.list.length?'Modifier ces objectifs':'Écrire les objectifs de mon cours'}</summary>
+  return `<details class="mq-edit"${open?' open':''}><summary class="small">${O.src==='mine'||O.src==='claude'?'Modifier mes objectifs':O.list.length?'Modifier ces objectifs':'Écrire les objectifs de mon cours'}</summary>
     <div class="stack" style="gap:8px;margin-top:8px"><textarea data-input="mq-obtxt" data-id="${id}" rows="5" placeholder="Un objectif par ligne, comme dans ton cours. Ex. : Décrire les signes du syndrome pyramidal">${esc(dr!=null?dr:O.list.join('\n'))}</textarea>
-    <div class="row"><button class="btn btn-soft" style="flex:1" data-act="mq-ob-save" data-id="${id}">Enregistrer</button>${O.src==='mine'?`<button class="btn btn-ghost" data-act="mq-ob-reset" data-id="${id}">Reprendre ceux de l'appli</button>`:''}</div></div></details>`;
+    <div class="row"><button class="btn btn-soft" style="flex:1" data-act="mq-ob-save" data-id="${id}">Enregistrer</button>${O.src==='mine'||O.src==='claude'?`<button class="btn btn-ghost" data-act="mq-ob-reset" data-id="${id}">Reprendre ceux de l'appli</button>`:''}</div></div></details>`;
 }
 const obJunkNote = (id, O) => { if(!O.junk) return ''; const ob=mqOf(id).ob||[], ex=ob.filter(obJunk).slice(0,2);
   return `<p class="notice warn small" style="margin:0">Les objectifs enregistrés pour cette leçon étaient le texte de l'écran de l'appli (${ex.map(t=>'« '+esc(t)+' »').join(', ')}…), pas ceux de ton cours : ils sont écartés. <button class="btn-link" data-act="mq-ob-reset" data-id="${id}">Les effacer</button></p>`; };
 function obTopPanel(id){ // en ouvrant la leçon : ses objectifs d'abord, pour savoir ce qu'il faut apprendre
   const O=chapObjs(id), L=O.list, n=L.length, p=mqOf(id);
   if(!n) return `<section class="panel stack" id="obTop"><h3 style="margin:0">Objectifs de la leçon</h3>${obJunkNote(id, O)}
-    <p class="small" style="margin:0">L'appli n'a pas encore les objectifs de cette leçon. Recopie ceux de ton cours (souvent au début, ou sur la première diapo) : c'est ce que tu dois savoir, et ce que tes QCM interrogent.</p>${obEditHTML(id, O, true)}</section>`;
+    <p class="small" style="margin:0">${otHas(id)?"L'appli n'a pas trouvé les objectifs écrits dans ton cours : Claude peut les relever, puis les traiter.":"Importe ton cours : l'appli y relève les objectifs (souvent au début, ou sur la première diapo). C'est ce que tu dois savoir, et ce que tes QCM interrogent."}</p>
+    <button class="btn btn-primary" data-act="${otHas(id)?'mq-open':'imp-lesson'}" data-id="${id}">${otHas(id)?'Relever les objectifs avec Claude':'Importer mon cours'}</button>${obEditHTML(id, O, false)}</section>`;
   const tr=otCount(id, L), all=UI.obAll===id||n<=8;
   const line=p.qd?'<strong>QCM de la fac faits le '+esc(fmtShort(new Date(p.qd)))+(p.qs!=null?' · '+p.qs+'&nbsp;%':'')+'</strong>'
     :!tr?'Pas encore traités : ouvre « Objectifs traités », Claude les traite à partir du cours.':(tr<n?tr+' sur '+n+' traités. ':'')+'Apprends-les, puis fais tes QCM de la fac.';
@@ -8470,7 +8492,9 @@ function obTopPanel(id){ // en ouvrant la leçon : ses objectifs d'abord, pour s
 // Objectifs traités : pour chaque objectif, sa réponse en gros, puis en détail avec les explications, et l'organigramme qui lui va ; Claude traite ceux qui n'en ont pas encore
 const otState = id => { if(!UI.ot||UI.ot.id!==id) UI.ot={id, busy:false, err:'', paste:'', copied:false, lv:'g'}; return UI.ot; };
 const otNotes = id => String((S.notes[id]||{}).text||'').trim();
-async function otText(id){ const n=otNotes(id); return n.length>=200?n:String(await chapCourseText(id)||'').trim(); } // ton cours d'abord
+async function otText(id){ const n=otNotes(id); if(n.length>=200) return n; // ton cours d'abord : tes notes, puis tes documents, sinon le cours de la promo
+  let dt=''; for(const d of docsTxt(id)){ const t=await docText(d); if(t&&t.trim()) dt+=(dt?'\n\n':'')+t.trim(); } if(dt.length>=200) return dt;
+  return String(await chapCourseText(id)||'').trim(); }
 const otSort = cs => cs.slice().sort((a,b)=>(a.created||0)-(b.created||0)); // dans l'ordre du cours, comme Claude les a écrites
 const otTodo = (id, L) => { const m=otMap(id, L), miss=[], adapt=[]; m.forEach((cs,i)=>{ if(!cs.length) miss.push(i+1); else if(!cs.some(c=>c.sch) || !cs.some(c=>String(c.gen||'').trim())) adapt.push(i+1); }); return {m, miss, adapt}; };
 const otAns = cs => otSort(cs).map(c=>c.type==='qa'?String(c.back||''):plain(c.front)+'\n'+String(c.back||'')).join('\n\n').trim();
@@ -8500,11 +8524,11 @@ ${text?`Voici la leçon (le cours de l'étudiant) :
 ${text.slice(0,30000)}
 """`:"La leçon elle-même n'est pas disponible : appuie-toi seulement sur les réponses déjà écrites, plus bas."}
 
-Les objectifs de ce cours :
-${objs.map((t,i)=>(i+1)+'. '+t).join('\n')}${text?`\n\nSi cette liste n'est pas celle des objectifs écrits dans la leçon, traite ceux de la leçon, numérotés comme dans la leçon, et recopie-les tels quels dans "obj".`:''}${only.length&&only.length<objs.length?`\n\nTraite SEULEMENT ${only.length>1?'les objectifs':"l'objectif"} ${joinFr(only.map(String))}.`:''}${have.length?`\n\n${have.length>1?'Ces objectifs ont':'Cet objectif a'} déjà ${have.length>1?'leur':'sa'} réponse détaillée, ci-dessous : garde-la telle quelle, ne réécris pas "detail", et tire d'elle "general" et "schema".\n${have.map(([n,a])=>`Objectif ${n} :\n"""\n${String(a).slice(0,4000)}\n"""`).join('\n')}`:''}
+${objs.length?`Les objectifs de ce cours :
+${objs.map((t,i)=>(i+1)+'. '+t).join('\n')}${text?`\n\nSi cette liste n'est pas celle des objectifs écrits dans la leçon, traite ceux de la leçon, numérotés comme dans la leçon, et recopie-les tels quels dans "obj".`:''}${only.length&&only.length<objs.length?`\n\nTraite SEULEMENT ${only.length>1?'les objectifs':"l'objectif"} ${joinFr(only.map(String))}.`:''}${have.length?`\n\n${have.length>1?'Ces objectifs ont':'Cet objectif a'} déjà ${have.length>1?'leur':'sa'} réponse détaillée, ci-dessous : garde-la telle quelle, ne réécris pas "detail", et tire d'elle "general" et "schema".\n${have.map(([n,a])=>`Objectif ${n} :\n"""\n${String(a).slice(0,4000)}\n"""`).join('\n')}`:''}`:`Les objectifs de ce cours ne sont pas encore relevés. Trouve ceux qui sont écrits dans la leçon (souvent au début, sous « Objectifs »), recopie-les tels quels, dans leur ordre, numérotés à partir de 1, puis traite-les tous. Si la leçon n'en écrit aucun, tires-en de 3 à 8 de ses grandes parties, chacun formulé comme un objectif : un verbe, puis ce qu'il faut savoir.`}
 
 Pour chaque objectif, un objet JSON :
-- "obj" : son numéro puis ses mots, exactement comme dans la liste ci-dessus.
+- "obj" : son numéro puis ses mots, ${objs.length?'exactement comme dans la liste ci-dessus':"tels qu'ils sont écrits dans la leçon"}.
 - "question" : l'objectif posé comme une question (« Décrire les signes du syndrome pyramidal » devient « Décris les signes du syndrome pyramidal. »).
 - "general" : la réponse en gros, l'essentiel en 2 à 4 lignes courtes, mots-clés en **gras** : ce qu'il faut retenir avant tout.
 - "detail" : la réponse détaillée et complète, qui explique les mécanismes que donne la leçon : comment et pourquoi (chaque cause, son mécanisme, sa conséquence). Un mécanisme s'écrit en étapes, une par ligne, dans l'ordre où elles s'enchaînent. Rangée, jamais un bloc de texte : rubriques en **gras** suivies de « : », plusieurs éléments en liste dessous avec « - », phrases courtes (20 mots au plus). Termine par une ligne « **Pourquoi** : … » si la leçon explique le pourquoi.
@@ -8573,11 +8597,11 @@ function otParse(text){
 const otIdx = (L, obj) => objCardMap(L, [{obj}]).findIndex(x=>x.length>0);
 function otAdopt(id, items){ // les objectifs traités par Claude deviennent ceux de la leçon
   const list=items.map(it=>String(it.obj||'').replace(/^\s*\d{1,2}\s*[.)\-–:]\s*/,'').trim()).filter(t=>t && !obJunk(t)).slice(0,30).map(x=>x.slice(0,220));
-  if(list.length) mqSet(id, {ob:list}); return list.length;
+  if(list.length) mqSet(id, {ob:list, obs:'claude'}); return list.length;
 }
-function otApply(id, items, ad){ // la réponse existante reste ; l'essentiel et l'organigramme s'y ajoutent, les objectifs sans réponse ont leur carte
-  let L=chapObjs(id).list; const wo=items.filter(it=>it.obj); ad=ad||0;
-  if(!ad && wo.length && !wo.some(it=>otIdx(L, it.obj)>=0) && (ad=otAdopt(id, wo))) L=chapObjs(id).list; // aucun n'est dans la liste : Claude a pris ceux écrits dans la leçon
+function otApply(id, items, ad, part){ // la réponse existante reste ; l'essentiel et l'organigramme s'y ajoutent, les objectifs sans réponse ont leur carte
+  let L=chapObjs(id).list; const wo=items.filter(it=>it.obj), hit=wo.filter(it=>otIdx(L, it.obj)>=0).length; ad=ad||0;
+  if(!ad && !part && wo.length && hit*2<wo.length && (ad=otAdopt(id, wo))) L=chapObjs(id).list; // surtout d'autres objectifs que la liste : ceux écrits dans la leçon, que Claude a pris
   const m=otMap(id, L), base=now(); let k=0, up=0;
   for(const it of items){ const i=otIdx(L, it.obj); if(i<0) continue; const cs=otSort(m[i]);
     if(cs.length){ const c=cs[0], ch={}; if(it.g) ch.gen=it.g; if(it.sch) ch.sch=it.sch; if(!String(c.back||'').trim() && it.d) ch.back=it.d;
@@ -8589,18 +8613,30 @@ function otApply(id, items, ad){ // la réponse existante reste ; l'essentiel et
 }
 async function otFill(id){ // avec l'accès à Claude : sans quitter la feuille
   const U=otState(id); if(U.busy||!AI.sample) return;
-  const L=chapObjs(id).list, {miss, adapt}=otTodo(id, L); if(!L.length||!(miss.length+adapt.length)) return;
+  const L=chapObjs(id).list, {miss, adapt}=otTodo(id, L); if(L.length && !(miss.length+adapt.length)) return;
   U.busy=true; U.err=''; paintSheet(true);
   const text=await otText(id);
-  if(!text && miss.length) U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans « Mes notes ».";
-  else try{ const items=otNorm(await AI.sample.json(otPrompt(id, text, L), {modelTier:'default'})); if(!(items.length && otApply(id, items))) U.err='Aucune réponse exploitable. Réessaie.'; }
-  catch(e){ const items=e&&e.code==='invalid_json'&&e.text?otParse(e.text):[]; if(!(items.length && otApply(id, items))) U.err=aiErr(e); }
+  if(!text && (miss.length||!L.length)) U.err="Pas encore de cours pour cette leçon : ajoute d'abord ton cours dans « Mes documents de cours ».";
+  else { const part=L.length>0 && miss.length+adapt.length<L.length;
+   try{ const items=otNorm(await AI.sample.json(otPrompt(id, text, L), {modelTier:'default'})); if(!(items.length && otApply(id, items, 0, part))) U.err='Aucune réponse exploitable. Réessaie.'; }
+   catch(e){ const items=e&&e.code==='invalid_json'&&e.text?otParse(e.text):[]; if(!(items.length && otApply(id, items, 0, part))) U.err=aiErr(e); } }
   U.busy=false; if(UI.sheetStack[UI.sheetStack.length-1]===mqSheet) paintSheet(true); rerender();
+}
+function otFindHTML(id, U){ // pas encore d'objectifs : Claude les relève dans ton cours, puis les traite
+  if(!otHas(id)) return `<button class="btn btn-primary" data-act="imp-lesson" data-id="${id}">Importer mon cours</button><p class="small muted" style="margin:0">L'appli y relève les objectifs (souvent au début, ou sur la première diapo).</p>`;
+  if(U.busy) return `<div class="notice stack" style="gap:4px"><strong>Claude relève et traite les objectifs…</strong><p class="small" style="margin:0">À partir de ton cours. Ça prend environ une minute.</p></div>`;
+  return `<div class="notice warn stack" style="gap:8px" id="otFill"><strong>Claude peut relever les objectifs écrits dans ton cours, puis les traiter</strong>
+    ${AI.sample?`<button class="btn btn-primary" data-act="ot-fill" data-id="${id}">Relever et traiter avec Claude</button>`
+     :`<p class="small" style="margin:0">Copie la consigne, colle-la dans Claude, puis colle ici toute sa réponse : ses objectifs deviennent ceux de la leçon.</p>
+      <button class="btn ${U.copied?'btn-ghost':'btn-primary'}" data-act="ot-copy" data-id="${id}">${U.copied?'Consigne copiée ✓ · la copier à nouveau':'Copier la consigne pour Claude'}</button>
+      <textarea data-input="ot-paste" rows="3" placeholder="Colle ici la réponse de Claude">${esc(U.paste||'')}</textarea>
+      <button class="btn ${U.copied?'btn-primary':'btn-soft'}" data-act="ot-parse" data-id="${id}">Ajouter les réponses</button>`}
+    ${U.err?`<p class="small" style="margin:0;color:var(--bad)">${esc(U.err)}</p>`:''}</div>`;
 }
 function otFillHTML(id, U, miss, adapt, n){
   if(!(miss.length+adapt.length)) return '';
   if(U.busy) return `<div class="notice stack" style="gap:4px"><strong>Claude traite ${miss.length+adapt.length>1?'les objectifs':"l'objectif"}…</strong><p class="small" style="margin:0">En gros, en détail et l'organigramme de chacun, à partir du cours de la leçon. Ça prend environ une minute.</p></div>`;
-  const mine=otNotes(id).length>=200, has=mine||!!otNotes(id)||!!READY[id];
+  const mine=otNotes(id).length>=200||docsTxt(id).length>0, has=mine||otHas(id);
   const head=miss.length?`<strong>${miss.length===n?(n>1?'Objectifs pas encore traités':'Objectif pas encore traité'):(miss.length>1?miss.length+' objectifs pas encore traités':'1 objectif pas encore traité')}</strong>`
     :`<strong>En gros et organigramme adapté</strong><p class="small" style="margin:0">Claude peut écrire l'essentiel de ${adapt.length>1?'ces '+adapt.length+' objectifs':'cet objectif'} et choisir pour chacun le type d'organigramme qui lui va.</p>`;
   if(miss.length && !has) return `<div class="notice warn stack" style="gap:8px">${head}<p class="small" style="margin:0">Pour que Claude les traite, ajoute d'abord ton cours à la leçon.</p><button class="btn btn-soft" data-act="imp-lesson" data-id="${id}">Importer mon cours</button></div>`;
@@ -8611,7 +8647,7 @@ function otFillHTML(id, U, miss, adapt, n){
       <textarea data-input="ot-paste" rows="3" placeholder="Colle ici la réponse de Claude">${esc(U.paste||'')}</textarea>
       <button class="btn ${U.copied?'btn-primary':'btn-soft'}" data-act="ot-parse" data-id="${id}">Ajouter les réponses</button>`}
     ${U.err?`<p class="small" style="margin:0;color:var(--bad)">${esc(U.err)}</p>`:''}
-    ${miss.length?`<p class="small muted" style="margin:0">${mine?'Claude répond seulement avec ton cours (tes notes de la leçon).':"Claude répond avec le cours de la promo, des années passées : vérifie avec ton cours. Pour qu'il réponde avec le tien, importe-le dans « Mes notes »."} Les réponses sont gardées dans les cartes de la leçon.</p>`:''}</div>`;
+    ${miss.length?`<p class="small muted" style="margin:0">${mine?'Claude répond seulement avec ton cours (tes notes ou tes documents de la leçon).':"Claude répond avec le cours de la promo, des années passées : vérifie avec ton cours. Pour qu'il réponde avec le tien, ajoute-le dans « Mes documents de cours »."} Les réponses sont gardées dans les cartes de la leçon.</p>`:''}</div>`;
 }
 function otListHTML(id, L, m, mode){ // chaque objectif, puis sa réponse : en gros, ou en détail avec ses explications
   const {L:lv}=ficheCards(id);
@@ -8636,8 +8672,8 @@ function mqSheet(){
      ${!dm&&miss.length<n?`<button class="btn btn-soft" data-act="ot-lv" data-lv="d">Passer au détail</button>`:''}
      ${loose>0?`<p class="small muted" style="margin:0">${loose>1?loose+' autres cartes de cette leçon ne sont rattachées':"1 autre carte de cette leçon n'est rattachée"} à aucun de ces objectifs : <button class="btn-link" data-act="fiche-open" data-id="${id}">Ma fiche</button></p>`:''}
      ${OB_SRC[O.src]?`<p class="small muted" style="margin:0">${esc(OB_SRC[O.src])}</p>`:''}`
-    :`<p class="small" style="margin:0">L'appli n'a pas les objectifs de cette leçon. Recopie ceux de ton cours (souvent au début, ou sur la première diapo) : ce sont eux que tes QCM interrogent.</p>`}
-    ${obEditHTML(id, O, !n)}
+    :`<p class="small" style="margin:0">L'appli n'a pas encore trouvé les objectifs de cette leçon dans ton cours. Ce sont eux que tes QCM interrogent.</p>${otFindHTML(id, U)}`}
+    ${obEditHTML(id, O, false)}
     ${p.od?`<p class="small ok-txt" style="margin:0"><strong>Objectifs appris le ${esc(fmtShort(new Date(p.od)))} ✓</strong></p>`
      :`<button class="btn btn-primary" id="mqOd" data-act="mq-od">J'ai appris mes objectifs</button>`}
    </section>`;
@@ -8731,7 +8767,7 @@ function orgSheet(){ // toute la leçon sur un seul plan, à sa taille : rien n'
   const O=chapObjs(id), L=O.list, n=L.length;
   const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2>
     <p class="small muted" style="margin:0">Toute la leçon sur un seul plan : chaque objectif, son essentiel, puis son organigramme en détail. Rien n'est coupé : zoome avec deux doigts ou les boutons, ou touche deux fois une case pour la lire en grand.</p></div>`;
-  if(!n) return top+head+`<section class="panel stack"><p style="margin:0">L'organigramme se fait à partir des objectifs de la leçon : recopie d'abord ceux de ton cours.</p><button class="btn btn-primary" data-act="mq-open" data-id="${id}">Écrire les objectifs</button></section><button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
+  if(!n) return top+head+`<section class="panel stack"><p style="margin:0">L'organigramme se fait à partir des objectifs de la leçon : ils ne sont pas encore relevés. Dans « Objectifs traités », Claude les relève dans ton cours.</p><button class="btn btn-primary" data-act="mq-open" data-id="${id}">Objectifs traités</button></section><button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
   const m=otMap(id, L), miss=m.filter(x=>!x.length).length, box=(cls, lab, body, at)=>`<li><div class="pn-box${cls}"${at||''}>${lab?`<span class="dg-chip">${lab}</span>`:''}${body}</div></li>`;
   const objs=L.map((t,i)=>{ const cs=otSort(m[i]); let kids;
     if(!cs.length) kids=box(' pn-none', '', `<p class="pn-gp">Pas encore traité.</p><button class="btn-link" data-act="mq-open" data-id="${id}">Le traiter</button>`);
