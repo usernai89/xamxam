@@ -36,9 +36,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   dès que tu l'ajoutes (documents PDF, Word, PowerPoint, texte, ou cours importé) ; sinon Claude les relève, et sa réponse
   collée les donne. **Objectifs traités** : chaque objectif
   en gros (l'essentiel), puis en détail avec l'explication des mécanismes ; Claude traite ceux qui n'ont pas encore de réponse,
-  à partir de ton cours. **Organigramme** : toute la leçon sur un seul plan, rien de coupé : chaque objectif,
-  son essentiel, puis son organigramme dont le type suit son mécanisme (hiérarchique, arborescent, linéaire, en cascade,
-  circulaire, fonctionnel, relationnel, comparatif) ; on zoome avec deux doigts ou les boutons. Une fois les objectifs appris : tes QCM de la fac, faits sur tes propres documents ; tu touches ton score.
+  à partir de ton cours. **Organigramme** : toute la leçon en carte mentale, rien de coupé : la leçon, ses objectifs,
+  puis pour chacun son essentiel et son organigramme, dont le type suit son mécanisme (hiérarchique, arborescent, linéaire,
+  en cascade, circulaire, fonctionnel, relationnel, comparatif) ; on touche une case pour replier ou déplier sa branche,
+  on zoome avec deux doigts ou les boutons. Une fois les objectifs appris : tes QCM de la fac, faits sur tes propres documents ; tu touches ton score.
 - **Cours → une matière → Examens**, ou **Accueil → Mes examens** : ajouter une épreuve datée
   (fichier ou photos). Questions et corrigé repérés automatiquement, modifiables.
 - **Faire l'examen** : chronomètre (durée limite facultative), liste des questions pour naviguer,

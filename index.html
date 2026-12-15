@@ -433,117 +433,56 @@ button.kpi:disabled{opacity:1;cursor:default}
 .ot-a .fiche-a>:first-child{margin-top:0}
 .ot-a .fiche-a>:last-child{margin-bottom:0}
 .ot-none{margin:0;font-style:italic}
-.org-root{display:inline-block;max-width:100%;padding:10px 14px;border-radius:12px;background:var(--accent);color:var(--accent-ink);font-family:var(--font-display);font-weight:700;font-size:1.0625rem;line-height:1.3}
-.org-c{list-style:none;margin:6px 0 0 14px;padding:0 0 0 16px;display:flex;flex-direction:column;gap:6px}
-.org-c>li{position:relative;--e:calc(7.5px + .64rem)}
-.org-c>li::before{content:"";position:absolute;left:-16px;top:-6px;height:calc(100% + 6px);border-left:2px solid var(--oc,var(--line2))}
-.org-c>li:last-child::before{height:calc(var(--e) + 6px)}
-.org-c>li::after{content:"";position:absolute;left:-16px;top:var(--e);width:14px;border-top:2px solid var(--oc,var(--line2))}
-.org-n{display:inline-block;max-width:100%;padding:6px 10px;border-radius:10px;border:1.5px solid var(--oc,var(--line2));color:var(--fg);font-size:.9375rem;line-height:1.35}
-.org-h{font-weight:700;background:var(--surface2);background:color-mix(in srgb,var(--oc) 12%,transparent)}
-.org-k{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--oc);font-size:.75rem;font-weight:800;line-height:1}
 .ot-g>:first-child{margin-top:0}
 .ot-g>:last-child{margin-bottom:0}
 .ot-org{display:inline-block;margin-top:8px;font-weight:700}
-.dg-chip{align-self:flex-start;padding:3px 10px;border-radius:99px;border:1.5px solid var(--oc);font-size:.75rem;font-weight:800;letter-spacing:.02em;background:var(--surface2);background:color-mix(in srgb,var(--oc) 14%,transparent)}
-.dg-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.dg-ti{margin:0 0 8px;font-weight:800}
-.dg-st{display:block;font-weight:700;line-height:1.3}
-.dg-sd{display:block;margin-top:2px;font-size:.875rem;line-height:1.4;color:var(--muted)}
-.dg-root{font-size:.9375rem;padding:8px 12px}
-.dg-arbo .org-c.nr{margin:0;padding:0}
-.dg-arbo .org-c.nr>li::before,.dg-arbo .org-c.nr>li::after{display:none}
-.dg-hier{display:flex;flex-direction:column;align-items:center}
-.dg-hb{padding:8px 10px;border-radius:10px;border:2px solid var(--oc);background:var(--surface2);background:color-mix(in srgb,var(--oc) 16%,transparent);font-weight:700;text-align:center;line-height:1.3}
-.dg-top{position:relative;margin-bottom:16px;max-width:90%}
-.dg-top::after{content:"";position:absolute;left:50%;top:100%;height:16px;border-left:2px solid var(--oc)}
-.dg-hr{align-self:stretch;display:flex;flex-wrap:wrap;gap:12px 8px;padding-top:14px;border-top:2px solid var(--oc)}
-.dg-hr.nt{border-top:0;padding-top:0}
-.dg-hc{flex:1 1 140px;display:flex;flex-direction:column;gap:6px}
-.dg-hl{margin:0;padding-left:1.1em;font-size:.875rem;line-height:1.4;display:flex;flex-direction:column;gap:3px}
-.dg-hl ul{margin:2px 0 0;padding-left:1em;color:var(--muted)}
-.dg-lin{list-style:none;margin:0;padding:0;counter-reset:dg}
-.dg-lin>li{position:relative;counter-increment:dg;padding:3px 0 16px 42px;min-height:30px}
-.dg-lin>li::before{content:counter(dg);position:absolute;left:0;top:0;width:28px;height:28px;box-sizing:border-box;border-radius:50%;display:grid;place-items:center;border:2px solid var(--oc);background:var(--surface);font-weight:800;font-size:.8125rem}
-.dg-lin>li::after{content:"";position:absolute;left:13px;top:30px;bottom:0;border-left:2px solid var(--oc)}
-.dg-lin>li:last-child{padding-bottom:0}
-.dg-lin>li:last-child::after{display:none}
-.dg-cas{list-style:none;margin:0;padding:0}
-.dg-cas>li{margin-left:calc(min(var(--i),4) * 16px)}
-.dg-cas>li+li::before{content:"↓";display:block;padding-left:8px;color:var(--oc);font-weight:900;font-size:1.125rem;line-height:1.35}
-.dg-cb{padding:8px 11px;border-radius:10px;border:2px solid var(--oc);background:var(--surface2);background:color-mix(in srgb,var(--oc) 14%,transparent)}
-.dg-cir{display:flex;flex-direction:column;gap:12px}
-.dg-ring{position:relative;width:100%;max-width:340px;aspect-ratio:1/1;margin:0 auto}
-.dg-ring::before{content:"";position:absolute;inset:14%;border-radius:50%;border:2px dashed var(--oc)}
-.dg-rc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);max-width:40%;text-align:center;font-family:var(--font-display);font-weight:700;line-height:1.25;font-size:.9375rem}
-.dg-rn{position:absolute;transform:translate(-50%,-50%);width:max-content;max-width:31%;min-width:min-content;padding:5px 8px;border-radius:10px;border:2px solid var(--oc);background:var(--surface);background:color-mix(in srgb,var(--oc) 18%,var(--surface));font-size:.8125rem;font-weight:700;line-height:1.25;text-align:center}
-.dg-rn b{display:inline-grid;place-items:center;min-width:1.45em;height:1.45em;margin-right:2px;border-radius:50%;border:1.5px solid var(--oc);font-size:.75em}
-.dg-ra{position:absolute;color:var(--oc);font-size:.9rem;line-height:1}
-.dg-leg{margin:0;padding-left:1.4em;font-size:.875rem;line-height:1.4;display:flex;flex-direction:column;gap:4px}
-.dg-fon{display:flex;flex-direction:column;align-items:center}
-.dg-hub{position:relative;max-width:90%;margin-bottom:18px;padding:11px 18px;border-radius:99px;border:4px double var(--oc);background:var(--surface2);background:color-mix(in srgb,var(--oc) 20%,transparent);font-family:var(--font-display);font-weight:700;text-align:center;line-height:1.25}
-.dg-hub::after{content:"";position:absolute;left:50%;top:100%;height:18px;border-left:2px dashed var(--oc)}
-.dg-fg{align-self:stretch;display:flex;flex-wrap:wrap;gap:8px;padding-top:12px;border-top:2px dashed var(--oc)}
-.dg-fi{flex:1 1 150px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--oc);font-size:.875rem;line-height:1.4}
-.dg-fi>strong{display:flex;gap:6px;align-items:center;font-size:.9375rem}
-.dg-fi>strong::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--oc)}
-.dg-fi ul{margin:4px 0 0;padding-left:1.1em}
-.dg-rel{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
-.dg-rel>li{display:grid;grid-template-columns:minmax(min-content,1fr) minmax(64px,auto) minmax(min-content,1fr);align-items:center;gap:6px}
-.dg-rn2{padding:7px 9px;border-radius:99px;border:2px solid var(--oc);background:var(--surface2);background:color-mix(in srgb,var(--oc) 14%,transparent);font-weight:700;font-size:.875rem;text-align:center;line-height:1.25}
-.dg-rl{position:relative;max-width:120px;padding:0 10px 10px 0;text-align:center;font-size:.75rem;font-weight:800;line-height:1.2}
-.dg-rl::after{content:"";position:absolute;left:0;right:8px;bottom:3px;border-top:2px solid var(--oc)}
-.dg-rl::before{content:"";position:absolute;right:0;bottom:-2px;border-style:solid;border-width:6px 0 6px 9px;border-color:transparent transparent transparent var(--oc)}
-.dg-cmp{overflow:hidden;border:1.5px solid var(--oc);border-radius:10px}
-.dg-cmp table{width:100%;border-collapse:collapse;font-size:.875rem;line-height:1.35}
-.dg-cmp th,.dg-cmp td{padding:7px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
-.dg-cmp tr:last-child>*{border-bottom:0}
-.dg-cmp thead th{font-weight:800;background:var(--surface2);background:color-mix(in srgb,var(--oc) 18%,transparent);border-bottom:2px solid var(--oc)}
-.dg-cmp tbody th{width:30%;font-weight:700;color:var(--muted)}
-/* Le plan : toute la leçon d'un seul tenant, à sa taille naturelle ; on zoome, rien n'est coupé */
-.pn-bar{position:sticky;top:52px;z-index:2;display:flex;align-items:center;gap:8px;padding:8px 0;background:var(--bg);border-bottom:1px solid var(--line)}
-.pn-bar .btn{min-height:42px;padding:0 14px}
-.pn-bar .pn-zb{width:46px;padding:0;font-size:1.375rem;font-weight:800;line-height:1}
-.pn-bar .pn-pct{min-width:76px;padding:0 10px;font-variant-numeric:tabular-nums;font-weight:800}
-.pn-bar .pn-all{margin-left:auto}
+/* La carte : toute la leçon en carte mentale, de gauche à droite ; on replie les branches, on zoome, rien n'est coupé */
+.pn-bar{position:sticky;top:52px;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 0;background:var(--bg);border-bottom:1px solid var(--line)}
+.pn-bar .btn{min-height:42px;padding:0 10px}
+.pn-bar .pn-zb{width:40px;padding:0;font-size:1.375rem;font-weight:800;line-height:1}
+.pn-bar .pn-pct{min-width:58px;padding:0 6px;font-variant-numeric:tabular-nums;font-weight:800}
+.pn-bar .pn-fold{margin-left:auto}
 #sheetIn.pn-wide{max-width:1180px}
 #sheetIn.pn-wide>.stack,#sheetIn.pn-wide>p,#sheetIn.pn-wide>.row{max-width:760px}
 .pn-vp{position:relative;overflow-x:auto;overflow-y:hidden;touch-action:pan-x pan-y;overscroll-behavior-x:contain;cursor:grab;-webkit-user-select:none;user-select:none;
   border:1px solid var(--line);border-radius:14px;background-color:var(--bg);background-image:radial-gradient(circle,var(--line) 1px,transparent 1.6px);background-size:22px 22px;background-attachment:local}
 .pn-vp.drag{cursor:grabbing}
 .pn-sz{position:relative;overflow:hidden}
-.pn{position:absolute;left:0;top:0;width:max-content;padding:16px 18px 22px;transform-origin:0 0;--y:24px}
-.pn-root{box-sizing:border-box;width:max-content;max-width:460px;padding:12px 18px;border-radius:14px;background:var(--accent);color:var(--accent-ink);font-family:var(--font-display);font-weight:700;font-size:1.1875rem;line-height:1.3}
-.pn-objs{list-style:none;margin:0;padding:0 0 0 50px}
-.pn-objs>li{position:relative;padding-top:30px}
-.pn-objs>li::before{content:"";position:absolute;left:-28px;top:0;bottom:0;border-left:3px solid var(--line2)}
-.pn-objs>li:last-child::before{bottom:auto;height:calc(30px + var(--y) + 3px)}
-.pn-objs>li::after{content:"";position:absolute;left:-28px;top:calc(30px + var(--y));width:28px;border-top:3px solid var(--oc)}
-.pn-o.o0{--oc:var(--xm0)}.pn-o.o1{--oc:var(--xm1)}.pn-o.o2{--oc:var(--xm3)}.pn-o.o3{--oc:var(--xm2)}
-.pn-row{display:flex;align-items:flex-start}
-.pn-on{flex:none;box-sizing:border-box;width:230px;display:flex;gap:9px;align-items:flex-start;padding:12px 12px 11px;border-radius:12px;border:2px solid var(--oc);background:var(--surface2);background:color-mix(in srgb,var(--oc) 22%,var(--surface));color:var(--fg);font-weight:800;font-size:1rem;line-height:1.35;box-shadow:3px 3px 0 0 var(--oc)}
-.pn-on .org-k{background:var(--surface)}
-.pn-kids{list-style:none;margin:0;padding:0 0 0 44px;position:relative;display:flex;flex-direction:column}
-.pn-kids::before{content:"";position:absolute;left:0;top:var(--y);width:22px;border-top:2px solid var(--oc)}
-.pn-kids>li{position:relative;padding-bottom:16px}
-.pn-kids>li:last-child{padding-bottom:0}
-.pn-kids>li::before{content:"";position:absolute;left:-22px;top:0;bottom:0;border-left:2px solid var(--oc)}
-.pn-kids>li:first-child::before{top:var(--y)}
-.pn-kids>li:last-child::before{bottom:auto;height:calc(var(--y) + 2px)}
-.pn-kids>li:only-child::before{display:none}
-.pn-kids>li::after{content:"";position:absolute;left:-22px;top:var(--y);width:22px;border-top:2px solid var(--oc)}
-.pn-box{box-sizing:border-box;width:400px;min-width:min-content;display:flex;flex-direction:column;gap:9px;padding:10px 12px 12px;border-radius:12px;border:1.5px solid var(--oc);background:var(--surface);color:var(--fg);font-size:.9375rem;line-height:1.45}
-.pn-box.pn-wd{width:calc(var(--nc,3) * 140px + 130px)}
-.pn-box.pn-g{background:var(--surface2);background:color-mix(in srgb,var(--oc) 9%,var(--surface))}
-.pn-box.pn-why,.pn-box.pn-none{border-style:dashed}
-.pn-box.pn-none{color:var(--muted)}
-.pn-box .btn-link{min-height:36px;padding:2px 0}
-.pn-gp{margin:0}
-.pn-gl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
-.pn-gl>li{position:relative;padding-left:16px}
-.pn-gl>li::before{content:"";position:absolute;left:1px;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--oc)}
-.pn-gl .pn-gl{margin-top:4px;gap:3px;font-size:.875rem;color:var(--muted)}
-.pn-gl .pn-gl>li::before{box-sizing:border-box;background:transparent;border:1.5px solid var(--oc)}
+.pn{position:absolute;left:0;top:0;width:max-content;padding:18px 22px 22px 18px;transform-origin:0 0;isolation:isolate}
+.mm-svg{position:absolute;left:0;top:0;z-index:-1;overflow:visible;pointer-events:none;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.mm-svg path{stroke:var(--line2);stroke-width:2}
+.mm-svg .o0{stroke:var(--xm0)}.mm-svg .o1{stroke:var(--xm1)}.mm-svg .o2{stroke:var(--xm3)}.mm-svg .o3{stroke:var(--xm2)}
+.mm-svg .mm-ar{stroke-width:1.75}
+.mm-t{display:flex;align-items:center}
+.mm-t[data-o="0"]{--oc:var(--xm0)}.mm-t[data-o="1"]{--oc:var(--xm1)}.mm-t[data-o="2"]{--oc:var(--xm3)}.mm-t[data-o="3"]{--oc:var(--xm2)}
+.mm-w{flex:none;box-sizing:border-box;padding-right:12px}
+.mm-c{display:flex;flex-direction:column;align-items:flex-start;gap:9px;margin-left:40px}
+.mm-c.mm-seq{gap:16px}
+.mm-x>.mm-c{display:none}
+.mm-n{position:relative;box-sizing:border-box;width:max-content;max-width:240px;display:block;margin:0;padding:6px 10px;border-radius:9px;
+  border:1px solid var(--line2);border-color:color-mix(in srgb,var(--oc,var(--line2)) 50%,var(--line));background:var(--surface);background:color-mix(in srgb,var(--oc,var(--surface2)) 9%,var(--surface));
+  color:var(--fg);font:inherit;font-size:.875rem;line-height:1.35;text-align:left;overflow-wrap:break-word}
+button.mm-n{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+.mm-t[data-d="0"]>.mm-w>.mm-n{max-width:260px;padding:10px 16px;border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);font-family:var(--font-display);font-weight:700;font-size:1.125rem;line-height:1.3}
+.mm-t[data-d="1"]>.mm-w>.mm-n{max-width:250px;padding:8px 12px;border:1.5px solid var(--oc);background:var(--surface2);background:color-mix(in srgb,var(--oc) 26%,var(--surface));font-weight:800;font-size:.9375rem}
+.mm-t[data-d="2"]>.mm-w>.mm-n{border-color:var(--oc);background:var(--surface2);background:color-mix(in srgb,var(--oc) 15%,var(--surface))}
+.mm-tg{position:absolute;right:-11px;top:50%;width:20px;height:20px;margin-top:-10px;box-sizing:border-box;border-radius:50%;display:grid;place-items:center;
+  border:1.5px solid var(--oc,var(--line2));background:var(--surface);color:var(--fg);font-size:.875rem;font-weight:900;line-height:1}
+.mm-x>.mm-w>.mm-n>.mm-tg{background:var(--oc,var(--line2));color:var(--bg)}
+.mm-k{flex:none;min-width:20px;height:20px;padding:0 4px;box-sizing:border-box;border-radius:99px;display:grid;place-items:center;align-self:flex-start;
+  border:1.5px solid var(--oc,var(--line2));background:var(--surface);font-size:.75rem;font-weight:800;line-height:1}
+.mm-t[data-d="1"]>.mm-w>.mm-n>.mm-k{margin-top:1px}
+.mm-ty{display:block;width:max-content;margin-bottom:3px;padding:1px 7px;border-radius:99px;border:1px solid var(--oc);font-size:.6875rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.mm-f{display:flex;align-items:flex-start;gap:7px}
+.mm-sch{font-weight:700}
+.mm-st{display:flex;flex-direction:column;gap:2px}
+.mm-st small{font-size:.8125rem;line-height:1.35;color:var(--muted)}
+.mm-long{max-width:290px;font-size:.8125rem}
+.mm-why,.mm-none,.mm-loop{border-style:dashed}
+.mm-none{color:var(--muted);font-style:italic}
+.mm-none .btn-link{min-height:0;padding:0;font-style:normal}
+.mm-rl{font-style:italic;color:var(--muted)}
 @media (prefers-reduced-motion: reduce){.mq-hi{animation:none}}
 .redo-sample{border-left:3px solid var(--line);padding-left:10px}
 .clist .lvl-h{margin:10px 0 2px;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
@@ -2149,7 +2088,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 89; // à changer avec VERSION dans sw.js
+const APP_VER = 90; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -5788,6 +5727,10 @@ document.addEventListener('click', async e=>{
     case 'pn-zoom': { const e=pnEls(); if(!e||!UI.pn) break;
       if(d.z==='0'){ UI.pn.user=false; pnSet(pnFit(e)); e.vp.scrollLeft=0; } else { UI.pn.user=true; pnSet(d.z==='1:1'?1:UI.pn.s*(d.z==='1'?1.25:.8)); }
       break; }
+    case 'mm-tg': if(UI.pnMv) break; mmToggle(a); break; // une case touchée : sa branche se replie ou se déplie
+    case 'mm-all': { const e=pnEls(); if(!e||!UI.mm||!UI.pn) break; const X=UI.mm.x; // tout replier sur les objectifs, ou tout déplier
+      if(mmFolded()) X.clear(); else for(const b of mmObjs()) X.add(b.dataset.k);
+      UI.pn.user=false; mmSync(e); pnApply(e, pnFit(e)); e.vp.scrollLeft=0; const r=e.vp.getBoundingClientRect(); if(r.top<pnTop()) $('#sheet').scrollTop+=r.top-pnTop()-8; break; }
     case 'ot-lv': { const U=otState(UI.mqId); U.lv=d.lv==='d'?'d':'g'; paintSheet(true); if(!a.closest('.seg')) mqGo('#mqO'); break; }
     case 'mq-od': { const id=UI.mqId; if(!CH[id]) break; if(statusOf(id)<2){ setStatus(id, 2); if(UI.flow&&UI.flow.learnId===id) UI.flow.learned=true; } // objectifs appris : la leçon est apprise
       mqSet(id, {od:now()}); haptic(); UI.mqFocus='qcm'; paintSheet(true); mqFocusGo(); updateDueDot(); rerender(); break; }
@@ -8692,7 +8635,7 @@ function mqSheet(){
 }
 const mqGo = sel => requestAnimationFrame(()=>{ const el=$(sel); if(el) el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth', block:'start'}); });
 function mqFocusGo(){ mqGo('#mqQ'); requestAnimationFrame(()=>{ UI.mqFocus=null; }); }
-// Organigramme : toute la leçon sur un seul plan, chaque objectif avec son essentiel et l'organigramme qui suit son mécanisme
+// Organigramme : toute la leçon en carte mentale ; chaque objectif avec son essentiel et l'organigramme qui suit son mécanisme
 const orgSplit = t => String(t||'').split(/\s+;\s+/).map(x=>x.trim()).filter(Boolean);
 function orgParse(back){ // « **Rubrique** : … » et les listes « - … » deviennent des branches, le reste des feuilles
   const out=[]; let cur=null;
@@ -8740,90 +8683,111 @@ const otSchs = (t, cs) => { // les organigrammes d'un objectif : celui de Claude
 };
 const nbh = t => String(t||'').replace(/\S+/g, w=>/^(?:https?:|www\.)/i.test(w)?w:w.replace(/(\S)-(?=\S)/g,'$1\u2011')); // « anti-k », « Fy(a-b+) » : pas coupés au trait d'union
 const dgTxt = t => inline(esc(nbh(t)));
-const dgTree = (ns, cls) => `<ul class="org-c${cls||''}">${ns.map(function f(x){ return `<li><span class="org-n${x.c&&x.c.length?' org-h':''}">${dgTxt(x.t)}</span>${x.c&&x.c.length?`<ul class="org-c">${x.c.map(f).join('')}</ul>`:''}</li>`; }).join('')}</ul>`;
-function dgHtml(s){ // un organigramme, dessiné selon son type
-  const T=s.titre?dgTxt(s.titre):'', ti=T?`<p class="dg-ti">${T}</p>`:'', step=e=>`<span class="dg-st">${dgTxt(e.t)}</span>${e.d?`<span class="dg-sd">${dgTxt(e.d)}</span>`:''}`;
+// La carte : toute la leçon en carte mentale, comme NotebookLM. Chaque organigramme y devient une branche, rangée selon son type
+const mmN = (h, c, cls, seq) => ({h, c:c||[], cls:cls||'', seq:!!seq});
+const mmLg = t => String(t||'').length>90?'mm-long':'';
+const mmTree = ns => ns.map(x=>mmN(x.h?`<b>${dgTxt(x.t)}</b>`:dgTxt(x.t), mmTree(x.c||[]), x.c&&x.c.length?'':mmLg(x.t)));
+function mmSch(s){ // un organigramme devient une branche : arbre, étapes qui s'enchaînent, cycle, fonctions, liens ou comparaison
+  const lab=(t, d)=>`<span class="mm-ty">${esc(otTypeName(s.type))}</span><span>${dgTxt(t||d)}</span>`, B=t=>`<b>${dgTxt(t)}</b>`;
+  const step=(e,i)=>mmN(`<span class="mm-k">${i+1}</span><span class="mm-st"><b>${dgTxt(e.t)}</b>${e.d?`<small>${dgTxt(e.d)}</small>`:''}</span>`, [], 'mm-f'+(e.d&&e.d.length>110?' mm-long':''));
   switch(s.type){
-    case 'arborescent': return `<div class="dg dg-arbo">${T?`<div class="org-root dg-root">${T}</div>${dgTree(s.noeuds)}`:dgTree(s.noeuds, ' nr')}</div>`;
-    case 'hierarchique': return `<div class="dg dg-hier">${T?`<div class="dg-hb dg-top">${T}</div>`:''}<div class="dg-hr${T?'':' nt'}">${s.noeuds.map(x=>`<div class="dg-hc"><div class="dg-hb">${dgTxt(x.t)}</div>${x.c.length?`<ul class="dg-hl">${x.c.map(y=>`<li>${dgTxt(y.t)}${y.c&&y.c.length?`<ul>${y.c.map(z=>`<li>${dgTxt(z.t)}</li>`).join('')}</ul>`:''}</li>`).join('')}</ul>`:''}</div>`).join('')}</div></div>`;
-    case 'lineaire': return `<div class="dg">${ti}<ol class="dg-lin">${s.etapes.map(e=>`<li>${step(e)}</li>`).join('')}</ol></div>`;
-    case 'cascade': return `<div class="dg">${ti}<ol class="dg-cas">${s.etapes.map((e,i)=>`<li style="--i:${i}"><div class="dg-cb">${step(e)}</div></li>`).join('')}</ol></div>`;
-    case 'circulaire': { const E=s.etapes, n=E.length; if(n>8) return dgHtml({...s, type:'lineaire'});
-      const pos=a=>{ const r=a*Math.PI/180; return `left:${(50+36*Math.cos(r)).toFixed(1)}%;top:${(50+36*Math.sin(r)).toFixed(1)}%`; };
-      return `<div class="dg dg-cir"><div class="dg-ring" role="img" aria-label="${esc('Cycle : '+E.map(e=>plain(e.t)).join(', puis ')+', puis de nouveau '+plain(E[0].t))}"><div class="dg-rc">${T||'Cycle'}</div>
-        ${E.map((e,i)=>{ const a=-90+i*360/n, am=a+180/n; return `<span class="dg-rn" style="${pos(a)}"><b>${i+1}</b> ${dgTxt(e.t)}</span><span class="dg-ra" style="${pos(am)};transform:translate(-50%,-50%) rotate(${Math.round(am+90)}deg)">➜</span>`; }).join('')}</div>
-        <ol class="dg-leg">${E.map(e=>`<li><strong>${dgTxt(e.t)}</strong>${e.d?' : '+dgTxt(e.d):''}</li>`).join('')}</ol></div>`; }
-    case 'fonctionnel': return `<div class="dg dg-fon"><div class="dg-hub">${dgTxt(s.centre||s.titre)}</div><div class="dg-fg">${s.fonctions.map(f=>`<div class="dg-fi"><strong>${dgTxt(f.t)}</strong>${f.c.length?`<ul>${f.c.map(y=>`<li>${dgTxt(y)}</li>`).join('')}</ul>`:''}</div>`).join('')}</div></div>`;
-    case 'relationnel': return `<div class="dg">${ti}<ul class="dg-rel">${s.liens.map(l=>`<li><span class="dg-rn2">${dgTxt(l.de)}</span><span class="dg-rl">${dgTxt(l.lien)}</span><span class="dg-rn2">${dgTxt(l.vers)}</span></li>`).join('')}</ul></div>`;
-    case 'comparatif': return `<div class="dg">${ti}<div class="dg-cmp" style="--nc:${s.colonnes.length}"><table><thead><tr><th scope="col"><span class="dg-sr">Critère</span></th>${s.colonnes.map(c=>`<th scope="col">${dgTxt(c)}</th>`).join('')}</tr></thead>
-      <tbody>${s.lignes.map(r=>`<tr><th scope="row">${dgTxt(r.t)}</th>${r.v.map(v=>`<td>${v?dgTxt(v):'—'}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`;
+    case 'hierarchique': case 'arborescent': return mmN(lab(s.titre, 'En détail'), mmTree(s.noeuds), 'mm-sch');
+    case 'lineaire': case 'cascade': return mmN(lab(s.titre, s.type==='cascade'?'Le mécanisme':'Les étapes'), s.etapes.map(step), 'mm-sch', true);
+    case 'circulaire': return mmN(lab(s.titre, 'Le cycle'), [...s.etapes.map(step), mmN(`<span class="mm-k">↻</span><span>Retour à l'étape 1 : ${dgTxt(s.etapes[0].t)}</span>`, [], 'mm-loop mm-f')], 'mm-sch', true);
+    case 'fonctionnel': return mmN(lab(s.centre||s.titre, 'Ses fonctions'), s.fonctions.map(f=>mmN(B(f.t), f.c.map(y=>mmN(dgTxt(y), [], mmLg(y))))), 'mm-sch');
+    case 'relationnel': { const g=new Map(); for(const l of s.liens){ const k=fold(l.de); if(!g.has(k)) g.set(k, {de:l.de, ls:[]}); g.get(k).ls.push(l); }
+      return mmN(lab(s.titre, 'Les liens'), [...g.values()].map(x=>mmN(B(x.de), x.ls.map(l=>mmN(`${l.lien?`<span class="mm-rl">${dgTxt(l.lien)}</span> `:''}<span>→ ${dgTxt(l.vers)}</span>`)))), 'mm-sch'); }
+    case 'comparatif': return mmN(lab(s.titre, 'Comparaison'), s.colonnes.map((c,i)=>mmN(B(c), s.lignes.filter(r=>r.v[i]).map(r=>mmN(`<span><b>${dgTxt(r.t)}</b> : ${dgTxt(r.v[i])}</span>`, [], mmLg(r.t+' : '+r.v[i]))))), 'mm-sch');
   }
-  return '';
+  return null;
 }
-const pnUl = ns => `<ul class="pn-gl">${ns.map(x=>`<li>${x.h?`<strong>${dgTxt(x.t)}</strong>`:dgTxt(x.t)}${x.c&&x.c.length?pnUl(x.c):''}</li>`).join('')}</ul>`;
-const pnGl = ns => ns.length===1&&!(ns[0].c&&ns[0].c.length)?`<p class="pn-gp">${dgTxt(ns[0].t)}</p>`:pnUl(ns);
-function orgSheet(){ // toute la leçon sur un seul plan, à sa taille : rien n'est coupé, on zoome
+function mmLesson(id, c, L, m){ // la leçon, ses objectifs, puis pour chacun : l'essentiel, son organigramme, le pourquoi
+  const num=(i, t)=>`<span class="mm-k">${i+1}</span><span>${esc(nbh(t))}</span>`;
+  return mmN(esc(nbh(c.title)), L.map((t,i)=>{ const cs=otSort(m[i]);
+    if(!cs.length) return mmN(num(i, t), [mmN(`<span>Pas encore traité.</span><button class="btn-link" data-act="mq-open" data-id="${id}">Le traiter</button>`, [], 'mm-none')], 'mm-f');
+    const why=otWhy(cs), kids=[mmN("<b>L'essentiel</b>", mmTree(orgGen(otGen(cs)))), ...otSchs(t, cs).map(mmSch).filter(Boolean)];
+    if(why) kids.push(mmN('<b>Pourquoi</b>', [mmN(dgTxt(why), [], 'mm-long')], 'mm-why'));
+    return mmN(num(i, t), kids, 'mm-f'); }));
+}
+function mmHtml(n, k, d, o){ // k : le chemin de la case, pour la replier ; d : sa profondeur ; o : la couleur de sa branche, celle de son objectif
+  const has=n.c.length>0, tg=has&&d>0, x=tg&&UI.mm.x.has(k), cls='mm-n'+(n.cls?' '+n.cls:'');
+  const node=tg?`<button class="${cls}" data-act="mm-tg" data-k="${k}" aria-expanded="${!x}">${n.h}<span class="mm-tg" aria-hidden="true">${x?'›':'‹'}</span></button>`:`<div class="${cls}">${n.h}</div>`;
+  return `<div class="mm-t${x?' mm-x':''}" data-d="${d}"${o!=null?` data-o="${o}"`:''}${d===1?` id="pnO${k.slice(2)}"`:''}><div class="mm-w">${node}</div>${has?`<div class="mm-c${n.seq?' mm-seq':''}">${n.c.map((y,j)=>mmHtml(y, k+'.'+j, d+1, d?o:j%4)).join('')}</div>`:''}</div>`;
+}
+function orgSheet(){ // toute la leçon en carte mentale : rien n'est coupé, on replie les branches, on zoome
   const id=UI.orgId, c=CH[id], top=sheetTop('Organigramme'); if(!c) return top+'<p>Leçon introuvable.</p>';
   const O=chapObjs(id), L=O.list, n=L.length;
   const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2>
-    <p class="small muted" style="margin:0">Toute la leçon sur un seul plan : chaque objectif, son essentiel, puis son organigramme en détail. Rien n'est coupé : zoome avec deux doigts ou les boutons, ou touche deux fois une case pour la lire en grand.</p></div>`;
+    <p class="small muted" style="margin:0">Toute la leçon sur une carte : chaque objectif, son essentiel, puis son organigramme. Touche une case pour replier ou déplier sa branche ; zoome avec deux doigts ou les boutons.</p></div>`;
   if(!n) return top+head+`<section class="panel stack"><p style="margin:0">L'organigramme se fait à partir des objectifs de la leçon : ils ne sont pas encore relevés. Dans « Objectifs traités », Claude les relève dans ton cours.</p><button class="btn btn-primary" data-act="mq-open" data-id="${id}">Objectifs traités</button></section><button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
-  const m=otMap(id, L), miss=m.filter(x=>!x.length).length, box=(cls, lab, body, at)=>`<li><div class="pn-box${cls}"${at||''}>${lab?`<span class="dg-chip">${lab}</span>`:''}${body}</div></li>`;
-  const objs=L.map((t,i)=>{ const cs=otSort(m[i]); let kids;
-    if(!cs.length) kids=box(' pn-none', '', `<p class="pn-gp">Pas encore traité.</p><button class="btn-link" data-act="mq-open" data-id="${id}">Le traiter</button>`);
-    else { const ss=otSchs(t, cs), why=otWhy(cs);
-      kids=box(' pn-g', "L'essentiel", pnGl(orgGen(otGen(cs))))
-        +ss.map((s,k)=>box(s.type==='comparatif'?' pn-wd':'', 'Organigramme '+esc(otTypeName(s.type)), dgHtml(s), (k?'':` id="pnD${i}"`)+(s.type==='comparatif'?` style="--nc:${s.colonnes.length}"`:''))).join('')
-        +(why?box(' pn-why', 'Pourquoi', `<p class="pn-gp">${dgTxt(why)}</p>`):''); }
-    return `<li class="pn-o o${i%4}" id="pnO${i}"><div class="pn-row"><div class="pn-on"><span class="org-k" aria-hidden="true">${i+1}</span><span>${esc(nbh(t))}</span></div><ul class="pn-kids">${kids}</ul></div></li>`; }).join('');
-  const P=UI.pn&&UI.pn.id===id&&UI.pn.s?UI.pn:null;
-  return top+head+`<div class="pn-bar" id="pnBar" role="group" aria-label="Zoom du plan">
+  if(!UI.mm||UI.mm.id!==id) UI.mm={id, x:new Set()};
+  const m=otMap(id, L), miss=m.filter(x=>!x.length).length, P=UI.pn&&UI.pn.id===id&&UI.pn.s?UI.pn:null, fo=L.some((t,i)=>UI.mm.x.has('0.'+i));
+  return top+head+`<div class="pn-bar" id="pnBar" role="group" aria-label="Zoom de la carte">
       <button class="btn btn-soft pn-zb" data-act="pn-zoom" data-z="-1" aria-label="Dézoomer">−</button>
       <button class="btn btn-soft pn-pct" id="pnPct" data-act="pn-zoom" data-z="1:1" aria-label="Taille réelle">${P?Math.round(P.s*100):100}&nbsp;%</button>
       <button class="btn btn-soft pn-zb" data-act="pn-zoom" data-z="1" aria-label="Zoomer">+</button>
-      <button class="btn btn-soft pn-all" data-act="pn-zoom" data-z="0">Tout voir</button></div>
-    <div class="pn-vp" id="pnVp" data-id="${id}"><div class="pn-sz" id="pnSz"><div class="pn" id="pnP"><div class="pn-root">${esc(nbh(c.title))}</div><ul class="pn-objs">${objs}</ul></div></div></div>
-    ${miss?`<p class="small muted" style="margin:0">${miss>1?miss+' objectifs ne sont pas encore traités':"1 objectif n'est pas encore traité"} : traite-${miss>1?'les':'le'} dans « Objectifs traités » et ${miss>1?'leurs réponses viendront':'sa réponse viendra'} sur le plan.</p>`:''}
+      <button class="btn btn-soft pn-fold" id="mmAll" data-act="mm-all" aria-label="${fo?'Déplier toutes les branches':'Replier sur les objectifs'}">${fo?'Déplier':'Replier'}</button>
+      <button class="btn btn-soft" data-act="pn-zoom" data-z="0">Tout voir</button></div>
+    <div class="pn-vp" id="pnVp" data-id="${id}"><div class="pn-sz" id="pnSz"><div class="pn" id="pnP"><svg class="mm-svg" id="mmSvg" aria-hidden="true"></svg>${mmHtml(mmLesson(id, c, L, m), '0', 0, null)}</div></div></div>
+    ${miss?`<p class="small muted" style="margin:0">${miss>1?miss+' objectifs ne sont pas encore traités':"1 objectif n'est pas encore traité"} : traite-${miss>1?'les':'le'} dans « Objectifs traités » et ${miss>1?'leurs réponses viendront':'sa réponse viendra'} sur la carte.</p>`:''}
     <div class="row"><button class="btn btn-soft" style="flex:1" data-act="mq-open" data-id="${id}">Objectifs traités</button><button class="btn btn-ghost" style="flex:1" data-act="sheet-back">Fermer</button></div>`;
 }
-// Le plan se zoome : deux doigts, Ctrl + molette, ou les boutons ; à la souris, on le fait glisser
+// La carte se zoome : deux doigts, Ctrl + molette, ou les boutons ; à la souris, on la fait glisser
 const PN_MIN=.15, PN_MAX=2.5;
 const pnEls = () => { const vp=$('#pnVp'), sz=vp&&$('#pnSz'), p=vp&&$('#pnP'); return p&&sz?{vp, sz, p}:null; };
 const pnFit = e => Math.max(PN_MIN, Math.min(1, (e.vp.clientWidth-2)/Math.max(1, e.p.offsetWidth)));
 const pnTop = () => { const b=$('#pnBar'), lt=$('#sheetIn>.layer-top'); return (lt?lt.offsetHeight:0)+(b?b.offsetHeight:0); };
 function pnApply(e, s){ s=Math.min(PN_MAX, Math.max(PN_MIN, s)); UI.pn.s=s; e.p.style.transform=`scale(${s})`;
   e.sz.style.width=Math.ceil(e.p.offsetWidth*s)+'px'; e.sz.style.height=Math.ceil(e.p.offsetHeight*s)+'px';
-  const t=$('#pnPct'); if(t) t.textContent=Math.round(s*100)+' %'; return s; }
-function pnSet(s, fx, fy, k){ // le point du plan sous les doigts (ou au milieu de l'écran) reste en place
+  const t=$('#pnPct'); if(t) t.textContent=Math.round(s*100)+' %'; return s; }
+function pnSet(s, fx, fy, k){ // le point de la carte sous les doigts (ou au milieu de l'écran) reste en place
   const e=pnEls(); if(!e||!UI.pn) return; const sh=$('#sheet'), s0=UI.pn.s, r0=e.sz.getBoundingClientRect();
   if(fx==null){ const v=e.vp.getBoundingClientRect(), t=Math.max(v.top, pnTop()), b=Math.max(t, Math.min(v.bottom, innerHeight)); fx=v.left+v.width/2; fy=(t+b)/2; }
   const px=k?k[0]:(fx-r0.left)/s0, py=k?k[1]:(fy-r0.top)/s0;
   s=pnApply(e, s); const r1=e.sz.getBoundingClientRect();
   e.vp.scrollLeft+=r1.left+px*s-fx; sh.scrollTop+=r1.top+py*s-fy;
 }
-function pnFocus(o){ // l'organigramme d'un objectif, lisible d'emblée
-  const e=pnEls(), P=UI.pn; if(!e||!P) return; P.focus=null;
-  const t=$('#pnD'+o)||$('#pnO'+o+' .pn-box')||$('#pnO'+o); if(!t) return;
-  const s=Math.min(1, Math.max(P.s, (e.vp.clientWidth-16)/(t.offsetWidth+8)));
-  if(Math.abs(s-P.s)>.001){ P.user=true; pnApply(e, s); }
-  const r=t.getBoundingClientRect(), v=e.vp.getBoundingClientRect();
-  e.vp.scrollLeft+=r.left-v.left-8; $('#sheet').scrollTop+=r.top-pnTop()-12;
+function mmLayout(e){ // les cases de même profondeur alignées en colonnes, puis les branches tracées en courbes
+  const p=e.p, svg=$('#mmSvg'); if(!svg) return;
+  const ts=$$('.mm-t', p).filter(t=>t.offsetParent), W=[], D=['','','',''], A=['','','',''];
+  for(const t of ts){ const d=+t.dataset.d; W[d]=Math.max(W[d]||0, t.firstElementChild.firstElementChild.offsetWidth); }
+  for(const t of ts) t.firstElementChild.style.minWidth=(W[+t.dataset.d]+12)+'px';
+  for(const t of ts){ const c=t.lastElementChild; if(t.classList.contains('mm-x')||!c.classList.contains('mm-c')) continue;
+    const a=t.firstElementChild.firstElementChild, x1=a.offsetLeft+a.offsetWidth+(a.tagName==='BUTTON'?10:0), y1=a.offsetTop+a.offsetHeight/2, seq=c.classList.contains('mm-seq'); let pv=null;
+    for(const ch of c.children){ const b=ch.firstElementChild.firstElementChild, x2=b.offsetLeft, y2=b.offsetTop+b.offsetHeight/2, o=(+ch.dataset.o||0)%4, mx=(x1+x2)/2;
+      D[o]+=`M${x1} ${y1}C${mx} ${y1} ${mx} ${y2} ${x2} ${y2}`;
+      if(seq&&pv){ const x=x2+20, ya=pv.offsetTop+pv.offsetHeight+3, yb=b.offsetTop-3; if(yb-ya>=7) A[o]+=`M${x} ${ya}V${yb}M${x-3.5} ${yb-4.5}L${x} ${yb}L${x+3.5} ${yb-4.5}`; } // une étape entraîne la suivante
+      pv=b; } }
+  svg.setAttribute('width', p.offsetWidth); svg.setAttribute('height', p.offsetHeight);
+  svg.innerHTML=D.map((d,o)=>d?`<path class="o${o}" d="${d}"/>`:'').join('')+A.map((d,o)=>d?`<path class="o${o} mm-ar" d="${d}"/>`:'').join('');
 }
-function pnDbl(x, y, el){ // deux touches sur une case : elle remplit la largeur de l'écran ; encore deux touches : le plan entier
-  const e=pnEls(), P=UI.pn; if(!e||!P) return; const bx=el&&el.closest&&el.closest('.pn-box,.pn-on,.pn-root'), fit=pnFit(e);
-  const want=bx?Math.min(1.5, Math.max(fit, (e.vp.clientWidth-16)/(bx.offsetWidth+8))):Math.min(1, P.s*2);
-  if(P.s>=want*.92){ P.user=false; pnSet(fit, x, y); return; }
-  P.user=true; pnSet(want, x, y);
-  if(bx){ const b=bx.getBoundingClientRect(), v=e.vp.getBoundingClientRect(); e.vp.scrollLeft+=b.left-v.left-8; }
+const mmObjs = () => $$('#pnP .mm-t[data-d="1"]>.mm-w>button.mm-n');
+const mmFolded = () => !!UI.mm && mmObjs().some(a=>UI.mm.x.has(a.dataset.k));
+function mmSync(e){ // chaque case repliée ou dépliée comme il faut, puis la carte rangée de nouveau, à la même échelle
+  for(const a of $$('button.mm-n', e.p)){ const x=UI.mm.x.has(a.dataset.k); a.parentNode.parentNode.classList.toggle('mm-x', x); a.setAttribute('aria-expanded', String(!x)); a.lastElementChild.textContent=x?'›':'‹'; }
+  const b=$('#mmAll'), f=mmFolded(); if(b){ b.textContent=f?'Déplier':'Replier'; b.setAttribute('aria-label', f?'Déplier toutes les branches':'Replier sur les objectifs'); }
+  mmLayout(e); pnApply(e, UI.pn.s);
 }
-function pnInit(){ // après chaque dessin de la feuille : taille du plan, zoom gardé, gestes
+function mmToggle(a){ // une case touchée : sa branche se replie ou se déplie, et la case reste sous le doigt
+  const e=pnEls(), k=a.dataset.k; if(!e||!UI.mm||!UI.pn||!k) return; const r0=a.getBoundingClientRect();
+  if(!UI.mm.x.delete(k)) UI.mm.x.add(k); UI.pn.user=true; mmSync(e);
+  const r1=a.getBoundingClientRect(); e.vp.scrollLeft+=r1.left-r0.left; $('#sheet').scrollTop+=r1.top-r0.top;
+}
+function pnFocus(o){ // la branche d'un objectif, lisible d'emblée : dépliée, l'objectif à gauche, au milieu de l'écran
+  const e=pnEls(), P=UI.pn, t=$('#pnO'+o); if(!e||!P) return; P.focus=null; if(!t) return;
+  const a=t.firstElementChild.firstElementChild; if(UI.mm&&a.dataset.k&&UI.mm.x.delete(a.dataset.k)) mmSync(e);
+  const k=t.querySelector('.mm-c>.mm-t>.mm-w'), need=t.firstElementChild.offsetWidth+40+(k?k.offsetWidth:0)+16;
+  P.user=true; pnApply(e, Math.min(1, Math.max(pnFit(e), (e.vp.clientWidth-8)/need)));
+  const r=a.getBoundingClientRect(), v=e.vp.getBoundingClientRect(); e.vp.scrollLeft+=r.left-v.left-8; $('#sheet').scrollTop+=r.top+r.height/2-(pnTop()+innerHeight)/2;
+}
+function pnInit(){ // après chaque dessin de la feuille : la carte rangée, son zoom gardé, les gestes
   const e=pnEls(); $('#sheetIn').classList.toggle('pn-wide', !!e); if(UI.pnRO){ UI.pnRO.disconnect(); UI.pnRO=null; } if(!e) return;
   const id=e.vp.dataset.id; if(!UI.pn||UI.pn.id!==id) UI.pn={id, s:0, user:false, focus:null};
   const P=UI.pn, b=$('#pnBar'), lt=$('#sheetIn>.layer-top'); if(b) b.style.top=(lt?lt.offsetHeight:0)+'px';
-  pnApply(e, P.user&&P.s?P.s:pnFit(e));
-  if(window.ResizeObserver){ let w=e.p.offsetWidth, h=e.p.offsetHeight; // polices chargées après coup : le plan change de taille
-    UI.pnRO=new ResizeObserver(()=>{ const x=pnEls(); if(!x||x.p!==e.p||!x.p.offsetWidth||(x.p.offsetWidth===w&&x.p.offsetHeight===h)) return;
-      w=x.p.offsetWidth; h=x.p.offsetHeight; pnApply(x, UI.pn.user?UI.pn.s:pnFit(x)); });
+  mmLayout(e); pnApply(e, P.user&&P.s?P.s:pnFit(e));
+  if(window.ResizeObserver){ let w=e.p.offsetWidth, h=e.p.offsetHeight, q=0; // polices chargées après coup : la carte change de taille
+    UI.pnRO=new ResizeObserver(()=>{ if(!q) q=requestAnimationFrame(()=>{ q=0; const x=pnEls(); if(!x||x.p!==e.p||!x.p.offsetWidth||(x.p.offsetWidth===w&&x.p.offsetHeight===h)) return;
+      mmLayout(x); w=x.p.offsetWidth; h=x.p.offsetHeight; pnApply(x, UI.pn.user?UI.pn.s:pnFit(x)); }); });
     UI.pnRO.observe(e.p); }
   const vp=e.vp, sh=$('#sheet'); let T=null, raf=0, last=null;
   const two=ts=>[Math.hypot(ts[0].clientX-ts[1].clientX, ts[0].clientY-ts[1].clientY), (ts[0].clientX+ts[1].clientX)/2, (ts[0].clientY+ts[1].clientY)/2];
@@ -8833,20 +8797,13 @@ function pnInit(){ // après chaque dessin de la feuille : taille du plan, zoom 
     if(!raf) raf=requestAnimationFrame(()=>{ raf=0; if(!T||!last) return; const [d,x,y]=last; UI.pn.user=true; pnSet(T.s*d/T.d, x, y, T.k); }); }, {passive:false});
   const end=ev=>{ if(ev.touches.length<2) T=null; };
   vp.addEventListener('touchend', end, {passive:true}); vp.addEventListener('touchcancel', end, {passive:true});
-  vp.addEventListener('gesturestart', ev=>ev.preventDefault()); // Safari : le pincement zoome le plan, pas la page
-  const dn=new Map(); let multi=false, tap=null, tapT=-1e9;
-  vp.addEventListener('pointerdown', ev=>{ if(ev.pointerType==='mouse') return; dn.set(ev.pointerId, {t:ev.timeStamp, x:ev.clientX, y:ev.clientY}); if(dn.size>1) multi=true; });
-  const up=ev=>{ const d=dn.get(ev.pointerId); dn.delete(ev.pointerId); if(!d) return; const was=multi; if(!dn.size) multi=false;
-    if(ev.type!=='pointerup'||was||ev.timeStamp-d.t>300||Math.hypot(ev.clientX-d.x, ev.clientY-d.y)>12||ev.target.closest('button,a')){ tap=null; return; }
-    if(tap&&ev.timeStamp-tap.t<330&&Math.hypot(ev.clientX-tap.x, ev.clientY-tap.y)<32){ tap=null; tapT=ev.timeStamp; pnDbl(ev.clientX, ev.clientY, ev.target); }
-    else tap={t:ev.timeStamp, x:ev.clientX, y:ev.clientY}; };
-  vp.addEventListener('pointerup', up); vp.addEventListener('pointercancel', up);
-  vp.addEventListener('dblclick', ev=>{ if(ev.timeStamp-tapT<700||ev.target.closest('button,a')) return; ev.preventDefault(); pnDbl(ev.clientX, ev.clientY, ev.target); });
+  vp.addEventListener('gesturestart', ev=>ev.preventDefault()); // Safari : le pincement zoome la carte, pas la page
   vp.addEventListener('wheel', ev=>{ if(!ev.ctrlKey) return; ev.preventDefault(); UI.pn.user=true; pnSet(UI.pn.s*Math.exp(-ev.deltaY*.0025), ev.clientX, ev.clientY); }, {passive:false});
-  vp.addEventListener('pointerdown', ev=>{ if(ev.pointerType!=='mouse'||ev.button!==0||ev.target.closest('button,a,input,textarea,select,summary')) return;
-    const D={x:ev.clientX, y:ev.clientY, l:vp.scrollLeft, t:sh.scrollTop};
-    const mv=m=>{ vp.scrollLeft=D.l-(m.clientX-D.x); sh.scrollTop=D.t-(m.clientY-D.y); }, up=()=>{ vp.classList.remove('drag'); removeEventListener('pointermove', mv); removeEventListener('pointerup', up); };
-    vp.classList.add('drag'); addEventListener('pointermove', mv); addEventListener('pointerup', up); });
+  vp.addEventListener('pointerdown', ev=>{ if(ev.pointerType!=='mouse'||ev.button!==0) return; const tg=ev.target.closest('button,a,input,textarea,select,summary'); if(tg&&!tg.classList.contains('mm-n')) return;
+    const D={x:ev.clientX, y:ev.clientY, l:vp.scrollLeft, t:sh.scrollTop}; let on=false; // glisser depuis une case déplace la carte, sans la replier
+    const mv=m=>{ if(!on&&Math.hypot(m.clientX-D.x, m.clientY-D.y)<5) return; on=true; vp.classList.add('drag'); vp.scrollLeft=D.l-(m.clientX-D.x); sh.scrollTop=D.t-(m.clientY-D.y); },
+      up=()=>{ if(on){ UI.pnMv=1; setTimeout(()=>{ UI.pnMv=0; }, 0); } vp.classList.remove('drag'); removeEventListener('pointermove', mv); removeEventListener('pointerup', up); };
+    addEventListener('pointermove', mv); addEventListener('pointerup', up); });
 }
 addEventListener('resize', ()=>{ const e=pnEls(); if(!e||!UI.pn||!e.p.offsetWidth) return; const b=$('#pnBar'), lt=$('#sheetIn>.layer-top'); if(b) b.style.top=(lt?lt.offsetHeight:0)+'px'; if(!UI.pn.user) pnApply(e, pnFit(e)); });
 // ---------- Accueil « tableau de bord » : maquettes A (Néon nuit), B (Sahel nuit) et C (Clair) ----------
