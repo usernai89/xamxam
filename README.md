@@ -32,9 +32,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
 ## Cours et examens
 
 - **Cours → un cours** : documents de cours (tout type de fichier, gardé sur l'appareil), notes, cartes.
-- **Leçon apprise** : ses objectifs d'abord, récités un par un (avec la réponse de tes cartes s'il y en a) ou cochés,
-  puis tes QCM de la fac, faits sur tes propres documents ; tu touches ton score. L'accueil et la cloche te disent
-  quelles leçons il te reste à faire. Au clavier : Espace montre la réponse, 1 ou ← « À revoir », 2 ou → « Je savais ».
+- **Une leçon** : ses objectifs s'affichent en premier, pour savoir quoi apprendre. **Objectifs traités** : chaque objectif,
+  puis sa réponse tirée de la leçon (Claude traite ceux qui n'en ont pas, à partir de ton cours) ; **Organigramme** :
+  la leçon, ses objectifs et les points clés de leurs réponses. Une fois les objectifs appris : tes QCM de la fac,
+  faits sur tes propres documents ; tu touches ton score. L'accueil et la cloche te disent ce qu'il te reste à faire.
 - **Cours → une matière → Examens**, ou **Accueil → Mes examens** : ajouter une épreuve datée
   (fichier ou photos). Questions et corrigé repérés automatiquement, modifiables.
 - **Faire l'examen** : chronomètre (durée limite facultative), liste des questions pour naviguer,

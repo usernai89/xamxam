@@ -413,31 +413,46 @@ button.kpi:disabled{opacity:1;cursor:default}
 .learn-row .rs-row{flex:1 1 auto;min-width:0}
 .learn-row .rs-row svg{flex:none;width:18px;height:18px;color:var(--muted)}
 .learn-row .btn-sm{flex:none}
-.mq-steps{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
-.mq-st{display:flex;align-items:center;gap:10px;min-width:0}
-.mq-n{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--line2);font-weight:700;font-size:.875rem;color:var(--muted)}
-.mq-st.cur .mq-n{border-color:var(--fg);background:var(--hl-soft);color:var(--fg)}
-.mq-st.ok .mq-n{border-color:var(--good);background:var(--good);color:var(--surface)}
-.mq-t{display:flex;flex-direction:column;min-width:0}
-.mq-objs{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
-.mq-ob{display:grid;grid-template-columns:24px 1fr;gap:10px;align-items:start;width:100%;text-align:left;padding:10px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--fg);font:inherit;line-height:1.35;cursor:pointer}
-.mq-box{width:22px;height:22px;border-radius:6px;border:1.5px solid var(--line2);display:grid;place-items:center;font-size:.8125rem;font-weight:800;color:transparent}
-.mq-ob[aria-pressed=true]{border-color:var(--good);background:var(--good-soft)}
-.mq-ob[aria-pressed=true] .mq-box{background:var(--good);border-color:var(--good);color:var(--surface)}
+.ob-list{margin:0;padding-left:1.5em;display:flex;flex-direction:column;gap:6px;line-height:1.4}
+.ob-list li::marker{font-weight:700;color:var(--muted)}
 .mq-edit summary{cursor:pointer;color:var(--link)}
-.mq-prog{height:6px;border-radius:99px;background:var(--surface2);overflow:hidden}
-.mq-prog i{display:block;height:100%;width:0;background:var(--accent);border-radius:inherit;transition:width .3s ease}
-.mq-card{animation:fade .25s ease}
-.mq-q{margin:0;font-family:var(--font-display);font-size:1.25rem;line-height:1.3;font-weight:700}
-.mq-ans .mq-ko{border-color:var(--bad);color:var(--bad)}
-.mq-rep{margin-top:4px}
-.mq-rep .lvl-tag{display:none}
 .mq-hi{animation:mqhi 1.4s ease}
 @keyframes mqhi{0%,100%{box-shadow:0 0 0 0 transparent}25%{box-shadow:0 0 0 4px var(--accent-soft)}}
-.mq-ob{transition:background-color .15s ease,border-color .15s ease,transform .1s ease}
-.mq-ob:active{transform:scale(.985)}
-.mq-box{transition:background-color .15s ease,border-color .15s ease,color .15s ease}
-@media (prefers-reduced-motion: reduce){.mq-card,.mq-hi{animation:none}.mq-prog i,.mq-ob,.mq-box{transition:none}}
+.ot-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.ot-d{border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+.ot-d>summary{list-style:none;display:grid;grid-template-columns:26px 1fr 10px;gap:10px;align-items:start;padding:11px 12px;cursor:pointer;font-weight:700;line-height:1.35}
+.ot-d>summary::-webkit-details-marker{display:none}
+.ot-d>summary::after{content:"";width:7px;height:7px;margin-top:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg)}
+.ot-d[open]>summary::after{transform:rotate(-135deg);margin-top:10px}
+.ot-n{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--surface2);font-size:.8125rem;font-weight:800;line-height:1}
+.ot-d.ok .ot-n{background:var(--good-soft);color:var(--good)}
+.ot-a{padding:10px 12px 12px;border-top:1px solid var(--line)}
+.ot-a .lvl-tag{display:none}
+.ot-a .fiche-a{margin-left:0}
+.ot-a>.fiche-a{margin-top:0}
+.ot-a .fiche-a>:first-child{margin-top:0}
+.ot-a .fiche-a>:last-child{margin-bottom:0}
+.ot-none{margin:0;font-style:italic}
+.org{overflow-x:auto}
+.org-root{display:inline-block;max-width:100%;padding:10px 14px;border-radius:12px;background:var(--accent);color:var(--accent-ink);font-family:var(--font-display);font-weight:700;font-size:1.0625rem;line-height:1.3}
+.org-c{list-style:none;margin:6px 0 0 14px;padding:0 0 0 16px;display:flex;flex-direction:column;gap:6px}
+.org-c>li{position:relative;--e:calc(7.5px + .64rem)}
+.org-c>li::before{content:"";position:absolute;left:-16px;top:-6px;height:calc(100% + 6px);border-left:2px solid var(--oc,var(--line2))}
+.org-c>li:last-child::before{height:calc(var(--e) + 6px)}
+.org-c>li::after{content:"";position:absolute;left:-16px;top:var(--e);width:14px;border-top:2px solid var(--oc,var(--line2))}
+.org-top{gap:10px}
+.org-top>li{--e:calc(11px + .68rem)}
+.org-top>li::before{top:-10px;height:calc(100% + 10px);border-left-color:var(--line2)}
+.org-top>li:last-child::before{height:calc(var(--e) + 10px)}
+.org-o.o0{--oc:var(--xm0)}.org-o.o1{--oc:var(--xm1)}.org-o.o2{--oc:var(--xm3)}.org-o.o3{--oc:var(--xm2)}
+.org-n{display:inline-block;max-width:100%;padding:6px 10px;border-radius:10px;border:1.5px solid var(--oc,var(--line2));color:var(--fg);font-size:.9375rem;line-height:1.35;overflow-wrap:anywhere}
+.org-h{font-weight:700;background:var(--surface2);background:color-mix(in srgb,var(--oc) 12%,transparent)}
+.org-l1{display:inline-flex;gap:8px;align-items:flex-start;padding:9px 12px;border-width:2px;font-size:1rem;font-weight:700;cursor:pointer;list-style:none;background:var(--surface2);background:color-mix(in srgb,var(--oc) 20%,transparent)}
+.org-l1::-webkit-details-marker{display:none}
+.org-k{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--oc);font-size:.75rem;font-weight:800;line-height:1}
+.org-o>details:not([open])>.org-l1{box-shadow:3px 3px 0 0 var(--oc)}
+.org-none{border-style:dashed;color:var(--muted);font-style:italic}
+@media (prefers-reduced-motion: reduce){.mq-hi{animation:none}}
 .redo-sample{border-left:3px solid var(--line);padding-left:10px}
 .clist .lvl-h{margin:10px 0 2px;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .clist .lvl-h:first-child{margin-top:0}
@@ -2042,7 +2057,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 85; // à changer avec VERSION dans sw.js
+const APP_VER = 86; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2404,12 +2419,12 @@ function lessonObjs(text){ // les objectifs écrits dans le cours : sous « Obje
 }
 function objCardMap(objs, cards){ // les cartes de chaque objectif (le texte de « obj » d'abord, sinon son numéro)
   const key=t=>fold(String(t||'').replace(/^\s*(?:objectif\s*)?\d{1,2}\s*[.)\-:–]\s*/i,'')).replace(/[^a-z0-9]/g,'');
-  const ks=objs.map(key), out=objs.map(()=>[]);
+  const ks=objs.map(key), out=objs.map(()=>[]), wd=t=>new Set(fold(String(t||'')).split(/[^a-z0-9]+/).filter(w=>w.length>=4)), W=objs.map(wd);
   for(const c of cards){ const o=String((c&&c.obj)||'').trim(); if(!o) continue;
     const ko=key(o); let best=-1, bl=0, tie=false;
     ks.forEach((k,i)=>{ let n=0; while(n<k.length && n<ko.length && k[n]===ko[n]) n++; if(n>bl){ best=i; bl=n; tie=false; } else if(n===bl && n>0) tie=true; });
     let i=(!tie && bl>=12 && bl>=0.7*Math.min(ko.length, ks[best].length)) ? best : -1;
-    if(i<0){ const num=+((o.match(/^\s*(?:objectif\s*)?(\d{1,2})\s*[.)\-:–]/i)||[])[1]||0); if(num>=1 && num<=objs.length) i=num-1; }
+    if(i<0){ const num=+((o.match(/^\s*(?:objectif\s*)?(\d{1,2})\s*[.)\-:–]/i)||[])[1]||0); if(num>=1 && num<=objs.length){ const a=wd(o), b=W[num-1]; let k=0; for(const w of a) if(b.has(w)) k++; if(k>=Math.max(1, Math.ceil(Math.min(a.size, b.size)/3))) i=num-1; } } // objectifs modifiés depuis : pas de carte au mauvais objectif
     if(i>=0) out[i].push(c); }
   return out;
 }
@@ -2749,11 +2764,11 @@ function chapterSheet(id){
   return sheetTop(s.name+' · '+c.n+'/'+s.all.length)+`
    <h2 style="font-size:1.5rem">${esc(c.title)}</h2>
    ${flowBanner(id)}
+   ${obTopPanel(id)}
    <div class="seg" role="group" aria-label="Où en es-tu ?">${STATUS.map((l,i)=>`<button data-act="set-status" data-id="${id}" data-s="${i}" aria-pressed="${st===i}">${l}</button>`).join('')}</div>
    ${(()=>{ const held=cards.filter(isHeld).length, live=cards.length-held;
      return `<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}" ${live?'':'disabled'}>${live?'Réviser cette leçon · '+plural(live,'carte'):'Pas encore de carte à réviser'}</button>${held?`<p class="small muted" style="margin:0">${plural(held,'carte en attente','cartes en attente')} : ${held>1?'elles entreront':'elle entrera'} dans tes révisions quand tu marqueras cette leçon « Appris ».</p>`:''}`; })()}
    ${cards.some(x=>!x.tmp)?`<button class="btn btn-soft" data-act="fiche-open" data-id="${id}">Ma fiche · lecture 1, 2, 3</button>`:''}
-   ${mqChapPanel(id)}
    <section class="panel"><div class="section-title"><h3>Mes notes</h3><div class="row" style="gap:4px"><button class="btn btn-ghost" data-act="imp-lesson" data-id="${id}">Importer</button><button class="btn btn-ghost" data-act="note-edit" data-id="${id}">${note?'Modifier':'Écrire'}</button></div></div>
      <div id="noteView" class="rt${long?' note-clip':''}">${note?md(note):'<p class="muted small">Écris ou colle ici ton résumé et les points clés du cours.</p>'}</div>
      ${long?`<div class="note-more" id="noteMore"><button class="btn btn-soft" data-act="note-read" data-id="${id}">Lire toute la leçon</button><span class="small muted">${noteStats(note)}</span></div>`:''}
@@ -5668,25 +5683,29 @@ document.addEventListener('click', async e=>{
     case 'fiche-lv': if(UI.fiche){ UI.fiche.lv=+d.lv; paintSheet(); } break;
     case 'fiche-test': { const F=UI.fiche; if(!F||!CH[F.id]) break; const {all, L}=ficheCards(F.id), ids=ficheOrder(all.filter(c=>L(c)<=F.lv), L).map(c=>c.id); if(!ids.length) break;
       UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+F.id, {ids, ordered:true}); break; }
-    case 'mq-open': case 'qnow-open': { if(!CH[d.id]) break; UI.mqId=d.id; UI.mq=null; if(d.go==='drill' && !mqState(d.id) && mqDrillStart(d.id, true)) break; openSheet(mqSheet); break; }
+    case 'mq-open': case 'qnow-open': { if(!CH[d.id]) break; const ss=UI.sheetStack; if(ss.length>1 && ss[ss.length-2]===mqSheet && UI.mqId===d.id){ closeSheet(); break; } // déjà ouverte juste derrière : on y revient
+      UI.mqId=d.id; UI.mq=null; if(mqState(d.id)===1) UI.mqFocus='qcm'; openSheet(mqSheet); if(UI.mqFocus) mqFocusGo(); break; }
     case 'mq-all': UI.mqAll=!UI.mqAll; rerender(); break;
-    case 'mq-ob': { const id=UI.mqId; if(!CH[id]||!d.k) break; const p=mqOf(id), ok=new Set(p.ok||[]), on=!ok.has(d.k); if(on) ok.add(d.k); else ok.delete(d.k);
-      mqSet(id, {ok:[...ok].slice(-120)}); a.setAttribute('aria-pressed', on); haptic(); const r=mqSync(id);
-      if(r.allOk && on && !p.od) toast('Tous tes objectifs sont sus : passe à tes QCM.', 2400);
-      clearTimeout(UI.mqRt); UI.mqRt=setTimeout(rerender, 400); break; }
-    case 'mq-od': { const id=UI.mqId; if(!CH[id]) break; mqSet(id, {od:now()}); UI.mqFocus='qcm'; paintSheet(true); mqFocusGo(); updateDueDot(); rerender(); break; }
+    case 'ob-all': UI.obAll=d.id; paintSheet(true); break;
+    case 'org-open': { if(!CH[d.id]) break; const ss=UI.sheetStack; if(ss.length>1 && ss[ss.length-2]===orgSheet && UI.orgId===d.id){ closeSheet(); break; } UI.orgId=d.id; openSheet(orgSheet); break; }
+    case 'org-fold': { const ds=$$('#orgT details'), open=ds.some(x=>x.open); ds.forEach(x=>{ x.open=!open; }); a.textContent=open?'Tout déplier':'Tout replier'; break; }
+    case 'mq-od': { const id=UI.mqId; if(!CH[id]) break; if(statusOf(id)<2){ setStatus(id, 2); if(UI.flow&&UI.flow.learnId===id) UI.flow.learned=true; } // objectifs appris : la leçon est apprise
+      mqSet(id, {od:now()}); haptic(); UI.mqFocus='qcm'; paintSheet(true); mqFocusGo(); updateDueDot(); rerender(); break; }
+    case 'mq-rev': mqGo('#mqO'); break;
     case 'mq-qs': { const id=UI.mqId; if(!CH[id]) break; const v=+d.v, p=mqOf(id); mqSet(id, {qd:now(), qs:v, od:p.od||now()}); haptic(); updateDueDot(); paintSheet(true);
-      clearTimeout(UI.mqRt); UI.mqRt=setTimeout(rerender, 300); toast('Score noté : '+v+' %.'+(v<60?' Revois les objectifs ratés.':v>=80?' Bravo !':''), 2400); break; }
+      clearTimeout(UI.mqRt); UI.mqRt=setTimeout(rerender, 300); toast('Score noté : '+v+' %.'+(v<60?' Revois les objectifs où tu as fait des erreurs.':v>=80?' Bravo !':''), 2400); break; }
     case 'mq-qd': { const id=UI.mqId; if(!CH[id]) break; const p=mqOf(id); mqSet(id, {qd:now(), qs:null, od:p.od||now()}); updateDueDot(); paintSheet(true); rerender(); toast('QCM notés comme faits.', 2000); break; }
-    case 'mq-drill': { const id=CH[d.id]?d.id:UI.mqId; if(!CH[id]) break; UI.mqId=id; UI.sheetStack=UI.sheetStack.filter(f=>f!==mqDrillSheet); if(!mqDrillStart(id, d.only==='1')){ paintSheet(); toast("Cette leçon n'a pas encore d'objectifs.", 2400); } break; }
-    case 'mq-drill-show': if(UI.mqd){ UI.mqd.show=true; paintSheet(true); } break;
-    case 'mq-drill-ans': { const D=UI.mqd; if(!D||!CH[D.id]) break; const t=chapObjs(D.id).list[D.idx[D.i]]; if(!t) break; const k=objK(t), v=+d.v;
-      D.res[k]=v; const ok=new Set(mqOf(D.id).ok||[]); if(v) ok.add(k); else ok.delete(k); mqSet(D.id, {ok:[...ok].slice(-120)}); haptic();
-      D.i++; D.show=false; paintSheet(); clearTimeout(UI.mqRt); UI.mqRt=setTimeout(rerender, 400); break; }
-    case 'mq-drill-prev': { const D=UI.mqd; if(!D) break; D.i=Math.max(0, D.i-1); D.show=false; paintSheet(); break; }
-    case 'mq-drill-end': { const D=UI.mqd; if(!D||!CH[D.id]) break; const id=D.id; if(!mqOf(id).od) mqSet(id, {od:now()}); UI.mqd=null;
-      UI.sheetStack=UI.sheetStack.filter(f=>f!==mqDrillSheet); UI.mqId=id; UI.mq=null; UI.mqFocus='qcm'; if(UI.sheetStack[UI.sheetStack.length-1]!==mqSheet) UI.sheetStack.push(mqSheet);
-      paintSheet(); mqFocusGo(); updateDueDot(); rerender(); break; }
+    case 'mq-ob-save': { const id=CH[d.id]?d.id:UI.mqId; if(!CH[id]) break; const ed=a.closest('.mq-edit'), ta=ed&&ed.querySelector('textarea'), v=ta?ta.value:String((UI.obDraft||{})[id]||'');
+      const list=v.split('\n').map(x=>x.replace(/^\s*(?:[-•*–]|\d{1,2}\s*[.)\-–:])\s*/,'').trim()).filter(Boolean).slice(0,30).map(x=>x.slice(0,220));
+      mqSet(id, {ob:list}); if(UI.obDraft) delete UI.obDraft[id]; paintSheet(true); rerender(); toast(list.length?plural(list.length,'objectif enregistré','objectifs enregistrés')+'.':"Objectifs effacés : ceux de l'appli reviennent.", 2400); break; }
+    case 'mq-ob-reset': { const id=CH[d.id]?d.id:UI.mqId; if(!CH[id]) break; mqSet(id, {ob:[]}); if(UI.obDraft) delete UI.obDraft[id]; paintSheet(true); rerender(); break; }
+    case 'ot-fill': otFill(d.id); break;
+    case 'ot-copy': { const id=d.id; if(!CH[id]) break; const U=otState(id), L=chapObjs(id).list, miss=otMiss(id, L); if(!miss.length) break;
+      const text=await otText(id); if(!text){ U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans « Mes notes »."; paintSheet(true); break; }
+      await copyText(otPrompt(id, text, L, miss)); U.copied=true; U.err=''; paintSheet(true); break; }
+    case 'ot-parse': { const id=d.id; if(!CH[id]) break; const U=otState(id), ta=$('[data-input="ot-paste"]'), res=parseLoose(ta?ta.value:U.paste);
+      if(!res.length){ U.err="Je n'ai trouvé aucune réponse dans ce texte. Colle toute la réponse de Claude."; paintSheet(true); break; }
+      U.paste=''; U.err=''; U.copied=false; otSave(id, res); paintSheet(true); rerender(); break; }
     case 'fb-open': UI.fb={id:d.id, lv:[1,2,3].includes(+d.lv)?+d.lv:1, text:'', res:null}; openSheet(fbSheet); break;
     case 'fb-check': { const F=UI.fb; if(!F) break; const t=$('#fbText'); if(t) F.text=t.value; if(!String(F.text||'').trim()){ toast("Écris d'abord ce dont tu te souviens."); break; } fbCheck(); paintSheet(); break; }
     case 'fb-again': if(UI.fb){ UI.fb.res=null; UI.fb.text=''; paintSheet(); } break;
@@ -5871,7 +5890,8 @@ document.addEventListener('input', e=>{
     case 'syn-q': UI.syn.q=el.value; UI.synOpen=null; clearTimeout(UI.sq); UI.sq=setTimeout(()=>{ const l=$('#synList'); if(l) l.innerHTML=synList(); }, 150); break;
     case 'card-q': UI.rev.q=el.value; $('#cardResults').innerHTML=cardResults(); break;
     case 'note': saveNote(d.id, el.value); break;
-    case 'mq-obtxt': if(UI.mq) UI.mq.ob=el.value; break;
+    case 'mq-obtxt': (UI.obDraft=UI.obDraft||{})[el.dataset.id||UI.mqId]=el.value; break;
+    case 'ot-paste': if(UI.ot) UI.ot.paste=el.value; break;
     case 'redo-paste': if(UI.redo) UI.redo.paste=el.value; break;
     case 'cls-paste': if(UI.cls) UI.cls.paste=el.value; break;
     case 'fb-text': if(UI.fb) UI.fb.text=el.value; break;
@@ -5948,10 +5968,6 @@ document.addEventListener('change', async e=>{
 document.addEventListener('toggle', e=>{ const el=e.target; if(el.matches && el.matches('details[data-exa]')){ if(el.open){ UI.exaOpen=el.dataset.exa; exaFill(el); } else { if(UI.exaOpen===el.dataset.exa) UI.exaOpen=null; el.querySelectorAll('video').forEach(v=>v.pause()); } return; } if(el.matches && el.matches('details[data-tri]')){ if(el.open) UI.triOpen=el.dataset.tri; else if(UI.triOpen===el.dataset.tri) UI.triOpen=null; return; } if(el.matches && el.matches('details.syn')){ if(el.open) UI.synOpen=el.dataset.syn; else if(UI.synOpen===el.dataset.syn) UI.synOpen=null; } if(el.matches && el.matches('details.mod')){ if(el.open) UI.open.add(el.dataset.mod); else UI.open.delete(el.dataset.mod); } }, true);
 document.addEventListener('keydown', e=>{
   if(e.key==='Escape' && !e.target.closest('input,textarea,select')){ if(UI.sheetStack.length){ closeSheet(); return; } if(!$('#session').hidden){ closeSession(); return; } }
-  if(UI.sheetStack[UI.sheetStack.length-1]===mqDrillSheet && !e.target.closest('input,textarea,select')){ // réciter ses objectifs : Espace ou Entrée montre la réponse, 1 ou ← « À revoir », 2 ou → « Je savais »
-    const k=e.key, q=x=>document.querySelector('#sheetIn '+x), ok=k===' '||k==='Enter'; if(ok && e.target.closest('#sheet button')) return;
-    const bt=ok?q('[data-act="mq-drill-show"]'):(k==='1'||k==='ArrowLeft')?q('[data-act="mq-drill-ans"][data-v="0"]'):(k==='2'||k==='ArrowRight')?q('[data-act="mq-drill-ans"][data-v="1"]'):null;
-    if(bt){ e.preventDefault(); bt.click(); } else if(ok && e.target.closest('button')) e.preventDefault(); return; } // pas de clic sur un bouton resté derrière la feuille
   if(!SESS||!SESS.cur||$('#session').hidden||!$('#sheet').hidden) return;
   if(e.target.closest('input,textarea,select')) return;
   if(e.key===' '||e.key==='Enter'){ if(!SESS.cur.revealed){ e.preventDefault(); if(SESS.cur.hideQ){ const b=document.querySelector('[data-act="qcm-show"]'); if(b) b.click(); } else reveal(); } else { e.preventDefault(); const c0=S.cards[SESS.cur.id], v=autoVerdict(c0, SESS.cur); if(v) grade(v.g); else if(needCheck(c0, SESS.cur)){ const b=document.querySelector('[data-act="ans-validate"]'); if(b) b.click(); } else grade(3); } }
@@ -8277,11 +8293,10 @@ function dashLearn(){
     <div class="learn-list">${rows}</div>
     ${ids.length>3?`<button class="btn btn-ghost" data-act="learn-all">${UI.learnAll?'Réduire':'Voir les '+ids.length+' leçons'}</button>`:''}</section>`;
 }
-// ---------- Après la leçon : ses objectifs d'abord, puis tes QCM de la fac ----------
+// ---------- Les objectifs de la leçon : vus d'abord, traités (leur réponse, à apprendre), en organigramme, puis tes QCM de la fac ----------
 // Tes QCM restent les tiens (annales, fascicules, QCM de ta promo) : XamXam te dit quand les faire et garde ton score.
 const mqOf = id => S.progress[id]||{};
 function mqSet(id, patch){ const p=S.progress[id]||{s:statusOf(id)}; S.progress[id]={...p, ...patch, t:now()}; saveLocal(); cloudPut('progress'); }
-const objK = t => fold(String(t||'')).replace(/[^a-z0-9]/g,'').slice(0,80);
 const OBJ_NONE=/^(?:pas d['’]objectifs?|support tr[èe]s court)/i;
 const MQ_LD=new Set();
 function chapObjs(id){ // les tiens, sinon ceux relevés dans tes notes, dans tes cartes, ou dans le cours de la promo
@@ -8297,43 +8312,105 @@ function chapObjs(id){ // les tiens, sinon ceux relevés dans tes notes, dans te
 }
 const mqState = id => { const p=mqOf(id); return p.qd?2:p.od?1:0; }; // 0 : objectifs à faire · 1 : QCM à faire · 2 : faits
 const mqTodo = () => Object.keys(S.progress).filter(id=>CH[id] && statusOf(id)===2 && !mqOf(id).qd).sort((a,b)=>((S.progress[b]||{}).t||0)-((S.progress[a]||{}).t||0)); // leçons apprises, la plus récente d'abord
-const mqStepTxt = id => { if(mqState(id)) return 'Étape 2 : tes QCM de la fac'; const L=chapObjs(id).list, ok=new Set(mqOf(id).ok||[]), nk=L.filter(t=>ok.has(objK(t))).length; return 'Étape 1 : tes objectifs'+(L.length?' · '+nk+' sur '+L.length:''); };
+const otMap = (id, L) => objCardMap(L, chapCardsAll(id).filter(c=>!c.suspended)); // les réponses (cartes) de chaque objectif
+const otCount = (id, L) => otMap(id, L).filter(x=>x.length).length;
+const mqStepTxt = id => { if(mqState(id)) return 'Étape 2 : tes QCM de la fac'; const L=chapObjs(id).list, n=L.length, tr=n?otCount(id, L):0;
+  return 'Étape 1 : '+(!n?'tes objectifs, à recopier de ton cours':tr<n?'tes objectifs · '+tr+' sur '+n+' traités':'tes objectifs traités, à apprendre'); };
 const mqLabel = id => (mqState(id)?'Tes QCM · ':'Objectifs · ')+CH[id].title;
-function dashTodo(){ // l'appli te dit quoi faire : pour chaque leçon apprise, ses objectifs, puis tes QCM
+function dashTodo(){ // l'appli te dit quoi faire : pour chaque leçon apprise, ses objectifs traités, puis tes QCM
   const ids=mqTodo(); if(!ids.length) return '';
   const show=UI.mqAll?ids:ids.slice(0,3);
   const rows=show.map(id=>{ const c=CH[id], m=MODS[c.mod], meta=[m?(m.short||m.name):'', mqStepTxt(id)].filter(Boolean).join(' · ');
     return `<div class="learn-row"><button class="rs-row" data-act="mq-open" data-id="${id}"><span class="rs-t"><strong>${esc(c.title)}</strong><span class="small muted">${esc(meta)}</span></span>${I.chev}</button></div>`; }).join('');
   return `<section class="panel stack d-half" id="xhTodo"><div class="stack" style="gap:4px"><h3 style="margin:0">Objectifs, puis tes QCM <span class="small muted">· ${plural(ids.length,'leçon')}</span></h3>
-    <p class="small muted" style="margin:0">Pour chaque leçon apprise : d'abord ses objectifs, ensuite tes QCM de la fac.</p></div>
-    <button class="btn btn-primary" data-act="mq-open" data-id="${ids[0]}" data-go="drill">${mqState(ids[0])?'Faire mes QCM':'Réciter mes objectifs'}</button>
+    <p class="small muted" style="margin:0">Pour chaque leçon apprise : apprends ses objectifs traités, puis fais tes QCM de la fac.</p></div>
+    <button class="btn btn-primary" data-act="mq-open" data-id="${ids[0]}">${mqState(ids[0])?'Faire mes QCM':'Mes objectifs traités'}</button>
     <div class="learn-list">${rows}</div>
     ${ids.length>3?`<button class="btn btn-ghost" data-act="mq-all">${UI.mqAll?'Réduire la liste':'Voir les '+ids.length+' leçons'}</button>`:''}</section>`;
 }
 const haptic = () => { try{ if(navigator.vibrate) navigator.vibrate(8); }catch{} }; // petit retour au toucher (Android)
-const mqDrLabel = (n, nk) => { const r=n-nk; return nk&&r?'Réciter '+(r>1?'les '+r+' objectifs restants':"l'objectif restant"):'Réciter mes objectifs, un par un'; };
-const mqOdLabel = allOk => allOk?'Objectifs sus : passer aux QCM':"J'ai fini mes objectifs";
-const mqRevLabel = m => m?'Réciter '+(m>1?'les '+m+' objectifs à revoir':"l'objectif à revoir"):'Réciter à nouveau mes objectifs';
+const OB_SRC = {mine:'Les objectifs que tu as notés.', notes:'Relevés dans tes notes de cours.', cards:'Tirés de tes cartes.', promo:"Ceux du cours de la promo, des années passées : garde-les s'ils sont dans ton cours, sinon écris les tiens."};
+function obEditHTML(id, O, open){ // recopier ou corriger les objectifs de son cours
+  const dr=(UI.obDraft||{})[id];
+  return `<details class="mq-edit"${open?' open':''}><summary class="small">${O.src==='mine'?'Modifier mes objectifs':O.list.length?'Modifier ces objectifs':'Écrire les objectifs de mon cours'}</summary>
+    <div class="stack" style="gap:8px;margin-top:8px"><textarea data-input="mq-obtxt" data-id="${id}" rows="5" placeholder="Un objectif par ligne, comme dans ton cours. Ex. : Décrire les signes du syndrome pyramidal">${esc(dr!=null?dr:O.list.join('\n'))}</textarea>
+    <div class="row"><button class="btn btn-soft" style="flex:1" data-act="mq-ob-save" data-id="${id}">Enregistrer</button>${O.src==='mine'?`<button class="btn btn-ghost" data-act="mq-ob-reset" data-id="${id}">Reprendre ceux de l'appli</button>`:''}</div></div></details>`;
+}
+function obTopPanel(id){ // en ouvrant la leçon : ses objectifs d'abord, pour savoir ce qu'il faut apprendre
+  const O=chapObjs(id), L=O.list, n=L.length, p=mqOf(id);
+  if(!n) return `<section class="panel stack" id="obTop"><h3 style="margin:0">Objectifs de la leçon</h3>
+    <p class="small" style="margin:0">L'appli n'a pas encore les objectifs de cette leçon. Recopie ceux de ton cours (souvent au début, ou sur la première diapo) : c'est ce que tu dois savoir, et ce que tes QCM interrogent.</p>${obEditHTML(id, O, true)}</section>`;
+  const tr=otCount(id, L), all=UI.obAll===id||n<=8;
+  const line=p.qd?'<strong>QCM de la fac faits le '+esc(fmtShort(new Date(p.qd)))+(p.qs!=null?' · '+p.qs+'&nbsp;%':'')+'</strong>'
+    :!tr?'Pas encore traités : ouvre « Objectifs traités », Claude les traite à partir du cours.':(tr<n?tr+' sur '+n+' traités. ':'')+'Apprends-les, puis fais tes QCM de la fac.';
+  return `<section class="panel stack" id="obTop"><div class="stack" style="gap:2px"><p class="eyebrow" style="margin:0">À savoir</p><h3 style="margin:0">Objectifs de la leçon <span class="small muted">· ${n}</span></h3></div>
+    <ol class="ob-list">${(all?L:L.slice(0,7)).map(t=>`<li>${esc(t)}</li>`).join('')}</ol>
+    ${all?'':`<button class="btn-link" style="align-self:flex-start" data-act="ob-all" data-id="${id}">Voir les ${n} objectifs</button>`}
+    ${OB_SRC[O.src]?`<p class="small muted" style="margin:0">${esc(OB_SRC[O.src])}</p>`:''}
+    <div class="row"><button class="btn btn-primary" style="flex:1" data-act="mq-open" data-id="${id}">Objectifs traités</button><button class="btn btn-soft" style="flex:1" data-act="org-open" data-id="${id}">Organigramme</button></div>
+    <p class="small muted" style="margin:0">${line}</p>
+    ${obEditHTML(id, O, false)}</section>`;
+}
+// Objectifs traités : pour chaque objectif, sa réponse tirée de la leçon (ses cartes) ; Claude traite ceux qui n'en ont pas encore
+const otState = id => { if(!UI.ot||UI.ot.id!==id) UI.ot={id, busy:false, err:'', paste:'', copied:false}; return UI.ot; };
+const otNotes = id => String((S.notes[id]||{}).text||'').trim();
+async function otText(id){ const n=otNotes(id); return n.length>=200?n:String(await chapCourseText(id)||'').trim(); } // ton cours d'abord
+const otSort = cs => cs.slice().sort((a,b)=>(a.created||0)-(b.created||0)); // dans l'ordre du cours, comme Claude les a écrites
+const otMiss = (id, L) => { const m=otMap(id, L); return L.map((t,i)=>i+1).filter(k=>!m[k-1].length); };
+const otPrompt = (id, text, L, miss) => buildCardPrompt({chap:id, text, objs:L, only:miss.length<L.length?miss:[], types:['qa'], level:UI.gen.level, hint:UI.gen.hint});
+function otSave(id, res){
+  const base=now(); let k=0;
+  for(const r of byLvl(res.filter(r=>!r.off))){ saveCard(newCard({chap:id, type:r.type, front:r.front, back:r.back, hint:r.hint||'', obj:r.obj||'', lvl:r.lvl||0, redo:REDO_V, created:base+(k++)*10, choices:r.choices||[], answer:r.answer||[]})); }
+  if(k && statusOf(id)===0) setStatus(id,1);
+  updateDueDot(); toast(k?plural(k,'réponse ajoutée','réponses ajoutées')+' à la leçon.':'Aucune réponse à ajouter.', 2600); return k;
+}
+async function otFill(id){ // avec l'accès à Claude : les objectifs non traités, sans quitter la feuille
+  const U=otState(id); if(U.busy||!AI.sample) return;
+  const L=chapObjs(id).list, miss=otMiss(id, L); if(!L.length||!miss.length) return;
+  U.busy=true; U.err=''; paintSheet(true);
+  const text=await otText(id);
+  if(!text) U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans « Mes notes ».";
+  else try{ const res=normalizeGenerated(await AI.sample.json(otPrompt(id, text, L, miss), {modelTier:'default'})); if(res.length) otSave(id, res); else U.err='Aucune réponse exploitable. Réessaie.'; }
+  catch(e){ const res=e&&e.code==='invalid_json'&&e.text?parseLoose(e.text):[]; if(res.length) otSave(id, res); else U.err=aiErr(e); }
+  U.busy=false; if(UI.sheetStack[UI.sheetStack.length-1]===mqSheet) paintSheet(true); rerender();
+}
+function otFillHTML(id, U, miss, n){
+  const all=miss.length===n, what=all?(n>1?'les '+n+' objectifs':"l'objectif"):(miss.length>1?'les '+miss.length+' objectifs restants':"l'objectif restant");
+  if(U.busy) return `<div class="notice stack" style="gap:4px"><strong>Claude traite ${what}…</strong><p class="small" style="margin:0">À partir du cours de la leçon. Ça prend environ une minute.</p></div>`;
+  const mine=otNotes(id).length>=200, has=mine||!!otNotes(id)||!!READY[id];
+  const head=`<strong>${all?(n>1?'Objectifs pas encore traités':'Objectif pas encore traité'):(miss.length>1?miss.length+' objectifs pas encore traités':'1 objectif pas encore traité')}</strong>`;
+  if(!has) return `<div class="notice warn stack" style="gap:8px">${head}<p class="small" style="margin:0">Pour que Claude les traite, ajoute d'abord ton cours à la leçon.</p><button class="btn btn-soft" data-act="imp-lesson" data-id="${id}">Importer mon cours</button></div>`;
+  return `<div class="notice warn stack" style="gap:8px" id="otFill">${head}
+    ${AI.sample?`<button class="btn btn-primary" data-act="ot-fill" data-id="${id}">Traiter ${what} avec Claude</button>`
+     :`<p class="small" style="margin:0">Copie la consigne, colle-la dans Claude, puis colle ici toute sa réponse.</p>
+      <button class="btn ${U.copied?'btn-ghost':'btn-primary'}" data-act="ot-copy" data-id="${id}">${U.copied?'Consigne copiée ✓ · la copier à nouveau':'Copier la consigne pour Claude'}</button>
+      <textarea data-input="ot-paste" rows="4" placeholder="Colle ici la réponse de Claude">${esc(U.paste||'')}</textarea>
+      <button class="btn ${U.copied?'btn-primary':'btn-soft'}" data-act="ot-parse" data-id="${id}">Ajouter les réponses</button>`}
+    ${U.err?`<p class="small" style="margin:0;color:var(--bad)">${esc(U.err)}</p>`:''}
+    <p class="small muted" style="margin:0">${mine?'Claude répond seulement avec ton cours (tes notes de la leçon).':"Claude répond avec le cours de la promo, des années passées : vérifie avec ton cours. Pour qu'il réponde avec le tien, importe-le dans « Mes notes »."} Les réponses sont gardées dans les cartes de la leçon.</p></div>`;
+}
+function otListHTML(id, L, m){ // chaque objectif, puis sa réponse tirée de la leçon
+  const {L:lv}=ficheCards(id);
+  return `<ol class="ot-list">${L.map((t,i)=>{ const cs=otSort(m[i]), ok=cs.length>0;
+    const ans=!ok?'<p class="small muted ot-none">Pas encore traité.</p>':cs.length===1&&cs[0].type==='qa'?(String(cs[0].back||'').trim()?`<div class="rt fiche-a">${md(cs[0].back)}</div>`:''):`<ol class="fiche-l">${cs.map(x=>ficheItem(x, lv)).join('')}</ol>`;
+    return `<li><details class="ot-d${ok?' ok':''}" open><summary><span class="ot-n" aria-hidden="true">${i+1}</span><span class="ot-t">${esc(t)}</span></summary><div class="ot-a">${ans}</div></details></li>`; }).join('')}</ol>`;
+}
 function mqSheet(){
   const id=UI.mqId, c=CH[id], top=sheetTop('Objectifs, puis QCM'); if(!c) return top+'<p>Leçon introuvable.</p>';
-  const p=mqOf(id), O=chapObjs(id), ok=new Set(p.ok||[]), st=statusOf(id), fl=!!(UI.flow&&UI.flow.on);
-  if(!UI.mq||UI.mq.id!==id) UI.mq={id, ob:null};
-  const U=UI.mq, n=O.list.length, nk=O.list.filter(t=>ok.has(objK(t))).length, miss=O.list.filter(t=>!ok.has(objK(t))), allOk=n>0&&nk===n;
-  const srcTxt={mine:'Les objectifs que tu as notés.', notes:'Relevés dans tes notes de cours.', cards:'Tirés de tes cartes.', promo:"Ceux du cours de la promo, des années passées : garde-les s'ils sont dans ton cours, sinon écris les tiens."}[O.src]||'';
+  const p=mqOf(id), O=chapObjs(id), L=O.list, n=L.length, st=statusOf(id), fl=!!(UI.flow&&UI.flow.on), U=otState(id);
+  const m=n?otMap(id, L):[], miss=L.map((t,i)=>i+1).filter(k=>!m[k-1].length), used=m.reduce((a,x)=>a+x.length,0), loose=n?chapCardsAll(id).filter(x=>!x.suspended).length-used:0;
   const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${st>=2?'Leçon apprise ✓':esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2>
-    <p class="small muted" style="margin:0">D'abord ses objectifs, ensuite tes QCM de la fac.</p></div>`;
-  const edit=`<details class="mq-edit"${n?'':' open'}><summary class="small">${O.src==='mine'?'Modifier mes objectifs':'Écrire les objectifs de mon cours'}</summary>
-    <div class="stack" style="gap:8px;margin-top:8px"><textarea data-input="mq-obtxt" rows="5" placeholder="Un objectif par ligne, comme dans ton cours. Ex. : Décrire les signes du syndrome pyramidal">${esc(U.ob!=null?U.ob:(O.src==='mine'?O.list.join('\n'):''))}</textarea>
-    <div class="row"><button class="btn btn-soft" style="flex:1" data-act="mq-ob-save">Enregistrer</button>${O.src==='mine'?`<button class="btn btn-ghost" data-act="mq-ob-reset">Reprendre ceux de l'appli</button>`:''}</div></div></details>`;
-  const s1=`<section class="panel stack" id="mqO"><h3 style="margin:0">1. Tes objectifs${n?` <span class="small muted" id="mqCnt">· ${nk} sur ${n}</span>`:''}</h3>
-    ${n?`<p class="small" style="margin:0">Réponds de mémoire à chaque objectif, à voix haute ou par écrit, sans regarder.</p>
-     ${p.od?'':`<button class="btn ${allOk?'btn-soft':'btn-primary'}" id="mqDr" data-act="mq-drill" data-id="${id}"${nk&&!allOk?' data-only="1"':''}>${mqDrLabel(n, nk)}</button><p class="small muted" style="margin:0">Ou coche directement ceux que tu sais :</p>`}
-     <ul class="mq-objs">${O.list.map(t=>`<li><button class="mq-ob" data-act="mq-ob" data-k="${esc(objK(t))}" aria-pressed="${ok.has(objK(t))}"><span class="mq-box" aria-hidden="true">✓</span><span>${esc(t)}</span></button></li>`).join('')}</ul>
-     ${srcTxt?`<p class="small muted" style="margin:0">${esc(srcTxt)}</p>`:''}`
+    <p class="small muted" style="margin:0">D'abord ses objectifs traités, à apprendre. Ensuite, tes QCM de la fac.</p></div>`;
+  const fill=n&&miss.length?otFillHTML(id, U, miss, n):'';
+  const s1=`<section class="panel stack" id="mqO"><div class="section-title"><h3 style="margin:0">1. Tes objectifs traités${n?` <span class="small muted">· ${n}</span>`:''}</h3>${n?`<button class="btn btn-ghost" data-act="org-open" data-id="${id}">Organigramme</button>`:''}</div>
+    ${n?`<p class="small" style="margin:0">Chaque objectif, puis sa réponse tirée de la leçon. Apprends-les.</p>
+     ${miss.length===n?fill:''}${otListHTML(id, L, m)}${miss.length<n?fill:''}
+     ${loose>0?`<p class="small muted" style="margin:0">${loose>1?loose+' autres cartes de cette leçon ne sont rattachées':"1 autre carte de cette leçon n'est rattachée"} à aucun de ces objectifs : <button class="btn-link" data-act="fiche-open" data-id="${id}">Ma fiche</button></p>`:''}
+     ${OB_SRC[O.src]?`<p class="small muted" style="margin:0">${esc(OB_SRC[O.src])}</p>`:''}`
     :`<p class="small" style="margin:0">L'appli n'a pas les objectifs de cette leçon. Recopie ceux de ton cours (souvent au début, ou sur la première diapo) : ce sont eux que tes QCM interrogent.</p>`}
-    ${edit}
-    ${p.od?`<p class="small" style="margin:0"><strong>Objectifs faits ✓</strong>${n&&miss.length?' · à revoir : '+esc(miss.slice(0,3).join(' ; '))+(miss.length>3?'…':''):''}</p>${n?`<button class="btn btn-soft" data-act="mq-drill" data-id="${id}"${miss.length?' data-only="1"':''}>${mqRevLabel(miss.length)}</button>`:''}`
-     :`<button class="btn ${allOk||!n?'btn-primary':'btn-soft'}" id="mqOd" data-act="mq-od">${mqOdLabel(allOk)}</button>`}
+    ${obEditHTML(id, O, !n)}
+    ${p.od?`<p class="small ok-txt" style="margin:0"><strong>Objectifs appris le ${esc(fmtShort(new Date(p.od)))} ✓</strong></p>`
+     :`<button class="btn btn-primary" id="mqOd" data-act="mq-od">J'ai appris mes objectifs</button>`}
    </section>`;
   const nq=lessonQcms(id).length;
   const s2=`<section class="panel stack${UI.mqFocus==='qcm'?' mq-hi':''}" id="mqQ"><h3 style="margin:0">2. Tes QCM de la fac</h3>
@@ -8342,56 +8419,46 @@ function mqSheet(){
     <div class="chips" role="group" aria-label="Ton score aux QCM">${[20,40,60,80,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
     ${p.qd?`<p class="small" style="margin:0"><strong>QCM faits le ${esc(fmtShort(new Date(p.qd)))}${p.qs!=null?' · '+p.qs+'&nbsp;%':''}</strong>${p.qs!=null&&p.qs<60?'. Revois les objectifs où tu as fait des erreurs, puis refais les QCM ratés.':p.qs!=null&&p.qs>=80?'. Bravo !':''}</p>`
      :`<button class="btn-link" data-act="mq-qd">Faits, sans noter de score</button>`}
-    ${p.qd&&p.qs!=null&&p.qs<60&&n?`<button class="btn btn-soft" data-act="mq-drill" data-id="${id}"${miss.length?' data-only="1"':''}>${mqRevLabel(miss.length)}</button>`:''}
+    ${p.qd&&p.qs!=null&&p.qs<60&&n?`<button class="btn btn-soft" data-act="mq-rev">Revoir mes objectifs traités</button>`:''}
     ${p.qd&&p.qs!=null&&p.qs>=80&&st===2?`<button class="btn btn-soft" data-act="set-status" data-id="${id}" data-s="3">Marquer « Maîtrisé »</button>`:''}
     <p class="small muted" style="margin:0">Pas de QCM de la fac sur cette leçon&nbsp;? ${nq?`<button class="btn-link" data-act="qnow-go" data-id="${id}">QCM de l'appli (${nq})</button> ou `:''}<button class="btn-link" data-act="qnow-ai" data-id="${id}">QCM préparés par Claude</button></p>
    </section>`;
   return top+head+s1+s2+(fl?`<button class="btn ${p.qd?'btn-primary btn-lg':'btn-ghost'}" data-act="flow-next">Continuer ma journée</button>`:`<button class="btn btn-ghost" data-act="sheet-back">${p.qd?'Fermer':'Plus tard'}</button>`);
 }
-function mqSync(id){ // coches, compteur et boutons mis à jour sans redessiner la feuille
-  const O=chapObjs(id), ok=new Set(mqOf(id).ok||[]), n=O.list.length, nk=O.list.filter(t=>ok.has(objK(t))).length, allOk=n>0&&nk===n;
-  const cnt=$('#mqCnt'); if(cnt) cnt.textContent='· '+nk+' sur '+n;
-  const od=$('#mqOd'); if(od){ od.textContent=mqOdLabel(allOk); od.className='btn '+(allOk?'btn-primary':'btn-soft'); }
-  const dr=$('#mqDr'); if(dr){ dr.textContent=mqDrLabel(n, nk); dr.className='btn '+(allOk?'btn-soft':'btn-primary'); if(nk&&!allOk) dr.dataset.only='1'; else delete dr.dataset.only; }
-  return {n, nk, allOk};
-}
-function mqFocusGo(){ requestAnimationFrame(()=>{ const el=$('#mqQ'); if(el) el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth', block:'start'}); UI.mqFocus=null; }); }
-// Réciter ses objectifs un par un : l'objectif, ta réponse de mémoire, la réponse de tes cartes, puis « Je savais » ou « À revoir »
-function mqDrillStart(id, only){
-  const O=chapObjs(id), ok=new Set(mqOf(id).ok||[]);
-  let idx=O.list.map((t,i)=>i); if(only){ const r=idx.filter(i=>!ok.has(objK(O.list[i]))); if(r.length) idx=r; }
-  if(!idx.length) return false;
-  UI.mqd={id, idx, i:0, show:false, res:{}}; openSheet(mqDrillSheet); return true;
-}
-function mqDrillSheet(){
-  const D=UI.mqd, id=D&&D.id, c=CH[id], top=sheetTop('Réciter mes objectifs'); if(!c) return top+'<p>Leçon introuvable.</p>';
-  const O=chapObjs(id), n=D.idx.length;
-  if(D.i>=n){ // bilan
-    const ts=D.idx.map(i=>O.list[i]).filter(Boolean), miss=ts.filter(t=>D.res[objK(t)]===0), good=ts.length-miss.length;
-    return top+`<div class="mq-prog" aria-hidden="true"><i style="width:100%"></i></div>
-     <section class="panel stack mq-card" style="text-align:center"><p class="eyebrow" style="margin:0">${esc(c.title)}</p><p class="score">${good}<small> / ${ts.length}</small></p>
-      <p style="margin:0"><strong>${good===ts.length?(ts.length>1?'Tous ces objectifs sont sus.':'Objectif su.'):plural(good,'objectif su','objectifs sus')+' sur '+ts.length+'.'}</strong></p></section>
-     ${miss.length?`<section class="panel stack"><h3 style="margin:0">À revoir · ${miss.length}</h3><ul class="obj-miss">${miss.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
-       <button class="btn btn-soft" data-act="mq-drill" data-id="${id}" data-only="1">${mqRevLabel(miss.length)}</button></section>`:''}
-     <button class="btn btn-primary btn-lg" data-act="mq-drill-end">Passer à tes QCM</button>`;
+const mqGo = sel => requestAnimationFrame(()=>{ const el=$(sel); if(el) el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth', block:'start'}); });
+function mqFocusGo(){ mqGo('#mqQ'); requestAnimationFrame(()=>{ UI.mqFocus=null; }); }
+// Organigramme de la leçon, comme une carte mentale : la leçon, ses objectifs, puis les points clés de leurs réponses
+const orgSplit = t => String(t||'').split(/\s+;\s+/).map(x=>x.trim()).filter(Boolean);
+function orgParse(back){ // « **Rubrique** : … » et les listes « - … » deviennent des branches, le reste des feuilles
+  const out=[]; let cur=null;
+  for(const raw of String(back||'').split(/\r?\n/)){ const l=raw.trim(); let m; if(!l) continue;
+    if((m=l.match(/^#{1,4}\s+(.+)/))){ out.push(cur={t:m[1], h:1, c:[]}); continue; }
+    if((m=l.match(/^(?:[-•*]|\d{1,2}[.)])\s+(.+)/))){ (cur?cur.c:out).push({t:m[1], c:[]}); continue; }
+    if((m=l.match(/^\*\*([^*]{1,80}?)\*\*\s*:\s*(.*)$/)||l.match(/^\*\*([^*]{1,80}?)\s*:\s*\*\*\s*(.*)$/))){ out.push(cur={t:m[1], h:1, c:orgSplit(m[2]).map(t=>({t, c:[]}))}); continue; }
+    cur=null; out.push({t:l, c:[]});
   }
-  const t=O.list[D.idx[D.i]]||'', cards=objCardMap(O.list, Object.values(S.cards).filter(x=>x.chap===id && !x.tmp && !x.suspended))[D.idx[D.i]]||[], {L}=ficheCards(id);
-  return top+`<div class="mq-prog" role="progressbar" aria-label="Objectifs récités" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${D.i}"><i style="width:${Math.round(D.i/n*100)}%"></i></div>
-    <p class="eyebrow" style="margin:0">Objectif ${D.i+1} sur ${n} · ${esc(c.title)}</p>
-    <section class="panel stack mq-card"><p class="mq-q">${esc(t)}</p>
-      <p class="small muted" style="margin:0">Réponds de mémoire, à voix haute ou par écrit, sans regarder. Puis dis-toi honnêtement si tu savais.</p>
-      ${cards.length?(D.show?`<ol class="fiche-l mq-rep">${cards.map(x=>ficheItem(x,L)).join('')}</ol>`:`<button class="btn btn-soft" data-act="mq-drill-show">Voir la réponse de mes cartes${cards.length>1?' ('+cards.length+')':''}</button>`):''}
-    </section>
-    <div class="row mq-ans"><button class="btn btn-lg mq-ko" style="flex:1" data-act="mq-drill-ans" data-v="0">À revoir</button><button class="btn btn-lg btn-primary" style="flex:1" data-act="mq-drill-ans" data-v="1">Je savais</button></div>
-    ${D.i?`<button class="btn btn-ghost" data-act="mq-drill-prev">Objectif précédent</button>`:''}`;
+  return out;
 }
-function mqChapPanel(id){ // sur la page de la leçon : où tu en es
-  const st=statusOf(id), p=mqOf(id), s=mqState(id), O=chapObjs(id), ok=new Set(p.ok||[]), nk=O.list.filter(t=>ok.has(objK(t))).length;
-  const li=(n, cur, done, t, sub)=>`<li class="mq-st${done?' ok':cur?' cur':''}"><span class="mq-n" aria-hidden="true">${done?'✓':n}</span><span class="mq-t"><strong>${t}</strong><span class="small muted">${esc(sub)}</span></span></li>`;
-  return `<section class="panel stack"><h3 style="margin:0">Objectifs, puis tes QCM</h3>
-    ${st<2?`<p class="small muted" style="margin:0">Une fois la leçon apprise : ses objectifs d'abord, ensuite tes QCM de la fac.</p>`:''}
-    <ol class="mq-steps">${li(1, st>=2&&s===0, s>0, 'Tes objectifs', O.list.length?nk+' sur '+O.list.length+' sus':'à recopier depuis ton cours')}${li(2, s===1, s===2, 'Tes QCM de la fac', p.qd?'faits le '+fmtShort(new Date(p.qd))+(p.qs!=null?' · '+p.qs+' %':''):'après les objectifs')}</ol>
-    <button class="btn ${st>=2&&s<2?'btn-primary':'btn-soft'}" data-act="mq-open" data-id="${id}">${s===0?(st>=2?'Commencer par les objectifs':'Voir les objectifs'):s===1?'Passer à tes QCM':'Revoir objectifs et QCM'}</button></section>`;
+function orgCard(c){ // les branches d'une carte
+  if(c.type==='qcm') return (c.choices||[]).filter((x,i)=>(c.answer||[]).includes(i)).map(t=>({t:String(t), c:[]}));
+  if(c.type==='cloze') return [{t:String(c.front||'').replace(/\{\{(.+?)\}\}/g,'**$1**'), c:[]}];
+  return orgParse(c.back);
+}
+const orgNode = x => `<li><span class="org-n${x.h?' org-h':''}">${inline(esc(x.t))}</span>${x.c&&x.c.length?`<ul class="org-c">${x.c.map(orgNode).join('')}</ul>`:''}</li>`;
+function orgSheet(){
+  const id=UI.orgId, c=CH[id], top=sheetTop('Organigramme'); if(!c) return top+'<p>Leçon introuvable.</p>';
+  const O=chapObjs(id), L=O.list, n=L.length;
+  const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2>
+    <p class="small muted" style="margin:0">La leçon d'un coup d'œil : ses objectifs, puis les points clés de leurs réponses. Touche un objectif pour le replier ou le déplier.</p></div>`;
+  if(!n) return top+head+`<section class="panel stack"><p style="margin:0">L'organigramme se fait à partir des objectifs de la leçon : recopie d'abord ceux de ton cours.</p><button class="btn btn-primary" data-act="mq-open" data-id="${id}">Écrire les objectifs</button></section><button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
+  const m=otMap(id, L), {L:lv}=ficheCards(id), miss=m.filter(x=>!x.length).length;
+  const tree=L.map((t,i)=>{ const cs=otSort(m[i]), kids=cs.length===1?orgCard(cs[0]):cs.map(x=>x.type==='cloze'?orgCard(x)[0]:{t:plain(x.front), h:1, c:orgCard(x)});
+    return `<li class="org-o o${i%4}"><details open><summary class="org-n org-l1"><span class="org-k" aria-hidden="true">${i+1}</span><span>${esc(t)}</span></summary>
+      <ul class="org-c">${kids.length?kids.map(orgNode).join(''):'<li><span class="org-n org-none">Pas encore traité</span></li>'}</ul></details></li>`; }).join('');
+  return top+head+`<div class="row"><button class="btn btn-soft" style="flex:1" data-act="org-fold">Tout replier</button><button class="btn btn-soft" style="flex:1" data-act="mq-open" data-id="${id}">Objectifs traités</button></div>
+    <section class="panel org" id="orgT"><div class="org-root">${esc(c.title)}</div><ul class="org-c org-top">${tree}</ul></section>
+    ${miss?`<p class="small muted" style="margin:0">${miss>1?miss+' objectifs ne sont pas encore traités':"1 objectif n'est pas encore traité"} : ${miss>1?'traite-les':'traite-le'} dans « Objectifs traités » pour voir ${miss>1?'leurs':'ses'} branches.</p>`:''}
+    <button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
 }
 // ---------- Accueil « tableau de bord » : maquettes A (Néon nuit), B (Sahel nuit) et C (Clair) ----------
 const XI = {
