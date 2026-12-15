@@ -32,6 +32,8 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
 ## Cours et examens
 
 - **Cours → un cours** : documents de cours (tout type de fichier, gardé sur l'appareil), notes, cartes.
+- **Leçon apprise** : ses objectifs d'abord (à cocher quand tu sais y répondre de mémoire), puis tes QCM de la fac,
+  faits sur tes propres documents ; tu notes ton score. L'accueil et la cloche te disent quelles leçons il te reste à faire.
 - **Cours → une matière → Examens**, ou **Accueil → Mes examens** : ajouter une épreuve datée
   (fichier ou photos). Questions et corrigé repérés automatiquement, modifiables.
 - **Faire l'examen** : chronomètre (durée limite facultative), liste des questions pour naviguer,
