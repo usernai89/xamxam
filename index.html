@@ -957,6 +957,14 @@ h3.cyc{font-size:1.0625rem;margin:6px 0 0;padding-bottom:4px;border-bottom:1px s
 .menu svg:first-child{width:24px;height:24px}
 .menu .t{font-weight:700;line-height:1.3}
 .menu .d{display:block;font-weight:400;font-size:0.8125rem;color:var(--muted);margin-top:2px}
+.sh-got{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.sh-got li{display:flex;align-items:center;gap:8px;min-width:0}
+.sh-n{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.sh-got .muted{font-size:0.8125rem;flex:none}
+.sh-txt{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--muted)}
+.sh-dot{width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);box-sizing:border-box;justify-self:center}
+.sh-how button[aria-checked="true"] .sh-dot{border-color:var(--accent);background:radial-gradient(circle,var(--accent) 0 38%,transparent 44%)}
+.sh-how button[aria-checked="true"] .t{color:var(--accent)}
 
 /* Réglages */
 .swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
@@ -2088,7 +2096,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 91; // à changer avec VERSION dans sw.js
+const APP_VER = 92; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3808,7 +3816,7 @@ function docImportPanel(){
    <label class="field">Leçon${exam?' <span class="field-hint">Facultatif.</span>':''}<select data-input="imp2-chap">${scopeOptions(m.chap||'',true)}</select></label>
    ${exam?`<label class="field">Année ou session <span class="field-hint">Ex. 2023, 2022 rattrapage…</span><input type="text" data-input="imp2-year" value="${esc(m.year)}" placeholder="2023"></label>`:''}`}
    <div class="row"><button class="btn btn-soft" style="flex:1" data-act="imp-file" ${m.busy?'disabled':''}>${I.plus} Fichier</button><button class="btn btn-soft" style="flex:1" data-act="imp-photo" ${m.busy?'disabled':''}>${I.img} Photos</button></div>
-   <p class="small muted">PDF, Word (.docx), PowerPoint (.pptx) ou texte. Pour un sujet sur papier : prends-le en photo, page par page.</p>`;
+   <p class="small muted">PDF, Word (.docx), PowerPoint (.pptx) ou texte. Pour un sujet sur papier : prends-le en photo, page par page.${PWA&&/Android/i.test(navigator.userAgent)?' Depuis WhatsApp, Drive ou tes fichiers : touche « Partager », puis XamXam.':''}</p>`;
   if(m.busy) html+=`<div class="notice">${esc(m.msg||'Lecture en cours…')} <span class="mono" id="impProg"></span></div>`;
   else {
     if(m.msg) html+=`<div class="notice">${esc(m.msg)}</div>`;
@@ -4323,7 +4331,75 @@ function importShare(d){
 async function handleSharedLaunch(){
   if(!/[?&]shared=1/.test(location.search)) return;
   try{ history.replaceState(null,'',location.pathname); }catch{}
-  try{ const c=await caches.open('xamxam-share'); const r=await c.match('shared-file'); if(!r) return; const text=await r.text(); await c.delete('shared-file'); importBackup(text); }catch{ toast("Impossible d'ouvrir le fichier partagé."); }
+  try{ const c=await caches.open('xamxam-share'), mr=await c.match('shared-meta');
+    if(mr){ const meta=await mr.json(), files=[];
+      for(let i=0;i<(meta.files||[]).length;i++){ const r=await c.match('shared-file-'+i); if(!r) continue; const b=await r.blob(), f=meta.files[i]||{}; files.push(new File([b], String(f.name||'Fichier '+(i+1)), {type:f.type||b.type||''})); }
+      for(const k of await c.keys()) await c.delete(k);
+      shareIn({title:meta.title, text:meta.text, url:meta.url, files}); return; }
+    const r=await c.match('shared-file'); if(!r) return; const text=await r.text(); await c.delete('shared-file'); importBackup(text); // partagé avec l'ancienne version de l'appli
+  }catch{ toast("Impossible d'ouvrir ce qui a été partagé."); }
+}
+// ---------- Partager vers XamXam : depuis WhatsApp, Drive ou tes fichiers, un PDF, des photos, un texte. Tu choisis la matière, la leçon et ce que tu en fais ----------
+const SH_HOW=[
+  ['doc', 'Mon cours, le fichier', "Rangé dans la leçon : il s'ouvre sans internet, et l'appli relève ses objectifs."],
+  ['text', 'Mon cours, le texte', "L'appli lit le texte, même sur des photos : tu le ranges dans tes notes, ou Claude en fait des cartes."],
+  ['qcm', 'QCM ou QROC de la fac', "Annale, fascicule, TD : les questions deviennent des cartes, avec le corrigé s'il y en a un."]];
+const shKind = f => fileKind(f.name, f.type);
+function shGuess(src){ // la leçon (sinon la matière) dont les mots rares sont dans le nom du fichier ou le début du texte
+  const W=x=>[...new Set(fold(x).replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w.length>=3))], got=new Set(W(src)); if(!got.size) return {};
+  const pick=(items, words)=>{ const df={}, ws=items.map(x=>{ const w=words(x); w.forEach(t=>df[t]=(df[t]||0)+1); return w; }); let b=-1, bs=0, s2=0;
+    items.forEach((x,i)=>{ const sc=ws[i].filter(t=>got.has(t)).reduce((a,t)=>a+Math.log(1+items.length/df[t]),0); if(sc>bs){ s2=bs; bs=sc; b=i; } else if(sc>s2) s2=sc; });
+    return b>=0 && bs>s2 && bs>=Math.log(1+items.length/3)?items[b]:null; };
+  const mods=myScopeMods(), mine=new Set(mods.map(m=>m.id));
+  const c=pick(allChapters().filter(x=>mine.has(x.mod)), x=>W(x.title).filter(w=>w.length>=4)); if(c) return {chap:c.id, mod:c.mod};
+  const m=pick(mods, x=>W([x.id, x.name, x.short, ...x.allSubs.map(u=>u.id+' '+u.name)].join(' '))); return m?{mod:m.id}:{};
+}
+function shareIn(p){
+  const files=(p.files||[]).filter(f=>f&&f.size).slice(0,20), t=String(p.text||'').trim(), ti=String(p.title||'').trim(), u=String(p.url||'').trim();
+  if(files.length===1 && (/\.json$/i.test(files[0].name)||files[0].type==='application/json')){ files[0].text().then(importBackup).catch(()=>toast("Impossible d'ouvrir le fichier partagé.")); return; } // sauvegarde, questions d'un camarade
+  const text=[ti&&!files.length&&!t.includes(ti)?ti:'', t, u&&!t.includes(u)?u:''].filter(Boolean).join('\n');
+  if(!files.length && !text){ toast('Rien à importer dans ce partage.'); return; }
+  const g=shGuess(files.map(f=>f.name.replace(/\.[a-z0-9]+$/i,'')).join(' ')+' '+ti+' '+text.slice(0,300)), last=CH[S.prefs.shChap]?S.prefs.shChap:'';
+  const mods=myScopeMods(), mod=g.mod||(last?CH[last].mod:MODS[S.prefs.shMod]?S.prefs.shMod:(mods[0]||{}).id||'');
+  const chap=g.chap||(last&&CH[last].mod===mod?last:'');
+  let how=S.prefs.shHow||'doc'; if(how==='doc'&&!files.length) how='text';
+  UI.share={files, text, mod, chap, how, guessed:!!g.chap}; UI.sheetStack=[]; openSheet(shareSheet);
+}
+function shChapOptions(mod, sel, how){ const m=MODS[mod]; if(!m) return '';
+  return `<option value="" ${!sel?'selected':''}>${how==='qcm'?'Toute la matière : un sujet d\'examen':'Choisis la leçon…'}</option>`+m.allSubs.filter(x=>x.all.length).map(x=>{ const o=x.all.map(c=>`<option value="${c.id}" ${sel===c.id?'selected':''}>${esc(c.title)}</option>`).join('');
+    return m.allSubs.length>1?`<optgroup label="${esc(x.name)}">${o}</optgroup>`:o; }).join(''); }
+function shareSheet(){
+  const u=UI.share; if(!u) return sheetTop('Partagé vers XamXam')+'<p class="muted">Rien à importer.</p>';
+  const canText=u.files.some(f=>DOC_TK.has(shKind(f))||shKind(f)==='img')||!!u.text, hows=SH_HOW.filter(([k])=>k==='doc'?u.files.length>0:canText);
+  if(!hows.some(([k])=>k===u.how)) u.how=(hows[0]||[''])[0];
+  const mods=myScopeMods(); if(!mods.some(m=>m.id===u.mod)) u.mod=(mods[0]||{}).id||'';
+  const got=u.files.length?`<ul class="sh-got">${u.files.slice(0,6).map(f=>`<li><span class="badge">${fileIcon(shKind(f))}</span><span class="sh-n">${esc(f.name)}</span><span class="muted">${fmtSize(f.size)}</span></li>`).join('')}${u.files.length>6?`<li class="muted">et ${u.files.length-6} de plus</li>`:''}</ul>`
+    :`<p class="sh-txt">${esc(u.text.slice(0,280))}${u.text.length>280?'…':''}</p>`;
+  const drive=!u.files.length&&/(?:drive|docs)\.google\.com/.test(u.text);
+  const go={doc:'Ranger dans la leçon', text:'Lire le texte', qcm:u.chap?'Trouver les questions':"Créer l'examen de la matière"}[u.how]||'Continuer';
+  return sheetTop('Partagé vers XamXam')+`<section class="panel stack"><p class="eyebrow" style="margin:0">Reçu</p>${got}
+    ${drive?`<p class="small muted" style="margin:0">C'est un lien du Drive. Pour importer le fichier lui-même : dans Drive, touche ⋮ puis « Envoyer une copie », et choisis XamXam.</p>`:''}</section>
+   <section class="panel stack"><h3 style="margin:0">1. La matière</h3>
+    <label class="field">Matière<select data-input="sh-mod">${mods.map(m=>`<option value="${m.id}" ${u.mod===m.id?'selected':''}>${esc(m.name)}${m.lvl!==myLvl()?' ('+esc(m.lvl)+')':''}</option>`).join('')}</select></label>
+    <label class="field">Leçon<select data-input="sh-chap">${shChapOptions(u.mod, u.chap, u.how)}</select></label>
+    ${u.guessed&&u.chap?`<p class="small muted" style="margin:0">Trouvée d'après ${u.files.length?'le nom du fichier':'le texte'}. Change-la si besoin.</p>`:''}</section>
+   <section class="panel stack"><h3 style="margin:0">2. Ce que tu en fais</h3>
+    <div class="menu sh-how" role="radiogroup" aria-label="Ce que tu en fais">${hows.map(([k,t,dsc])=>`<button role="radio" aria-checked="${u.how===k}" data-act="sh-how" data-k="${k}"><span class="sh-dot" aria-hidden="true"></span><span><span class="t">${t}</span><span class="d">${dsc}</span></span><span></span></button>`).join('')}</div></section>
+   <button class="btn btn-primary btn-lg" data-act="sh-go">${go}</button>`;
+}
+async function shGo(){
+  const u=UI.share; if(!u) return; const chap=CH[u.chap]?u.chap:'';
+  if(u.how!=='qcm' && !chap){ toast('Choisis la leçon.'); const el=$('[data-input="sh-chap"]'); if(el) el.focus(); return; }
+  S.prefs.shHow=u.how; S.prefs.shMod=u.mod; if(chap) S.prefs.shChap=chap; savePrefs();
+  const docs=u.files.filter(f=>DOC_TK.has(shKind(f))), imgs=u.files.filter(f=>shKind(f)==='img'); UI.share=null;
+  if(u.how==='doc'){ UI.sheetStack=[]; UI.chapId=chap; openSheet(()=>chapterSheet(UI.chapId)); await addDocs(chap, u.files); return; } // le fichier, dans la leçon
+  const m=UI.imp; UI.sheetStack=[]; paintSheet();
+  if(u.how==='qcm' && !chap) startExamImport(u.mod); // un sujet d'examen de toute la matière
+  else { resetImpDoc(); m.target=''; m.editId=null; m.kind=u.how==='qcm'?'exam':'lesson'; m.chap=chap; m.year=''; UI.tab='new'; UI.newTab='import'; window.scrollTo(0,0); render(); }
+  if(docs.length) await readDocFile(docs[0]);
+  else if(imgs.length) await runOcr('photos', imgs);
+  else { m.text=cleanText(u.text).slice(0,IMP_MAX); if(m.kind==='exam') m.items=parseExam(m.text); impRefresh(); }
+  if(docs.length>1) toast('Un fichier à la fois : « '+docs[0].name+' » est lu. Partage les autres ensuite.', 4200);
 }
 
 // ---------- Drive de la promo ----------
@@ -5768,6 +5844,8 @@ document.addEventListener('click', async e=>{
     case 'qnow-go': { const ids=lessonQcms(d.id).map(c=>c.id); if(!ids.length) break; UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+d.id, {ids, qnow:true}); break; }
     case 'qnow-ai': antMode('qcm'); antOpen(d.id); break;
     case 'qroc-ai': antMode('qroc'); antOpen(d.id); break; // QROC préparées par Claude, rien n'est enregistré
+    case 'sh-how': if(UI.share){ UI.share.how=d.k; paintSheet(true); } break;
+    case 'sh-go': shGo(); break;
     case 'qroc-go': { const ids=lessonQrocs(d.id).map(c=>c.id); if(!ids.length) break; const stack=UI.sheetStack.slice(); // tes QROC : les questions de tes objectifs traités
       UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
       startSession('list', 'c:'+d.id, {ids, ordered:true, qroc:d.id}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
@@ -6020,6 +6098,8 @@ document.addEventListener('change', async e=>{
     case 'gen-chap': UI.gen.chap=el.value; rerender(); break;
     case 'imp-chap': UI.impChap=el.value; break;
     case 'imp2-chap': UI.imp.chap=el.value; break;
+    case 'sh-mod': if(UI.share){ UI.share.mod=el.value; UI.share.chap=''; UI.share.guessed=false; paintSheet(true); } break;
+    case 'sh-chap': if(UI.share){ UI.share.chap=el.value; UI.share.guessed=false; paintSheet(true); } break;
     case 'imp2-keep': UI.imp.items[+d.i].off=!el.checked; impRefresh(); break;
     case 'ex-dur': { const e=S.exams[UI.examId]; if(e){ e.dur=+el.value||0; e.t=now(); saveExams(); } break; }
     case 'gen-hint': UI.gen.hint=el.checked; break;

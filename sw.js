@@ -1,6 +1,6 @@
 // XamXam : fonctionnement hors ligne.
 // Changer VERSION à chaque mise à jour de l'appli pour rafraîchir le cache.
-const VERSION = 'xamxam-v91';
+const VERSION = 'xamxam-v92';
 // Ces caches-là sont gardés d'une version à l'autre : les bibliothèques (lecture des PDF et des photos, environ 10 Mo)
 // et les polices ne sont pas retéléchargées à chaque mise à jour.
 const LIB = 'xamxam-lib-1', FONTS = 'xamxam-fonts-1', SHARE = 'xamxam-share', LESSONS = 'xamxam-internat-2';
@@ -50,12 +50,19 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   // L'appli Aplomb (dossier aplomb/) a son propre fonctionnement hors ligne : on n'y touche pas.
   if (url.origin === self.location.origin && url.pathname.includes('/aplomb/')) return;
-  // Fichier partagé vers XamXam (WhatsApp → Partager → XamXam) : on le garde, puis on ouvre l'appli.
+  // Partagé vers XamXam depuis une autre appli (WhatsApp, Drive, Fichiers…) : fichiers, texte ou lien.
+  // On les garde, puis on ouvre l'appli, qui demande la matière, la leçon et ce qu'il faut en faire.
   if (req.method === 'POST' && url.pathname.endsWith('/share-target')) {
     e.respondWith((async () => {
       try {
-        const fd = await req.formData(); const f = fd.get('file');
-        if (f) { const c = await caches.open(SHARE); await c.put('shared-file', new Response(f)); }
+        const fd = await req.formData();
+        const files = fd.getAll('file').filter(f => f && typeof f === 'object' && f.size > 0).slice(0, 20);
+        const c = await caches.open(SHARE);
+        for (const k of await c.keys()) await c.delete(k);
+        for (let i = 0; i < files.length; i++) await c.put('shared-file-' + i, new Response(files[i]));
+        const meta = { at: Date.now(), title: String(fd.get('title') || ''), text: String(fd.get('text') || ''), url: String(fd.get('url') || ''),
+          files: files.map((f, i) => ({ name: f.name || ('Fichier ' + (i + 1)), type: f.type || '' })) };
+        await c.put('shared-meta', new Response(JSON.stringify(meta), { headers: { 'Content-Type': 'application/json' } }));
       } catch (err) {}
       return Response.redirect(new URL('./?shared=1', self.registration.scope).href, 303);
     })());
