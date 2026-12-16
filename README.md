@@ -46,6 +46,17 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   on zoome avec deux doigts ou les boutons. Une fois les objectifs appris : tes QCM de la fac, faits sur tes propres documents ; tu touches ton score. En sémiologie, l'examen pose des QROC :
   l'appli te fait répondre par écrit aux questions de tes objectifs traités, corrige élément par élément et note ton score
   (ou QROC de la promo, des années passées, ou QROC préparées par Claude, sans rien enregistrer).
+- **Carte de cours** : dans la liste d'une matière, toucher une leçon l'ouvre sur place : ses objectifs (traités ou non),
+  ses QCM (score de la fac, QCM de l'appli, QCM par Claude) et ses QROC, puis « Ouvrir la leçon ».
+- **Mes erreurs** (Réviser, Accueil, Moi) : chaque question ratée, en séance, en QCM, en QROC ou à un examen, y reste
+  jusqu'à ce que tu la réussisses un autre jour, ou que tu touches « Je la sais ». « Refaire mes erreurs », par matière
+  ou par jour. Après un entraînement (rien n'est enregistré), « Garder les ratées » les y met.
+- **Fin de séance** : l'anneau de réussite se remplit, l'objectif du jour avance, des récompenses (sans faute,
+  série de jours, erreurs corrigées, records) ; confettis au-dessus de 80 %. Rien ne bouge si les animations sont coupées.
+- **Mon calendrier** (la date sur l'accueil) : chaque jour de révision du mois ; un jour touché montre les cartes, la réussite,
+  le temps, les leçons travaillées, les QCM de la fac notés, les examens et les erreurs du jour. Série actuelle et meilleure série.
+- **Réussite par matière** (Accueil) : le pourcentage de réponses justes dans chaque matière, la note moyenne
+  de tes QCM de la fac, les leçons apprises et les erreurs ; une matière touchée montre ses leçons, de la plus faible à la plus forte.
 - **Cours → une matière → Examens**, ou **Accueil → Mes examens** : ajouter une épreuve datée
   (fichier ou photos). Questions et corrigé repérés automatiquement, modifiables.
 - **Faire l'examen** : chronomètre (durée limite facultative), liste des questions pour naviguer,

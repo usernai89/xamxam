@@ -484,6 +484,92 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .mm-none .btn-link{min-height:0;padding:0;font-style:normal}
 .mm-rl{font-style:italic;color:var(--muted)}
 @media (prefers-reduced-motion: reduce){.mq-hi{animation:none}}
+/* v93 : fin de séance animée, calendrier, cartes de cours, Mes erreurs, réussite par matière */
+.dn-ring{position:relative;width:136px;height:136px;align-self:center}
+.dn-ring svg{width:136px;height:136px;display:block}
+.dn-bg{fill:none;stroke:var(--surface2);stroke-width:10}
+.dn-fg{fill:none;stroke:var(--accent2);stroke-width:10;stroke-linecap:round;transition:stroke-dashoffset 1.1s cubic-bezier(.2,.7,.2,1)}
+.dn-ring.ok .dn-fg{stroke:var(--good)}
+.dn-ring.ko .dn-fg{stroke:var(--hard)}
+.dn-ring>span{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+.dn-ring strong{font-family:var(--font-display);font-size:2.1rem;line-height:1;font-variant-numeric:tabular-nums}
+.dn-ring strong b{font-weight:inherit}
+.dn-ring small{font-size:.75rem;color:var(--muted)}
+.dn-rw{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.dn-b{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);font-weight:700;font-size:.875rem;animation:dnPop .5s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes dnPop{from{opacity:0;transform:scale(.5) translateY(6px)}to{opacity:1;transform:none}}
+.dn-day{display:flex;flex-direction:column;gap:7px;text-align:left;padding:11px 13px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface)}
+.dn-track{height:8px;border-radius:4px;background:var(--surface2);overflow:hidden}
+.dn-track i{display:block;height:100%;border-radius:4px;background:var(--good);transition:width 1s cubic-bezier(.2,.7,.2,1) .25s}
+.dn-conf{position:fixed;inset:0;pointer-events:none;z-index:45;overflow:hidden}
+.dn-conf i{position:absolute;top:-14px;width:8px;height:13px;border-radius:2px;animation:dnFall 2s cubic-bezier(.25,.6,.45,1) both}
+@keyframes dnFall{from{transform:translate(0,0) rotate(0)}to{transform:translate(var(--dx),105vh) rotate(calc(var(--r) + 600deg))}}
+.cal-h{display:flex;align-items:center;gap:8px}
+.cal-h h2{flex:1;margin:0;text-align:center;font-size:1.25rem}
+.cal-h .icon-btn{margin:0}
+.cal-h .icon-btn svg{width:22px;height:22px}
+.cal-h .icon-btn:disabled{opacity:.3}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.cal-w{font-size:.75rem;font-weight:700;color:var(--muted);text-align:center}
+.cal-d{position:relative;aspect-ratio:1;min-height:38px;padding:0;border:0;border-radius:10px;background:var(--surface2);color:var(--fg);font:inherit;font-weight:700;font-size:.875rem;font-variant-numeric:tabular-nums}
+.cal-d.l1{background:var(--a28)}
+.cal-d.l2{background:var(--a55)}
+.cal-d.l3{background:var(--a78);color:var(--accent-ink)}
+.cal-d.l4{background:var(--accent);color:var(--accent-ink)}
+.cal-d.td{outline:2px solid var(--accent2);outline-offset:1px}
+.cal-d.sel{box-shadow:inset 0 0 0 3px var(--accent2)}
+.cal-d:disabled{background:transparent;color:var(--muted);opacity:.45}
+.cal-d.q::after{content:'';position:absolute;left:50%;bottom:4px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--good)}
+.legend i.cal-qdot{width:8px;height:8px;border-radius:50%;background:var(--good)}
+.lrow{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border:0;border-top:1px solid var(--line);background:var(--surface);color:var(--fg);text-align:left;font:inherit}
+.lrow>svg{flex:none;width:18px;height:18px;color:var(--muted)}
+.lrow .btn{min-height:40px;flex:none}
+.listbox>.chap-c:first-child>.chap{border-top:0}
+.chap.chap-xp{grid-template-columns:1.9em 1fr auto 18px}
+.chap-ch{display:grid;place-items:center;color:var(--muted)}
+.chap-ch svg{width:18px;height:18px;transition:transform .2s}
+.chap-c.open>.chap{background:var(--surface2)}
+.chap-c.open .chap-ch svg{transform:rotate(180deg)}
+.cc{display:flex;flex-direction:column;gap:10px;padding:4px 16px 16px;background:var(--surface2);animation:ccIn .22s ease-out}
+@keyframes ccIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.cc-b{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:var(--r-sm);background:var(--surface);border:1px solid var(--line)}
+.cc-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.cc-h .small{text-align:right}
+.cc-ob{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:4px;font-size:.9375rem;line-height:1.4;color:var(--muted)}
+.cc-ob li.ok{color:var(--fg)}
+.cc-ob li.ok::marker{color:var(--good);font-weight:700}
+.cc-row{display:flex;flex-wrap:wrap;gap:8px}
+.cc-row .btn{flex:1 1 auto;white-space:nowrap;padding:0 14px}
+.cc .btn{min-height:44px}
+.err-it>summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:12px 14px}
+.err-it>summary::-webkit-details-marker{display:none}
+.err-it+.err-it{border-top:1px solid var(--line)}
+.err-q{font-weight:700;line-height:1.4}
+.err-m{font-size:.8125rem;color:var(--muted)}
+.err-it[open]>summary{background:var(--surface2)}
+.err-a{display:flex;flex-direction:column;gap:10px;padding:4px 14px 14px;background:var(--surface2)}
+.err-ch{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.err-ch li{display:flex;gap:8px;align-items:baseline;padding:8px 10px;border-radius:var(--r-sm);background:var(--surface);border:1px solid var(--line)}
+.err-ch li.ok{border-color:var(--good);box-shadow:inset 3px 0 0 var(--good)}
+.err-ch li b{flex:none}
+.err-a .btn{min-height:44px}
+.rsm{display:flex;flex-direction:column;gap:6px;width:100%;padding:12px 14px;border:0;border-top:1px solid var(--line);background:var(--surface);color:var(--fg);text-align:left;font:inherit}
+.rsm-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.rsm-h strong{min-width:0}
+.rsm-p{flex:none;font-variant-numeric:tabular-nums;font-size:1.0625rem}
+.rsm-p.ok{color:var(--good)}
+.rsm-p.mid{color:var(--hard)}
+.rsm-p.ko{color:var(--bad)}
+.rsm-bar{height:8px;border-radius:4px;background:var(--surface2);overflow:hidden}
+.rsm-bar i{display:block;height:100%;border-radius:4px;background:var(--muted)}
+.rsm-bar i.ok{background:var(--good)}
+.rsm-bar i.mid{background:var(--hard)}
+.rsm-bar i.ko{background:var(--bad)}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.duo .btn{min-width:0;padding:0 10px}
+.me-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:16px}
+.xh-cal{font-family:inherit;color:var(--fg);cursor:pointer;line-height:inherit}
+@media (prefers-reduced-motion: reduce){.dn-b,.cc{animation:none}.dn-fg,.dn-track i,.chap-ch svg{transition:none}.dn-conf{display:none}}
 .redo-sample{border-left:3px solid var(--line);padding-left:10px}
 .clist .lvl-h{margin:10px 0 2px;font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .clist .lvl-h:first-child{margin-top:0}
@@ -1526,7 +1612,7 @@ const FONTS = {
  jakarta:{name:'Moderne', css:"'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"},
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
-const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', eng:'Anglais médical', cas:'Cas cliniques', img:"Analyse d'images", exo:'Exercices de calcul', edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
+const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', eng:'Anglais médical', cas:'Cas cliniques', img:"Analyse d'images", exo:'Exercices de calcul', edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
 const DEFAULT_PREFS = {t:0, name:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
@@ -1796,6 +1882,7 @@ function mergeData(inc){
     for(const [k,v] of Object.entries(days)){ const l=S.stats.days[k]; if(!l){ S.stats.days[k]=v; fromInc.docs.add('stats'); continue; }
       const m={r:Math.max(l.r||0,v.r||0), ok:Math.max(l.ok||0,v.ok||0), n:Math.max(l.n||0,v.n||0), ms:Math.max(l.ms||0,v.ms||0)};
       const mm={...(l.m||{})}; for(const [a,b] of Object.entries(v.m||{})) mm[a]=Math.max(mm[a]||0,b); if(Object.keys(mm).length) m.m=mm;
+      const cc={...(l.c||{})}; for(const [a,b] of Object.entries(v.c||{})){ const x=cc[a]||[0,0]; cc[a]=[Math.max(+x[0]||0, +(b&&b[0])||0), Math.max(+x[1]||0, +(b&&b[1])||0)]; } if(Object.keys(cc).length) m.c=cc;
       if(m.r!==(l.r||0)||m.ms!==(l.ms||0)||m.n!==(l.n||0)) fromInc.docs.add('stats');
       if(m.r!==(v.r||0)||m.ms!==(v.ms||0)||m.n!==(v.n||0)) toInc.docs.add('stats');
       S.stats.days[k]=m; }
@@ -1823,9 +1910,11 @@ function saveNote(chapId, text){
   clearTimeout(noteTimers[chapId]); noteTimers[chapId]=setTimeout(()=>cloudPut('notes/'+chapId, 100), 1200);
 }
 function savePrefs(){ S.prefs.t=now(); saveLocal(); cloudPut('prefs', 1200); }
-function logReview(ok, isNew, ms, mod){
+function logReview(ok, isNew, ms, mod, chap){
   const k=dayKey(); const d=S.stats.days[k]||{r:0,ok:0,n:0,ms:0};
-  d.r++; if(ok) d.ok++; if(isNew) d.n++; d.ms+=Math.min(ms, 120000); if(mod){ d.m=d.m||{}; d.m[mod]=(d.m[mod]||0)+1; } S.stats.days[k]=d; saveLocal(); cloudPut('stats', 4000);
+  d.r++; if(ok) d.ok++; if(isNew) d.n++; d.ms+=Math.min(ms, 120000); if(mod){ d.m=d.m||{}; d.m[mod]=(d.m[mod]||0)+1; }
+  if(chap){ d.c=d.c||{}; const x=(d.c[chap]||[0,0]).slice(); x[0]++; if(ok) x[1]++; d.c[chap]=x; } // réussite par leçon : [réponses, justes]
+  S.stats.days[k]=d; saveLocal(); cloudPut('stats', 4000);
 }
 function newCard(fields){
   return {id:uid('c'), chap:'', type:'qa', front:'', back:'', hint:'', img:'', imgSide:'front', choices:[], answer:[], example:false, suspended:false,
@@ -2039,6 +2128,9 @@ function ensureHome(){
   if((S.prefs.homeV||0)<4){ // une fois : accueil allégé ; les autres blocs restent activables dans Moi → Ma page d'accueil
     const on=['hero','next','todo','learn','goal'];
     h.length=0; on.forEach(k=>h.push([k,1])); for(const k of Object.keys(HOME_SECTIONS)) if(!on.includes(k)) h.push([k,0]); S.prefs.homeV=4; }
+  if((S.prefs.homeV||0)<5){ // une fois : la réussite par matière arrive sur l'accueil, après les leçons à apprendre
+    const j=h.findIndex(r=>r[0]==='reussite'), row=j>=0?h.splice(j,1)[0]:['reussite',1]; row[1]=1;
+    const p=Math.max(h.findIndex(r=>r[0]==='learn'), h.findIndex(r=>r[0]==='todo')); h.splice(p>=0?p+1:h.length, 0, row); S.prefs.homeV=5; }
   S.prefs.home=h.filter(r=>HOME_SECTIONS[r[0]]);
 }
 function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
@@ -2096,7 +2188,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 92; // à changer avec VERSION dans sw.js
+const APP_VER = 93; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2637,7 +2729,7 @@ function render(){
 function rerender(){ UI.keepScroll=true; render(); }
 function sideFootHTML(){ const ex=examDate(), n=daysUntil(ex.date);
   return `<button class="side-card" data-act="plan-open"><span class="eyebrow">Examens${ex.set?'':' · date estimée'}</span><b>${n>0?'J-'+n:n===0?"Aujourd'hui":'Passés'}</b><span class="small muted">${esc(fmtShort(ex.date))} · mon programme</span></button>
-   <button class="side-card" data-act="tab" data-tab="me"><span class="row" style="gap:6px;flex-wrap:nowrap;align-items:center">${I.flame}<b class="mono" style="font-size:1.25rem">${streak()}</b><span class="small muted">jour${streak()>1?'s':''} de suite</span></span></button>`; }
+   <button class="side-card" data-act="cal-open"><span class="row" style="gap:6px;flex-wrap:nowrap;align-items:center">${I.flame}<b class="mono" style="font-size:1.25rem">${streak()}</b><span class="small muted">jour${streak()>1?'s':''} de suite</span></span></button>`; }
 function updateDueDot(){ try{ bellSync(); }catch{} const c=counts('all'); const n=c.rev+c.lrn+c.nw; const d=$('#dueDot'); if(!d) return; d.hidden=!n; d.textContent=n>99?'99+':n; }
 
 // ---------- Vue : Accueil ----------
@@ -2653,7 +2745,7 @@ function viewHome(){
   return html;
 }
 function homeSection(k){
-  const dash={hero:dashHero, next:dashNext, glob:dashGlobal, tiles:dashTiles, day:dashDay, mix:dashMix, goal:dashGoal, today:dashToday, countdown:dashExam, todo:dashTodo, learn:dashLearn, stats:dashStats, resume:dashResume, weak:dashWeak, train:dashTrain}[k]; if(dash) return dash();
+  const dash={hero:dashHero, next:dashNext, glob:dashGlobal, tiles:dashTiles, day:dashDay, mix:dashMix, goal:dashGoal, today:dashToday, countdown:dashExam, todo:dashTodo, learn:dashLearn, reussite:dashReussite, stats:dashStats, resume:dashResume, weak:dashWeak, train:dashTrain}[k]; if(dash) return dash();
   if(k==='today'){
     const c=counts('all'); const total=Object.keys(S.cards).length;
     if(!total) return `<section class="today"><p class="eyebrow">Pour commencer</p><h2>Ouvre tes cours</h2>
@@ -2897,6 +2989,7 @@ function viewRev(){
     <div class="row" style="flex-wrap:nowrap"><button class="btn btn-line" style="flex:1" data-act="bl-open">${I.exam} Examen blanc</button><button class="btn btn-line" style="flex:1" data-act="plan-open">${I.clock} Mon programme</button></div>
     <div class="stack" style="gap:6px"><span class="small muted">Pour les questions et les cartes à trous, je réponds :</span>${ansModesHTML()}</div>
    </section>
+   ${errPanelHTML()}
    ${r.mode==='srs'?forecastHTML():''}
    <section class="panel"><div class="section-title"><h3>Mes cartes</h3><div class="row" style="gap:4px"><button class="btn btn-ghost" data-act="share-scope">Partager</button><button class="btn btn-ghost" data-act="edit-card">${I.plus} Nouvelle</button></div></div>
     ${Object.values(S.cards).some(redoPending)?`<button class="btn btn-soft" style="width:100%;margin-bottom:8px" data-act="redo-open">Refaire mes cartes avec les nouvelles règles</button>`:''}
@@ -2994,9 +3087,10 @@ function viewMe(){
   const hasEx=all.some(c=>c.example);
   return `<header class="stack" style="gap:4px"><p class="eyebrow">Statistiques, réglages, sauvegarde</p><h1>Moi</h1></header>
   <section class="panel"><h3>Statistiques</h3>
-   <div class="kv"><span>Série actuelle</span><b>${plural(streak(),'jour')}</b><span>Réussite sur 30 jours</span><b>${r30?Math.round(ok30/r30*100)+' %':'–'}</b>
+   <div class="kv"><span>Série actuelle</span><b>${plural(streak(),'jour')}</b><span>Meilleure série</span><b>${plural(bestStreak(),'jour')}</b><span>Réussite sur 30 jours</span><b>${r30?Math.round(ok30/r30*100)+' %':'–'}</b>
    <span>Cartes revues sur 30 jours</span><b>${r30}</b><span>Temps total de révision</span><b>${Math.floor(ms/HOUR)} h ${pad(Math.round(ms%HOUR/MIN))}</b>
    <span>Nouvelles</span><b>${st.new}</b><span>En apprentissage</span><b>${st.lrn}</b><span>Jeunes (moins de 21 j)</span><b>${st.young}</b><span>Mûres (21 j et plus)</span><b>${st.mature}</b>${st.susp?`<span>Suspendues</span><b>${st.susp}</b>`:''}${st.wait?`<span>En attente (leçon pas encore apprise)</span><b>${st.wait}</b>`:''}</div>
+   <div class="me-links"><button class="btn btn-soft" data-act="cal-open">Mon calendrier</button><button class="btn btn-soft" data-act="dash-open">Réussite par matière</button><button class="btn btn-soft" data-act="err-open">Mes erreurs${(n=>n?' · '+n:'')(errCards().length)}</button></div>
    <h3 style="margin-top:16px;font-size:0.9375rem">Cartes à revoir les 7 prochains jours</h3>
    <div class="fbars" style="margin-top:8px">${fc.map((n,i)=>{ const d=new Date(dayStart()+(i+1)*DAY); return `<span class="muted">${esc(fmtD(d,{weekday:'short',day:'numeric'}))}</span><span class="track"><i style="width:${n/fmax*100}%"></i></span><b class="mono">${n}</b>`; }).join('')}</div>
   </section>
@@ -3175,7 +3269,7 @@ function startSession(mode, scope, opt){
     if(mode==='recent'){ const lim=t-7*DAY; cards=cards.filter(c=>(c.created||0)>lim); }
     if(mode==='list'){ const ids=new Set(opt.ids||[]); cards=Object.values(S.cards).filter(c=>ids.has(c.id)&&!c.tmp&&!c.suspended&&inScope(c,scope)); } // liste choisie : même les cartes en attente (rien n'est programmé)
     queue=(mode==='list'&&opt.ordered)?(ok=>(opt.ids||[]).filter(id=>ok.has(id)))(new Set(cards.map(c=>c.id))):byLvl(shuffle(cards.slice())).map(x=>x.id); // liste ordonnée : l'ordre choisi (général → détail)
-    SESS={mode, scope, queue, later:[], done:0, ok:0, start:t, shown:0, total:queue.length, missed:[], seen:new Set()}; if(opt.qnow) SESS.qnow=true;
+    SESS={mode, scope, queue, later:[], done:0, ok:0, start:t, shown:0, total:queue.length, missed:[], seen:new Set()}; if(opt.qnow) SESS.qnow=true; if(opt.errs) SESS.errs=true;
     if(opt.qroc||opt.write){ if(opt.qroc) SESS.qroc=opt.qroc; else SESS.qrocRe=true; if((S.prefs.ans||'flip')==='flip') SESS.ans='write'; } // QROC : on répond par écrit
   }
   if(!SESS.queue.length && !SESS.later.length){ toast('Rien à réviser dans cette sélection.'); SESS=null; return; }
@@ -3234,7 +3328,7 @@ function paintSession(anim){
     : needCheck(c, cur) ? `<p class="small muted" style="margin:0;text-align:center">${cur.aiBusy?'Claude corrige ta réponse…':'Touche les éléments en gris pour dire si tu les avais, puis valide : XamXam classe la carte.'}</p><button class="btn btn-primary btn-lg" data-act="ans-validate">Valider ma correction</button><button class="btn-link" data-act="grade-manual">Choisir moi-même</button>`
     : ansSugg(gradeButtons(c), cur);
   const tot=Math.max(s.done+1, s.done+(s.mode==='srs'?r.nw+r.lrn+r.rev:r.n));
-  const where=[s.tmp?'Test de la leçon, rien n\'est enregistré':s.qnow?'QCM de la leçon':s.qroc?'QROC de la leçon':s.qrocRe?'QROC ratées':({srs:'Révisions du jour', recent:'Cartes de la semaine', cram:'Bachotage', hard:'Cartes difficiles', list:'Révision ciblée'}[s.mode]||'Révision'), s.scope&&s.scope!=='all'?scopeLabel(s.scope):'', 'carte '+(s.done+1)+' sur '+tot].filter(Boolean).join(' · ');
+  const where=[s.tmp?'Test de la leçon, rien n\'est enregistré':s.qnow?'QCM de la leçon':s.qroc?'QROC de la leçon':s.qrocRe?'QROC ratées':s.errs?'Mes erreurs':({srs:'Révisions du jour', recent:'Cartes de la semaine', cram:'Bachotage', hard:'Cartes difficiles', list:'Révision ciblée'}[s.mode]||'Révision'), s.scope&&s.scope!=='all'?scopeLabel(s.scope):'', 'carte '+(s.done+1)+' sur '+tot].filter(Boolean).join(' · ');
   const kind=c.type==='qcm'?'QCM':c.type==='cloze'?'Texte à trous':c.img?'Image à identifier':am?'Question à rédiger':'Question';
   $('#sessIn').innerHTML=`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Quitter la révision">${I.x}</button><div class="sess-bar"><i style="width:${prog}%"></i></div>${counter}${s.undo?'<button class="icon-btn" data-act="sess-undo" aria-label="Annuler la dernière note" title="Annuler la dernière note" style="font-size:1.25rem">↶</button>':''}</div>
    <p class="sess-where">${esc(where)}</p>
@@ -3292,19 +3386,59 @@ function reveal(){
 function grade(g){
   const s=SESS, cur=s.cur, c=S.cards[cur.id]; if(!c) return nextCard();
   const ms=now()-cur.t0; const wasNew=c.srs.state==='new';
-  s.undo={id:c.id, srs:clone(c.srs), queue:s.queue.slice(), later:s.later.slice(), done:s.done, ok:s.ok, missed:s.missed.slice(), day:S.stats.days[dayKey()]?clone(S.stats.days[dayKey()]):null, cur:{...cur, picked:new Set(cur.picked)}};
+  s.undo={id:c.id, srs:clone(c.srs), err:c.err?clone(c.err):null, eI:s.errIds?new Set(s.errIds):null, eF:s.errFix?new Set(s.errFix):null, queue:s.queue.slice(), later:s.later.slice(), done:s.done, ok:s.ok, missed:s.missed.slice(), day:S.stats.days[dayKey()]?clone(S.stats.days[dayKey()]):null, cur:{...cur, picked:new Set(cur.picked)}};
   s.done++; if(g>=3) s.ok++; if(s.qroc) (s.qa1=s.qa1||new Set()).add(c.id);
+  const ch=CH[c.chap]?c.chap:'', em=!c.tmp&&!cur.disc&&errMark(s, c, g); // une carte nouvelle, découverte, n'est pas une erreur
   if(s.mode==='srs'){
     c.srs=nextSrs(c.srs,g); saveCard(c,{fast:true});
     if(g===1) s.missed.push(c.id);
     if(isLearning(c)) s.later.push(c.id);
-    logReview(g>=3, wasNew, ms, CH[c.chap]&&CH[c.chap].mod);
+    logReview(g>=3, wasNew, ms, CH[c.chap]&&CH[c.chap].mod, ch);
   } else {
-    if(!c.tmp) logReview(g>=3, false, ms, CH[c.chap]&&CH[c.chap].mod);
+    if(em) saveCard(c,{fast:true});
+    if(!c.tmp) logReview(g>=3, false, ms, CH[c.chap]&&CH[c.chap].mod, ch);
     if(g===1){ s.missed.push(c.id); const pos=Math.min(s.queue.length, 3+Math.floor(Math.random()*4)); s.queue.splice(pos,0,c.id); }
   }
   updateDueDot(); nextCard();
 }
+function errMark(s, c, g){ // « Mes erreurs » : une question ratée y reste jusqu'à ce que tu la réussisses un autre jour
+  if(g===1){ c.err={n:((c.err&&c.err.n)||0)+1, t:now()}; (s.errIds=s.errIds||new Set()).add(c.id); if(s.errFix) s.errFix.delete(c.id); return true; }
+  if(g>=3 && c.err){ if(dayKey(c.err.t)!==dayKey()){ delete c.err; (s.errFix=s.errFix||new Set()).add(c.id); } else c.err.ok=1; return true; }
+  return false;
+}
+// ---------- Fin de séance : l'anneau se remplit, le score monte, les récompenses arrivent ----------
+function ringHTML(p, lbl){ const R=52, C=2*Math.PI*R, cls=p>=80?'ok':p>=60?'mid':'ko';
+  return `<div class="dn-ring ${cls}" role="img" aria-label="${p} % ${esc(lbl)}"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="${R}" class="dn-bg"/><circle cx="60" cy="60" r="${R}" class="dn-fg" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${(C*(1-p/100)).toFixed(1)}" transform="rotate(-90 60 60)"/></svg><span aria-hidden="true"><strong><b data-to="${p}">${p}</b>%</strong><small>${esc(lbl)}</small></span></div>`; }
+function doneRewards(s, pct, qn, qs){ // petites récompenses de fin de séance
+  const out=[], n=qn||s.done, sc=qn?qs:pct, st=streak(), d=S.stats.days[dayKey()]||{}, c=counts('all');
+  if(n>=5 && sc===100) out.push(['🎯','Sans faute']); else if(n>=5 && sc>=80) out.push(['⭐','Très bien']);
+  if(st>=2) out.push(['🔥', plural(st,'jour')+' de suite'+(st>=3&&st>=bestStreak()?' : record':'')]);
+  if(s.mode==='srs' && !(c.rev+c.lrn+c.nw)) out.push(['✅','Révisions du jour faites']);
+  const tot=Object.values(S.stats.days).reduce((a,v)=>a+(v.r||0),0), M=[100,500,1000,2000,5000,10000].filter(m=>tot-s.done<m && tot>=m).pop();
+  if(M) out.push(['🎉', M.toLocaleString('fr-FR')+' cartes revues']);
+  const prev=Math.max(0,...Object.entries(S.stats.days).filter(([k])=>k!==dayKey()).map(([,v])=>v.r||0));
+  if(prev>=20 && (d.r||0)>prev && (d.r||0)-s.done<=prev) out.push(['🏆','Record : '+plural(d.r,'carte')+" aujourd'hui"]);
+  const f=s.errFix?s.errFix.size:0; if(f) out.push(['🧹', plural(f,'erreur corrigée','erreurs corrigées')]);
+  return out.length?`<div class="dn-rw">${out.slice(0,4).map(([e,t],i)=>`<span class="dn-b" style="animation-delay:${(0.45+i*0.15).toFixed(2)}s"><span aria-hidden="true">${e}</span>${esc(t)}</span>`).join('')}</div>`:'';
+}
+function dayBarHTML(){ const t=S.stats.days[dayKey()]||{}, c=counts('all'), done=t.r||0, goal=done+c.rev+c.lrn+c.nw; if(!goal) return '';
+  return `<div class="dn-day"><span class="spread small"><span>Objectif du jour</span><b>${done} / ${plural(goal,'carte')}</b></span><span class="dn-track"><i style="width:${Math.round(100*done/goal)}%"></i></span></div>`; }
+function errKeptHTML(s){ const n=s.errIds?[...s.errIds].filter(id=>S.cards[id]&&S.cards[id].err).length:0;
+  return n?`<button class="btn btn-ghost" data-act="err-open">${n>1?n+' questions ratées gardées':'1 question ratée gardée'} dans « Mes erreurs »</button>`:''; }
+function doneFx(big){ // la fin de séance s'anime ; confettis si c'est très bien
+  const root=$('#sessIn'); if(!root) return; haptic();
+  if(S.prefs.anim==='none' || matchMedia('(prefers-reduced-motion: reduce)').matches){ root.querySelectorAll('.dn-b').forEach(b=>{ b.style.animation='none'; }); return; }
+  const fg=root.querySelector('.dn-fg'), num=root.querySelector('.dn-ring b[data-to]'), bar=root.querySelector('.dn-track i');
+  if(fg){ const off=fg.getAttribute('stroke-dashoffset'); fg.style.transition='none'; fg.style.strokeDashoffset=fg.getAttribute('stroke-dasharray'); fg.getBoundingClientRect(); fg.style.transition=''; requestAnimationFrame(()=>{ fg.style.strokeDashoffset=off; }); }
+  if(bar){ const w=bar.style.width; bar.style.transition='none'; bar.style.width='0'; bar.getBoundingClientRect(); bar.style.transition=''; requestAnimationFrame(()=>{ bar.style.width=w; }); }
+  if(num){ const to=+num.dataset.to||0, t0=performance.now(); num.textContent='0';
+    const step=t=>{ const k=Math.min(1,Math.max(0,(t-t0)/1000)); num.textContent=Math.round(to*(1-Math.pow(1-k,3))); if(k<1 && num.isConnected) requestAnimationFrame(step); }; requestAnimationFrame(step); }
+  if(big) confetti();
+}
+function confetti(){ const box=document.createElement('div'); box.className='dn-conf'; box.setAttribute('aria-hidden','true');
+  const col=['var(--good)','var(--accent2)','var(--hard)','var(--easy)','var(--bad)']; let h='';
+  for(let i=0;i<36;i++) h+=`<i style="left:${(Math.random()*100).toFixed(1)}%;background:${col[i%col.length]};animation-delay:${(Math.random()*0.5).toFixed(2)}s;animation-duration:${(1.6+Math.random()*1.2).toFixed(2)}s;--dx:${Math.round(Math.random()*140-70)}px;--r:${Math.round(Math.random()*360)}deg"></i>`;
+  box.innerHTML=h; document.body.appendChild(box); setTimeout(()=>box.remove(), 3600); }
 function sessionDone(){
   if(SESS&&SESS.tmp){ antDone(); return; }
   if(typeof gsSchedule==='function' && GS.token && GS.gist){ clearTimeout(GS.timer); GS.timer=setTimeout(()=>gsSync(false), 800); }
@@ -3317,11 +3451,12 @@ function sessionDone(){
   const a=dayStart()+DAY, tomorrow=Object.values(S.cards).filter(x=>isLive(x)&&x.srs.state!=='new'&&x.srs.due>=a&&x.srs.due<a+DAY).length;
   const more=(s.timeUp||s.serie)&&left>0;
   const FL=flowDoneHTML(s); $('#sessIn').innerHTML=(h=>FL?h.replace(/btn btn-primary btn-lg/g,'btn').replace('<!--flow-->',FL):h)(`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Fermer">${I.x}</button><div class="sess-bar"><i style="width:100%"></i></div></div>
-   <div class="done"><svg viewBox="0 0 24 24" style="width:56px;height:56px;align-self:center;color:var(--good)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
-   <h1>${s.timeUp?`${s.minutes} minutes : c'est fait`:s.serie?'Série terminée':'Session terminée'}</h1>
-   <div class="count-grid"><div class="count"><span class="eyebrow">${qn?'QROC':'Cartes'}</span><span class="num">${qn||s.done}</span></div><div class="count"><span class="eyebrow">Réussite</span><span class="num">${qn?qs:pct}<small>%</small></span></div></div>
-   <p class="muted">${plural(mins,'minute')} · ${plural(streak(),'jour')} de suite · demain : ${plural(tomorrow,'carte')}</p>
+   <div class="done">${ringHTML(qn?qs:pct, qn?'du premier coup':'de réussite')}
+   <h1>${s.timeUp?`${s.minutes} minutes : c'est fait`:s.serie?'Série terminée':s.errs?'Erreurs refaites':'Session terminée'}</h1>
+   <p class="muted" style="margin:0">${qn?qn+' QROC':plural(s.done,'carte')} · ${plural(mins,'minute')} · demain : ${plural(tomorrow,'carte')}</p>
+   ${doneRewards(s, pct, qn, qs)}
    ${qn?`<p class="notice" style="margin:0">Score noté : ${qs}&nbsp;%, les QROC justes du premier coup.${qs<60?' Revois les objectifs où tu as fait des erreurs.':qs>=80?' Bravo !':''}</p>`:''}
+   ${dayBarHTML()}${errKeptHTML(s)}
    <!--flow-->
    ${more?`<p>Il reste ${plural(left,'carte')} pour aujourd'hui. Tu peux t'arrêter ici : ce que tu as fait compte.</p>
      <button class="btn btn-primary btn-lg" data-act="sess-close">Terminer</button>
@@ -3330,7 +3465,7 @@ function sessionDone(){
    ${missed.length?`<button class="btn" data-act="start-missed">${s.qroc||s.qrocRe?'Refaire '+(missed.length>1?'les '+missed.length+' QROC ratées':'la QROC ratée'):'Revoir '+(missed.length>1?'les '+missed.length+' cartes ratées':'la carte ratée')}</button>`:''}
    ${s.mode==='srs'&&!more?`<button class="btn" data-act="start" data-mode="cram" data-scope="${esc(s.scope)}">Bachoter cette sélection</button>`:''}
    </div>`);
-  SESS.cur=null; SESS.finished=true;
+  SESS.cur=null; SESS.finished=true; requestAnimationFrame(()=>doneFx((qn?qs:pct)>=80 && (qn||s.done)>=5));
 }
 function closeSession(){ recStop(); const tmp=SESS&&SESS.tmp, stack=SESS&&SESS.stack; $('#session').hidden=true; document.body.style.overflow=''; SESS=null; if(tmp) antPurge(); flushAll(); rerender(); histSync(); if(stack&&stack.length){ UI.sheetStack=stack; paintSheet(true); } }
 
@@ -4094,7 +4229,10 @@ function exrFinish(){
   paintSheet();
   if(AI.sample) exrAiGrade();
 }
-function exrUpdate(){ const e=S.exams[EXR.examId]; const {s,t}=exrScore(); EXR.attempt.score=s; EXR.attempt.total=t; if(e.kind==='blanc') EXR.attempt.byChap=exrByChap(); e.t=now(); saveExams(); }
+function exrUpdate(){ const e=S.exams[EXR.examId]; const {s,t}=exrScore(); EXR.attempt.score=s; EXR.attempt.total=t; if(e.kind==='blanc') EXR.attempt.byChap=exrByChap(); exrWrongKeep(e); e.t=now(); saveExams(); }
+function exrWrongKeep(e){ // « Mes erreurs » : les questions fausses de l'examen restent jusqu'à ce que tu les réussisses
+  const W=exrWrong(), R=EXR.idx.filter((_,k)=>qState(k)===true), set=new Set(EXR.partial?(e.wrong||[]):[]);
+  R.forEach(i=>set.delete(i)); W.forEach(i=>set.add(i)); e.wrong=[...set].filter(i=>e.items[i]).sort((a,b)=>a-b); }
 function examResultSheet(){
   const e=S.exams[EXR.examId], items=exrItems(); const {s,t}=exrScore();
   const pending=items.filter((_,k)=>qState(k)===null).length; const wrong=exrWrong();
@@ -5502,9 +5640,9 @@ function stBar(p){ const w=i=>p.n?p.st[i]/p.n*100:0; return `<span class="bar" r
 // matières proposées dans les listes de choix : celles de mon année, plus celles où j'ai déjà des cartes
 function myScopeMods(){ const set=new Set(modsOf(myLvl(),0).map(m=>m.id)); for(const c of Object.values(S.cards)){ const ch=CH[c.chap]; if(ch) set.add(ch.mod); } return ALLMODS.filter(m=>set.has(m.id)); }
 function chapMetaMaps(){ const cc={}, dc={}; for(const c of Object.values(S.cards)) cc[c.chap]=(cc[c.chap]||0)+1; for(const d of Object.values(S.docs)) dc[d.chap]=(dc[d.chap]||0)+1; return {cc, dc}; }
-function chapRow(c, K, path){ const st=statusOf(c.id), n=K.cc[c.id]||0;
+function chapRow(c, K, path){ const st=statusOf(c.id), n=K.cc[c.id]||0, open=UI.chOpen===c.id;
   const meta=[path?esc(MODS[c.mod].short+' › '+SUBS[c.sub].name):'', n?plural(n,'carte'):'', S.notes[c.id]&&S.notes[c.id].text?'notes':'', K.dc[c.id]?plural(K.dc[c.id],'document'):'', L3INT[c.id]?'internat':''].filter(Boolean).join(' · ');
-  return `<button class="chap" data-act="chap" data-id="${c.id}"><span class="chap-n">${pad(c.n)}</span><span class="chap-t">${esc(c.title)}${meta?`<span class="chap-meta">${meta}</span>`:''}</span><span class="pill s${st}">${STATUS[st]}</span></button>`; }
+  return `<div class="chap-c${open?' open':''}"><button class="chap chap-xp" data-act="chap-x" data-id="${c.id}" aria-expanded="${open}"><span class="chap-n">${pad(c.n)}</span><span class="chap-t">${esc(c.title)}${meta?`<span class="chap-meta">${meta}</span>`:''}</span><span class="pill s${st}">${STATUS[st]}</span><span class="chap-ch" aria-hidden="true">${I.down}</span></button>${open?chapCardHTML(c.id):''}</div>`; }
 function cahierCard(m, preview){ const p=progOf(modChaps(m)), ns=m.allSubs.length; const tag=preview?'div':'button';
   return `<${tag} class="cahier" ${preview?'':`data-act="mod-open" data-id="${m.id}"`} style="${cov(m.color)}">
    <span class="cahier-top"><span>Matière${ns>1?' · '+ns+' parties':''}</span>${I.chev}</span>
@@ -5753,7 +5891,7 @@ document.addEventListener('click', async e=>{
     case 'pwa-install': if(installEvt){ installEvt.prompt(); try{ await installEvt.userChoice; }catch{} installEvt=null; rerender(); } break;
     case 'tab': if(UI.sheetStack.length){ audStop(); UI.sheetStack=[]; paintSheet(); } UI.tab=d.tab; lsSet('xamxam.tab',d.tab); window.scrollTo(0,0); render(); break;
     case 'week': openSheet(weekSheet); break;
-    case 'heat': toast(fmtShort(parseDate(d.k))+' : '+plural(+d.r,'carte')); break;
+    case 'heat': calOpen(d.k); break;
     case 'goto-mod': goMod(d.mod); break;
     case 'goto-subs': { const sub=d.subs.split(',')[0]; if(SUBS[sub]) goMod(SUBS[sub].mod, sub); break; }
     case 'progf': UI.progFilter=d.f; rerender(); break;
@@ -5803,7 +5941,7 @@ document.addEventListener('click', async e=>{
     case 'fiche-test': { const F=UI.fiche; if(!F||!CH[F.id]) break; const {all, L}=ficheCards(F.id), ids=ficheOrder(all.filter(c=>L(c)<=F.lv), L).map(c=>c.id); if(!ids.length) break;
       UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+F.id, {ids, ordered:true}); break; }
     case 'mq-open': case 'qnow-open': { if(!CH[d.id]) break; const ss=UI.sheetStack; if(ss.length>1 && ss[ss.length-2]===mqSheet && UI.mqId===d.id){ closeSheet(); break; } // déjà ouverte juste derrière : on y revient
-      UI.mqId=d.id; UI.mq=null; if(mqState(d.id)===1) UI.mqFocus='qcm'; openSheet(mqSheet); if(UI.mqFocus) mqFocusGo(); break; }
+      UI.mqId=d.id; UI.mq=null; if(mqState(d.id)===1||d.f==='qcm') UI.mqFocus='qcm'; openSheet(mqSheet); if(UI.mqFocus) mqFocusGo(); break; }
     case 'mq-all': UI.mqAll=!UI.mqAll; rerender(); break;
     case 'ob-all': UI.obAll=d.id; paintSheet(true); break;
     case 'org-open': { if(!CH[d.id]) break; const o=d.o!=null&&d.o!==''?+d.o:null, ss=UI.sheetStack;
@@ -5841,11 +5979,29 @@ document.addEventListener('click', async e=>{
     case 'fb-open': UI.fb={id:d.id, lv:[1,2,3].includes(+d.lv)?+d.lv:1, text:'', res:null}; openSheet(fbSheet); break;
     case 'fb-check': { const F=UI.fb; if(!F) break; const t=$('#fbText'); if(t) F.text=t.value; if(!String(F.text||'').trim()){ toast("Écris d'abord ce dont tu te souviens."); break; } fbCheck(); paintSheet(); break; }
     case 'fb-again': if(UI.fb){ UI.fb.res=null; UI.fb.text=''; paintSheet(); } break;
-    case 'qnow-go': { const ids=lessonQcms(d.id).map(c=>c.id); if(!ids.length) break; UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+d.id, {ids, qnow:true}); break; }
+    case 'qnow-go': { const ids=lessonQcms(d.id).map(c=>c.id); if(!ids.length) break; const stack=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+d.id, {ids, qnow:true}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
     case 'qnow-ai': antMode('qcm'); antOpen(d.id); break;
     case 'qroc-ai': antMode('qroc'); antOpen(d.id); break; // QROC préparées par Claude, rien n'est enregistré
     case 'sh-how': if(UI.share){ UI.share.how=d.k; paintSheet(true); } break;
     case 'sh-go': shGo(); break;
+    case 'chap-x': { const inS=!!a.closest('#sheet'); UI.chOpen=UI.chOpen===d.id?'':d.id; if(inS) paintSheet(true); else rerender(); // la carte du cours s'ouvre sur place
+      if(UI.chOpen) requestAnimationFrame(()=>{ const el=(inS?$('#sheet'):document).querySelector('.chap-c.open'); if(el) el.scrollIntoView({block:'nearest', behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); }); break; }
+    case 'cal-open': calOpen(d.k); break;
+    case 'cal-day': if(UI.cal){ UI.cal.k=d.k; paintSheet(true); const el=$('#calDay'); if(el) el.scrollIntoView({block:'nearest'}); } break;
+    case 'cal-prev': case 'cal-next': if(UI.cal){ const dt=new Date(UI.cal.y, UI.cal.m+(act==='cal-next'?1:-1), 1); UI.cal.y=dt.getFullYear(); UI.cal.m=dt.getMonth(); paintSheet(true); } break;
+    case 'dash-open': { const mid=d.id||''; openSheet(()=>dashSheet(mid)); break; }
+    case 'err-open': { if(SESS&&SESS.finished) closeSession(); UI.errMod=d.mod||''; const ss=UI.sheetStack; if(ss[ss.length-1]===errSheet) paintSheet(true); else openSheet(errSheet); break; }
+    case 'err-mod': UI.errMod=d.m||''; paintSheet(true); break;
+    case 'err-del': { const c=S.cards[d.id]; if(c&&c.err){ delete c.err; saveCard(c,{fast:true}); } paintSheet(true); rerender(); toast('Retirée de « Mes erreurs ».', 1800); break; }
+    case 'err-go': { const modOf=c=>CH[c.chap]?CH[c.chap].mod:'_'; let L=errCards(); if(d.mod) L=L.filter(c=>modOf(c)===d.mod); if(d.day) L=L.filter(c=>dayKey(c.err.t)===d.day);
+      if(!L.length){ toast('Aucune erreur à refaire ici.'); break; } const stack=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
+      startSession('list', 'all', {ids:L.map(c=>c.id), errs:true}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
+    case 'err-exam': { const e=S.exams[d.id], w=e?(e.wrong||[]).filter(i=>e.items[i]):[]; if(!w.length) break;
+      if(EXR&&!EXR.done&&EXR.examId!==d.id&&exrLive(EXR.examId)){ toast("Un examen est en cours : termine-le d'abord.", 3000); break; } UI.examId=d.id; exrStart(d.id, w); break; }
+    case 'ant-keep': { const s=SESS, l=s&&s.antMissed; if(!l||!l.length||!CH[ANT.chap]||s.antKept) break; let n=0; // l'entraînement ne garde rien, sauf ce que tu demandes : tes ratées
+      for(const r of l){ const c=Object.values(S.cards).find(x=>x&&!x.tmp&&x.chap===ANT.chap&&x.front===r.front)||newCard({chap:ANT.chap, type:r.type, front:r.front, back:r.back||'', hint:r.hint||'', obj:r.obj||'', lvl:r.lvl||0, choices:r.choices||[], answer:r.answer||[]});
+        c.err={n:((c.err&&c.err.n)||0)+1, t:now()}; saveCard(c); n++; }
+      s.antKept=true; updateDueDot(); a.disabled=true; a.textContent=(n>1?n+' questions gardées':'1 question gardée')+' dans « Mes erreurs »'; toast('Gardées dans « Mes erreurs » et dans les cartes de la leçon.', 3000); break; }
     case 'qroc-go': { const ids=lessonQrocs(d.id).map(c=>c.id); if(!ids.length) break; const stack=UI.sheetStack.slice(); // tes QROC : les questions de tes objectifs traités
       UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
       startSession('list', 'c:'+d.id, {ids, ordered:true, qroc:d.id}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
@@ -5906,7 +6062,7 @@ document.addEventListener('click', async e=>{
     case 'grade': grade(+d.g); break;
     case 'sess-close': closeSession(); break;
     case 'sess-edit': { autoStop(SESS.cur); const id=SESS.cur.id; openEditor(id); break; }
-    case 'sess-undo': { const s=SESS, u=s&&s.undo; if(!u) break; const c=S.cards[u.id]; if(c){ c.srs=u.srs; saveCard(c,{fast:true}); }
+    case 'sess-undo': { const s=SESS, u=s&&s.undo; if(!u) break; const c=S.cards[u.id]; if(c){ c.srs=u.srs; if(u.err) c.err=u.err; else delete c.err; saveCard(c,{fast:true}); } s.errIds=u.eI; s.errFix=u.eF;
       s.queue=u.queue; s.later=u.later; s.done=u.done; s.ok=u.ok; s.missed=u.missed; if(u.day) S.stats.days[dayKey()]=u.day; else delete S.stats.days[dayKey()]; saveLocal();
       s.cur=u.cur; s.cur.revealed=true; s.undo=null; updateDueDot(); paintSession(); toast('Note annulée : choisis à nouveau'); break; }
     case 'sess-suspend': { SESS.undo=null; const c=S.cards[SESS.cur.id]; if(c){ c.suspended=true; saveCard(c); SESS.later=SESS.later.filter(x=>x!==c.id); } updateDueDot(); toast('Carte retirée de tes révisions. Tu peux la réactiver en la modifiant dans Mes cartes.', 3600); nextCard(); break; }
@@ -8489,7 +8645,7 @@ function chapObjs(id){ // les tiens, sinon ceux relevés dans tes notes, dans te
   const n=obOk(lessonObjs((S.notes[id]||{}).text||'')); if(n.length) return {src:'notes', list:n, junk};
   docScan(id); const dl=obOk(docObjs(id)); if(dl.length) return {src:'doc', list:dl, junk};
   const g=obOk(objGroups(Object.values(S.cards).filter(c=>c.chap===id && !c.tmp)).map(x=>x.t).filter(Boolean)), r=READY_DATA[id];
-  if(!r && READY[id] && !MQ_LD.has(id)){ MQ_LD.add(id); readyLoad(id).then(()=>{ if(UI.sheetStack.length) paintSheet(true); }).catch(()=>{}); }
+  if(!r && READY[id] && !MQ_LD.has(id)){ MQ_LD.add(id); readyLoad(id).then(()=>{ if(UI.sheetStack.length) paintSheet(true); else if(UI.chOpen===id) rerender(); }).catch(()=>{}); }
   const ro=r&&Array.isArray(r.obj)?r.obj.map(String).filter(t=>t.trim() && !OBJ_NONE.test(t)):[];
   if(g.length && g.length>=ro.length) return {src:'cards', list:g, junk}; // tes cartes, si elles couvrent autant d'objectifs que le cours de la promo
   if(ro.length) return {src:'promo', list:ro, junk};
@@ -8954,9 +9110,139 @@ function xhTasks(){ // programme du jour : objectifs et QCM des leçons apprises
   if(!n && td.r) out.push({kind:'cards', title:'Cartes du jour', sub:plural(td.r,'carte révisée','cartes révisées'), act:'data-act="tab" data-tab="rev"', done:true});
   return out.filter(x=>!x.done).concat(out.filter(x=>x.done));
 }
+// ---------- Mes erreurs : les questions ratées, gardées jusqu'à ce que tu les réussisses un autre jour ----------
+function errSeed(){ if(UI.errSeeded) return; const all=Object.values(S.cards); if(!all.length) return; UI.errSeeded=true; if(lsGet('xamxam.errV')==='1') return;
+  let n=0; for(const c of all) if(c&&!c.tmp&&!c.err&&c.srs&&c.srs.lastGrade===1&&c.srs.last){ c.err={n:Math.max(1,c.srs.lapses||1), t:c.srs.last}; n++; } // avant la v93 : les cartes dont la dernière réponse était fausse
+  lsSet('xamxam.errV','1'); if(n) saveLocal(); }
+function errCards(){ errSeed(); return Object.values(S.cards).filter(c=>c&&c.err&&!c.tmp&&!c.suspended); }
+function errByMod(){ const E={}; for(const c of errCards()){ const ch=CH[c.chap]; if(ch) E[ch.mod]=(E[ch.mod]||0)+1; } return E; }
+function errExams(){ return Object.values(S.exams).map(e=>({e, w:(e.wrong||[]).filter(i=>e.items&&e.items[i])})).filter(x=>x.w.length); }
+function errPanelHTML(){ const n=errCards().length, nx=errExams().reduce((a,x)=>a+x.w.length,0);
+  return `<section class="panel stack" id="errPanel"><div class="section-title" style="margin:0"><h3>Mes erreurs</h3><span class="small muted">${n+nx?plural(n+nx,'question'):'aucune'}</span></div>
+   <p class="small muted" style="margin:0">${n+nx?"Tes questions ratées restent ici jusqu'à ce que tu les réussisses un autre jour.":'Les questions que tu rates, en séance, en QCM ou en QROC, arrivent ici toutes seules.'}</p>
+   ${n+nx?`<div class="duo">${n?`<button class="btn btn-primary" data-act="err-go">Refaire ${n>1?'mes '+n+' erreurs':'mon erreur'}</button>`:''}<button class="btn" data-act="err-open">Voir la liste</button></div>`:''}</section>`; }
+function errAnsHTML(c){
+  if(c.type==='qcm') return `<ul class="err-ch">${(c.choices||[]).map((t,i)=>`<li class="${(c.answer||[]).includes(i)?'ok':''}"><b>${String.fromCharCode(65+i)}</b><span>${esc(plain(t))}</span></li>`).join('')}</ul>${c.back?`<div class="rt small">${md(c.back)}</div>`:''}`;
+  if(c.type==='cloze') return `<div class="rt">${clozeBack(c.front)}</div>${c.back?`<div class="rt small">${md(c.back)}</div>`:''}`;
+  return c.back?`<div class="rt">${md(c.back)}</div>`:'<p class="small muted" style="margin:0">Pas de réponse écrite sur cette carte.</p>';
+}
+function errItemHTML(c){ const ch=CH[c.chap], e=c.err, q=c.type==='cloze'?ansQuestion(c):plain(c.front);
+  const meta=[ch?ch.title:'', 'ratée '+(e.n>1?e.n+' fois':'1 fois'), 'le '+fmtShort(new Date(e.t)), e.ok?"juste aujourd'hui : à confirmer un autre jour":''].filter(Boolean).join(' · ');
+  return `<details class="err-it"><summary><span class="err-q">${esc(q.length>220?q.slice(0,217)+'…':q)}</span><span class="err-m">${esc(meta)}</span></summary>
+   <div class="err-a">${errAnsHTML(c)}<div class="duo"><button class="btn" data-act="err-del" data-id="${c.id}">Je la sais</button><button class="btn btn-ghost" data-act="edit-card" data-id="${c.id}">Modifier</button></div></div></details>`; }
+function errSheet(){
+  const L=errCards().sort((a,b)=>(b.err.t||0)-(a.err.t||0)), X=errExams(), by={};
+  for(const c of L){ const m=CH[c.chap]?CH[c.chap].mod:'_'; (by[m]=by[m]||[]).push(c); }
+  const mods=Object.keys(by).sort((a,b)=>by[b].length-by[a].length), f=UI.errMod&&by[UI.errMod]?UI.errMod:'', name=m=>MODS[m]?(MODS[m].short||MODS[m].name):'Autres';
+  let h=sheetTop('Mes erreurs')+`<div class="stack" style="gap:4px"><h2>Mes erreurs</h2><p class="small muted" style="margin:0">Chaque question ratée reste ici. Elle s'en va quand tu la réussis un autre jour, ou quand tu touches « Je la sais ».</p></div>`;
+  if(!L.length && !X.length) return h+`<div class="notice">Aucune erreur pour l'instant. Les questions que tu rates en séance, en QCM ou en QROC arriveront ici toutes seules.</div>`;
+  if(L.length){ const n=f?by[f].length:L.length;
+    h+=`<button class="btn btn-primary btn-lg" data-act="err-go"${f?` data-mod="${f}"`:''}>Refaire ${n>1?'mes '+n+' erreurs':'mon erreur'}${f?' · '+esc(name(f)):''}</button>`;
+    if(mods.length>1) h+=`<div class="chips" role="group" aria-label="Matière"><button class="chip" data-act="err-mod" data-m="" aria-pressed="${!f}">Toutes · ${L.length}</button>${mods.map(m=>`<button class="chip" data-act="err-mod" data-m="${m}" aria-pressed="${f===m}">${esc(name(m))} · ${by[m].length}</button>`).join('')}</div>`;
+    for(const m of (f?[f]:mods)){ const list=by[m], more=list.length-30;
+      h+=`<div class="section-title" style="margin:6px 0 0"><h3>${esc(name(m))}</h3><span class="small muted">${plural(list.length,'question')}</span></div><div class="listbox err-list">${list.slice(0,30).map(errItemHTML).join('')}</div>${more>0?`<p class="small muted" style="margin:0">… et ${more} de plus, toutes dans « Refaire ».</p>`:''}`; } }
+  if(X.length) h+=`<div class="section-title" style="margin:6px 0 0"><h3>Examens</h3><span class="small muted">${plural(X.length,'examen')}</span></div><div class="listbox">${X.map(x=>`<div class="lrow"><span class="rs-t"><strong>${esc(x.e.title)}</strong><span class="small muted">${plural(x.w.length,'question fausse','questions fausses')}</span></span><button class="btn btn-soft" data-act="err-exam" data-id="${x.e.id}">Refaire</button></div>`).join('')}</div>`;
+  return h;
+}
+// ---------- Mon calendrier : l'historique de tes jours de révision ----------
+function bestStreak(){ let b=0, run=0, prev=null;
+  for(const k of Object.keys(S.stats.days).filter(k=>(S.stats.days[k].r||0)>0).sort()){ const d=parseDate(k); if(!d) continue; run=prev&&Math.round((d-prev)/DAY)===1?run+1:1; if(run>b) b=run; prev=d; }
+  return Math.max(b, streak()); }
+function calQdays(){ const o={}; for(const [id,p] of Object.entries(S.progress)) if(CH[id]&&p&&p.qd){ const k=dayKey(p.qd); o[k]=(o[k]||0)+1; } return o; }
+function calOpen(k){ const d=parseDate(k||'')||parseDate(dayKey()); UI.cal={y:d.getFullYear(), m:d.getMonth(), k:k||dayKey()}; openSheet(calSheet); }
+function calSheet(){
+  const td=dayKey(), t0=parseDate(td), C=UI.cal||(UI.cal={y:t0.getFullYear(), m:t0.getMonth(), k:td}), Q=calQdays();
+  const first=new Date(C.y, C.m, 1), nd=new Date(C.y, C.m+1, 0).getDate(), off=(first.getDay()+6)%7, mk=C.y+'-'+pad(C.m+1);
+  const act=Object.keys(S.stats.days).filter(k=>(S.stats.days[k].r||0)>0), k0=act.concat(Object.keys(Q)).sort()[0]||td;
+  let cells='LMMJVSD'.split('').map(x=>`<span class="cal-w" aria-hidden="true">${x}</span>`).join('')+'<span aria-hidden="true"></span>'.repeat(off), days=0, rr=0, ok=0, ms=0;
+  for(let i=1;i<=nd;i++){ const k=mk+'-'+pad(i), v=S.stats.days[k]||{}, r=v.r||0, fut=k>td;
+    if(r){ days++; rr+=r; ok+=v.ok||0; ms+=v.ms||0; }
+    cells+=`<button class="cal-d${r?' l'+(r<20?1:r<50?2:r<100?3:4):''}${k===td?' td':''}${k===C.k?' sel':''}${Q[k]?' q':''}" data-act="cal-day" data-k="${k}"${fut?' disabled':''} aria-pressed="${k===C.k}" aria-label="${esc(fmtLong(parseDate(k)))} : ${plural(r,'carte')}${Q[k]?', QCM de la fac':''}">${i}</button>`; }
+  return sheetTop('Mon calendrier')+`
+   <div class="cal-h"><button class="icon-btn" data-act="cal-prev" aria-label="Mois précédent"${mk<=k0.slice(0,7)?' disabled':''}>${I.back}</button><h2>${esc(capFirst(fmtD(first,{month:'long', year:'numeric'})))}</h2><button class="icon-btn" data-act="cal-next" aria-label="Mois suivant"${mk>=td.slice(0,7)?' disabled':''}>${I.chev}</button></div>
+   <div class="cal">${cells}</div>
+   <p class="small muted" style="margin:0;text-align:center">${days?`${plural(days,'jour')} de révision · ${plural(rr,'carte')} · ${Math.round(100*ok/rr)} % de réussite · ${fmtMin(Math.max(1,Math.round(ms/MIN)))}`:'Aucune révision ce mois-ci.'}</p>
+   <div class="legend" style="justify-content:center"><span>Moins</span><span><i style="background:var(--surface2)"></i><i style="background:var(--a28)"></i><i style="background:var(--a55)"></i><i style="background:var(--a78)"></i><i style="background:var(--accent)"></i></span><span>Plus</span><span><i class="cal-qdot"></i>QCM de la fac</span></div>
+   <section class="panel stack" id="calDay">${calDayHTML(C.k)}</section>
+   <section class="panel"><div class="kv"><span>Série actuelle</span><b>${plural(streak(),'jour')}</b><span>Meilleure série</span><b>${plural(bestStreak(),'jour')}</b><span>Jours de révision en tout</span><b>${act.length}</b></div></section>`;
+}
+function calDayHTML(k){
+  const v=S.stats.days[k]||{}, r=v.r||0, td=dayKey();
+  const qs=Object.entries(S.progress).filter(([id,p])=>CH[id]&&p&&p.qd&&dayKey(p.qd)===k);
+  const ex=[]; for(const e of Object.values(S.exams)) for(const a of e.attempts||[]) if(a&&a.t&&dayKey(a.t)===k) ex.push([e,a]);
+  const er=errCards().filter(c=>dayKey(c.err.t)===k).length;
+  let h=`<h3 style="margin:0">${esc(k===td?"Aujourd'hui":capFirst(fmtLong(parseDate(k))))}</h3>`;
+  if(!r && !qs.length && !ex.length) return h+`<p class="small muted" style="margin:0">${k>td?"Ce jour n'est pas encore arrivé.":'Pas de révision ce jour-là.'}</p>`;
+  if(r) h+=`<div class="stat-grid"><div><b>${r}</b><span>${r>1?'cartes revues':'carte revue'}</span></div><div><b>${Math.round(100*(v.ok||0)/r)} %</b><span>de réussite</span></div><div><b>${fmtMin(Math.max(1,Math.round((v.ms||0)/MIN)))}</b><span>de révision</span></div></div>`;
+  if(v.n) h+=`<p class="small" style="margin:0">${plural(v.n,'nouvelle carte','nouvelles cartes')} découverte${v.n>1?'s':''}.</p>`;
+  const ch=Object.entries(v.c||{}).filter(([id])=>CH[id]).sort((a,b)=>b[1][0]-a[1][0]);
+  if(ch.length) h+=`<p class="eyebrow" style="margin:0">Leçons travaillées</p><div class="listbox">${ch.slice(0,12).map(([id,x])=>`<button class="lrow" data-act="chap" data-id="${id}"><span class="rs-t"><strong>${esc(CH[id].title)}</strong><span class="small muted">${esc((MODS[CH[id].mod]||{}).short||'')} · ${plural(x[0],'carte')} · ${Math.round(100*x[1]/Math.max(1,x[0]))} % justes</span></span>${I.chev}</button>`).join('')}</div>`;
+  else { const mm=Object.entries(v.m||{}).filter(([m])=>MODS[m]).sort((a,b)=>b[1]-a[1]); if(mm.length) h+=`<p class="small" style="margin:0"><strong>Matières :</strong> ${mm.map(([m,n])=>esc(MODS[m].short||MODS[m].name)+' ('+n+')').join(', ')}</p>`; }
+  if(qs.length) h+=`<p class="eyebrow" style="margin:0">QCM et QROC de la fac</p><div class="listbox">${qs.map(([id,p])=>`<button class="lrow" data-act="mq-open" data-id="${id}"><span class="rs-t"><strong>${esc(CH[id].title)}</strong><span class="small muted">${typeof p.qs==='number'?(isQroc(id)?'QROC : ':'QCM : ')+p.qs+' %':'faits'}</span></span>${I.chev}</button>`).join('')}</div>`;
+  if(ex.length) h+=`<p class="eyebrow" style="margin:0">Examens</p><div class="listbox">${ex.map(([e,a])=>`<button class="lrow" data-act="exam-open" data-id="${e.id}"><span class="rs-t"><strong>${esc(e.title)}</strong><span class="small muted">${a.total?fmt20(a.score/a.total):'pas de note'}</span></span>${I.chev}</button>`).join('')}</div>`;
+  if(er) h+=`<button class="btn btn-soft" data-act="err-go" data-day="${k}">Refaire ${er>1?'les '+er+' erreurs':"l'erreur"} de ce jour</button>`;
+  return h;
+}
+// ---------- Cartes de cours : la leçon s'ouvre sur ses objectifs, ses QCM et ses QROC ----------
+function chapCardHTML(id){
+  const ch=CH[id]; if(!ch) return '';
+  const O=chapObjs(id), L=O.list, M=L.length?otMap(id,L):[], nt=M.filter(x=>x.length).length;
+  const p=mqOf(id), nq=lessonQcms(id).length, nr=lessonQrocs(id).length, Q=isQroc(id), sc=p.qd&&typeof p.qs==='number'?p.qs:null;
+  const obj=`<div class="cc-b"><div class="cc-h"><strong>Objectifs</strong><span class="small muted">${L.length?(nt?nt+' sur '+L.length+' traités':plural(L.length,'objectif')):READY[id]&&!READY_DATA[id]?'chargement…':'pas encore écrits'}</span></div>
+    ${L.length?`<ol class="cc-ob">${L.slice(0,5).map((t,i)=>`<li${M[i]&&M[i].length?' class="ok"':''}>${esc(plain(t))}</li>`).join('')}</ol>${L.length>5?`<p class="small muted" style="margin:0">… et ${L.length-5} de plus</p>`:''}`:''}
+    <div class="cc-row"><button class="btn btn-soft" data-act="mq-open" data-id="${id}">${L.length?'Mes objectifs traités':'Écrire mes objectifs'}</button>${L.length?`<button class="btn btn-line" data-act="org-open" data-id="${id}">Organigramme</button>`:''}</div></div>`;
+  const qcm=`<div class="cc-b"><div class="cc-h"><strong>${Q?'QCM':'QCM de la fac'}</strong><span class="small muted">${Q?(nq?plural(nq,'QCM','QCM')+" dans l'appli":'entraînement'):sc!=null?'noté '+sc+' % le '+esc(fmtShort(new Date(p.qd))):p.qd?'faits':'pas encore notés'}</span></div>
+    <div class="cc-row">${Q?'':`<button class="btn btn-soft" data-act="mq-open" data-id="${id}" data-f="qcm">${p.qd?'Mon score':'Noter mon score'}</button>`}${nq?`<button class="btn btn-line" data-act="qnow-go" data-id="${id}">QCM de l'appli (${nq})</button>`:''}<button class="btn btn-line" data-act="qnow-ai" data-id="${id}">QCM par Claude</button></div></div>`;
+  const qroc=`<div class="cc-b"><div class="cc-h"><strong>QROC</strong><span class="small muted">${Q?(nr?plural(nr,'question'):'aucune pour l\'instant')+(sc!=null?' · '+sc+' % du premier coup':''):'entraînement, rien n\'est enregistré'}</span></div>
+    <div class="cc-row">${Q&&nr?`<button class="btn btn-soft" data-act="qroc-go" data-id="${id}">Faire mes QROC</button>`:''}${READY[id]?`<button class="btn btn-line" data-act="qroc-promo" data-id="${id}">QROC de la promo</button>`:''}<button class="btn btn-line" data-act="qroc-ai" data-id="${id}">QROC par Claude</button></div></div>`;
+  return `<div class="cc">${obj}${Q?qroc+qcm:qcm+qroc}<button class="btn btn-primary" data-act="chap" data-id="${id}">Ouvrir la leçon</button></div>`;
+}
+// ---------- Tableau de bord : la réussite dans chaque matière ----------
+function rateMap(){ // par leçon [réponses, justes] : tes réponses en séance ; avant la v93, la dernière réponse à chaque carte
+  const R={}, F={};
+  for(const v of Object.values(S.stats.days)) for(const [id,x] of Object.entries((v&&v.c)||{})){ const a=R[id]||(R[id]=[0,0]); a[0]+=+x[0]||0; a[1]+=+x[1]||0; }
+  for(const c of Object.values(S.cards)){ const g=c&&!c.tmp&&c.chap&&!R[c.chap]&&c.srs&&c.srs.lastGrade; if(!g) continue; const a=F[c.chap]||(F[c.chap]=[0,0]); a[0]++; if(g>=3) a[1]++; }
+  return Object.assign(F, R); }
+function modStats(m, RM, E){ let r=0, ok=0, fs=0, nf=0; const chs=modChaps(m), pr=progOf(chs);
+  for(const c of chs){ const x=RM[c.id]; if(x){ r+=x[0]; ok+=x[1]; } const p=S.progress[c.id]; if(p&&p.qd&&typeof p.qs==='number'){ fs+=p.qs; nf++; } }
+  return {m, r, ok, pct:r?Math.round(100*ok/r):null, fac:nf?Math.round(fs/nf):null, nf, learned:pr.st[2]+pr.st[3], n:pr.n, errs:(E||{})[m.id]||0}; }
+function rsMods(RM, E){ const set=new Map(); for(const m of modsOf(myLvl(),mySem())) set.set(m.id, m);
+  const add=id=>{ const ch=CH[id]; if(ch&&MODS[ch.mod]&&!set.has(ch.mod)) set.set(ch.mod, MODS[ch.mod]); };
+  Object.keys(RM).forEach(add); for(const [id,p] of Object.entries(S.progress)) if(p&&p.qd&&typeof p.qs==='number') add(id);
+  return [...set.values()].map(m=>modStats(m, RM, E)); }
+function rsCls(v){ return v==null?'':v>=80?'ok':v>=60?'mid':'ko'; }
+function rsRow(x){ const v=x.pct!=null?x.pct:x.fac, cls=rsCls(v);
+  const meta=[x.r?plural(x.r,'réponse'):'', x.fac!=null?'fac '+x.fac+' %'+(x.nf>1?' ('+plural(x.nf,'leçon')+')':''):'', x.n?x.learned+'/'+x.n+' leçons apprises':'', x.errs?plural(x.errs,'erreur'):''].filter(Boolean).join(' · ');
+  return `<button class="rsm" data-act="dash-open" data-id="${x.m.id}"><span class="rsm-h"><strong>${esc(x.m.short||x.m.name)}</strong><b class="rsm-p ${cls}">${v==null?'–':v+' %'}</b></span><span class="rsm-bar"><i class="${cls}" style="width:${v||0}%"></i></span><span class="small muted">${meta||'Pas encore de réponse'}</span></button>`; }
+function lsRow(y){ const v=y.r?Math.round(100*y.ok/y.r):y.fac, cls=rsCls(v);
+  const meta=[y.r?plural(y.r,'réponse'):'', y.fac!=null?'fac '+y.fac+' %':'', y.e?plural(y.e,'erreur'):''].filter(Boolean).join(' · ');
+  return `<button class="rsm" data-act="chap" data-id="${y.c.id}"><span class="rsm-h"><strong>${esc(y.c.title)}</strong><b class="rsm-p ${cls}">${v==null?'–':v+' %'}</b></span><span class="rsm-bar"><i class="${cls}" style="width:${v||0}%"></i></span><span class="small muted">${meta}</span></button>`; }
+function dashFoot(){ const E=errCards().length; return `<div class="duo"><button class="btn btn-soft" data-act="err-open">Mes erreurs${E?' · '+E:''}</button><button class="btn btn-line" data-act="cal-open">Mon calendrier</button></div>`; }
+function dashReussite(){
+  const A=rsMods(rateMap(), errByMod()).filter(x=>x.r||x.fac!=null).sort((a,b)=>(b.r+b.nf)-(a.r+a.nf));
+  return `<section class="panel stack d-half" id="xhRs"><div class="section-title" style="margin:0"><h3>Réussite par matière</h3>${A.length?'<button class="btn btn-ghost" data-act="dash-open">Tout voir</button>':''}</div>
+    ${A.length?`<div class="listbox">${A.slice(0,5).map(rsRow).join('')}</div>`:'<p class="small muted" style="margin:0">Fais une séance ou note tes QCM de la fac : ta réussite dans chaque matière s\'affichera ici.</p>'}
+    ${dashFoot()}</section>`; }
+function dashSheet(mid){
+  const RM=rateMap(), E=errByMod();
+  if(!MODS[mid]){ const rows=rsMods(RM, E), has=x=>x.r||x.fac!=null, A=rows.filter(has).sort((a,b)=>(b.r+b.nf)-(a.r+a.nf)), B=rows.filter(x=>!has(x)); let r=0, ok=0; A.forEach(x=>{ r+=x.r; ok+=x.ok; });
+    return sheetTop('Réussite')+`<div class="stack" style="gap:4px"><h2>Réussite par matière</h2><p class="small muted" style="margin:0">${r?`En tout : <strong>${Math.round(100*ok/r)} %</strong> de réponses justes sur ${plural(r,'réponse')}. `:''}Touche une matière pour voir ses leçons, de la plus faible à la plus forte.</p></div>
+     ${A.length?`<div class="listbox">${A.map(rsRow).join('')}</div>`:'<div class="notice">Pas encore de réponse. Fais une séance ou note tes QCM de la fac.</div>'}
+     ${B.length?`<p class="small muted" style="margin:0">Sans réponse pour l'instant : ${B.map(x=>esc(x.m.short||x.m.name)).join(', ')}.</p>`:''}${dashFoot()}`; }
+  const m=MODS[mid], x=modStats(m, RM, E), EC=errCards(), v=x.pct!=null?x.pct:x.fac;
+  const L=modChaps(m).map(c=>{ const a=RM[c.id], p=S.progress[c.id]||{}; return {c, r:a?a[0]:0, ok:a?a[1]:0, fac:p.qd&&typeof p.qs==='number'?p.qs:null, e:EC.filter(k=>k.chap===c.id).length}; });
+  const val=y=>y.r?y.ok/y.r*100:y.fac!=null?y.fac:101, A=L.filter(y=>y.r||y.fac!=null||y.e).sort((a,b)=>val(a)-val(b)), nB=L.length-A.length;
+  return sheetTop(m.short||'Matière')+`<div class="stack" style="gap:4px"><p class="eyebrow">Réussite</p><h2>${esc(m.name)}</h2></div>
+   <section class="panel"><div class="stat-grid"><div><b class="rsm-p ${rsCls(v)}">${v==null?'–':v+' %'}</b><span>${x.pct!=null?'réponses justes':'note de la fac'}</span></div><div><b>${x.r}</b><span>${x.r>1?'réponses':'réponse'}</span></div><div><b>${x.fac==null?'–':x.fac+' %'}</b><span>QCM et QROC de la fac</span></div></div>
+    <div class="kv" style="margin-top:12px"><span>Leçons apprises</span><b>${x.learned} / ${x.n}</b><span>Erreurs à refaire</span><b>${x.errs}</b></div></section>
+   ${x.errs?`<button class="btn btn-primary" data-act="err-go" data-mod="${m.id}">Refaire ${x.errs>1?'mes '+x.errs+' erreurs':'mon erreur'} de cette matière</button>`:''}
+   ${A.length?`<div class="section-title" style="margin:0"><h3>Leçons</h3><span class="small muted">de la plus faible à la plus forte</span></div><div class="listbox">${A.map(lsRow).join('')}</div>`:'<p class="small muted" style="margin:0">Pas encore de réponse dans cette matière.</p>'}
+   ${nB&&A.length?`<p class="small muted" style="margin:0">${plural(nB,'leçon')} sans réponse pour l'instant.</p>`:''}
+   <button class="btn btn-line" data-act="mod-open" data-id="${m.id}">Ouvrir la matière</button>`;
+}
 function dashHero(){
   const p=S.prefs, h=new Date().getHours(), hello=(h<5||h>=18)?'Bonsoir':'Bonjour', s=streak();
-  return `<section class="xh-hero xh-hero-s" aria-label="Bienvenue"><div class="xh-hero-t"><h1>${hello}${p.name?' '+esc(p.name):''} !</h1><span class="xh-date">${XI.cal}${esc(capFirst(fmtLong(new Date())))}${s?` · ${plural(s,'jour')} de suite`:''}</span></div></section>`;
+  return `<section class="xh-hero xh-hero-s" aria-label="Bienvenue"><div class="xh-hero-t"><h1>${hello}${p.name?' '+esc(p.name):''} !</h1><button class="xh-date xh-cal" data-act="cal-open" aria-label="${esc(capFirst(fmtLong(new Date())))}${s?`, ${plural(s,'jour')} de suite`:''}. Ouvrir mon calendrier">${XI.cal}${esc(capFirst(fmtLong(new Date())))}${s?` · ${plural(s,'jour')} de suite`:''}${I.chev}</button></div></section>`;
 }
 function dashNext(){
   const steps=flowSteps(), c=counts('all'), five=c.rev+c.lrn+c.nw?'<button class="btn xh-alt" data-act="start" data-mode="srs" data-scope="all" data-min="5">Juste 5 min</button>':'';
@@ -9157,14 +9443,15 @@ function antDone(){
   const oAll=objGroups(Object.values(S.cards).filter(c=>c.tmp)), oMiss=objGroups(missed.map(id=>S.cards[id]));
   s.antMissed=missed.map(id=>{ const c=S.cards[id]; return {type:c.type, front:c.front, back:c.back, hint:c.hint, obj:c.obj||'', lvl:c.lvl||0, choices:c.choices, answer:c.answer}; });
   $('#sessIn').innerHTML=`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Fermer">${I.x}</button><div class="sess-bar"><i style="width:100%"></i></div></div>
-   <div class="done"><h1>Entraînement terminé</h1>
-   <div class="count-grid"><div class="count"><span class="eyebrow">Cartes</span><span class="num">${s.done}</span></div><div class="count"><span class="eyebrow">Réussite</span><span class="num">${pct}<small>%</small></span></div></div>
+   <div class="done">${ringHTML(pct,'de réussite')}<h1>Entraînement terminé</h1>
+   <p class="muted" style="margin:0">${plural(s.done,'carte')}</p>
    <p class="muted">Rien n'a été enregistré : ni cartes, ni statistiques. Pour garder des cartes dans tes révisions, utilise « Préparer des cartes » sur la leçon.</p>
    ${objDoneHTML(oAll, oMiss)}
    ${missed.length?`<button class="btn btn-primary btn-lg" data-act="ant-missed">Refaire ${missed.length>1?'les '+missed.length+' cartes ratées':'la carte ratée'}</button>`:''}
+   ${missed.length&&CH[ANT.chap]?`<button class="btn btn-soft" data-act="ant-keep">Garder ${missed.length>1?'les '+missed.length+' ratées':'la ratée'} dans « Mes erreurs »</button>`:''}
    <button class="btn ${missed.length?'':'btn-primary btn-lg'}" data-act="ant-replay">Refaire tout l'entraînement</button>
    <button class="btn btn-ghost" data-act="sess-close">Terminer</button></div>`;
-  s.cur=null; s.finished=true;
+  s.cur=null; s.finished=true; requestAnimationFrame(()=>doneFx(pct>=80&&s.done>=5));
 }
 function dropAutoCards(){ // une seule fois : les cartes fabriquées automatiquement quittent les révisions
   if(S.prefs.autoGone) return 0; let n=0;
