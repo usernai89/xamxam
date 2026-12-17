@@ -41,9 +41,9 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   dès que tu l'ajoutes (documents PDF, Word, PowerPoint, texte, ou cours importé) ; sinon Claude les relève, et sa réponse
   collée les donne. **Objectifs traités** : chaque objectif
   en gros (l'essentiel), puis en détail avec l'explication des mécanismes ; Claude traite ceux qui n'ont pas encore de réponse,
-  à partir de ton cours, et fait les cartes en même temps : en sémiologie, chaque réponse devient une carte question-réponse
-  (et une QROC) ; ailleurs, Claude écrit aussi 2 à 4 QCM par objectif, qui vont dans « QCM de l'appli » et dans les révisions,
-  et la réponse reste à apprendre. **Organigramme** : toute la leçon en carte mentale, rien de coupé : la leçon, ses objectifs,
+  à partir de ton cours, et fait les cartes en même temps : en sémiologie, Claude écrit aussi 2 à 4 vraies QROC par objectif
+  (questions à réponse courte, corrigées élément par élément) ; ailleurs, 2 à 4 QCM, qui vont dans « QCM de l'appli ».
+  Les QROC et les QCM vont dans les révisions ; la réponse de l'objectif reste à apprendre. **Organigramme** : toute la leçon en carte mentale, rien de coupé : la leçon, ses objectifs,
   puis pour chacun son essentiel et son organigramme, dont le type suit son mécanisme (hiérarchique, arborescent, linéaire,
   en cascade, circulaire, fonctionnel, relationnel, comparatif) ; on touche une case pour replier ou déplier sa branche,
   on zoome avec deux doigts ou les boutons. Une fois les objectifs appris : tes QCM de la fac, faits sur tes propres documents ; tu touches ton score. En sémiologie, l'examen pose des QROC :
