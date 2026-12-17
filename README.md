@@ -24,7 +24,8 @@ Les autres thèmes, couleurs et polices restent dans **Moi → Apparence**.
     La première fois, environ 4 Mo sont téléchargés, ensuite ça marche hors ligne.
   - Leçon : le texte est rangé dans les notes du chapitre.
   - Annale : les questions numérotées (1., 2.…) et les propositions (A., B.…) deviennent des QCM.
-- **Partager → XamXam** (Android, appli installée) : depuis WhatsApp, Drive ou les fichiers, un PDF, des photos,
+- **Partager → XamXam** (Android, appli installée avec Chrome, « Installer l'application ») : depuis WhatsApp ou les fichiers
+  (« Partager »), ou depuis Drive (⋮ → « Envoyer une copie »), un PDF, des photos,
   un Word, un PowerPoint ou un texte. XamXam demande la matière, la leçon (devinée d'après le nom du fichier)
   et ce qu'il faut en faire : garder le fichier dans la leçon, lire son texte (notes ou cartes avec Claude),
   ou trouver ses QCM et QROC (cartes de la leçon, ou examen de toute la matière).

@@ -1258,6 +1258,8 @@ button.chip:active,.cal-d:not(:disabled):active,.grade:active,.qcm button:not(:d
 .xh-goal-s .xh-link{padding:10px 6px;margin:-10px -6px}
 .mq-edit summary{padding:10px 0}
 @media (prefers-reduced-motion: reduce){#sheet.sh-up,#sheetIn.sh-push,#sheetIn.sh-pop,#flash.sw-in{animation:none}#flash,#flash.sw-out{transition:none}}
+details.share-help summary{cursor:pointer;color:var(--link);font-weight:700;padding:10px 0}
+details.share-help ol{margin:2px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
 </style>
 <style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
 </head>
@@ -2225,7 +2227,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 94; // à changer avec VERSION dans sw.js
+const APP_VER = 95; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3113,6 +3115,14 @@ function importPanel(){
 }
 
 // ---------- Vue : Moi ----------
+// ---------- « Partager » vers XamXam : il faut l'appli installée par Chrome (pas un raccourci), et installée depuis la v92 ----------
+const ANDROID = /Android/i.test(navigator.userAgent);
+function chromeAndroid(){ const u=navigator.userAgent; return ANDROID && /Chrome\/\d/.test(u) && !/SamsungBrowser|EdgA|OPR\/|OPT\/|YaBrowser|UCBrowser|MiuiBrowser|HeyTapBrowser|Vivaldi|DuckDuckGo|; wv\)/.test(u) && !navigator.brave; }
+function shareHelpHTML(){ return `<details class="share-help"><summary>XamXam n'apparaît pas quand tu touches « Partager » ?</summary><ol class="small">
+  <li>Dans <strong>Drive</strong>, touche ⋮ puis <strong>« Envoyer une copie »</strong> : le bouton « Partager » de Drive sert seulement à inviter des personnes.</li>
+  <li>Dans la liste des applis, fais défiler ou touche « Plus » : XamXam est parfois plus bas.</li>
+  <li>Toujours absente ? Ton installation date d'avant cette fonction (16 décembre) ou c'est un raccourci. Exporte d'abord une sauvegarde (« Sauvegarde », plus haut). Puis désinstalle l'icône XamXam (appui long sur l'icône), ouvre <strong>${esc(appUrl())}</strong> dans Chrome, menu ⋮, « Installer l'application ». Si des cartes manquent ensuite, « Importer une sauvegarde » les remet.</li>
+  <li>Le partage vers XamXam marche avec Chrome sur Android. Il ne marche pas avec un raccourci, Samsung Internet ou Firefox, ni sur iPhone.</li></ol></details>`; }
 function viewMe(){
   const p=S.prefs; const all=Object.values(S.cards);
   const st={new:0,lrn:0,young:0,mature:0,susp:0,wait:0};
@@ -3161,8 +3171,10 @@ function viewMe(){
    <p class="small muted" style="word-break:break-all">${esc(appUrl())}</p></section>`:''}
   ${PWA?`<section class="panel stack"><h3>Installer sur ton téléphone</h3>
    ${window.matchMedia('(display-mode: standalone)').matches?'<p class="small">XamXam est installée sur ce téléphone. Elle marche aussi sans internet.</p>'
-   :`<p class="small">Installe XamXam pour l'ouvrir depuis ton écran d'accueil, en plein écran, même sans internet.</p>
-   ${installEvt?'<button class="btn btn-primary" data-act="pwa-install">Installer XamXam</button>':'<p class="small"><strong>Android (Chrome) :</strong> menu ⋮ puis « Installer l\'application » ou « Ajouter à l\'écran d\'accueil ».</p><p class="small"><strong>iPhone (Safari) :</strong> bouton Partager puis « Sur l\'écran d\'accueil ».</p>'}`}
+   :`<p class="small">Installe XamXam pour l'ouvrir depuis ton écran d'accueil, en plein écran, même sans internet${ANDROID?", et pour qu'elle apparaisse quand tu touches « Partager » (PDF, Word, photos, texte)":''}.</p>
+   ${ANDROID&&!chromeAndroid()?'<div class="notice small" style="margin:0">Tu as ouvert XamXam dans un autre navigateur que Chrome. Pour qu\'elle apparaisse dans « Partager », ouvre ce lien dans <strong>Chrome</strong> et installe-la depuis Chrome.<div class="row" style="margin-top:8px"><button class="btn" data-act="copy-app">Copier le lien</button></div></div>':''}
+   ${installEvt?'<button class="btn btn-primary" data-act="pwa-install">Installer XamXam</button>':'<p class="small"><strong>Android (Chrome) :</strong> menu ⋮ puis « Installer l\'application » (ou « Ajouter à l\'écran d\'accueil », puis « Installer »). Pas « Créer un raccourci » : un raccourci n\'apparaît pas dans « Partager ».</p><p class="small"><strong>iPhone (Safari) :</strong> bouton Partager puis « Sur l\'écran d\'accueil ».</p>'}`}
+   ${ANDROID?shareHelpHTML():''}
   </section>`:`<section class="panel stack"><h3>Installer sur ton téléphone</h3>
    <p class="small"><strong>Android (Chrome) :</strong> ouvre ce lien dans Chrome, menu ⋮ puis « Ajouter à l'écran d'accueil ».</p>
    <p class="small"><strong>iPhone (Safari) :</strong> bouton Partager puis « Sur l'écran d'accueil ».</p>
@@ -4006,7 +4018,7 @@ function docImportPanel(){
    <label class="field">Leçon${exam?' <span class="field-hint">Facultatif.</span>':''}<select data-input="imp2-chap">${scopeOptions(m.chap||'',true)}</select></label>
    ${exam?`<label class="field">Année ou session <span class="field-hint">Ex. 2023, 2022 rattrapage…</span><input type="text" data-input="imp2-year" value="${esc(m.year)}" placeholder="2023"></label>`:''}`}
    <div class="row"><button class="btn btn-soft" style="flex:1" data-act="imp-file" ${m.busy?'disabled':''}>${I.plus} Fichier</button><button class="btn btn-soft" style="flex:1" data-act="imp-photo" ${m.busy?'disabled':''}>${I.img} Photos</button></div>
-   <p class="small muted">PDF, Word (.docx), PowerPoint (.pptx) ou texte. Pour un sujet sur papier : prends-le en photo, page par page.${PWA&&/Android/i.test(navigator.userAgent)?' Depuis WhatsApp, Drive ou tes fichiers : touche « Partager », puis XamXam.':''}</p>`;
+   <p class="small muted">PDF, Word (.docx), PowerPoint (.pptx) ou texte. Pour un sujet sur papier : prends-le en photo, page par page.${PWA&&/Android/i.test(navigator.userAgent)?' Depuis WhatsApp ou tes fichiers : « Partager », puis XamXam. Depuis Drive : ⋮, « Envoyer une copie », puis XamXam.':''}</p>`;
   if(m.busy) html+=`<div class="notice">${esc(m.msg||'Lecture en cours…')} <span class="mono" id="impProg"></span></div>`;
   else {
     if(m.msg) html+=`<div class="notice">${esc(m.msg)}</div>`;
