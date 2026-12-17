@@ -1990,7 +1990,7 @@ function nextSrs(srs, g, fuzz=true){
 const isLearning = c => c.srs.state==='learning'||c.srs.state==='relearning';
 // Cartes prêtes : elles restent en attente tant que la leçon n'est pas marquée « Appris »
 const isHeld = c => !c.tmp && !!c.chap && !!CH[c.chap] && statusOf(c.chap)<2 && (!!c.ready || !c.srs || c.srs.state==='new'); // leçon pas encore « Appris » : ses nouvelles cartes attendent
-const isLive = c => !c.tmp && !c.suspended && !isHeld(c);
+const isLive = c => !c.tmp && !c.suspended && !c.ref && !isHeld(c); // c.ref : la réponse d'un objectif qui a ses QCM, à apprendre, pas en révision
 
 // ---------- Portée & files ----------
 function inScope(c, scope){
@@ -2227,7 +2227,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 96; // à changer avec VERSION dans sw.js
+const APP_VER = 97; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2440,6 +2440,7 @@ function fbSheet(){
 const lessonQcms = id => Object.values(S.cards).filter(c=>c.chap===id && c.type==='qcm' && !c.tmp && !c.suspended && (c.answer||[]).length && (c.choices||[]).length);
 // En sémiologie, l'examen pose des QROC : après les objectifs, on répond par écrit, corrigé élément par élément
 const isQroc = id => { const c=CH[id], m=c&&MODS[c.mod]; return !!m && /semio/.test(fold(m.name||'')); };
+const genTypesFor = id => isQroc(id)?['qa']:['qcm']; // les cartes d'une leçon : questions-réponses en sémiologie, QCM ailleurs
 const lessonQrocs = id => otSort(Object.values(S.cards).filter(c=>c.chap===id && c.type==='qa' && !c.tmp && !c.suspended && !c.eng && String(c.back||'').trim()));
 const mqDone = ids => ids.every(isQroc)?'QROC faites':ids.some(isQroc)?'QCM et QROC faits':'QCM faits';
 // ---------- QCM : propositions mélangées à chaque passage ----------
@@ -2978,6 +2979,7 @@ function noteReadSheet(){
 function cardRow(c){
   const s=c.srs; let when;
   if(c.suspended) when='Suspendue';
+  else if(c.ref) when="Réponse d'objectif : à apprendre, pas en révision";
   else if(isHeld(c)) when='En attente : leçon pas encore apprise';
   else if(s.state==='new') when='Nouvelle';
   else if(isLearning(c)) when='En apprentissage';
@@ -3125,8 +3127,8 @@ function shareHelpHTML(){ return `<details class="share-help"><summary>XamXam n'
   <li>Le partage vers XamXam marche avec Chrome sur Android. Il ne marche pas avec un raccourci, Samsung Internet ou Firefox, ni sur iPhone.</li></ol></details>`; }
 function viewMe(){
   const p=S.prefs; const all=Object.values(S.cards);
-  const st={new:0,lrn:0,young:0,mature:0,susp:0,wait:0};
-  all.forEach(c=>{ if(c.suspended) st.susp++; else if(isHeld(c)) st.wait++; else if(c.srs.state==='new') st.new++; else if(isLearning(c)) st.lrn++; else if(c.srs.ivl>=21) st.mature++; else st.young++; });
+  const st={new:0,lrn:0,young:0,mature:0,susp:0,wait:0,ref:0};
+  all.forEach(c=>{ if(c.suspended) st.susp++; else if(c.ref) st.ref++; else if(isHeld(c)) st.wait++; else if(c.srs.state==='new') st.new++; else if(isLearning(c)) st.lrn++; else if(c.srs.ivl>=21) st.mature++; else st.young++; });
   let r30=0, ok30=0, ms=0; for(const [k,v] of Object.entries(S.stats.days)){ ms+=v.ms||0; if(k>dayKey(now()-30*DAY)){ r30+=v.r||0; ok30+=v.ok||0; } }
   const fc=[]; for(let i=1;i<=7;i++){ const a=dayStart()+i*DAY, b=a+DAY; fc.push(all.filter(c=>isLive(c)&&c.srs.state==='review'&&c.srs.due>=a&&c.srs.due<b).length); }
   const fmax=Math.max(1,...fc);
@@ -3136,7 +3138,7 @@ function viewMe(){
   <section class="panel"><h3>Statistiques</h3>
    <div class="kv"><span>Série actuelle</span><b>${plural(streak(),'jour')}</b><span>Meilleure série</span><b>${plural(bestStreak(),'jour')}</b><span>Réussite sur 30 jours</span><b>${r30?Math.round(ok30/r30*100)+' %':'–'}</b>
    <span>Cartes revues sur 30 jours</span><b>${r30}</b><span>Temps total de révision</span><b>${Math.floor(ms/HOUR)} h ${pad(Math.round(ms%HOUR/MIN))}</b>
-   <span>Nouvelles</span><b>${st.new}</b><span>En apprentissage</span><b>${st.lrn}</b><span>Jeunes (moins de 21 j)</span><b>${st.young}</b><span>Mûres (21 j et plus)</span><b>${st.mature}</b>${st.susp?`<span>Suspendues</span><b>${st.susp}</b>`:''}${st.wait?`<span>En attente (leçon pas encore apprise)</span><b>${st.wait}</b>`:''}</div>
+   <span>Nouvelles</span><b>${st.new}</b><span>En apprentissage</span><b>${st.lrn}</b><span>Jeunes (moins de 21 j)</span><b>${st.young}</b><span>Mûres (21 j et plus)</span><b>${st.mature}</b>${st.susp?`<span>Suspendues</span><b>${st.susp}</b>`:''}${st.wait?`<span>En attente (leçon pas encore apprise)</span><b>${st.wait}</b>`:''}${st.ref?`<span>Réponses d'objectifs, à apprendre</span><b>${st.ref}</b>`:''}</div>
    <div class="me-links"><button class="btn btn-soft" data-act="cal-open">Mon calendrier</button><button class="btn btn-soft" data-act="dash-open">Réussite par matière</button><button class="btn btn-soft" data-act="err-open">Mes erreurs${(n=>n?' · '+n:'')(errCards().length)}</button></div>
    <h3 style="margin-top:16px;font-size:0.9375rem">Cartes à revoir les 7 prochains jours</h3>
    <div class="fbars" style="margin-top:8px">${fc.map((n,i)=>{ const d=new Date(dayStart()+(i+1)*DAY); return `<span class="muted">${esc(fmtD(d,{weekday:'short',day:'numeric'}))}</span><span class="track"><i style="width:${n/fmax*100}%"></i></span><b class="mono">${n}</b>`; }).join('')}</div>
@@ -3714,7 +3716,7 @@ function redoSheet(){
 }
 async function genFromLesson(id, types, text){ // depuis la page d'une leçon : la leçon est chargée et Claude lance tout de suite
   const txt=String(text||await chapCourseText(id)||'').trim();
-  Object.assign(UI.gen, {chap:id, source:'text', text:txt, focus:'', results:null, saved:null, err:'', paste:''}); if(types) UI.gen.types=types;
+  Object.assign(UI.gen, {chap:id, source:'text', text:txt, focus:'', results:null, saved:null, err:'', paste:''}); UI.gen.types=types||genTypesFor(id);
   UI.newTab='ai'; UI.tab='new'; lsSet('xamxam.tab','new'); UI.sheetStack=[]; paintSheet(); window.scrollTo(0,0); render();
   if(!txt){ toast('Pas encore de contenu pour cette leçon : colle le texte de ton cours, puis lance la création.', 4200); return; }
   if(AI.sample) generate();
@@ -6037,9 +6039,9 @@ document.addEventListener('click', async e=>{
       mqSet(id, {ob:list, obs:''}); if(UI.obDraft) delete UI.obDraft[id]; paintSheet(true); rerender(); toast((list.length?plural(list.length,'objectif enregistré','objectifs enregistrés')+'.':"Objectifs effacés : ceux de l'appli reviennent.")+(nj?' '+plural(nj,"ligne de l'écran de l'appli laissée","lignes de l'écran de l'appli laissées")+' de côté.':''), 3200); break; }
     case 'mq-ob-reset': { const id=CH[d.id]?d.id:UI.mqId; if(!CH[id]) break; mqSet(id, {ob:[], obs:''}); if(UI.obDraft) delete UI.obDraft[id]; paintSheet(true); rerender(); break; }
     case 'ot-fill': otFill(d.id); break;
-    case 'ot-copy': { const id=d.id; if(!CH[id]) break; const U=otState(id), L=chapObjs(id).list, {miss, adapt}=otTodo(id, L); if(L.length && !(miss.length+adapt.length)) break;
+    case 'ot-copy': { const id=d.id; if(!CH[id]) break; const U=otState(id), L=chapObjs(id).list, {miss, all}=otTodo(id, L); if(L.length && !all.length) break;
       const text=await otText(id); if(!text && (miss.length||!L.length)){ U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans «\u00a0Mes notes\u00a0»."; paintSheet(true); break; }
-      await copyText(otPrompt(id, text, L)); U.copied=true; U.part=L.length>0 && miss.length+adapt.length<L.length; U.err=''; paintSheet(true); break; }
+      await copyText(otPrompt(id, text, L)); U.copied=true; U.part=L.length>0 && all.length<L.length; U.err=''; paintSheet(true); break; }
     case 'ot-parse': { const id=d.id; if(!CH[id]) break; const U=otState(id), ta=$('[data-input="ot-paste"]'), items=otParse(ta?ta.value:U.paste), r=items.length?otApply(id, items, 0, U.part):0;
       if(!r){ U.err=items.length?"Aucun objectif de cette leçon n'est reconnu dans cette réponse.":"Je n'ai trouvé aucune réponse dans ce texte. Colle toute la réponse de Claude."; paintSheet(true); break; }
       U.paste=''; U.err=''; U.copied=false; paintSheet(true); rerender(); break; }
@@ -6174,7 +6176,7 @@ document.addEventListener('click', async e=>{
       const O=chapObjs(m.chap), no=O.src==='notes'?O.list.length:0;
       if(statusOf(m.chap)===0) setStatus(m.chap,1); toast('Leçon rangée dans les notes de « '+CH[m.chap].title+' »'+(no?' · '+plural(no,'objectif relevé','objectifs relevés'):O.list.length?'':" · objectifs pas trouvés : Claude les relèvera dans « Objectifs traités »"), 4200); resetImpDoc(); rerender(); break; }
     case 'imp-lesson-cards': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; }
-      UI.gen.chap=m.chap; UI.gen.source='text'; UI.gen.text=m.text; UI.gen.results=null; UI.gen.err=''; UI.newTab='ai'; window.scrollTo(0,0); render(); break; }
+      UI.gen.chap=m.chap; if(CH[m.chap]) UI.gen.types=genTypesFor(m.chap); UI.gen.source='text'; UI.gen.text=m.text; UI.gen.results=null; UI.gen.err=''; UI.newTab='ai'; window.scrollTo(0,0); render(); break; }
     case 'imp-exam-parse': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; } m.items=parseExam(m.text); impRefresh(); const el=$('#impResults'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); break; }
     case 'imp-exam-ai': if(!UI.imp.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; } examWithClaude(); break;
     case 'imp-exam-copy': await copyText(buildExamPrompt(UI.imp)); break;
@@ -6322,7 +6324,7 @@ document.addEventListener('change', async e=>{
     case 'aud-pause': AUD.pause=+el.value; paintSheet(true); break;
     case 'aud-rate': AUD.rate=+el.value; break;
     case 'rev-scope': UI.rev.scope=el.value; rerender(); break;
-    case 'gen-chap': UI.gen.chap=el.value; rerender(); break;
+    case 'gen-chap': UI.gen.chap=el.value; if(CH[el.value]) UI.gen.types=genTypesFor(el.value); rerender(); break;
     case 'imp-chap': UI.impChap=el.value; break;
     case 'imp2-chap': UI.imp.chap=el.value; break;
     case 'sh-mod': if(UI.share){ UI.share.mod=el.value; UI.share.chap=''; UI.share.guessed=false; paintSheet(true); } break;
@@ -8758,7 +8760,11 @@ function chapObjs(id){ // les tiens, sinon ceux relevés dans tes notes, dans te
 }
 const mqState = id => { const p=mqOf(id); return p.qd?2:p.od?1:0; }; // 0 : objectifs à faire · 1 : QCM à faire · 2 : faits
 const mqTodo = () => Object.keys(S.progress).filter(id=>CH[id] && statusOf(id)===2 && !mqOf(id).qd).sort((a,b)=>((S.progress[b]||{}).t||0)-((S.progress[a]||{}).t||0)); // leçons apprises, la plus récente d'abord
-const otMap = (id, L) => objCardMap(L, chapCardsAll(id).filter(c=>!c.suspended)); // les réponses (cartes) de chaque objectif
+const otMapAll = (id, L) => objCardMap(L, chapCardsAll(id).filter(c=>!c.suspended)); // toutes les cartes de chaque objectif
+const otAnsOf = cs => { const a=cs.filter(c=>c.type!=='qcm'); return a.length?a:cs.filter(c=>c.sch||String(c.gen||'').trim()); }; // sa réponse, sans ses QCM
+const otMap = (id, L) => otMapAll(id, L).map(otAnsOf); // la réponse (cartes) de chaque objectif
+const otQcmOk = c => c.type==='qcm' && (c.answer||[]).length>0 && (c.choices||[]).length>1;
+const otQcmMap = (id, L) => objCardMap(L, chapCardsAll(id).filter(c=>!c.suspended && otQcmOk(c))); // ses QCM
 const otCount = (id, L) => otMap(id, L).filter(x=>x.length).length;
 const mqStepTxt = id => { if(mqState(id)) return 'Étape 2 : tes '+(isQroc(id)?'QROC':'QCM de la fac'); const L=chapObjs(id).list, n=L.length, tr=n?otCount(id, L):0;
   return 'Étape 1 : '+(!n?'tes objectifs, à recopier de ton cours':tr<n?'tes objectifs · '+tr+' sur '+n+' traités':'tes objectifs traités, à apprendre'); };
@@ -8807,7 +8813,9 @@ async function otText(id){ const n=otNotes(id); if(n.length>=200) return n; // t
   let dt=''; for(const d of docsTxt(id)){ const t=await docText(d); if(t&&t.trim()) dt+=(dt?'\n\n':'')+t.trim(); } if(dt.length>=200) return dt;
   return String(await chapCourseText(id)||'').trim(); }
 const otSort = cs => cs.slice().sort((a,b)=>(a.created||0)-(b.created||0)); // dans l'ordre du cours, comme Claude les a écrites
-const otTodo = (id, L) => { const m=otMap(id, L), miss=[], adapt=[]; m.forEach((cs,i)=>{ if(!cs.length) miss.push(i+1); else if(!cs.some(c=>c.sch) || !cs.some(c=>String(c.gen||'').trim())) adapt.push(i+1); }); return {m, miss, adapt}; };
+const otTodo = (id, L) => { const m=otMap(id, L), miss=[], adapt=[], noq=[], mq=isQroc(id)?null:otQcmMap(id, L); // noq : hors sémiologie, les objectifs sans QCM
+  m.forEach((cs,i)=>{ if(!cs.length) miss.push(i+1); else if(!cs.some(c=>c.sch) || !cs.some(c=>String(c.gen||'').trim())) adapt.push(i+1); if(mq && !mq[i].length) noq.push(i+1); });
+  return {m, miss, adapt, noq, all:[...new Set([...miss, ...adapt, ...noq])].sort((a,b)=>a-b)}; };
 const otAns = cs => otSort(cs).map(c=>c.type==='qa'?String(c.back||''):plain(c.front)+'\n'+String(c.back||'')).join('\n\n').trim();
 const LI_RE = /^(?:[-•*]|\d{1,2}[.)])\s+/;
 function otGen(cs){ // la réponse en gros : celle de Claude, sinon l'essentiel, en tête de la réponse
@@ -8821,7 +8829,7 @@ function otGen(cs){ // la réponse en gros : celle de Claude, sinon l'essentiel,
 }
 const otWhy = cs => otSort(cs).map(c=>{ const m=String(c.back||'').match(/^\s*\*\*\s*Pourquoi\s*(?:\*\*\s*:|:\s*\*\*)\s*(.+)$/im); return m?m[1].trim():''; }).filter(Boolean).join(' ');
 function buildOtPrompt(o){ // traiter les objectifs : en gros, en détail avec les explications, et l'organigramme adapté à chacun
-  const ctx=chapCtx(o.chap), objs=o.objs, only=(o.only||[]).filter(n=>n>=1&&n<=objs.length), have=o.have||[], text=String(o.text||'').trim();
+  const ctx=chapCtx(o.chap), objs=o.objs, only=(o.only||[]).filter(n=>n>=1&&n<=objs.length), have=o.have||[], qo=o.qonly||[], Q=!!o.qcm, text=String(o.text||'').trim();
   const lv=(()=>{ try{ const l=LEVELS.find(x=>x.id===myLvl()); return l?l.name+' ('+l.an+')':'L3'; }catch{ return 'L3'; } })();
   return `${AI_GO}
 
@@ -8836,7 +8844,7 @@ ${text.slice(0,30000)}
 """`:"La leçon elle-même n'est pas disponible : appuie-toi seulement sur les réponses déjà écrites, plus bas."}
 
 ${objs.length?`Les objectifs de ce cours :
-${objs.map((t,i)=>(i+1)+'. '+t).join('\n')}${text?`\n\nSi cette liste n'est pas celle des objectifs écrits dans la leçon, traite ceux de la leçon, numérotés comme dans la leçon, et recopie-les tels quels dans "obj".`:''}${only.length&&only.length<objs.length?`\n\nTraite SEULEMENT ${only.length>1?'les objectifs':"l'objectif"} ${joinFr(only.map(String))}.`:''}${have.length?`\n\n${have.length>1?'Ces objectifs ont':'Cet objectif a'} déjà ${have.length>1?'leur':'sa'} réponse détaillée, ci-dessous : garde-la telle quelle, ne réécris pas "detail", et tire d'elle "general" et "schema".\n${have.map(([n,a])=>`Objectif ${n} :\n"""\n${String(a).slice(0,4000)}\n"""`).join('\n')}`:''}`:`Les objectifs de ce cours ne sont pas encore relevés. Trouve ceux qui sont écrits dans la leçon (souvent au début, sous « Objectifs »), recopie-les tels quels, dans leur ordre, numérotés à partir de 1, puis traite-les tous. Si la leçon n'en écrit aucun, tires-en de 3 à 8 de ses grandes parties, chacun formulé comme un objectif : un verbe, puis ce qu'il faut savoir.`}
+${objs.map((t,i)=>(i+1)+'. '+t).join('\n')}${text?`\n\nSi cette liste n'est pas celle des objectifs écrits dans la leçon, traite ceux de la leçon, numérotés comme dans la leçon, et recopie-les tels quels dans "obj".`:''}${only.length&&only.length<objs.length?`\n\nTraite SEULEMENT ${only.length>1?'les objectifs':"l'objectif"} ${joinFr(only.map(String))}.`:''}${have.length?`\n\n${have.length>1?'Ces objectifs ont':'Cet objectif a'} déjà ${have.length>1?'leur':'sa'} réponse détaillée, ci-dessous : garde-la telle quelle, ne réécris pas "detail", et tire d'elle "general" et "schema".\n${have.map(([n,a])=>`Objectif ${n} :\n"""\n${String(a).slice(0,4000)}\n"""`).join('\n')}`:''}${qo.length?`\n\n${qo.length>1?'Ces objectifs sont déjà traités':'Cet objectif est déjà traité'}, réponse ci-dessous : pour ${qo.length>1?'eux':'lui'}, écris seulement "obj" et "qcm", tirés de la leçon et de cette réponse.\n${qo.map(([n,a])=>`Objectif ${n} :\n"""\n${String(a).slice(0,4000)}\n"""`).join('\n')}`:''}`:`Les objectifs de ce cours ne sont pas encore relevés. Trouve ceux qui sont écrits dans la leçon (souvent au début, sous « Objectifs »), recopie-les tels quels, dans leur ordre, numérotés à partir de 1, puis traite-les tous. Si la leçon n'en écrit aucun, tires-en de 3 à 8 de ses grandes parties, chacun formulé comme un objectif : un verbe, puis ce qu'il faut savoir.`}
 
 Pour chaque objectif, un objet JSON :
 - "obj" : son numéro puis ses mots, ${objs.length?'exactement comme dans la liste ci-dessus':"tels qu'ils sont écrits dans la leçon"}.
@@ -8858,7 +8866,12 @@ Pour chaque objectif, un objet JSON :
   - fonctionnel : {"type":"fonctionnel","titre":"…","centre":"…","fonctions":[{"t":"…","c":["…"]}]}
   - relationnel : {"type":"relationnel","titre":"…","liens":[{"de":"…","lien":"…","vers":"…"}]}
   - comparatif : {"type":"comparatif","titre":"…","colonnes":["…","…"],"lignes":[{"t":"…","v":["…","…"]}]}
-  Les "t", "de", "vers" et les colonnes : 6 mots au plus. Les explications vont dans "d", dans les sous-nœuds "c" ou dans les cases "v", en une phrase courte. De 3 à 8 étapes, fonctions, liens ou lignes ; 3 niveaux de nœuds au plus.
+  Les "t", "de", "vers" et les colonnes : 6 mots au plus. Les explications vont dans "d", dans les sous-nœuds "c" ou dans les cases "v", en une phrase courte. De 3 à 8 étapes, fonctions, liens ou lignes ; 3 niveaux de nœuds au plus.${Q?`
+- "qcm" : de 2 à 4 QCM de style examen, comme ceux de la fac, qui vérifient que cet objectif est su : l'essentiel d'abord, puis les mécanismes et les pièges. Chacun : {"front":"…","choices":["…","…","…","…","…"],"answer":[…],"back":"…","lvl":1}.
+  - "choices" : 4 ou 5 propositions, une ou plusieurs justes. Les fausses sont plausibles et tirées de la leçon (une notion voisine, un chiffre, un mécanisme inversé), jamais absurdes ; pas de « toutes les réponses » ni de « aucune ».
+  - "answer" : les indices (à partir de 0) de TOUTES les bonnes propositions.
+  - "back" : une ligne par proposition, « A. Vrai : … » ou « B. Faux : … », avec ce que dit la leçon.
+  - "lvl" : 1 si le QCM porte sur l'essentiel, 2 sur un mécanisme ou une étape, 3 sur un détail.`:''}
 
 Règles :
 - Utilise SEULEMENT ce qui est écrit dans la leçon : aucune notion, aucun chiffre, aucun nom ni aucun exemple qui n'y figure pas, même si tu le sais exact. Reprends ses définitions, ses classifications, ses chiffres et ses formulations mot pour mot, ou de très près. Ne la contredis jamais.
@@ -8866,10 +8879,10 @@ Règles :
 - Dans le JSON, chaque retour à la ligne s'écrit \\n.
 
 N'écris aucune étape de travail, aucun plan ni commentaire. Réponds uniquement avec un tableau JSON, sans texte autour ni balises de code, de cette forme. ${AI_JSON}
-[{"obj":"1. …","question":"…","general":"**…** : …","detail":"**…** : …\\n\\n**…** :\\n- …\\n- …\\n**Pourquoi** : …","schema":{"type":"cascade","titre":"…","etapes":[{"t":"…","d":"…"},{"t":"…","d":"…"}]}}]`;
+[{"obj":"1. …","question":"…","general":"**…** : …","detail":"**…** : …\\n\\n**…** :\\n- …\\n- …\\n**Pourquoi** : …","schema":{"type":"cascade","titre":"…","etapes":[{"t":"…","d":"…"},{"t":"…","d":"…"}]}${Q?',"qcm":[{"front":"…","choices":["…","…","…","…","…"],"answer":[1,3],"back":"A. Faux : …\\nB. Vrai : …\\nC. Faux : …\\nD. Vrai : …\\nE. Faux : …","lvl":1}]':''}}]`;
 }
-function otPrompt(id, text, L){ const {m, miss, adapt}=otTodo(id, L), only=[...miss, ...adapt].sort((a,b)=>a-b);
-  return buildOtPrompt({chap:id, text, objs:L, only, have:adapt.map(n=>[n, otAns(m[n-1])])}); }
+function otPrompt(id, text, L){ const {m, miss, adapt, noq, all}=otTodo(id, L), qo=noq.filter(n=>!miss.includes(n) && !adapt.includes(n)); // qo : traités, il ne leur manque que leurs QCM
+  return buildOtPrompt({chap:id, text, objs:L, only:all, have:adapt.map(n=>[n, otAns(m[n-1])]), qonly:qo.map(n=>[n, otAns(m[n-1])]), qcm:!isQroc(id)}); }
 const OT_TYPES = {hierarchique:'hiérarchique', arborescent:'arborescent', lineaire:'linéaire', circulaire:'circulaire', fonctionnel:'fonctionnel', relationnel:'relationnel', cascade:'en cascade', comparatif:'comparatif'};
 const OT_ALIAS = [['hier','hierarchique'],['arbo','arborescent'],['arbre','arborescent'],['line','lineaire'],['seq','lineaire'],['etap','lineaire'],['circ','circulaire'],['cycl','circulaire'],['fonc','fonctionnel'],['rela','relationnel'],['casc','cascade'],['encasc','cascade'],['compar','comparatif'],['tabl','comparatif']];
 const otTypeName = t => OT_TYPES[t]||'arborescent';
@@ -8889,12 +8902,13 @@ function otSchNorm(s){ // l'organigramme de Claude, vérifié et borné
   return cols.length>=2&&out.lignes.length?out:null;
 }
 function otNorm(v){ // la réponse de Claude : un objet par objectif
-  if(v&&!Array.isArray(v)&&typeof v==='object'){ const k=Object.keys(v).find(k=>Array.isArray(v[k])); v=k?v[k]:[v]; }
+  if(v&&!Array.isArray(v)&&typeof v==='object'){ const k=Object.keys(v).some(k=>/^obj/.test(fold(k)))?null:Object.keys(v).find(k=>Array.isArray(v[k])); v=k?v[k]:[v]; }
   if(!Array.isArray(v)) return [];
   const out=[], s=x=>typeof x==='string'?x.trim():'';
   for(const x0 of v){ if(!x0||typeof x0!=='object') continue; const x={}; for(const k in x0) x[fold(k).replace(/[^a-z]/g,'')]=x0[k];
     const obj=String(x.obj||x.objectif||'').trim(); if(!obj) continue;
-    out.push({obj, q:s(x.question||x.front), g:s(x.general||x.generale||x.engros||x.essentiel), d:s(x.detail||x.detaille||x.back||x.reponse), sch:otSchNorm(x.schema||x.organigramme||x.org)}); }
+    const qa=[x.qcm, x.qcms, x.mcq].find(Array.isArray)||[], qcm=normalizeGenerated(qa.filter(y=>y&&typeof y==='object').map(y=>({...y, type:'qcm'}))).filter(c=>c.type==='qcm');
+    out.push({obj, q:s(x.question||x.front), g:s(x.general||x.generale||x.engros||x.essentiel), d:s(x.detail||x.detaille||x.back||x.reponse), sch:otSchNorm(x.schema||x.organigramme||x.org), qcm}); }
   return out;
 }
 function otParse(text){
@@ -8910,25 +8924,28 @@ function otAdopt(id, items){ // les objectifs traités par Claude deviennent ceu
   const list=items.map(it=>String(it.obj||'').replace(/^\s*\d{1,2}\s*[.)\-–:]\s*/,'').trim()).filter(t=>t && !obJunk(t)).slice(0,30).map(x=>x.slice(0,220));
   if(list.length) mqSet(id, {ob:list, obs:'claude'}); return list.length;
 }
-function otApply(id, items, ad, part){ // la réponse existante reste ; l'essentiel et l'organigramme s'y ajoutent, les objectifs sans réponse ont leur carte
+function otApply(id, items, ad, part){ // la réponse existante reste ; l'essentiel et l'organigramme s'y ajoutent, les objectifs sans réponse ont leur carte ; hors sémiologie, chacun a ses QCM
   let L=chapObjs(id).list; const wo=items.filter(it=>it.obj), hit=wo.filter(it=>otIdx(L, it.obj)>=0).length; ad=ad||0;
   if(!ad && !part && wo.length && hit*2<wo.length && (ad=otAdopt(id, wo))) L=chapObjs(id).list; // surtout d'autres objectifs que la liste : ceux écrits dans la leçon, que Claude a pris
-  const m=otMap(id, L), base=now(); let k=0, up=0;
-  for(const it of items){ const i=otIdx(L, it.obj); if(i<0) continue; const cs=otSort(m[i]);
-    if(cs.length){ const c=cs[0], ch={}; if(it.g) ch.gen=it.g; if(it.sch) ch.sch=it.sch; if(!String(c.back||'').trim() && it.d) ch.back=it.d;
-      if(Object.keys(ch).length){ Object.assign(c, ch); saveCard(c); up++; } }
-    else if(it.d||it.g){ const c=newCard({chap:id, type:'qa', front:it.q||L[i], back:it.d||it.g, gen:it.g||'', sch:it.sch||null, obj:(i+1)+'. '+L[i], lvl:1, redo:REDO_V, created:base+(k++)*10}); saveCard(c); m[i].push(c); } }
-  if(k && statusOf(id)===0) setStatus(id,1);
-  if(k||up||ad){ updateDueDot(); toast([ad?plural(ad,'objectif repris de la réponse de Claude','objectifs repris de la réponse de Claude'):'', k?plural(k,'objectif traité','objectifs traités'):'', up?plural(up,'objectif complété','objectifs complétés'):''].filter(Boolean).join(', ')+'.', 3200); }
-  return k+up+ad;
+  const Q=!isQroc(id), m=otMap(id, L), mq=Q?otQcmMap(id, L):null, base=now(); let k=0, up=0, nq=0, t=0;
+  for(const it of items){ const i=otIdx(L, it.obj); if(i<0) continue; let a=otSort(m[i])[0]||null;
+    if(a){ const ch={}; if(it.g && !String(a.gen||'').trim()) ch.gen=it.g; if(it.sch && !a.sch) ch.sch=it.sch; if(!String(a.back||'').trim() && it.d) ch.back=it.d;
+      if(Object.keys(ch).length){ Object.assign(a, ch); saveCard(a); up++; } }
+    else if(it.d||it.g){ a=newCard({chap:id, type:'qa', front:it.q||L[i], back:it.d||it.g, gen:it.g||'', sch:it.sch||null, obj:(i+1)+'. '+L[i], lvl:1, redo:REDO_V, created:base+(t++)*10}); saveCard(a); m[i].push(a); k++; }
+    if(!Q) continue; // en sémiologie, la réponse est la carte question-réponse (et la QROC)
+    if(!mq[i].length) for(const x of (it.qcm||[]).slice(0,5)){ const c=newCard({chap:id, type:'qcm', front:x.front, choices:x.choices, answer:x.answer, back:x.back||'', hint:x.hint||'', obj:(i+1)+'. '+L[i], lvl:[1,2,3].includes(x.lvl)?x.lvl:1, redo:REDO_V, created:base+(t++)*10}); saveCard(c); mq[i].push(c); nq++; }
+    if(a && a.type!=='qcm' && !a.ref && mq[i].length){ a.ref=1; saveCard(a); } } // ses QCM vont en révision, sa réponse reste à apprendre
+  if((k||nq) && statusOf(id)===0) setStatus(id,1);
+  if(k||up||ad||nq){ updateDueDot(); toast([ad?plural(ad,'objectif repris de la réponse de Claude','objectifs repris de la réponse de Claude'):'', k?plural(k,'objectif traité','objectifs traités'):'', up?plural(up,'objectif complété','objectifs complétés'):'', nq?plural(nq,'QCM ajouté','QCM ajoutés'):''].filter(Boolean).join(', ')+'.', 3200); }
+  return k+up+ad+nq;
 }
 async function otFill(id){ // avec l'accès à Claude : sans quitter la feuille
   const U=otState(id); if(U.busy||!AI.sample) return;
-  const L=chapObjs(id).list, {miss, adapt}=otTodo(id, L); if(L.length && !(miss.length+adapt.length)) return;
+  const L=chapObjs(id).list, {miss, all}=otTodo(id, L); if(L.length && !all.length) return;
   U.busy=true; U.err=''; paintSheet(true);
   const text=await otText(id);
   if(!text && (miss.length||!L.length)) U.err="Pas encore de cours pour cette leçon : ajoute d'abord ton cours dans « Mes documents de cours ».";
-  else { const part=L.length>0 && miss.length+adapt.length<L.length;
+  else { const part=L.length>0 && all.length<L.length;
    try{ const items=otNorm(await AI.sample.json(otPrompt(id, text, L), {modelTier:'default'})); if(!(items.length && otApply(id, items, 0, part))) U.err='Aucune réponse exploitable. Réessaie.'; }
    catch(e){ const items=e&&e.code==='invalid_json'&&e.text?otParse(e.text):[]; if(!(items.length && otApply(id, items, 0, part))) U.err=aiErr(e); } }
   U.busy=false; if(UI.sheetStack[UI.sheetStack.length-1]===mqSheet) paintSheet(true); rerender();
@@ -8944,21 +8961,23 @@ function otFindHTML(id, U){ // pas encore d'objectifs : Claude les relève dans 
       <button class="btn ${U.copied?'btn-primary':'btn-soft'}" data-act="ot-parse" data-id="${id}">Ajouter les réponses</button>`}
     ${U.err?`<p class="small" style="margin:0;color:var(--bad)">${esc(U.err)}</p>`:''}</div>`;
 }
-function otFillHTML(id, U, miss, adapt, n){
-  if(!(miss.length+adapt.length)) return '';
-  if(U.busy) return `<div class="notice stack" style="gap:4px"><strong>Claude traite ${miss.length+adapt.length>1?'les objectifs':"l'objectif"}…</strong><p class="small" style="margin:0">En gros, en détail et l'organigramme de chacun, à partir du cours de la leçon. Ça prend environ une minute.</p></div>`;
+function otFillHTML(id, U, T, n){ // ce qui reste à faire : les réponses, l'essentiel et l'organigramme, et hors sémiologie les QCM de chaque objectif
+  const {miss, adapt, noq, all}=T, Q=!isQroc(id), qn=Q&&noq.length>0, ans=miss.length+adapt.length>0;
+  if(!all.length) return '';
+  if(U.busy) return `<div class="notice stack" style="gap:4px"><strong>${ans?'Claude traite '+(all.length>1?'les objectifs':"l'objectif"):'Claude écrit les QCM'}…</strong><p class="small" style="margin:0">${ans?"En gros, en détail et l'organigramme de chacun"+(qn?', avec ses QCM':''):'De 2 à 4 QCM par objectif'}, à partir du cours de la leçon. Ça prend environ une minute.</p></div>`;
   const mine=otNotes(id).length>=200||docsTxt(id).length>0, has=mine||otHas(id);
-  const head=miss.length?`<strong>${miss.length===n?(n>1?'Objectifs pas encore traités':'Objectif pas encore traité'):(miss.length>1?miss.length+' objectifs pas encore traités':'1 objectif pas encore traité')}</strong>`
-    :`<strong>En gros et organigramme adapté</strong><p class="small" style="margin:0">Claude peut écrire l'essentiel de ${adapt.length>1?'ces '+adapt.length+' objectifs':'cet objectif'} et choisir pour chacun le type d'organigramme qui lui va.</p>`;
+  const head=miss.length?`<strong>${miss.length===n?(n>1?'Objectifs pas encore traités':'Objectif pas encore traité'):(miss.length>1?miss.length+' objectifs pas encore traités':'1 objectif pas encore traité')}</strong>${Q?`<p class="small" style="margin:0">Claude écrit pour chacun sa réponse, en gros et en détail, son organigramme et de 2 à 4 QCM.</p>`:''}`
+    :adapt.length?`<strong>En gros et organigramme adapté</strong><p class="small" style="margin:0">Claude peut écrire l'essentiel de ${adapt.length>1?'ces '+adapt.length+' objectifs':'cet objectif'} et choisir pour chacun le type d'organigramme qui lui va${qn?', puis les QCM qui manquent':''}.</p>`
+    :`<strong>Les QCM de tes objectifs</strong><p class="small" style="margin:0">Claude peut écrire de 2 à 4 QCM pour ${noq.length>1?'chacun de ces '+noq.length+' objectifs':'cet objectif'}, tirés de la leçon et de sa réponse.</p>`;
   if(miss.length && !has) return `<div class="notice warn stack" style="gap:8px">${head}<p class="small" style="margin:0">Pour que Claude les traite, ajoute d'abord ton cours à la leçon.</p><button class="btn btn-soft" data-act="imp-lesson" data-id="${id}">Importer mon cours</button></div>`;
   return `<div class="notice${miss.length?' warn':''} stack" style="gap:8px" id="otFill">${head}
-    ${AI.sample?`<button class="btn ${miss.length?'btn-primary':'btn-soft'}" data-act="ot-fill" data-id="${id}">${miss.length?'Traiter avec Claude':'Adapter avec Claude'}</button>`
+    ${AI.sample?`<button class="btn ${miss.length?'btn-primary':'btn-soft'}" data-act="ot-fill" data-id="${id}">${miss.length?'Traiter avec Claude':adapt.length?'Adapter avec Claude':'Écrire les QCM avec Claude'}</button>`
      :`<p class="small" style="margin:0">Copie la consigne, colle-la dans Claude, puis colle ici toute sa réponse.</p>
       <button class="btn ${U.copied?'btn-ghost':miss.length?'btn-primary':'btn-soft'}" data-act="ot-copy" data-id="${id}">${U.copied?'Consigne copiée ✓ · la copier à nouveau':'Copier la consigne pour Claude'}</button>
       <textarea data-input="ot-paste" rows="3" placeholder="Colle ici la réponse de Claude">${esc(U.paste||'')}</textarea>
       <button class="btn ${U.copied?'btn-primary':'btn-soft'}" data-act="ot-parse" data-id="${id}">Ajouter les réponses</button>`}
     ${U.err?`<p class="small" style="margin:0;color:var(--bad)">${esc(U.err)}</p>`:''}
-    ${miss.length?`<p class="small muted" style="margin:0">${mine?'Claude répond seulement avec ton cours (tes notes ou tes documents de la leçon).':"Claude répond avec le cours de la promo, des années passées : vérifie avec ton cours. Pour qu'il réponde avec le tien, ajoute-le dans « Mes documents de cours »."} Les réponses sont gardées dans les cartes de la leçon.</p>`:''}</div>`;
+    ${miss.length||qn?`<p class="small muted" style="margin:0">${mine?'Claude répond seulement avec ton cours (tes notes ou tes documents de la leçon).':has?"Claude répond avec le cours de la promo, des années passées : vérifie avec ton cours. Pour qu'il réponde avec le tien, ajoute-le dans « Mes documents de cours ».":'Claude part des réponses déjà écrites.'} ${Q?"Les réponses restent ici, à apprendre ; les QCM vont dans « QCM de l'appli » et dans tes révisions.":'Chaque réponse devient une carte question-réponse de la leçon, et une de tes QROC.'}</p>`:''}</div>`;
 }
 function otListHTML(id, L, m, mode){ // chaque objectif, puis sa réponse : en gros, ou en détail avec ses explications
   const {L:lv}=ficheCards(id);
@@ -8988,10 +9007,10 @@ function mqQrocHTML(id, p, n, st, nq){ // étape 2 en sémiologie : les QROC, à
 function mqSheet(){
   const id=UI.mqId, c=CH[id], top=sheetTop('Objectifs, puis '+(c&&isQroc(id)?'QROC':'QCM')); if(!c) return top+'<p>Leçon introuvable.</p>';
   const p=mqOf(id), O=chapObjs(id), L=O.list, n=L.length, st=statusOf(id), fl=!!(UI.flow&&UI.flow.on), U=otState(id);
-  const {m, miss, adapt}=n?otTodo(id, L):{m:[], miss:[], adapt:[]}, used=m.reduce((a,x)=>a+x.length,0), loose=n?chapCardsAll(id).filter(x=>!x.suspended).length-used:0, dm=U.lv==='d';
+  const T=n?otTodo(id, L):{m:[], miss:[], adapt:[], noq:[], all:[]}, {m, miss}=T, used=n?otMapAll(id, L).reduce((a,x)=>a+x.length,0):0, loose=n?chapCardsAll(id).filter(x=>!x.suspended).length-used:0, dm=U.lv==='d';
   const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${st>=2?'Leçon apprise ✓':esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2>
     <p class="small muted" style="margin:0">D'abord ses objectifs traités, en gros puis en détail. Ensuite, tes ${isQroc(id)?'QROC':'QCM de la fac'}.</p></div>`;
-  const fill=n?otFillHTML(id, U, miss, adapt, n):'';
+  const fill=n?otFillHTML(id, U, T, n):'';
   const s1=`<section class="panel stack" id="mqO"><div class="section-title"><h3 style="margin:0">1. Tes objectifs traités${n?` <span class="small muted">· ${n}</span>`:''}</h3>${n?`<button class="btn btn-ghost" data-act="org-open" data-id="${id}">Organigramme</button>`:''}</div>
     ${obJunkNote(id, O)}${n?`<div class="seg" role="group" aria-label="Réponses"><button data-act="ot-lv" data-lv="g" aria-pressed="${!dm}">En gros</button><button data-act="ot-lv" data-lv="d" aria-pressed="${dm}">En détail</button></div>
      <p class="small" style="margin:0">${dm?'Chaque objectif en détail, avec les explications de la leçon.':"L'essentiel de chaque objectif : apprends-le d'abord, puis passe au détail."}</p>
