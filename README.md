@@ -46,6 +46,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   on zoome avec deux doigts ou les boutons. Une fois les objectifs appris : tes QCM de la fac, faits sur tes propres documents ; tu touches ton score. En sémiologie, l'examen pose des QROC :
   l'appli te fait répondre par écrit aux questions de tes objectifs traités, corrige élément par élément et note ton score
   (ou QROC de la promo, des années passées, ou QROC préparées par Claude, sans rien enregistrer).
+- **Gestes en séance** : toucher la carte montre la réponse ; une fois la réponse lue, glisser la carte vers la droite
+  la note « Je savais » (ou « Bien », « Réussi »), vers la gauche « À revoir » (au clavier : flèches → et ←). Les boutons
+  et les lignes réagissent au toucher, avec une petite vibration sur Android (Moi → Vibrations). Retirer une carte,
+  la remettre à un autre jour ou l'enlever de « Mes erreurs » propose « Annuler » pendant quelques secondes ;
+  les fiches s'ouvrent en glissant.
 - **Carte de cours** : dans la liste d'une matière, toucher une leçon l'ouvre sur place : ses objectifs (traités ou non),
   ses QCM (score de la fac, QCM de l'appli, QCM par Claude) et ses QROC, puis « Ouvrir la leçon ».
 - **Mes erreurs** (Réviser, Accueil, Moi) : chaque question ratée, en séance, en QCM, en QROC ou à un examen, y reste

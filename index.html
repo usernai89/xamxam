@@ -1223,6 +1223,41 @@ details.syn[open]>summary .chev{transform:rotate(90deg)}
   .wk{display:flex}
   .d-kpis{gap:22px}
 }
+/* v94 — interactions : ce qu'on touche réagit ; la carte se touche et se glisse ; « Annuler » ; les fiches glissent */
+button.chap,button.rsm,button.lrow,button.citem,button.mod-prog,.err-it>summary,button.chip,.cal-d,.grade,.qcm button,button.xt,button.kpi,button.side-card,button.cahier,.swatch,.seg button,.icon-btn{transition:transform .12s ease,background-color .15s ease,border-color .15s ease}
+button.chap:active,button.rsm:active,button.lrow:active,button.citem:active,button.mod-prog:active,.err-it>summary:active{background-color:var(--surface2)}
+button.chip:active,.cal-d:not(:disabled):active,.grade:active,.qcm button:not(:disabled):active,button.xt:active,button.kpi:not(:disabled):active,button.side-card:active,button.cahier:active,.swatch:active,.seg button:active,.icon-btn:active{transform:scale(.96)}
+#flash{position:relative;transition:transform .22s cubic-bezier(.2,.8,.2,1),opacity .18s ease,box-shadow .15s ease}
+#flash.fl-tap{cursor:pointer}
+#flash.fl-tap:active{transform:scale(.985)}
+.fl-tip{margin:auto 0 0;padding-top:6px;text-align:center;font-size:.8125rem;color:var(--muted)}
+#flash.rev{touch-action:pan-y pinch-zoom}
+#flash.rev .qcm button[disabled]{pointer-events:none}
+#flash.sw-drag{transition:none;will-change:transform}
+#flash.sw-out{transition:transform .17s ease-in,opacity .17s ease-in;pointer-events:none}
+#flash.sw-in{animation:swIn .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes swIn{from{opacity:0;transform:scale(.96) translateY(10px)}to{opacity:1;transform:none}}
+#flash[data-sw]::after{content:attr(data-lab);position:absolute;top:16px;padding:6px 14px;border-radius:999px;border:2px solid currentColor;font-weight:800;font-size:.9375rem;opacity:var(--sw,0);pointer-events:none}
+#flash[data-sw=ok]::after{left:16px;color:var(--good);background:var(--good-soft);transform:rotate(-8deg)}
+#flash[data-sw=ko]::after{right:16px;color:var(--bad);background:var(--bad-soft);transform:rotate(8deg)}
+#flash[data-sw=ok]{box-shadow:0 0 0 calc(var(--sw,0) * 3px) var(--good)}
+#flash[data-sw=ko]{box-shadow:0 0 0 calc(var(--sw,0) * 3px) var(--bad)}
+.sw-tip{margin:8px 0 0;text-align:center;font-size:.8125rem;color:var(--muted)}
+.sw-tip b{color:var(--fg);font-weight:700;white-space:nowrap}
+#toast.has-act{display:flex;align-items:center;gap:4px;text-align:left;padding:5px 5px 5px 15px}
+.toast-undo{flex:none;border:0;background:transparent;color:inherit;font:inherit;font-weight:800;text-decoration:underline;text-underline-offset:3px;padding:0 12px;min-height:40px;border-radius:8px;cursor:pointer}
+.toast-undo:active{background:color-mix(in srgb,currentColor 18%,transparent)}
+#sheet.sh-up{animation:shUp .24s cubic-bezier(.2,.8,.2,1)}
+#sheet.sh-anim{overflow-x:hidden}
+#sheetIn.sh-push{animation:shIn .22s cubic-bezier(.2,.8,.2,1)}
+#sheetIn.sh-pop{animation:shBack .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes shUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes shIn{from{opacity:0;transform:translateX(32px)}to{opacity:1;transform:none}}
+@keyframes shBack{from{opacity:0;transform:translateX(-32px)}to{opacity:1;transform:none}}
+.xh-cal{min-height:40px}
+.xh-goal-s .xh-link{padding:10px 6px;margin:-10px -6px}
+.mq-edit summary{padding:10px 0}
+@media (prefers-reduced-motion: reduce){#sheet.sh-up,#sheetIn.sh-push,#sheetIn.sh-pop,#flash.sw-in{animation:none}#flash,#flash.sw-out{transition:none}}
 </style>
 <style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
 </head>
@@ -1613,7 +1648,7 @@ const FONTS = {
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
 const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', eng:'Anglais médical', cas:'Cas cliniques', img:"Analyse d'images", exo:'Exercices de calcul', edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
-const DEFAULT_PREFS = {t:0, name:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', qcmRecall:'0',
+const DEFAULT_PREFS = {t:0, name:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
 
@@ -1671,13 +1706,15 @@ function mix(a,b,t){ const pa=a.replace('#',''), pb=b.replace('#',''); const o=[
 function inkFor(hex){ return lum(hex)>0.42?'#14111B':'#FFFFFF'; }
 function lsGet(k){ try{ return localStorage.getItem(k); }catch{ return null; } }
 function lsSet(k,v){ try{ localStorage.setItem(k,v); return true; }catch{ return false; } }
-let toastTimer;
+let toastTimer, toastUndo=null; // « Annuler » dans le message du bas
 function aiLinks(){ const l=(n,u)=>`<a class="btn btn-ghost" style="flex:1;text-decoration:none;padding-left:4px;padding-right:4px" href="${u}" target="_blank" rel="noopener">${n}</a>`;
   return `<div class="row" style="gap:6px;flex-wrap:nowrap">${l('Claude','https://claude.ai/new')}${l('ChatGPT','https://chatgpt.com/')}${l('Copilot','https://copilot.microsoft.com/')}${l('Gemini','https://gemini.google.com/')}</div>
   <p class="small muted">Message trop long pour l'IA (Copilot surtout) ? Colle la leçon en deux fois. Réponse coupée au milieu ? Écris-lui « continue », puis colle ses réponses ci-dessous, l'une après l'autre.</p>`; }
 function appUrl(){ try{ return new URL('./', location.href).href; }catch{ return location.href; } }
 async function copyLink(t){ try{ await navigator.clipboard.writeText(t); toast('Lien copié : '+t, 3600); }catch{ window.prompt('Copie ce lien :', t); } }
-function toast(msg, ms=2600){ const t=$('#toast'); t.textContent=msg; t.hidden=false; clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.hidden=true, ms); }
+function toast(msg, ms=2600, undo){ const t=$('#toast'); t.textContent=msg; toastUndo=typeof undo==='function'?undo:null; t.classList.toggle('has-act', !!toastUndo);
+  if(toastUndo){ const b=document.createElement('button'); b.type='button'; b.className='toast-undo'; b.dataset.act='toast-undo'; b.textContent='Annuler'; t.appendChild(b); ms=Math.max(ms,5000); }
+  t.hidden=false; clearTimeout(toastTimer); toastTimer=setTimeout(()=>{ t.hidden=true; toastUndo=null; }, ms); }
 async function copyText(text, fallbackEl){
   try{ await navigator.clipboard.writeText(text); toast('Copié'); }
   catch{ if(fallbackEl){ fallbackEl.focus(); fallbackEl.select(); } toast('Sélectionne le texte et copie-le'); }
@@ -2188,7 +2225,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 93; // à changer avec VERSION dans sw.js
+const APP_VER = 94; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3149,6 +3186,7 @@ function appearancePanel(){
    <div class="field"><span>Coins</span>${seg('radius',[['square','Droits'],['soft','Doux'],['round','Ronds']])}</div>
    <div class="field"><span>Espacement</span>${seg('density',[['tight','Compact'],['normal','Normal'],['airy','Très aéré']])}</div>
    <div class="field"><span>Animation des cartes</span>${seg('anim',[['flip','Retourner'],['fade','Fondu'],['none','Aucune']])}</div>
+   <div class="field"><span>Vibrations <span class="field-hint">un petit retour quand tu touches, sur Android</span></span>${seg('haptic',[['1','Oui'],['0','Non']])}</div>
    <div class="field"><span>Boutons de réponse</span>${seg('buttons',[['4','4 boutons'],['2','2 boutons']])}</div>
    <div class="field"><span>Après la correction <span class="field-hint">QCM et réponses écrites ou à l'oral</span></span>${seg('autoGrade',[['1','XamXam classe la carte'],['0','Je choisis moi-même']])}</div>
    <div class="field"><span>QCM <span class="field-hint">répondre de mémoire avant de voir les propositions</span></span>${seg('qcmRecall',[['0','Propositions tout de suite'],['1','De mémoire d\'abord']])}</div>
@@ -3165,7 +3203,12 @@ function layoutPanel(){
 
 // ---------- Feuilles (plein écran) ----------
 function sheetTop(title){ return `<div class="layer-top"><button class="icon-btn" data-act="sheet-back" aria-label="Retour">${I.back}</button><h2>${esc(title)}</h2></div>`; }
-function openSheet(fn){ UI.sheetStack.push(fn); paintSheet(); }
+function openSheet(fn){ const first=!UI.sheetStack.length; UI.sheetStack.push(fn); paintSheet(); sheetAnim(first?'up':'push'); }
+function sheetAnim(kind){ // la première fiche monte ; la suivante arrive de la droite ; « retour » ramène la précédente par la gauche
+  const sh=$('#sheet'), el=$('#sheetIn'); if(!sh||!el||sh.hidden||S.prefs.anim==='none'||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const t=kind==='up'?sh:el; sh.classList.remove('sh-up','sh-anim'); el.classList.remove('sh-push','sh-pop'); void t.offsetWidth;
+  t.classList.add('sh-'+kind); if(t===el) sh.classList.add('sh-anim');
+  clearTimeout(UI.shT); UI.shT=setTimeout(()=>{ sh.classList.remove('sh-up','sh-anim'); el.classList.remove('sh-push','sh-pop'); }, 340); }
 function paintSheet(keepScroll){
   const el=$('#sheet'); const fn=UI.sheetStack[UI.sheetStack.length-1];
   if(!fn){ el.hidden=true; document.body.style.overflow=$('#session').hidden?'':'hidden'; histSync(); return; }
@@ -3191,7 +3234,7 @@ window.addEventListener('popstate', ()=>{
 });
 // après un retour, la garde est reposée au prochain geste (les navigateurs ignorent une entrée ajoutée sans geste)
 ['pointerup','keydown'].forEach(ev=>document.addEventListener(ev, ()=>{ if(!H.guard && overlayOpen()) histSync(); }, true));
-function closeSheet(){ UI.sheetStack.pop(); paintSheet(); if(!UI.sheetStack.length) rerender(); }
+function closeSheet(){ UI.sheetStack.pop(); paintSheet(); if(!UI.sheetStack.length) rerender(); else sheetAnim('pop'); }
 
 // ---------- Éditeur de carte ----------
 let ED=null;
@@ -3276,12 +3319,12 @@ function startSession(mode, scope, opt){
   $('#session').hidden=false; document.body.style.overflow='hidden'; histSync();
   nextCard();
 }
-function nextCard(){
+function nextCard(force){
   recStop(); if((S.prefs.ans||'flip')==='voice'){ try{ speechSynthesis.cancel(); }catch{} }
   const s=SESS; const t=now();
   if(s.limit && s.done>0 && t-s.start>=s.limit){ s.timeUp=true; sessionDone(); return; }
-  let id=null;
-  if(s.mode==='srs'){
+  let id=force&&S.cards[force]?force:null; // « Annuler » après un retrait : cette carte revient tout de suite
+  if(id){} else if(s.mode==='srs'){
     s.later.sort((a,b)=>(S.cards[a]?.srs.due||0)-(S.cards[b]?.srs.due||0));
     if(s.later.length && S.cards[s.later[0]] && S.cards[s.later[0]].srs.due<=t) id=s.later.shift();
     else if(s.queue.length) id=s.queue.shift();
@@ -3321,21 +3364,21 @@ function paintSession(anim){
     const inner=`${cur.res?ansResHTML(c,cur):''}${img('back')}${gn?`<p class="eyebrow" style="margin:0">En gros</p><div class="rt">${md(gn)}</div>${c.back?'<p class="eyebrow" style="margin:0">En détail</p>':''}`:''}${c.back?`<div class="rt">${md(c.type==='qcm'?qcmRelabel(c.back, cur.ord):c.back)}</div>`:''}${c.say?`<button class="btn btn-ghost" style="align-self:flex-start" data-act="say" data-l="en-US" data-t="${esc(c.say)}">${I.ear} Écouter en anglais</button>`:''}${c.hint?`<div class="hintbox"><p class="eyebrow">Pour retenir</p><div class="rt">${md(c.hint)}</div></div>`:''}`;
     back=qa+(inner?`<div class="fl-back"><p class="fl-lab">${c.type==='qcm'?'Explication':'Réponse'}</p>${inner}</div>`:'');
   }
-  const vd=autoVerdict(c, cur);
+  const vd=autoVerdict(c, cur), tapR=!cur.revealed && !cur.disc && c.type!=='qcm' && !am; // toucher la carte montre la réponse
   const actions = cur.disc ? discButtons(c) : !cur.revealed
     ? (c.type==='qcm'?(cur.hideQ?`<button class="btn btn-primary btn-lg" data-act="qcm-show">Voir les propositions</button>`:`<button class="btn btn-primary btn-lg" data-act="reveal">Valider mes réponses</button>`):`<button class="btn btn-primary btn-lg" data-act="reveal">${am?'Voir la correction':'Afficher la réponse'}</button>`)
     : vd ? verdictHTML(c, vd)
     : needCheck(c, cur) ? `<p class="small muted" style="margin:0;text-align:center">${cur.aiBusy?'Claude corrige ta réponse…':'Touche les éléments en gris pour dire si tu les avais, puis valide : XamXam classe la carte.'}</p><button class="btn btn-primary btn-lg" data-act="ans-validate">Valider ma correction</button><button class="btn-link" data-act="grade-manual">Choisir moi-même</button>`
-    : ansSugg(gradeButtons(c), cur);
+    : ansSugg(gradeButtons(c), cur)+swTipHTML(cur);
   const tot=Math.max(s.done+1, s.done+(s.mode==='srs'?r.nw+r.lrn+r.rev:r.n));
   const where=[s.tmp?'Test de la leçon, rien n\'est enregistré':s.qnow?'QCM de la leçon':s.qroc?'QROC de la leçon':s.qrocRe?'QROC ratées':s.errs?'Mes erreurs':({srs:'Révisions du jour', recent:'Cartes de la semaine', cram:'Bachotage', hard:'Cartes difficiles', list:'Révision ciblée'}[s.mode]||'Révision'), s.scope&&s.scope!=='all'?scopeLabel(s.scope):'', 'carte '+(s.done+1)+' sur '+tot].filter(Boolean).join(' · ');
   const kind=c.type==='qcm'?'QCM':c.type==='cloze'?'Texte à trous':c.img?'Image à identifier':am?'Question à rédiger':'Question';
   $('#sessIn').innerHTML=`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Quitter la révision">${I.x}</button><div class="sess-bar"><i style="width:${prog}%"></i></div>${counter}${s.undo?'<button class="icon-btn" data-act="sess-undo" aria-label="Annuler la dernière note" title="Annuler la dernière note" style="font-size:1.25rem">↶</button>':''}</div>
    <p class="sess-where">${esc(where)}</p>
    <div class="sess-grid"><div class="sess-main">
-   <article class="flash ${cur.revealed?'rev':''} ${anim&&S.prefs.anim!=='none'?'anim-'+S.prefs.anim:''}" id="flash">
+   <article class="flash ${cur.revealed?'rev':''} ${anim&&S.prefs.anim!=='none'?'anim-'+S.prefs.anim:''}${tapR?' fl-tap':''}" id="flash"${tapR?' data-act="reveal"':''}>
      <div class="spread"><p class="eyebrow">${ch?esc(SUBS[ch.sub].name)+' · '+esc(ch.title):(c.syn&&SYN_BY[c.syn]?'Syndromes · '+esc(SYN_SYS[SYN_BY[c.syn].sys]):c.tri&&TRI_BY[c.tri]?'Triades · '+esc(TRI_SYS[TRI_BY[c.tri].sys]):c.exa&&EXA_BY[c.exa]?'Examen clinique · '+esc(EXA_SYS[EXA_BY[c.exa].sys]):c.eng&&ENG_BY[c.eng]?'Anglais médical · '+esc(ENG_BY[c.eng].n):c.sch&&SCH_BY[c.sch]?"Analyse d'images · "+esc(SCH_BY[c.sch].n):'Sans leçon')}</p><span class="fl-kind">${kind}</span>${c.lvl&&LVL_NAME[c.lvl]?'<span class="badge lvl">'+LVL_NAME[c.lvl]+'</span>':''}${cur.disc?'<span class="badge new">Nouvelle · à découvrir</span>':''}${c.example?'<span class="badge ex">Exemple</span>':''}${c.exam?'<span class="badge">'+esc(annLabel(c.exam))+'</span>':''}</div>
-     ${img('front')}${front}${back}
+     ${img('front')}${front}${back}${tapR?tapTipHTML(cur):''}
    </article>
    ${cur.revealed?`<div class="tools">${AI.sample?`<button class="btn btn-ghost" data-act="explain">${I.spark} Expliquer</button>`:''}${c.tmp?'<span class="small muted" style="align-self:center">Carte temporaire : elle ne sera pas enregistrée.</span>':`<button class="btn btn-ghost" data-act="sess-edit">${I.pen} Modifier</button>${c.srs.state==='new'&&s.mode==='srs'?'<button class="btn btn-ghost" data-act="sess-later">Pas aujourd\'hui</button>':''}<button class="btn btn-ghost" data-act="sess-suspend">Retirer de mes révisions</button>`}</div>`:''}
    ${(!cur.revealed&&!cur.disc&&(c.type==='qa'||c.type==='cloze'))?ansModesHTML():''}<div class="sess-actions">${actions}</div></div>${sessAsideHTML(r)}</div>`;
@@ -3343,6 +3386,17 @@ function paintSession(anim){
   if(vd) autoNext(c, cur, vd);
   if(am==='voice' && !cur.revealed && !cur.spoke){ cur.spoke=true; sayText(ansQuestion(c), 'fr-FR'); }
 }
+// ---------- Gestes en séance : toucher la carte pour voir la réponse, la glisser pour la noter ----------
+function tipOn(k){ return (+lsGet('xamxam.tip.'+k+'N')||0)<3 && (+lsGet('xamxam.tip.'+k+'H')||0)<30 && matchMedia('(pointer: coarse)').matches; } // l'astuce s'efface une fois le geste connu
+function tipInc(k, w){ const key='xamxam.tip.'+k+w; lsSet(key, String((+lsGet(key)||0)+1)); }
+function tapTipHTML(cur){ if(!tipOn('tap')) return ''; if(!cur.tapT){ cur.tapT=1; tipInc('tap','H'); } return '<p class="fl-tip" aria-hidden="true">Touche la carte pour voir la réponse</p>'; }
+function swLabels(){ return SESS.mode!=='srs'?['À revoir','Je savais']:String(S.prefs.buttons)==='2'?['Raté','Réussi']:['À revoir','Bien']; }
+function swTipHTML(cur){ if(!tipOn('sw')) return ''; if(!cur.swT){ cur.swT=1; tipInc('sw','H'); } const L=swLabels();
+  return `<p class="sw-tip" aria-hidden="true">Ou glisse la carte : <b>→ ${esc(L[1])}</b> · <b>← ${esc(L[0])}</b></p>`; }
+function sessBack(s, id){ // « Annuler » : la carte retirée revient dans la séance en cours
+  if(SESS!==s || s.finished || $('#session').hidden || !S.cards[id]){ toast('Carte remise dans tes révisions.'); return; }
+  if(s.cur && s.cur.id!==id) s.queue.unshift(s.cur.id);
+  nextCard(id); toast('Carte remise dans ta séance.'); }
 function discButtons(c){
   const iv=g=>fmtIvl(nextSrs(c.srs,g,false).due-now());
   return `<p class="disc-note">Nouvelle carte : lis la réponse tranquillement, il n'y a rien à noter.</p><div class="grades two"><button class="grade g3" data-act="grade" data-g="3">Je l'ai lue<small>revient dans ${iv(3)}</small></button><button class="grade g4" data-act="grade" data-g="4">Je la savais déjà<small>dans ${iv(4)}</small></button></div>`;
@@ -3382,6 +3436,7 @@ function reveal(){
   if(cur.rec){ recStop(); cur.rec=false; }
   if(c && ansMode(c,cur) && (cur.text||'').trim()){ cur.base=gradeAnswer(gradeRef(c), cur.text); cur.res=combineEls(cur.base, null, null); if(cur.res && AI.sample) sessAiGrade(cur, gradeRef(c)); }
   cur.revealed=true; paintSession(true);
+  const v=autoVerdict(c, cur); if(v) haptic(v.ok?10:[18,70,18]); // juste ou faux : on le sent aussi
 }
 function grade(g){
   const s=SESS, cur=s.cur, c=S.cards[cur.id]; if(!c) return nextCard();
@@ -5992,7 +6047,8 @@ document.addEventListener('click', async e=>{
     case 'dash-open': { const mid=d.id||''; openSheet(()=>dashSheet(mid)); break; }
     case 'err-open': { if(SESS&&SESS.finished) closeSession(); UI.errMod=d.mod||''; const ss=UI.sheetStack; if(ss[ss.length-1]===errSheet) paintSheet(true); else openSheet(errSheet); break; }
     case 'err-mod': UI.errMod=d.m||''; paintSheet(true); break;
-    case 'err-del': { const c=S.cards[d.id]; if(c&&c.err){ delete c.err; saveCard(c,{fast:true}); } paintSheet(true); rerender(); toast('Retirée de « Mes erreurs ».', 1800); break; }
+    case 'err-del': { const c=S.cards[d.id], old=c&&c.err?clone(c.err):null; if(old){ delete c.err; saveCard(c,{fast:true}); } paintSheet(true); rerender();
+      toast('Retirée de « Mes erreurs ».', 5000, old?()=>{ const c2=S.cards[c.id]; if(!c2) return; c2.err=old; saveCard(c2,{fast:true}); if(UI.sheetStack.length) paintSheet(true); rerender(); toast('Remise dans « Mes erreurs ».', 1800); }:null); break; }
     case 'err-go': { const modOf=c=>CH[c.chap]?CH[c.chap].mod:'_'; let L=errCards(); if(d.mod) L=L.filter(c=>modOf(c)===d.mod); if(d.day) L=L.filter(c=>dayKey(c.err.t)===d.day);
       if(!L.length){ toast('Aucune erreur à refaire ici.'); break; } const stack=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
       startSession('list', 'all', {ids:L.map(c=>c.id), errs:true}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
@@ -6056,17 +6112,20 @@ document.addEventListener('click', async e=>{
       UI.sheetStack=[]; paintSheet(); if(SESS) { $('#session').hidden=true; SESS=null; } startSession(d.mode, d.scope, d.min?{minutes:+d.min}:null); break;
     case 'start-missed': { const ids=UI.lastMissed||[], o=SESS, q=!!(o&&(o.qroc||o.qrocRe)); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', q?o.scope:'all', {ids, write:q}); if(SESS&&q) SESS.stack=o.stack; break; }
     case 'rev-mode': UI.rev.mode=d.m; rerender(); break;
-    case 'reveal': reveal(); break;
+    case 'reveal': { if(a.id==='flash'){ if(e.target.closest('a[href],input,textarea,select,summary,label,video,audio')) break; const sl=window.getSelection&&getSelection(); if(sl && String(sl).trim()) break; tipInc('tap','N'); } reveal(); break; }
     case 'qcm-show': { const cur=SESS&&SESS.cur; if(cur){ const t=$('#qcmRecall'); if(t) cur.recall=t.value; cur.hideQ=false; paintSession(); } break; }
     case 'qcm-pick': { const cur=SESS.cur; const i=+d.i; if(cur.picked.has(i)) cur.picked.delete(i); else cur.picked.add(i); a.setAttribute('aria-pressed', cur.picked.has(i)); break; }
-    case 'grade': grade(+d.g); break;
+    case 'grade': haptic(6); grade(+d.g); break;
     case 'sess-close': closeSession(); break;
     case 'sess-edit': { autoStop(SESS.cur); const id=SESS.cur.id; openEditor(id); break; }
     case 'sess-undo': { const s=SESS, u=s&&s.undo; if(!u) break; const c=S.cards[u.id]; if(c){ c.srs=u.srs; if(u.err) c.err=u.err; else delete c.err; saveCard(c,{fast:true}); } s.errIds=u.eI; s.errFix=u.eF;
       s.queue=u.queue; s.later=u.later; s.done=u.done; s.ok=u.ok; s.missed=u.missed; if(u.day) S.stats.days[dayKey()]=u.day; else delete S.stats.days[dayKey()]; saveLocal();
       s.cur=u.cur; s.cur.revealed=true; s.undo=null; updateDueDot(); paintSession(); toast('Note annulée : choisis à nouveau'); break; }
-    case 'sess-suspend': { SESS.undo=null; const c=S.cards[SESS.cur.id]; if(c){ c.suspended=true; saveCard(c); SESS.later=SESS.later.filter(x=>x!==c.id); } updateDueDot(); toast('Carte retirée de tes révisions. Tu peux la réactiver en la modifiant dans Mes cartes.', 3600); nextCard(); break; }
-    case 'sess-later': { SESS.undo=null; const c=S.cards[SESS.cur.id]; if(c){ c.later=dayKey(); saveCard(c); } updateDueDot(); toast('Elle reviendra un autre jour.'); nextCard(); break; }
+    case 'toast-undo': { const f=toastUndo; toastUndo=null; clearTimeout(toastTimer); $('#toast').hidden=true; if(f) f(); break; }
+    case 'sess-suspend': { const s=SESS; s.undo=null; const c=S.cards[s.cur.id]; if(c){ c.suspended=true; saveCard(c); s.later=s.later.filter(x=>x!==c.id); } updateDueDot();
+      toast('Carte retirée de tes révisions.', 6000, c?()=>{ const c2=S.cards[c.id]; if(!c2) return; delete c2.suspended; saveCard(c2); updateDueDot(); sessBack(s, c2.id); }:null); nextCard(); break; }
+    case 'sess-later': { const s=SESS; s.undo=null; const c=S.cards[s.cur.id], old=c&&c.later; if(c){ c.later=dayKey(); saveCard(c); } updateDueDot();
+      toast('Elle reviendra un autre jour.', 5000, c?()=>{ const c2=S.cards[c.id]; if(!c2) return; if(old==null) delete c2.later; else c2.later=old; saveCard(c2); updateDueDot(); sessBack(s, c2.id); }:null); nextCard(); break; }
     case 'explain': { autoStop(SESS&&SESS.cur); UI.explainCard=S.cards[SESS.cur.id]; openSheet(explainSheet); streamTo($('#explainOut'), buildExplainPrompt(UI.explainCard)); break; }
     case 'new-tab': UI.newTab=d.t; rerender(); break;
     case 'gen-src': UI.gen.source=d.s; rerender(); break;
@@ -6161,7 +6220,7 @@ document.addEventListener('click', async e=>{
     case 'theme': S.prefs.theme=d.k; if(d.k==='neon'||d.k==='sahel'){ S.prefs.font='jakarta'; S.prefs.radius='round'; } savePrefs(); applyTheme(); rerender(); break;
     case 'theme-std': S.prefs.theme='cahier'; S.prefs.accent=''; S.prefs.mode='light'; savePrefs(); applyTheme(); rerender(); toast('Couleurs des captures remises : thème Cahier, mode clair.'); break;
     case 'accent': S.prefs.accent=d.v; savePrefs(); applyTheme(); rerender(); break;
-    case 'pref-set': { const k=d.k; let v=d.v; if(k==='buttons') v=+v; S.prefs[k]=v; savePrefs(); applyTheme(); rerender(); break; }
+    case 'pref-set': { const k=d.k; let v=d.v; if(k==='buttons') v=+v; S.prefs[k]=v; savePrefs(); if(k==='haptic'&&v==='1') haptic(14); applyTheme(); rerender(); break; }
     case 'home-move': { const h=S.prefs.home, i=+d.i, j=i+(+d.d); if(j<0||j>=h.length) break; [h[i],h[j]]=[h[j],h[i]]; savePrefs(); rerender(); break; }
     // éditeur
     case 'ed-lvl': ED.lvl=ED.lvl===+d.v?0:+d.v; paintSheet(true); break;
@@ -6274,7 +6333,41 @@ document.addEventListener('keydown', e=>{
   if(e.target.closest('input,textarea,select')) return;
   if(e.key===' '||e.key==='Enter'){ if(!SESS.cur.revealed){ e.preventDefault(); if(SESS.cur.hideQ){ const b=document.querySelector('[data-act="qcm-show"]'); if(b) b.click(); } else reveal(); } else { e.preventDefault(); const c0=S.cards[SESS.cur.id], v=autoVerdict(c0, SESS.cur); if(v) grade(v.g); else if(needCheck(c0, SESS.cur)){ const b=document.querySelector('[data-act="ans-validate"]'); if(b) b.click(); } else grade(3); } }
   else if(SESS.cur.revealed && ['1','2','3','4'].includes(e.key)){ const g=+e.key; if(SESS.mode!=='srs'&&(g===2||g===4)) return; grade(g); }
+  else if(SESS.cur.revealed && !SESS.cur.disc && (e.key==='ArrowRight'||e.key==='ArrowLeft') && $('#sessIn .grades')){ e.preventDefault(); grade(e.key==='ArrowRight'?3:1); } // comme le geste : → je savais, ← à revoir
 });
+// Glisser la carte pour la noter (téléphone) : → je savais, ← à revoir. Le geste ne part que s'il est bien horizontal ;
+// vers le haut ou le bas, la carte défile normalement.
+const SW={id:null};
+function swOk(){ const cur=SESS&&SESS.cur; return !!(cur && cur.revealed && !cur.disc && !SESS.finished && !$('#session').hidden && $('#sheet').hidden && $('#sessIn .grades')); }
+function swReset(el){ el.classList.remove('sw-drag'); el.style.transform=''; el.style.removeProperty('--sw'); delete el.dataset.sw; delete el.dataset.lab; }
+document.addEventListener('pointerdown', e=>{
+  if(e.pointerType==='mouse' || !e.isPrimary || SW.id!=null || !e.target.closest) return;
+  const el=e.target.closest('#flash'); if(!el || !swOk() || e.target.closest('button:not(:disabled),a[href],input,textarea,select,summary,label,video,audio')) return;
+  Object.assign(SW, {id:e.pointerId, el, x:e.clientX, y:e.clientY, dx:0, lock:false, pass:false, w:el.offsetWidth||320});
+}, {passive:true});
+document.addEventListener('pointermove', e=>{
+  if(e.pointerId!==SW.id) return; const dx=e.clientX-SW.x, dy=e.clientY-SW.y, el=SW.el;
+  if(!SW.lock){
+    if(Math.abs(dy)>14 && Math.abs(dy)>=Math.abs(dx)){ SW.id=null; SW.el=null; return; } // il fait défiler
+    if(Math.abs(dx)<10 || Math.abs(dx)<Math.abs(dy)*1.3) return;
+    if(!swOk() || !el.isConnected){ SW.id=null; SW.el=null; return; }
+    SW.lock=true; el.classList.remove('anim-flip','anim-fade'); el.classList.add('sw-drag'); try{ el.setPointerCapture(e.pointerId); }catch{}
+  }
+  SW.dx=dx; const lim=SW.w*0.3, L=swLabels();
+  el.style.transform=`translateX(${dx.toFixed(1)}px) rotate(${(dx/24).toFixed(2)}deg)`;
+  el.style.setProperty('--sw', Math.min(1, Math.abs(dx)/lim).toFixed(3)); el.dataset.sw=dx>0?'ok':'ko'; el.dataset.lab=dx>0?L[1]:L[0];
+  const pass=Math.abs(dx)>=lim; if(pass!==SW.pass){ SW.pass=pass; if(pass) haptic(6); }
+}, {passive:true});
+function swEnd(commit){
+  const el=SW.el, dx=SW.dx, lock=SW.lock; SW.id=null; SW.el=null; SW.lock=false; if(!el || !lock) return;
+  if(!(commit && Math.abs(dx)>=SW.w*0.3 && swOk() && el.isConnected)){ swReset(el); return; }
+  const s=SESS, cur=s.cur, n0=s.done, g=dx>0?3:1, quick=S.prefs.anim==='none'||matchMedia('(prefers-reduced-motion: reduce)').matches;
+  tipInc('sw','N'); el.classList.remove('sw-drag'); el.classList.add('sw-out');
+  el.style.transform=`translateX(${dx>0?120:-120}%) rotate(${dx>0?12:-12}deg)`; el.style.opacity='0';
+  setTimeout(()=>{ if(SESS!==s || s.cur!==cur || s.done!==n0) return; grade(g); const f=$('#flash'); if(f && !quick) f.classList.add('sw-in'); }, quick?0:170);
+}
+document.addEventListener('pointerup', e=>{ if(e.pointerId===SW.id) swEnd(true); });
+document.addEventListener('pointercancel', e=>{ if(e.pointerId===SW.id) swEnd(false); });
 document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='hidden'){ writeLocal(); flushAll(); if(EXR) exrSave(); } });
 function addChapSheet(){ const s=SUBS[UI.addSub]; return sheetTop('Nouveau cours')+`<p>Ajoute un cours à <strong>${esc(s.name)}</strong> : un cours supplémentaire, un TD, des notes de stage…</p><label class="field">Titre<input type="text" id="newChapTitle" placeholder="Ex. Examen clinique du patient au lit"></label><button class="btn btn-primary btn-lg" data-act="add-chap-go">Ajouter</button>`; }
 
@@ -8669,7 +8762,7 @@ function dashTodo(){ // l'appli te dit quoi faire : pour chaque leçon apprise, 
     <div class="learn-list">${rows}</div>
     ${ids.length>3?`<button class="btn btn-ghost" data-act="mq-all">${UI.mqAll?'Réduire la liste':'Voir les '+ids.length+' leçons'}</button>`:''}</section>`;
 }
-const haptic = () => { try{ if(navigator.vibrate) navigator.vibrate(8); }catch{} }; // petit retour au toucher (Android)
+function haptic(p){ if(String(S.prefs.haptic==null?'1':S.prefs.haptic)==='0') return; try{ if(navigator.vibrate) navigator.vibrate(p||8); }catch{} } // petit retour au toucher (Android), réglable dans Moi
 const OB_SRC = {mine:'Les objectifs que tu as notés.', claude:"Relevés par Claude dans ton cours : corrige-les s'il le faut.", notes:'Relevés dans tes notes de cours.', doc:'Relevés dans tes documents de cours.', cards:'Tirés de tes cartes.', promo:"Ceux du cours de la promo, des années passées : garde-les s'ils sont dans ton cours, sinon écris les tiens."};
 function obEditHTML(id, O, open){ // recopier ou corriger les objectifs de son cours
   const dr=(UI.obDraft||{})[id];
