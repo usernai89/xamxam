@@ -54,8 +54,8 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   et les lignes réagissent au toucher, avec une petite vibration sur Android (Moi → Vibrations). Retirer une carte,
   la remettre à un autre jour ou l'enlever de « Mes erreurs » propose « Annuler » pendant quelques secondes ;
   les fiches s'ouvrent en glissant.
-- **Carte de cours** : dans la liste d'une matière, toucher une leçon l'ouvre sur place : ses objectifs (traités ou non),
-  ses QCM (score de la fac, QCM de l'appli, QCM par Claude) et ses QROC, puis « Ouvrir la leçon ».
+- **Liste des leçons** : dans la liste d'une matière, toucher une leçon la déplie : tu choisis où tu en es
+  (Pas vu, Vu en cours, Appris, Maîtrisé), puis « Ouvrir la leçon ». « Appris » ouvre ses objectifs traités.
 - **Mes erreurs** (Réviser, Accueil, Moi) : chaque question ratée, en séance, en QCM, en QROC ou à un examen, y reste
   jusqu'à ce que tu la réussisses un autre jour, ou que tu touches « Je la sais ». « Refaire mes erreurs », par matière
   ou par jour. Après un entraînement (rien n'est enregistré), « Garder les ratées » les y met.

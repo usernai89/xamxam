@@ -532,14 +532,6 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .chap-c.open .chap-ch svg{transform:rotate(180deg)}
 .cc{display:flex;flex-direction:column;gap:10px;padding:4px 16px 16px;background:var(--surface2);animation:ccIn .22s ease-out}
 @keyframes ccIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
-.cc-b{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:var(--r-sm);background:var(--surface);border:1px solid var(--line)}
-.cc-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
-.cc-h .small{text-align:right}
-.cc-ob{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:4px;font-size:.9375rem;line-height:1.4;color:var(--muted)}
-.cc-ob li.ok{color:var(--fg)}
-.cc-ob li.ok::marker{color:var(--good);font-weight:700}
-.cc-row{display:flex;flex-wrap:wrap;gap:8px}
-.cc-row .btn{flex:1 1 auto;white-space:nowrap;padding:0 14px}
 .cc .btn{min-height:44px}
 .err-it>summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:12px 14px}
 .err-it>summary::-webkit-details-marker{display:none}
@@ -2227,7 +2219,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 98; // à changer avec VERSION dans sw.js
+const APP_VER = 99; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -5711,7 +5703,7 @@ function myScopeMods(){ const set=new Set(modsOf(myLvl(),0).map(m=>m.id)); for(c
 function chapMetaMaps(){ const cc={}, dc={}; for(const c of Object.values(S.cards)) cc[c.chap]=(cc[c.chap]||0)+1; for(const d of Object.values(S.docs)) dc[d.chap]=(dc[d.chap]||0)+1; return {cc, dc}; }
 function chapRow(c, K, path){ const st=statusOf(c.id), n=K.cc[c.id]||0, open=UI.chOpen===c.id;
   const meta=[path?esc(MODS[c.mod].short+' › '+SUBS[c.sub].name):'', n?plural(n,'carte'):'', S.notes[c.id]&&S.notes[c.id].text?'notes':'', K.dc[c.id]?plural(K.dc[c.id],'document'):'', L3INT[c.id]?'internat':''].filter(Boolean).join(' · ');
-  return `<div class="chap-c${open?' open':''}"><button class="chap chap-xp" data-act="chap-x" data-id="${c.id}" aria-expanded="${open}"><span class="chap-n">${pad(c.n)}</span><span class="chap-t">${esc(c.title)}${meta?`<span class="chap-meta">${meta}</span>`:''}</span><span class="pill s${st}">${STATUS[st]}</span><span class="chap-ch" aria-hidden="true">${I.down}</span></button>${open?chapCardHTML(c.id):''}</div>`; }
+  return `<div class="chap-c${open?' open':''}"><button class="chap chap-xp" data-act="chap-x" data-id="${c.id}" aria-expanded="${open}"><span class="chap-n">${pad(c.n)}</span><span class="chap-t">${esc(c.title)}${meta?`<span class="chap-meta">${meta}</span>`:''}</span><span class="pill s${st}">${STATUS[st]}</span><span class="chap-ch" aria-hidden="true">${I.down}</span></button>${open?chapStHTML(c.id, st):''}</div>`; }
 function cahierCard(m, preview){ const p=progOf(modChaps(m)), ns=m.allSubs.length; const tag=preview?'div':'button';
   return `<${tag} class="cahier" ${preview?'':`data-act="mod-open" data-id="${m.id}"`} style="${cov(m.color)}">
    <span class="cahier-top"><span>Matière${ns>1?' · '+ns+' parties':''}</span>${I.chev}</span>
@@ -6081,8 +6073,9 @@ document.addEventListener('click', async e=>{
       antMode('qroc'); if(ANT.chap!==d.id){ ANT.chap=d.id; ANT.text=''; ANT.cards=[]; } ANT.cards=list; ANT.cardsFor=d.id; antStart(list); break; }
     case 'learn-all': UI.learnAll=!UI.learnAll; rerender(); break;
     case 'set-status': { const old=statusOf(d.id), s=+d.s; setStatus(d.id, s); if(UI.flow&&UI.flow.learnId===d.id&&s>=2) UI.flow.learned=true;
-      if(s===2 && old<2){ UI.mqId=d.id; UI.mq=null; UI.sheetStack.push(mqSheet); } // juste après avoir appris : ses objectifs, puis tes QCM
-      updateDueDot(); paintSheet(true); rerender(); break; }
+      const up=s===2 && old<2, first=!UI.sheetStack.length;
+      if(up){ UI.mqId=d.id; UI.mq=null; UI.sheetStack.push(mqSheet); } // juste après avoir appris : ses objectifs, puis tes QCM
+      updateDueDot(); paintSheet(!up); rerender(); if(up) sheetAnim(first?'up':'push'); break; }
     case 'note-edit': { const v=$('#noteView'), ta=$('#noteEdit'), mo=$('#noteMore'); if(ta.hidden){ ta.hidden=false; v.hidden=true; if(mo) mo.hidden=true; a.textContent='Terminé'; ta.focus(); } else paintSheet(true); break; }
     case 'note-read': UI.chapId=d.id; openSheet(noteReadSheet); break;
     case 'note-top': { const sh=$('#sheet'); if(sh) sh.scrollTop=0; break; }
@@ -9346,19 +9339,10 @@ function calDayHTML(k){
   if(er) h+=`<button class="btn btn-soft" data-act="err-go" data-day="${k}">Refaire ${er>1?'les '+er+' erreurs':"l'erreur"} de ce jour</button>`;
   return h;
 }
-// ---------- Cartes de cours : la leçon s'ouvre sur ses objectifs, ses QCM et ses QROC ----------
-function chapCardHTML(id){
-  const ch=CH[id]; if(!ch) return '';
-  const O=chapObjs(id), L=O.list, M=L.length?otMap(id,L):[], nt=M.filter(x=>x.length).length;
-  const p=mqOf(id), nq=lessonQcms(id).length, nr=lessonQrocs(id).length, Q=isQroc(id), sc=p.qd&&typeof p.qs==='number'?p.qs:null;
-  const obj=`<div class="cc-b"><div class="cc-h"><strong>Objectifs</strong><span class="small muted">${L.length?(nt?nt+' sur '+L.length+' traités':plural(L.length,'objectif')):READY[id]&&!READY_DATA[id]?'chargement…':'pas encore écrits'}</span></div>
-    ${L.length?`<ol class="cc-ob">${L.slice(0,5).map((t,i)=>`<li${M[i]&&M[i].length?' class="ok"':''}>${esc(plain(t))}</li>`).join('')}</ol>${L.length>5?`<p class="small muted" style="margin:0">… et ${L.length-5} de plus</p>`:''}`:''}
-    <div class="cc-row"><button class="btn btn-soft" data-act="mq-open" data-id="${id}">${L.length?'Mes objectifs traités':'Écrire mes objectifs'}</button>${L.length?`<button class="btn btn-line" data-act="org-open" data-id="${id}">Organigramme</button>`:''}</div></div>`;
-  const qcm=`<div class="cc-b"><div class="cc-h"><strong>${Q?'QCM':'QCM de la fac'}</strong><span class="small muted">${Q?(nq?plural(nq,'QCM','QCM')+" dans l'appli":'entraînement'):sc!=null?'noté '+sc+' % le '+esc(fmtShort(new Date(p.qd))):p.qd?'faits':'pas encore notés'}</span></div>
-    <div class="cc-row">${Q?'':`<button class="btn btn-soft" data-act="mq-open" data-id="${id}" data-f="qcm">${p.qd?'Mon score':'Noter mon score'}</button>`}${nq?`<button class="btn btn-line" data-act="qnow-go" data-id="${id}">QCM de l'appli (${nq})</button>`:''}<button class="btn btn-line" data-act="qnow-ai" data-id="${id}">QCM par Claude</button></div></div>`;
-  const qroc=`<div class="cc-b"><div class="cc-h"><strong>QROC</strong><span class="small muted">${Q?(nr?plural(nr,'question'):'aucune pour l\'instant')+(sc!=null?' · '+sc+' % du premier coup':''):'entraînement, rien n\'est enregistré'}</span></div>
-    <div class="cc-row">${Q&&nr?`<button class="btn btn-soft" data-act="qroc-go" data-id="${id}">Faire mes QROC</button>`:''}${READY[id]?`<button class="btn btn-line" data-act="qroc-promo" data-id="${id}">QROC de la promo</button>`:''}<button class="btn btn-line" data-act="qroc-ai" data-id="${id}">QROC par Claude</button></div></div>`;
-  return `<div class="cc">${obj}${Q?qroc+qcm:qcm+qroc}<button class="btn btn-primary" data-act="chap" data-id="${id}">Ouvrir la leçon</button></div>`;
+// ---------- Leçon dépliée dans la liste : où tu en es, puis la leçon ----------
+function chapStHTML(id, st){
+  return `<div class="cc"><div class="seg" role="group" aria-label="Où en es-tu ?">${STATUS.map((l,i)=>`<button data-act="set-status" data-id="${id}" data-s="${i}" aria-pressed="${st===i}">${l}</button>`).join('')}</div>
+    <button class="btn btn-primary" data-act="chap" data-id="${id}">Ouvrir la leçon</button></div>`;
 }
 // ---------- Tableau de bord : la réussite dans chaque matière ----------
 function rateMap(){ // par leçon [réponses, justes] : tes réponses en séance ; avant la v93, la dernière réponse à chaque carte
