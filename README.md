@@ -10,9 +10,21 @@ Tout est dans `index.html`. Aucun serveur, aucune compilation.
 
 ## Apparence
 
-Style « Cahier » : papier crème, encre noire, stylo bleu pour les liens, surligneur jaune pour ce qui est choisi
-ou important. En mode sombre : tableau noir et craie. Titres en Fraunces, texte en Nunito.
-Les autres thèmes, couleurs et polices restent dans **Moi → Apparence**.
+**Moi → Style de l'appli** : trois styles, chacun avec son propre accueil, ou le style classique.
+
+- **Polycopié** (par défaut) : papier, encre, stylo bleu, surligneur jaune. L'accueil est le « Programme du jour »,
+  une liste numérotée : ce qui est fait est barré, ce qui vient maintenant est entouré. Texte en Crimson Pro, notes en Kalam.
+- **La une** : l'accueil est une page de journal. Gros titre sur la leçon en cours, « Au programme »,
+  « Question du jour » (on y répond en une carte), « En bref ». Titres en Libre Franklin, texte en Newsreader.
+- **Nuit** : toujours sombre, gros chiffres. Ce qu'il reste à faire en très grand, puis la grille des leçons
+  de la matière (Maîtrisé, Appris, Vu en cours, Pas vu). Texte en Archivo.
+- **Classique** : les anciens thèmes (Cahier, Néon…), couleurs, polices et l'accueil réglable, dans **Moi → Apparence**.
+
+Le style est dans `THEMES` (`style` : E, F ou G ; `fixed` : clair ou sombre) ; l'accueil de chaque style est `xsHomeE`,
+`xsHomeF`, `xsHomeG`, à partir de `xsDay()` (la leçon en cours, puis cartes, erreurs, leçons à apprendre).
+
+**Moi** : trois chiffres (série, réussite, temps), le style, puis des rubriques fermées qu'on ouvre au toucher
+(Mes progrès, Mon année et mes examens, Mes révisions, Apparence, Téléphone et ordinateur, Sauvegarde, L'appli).
 
 ## Créer
 
@@ -133,6 +145,8 @@ Les liens restent sur l'appareil et suivent la synchronisation entre appareils. 
 - **Épreuve blanche** : chronomètre de 2 h, une question d'écrit tirée au sort, rédaction sur feuille, puis correction en cochant les mots-clés écrits.
 - Les cours de toutes les années dont l'intitulé reprend celui d'une question y sont reliés automatiquement
   (« vue en cours en L3 · S5 ») ; la fiche du cours renvoie à la question.
+- Dans les listes, les leçons reliées à une question de l'internat ont une petite étoile après leur titre
+  (au stylo dans le style Polycopié), sans le mot « internat ».
 
 Les leçons rédigées sont des fichiers texte dans `internat/lecons/<id>.md`, avec les repères
 `@@plan`, `@@lecon`, `@@explications`, `@@schema Titre` (suivi d'un SVG). Les mots-clés s'écrivent `==mot-clé==`.

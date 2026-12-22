@@ -17,7 +17,7 @@
 <title>XamXam Révisions</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,700&family=Nunito:wght@400;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,700&family=Nunito:wght@400;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Kalam:wght@400;700&family=Libre+Franklin:wght@500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Archivo:wdth,wght@62..125,400..900&display=swap">
 <style>
 /* Style « Cahier » : papier, encre, surligneur.
    Mise en page : une colonne de blocs par onglet, barre d'onglets fixe en bas,
@@ -1255,6 +1255,204 @@ button.chip:active,.cal-d:not(:disabled):active,.grade:active,.qcm button:not(:d
 @media (prefers-reduced-motion: reduce){#sheet.sh-up,#sheetIn.sh-push,#sheetIn.sh-pop,#flash.sw-in{animation:none}#flash,#flash.sw-out{transition:none}}
 details.share-help summary{cursor:pointer;color:var(--link);font-weight:700;padding:10px 0}
 details.share-help ol{margin:2px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
+/* ---------- Styles E (Polycopié), F (La une), G (Nuit) : pas de cartes arrondies, des filets ---------- */
+[data-xs] .panel{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;padding-left:0;padding-right:0}
+[data-xs] .listbox{background:transparent;border-left:0;border-right:0;border-radius:0}
+[data-xs] .notice{border-radius:0}
+[data-xs] .flash{border-radius:var(--r);box-shadow:none}
+[data-xs] .btn-soft{background:transparent;border-color:var(--line2);color:var(--fg)}
+[data-xs] .seg button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+[data-xs] .ab-brand svg,[data-xs] .side-brand svg{display:none}
+[data-xs] .appbar{background:var(--bg)}
+[data-xs] .tabbar{background:var(--bg)}
+[data-xs] .hl{border-radius:0}
+[data-xs] .hero .ecg{display:none}
+[data-xs] :is(.crumbs button,.hero-stats span,.tag-hl,.dn-b,.el-tg,.ans-score,.ans-els li>span){border-radius:var(--r-sm)}
+.ab-date{display:none}
+.hand{font-family:'Kalam',cursive;font-weight:400;line-height:1;color:var(--accent)}
+.xs-btns{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.xs-btns .btn{min-height:46px;text-decoration:none}
+.xs-alt{min-height:44px;padding:0;border:0;background:none;color:var(--fg);font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+a.xs-alt{display:inline-flex;align-items:center}
+.xs-help{margin:6px 0 0}
+@media (max-width:1099px){
+  [data-xs] .tab-ic{display:none}
+  [data-xs] .tabbar{padding-top:0;padding-bottom:calc(4px + env(safe-area-inset-bottom,0px))}
+  [data-xs] .tab{min-height:54px;padding:0 2px;justify-content:center;gap:0;font-size:.875rem;font-weight:600;line-height:1.15;color:var(--muted)}
+  [data-xs] .tab[aria-current=page]{color:var(--fg);font-weight:800}
+  [data-xs] .tab .dot{top:6px;left:auto;right:2px;margin:0;border-radius:0;box-shadow:none}
+}
+@media (min-width:1100px){
+  [data-xs] body[data-tab=home] #app{max-width:860px}
+  [data-xs] .tab{border-radius:var(--r-sm)}
+  [data-skin=une] .tab[aria-current=page]{background:transparent;color:var(--fg);box-shadow:inset 3px 0 0 var(--accent2)}
+}
+/* E · Polycopié annoté : papier, encre, stylo bleu, surligneur */
+[data-skin=poly] .ab-brand span{font-style:italic;font-weight:600;font-size:1.25rem}
+[data-skin=poly] .appbar{border-bottom-color:var(--line)}
+[data-skin=poly] .eyebrow{font-style:italic}
+[data-skin=poly] .hl{background:linear-gradient(transparent 16%,rgba(255,219,56,.62) 16%,rgba(255,219,56,.62) 90%,transparent 90%);color:inherit;padding:0 3px;margin:0 -1px}
+[data-skin=poly] .btn{font-weight:700}
+[data-skin=poly] .xs-alt{font-style:italic;font-weight:400;color:var(--accent)}
+@media (max-width:1099px){
+  [data-skin=poly] .tabbar{border-top:1px solid var(--fg)}
+  [data-skin=poly] .tab{font-size:.9375rem;font-weight:400}
+  [data-skin=poly] .tab[aria-current=page]{font-weight:700}
+  [data-skin=poly] .tab[aria-current=page]::after{content:"";position:absolute;left:50%;bottom:9px;width:64px;height:8px;margin-left:-32px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 74 8'%3E%3Cpath d='M2 5.5 C 16 2.5, 30 7, 46 4 S 66 3, 72 4.5' fill='none' stroke='%231E3A9E' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+}
+.pe{position:relative;display:flex;flex-direction:column}
+.pe-staple{position:absolute;left:-12px;top:-12px;pointer-events:none}
+.pe-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:2px 0 6px 20px;border-bottom:1px solid var(--fg);font-size:.9375rem;font-style:italic;color:var(--muted)}
+.pe-h{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;margin-top:18px}
+.pe-h h1{font-size:1.9rem;line-height:1.05}
+.pe-min{margin:0 0 3px;font-size:1.0625rem;transform:rotate(-4deg);white-space:nowrap}
+.pe-list{margin:18px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px}
+.pe-n{font-size:1.0625rem;font-weight:700;line-height:1.3}
+.pe-done{display:grid;grid-template-columns:26px minmax(0,1fr) auto;align-items:baseline;column-gap:8px;color:#6E685E}
+.pe-t{font-size:1.0625rem;line-height:1.3;text-decoration:line-through;text-decoration-color:var(--accent);text-decoration-thickness:2px}
+.pe-t small{font-size:.9375rem}
+.pe-fait{display:flex;align-items:center;gap:4px;font-size:1rem}
+.pe-now{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:8px}
+.pe-circ{position:relative}
+.pe-ring{position:absolute;left:-10px;top:-5px;width:34px;height:32px;color:var(--accent);pointer-events:none}
+.pe-nb{display:flex;flex-direction:column;gap:10px;min-width:0}
+.pe-nh{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.pe-nh h2{font-size:1.25rem;line-height:1.25}
+.pe-arrow{display:flex;align-items:center;gap:4px;font-size:1rem;transform:rotate(-3deg);white-space:nowrap}
+.pe-nb p{font-size:1rem;line-height:1.35;margin-top:-6px}
+.pe-row{display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:8px;width:100%;min-height:44px;padding:0;border:0;background:none;color:inherit;text-align:left}
+.pe-tt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.pe-tt strong{font-size:1.125rem;line-height:1.3}
+.pe-tt span{font-size:1rem;line-height:1.35;color:var(--muted)}
+.pe-tt .pe-q{font-style:italic}
+.pe-week{margin-top:18px;padding-top:10px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+.pe-week h2{font-size:.9375rem;font-weight:600;font-style:italic;color:var(--muted)}
+.pe-wk{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.pe-wk p:first-child{font-size:1.0625rem;line-height:1.3}
+.pe-stamp{flex:none;transform:rotate(-7deg);padding:5px 10px 4px;border:2.5px solid var(--accent2);border-radius:4px;color:var(--accent2);font-size:1.0625rem;font-weight:700;letter-spacing:.06em;line-height:1.05;text-align:center}
+.pe-stamp small{display:block;font-size:.75rem;font-weight:600;letter-spacing:.01em}
+.pe-wl{font-size:1.0625rem;line-height:1.35}
+.pe-wl .hand{font-size:.9375rem;margin-left:4px;white-space:nowrap}
+.pe-foot{margin-top:22px;text-align:center;font-size:.875rem;font-style:italic;color:#6E685E}
+/* F · La une du jour : journal, filets noirs, rouge */
+[data-skin=une] .ab-brand span{font-family:'Newsreader',Georgia,serif;font-weight:600;font-size:1.375rem;letter-spacing:-.02em}
+[data-skin=une] .appbar{border-bottom:1px solid var(--fg)}
+[data-skin=une] body[data-tab=home] .ab-brand span{visibility:hidden}
+[data-skin=une] h1,[data-skin=une] h2,[data-skin=une] h3{font-weight:800;letter-spacing:-.02em}
+[data-skin=une] .panel{border-top-color:var(--fg)}
+[data-skin=une] .eyebrow{font-family:'Libre Franklin',system-ui,sans-serif;font-size:.8125rem;font-weight:700;color:var(--accent2)}
+[data-skin=une] .btn,[data-skin=une] .chip,[data-skin=une] .seg button,[data-skin=une] .tab,[data-skin=une] .xs-alt{font-family:'Libre Franklin',system-ui,sans-serif}
+[data-skin=une] .btn{font-size:.9375rem;font-weight:700}
+[data-skin=une] .btn-ghost{text-decoration:underline;text-underline-offset:3px}
+@media (max-width:1099px){
+  [data-skin=une] .tabbar{border-top:3px solid var(--fg)}
+  [data-skin=une] .tab[aria-current=page]::before{content:"";position:absolute;top:-3px;left:8%;right:8%;width:auto;height:3px;margin:0;border-radius:0;background:var(--accent2)}
+}
+.pf{display:flex;flex-direction:column}
+.pf-mast{text-align:center}
+.pf-title{font-family:'Newsreader',Georgia,serif;font-size:2.5rem;font-weight:600;line-height:1.05;letter-spacing:-.025em;font-variation-settings:'opsz' 72}
+.pf-date{display:flex;justify-content:space-between;gap:8px;margin-top:6px;padding:5px 0 4px;border-top:3px solid var(--fg);border-bottom:1px solid var(--fg);font-family:'Libre Franklin',system-ui,sans-serif;font-size:.75rem;font-weight:600;color:var(--muted)}
+.pf-lead{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.pf-kick{font-family:'Libre Franklin',system-ui,sans-serif;font-size:.8125rem;font-weight:700;color:var(--accent2)}
+.pf-lead h1{font-family:'Libre Franklin',system-ui,sans-serif;font-size:1.65rem;font-weight:800;line-height:1.06;letter-spacing:-.02em}
+.pf-dek{font-size:1.0625rem;line-height:1.35;color:#2A2723}
+.pf-lead .xs-btns{margin-top:4px}
+.pf-lead .btn{min-height:48px}
+.pf-lead .xs-alt{font-size:.875rem}
+.pf-cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:14px;margin-top:14px;padding-top:10px;border-top:1px solid var(--fg)}
+.pf-cols h2{font-family:'Libre Franklin',system-ui,sans-serif;font-size:.875rem;font-weight:800;letter-spacing:0}
+.pf-ol{margin:4px 0 0;padding:0;list-style:none;display:flex;flex-direction:column}
+.pf-ol button{display:flex;align-items:flex-start;gap:8px;width:100%;min-height:44px;padding:6px 0;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;text-align:left;font-size:.9375rem;line-height:1.3}
+.pf-ol li:last-child button{border-bottom:0}
+.pf-ol b{font-family:'Libre Franklin',system-ui,sans-serif;font-weight:800;color:var(--accent2)}
+.pf-more,.pf-none{font-size:.875rem;color:var(--muted);margin-top:4px}
+.pf-q{display:flex;flex-direction:column;gap:4px;padding-left:14px;border-left:1px solid var(--fg);min-width:0}
+.pf-q p{font-size:1rem;font-style:italic;line-height:1.3;overflow-wrap:anywhere}
+.pf-q .pf-big{font-family:'Libre Franklin',system-ui,sans-serif;font-style:normal;font-size:2rem;font-weight:800;letter-spacing:-.02em}
+.pf-rep{align-self:flex-start;min-height:44px;padding:0;border:0;background:none;font-family:'Libre Franklin',system-ui,sans-serif;font-size:.875rem;font-weight:700;color:var(--accent2);text-decoration:underline;text-underline-offset:3px}
+.pf-brief{margin-top:12px;padding-top:10px;border-top:1px solid var(--fg);display:flex;flex-direction:column;gap:6px}
+.pf-brief p{font-size:.9375rem;line-height:1.35}
+.pf-k{font-family:'Libre Franklin',system-ui,sans-serif;font-size:.8125rem;font-weight:800;color:var(--accent2)}
+/* G · Gros chiffres, la nuit : noir, latérite, chiffres étroits */
+[data-skin=nuitg] .ab-brand span{font-weight:800;font-size:1.0625rem;text-transform:lowercase;letter-spacing:-.01em}
+[data-skin=nuitg] .appbar{border-bottom:0}
+[data-skin=nuitg] .ab-date{display:block;margin-right:6px;font-size:.875rem;color:var(--muted);white-space:nowrap}
+[data-skin=nuitg] #abNew{border:1.5px solid var(--line2);margin-left:6px}
+[data-skin=nuitg] h1,[data-skin=nuitg] h2,[data-skin=nuitg] h3{font-weight:800;letter-spacing:-.02em}
+[data-skin=nuitg] .eyebrow{color:var(--accent);font-weight:700}
+[data-skin=nuitg] .btn{font-weight:800}
+[data-skin=nuitg] .xs-alt{color:var(--muted);font-weight:600}
+@media (max-width:1099px){
+  [data-skin=nuitg] .tabbar{border-top:1px solid var(--line)}
+  [data-skin=nuitg] .tab[aria-current=page]::before{content:"";position:absolute;top:-1px;left:8%;right:8%;width:auto;height:3px;margin:0;border-radius:0;background:var(--accent)}
+}
+.pg{display:flex;flex-direction:column}
+.pg-k{font-size:.875rem;font-weight:700;color:var(--accent)}
+.pg-big{display:flex;align-items:flex-end;gap:14px;margin-top:6px}
+.pg-n{flex:none;font-size:150px;font-weight:800;font-stretch:62%;line-height:.8;letter-spacing:-.04em;color:var(--accent)}
+.pg-n.pg-w{font-size:84px}
+.pg-bt{display:flex;flex-direction:column;gap:6px;padding-bottom:2px;min-width:0}
+.pg-bt h1{font-size:1.6rem;font-weight:800;line-height:1.02;letter-spacing:-.02em}
+.pg-bt p{font-size:.9375rem;line-height:1.3;color:var(--muted)}
+.pg .xs-btns{flex-direction:column;align-items:stretch;gap:6px;margin-top:20px}
+.pg-go{min-height:56px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;border:0;border-radius:0;background:var(--accent);color:var(--accent-ink);font-size:1.0625rem;font-weight:800;text-align:left;text-decoration:none;width:100%}
+.pg .xs-alt{align-self:flex-start}
+.pg-rows{margin:22px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.pg-row{display:grid;grid-template-columns:62px minmax(0,1fr) 22px;align-items:center;column-gap:12px;width:100%;min-height:68px;padding:10px 0;border:0;border-bottom:1px solid var(--line);background:none;color:var(--fg);text-align:left}
+.pg-row>svg{width:20px;height:20px;color:var(--muted)}
+.pg-rn{font-size:46px;font-weight:800;font-stretch:62%;line-height:1;letter-spacing:-.02em}
+.pg-rn.pg-w{font-size:28px;letter-spacing:0}
+.pg-rt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.pg-rt strong{font-size:1rem;font-weight:700}
+.pg-rt span{font-size:.875rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pg-sq{margin-top:22px;display:flex;flex-direction:column;gap:10px}
+.pg-sqh{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.pg-sqh h2{font-size:.9375rem;font-weight:700;letter-spacing:0}
+.pg-sqh span{font-size:.875rem;color:var(--muted);white-space:nowrap}
+.pg-grid{display:grid;grid-template-columns:repeat(var(--n,9),minmax(0,1fr));gap:4px}
+.pg-grid button{height:30px;padding:0;border:1.5px solid var(--line2);border-radius:0;background:none}
+.pg-grid .s1,.pg-leg .s1{border-color:var(--fg);background:linear-gradient(90deg,var(--fg) 50%,transparent 50%)}
+.pg-grid .s2,.pg-leg .s2{border-color:var(--fg);background:var(--fg)}
+.pg-grid .s3,.pg-leg .s3{border-color:var(--accent);background:var(--accent)}
+.pg-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.8125rem;color:var(--muted)}
+.pg-leg span{display:flex;align-items:center;gap:6px}
+.pg-leg i{width:10px;height:10px;border:1.5px solid var(--line2)}
+/* Moi, en court */
+.me-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.me-nums div{display:flex;flex-direction:column;gap:2px;padding:12px 8px 12px 0}
+.me-nums div+div{padding-left:12px;border-left:1px solid var(--line)}
+.me-nums b{font-family:var(--font-display);font-size:1.375rem;line-height:1.1}
+.me-nums span{font-size:.8125rem;color:var(--muted);line-height:1.25}
+.me-list{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.me-row{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:10px 2px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--fg);text-align:left}
+.me-row>svg{flex:none;width:18px;height:18px;color:var(--muted)}
+.me-rt{flex:1 1 auto;display:flex;flex-direction:column;gap:2px;min-width:0}
+.me-rt strong{font-size:1.0625rem}
+.me-rt span{font-size:.875rem;color:var(--muted);line-height:1.3}
+.xs-pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (min-width:560px){.xs-pick{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.xs-opt{display:flex;flex-direction:column;gap:6px;padding:0;border:0;background:none;color:var(--fg);text-align:left;font-weight:700;font-size:.9375rem}
+.xs-prev{display:flex;flex-direction:column;justify-content:space-between;height:84px;padding:9px 10px;border:1.5px solid var(--line2);overflow:hidden}
+.xs-opt[aria-pressed=true] .xs-prev{outline:3px solid var(--fg);outline-offset:2px}
+.xs-opt[aria-pressed=true] .xs-name::after{content:" ✓"}
+/* étoile des leçons de l'internat */
+.int-mk{display:inline-block;width:.78em;height:.78em;margin-left:.32em;vertical-align:-.04em;flex:none;fill:var(--int,var(--accent2));overflow:visible}
+.int-mk .h{display:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+[data-skin=cahier] .int-mk{--int:#C98A12}
+[data-skin=poly] .int-mk{color:var(--accent);transform:rotate(-8deg)}
+[data-skin=poly] .int-mk .f{display:none}
+[data-skin=poly] .int-mk .h{display:inline}
+[data-skin=une] .int-mk{--int:var(--accent2)}
+[data-skin=nuitg] .int-mk{--int:var(--accent)}
+.pg-grid button{position:relative;display:grid;place-items:center}
+x-nw{white-space:nowrap}
+.me-sec{scroll-margin-top:calc(64px + env(safe-area-inset-top,0px))}
+.me-sec>summary{list-style:none;cursor:pointer}
+.me-sec>summary::-webkit-details-marker{display:none}
+.me-sec>summary>svg{transition:transform .15s}
+.me-sec[open]>summary>svg{transform:rotate(90deg)}
+.me-body{padding:8px 0 24px;gap:14px}
+.me-h{font-size:1.1875rem}
 </style>
 <style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
 </head>
@@ -1264,6 +1462,7 @@ details.share-help ol{margin:2px 0 0;padding-left:20px;display:flex;flex-directi
 
 <header class="appbar" id="appbar">
   <button class="ab-brand" data-act="tab" data-tab="home" aria-label="XamXam : accueil"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="26" height="22" rx="5" fill="var(--hl)"/><path d="M8 12h10M8 17h14M8 22h8" stroke="#1E1C18" stroke-width="2.4" stroke-linecap="round"/></svg><span>XamXam</span></button>
+  <span class="ab-date" id="abDate"></span>
   <button class="ab-btn" data-act="gs-open" aria-label="Chercher dans tout XamXam"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4"/></svg></button>
   <button class="ab-btn" id="abBell" data-act="bell" aria-label="Objectifs et QCM à faire"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 3 8 3 8H3s3-2 3-8"/><path d="M10.3 21a2 2 0 0 0 3.4 0"/></svg><span class="ab-badge" id="abBellN" hidden></span></button>
   <button class="ab-btn" id="abNew" data-act="tab" data-tab="new" aria-label="Créer des cartes ou importer un cours" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.5h13a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2zM12 8v8M8 12h8"/></svg></button>
@@ -1634,7 +1833,16 @@ const THEMES = {
  sahel:{name:'Sahel nuit', display:"'Sora','Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif",
   light:{bg:'#FBF6EC',surface:'#FFFFFF',surface2:'#F2EADB',fg:'#1F1A12',muted:'#6A5F4E',line:'#E7DCC8',line2:'#CDBFA6',accent:'#9A5B0A',accent2:'#0E7C66',link:'#9A5B0A',ink:'#FFFFFF'},
   dark:{bg:'#0F1420',surface:'#182033',surface2:'#1E2547',fg:'#F5EFE6',muted:'#C8C0B0',line:'#263048',line2:'#36415E',accent:'#F4B740',accent2:'#2EC4A0',link:'#F4B740',ink:'#1A1206'}},
+ // Les trois styles (maquettes E, F et G) : couleurs, polices et coins fixés, et un accueil à eux
+ poly:{name:'Polycopié', style:'E', fixed:'light', r:[3,2], body:"'Crimson Pro',Georgia,'Times New Roman',serif", display:"'Crimson Pro',Georgia,'Times New Roman',serif",
+  light:{bg:'#FFFDF7',surface:'#FFFDF7',surface2:'#F2EDE1',fg:'#1C1A17',muted:'#5C564C',line:'#D3CCBD',line2:'#A39A88',accent:'#1E3A9E',accent2:'#B8342A',link:'#1E3A9E',hl:'#FFDB38',ink:'#FFFFFF',bad:'#B8342A',hard:'#8A5A00',good:'#2F6B3A',easy:'#1E3A9E'}},
+ une:{name:'La une', style:'F', fixed:'light', r:[0,0], body:"'Newsreader',Georgia,'Times New Roman',serif", display:"'Libre Franklin',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif",
+  light:{bg:'#F3F0E8',surface:'#F3F0E8',surface2:'#E7E2D6',fg:'#121110',muted:'#57524A',line:'#CFC9BC',line2:'#8F887B',accent:'#121110',accent2:'#B3261E',link:'#B3261E',hl:'#F2D4CC',ink:'#F3F0E8',bad:'#B3261E',hard:'#8A5A00',good:'#1E6B3A',easy:'#1F4E8C'}},
+ nuitg:{name:'Nuit', style:'G', fixed:'dark', r:[0,0], body:"'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif", display:"'Archivo',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif",
+  dark:{bg:'#0F0F0D',surface:'#0F0F0D',surface2:'#1D1C19',fg:'#F1EDE4',muted:'#A39D90',line:'#34322C',line2:'#6A665C',accent:'#E9673F',accent2:'#F1EDE4',link:'#F08A66',hl:'#E9673F',ink:'#0F0F0D',bad:'#F07F6A',hard:'#E8B44C',good:'#7FC98F',easy:'#8DB4F0'}},
 };
+for(const t of Object.values(THEMES)){ if(!t.light) t.light=t.dark; if(!t.dark) t.dark=t.light; }
+const xsOf = () => (THEMES[S.prefs.theme]||{}).style||''; // 'E', 'F', 'G', ou '' (classique)
 const SEM = {light:{bad:'#B83A33',hard:'#A16207',good:'#15803D',easy:'#1D63B8'}, dark:{bad:'#F87171',hard:'#FBBF24',good:'#4ADE80',easy:'#60A5FA'}};
 const ACCENTS = ['#2742A0','#1E6B3A','#B3261E','#B4532A','#0F766E','#7A4F22','#5B3FA8','#9D174D'];
 const FONTS = {
@@ -1831,7 +2039,8 @@ function loadLocal(){
 }
 // Passage au style « Cahier » : une seule fois (les anciens thèmes restent dans Moi → Apparence).
 // « ui » n'est volontairement pas dans DEFAULT_PREFS : son absence signale des réglages d'avant ce style.
-function migratePrefs(){ const p=S.prefs; if(!p.level && (Object.keys(S.progress||{}).length || Object.keys(S.cards||{}).length)){ p.level='L3'; p.levelSem=1; } if(!(p.ui>=2)){ p.theme='cahier'; p.accent=''; p.font='nunito'; p.heads='expressive'; p.radius='soft'; p.density='normal'; p.ui=2; } if(p.ui<3){ p.font='atkinson'; p.radius='round'; p.ui=3; } if(p.ui<4){ p.theme='neon'; p.mode='dark'; p.accent=''; p.font='jakarta'; p.radius='round'; p.ui=4; } }
+function migratePrefs(){ const p=S.prefs; if(!p.level && (Object.keys(S.progress||{}).length || Object.keys(S.cards||{}).length)){ p.level='L3'; p.levelSem=1; } if(!(p.ui>=2)){ p.theme='cahier'; p.accent=''; p.font='nunito'; p.heads='expressive'; p.radius='soft'; p.density='normal'; p.ui=2; } if(p.ui<3){ p.font='atkinson'; p.radius='round'; p.ui=3; } if(p.ui<4){ p.theme='neon'; p.mode='dark'; p.accent=''; p.font='jakarta'; p.radius='round'; p.ui=4; }
+  if(p.ui<5){ if(!(THEMES[p.theme]||{}).style) p.classicTheme=p.theme; p.theme='poly'; p.ui=5; } } // une fois : le style « Polycopié » (E) ; « La une » (F), « Nuit » (G) et Classique au choix dans Moi
 let localTimer;
 function saveLocal(){ clearTimeout(localTimer); localTimer=setTimeout(writeLocal, 250); }
 function writeLocal(){
@@ -2247,13 +2456,14 @@ function streak(){
 // ---------- Thème ----------
 const mql=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
 function isDark(){
+  const TH=THEMES[S.prefs.theme]; if(TH&&TH.fixed) return TH.fixed==='dark'; // les styles E et F sont clairs, G est sombre
   const m=S.prefs.mode; if(m==='dark') return true; if(m==='light') return false;
   const dt=document.documentElement.getAttribute('data-theme'); if(dt==='dark') return true; if(dt==='light') return false;
   return !!(mql&&mql.matches);
 }
 function applyTheme(){
   const p=S.prefs, dark=isDark(), th=(THEMES[p.theme]||THEMES.cahier)[dark?'dark':'light'], sem=SEM[dark?'dark':'light'];
-  const v={...sem, ...th}; const custom=!!p.accent;
+  const v={...sem, ...th}, XT=THEMES[p.theme]||THEMES.cahier; const custom=!!p.accent && !XT.style;
   if(custom){ let a=p.accent; if(dark && lum(a)<0.12) a=mix(a,'#FFFFFF',0.55); if(!dark && lum(a)>0.5) a=mix(a,'#000000',0.6); v.accent=a; }
   v['accent-ink']=(!custom && th.ink) ? th.ink : inkFor(v.accent);
   const softT=dark?0.22:0.13;
@@ -2267,23 +2477,30 @@ function applyTheme(){
   delete v.ink;
   const r=document.documentElement.style;
   for(const [k,val] of Object.entries(v)) r.setProperty('--'+k, val);
-  r.setProperty('--font-body', (FONTS[p.font]||FONTS.nunito).css);
-  const TH=THEMES[p.theme]||THEMES.cahier;
-  r.setProperty('--font-display', p.heads==='sober' ? (FONTS[p.font]||FONTS.nunito).css : (TH.display||"'Fraunces',Georgia,'Times New Roman',serif"));
+  const TH=XT;
+  r.setProperty('--font-body', TH.body || (FONTS[p.font]||FONTS.nunito).css);
+  r.setProperty('--font-display', TH.style ? TH.display : p.heads==='sober' ? (FONTS[p.font]||FONTS.nunito).css : (TH.display||"'Fraunces',Georgia,'Times New Roman',serif"));
   r.setProperty('--fs', (p.size||16)+'px');
-  const rad={square:[3,2], soft:[10,7], round:[18,12]}[p.radius]||[10,7];
+  const rad=TH.r || {square:[3,2], soft:[10,7], round:[18,12]}[p.radius]||[10,7];
   r.setProperty('--r', rad[0]+'px'); r.setProperty('--r-sm', rad[1]+'px');
   r.setProperty('--sp', {tight:0.9, normal:1.15, airy:1.5}[p.density]||1.15);
   r.setProperty('color-scheme', dark?'dark':'light');
   const de=document.documentElement; de.dataset.skin=THEMES[p.theme]?p.theme:'cahier'; de.dataset.dk=dark?'1':'0'; // décors propres à chaque style
+  if(TH.style) de.dataset.xs=TH.style; else delete de.dataset.xs;
   const meta=document.querySelector('meta[name="theme-color"]'); if(meta) meta.setAttribute('content', v.bg);
+  xsChrome();
+}
+function xsChrome(){ // barre du bas et barre du haut selon le style : « Aujourd'hui », « La une » ou « Maintenant », et la date
+  const xs=xsOf(), b=document.querySelector('.tabbar .tab[data-tab=home]'); if(!b) return;
+  const tn=[...b.childNodes].reverse().find(n=>n.nodeType===3 && n.nodeValue.trim()); if(tn) tn.nodeValue={E:"Aujourd'hui", F:'La une', G:'Maintenant'}[xs]||'Accueil';
+  const d=document.getElementById('abDate'); if(d) d.textContent=xs==='G'?fmtD(new Date(),{weekday:'short',day:'numeric',month:'short'}):'';
 }
 if(mql){ try{ mql.addEventListener('change', applyTheme); }catch{ try{ mql.addListener(applyTheme); }catch{} } }
 try{ new MutationObserver(applyTheme).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']}); }catch{}
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 101; // à changer avec VERSION dans sw.js
+const APP_VER = 102; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2827,7 +3044,8 @@ function updateDueDot(){ try{ bellSync(); }catch{} const c=counts('all'); const 
 
 // ---------- Vue : Accueil ----------
 function viewHome(){
-  ensureHome(); const p=S.prefs; const h=new Date().getHours();
+  ensureHome(); const xs=xsOf(); if(xs) return (S.prefs.level?'':levelPickHome())+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(xsDay());
+  const p=S.prefs; const h=new Date().getHours();
   const hello=(h<5||h>=18)?'Bonsoir':'Bonjour';
   const who=[capFirst(fmtLong(new Date())), S.prefs.level?LV[myLvl()].id+' · semestre '+semNo(myLvl(),mySem()):''].filter(Boolean).join(' · ');
   const heroOn=p.home.some(r=>r[0]==='hero'&&r[1]);
@@ -2836,6 +3054,157 @@ function viewHome(){
   if(!S.prefs.level) html+=levelPickHome();
   html+='<div class="dash">'; for(const [key,on] of p.home){ if(on && HOME_SECTIONS[key]) html+=homeSection(key); } html+='</div>';
   return html;
+}
+// ---------- Accueil des styles E (Polycopié), F (La une) et G (Nuit) : la même journée, trois mises en page ----------
+const XSV = {
+  check:'<svg viewBox="0 0 16 14" width="16" height="14" aria-hidden="true"><path d="M1.5 7.5 L6 12 L14.5 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  circle:'<svg class="pe-ring" viewBox="0 0 34 32" aria-hidden="true"><path d="M19 3.5 C 8 1.5, 1.5 8, 2.5 16.5 C 3.5 26, 20 30, 28.5 22 C 34 16.5, 31 5, 16 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  arrowL:'<svg viewBox="0 0 20 12" width="20" height="12" aria-hidden="true"><path d="M19 6.5 C 13 4.5, 8 4.5, 2 6 M2 6 L 7 2 M2 6 L 7.5 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  staple:'<svg viewBox="0 0 30 30" width="30" height="30" aria-hidden="true"><path d="M8 23 L23 8" stroke="#DAD5CB" stroke-width="1.4" stroke-linecap="round" transform="translate(1 1)"/><path d="M8 23 L23 8" stroke="#8F897E" stroke-width="2.2" stroke-linecap="round"/></svg>',
+  go:'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>'
+};
+const nWord = n => ['zéro','un','deux','trois','quatre','cinq','six','sept','huit','neuf','dix'][n]||String(n);
+const modTag = m => (String((m&&(m.short||m.name))||'').split(/[\s–—-]+/)[0]||'').replace(/logie$/i,''); // « Hématologie » → « Hémato »
+const tagList = L => L.map((t,i)=>i?t.toLowerCase():t).join(', ');
+function xsDueMods(){ // les matières des cartes du jour : « Hémato, pharmaco »
+  const end=dayStart()+DAY, agg={};
+  for(const c of liveCards('all')){ if(c.srs.state==='new' || c.srs.due>=end) continue; const ch=CH[c.chap], m=ch&&MODS[ch.mod]; if(m) agg[m.id]=(agg[m.id]||0)+1; }
+  return tagList(Object.entries(agg).sort((a,b)=>b[1]-a[1]).slice(0,2).map(([id])=>modTag(MODS[id])));
+}
+function xsCards(c, n){ const ser=Math.min(n, serieN()), m=Math.max(1,Math.round(ser*avgSec()/60)), mods=xsDueMods(), s=[mods, (n>ser?'série de '+ser+' · ':'')+'~'+m+' min'].filter(Boolean).join(' · ');
+  return {k:'cards', n, ser, mods, m, unit:n>1?'cartes à revoir':'carte à revoir', t:plural(n,'carte')+' à revoir', s, gs:s,
+    f:`<strong>${plural(n,'carte')}</strong> à revoir${mods?', '+esc(mods.toLowerCase()):''}`, act:'data-act="start" data-mode="srs" data-scope="all"'}; }
+function xsErr(E){ const ch=c=>CH[c.chap], titles=[...new Set(E.map(c=>ch(c)&&ch(c).title).filter(Boolean))], mods=[...new Set(E.map(c=>ch(c)&&MODS[ch(c).mod]).filter(Boolean))].map(modTag);
+  return {k:'err', n:E.length, m:Math.max(2,Math.round(E.length*0.6)), unit:E.length>1?'erreurs à refaire':'erreur à refaire', t:plural(E.length,'erreur')+' à refaire',
+    s:titles.slice(0,3).join(', ')+(titles.length>3?'…':''), gs:tagList(mods.slice(0,3)), f:`<strong>${plural(E.length,'erreur')}</strong> à refaire`, act:'data-act="err-go"'}; }
+function xsLearn(L){ const id=L[0], more=L.length-1;
+  return {k:'learn', id, n:L.length, m:20, unit:L.length>1?'leçons à apprendre':'leçon à apprendre', t:'Apprendre «\u00a0'+CH[id].title+'\u00a0»',
+    s:[capFirst(seenAgo((S.progress[id]||{}).t))||'Vue en cours', more>0?'et '+plural(more,'autre leçon','autres leçons'):''].filter(Boolean).join(' · '), gs:CH[id].title,
+    f:`<strong>À apprendre</strong>, ${esc(CH[id].title)}`, act:`data-act="chap" data-id="${id}"`}; }
+function xsMqRow(id){ const st=mqState(id), q=isQroc(id), O=chapObjs(id).list, n=O.length, tr=n&&!st?otCount(id,O):0, t=CH[id].title;
+  const lab=st?(q?'QROC':'QCM de la fac'):'Objectifs';
+  return {k:'mq', id, m:15, n:st?(q?'QROC':'QCM'):(n?(tr<n?n-tr:n):null), unit:st?(q?'à faire':'de la fac'):(n?(tr<n?(n-tr>1?'objectifs à traiter':'objectif à traiter'):(n>1?'objectifs à apprendre':'objectif à apprendre')):'objectifs à relever'),
+    t:lab+' · '+t, s:mqStepTxt(id).replace(/^Étape \d : /,''), gs:t, f:`<strong>${lab}</strong>, ${esc(t)}`, act:`data-act="mq-open" data-id="${id}"`}; }
+function xsStep2(id){ // l'étape d'après de la leçon en cours : ses QROC (sémio) ou ses QCM
+  const q=isQroc(id), ex=q?chapCardsAll(id).filter(c=>!c.suspended && otQrocOk(c)):lessonQcms(id), k=ex.length, smp=ex.find(c=>{ const t=plain(c.front); return t.length>=8 && t.length<=90; }), t=CH[id].title, m=q?Math.max(3,Math.round(k*1.5)):10;
+  const lab=(k?k+' ':'')+(q?'QROC':'QCM'+(k?'':' de la fac'));
+  return {k:'mq2', id, m, n:k||(q?'QROC':'QCM'), unit:k?(q?'QROC':'QCM'):(q?'à faire':'de la fac'), t:lab+' · '+t, s:smp?'«\u00a0'+plain(smp.front)+'\u00a0»':'Après tes objectifs', q:!!smp, gs:t+' · '+m+' min',
+    f:`<strong>${esc(lab)}</strong>, ${esc(t)}`, act:`data-act="mq-open" data-id="${id}" data-f="qcm"`}; }
+function xsNow(id){ // la leçon en cours : ce qu'il faut faire maintenant, dit de trois façons (liste, titre de journal, gros chiffre)
+  const c=CH[id], st=mqState(id), O=chapObjs(id).list, n=O.length, tr=n&&!st?otCount(id,O):0, q=isQroc(id), ex=q?'QROC':'QCM', exl=q?'QROC':'QCM de la fac', has=otHas(id), T=esc(c.title);
+  const b={k:'mq', id, title:c.title, kick:SUBS[c.sub]?SUBS[c.sub].name:'', m:15, alt:{label:'Ouvrir la leçon', act:`data-act="mq-open" data-id="${id}"`}};
+  if(st===1) return {...b, n:ex, unit:q?'à faire':'de la fac', sub:c.title+', objectifs appris', alt:null,
+    line:`Tes objectifs sont appris&nbsp;: fais <span class="hl">tes ${exl}</span>, puis note ton score.`, head:`${T}&nbsp;: place à tes ${exl}`,
+    dek:`Tes objectifs sont appris. Fais tes ${exl}, puis note ton score&nbsp;: à 80&nbsp;% ou plus, la leçon passe «&nbsp;Maîtrisé&nbsp;».`, btn:{label:'Faire mes '+ex, act:`data-act="mq-open" data-id="${id}" data-f="qcm"`}};
+  if(!n) return {...b, n:null, unit:'objectifs à relever', sub:c.title, alt:has?null:b.alt,
+    line:has?`Ses objectifs ne sont pas encore relevés&nbsp;: Claude les trouve dans <span class="hl">ton cours</span>.`:`Importe ton cours&nbsp;: l'appli y relève <span class="hl">ses objectifs</span>.`,
+    head:`${T}&nbsp;: ${has?'relever ses objectifs':'importer le cours'}`, dek:has?'Claude relève les objectifs dans ton cours, puis il les traite.':`L'appli y relève les objectifs&nbsp;: c'est ce que tes ${ex} interrogent.`,
+    btn:has?{label:'Relever les objectifs', act:`data-act="mq-open" data-id="${id}"`}:{label:'Importer mon cours', act:`data-act="imp-lesson" data-id="${id}"`}};
+  if(tr<n){ const r=n-tr; return {...b, n:r, unit:r>1?'objectifs à traiter':'objectif à traiter', sub:c.title+', avant '+(q?'les QROC':'les QCM'),
+    line:`Traiter ${r>1?'les':"l'"} <span class="hl">${r>1?r+' objectifs restants':'objectif restant'}</span> avant ${q?'les QROC':'les QCM'}. Claude répond à partir de ton cours.`,
+    head:`${T}&nbsp;: encore ${nWord(r)} objectif${r>1?'s':''} avant ${q?'les QROC':'les QCM'}`, dek:'Claude rédige les réponses à partir de ton cours. Toi, tu vérifies.',
+    ai:has, btn:has?null:{label:'Importer mon cours', act:`data-act="imp-lesson" data-id="${id}"`}}; }
+  return {...b, n, unit:n>1?'objectifs à apprendre':'objectif à apprendre', sub:c.title+', puis '+(q?'les QROC':'les QCM'), alt:null,
+    line:`Apprendre ses <span class="hl">${plural(n,'objectif traité','objectifs traités')}</span>, en gros puis en détail. Ensuite, tes ${exl}.`,
+    head:`${T}&nbsp;: ${nWord(n)} objectif${n>1?'s':''} à apprendre`, dek:`Ils sont traités. Apprends-les, en gros puis en détail, puis fais tes ${exl}.`,
+    btn:{label:'Mes objectifs traités', act:`data-act="mq-open" data-id="${id}"`}};
+}
+function xsNowOf(x){ // une ligne du programme (cartes, erreurs, leçon à apprendre) devenue la tâche du moment
+  if(x.k==='cards') return {...x, title:'Cartes du jour', kick:'Révisions', sub:x.s,
+    line:`<span class="hl">${esc(x.t)}</span>, de toutes tes leçons${x.mods?' ('+esc(x.mods.toLowerCase())+')':''}.`, head:esc(x.t)+" aujourd'hui",
+    dek:`${x.n>x.ser?'Par séries de '+x.ser+' : tu peux t\'arrêter après chacune. ':''}Environ ${x.m} minutes${x.n>x.ser?' par série':''}.`, btn:{label:'Commencer', act:x.act}};
+  if(x.k==='err') return {...x, title:'Mes erreurs', kick:'Erreurs', sub:x.gs||x.s,
+    line:`<span class="hl">${esc(x.t)}</span>${x.s?'&nbsp;: '+esc(x.s):''}.`, head:esc(x.t), dek:"Tes questions ratées restent ici jusqu'à ce que tu les réussisses un autre jour.",
+    btn:{label:x.n>1?'Refaire mes '+x.n+' erreurs':'Refaire mon erreur', act:x.act}, alt:{label:'Voir la liste', act:'data-act="err-open"'}};
+  const c=CH[x.id];
+  return {...x, title:c.title, kick:SUBS[c.sub]?SUBS[c.sub].name:'', sub:c.title,
+    line:`${esc(x.s.split(' · ')[0])}&nbsp;: <span class="hl">à apprendre</span>, puis marque-la «&nbsp;Appris&nbsp;».`, head:`${esc(c.title)}&nbsp;: vue en cours, à apprendre`,
+    dek:"Apprends la leçon, puis marque-la «&nbsp;Appris&nbsp;»&nbsp;: ses objectifs traités et tes QCM arriveront ici.", btn:{label:'Ouvrir la leçon', act:x.act}, alt:{label:"C'est appris", act:`data-act="learn-done" data-id="${x.id}"`}};
+}
+function xsWeek(){ // cette semaine : leçons passées « Maîtrisé », leçons vues en cours
+  const t7=now()-7*DAY, out=[];
+  for(const [id,p] of Object.entries(S.progress)){ if(!CH[id]||!p||(p.t||0)<t7) continue; const s=p.s||0;
+    if(s===3) out.push({id, s, t:p.t, score:typeof p.qs==='number'?p.qs:null, q:isQroc(id)}); else if(s===1) out.push({id, s, t:p.t}); }
+  return out.sort((a,b)=>(b.s===3)-(a.s===3)||b.t-a.t).slice(0,3);
+}
+function xsSub(id){ // la matière dont on montre les leçons (style G) : celle de la tâche du moment, sinon la dernière travaillée
+  let sid=id&&CH[id]?CH[id].sub:'';
+  if(!sid){ let best=0; for(const [k,p] of Object.entries(S.progress)) if(CH[k]&&p&&(p.t||0)>best){ best=p.t; sid=CH[k].sub; } }
+  if(!sid){ const m=modsOf(myLvl(),mySem())[0]; sid=m&&m.allSubs[0]?m.allSubs[0].id:''; }
+  return SUBS[sid]||null;
+}
+function xsDay(){ // ce qui est fait aujourd'hui, ce qu'il faut faire maintenant, puis la suite
+  const t0=dayStart(now()), c=counts('all'), n=c.rev+c.lrn+c.nw, td=S.stats.days[dayKey()]||{}, E=errCards(), T=mqTodo(), L=learnList(), done=[], next=[];
+  for(const [id,p] of Object.entries(S.progress)){ if(!CH[id]||!p) continue;
+    if((p.qd||0)>=t0) done.push({t:(isQroc(id)?'QROC':'QCM')+' · '+CH[id].title, s:typeof p.qs==='number'?p.qs+'\u00a0%':''});
+    else if((p.od||0)>=t0) done.push({t:'Objectifs appris · '+CH[id].title}); }
+  if(td.r && !n) done.push({t:'Cartes du jour', s:plural(td.r,'carte révisée','cartes révisées')});
+  let cur=T[0]?xsNow(T[0]):n?xsNowOf(xsCards(c,n)):E.length?xsNowOf(xsErr(E)):L.length?xsNowOf(xsLearn(L)):null;
+  if(T[0] && mqState(T[0])===0 && chapObjs(T[0]).list.length) next.push(xsStep2(T[0]));
+  T.slice(1,3).forEach(id=>next.push(xsMqRow(id)));
+  if(n && (!cur||cur.k!=='cards')) next.push(xsCards(c,n));
+  if(E.length && (!cur||cur.k!=='err')) next.push(xsErr(E));
+  if(L.length && (!cur||cur.k!=='learn')) next.push(xsLearn(L));
+  if(!cur) cur=(Object.keys(S.progress).length||Object.keys(S.cards).length)
+    ?{k:'done', n:0, unit:'à faire', title:'Tout est fait', sub:"Tout est fait pour aujourd'hui", kick:'Programme', m:0,
+      line:"Rien d'autre aujourd'hui. Les cartes reviendront <span class=\"hl\">le jour prévu</span>.", head:"Tout est fait pour aujourd'hui",
+      dek:'Les cartes reviendront le jour prévu. Pour aller plus loin&nbsp;: un examen blanc, ou un entraînement corsé.', btn:{label:'Examen blanc', act:'data-act="bl-open"'}, alt:{label:'Entraînement corsé', act:'data-act="bl-hard-open"'}}
+    :{k:'start', n:0, unit:'leçon commencée', title:'Ouvrir mes cours', sub:'Marque les leçons vues en cours', kick:'Pour commencer', m:0,
+      line:"Marque les leçons <span class=\"hl\">vues en cours</span>&nbsp;: l'appli prépare tes objectifs, tes QCM et tes révisions.", head:'Commence par tes cours',
+      dek:"Marque les leçons vues en cours&nbsp;: l'appli prépare tes objectifs, tes QCM et tes révisions.", btn:{label:'Voir mes cours', act:'data-act="tab" data-tab="prog"'}, alt:{label:'Importer un cours', act:'data-act="tab" data-tab="new"'}};
+  return {done, cur, next, mins:(cur.m||0)+next.reduce((a,x)=>a+(x.m||0),0), week:xsWeek(), sub:xsSub(cur.id)};
+}
+function xsBtns(c, k){ // le geste du moment : « Copier et ouvrir Claude », puis « Coller la réponse de Claude »
+  const G=k==='G', go=G?XSV.go:'', main=G?'pg-go':'btn btn-primary', alt=c.alt?`<button class="xs-alt" ${c.alt.act}>${esc(c.alt.label)}</button>`:'', ia=esc(c.id||'');
+  const link=(cls, txt)=>`<a class="${cls}" data-act="ai-go" data-k="ot" data-id="${ia}" data-ai="Claude" href="${AI_URL.Claude}" target="_blank" rel="noopener">${txt}</a>`;
+  if(c.ai){ if(!OTX.has(c.id)) otWarm(c.id); const w=aiwOf('ot', c.id);
+    if(w) return `<div class="xs-btns"><button class="${main}" data-act="ai-paste" data-k="ot" data-id="${ia}">Coller la réponse de Claude${go}</button>${link('xs-alt','Rouvrir Claude')}</div><p class="small muted xs-help">Dans Claude, touche «&nbsp;Copier&nbsp;» sous sa réponse, puis reviens ici.</p>`;
+    return `<div class="xs-btns">${link(main, 'Copier et ouvrir Claude'+go)}${alt}</div>`; }
+  return c.btn||alt?`<div class="xs-btns">${c.btn?`<button class="${main}" ${c.btn.act}>${esc(c.btn.label)}${go}</button>`:''}${alt}</div>`:'';
+}
+function xsQuestion(id){ // la question du jour (style F) : une QROC de la leçon en cours, sinon une carte du jour, sinon une carte déjà vue
+  const ok=c=>c && !c.tmp && !c.suspended && (c.type==='qa'||c.type==='qcm') && (t=>t.length>=8 && t.length<=140)(plain(c.front)), byId=(a,b)=>a.id<b.id?-1:1;
+  let L=id?chapCardsAll(id).filter(c=>ok(c) && c.type==='qa'):[];
+  if(!L.length){ const end=dayStart()+DAY; L=Object.values(S.cards).filter(c=>ok(c) && isLive(c) && c.srs.state!=='new' && c.srs.due<end); }
+  if(!L.length) L=Object.values(S.cards).filter(c=>ok(c) && isLive(c) && c.srs.state!=='new');
+  return L.length?L.sort(byId)[Math.floor(dayStart()/DAY)%L.length]:null;
+}
+function xsWho(sep){ return S.prefs.level?LV[myLvl()].id+sep+'semestre '+semNo(myLvl(),mySem()):''; }
+function xsHomeE(D){ // E · Polycopié annoté
+  const c=D.cur; let i=0; const N=()=>++i+'.';
+  const done=D.done.map(x=>`<li class="pe-done"><span class="pe-n">${N()}</span><span class="pe-t">${esc(x.t)}${x.s?` <small>(${esc(x.s)})</small>`:''}</span><span class="pe-fait hand">${XSV.check}fait</span></li>`).join('');
+  const now=`<li class="pe-now"><span class="pe-n pe-circ">${N()}${XSV.circle}</span><div class="pe-nb"><div class="pe-nh"><h2>${tMk(c.title,c.id)}</h2><span class="pe-arrow hand">${XSV.arrowL}maintenant</span></div><p>${c.line}</p>${xsBtns(c,'E')}</div></li>`;
+  const next=D.next.slice(0,5).map(x=>`<li><button class="pe-row" ${x.act}><span class="pe-n">${N()}</span><span class="pe-tt"><strong>${tMk(x.t,x.id)}</strong>${x.s?`<span${x.q?' class="pe-q"':''}>${esc(x.s)}</span>`:''}</span></button></li>`).join('');
+  const W=D.week.map(w=>w.s===3?`<div class="pe-wk"><p>${esc(CH[w.id].title)}</p><p class="pe-stamp">MAÎTRISÉ${w.score!=null?`<small>${w.score}&nbsp;% aux ${w.q?'QROC':'QCM'}</small>`:''}</p></div>`
+    :`<p class="pe-wl">${esc(CH[w.id].title)} <span class="hand">vu en cours, à apprendre</span></p>`).join('');
+  return `<div class="pe">${XSV.staple.replace('<svg','<svg class="pe-staple"')}
+   <header class="pe-top"><span>${esc(xsWho(', ')||'XamXam')}</span><span>${esc(fmtD(new Date(),{weekday:'long',day:'numeric',month:'long'}))}</span></header>
+   <div class="pe-h"><h1>Programme du jour</h1>${D.mins?`<p class="pe-min hand">~ ${fmtMin(D.mins)}</p>`:''}</div>
+   <ol class="pe-list">${done}${now}${next}</ol>
+   ${W?`<section class="pe-week"><h2>Cette semaine</h2>${W}</section>`:''}
+   <p class="pe-foot">— 1 —</p></div>`;
+}
+function xsHomeF(D){ // F · La une du jour
+  const c=D.cur, items=D.next.slice(0,4), more=D.next.length-items.length, Q=xsQuestion(c.k==='mq'?c.id:''), ex=examDate(), dEx=daysUntil(ex.date);
+  const prog=items.length?`<ol class="pf-ol">${items.map((x,i)=>`<li><button ${x.act}><b>${i+1}</b><span>${hMk(x.f,x.id)}</span></button></li>`).join('')}</ol>${more>0?`<p class="pf-more">et ${more} de plus</p>`:''}`:`<p class="pf-none">Rien d'autre aujourd'hui.</p>`;
+  const right=Q?`<section class="pf-q"><h2>Question du jour</h2><p>${esc(plain(Q.front))}</p><button class="pf-rep" data-act="card-go" data-id="${esc(Q.id)}">Répondre</button></section>`
+    :`<section class="pf-q"><h2>Examens</h2><p class="pf-big">${dEx>0?'J-'+dEx:dEx===0?"Aujourd'hui":'Passés'}</p><p class="pf-more">${esc(fmtShort(ex.date))}${ex.set?'':' (date estimée)'}</p></section>`;
+  const brief=D.week.map((w,i)=>`<p>${i?'':'<span class="pf-k">En bref —</span> '}<strong>${esc(CH[w.id].title)}</strong>${w.s===3?` passe à «&nbsp;Maîtrisé&nbsp;»${w.score!=null?`&nbsp;: ${w.score}&nbsp;% aux ${w.q?'QROC':'QCM'}`:''}.`:'&nbsp;: vu en cours, reste à apprendre.'}</p>`).join('');
+  const done=D.done.length?`<p class="pf-done"><span class="pf-k">Fait aujourd'hui —</span> ${D.done.map(x=>esc(x.t)+(x.s?' ('+esc(x.s)+')':'')).join('&nbsp;; ')}.</p>`:'';
+  return `<div class="pf"><header class="pf-mast"><p class="pf-title" aria-hidden="true">XamXam</p><div class="pf-date"><span>${esc(capFirst(fmtD(new Date(),{weekday:'long',day:'numeric',month:'long',year:'numeric'})))}</span><span>${esc(xsWho(' · '))}</span></div></header>
+   <article class="pf-lead">${c.kick?`<p class="pf-kick">${tMk(c.kick,c.id)}</p>`:''}<h1>${c.head}</h1><p class="pf-dek">${c.dek}</p>${xsBtns(c,'F')}</article>
+   <div class="pf-cols"><section><h2>Au programme</h2>${prog}</section>${right}</div>
+   ${brief||done?`<div class="pf-brief">${brief}${done}</div>`:''}</div>`;
+}
+function xsHomeG(D){ // G · Gros chiffres, la nuit
+  const c=D.cur, big=x=>x.n==null?'—':esc(String(x.n)), w=x=>typeof x.n==='string'?' pg-w':'';
+  const rows=D.next.slice(0,5).map(x=>`<li><button class="pg-row" ${x.act}><span class="pg-rn${w(x)}">${big(x)}</span><span class="pg-rt"><strong>${esc(x.unit)}</strong><span>${tMk(x.gs||x.s||'',x.id)}</span></span>${XSV.go}</button></li>`).join('');
+  const sb=D.sub, chs=sb?sb.all:[];
+  const sq=chs.length?`<section class="pg-sq"><div class="pg-sqh"><h2>${esc(sb.name)}</h2><span>${plural(chs.length,'leçon')}</span></div>
+    <div class="pg-grid" style="--n:${Math.min(chs.length,10)}">${chs.map(ch=>{ const s=statusOf(ch.id); return `<button class="s${s}" data-act="chap" data-id="${ch.id}" aria-label="${esc(ch.title)} : ${STATUS[s]}"></button>`; }).join('')}</div>
+    <div class="pg-leg"><span><i class="s3"></i>Maîtrisé</span><span><i class="s2"></i>Appris</span><span><i class="s1"></i>Vu en cours</span><span><i class="s0"></i>Pas vu</span></div></section>`:'';
+  return `<div class="pg"><p class="pg-k">Maintenant</p><div class="pg-big"><span class="pg-n${w(c)}">${big(c)}</span><div class="pg-bt"><h1>${esc(c.unit)}</h1><p>${tMk(c.sub||c.title,c.id)}</p></div></div>
+   ${xsBtns(c,'G')}${rows?`<ul class="pg-rows">${rows}</ul>`:''}${sq}</div>`;
 }
 function homeSection(k){
   const dash={hero:dashHero, next:dashNext, glob:dashGlobal, tiles:dashTiles, day:dashDay, mix:dashMix, goal:dashGoal, today:dashToday, countdown:dashExam, todo:dashTodo, learn:dashLearn, reussite:dashReussite, stats:dashStats, resume:dashResume, weak:dashWeak, train:dashTrain}[k]; if(dash) return dash();
@@ -2924,7 +3293,7 @@ function homeSection(k){
     const revStart=new Date(ex.date); revStart.setDate(revStart.getDate()-10);
     const left = dSem>0 ? `<div class="count"><span class="eyebrow">Rentrée</span><span class="num">${dSem}<small>j</small></span><span class="small muted">${esc(fmtLong(st))}</span></div>`
       : `<div class="count"><span class="eyebrow">Semestre 5</span><span class="num">S${Math.floor(-dSem/7)+1}</span><span class="small muted">semaine de cours</span></div>`;
-    const right = `<div class="count"><span class="eyebrow">Examens</span><span class="num">${dEx>=0?'J-'+dEx:'Passés'}</span><span class="small muted">${ex.set?esc(fmtShort(ex.date))+' · révision dès le '+esc(fmtShort(revStart)):'date estimée · <button class="btn-ghost" style="padding:0;min-height:0;border:0;background:none;font-weight:700;color:var(--accent)" data-act="tab" data-tab="me">la fixer</button>'}</span></div>`;
+    const right = `<div class="count"><span class="eyebrow">Examens</span><span class="num">${dEx>=0?'J-'+dEx:'Passés'}</span><span class="small muted">${ex.set?esc(fmtShort(ex.date))+' · révision dès le '+esc(fmtShort(revStart)):'date estimée · <button class="btn-ghost" style="padding:0;min-height:0;border:0;background:none;font-weight:700;color:var(--accent)" data-act="me-open" data-k="year">la fixer</button>'}</span></div>`;
     return `<section class="count-grid">${left}${right}</section>`;
   }
   if(k==='edt'){
@@ -2991,7 +3360,7 @@ function chapterSheet(id){
   const cnt=counts('c:'+id), long=noteLong(note);
   const allCards=UI.chapAll===id || cards.length<=CARDS_SHOW+2;
   return sheetTop(s.name+' · '+c.n+'/'+s.all.length)+`
-   <h2 style="font-size:1.5rem">${esc(c.title)}</h2>
+   <h2 style="font-size:1.5rem">${tMk(c.title,id)}</h2>
    ${flowBanner(id)}
    ${obTopPanel(id)}
    <div class="seg" role="group" aria-label="Où en es-tu ?">${STATUS.map((l,i)=>`<button data-act="set-status" data-id="${id}" data-s="${i}" aria-pressed="${st===i}">${l}</button>`).join('')}</div>
@@ -3175,94 +3544,118 @@ function shareHelpHTML(){ return `<details class="share-help"><summary>XamXam n'
   <li>Dans la liste des applis, fais défiler ou touche « Plus » : XamXam est parfois plus bas.</li>
   <li>Toujours absente ? Ton installation date d'avant cette fonction (16 décembre) ou c'est un raccourci. Exporte d'abord une sauvegarde (« Sauvegarde », plus haut). Puis désinstalle l'icône XamXam (appui long sur l'icône), ouvre <strong>${esc(appUrl())}</strong> dans Chrome, menu ⋮, « Installer l'application ». Si des cartes manquent ensuite, « Importer une sauvegarde » les remet.</li>
   <li>Le partage vers XamXam marche avec Chrome sur Android. Il ne marche pas avec un raccourci, Samsung Internet ou Firefox, ni sur iPhone.</li></ol></details>`; }
-function viewMe(){
-  const p=S.prefs; const all=Object.values(S.cards);
-  const st={new:0,lrn:0,young:0,mature:0,susp:0,wait:0,ref:0};
-  all.forEach(c=>{ if(c.suspended) st.susp++; else if(c.ref) st.ref++; else if(isHeld(c)) st.wait++; else if(c.srs.state==='new') st.new++; else if(isLearning(c)) st.lrn++; else if(c.srs.ivl>=21) st.mature++; else st.young++; });
+function viewMe(){ // Moi : trois chiffres, le style de l'appli, puis des rubriques fermées qu'on ouvre au toucher
+  const p=S.prefs, xs=xsOf(), ex=examDate(), dEx=daysUntil(ex.date), s=streak();
   let r30=0, ok30=0, ms=0; for(const [k,v] of Object.entries(S.stats.days)){ ms+=v.ms||0; if(k>dayKey(now()-30*DAY)){ r30+=v.r||0; ok30+=v.ok||0; } }
+  const ft=(FONTS[p.font]||FONTS.atkinson).name, cl=THEMES[p.theme]||THEMES.cahier;
+  return `<header class="stack" style="gap:4px"><p class="eyebrow">${esc(xsWho(' · ')||'Réglages')}</p><h1>Moi</h1></header>
+  <section class="me-nums" aria-label="En bref"><div><b>${s}</b><span>${s>1?'jours de suite':'jour de suite'}</span></div><div><b>${r30?Math.round(ok30/r30*100)+'&nbsp;%':'–'}</b><span>de réussite sur 30 jours</span></div><div><b>${Math.floor(ms/HOUR)}&nbsp;h&nbsp;${pad(Math.round(ms%HOUR/MIN))}</b><span>de révision en tout</span></div></section>
+  <section class="stack" style="gap:10px" aria-labelledby="meStyle"><h2 class="me-h" id="meStyle">Style de l'appli</h2>${stylePickHTML()}</section>
+  <div class="me-list">
+   ${meSec('stats','Mes progrès','Statistiques, calendrier, réussite, erreurs', meStatsHTML)}
+   ${meSec('year','Mon année et mes examens',[xsWho(' · '), dEx>0?'examens dans '+plural(dEx,'jour')+(ex.set?'':' (date estimée)'):''].filter(Boolean).join(' · '), meYearHTML)}
+   ${meSec('rev','Mes révisions', plural(+p.newPerDay||0,'nouvelle carte','nouvelles cartes')+' par jour · séries de '+serieN(), meRevHTML)}
+   ${meSec('look', xs?'Texte':'Couleurs et texte', xs?'Taille '+p.size+' px':esc(cl.name)+' · police '+esc(ft)+' · '+p.size+' px', meLookHTML)}
+   ${xs?'':meSec('home',"Ma page d'accueil",'Les blocs affichés et leur ordre', layoutPanel)}
+   ${meSec('sync', PWA?'Téléphone et ordinateur':'Drive de la promo', PWA?((GS.token&&GS.gist)?'Reliés':'Pas encore reliés')+' · version '+APP_VER:'Fichiers du Drive', ()=>(PWA?gsPanel():'')+drivePanel())}
+   ${meSec('save','Sauvegarde et rappel', p.lastExport?'Dernière sauvegarde le '+esc(fmtShort(new Date(p.lastExport))):'Exporter, importer, rappel du soir', meSaveHTML)}
+   ${meSec('app', PWA?'Installer et partager XamXam':'Installer sur ton téléphone', PWA&&window.matchMedia('(display-mode: standalone)').matches?'Installée sur ce téléphone':'', meAppHTML)}
+  </div>`;
+}
+function meSec(k, title, sub, body){ const open=UI.meOpen===k; // le contenu n'est construit qu'une fois la rubrique ouverte
+  return `<details class="me-sec" data-k="${k}"${open?' open':''}><summary class="me-row"><span class="me-rt"><strong>${title}</strong>${sub?`<span>${sub}</span>`:''}</span>${I.chev}</summary>${open?`<div class="me-body stack">${body()}</div>`:''}</details>`; }
+document.addEventListener('toggle', e=>{ const d=e.target; if(!d||!d.classList||!d.classList.contains('me-sec')) return; const k=d.dataset.k;
+  if(d.open && UI.meOpen!==k){ UI.meOpen=k; rerender(); requestAnimationFrame(()=>{ const el=document.querySelector('details.me-sec[open]'); if(el) el.scrollIntoView({block:'start'}); }); }
+  else if(!d.open && UI.meOpen===k) UI.meOpen=''; }, true);
+function reMe(){ if(UI.sheetStack.length) paintSheet(true); rerender(); }
+const XS_LIST=[['','Classique'],['poly','Polycopié'],['une','La une'],['nuitg','Nuit']];
+function xsPrev(k){ // petit aperçu de chaque style, avec ses propres couleurs et polices
+  if(k==='poly') return `<span class="xs-prev" style="background:#FFFDF7;color:#1C1A17;border-color:#D3CCBD;font-family:'Crimson Pro',Georgia,serif"><b style="font-size:18px;line-height:1.05">Programme du jour</b><span style="font-size:13px;line-height:1.25"><s style="text-decoration-color:#1E3A9E;text-decoration-thickness:2px;color:#6E685E">1. Nerfs crâniens</s><br>2. <span style="background:linear-gradient(transparent 16%,rgba(255,219,56,.62) 16%,rgba(255,219,56,.62) 90%,transparent 90%)">Syndrome pyramidal</span></span></span>`;
+  if(k==='une') return `<span class="xs-prev" style="background:#F3F0E8;color:#121110;border-color:#CFC9BC;gap:3px;justify-content:flex-start"><b style="font-family:Newsreader,Georgia,serif;font-weight:600;font-size:20px;line-height:1;text-align:center">XamXam</b><span style="display:block;height:5px;border-top:2px solid #121110;border-bottom:1px solid #121110"></span><span style="font-family:'Libre Franklin',sans-serif;font-size:11px;font-weight:700;color:#B3261E">Sémiologie</span><b style="font-family:'Libre Franklin',sans-serif;font-weight:800;font-size:13px;line-height:1.05">Syndrome pyramidal</b></span>`;
+  if(k==='nuitg') return `<span class="xs-prev" style="background:#0F0F0D;color:#F1EDE4;border-color:#34322C;flex-direction:row;align-items:flex-end;justify-content:flex-start;gap:8px;font-family:Archivo,system-ui,sans-serif"><b style="font-size:68px;line-height:.78;font-weight:800;font-stretch:62%;color:#E9673F">2</b><span style="font-size:13px;font-weight:800;line-height:1.05;padding-bottom:1px">objectifs à traiter</span></span>`;
+  const ct=THEMES[S.prefs.classicTheme]&&!THEMES[S.prefs.classicTheme].style?THEMES[S.prefs.classicTheme]:THEMES.cahier, pal=ct[S.prefs.mode==='dark'?'dark':'light'], box=`flex:1;height:22px;border-radius:7px;background:${pal.surface2||pal.surface};border:1px solid ${pal.line}`;
+  return `<span class="xs-prev" style="background:${pal.bg};color:${pal.fg};border-color:${pal.line}"><span style="display:block;height:28px;border-radius:10px;background:${pal.accent}"></span><span style="display:flex;gap:6px"><span style="${box}"></span><span style="${box}"></span></span></span>`;
+}
+function stylePickHTML(){ const cur=xsOf()?S.prefs.theme:'';
+  return `<div class="xs-pick" role="group" aria-label="Style de l'appli">${XS_LIST.map(([k,n])=>`<button class="xs-opt" data-act="xs-set" data-k="${k}" aria-pressed="${cur===k}">${xsPrev(k)}<span class="xs-name">${n}</span></button>`).join('')}</div>`; }
+function meStatsHTML(){
+  const all=Object.values(S.cards), st={new:0,lrn:0,young:0,mature:0,susp:0,wait:0,ref:0};
+  all.forEach(c=>{ if(c.suspended) st.susp++; else if(c.ref) st.ref++; else if(isHeld(c)) st.wait++; else if(c.srs.state==='new') st.new++; else if(isLearning(c)) st.lrn++; else if(c.srs.ivl>=21) st.mature++; else st.young++; });
+  let r30=0, ok30=0; for(const [k,v] of Object.entries(S.stats.days)){ if(k>dayKey(now()-30*DAY)){ r30+=v.r||0; ok30+=v.ok||0; } }
   const fc=[]; for(let i=1;i<=7;i++){ const a=dayStart()+i*DAY, b=a+DAY; fc.push(all.filter(c=>isLive(c)&&c.srs.state==='review'&&c.srs.due>=a&&c.srs.due<b).length); }
   const fmax=Math.max(1,...fc);
-  const ex=examDate();
-  const hasEx=all.some(c=>c.example);
-  return `<header class="stack" style="gap:4px"><p class="eyebrow">Statistiques, réglages, sauvegarde</p><h1>Moi</h1></header>
-  <section class="panel"><h3>Statistiques</h3>
-   <div class="kv"><span>Série actuelle</span><b>${plural(streak(),'jour')}</b><span>Meilleure série</span><b>${plural(bestStreak(),'jour')}</b><span>Réussite sur 30 jours</span><b>${r30?Math.round(ok30/r30*100)+' %':'–'}</b>
-   <span>Cartes revues sur 30 jours</span><b>${r30}</b><span>Temps total de révision</span><b>${Math.floor(ms/HOUR)} h ${pad(Math.round(ms%HOUR/MIN))}</b>
+  return `<div class="me-links"><button class="btn btn-soft" data-act="cal-open">Mon calendrier</button><button class="btn btn-soft" data-act="dash-open">Réussite par matière</button><button class="btn btn-soft" data-act="err-open">Mes erreurs${(n=>n?' · '+n:'')(errCards().length)}</button></div>
+   <div class="kv"><span>Meilleure série</span><b>${plural(bestStreak(),'jour')}</b><span>Cartes revues sur 30 jours</span><b>${r30}</b>
    <span>Nouvelles</span><b>${st.new}</b><span>En apprentissage</span><b>${st.lrn}</b><span>Jeunes (moins de 21 j)</span><b>${st.young}</b><span>Mûres (21 j et plus)</span><b>${st.mature}</b>${st.susp?`<span>Suspendues</span><b>${st.susp}</b>`:''}${st.wait?`<span>En attente (leçon pas encore apprise)</span><b>${st.wait}</b>`:''}${st.ref?`<span>Réponses d'objectifs, à apprendre</span><b>${st.ref}</b>`:''}</div>
-   <div class="me-links"><button class="btn btn-soft" data-act="cal-open">Mon calendrier</button><button class="btn btn-soft" data-act="dash-open">Réussite par matière</button><button class="btn btn-soft" data-act="err-open">Mes erreurs${(n=>n?' · '+n:'')(errCards().length)}</button></div>
-   <h3 style="margin-top:16px;font-size:0.9375rem">Cartes à revoir les 7 prochains jours</h3>
-   <div class="fbars" style="margin-top:8px">${fc.map((n,i)=>{ const d=new Date(dayStart()+(i+1)*DAY); return `<span class="muted">${esc(fmtD(d,{weekday:'short',day:'numeric'}))}</span><span class="track"><i style="width:${n/fmax*100}%"></i></span><b class="mono">${n}</b>`; }).join('')}</div>
-  </section>
-  ${blStatsHTML()}
-  <section class="panel stack"><h3>Mon année et mes objectifs</h3>
-   <label class="field">Mon année d'études<select data-input="pref-level">${LEVELS.map(l=>`<option value="${l.id}" ${myLvl()===l.id?'selected':''}>${l.name} · ${l.an}</option>`).join('')}</select></label>
+   <h3 style="font-size:0.9375rem">Cartes à revoir les 7 prochains jours</h3>
+   <div class="fbars">${fc.map((n,i)=>{ const d=new Date(dayStart()+(i+1)*DAY); return `<span class="muted">${esc(fmtD(d,{weekday:'short',day:'numeric'}))}</span><span class="track"><i style="width:${n/fmax*100}%"></i></span><b class="mono">${n}</b>`; }).join('')}</div>
+   ${blStatsHTML()}`;
+}
+function meYearHTML(){ const p=S.prefs, ex=examDate();
+  return `<label class="field">Mon année d'études<select data-input="pref-level">${LEVELS.map(l=>`<option value="${l.id}" ${myLvl()===l.id?'selected':''}>${l.name} · ${l.an}</option>`).join('')}</select></label>
    <div class="seg" role="group" aria-label="Mon semestre">${[1,2].map(n=>`<button data-act="pref-lsem" data-s="${n}" aria-pressed="${mySem()===n}">Semestre ${n} · S${semNo(myLvl(),n)}</button>`).join('')}</div>
    <label class="field">Ton prénom <span class="field-hint">Pour l'accueil, facultatif.</span><input type="text" id="pName" data-input="pref" data-k="name" value="${esc(p.name)}" autocomplete="given-name"></label>
    <label class="field">Début des cours<input type="date" id="pSem" data-input="pref" data-k="semStart" value="${esc(p.semStart)}"></label>
-   <label class="field">Début des examens <span class="field-hint">${ex.set?'':'Pas encore connue : estimation au '+esc(fmtShort(ex.date))+'. Mets la vraie date dès qu\'elle tombe.'}</span><input type="date" id="pExam" data-input="pref" data-k="examDate" value="${esc(p.examDate)}"></label>
-   <button class="btn btn-line" data-act="plan-open">${I.clock} Mon programme de révision</button>
-   <div class="count-grid"><label class="field">Nouvelles cartes / jour<input type="number" id="pNew" min="0" max="500" data-input="pref" data-k="newPerDay" value="${p.newPerDay}"></label>
+   <label class="field">Début des examens <span class="field-hint">${ex.set?'':'Pas encore connue : estimation au '+esc(fmtShort(ex.date).replace(/\.$/,''))+'. Mets la vraie date dès qu\'elle tombe.'}</span><input type="date" id="pExam" data-input="pref" data-k="examDate" value="${esc(p.examDate)}"></label>
+   <button class="btn btn-line" data-act="plan-open">${I.clock} Mon programme de révision</button>`;
+}
+const meSeg=(key, opts)=>`<div class="seg" role="group">${opts.map(([v,l])=>`<button data-act="pref-set" data-k="${key}" data-v="${v}" aria-pressed="${String(S.prefs[key])===String(v)}">${l}</button>`).join('')}</div>`;
+function meRevHTML(){ const p=S.prefs;
+  return `<div class="count-grid"><label class="field">Nouvelles cartes / jour<input type="number" id="pNew" min="0" max="500" data-input="pref" data-k="newPerDay" value="${p.newPerDay}"></label>
    <label class="field">Révisions max / jour<input type="number" id="pMax" min="10" max="5000" data-input="pref" data-k="maxRev" value="${p.maxRev}"></label></div>
    <label class="field">Cartes par série <span class="field-hint">Les révisions du jour arrivent par petites séries : tu peux t'arrêter après chacune.</span><input type="number" id="pSerie" min="5" max="100" data-input="pref" data-k="serie" value="${serieN()}"></label>
    <label class="field">Durée de la séance express (minutes)<input type="number" id="pQuick" min="3" max="60" data-input="pref" data-k="quick" value="${p.quick||10}"></label>
    <label class="row" style="justify-content:space-between;font-weight:700;flex-wrap:nowrap"><span>Faire revenir chaque carte avant l'examen<span class="field-hint" style="display:block">Les intervalles ne dépassent jamais la date d'examen.</span></span><input type="checkbox" class="toggle" id="pCap" data-input="pref-bool" data-k="capExam" ${p.capExam?'checked':''}></label>
-  </section>
-  ${appearancePanel()}
-  ${layoutPanel()}
-  ${PWA?gsPanel():''}
-  ${drivePanel()}
-  <section class="panel stack"><h3>Rappel de révision</h3><p class="small">Un rappel chaque jour dans l'agenda de ton téléphone, même quand XamXam est fermée.</p><label class="field">Heure du rappel<input type="time" id="remTime" value="${esc(S.prefs.remTime||'20:00')}"></label><button class="btn btn-soft" data-act="rem-ics">Ajouter le rappel à mon agenda</button></section>
-  <section class="panel stack"><h3>Sauvegarde</h3>${syncHTML()}
+   <div class="field"><span>Boutons de réponse</span>${meSeg('buttons',[['4','4 boutons'],['2','2 boutons']])}</div>
+   <div class="field"><span>Après la correction <span class="field-hint">QCM et réponses écrites ou à l'oral</span></span>${meSeg('autoGrade',[['1','XamXam classe la carte'],['0','Je choisis moi-même']])}</div>
+   <div class="field"><span>QCM <span class="field-hint">répondre de mémoire avant de voir les propositions</span></span>${meSeg('qcmRecall',[['0','Propositions tout de suite'],['1','De mémoire d\'abord']])}</div>
+   <div class="field"><span>Animation des cartes</span>${meSeg('anim',[['flip','Retourner'],['fade','Fondu'],['none','Aucune']])}</div>
+   <div class="field"><span>Vibrations <span class="field-hint">un petit retour quand tu touches, sur Android</span></span>${meSeg('haptic',[['1','Oui'],['0','Non']])}</div>`;
+}
+function meLookHTML(){ const p=S.prefs, xs=xsOf();
+  const size=`<label class="field"><span>Taille du texte : <span class="mono" id="sizeVal">${p.size}px</span></span><input type="range" id="pSize" min="15" max="23" step="1" value="${p.size}" data-input="pref-size"></label>`;
+  const dens=`<div class="field"><span>Espacement</span>${meSeg('density',[['tight','Compact'],['normal','Normal'],['airy','Très aéré']])}</div>`;
+  if(xs) return `<p class="small muted" style="margin:0">Le style ${esc(THEMES[p.theme].name)} a ses couleurs et ses polices. Pour les choisir toi-même, prends le style Classique.</p>${size}${dens}`;
+  const sw=Object.entries(THEMES).filter(([,t])=>!t.style).map(([k,t])=>`<button class="swatch" data-act="theme" data-k="${k}" aria-pressed="${p.theme===k}"><span class="dots"><i style="background:${t.light.accent}"></i><i style="background:${t.light.accent2}"></i><i style="background:${t.dark.bg}"></i></span><span>${esc(t.name)}</span></button>`).join(''), TH=THEMES[p.theme]||THEMES.cahier;
+  return `<div class="field"><span>Thème</span><div class="swatches">${sw}</div></div>
+   <div class="field"><span>Mode <span class="field-hint">« Auto » suit ton téléphone</span></span>${meSeg('mode',[['auto','Auto'],['light','Clair'],['dark','Sombre']])}</div>
+   <div class="field"><span>Couleur principale</span><div class="colors"><button data-act="accent" data-v="" aria-pressed="${!p.accent}" aria-label="Couleur du thème" style="background:conic-gradient(${TH.light.accent} 0 50%, ${TH.light.accent2} 0)"></button>${ACCENTS.map(a=>`<button data-act="accent" data-v="${a}" aria-pressed="${p.accent===a}" aria-label="${a}" style="background:${a}"></button>`).join('')}<input type="color" id="pAccent" data-input="accent" value="${esc(p.accent||TH.light.accent)}" aria-label="Couleur personnalisée"></div></div>
+   <div class="field"><span>Police du texte</span><div class="chips">${Object.entries(FONTS).map(([k,f])=>`<button class="chip" style="font-family:${f.css.replace(/"/g,"'")}" data-act="pref-set" data-k="font" data-v="${k}" aria-pressed="${p.font===k}">${f.name}</button>`).join('')}</div></div>
+   <div class="field"><span>Titres</span>${meSeg('heads',[['expressive','Expressifs'],['sober','Sobres']])}</div>
+   ${size}
+   <div class="field"><span>Coins</span>${meSeg('radius',[['square','Droits'],['soft','Doux'],['round','Ronds']])}</div>
+   ${dens}
+   <div class="preview-card"><p class="eyebrow" style="margin-bottom:6px">Aperçu</p><div class="flash" style="min-height:0"><div class="front">Quel est le vecteur du paludisme ?</div><div class="divider"></div><div class="rt">L'anophèle <strong>femelle</strong>.</div><div class="hintbox"><p class="eyebrow">Pour retenir</p><p>Seule la femelle pique : elle a besoin de sang pour ses œufs.</p></div></div></div>`;
+}
+function meSaveHTML(){ const hasEx=Object.values(S.cards).some(c=>c.example);
+  return `${syncHTML()}
    <div class="row"><button class="btn" style="flex:1" data-act="export-json">Exporter une sauvegarde</button><button class="btn" style="flex:1" data-act="export-anki">Exporter pour Anki</button></div>
    <button class="btn" data-act="import-json">Importer une sauvegarde</button>
    ${hasEx?`<button class="btn danger" data-act="del-examples">Supprimer les cartes d'exemple</button>`:''}
-  </section>
-  ${PWA?`<section class="panel stack"><h3>Faire découvrir XamXam</h3>
+   <h3 style="font-size:0.9375rem;margin-top:8px">Rappel de révision</h3><p class="small">Un rappel chaque jour dans l'agenda de ton téléphone, même quand XamXam est fermée.</p><label class="field">Heure du rappel<input type="time" id="remTime" value="${esc(S.prefs.remTime||'20:00')}"></label><button class="btn btn-soft" data-act="rem-ics">Ajouter le rappel à mon agenda</button>`;
+}
+function meAppHTML(){
+  if(!PWA) return `<p class="small"><strong>Android (Chrome) :</strong> ouvre ce lien dans Chrome, menu ⋮ puis « Ajouter à l'écran d'accueil ».</p>
+   <p class="small"><strong>iPhone (Safari) :</strong> bouton Partager puis « Sur l'écran d'accueil ».</p>
+   <p class="small muted">L'icône ouvre XamXam comme une appli. Reste connecté à ton compte Claude pour la sauvegarde en ligne et les fonctions de Claude.</p>
+   <p class="small">XamXam peut grandir avec toi : demande à Claude d'ajouter une fonction (cartes à image cachée pour les schémas, nouvelles fiches syndromes, mode examen blanc chronométré…). Tes cartes restent en place quand l'appli est mise à jour.</p>`;
+  return `<h3 style="font-size:0.9375rem">Faire découvrir XamXam</h3>
    <p class="small">Envoie le lien de l'appli à un camarade (WhatsApp, SMS…). Tes cartes et ta progression restent à toi.</p>
    <div class="row"><button class="btn btn-primary" style="flex:1" data-act="share-app">Envoyer XamXam</button><button class="btn" style="flex:1" data-act="copy-app">Copier le lien</button></div>
-   <p class="small muted" style="word-break:break-all">${esc(appUrl())}</p></section>`:''}
-  ${PWA?`<section class="panel stack"><h3>Installer sur ton téléphone</h3>
+   <p class="small muted" style="word-break:break-all">${esc(appUrl())}</p>
+   <h3 style="font-size:0.9375rem;margin-top:8px">Installer sur ton téléphone</h3>
    ${window.matchMedia('(display-mode: standalone)').matches?'<p class="small">XamXam est installée sur ce téléphone. Elle marche aussi sans internet.</p>'
    :`<p class="small">Installe XamXam pour l'ouvrir depuis ton écran d'accueil, en plein écran, même sans internet${ANDROID?", et pour qu'elle apparaisse quand tu touches « Partager » (PDF, Word, photos, texte)":''}.</p>
    ${ANDROID&&!chromeAndroid()?'<div class="notice small" style="margin:0">Tu as ouvert XamXam dans un autre navigateur que Chrome. Pour qu\'elle apparaisse dans « Partager », ouvre ce lien dans <strong>Chrome</strong> et installe-la depuis Chrome.<div class="row" style="margin-top:8px"><button class="btn" data-act="copy-app">Copier le lien</button></div></div>':''}
    ${installEvt?'<button class="btn btn-primary" data-act="pwa-install">Installer XamXam</button>':'<p class="small"><strong>Android (Chrome) :</strong> menu ⋮ puis « Installer l\'application » (ou « Ajouter à l\'écran d\'accueil », puis « Installer »). Pas « Créer un raccourci » : un raccourci n\'apparaît pas dans « Partager ».</p><p class="small"><strong>iPhone (Safari) :</strong> bouton Partager puis « Sur l\'écran d\'accueil ».</p>'}`}
-   ${ANDROID?shareHelpHTML():''}
-  </section>`:`<section class="panel stack"><h3>Installer sur ton téléphone</h3>
-   <p class="small"><strong>Android (Chrome) :</strong> ouvre ce lien dans Chrome, menu ⋮ puis « Ajouter à l'écran d'accueil ».</p>
-   <p class="small"><strong>iPhone (Safari) :</strong> bouton Partager puis « Sur l'écran d'accueil ».</p>
-   <p class="small muted">L'icône ouvre XamXam comme une appli. Reste connecté à ton compte Claude pour la sauvegarde en ligne et les fonctions de Claude.</p></section>`}
-  ${PWA?'':`<section class="panel stack"><h3>Faire évoluer l'appli</h3><p class="small">XamXam peut grandir avec toi : demande à Claude d'ajouter une fonction (cartes à image cachée pour les schémas, nouvelles fiches syndromes, mode examen blanc chronométré…). Tes cartes restent en place quand l'appli est mise à jour.</p></section>`}`;
-}
-function appearancePanel(){
-  const p=S.prefs;
-  const sw=Object.entries(THEMES).map(([k,t])=>`<button class="swatch" data-act="theme" data-k="${k}" aria-pressed="${p.theme===k}"><span class="dots"><i style="background:${t.light.accent}"></i><i style="background:${t.light.accent2}"></i><i style="background:${t.dark.bg}"></i></span><span>${esc(t.name)}</span></button>`).join('');
-  const seg=(key, opts)=>`<div class="seg" role="group">${opts.map(([v,l])=>`<button data-act="pref-set" data-k="${key}" data-v="${v}" aria-pressed="${String(p[key])===String(v)}">${l}</button>`).join('')}</div>`;
-  const std=(p.theme||'cahier')==='cahier' && !p.accent && p.mode==='light';
-  return `<section class="panel stack"><h3>Apparence</h3>
-   <div class="notice small" style="margin:0">Le fond de XamXam dépend de trois réglages : le <strong>thème</strong>, le <strong>mode</strong> (« Auto » suit ton téléphone : s'il est en mode sombre, XamXam devient sombre) et la <strong>couleur principale</strong>. Les captures et les maquettes sont en thème Cahier, mode clair.</div>
-   ${std?'<p class="small muted" style="margin:0">Tu as les couleurs des captures : thème Cahier, mode clair.</p>':'<button class="btn btn-soft" data-act="theme-std">Remettre les couleurs des captures (Cahier, clair)</button>'}
-   <div class="field"><span>Thème</span><div class="swatches">${sw}</div></div>
-   <div class="field"><span>Mode</span>${seg('mode',[['auto','Auto'],['light','Clair'],['dark','Sombre']])}</div>
-   <div class="field"><span>Couleur principale</span><div class="colors"><button data-act="accent" data-v="" aria-pressed="${!p.accent}" aria-label="Couleur du thème" style="background:conic-gradient(${(THEMES[p.theme]||THEMES.cahier).light.accent} 0 50%, ${(THEMES[p.theme]||THEMES.cahier).light.accent2} 0)"></button>${ACCENTS.map(a=>`<button data-act="accent" data-v="${a}" aria-pressed="${p.accent===a}" aria-label="${a}" style="background:${a}"></button>`).join('')}<input type="color" id="pAccent" data-input="accent" value="${esc(p.accent||(THEMES[p.theme]||THEMES.cahier).light.accent)}" aria-label="Couleur personnalisée"></div></div>
-   <div class="field"><span>Police du texte</span><div class="chips">${Object.entries(FONTS).map(([k,f])=>`<button class="chip" style="font-family:${f.css.replace(/"/g,"'")}" data-act="pref-set" data-k="font" data-v="${k}" aria-pressed="${p.font===k}">${f.name}</button>`).join('')}</div></div>
-   <div class="field"><span>Titres</span>${seg('heads',[['expressive','Expressifs'],['sober','Sobres']])}</div>
-   <label class="field"><span>Taille du texte : <span class="mono" id="sizeVal">${p.size}px</span></span><input type="range" id="pSize" min="15" max="23" step="1" value="${p.size}" data-input="pref-size"></label>
-   <div class="field"><span>Coins</span>${seg('radius',[['square','Droits'],['soft','Doux'],['round','Ronds']])}</div>
-   <div class="field"><span>Espacement</span>${seg('density',[['tight','Compact'],['normal','Normal'],['airy','Très aéré']])}</div>
-   <div class="field"><span>Animation des cartes</span>${seg('anim',[['flip','Retourner'],['fade','Fondu'],['none','Aucune']])}</div>
-   <div class="field"><span>Vibrations <span class="field-hint">un petit retour quand tu touches, sur Android</span></span>${seg('haptic',[['1','Oui'],['0','Non']])}</div>
-   <div class="field"><span>Boutons de réponse</span>${seg('buttons',[['4','4 boutons'],['2','2 boutons']])}</div>
-   <div class="field"><span>Après la correction <span class="field-hint">QCM et réponses écrites ou à l'oral</span></span>${seg('autoGrade',[['1','XamXam classe la carte'],['0','Je choisis moi-même']])}</div>
-   <div class="field"><span>QCM <span class="field-hint">répondre de mémoire avant de voir les propositions</span></span>${seg('qcmRecall',[['0','Propositions tout de suite'],['1','De mémoire d\'abord']])}</div>
-   <div class="preview-card"><p class="eyebrow" style="margin-bottom:6px">Aperçu</p><div class="flash" style="min-height:0"><div class="front">Quel est le vecteur du paludisme ?</div><div class="divider"></div><div class="rt">L'anophèle <strong>femelle</strong>.</div><div class="hintbox"><p class="eyebrow">Pour retenir</p><p>Seule la femelle pique : elle a besoin de sang pour ses œufs.</p></div></div></div>
-  </section>`;
+   ${ANDROID?shareHelpHTML():''}`;
 }
 function layoutPanel(){
   ensureHome(); const h=S.prefs.home;
-  return `<section class="panel"><h3>Ma page d'accueil</h3><p class="small muted" style="margin-bottom:8px">Choisis les blocs affichés et leur ordre.</p>
+  return `<div><p class="small muted" style="margin-bottom:8px">Choisis les blocs affichés et leur ordre.</p>
    ${h.map(([k,on],i)=>`<div class="layout-row"><input type="checkbox" class="toggle" data-input="home-toggle" data-k="${k}" ${on?'checked':''} ${k==='today'?'disabled':''} aria-label="Afficher ${esc(HOME_SECTIONS[k])}"><span style="font-weight:700">${esc(HOME_SECTIONS[k])}</span>
    <button class="mini-btn" data-act="home-move" data-i="${i}" data-d="-1" ${i===0?'disabled':''} aria-label="Monter">${I.up}</button><button class="mini-btn" data-act="home-move" data-i="${i}" data-d="1" ${i===h.length-1?'disabled':''} aria-label="Descendre">${I.down}</button></div>`).join('')}
-  </section>`;
+  </div>`;
 }
 
 // ---------- Feuilles (plein écran) ----------
@@ -4177,7 +4570,7 @@ async function openDoc(meta, chap){
   const blob=await fget(meta.id).catch(()=>null);
   const why=meta.big?"Ce fichier fait plus de 5 Mo : il est resté sur l'appareil où tu l'as ajouté."
     :(GS.token&&GS.gist)?"Ce fichier n'est pas encore arrivé sur cet appareil. Il se télécharge dès qu'il y a internet : réessaie dans un instant."
-    :"Fichier introuvable sur cet appareil. Relie tes appareils (Moi → Synchroniser) pour retrouver tes documents partout.";
+    :"Fichier introuvable sur cet appareil. Relie tes appareils (Moi → Téléphone et ordinateur) pour retrouver tes documents partout.";
   UI.docView={meta, chap, blob, url:null, text:null, err:blob?'':why};
   if(!blob && !meta.big && GS.token && GS.gist) gsSync(false);
   const k=fileKind(meta.name, meta.type);
@@ -4551,7 +4944,7 @@ function gsPanel(){
   </section>`;
 }
 function gsMini(){ if(!PWA) return '';
-  if(!GS.token||!GS.gist) return `<button class="btn btn-ghost gs-mini" id="gsMini" data-act="tab" data-tab="me">Relier ton téléphone et ton ordinateur (Moi → Synchroniser)</button>`;
+  if(!GS.token||!GS.gist) return `<button class="btn btn-ghost gs-mini" id="gsMini" data-act="me-open" data-k="sync">Relier ton téléphone et ton ordinateur</button>`;
   if(GS.err) return `<button class="btn btn-ghost gs-mini warn" id="gsMini" data-act="gs-now">Synchronisation en échec · toucher pour réessayer</button>`;
   const old=GS.otherVer&&GS.otherVer<APP_VER?` · ton autre appareil était en v${GS.otherVer} à sa dernière synchro : ouvre XamXam dessus pour le mettre à jour`:'';
   return `<button class="btn btn-ghost gs-mini" id="gsMini" data-act="gs-now">v${APP_VER} · ${GS.busy?'Synchronisation…':GS.last?'Synchronisé '+ago(GS.last):'Synchroniser maintenant'}${old}</button>`; }
@@ -5435,6 +5828,12 @@ function buildInt(){
     let best=null; for(const c of x.l3){ const m=MODS[CH[c].mod]; if(!m) continue; const k=semNo(m.lvl,m.sem); if(!best||k<best.k) best={k,lvl:m.lvl}; }
     x.an=best?best.lvl+' · S'+best.k:''; }   // première fois que la question est vue en cours
 }
+// Leçons qui préparent aussi une question de l'internat : une petite étoile à côté du titre, sans le mot (dessinée au stylo dans le style Polycopié)
+const isInt = id => !!(L3INT[id]&&L3INT[id].length);
+const INT_MK = '<svg class="int-mk" viewBox="0 0 24 24" role="img" aria-label="(internat)"><path class="f" d="M12 2.6l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.7z"/><path class="h" d="M12.4 3.2 15.6 20 3.4 9.9 20.8 9.4 8.3 20.3 12.1 3.6"/></svg>';
+const nwTail = h => { const m=h.match(/^([\s\S]*?)([^\s<>]+)$/); return m? m[1]+'<x-nw>'+m[2]+INT_MK+'</x-nw>' : h+INT_MK; };
+const tMk = (t,id) => isInt(id)? nwTail(esc(t)) : esc(t); // titre + étoile collée au dernier mot
+const hMk = (h,id) => isInt(id)? nwTail(h) : h;
 const intSt = id => (S.internat.prog[id]||{}).s||0;
 function setIntSt(id,s){ S.internat.prog[id]={s,t:now()}; saveLocal(); }
 const intSeen = x => x.l3.some(c=>statusOf(c)>=1);   // la leçon correspondante a déjà été vue en cours
@@ -5754,8 +6153,8 @@ function stBar(p){ const w=i=>p.n?p.st[i]/p.n*100:0; return `<span class="bar" r
 function myScopeMods(){ const set=new Set(modsOf(myLvl(),0).map(m=>m.id)); for(const c of Object.values(S.cards)){ const ch=CH[c.chap]; if(ch) set.add(ch.mod); } return ALLMODS.filter(m=>set.has(m.id)); }
 function chapMetaMaps(){ const cc={}, dc={}; for(const c of Object.values(S.cards)) cc[c.chap]=(cc[c.chap]||0)+1; for(const d of Object.values(S.docs)) dc[d.chap]=(dc[d.chap]||0)+1; return {cc, dc}; }
 function chapRow(c, K, path){ const st=statusOf(c.id), n=K.cc[c.id]||0, open=UI.chOpen===c.id;
-  const meta=[path?esc(MODS[c.mod].short+' › '+SUBS[c.sub].name):'', n?plural(n,'carte'):'', S.notes[c.id]&&S.notes[c.id].text?'notes':'', K.dc[c.id]?plural(K.dc[c.id],'document'):'', L3INT[c.id]?'internat':''].filter(Boolean).join(' · ');
-  return `<div class="chap-c${open?' open':''}"><button class="chap chap-xp" data-act="chap-x" data-id="${c.id}" aria-expanded="${open}"><span class="chap-n">${pad(c.n)}</span><span class="chap-t">${esc(c.title)}${meta?`<span class="chap-meta">${meta}</span>`:''}</span><span class="pill s${st}">${STATUS[st]}</span><span class="chap-ch" aria-hidden="true">${I.down}</span></button>${open?chapStHTML(c.id, st):''}</div>`; }
+  const meta=[path?esc(MODS[c.mod].short+' › '+SUBS[c.sub].name):'', n?plural(n,'carte'):'', S.notes[c.id]&&S.notes[c.id].text?'notes':'', K.dc[c.id]?plural(K.dc[c.id],'document'):''].filter(Boolean).join(' · ');
+  return `<div class="chap-c${open?' open':''}"><button class="chap chap-xp" data-act="chap-x" data-id="${c.id}" aria-expanded="${open}"><span class="chap-n">${pad(c.n)}</span><span class="chap-t">${tMk(c.title,c.id)}${meta?`<span class="chap-meta">${meta}</span>`:''}</span><span class="pill s${st}">${STATUS[st]}</span><span class="chap-ch" aria-hidden="true">${I.down}</span></button>${open?chapStHTML(c.id, st):''}</div>`; }
 function cahierCard(m, preview){ const p=progOf(modChaps(m)), ns=m.allSubs.length; const tag=preview?'div':'button';
   return `<${tag} class="cahier" ${preview?'':`data-act="mod-open" data-id="${m.id}"`} style="${cov(m.color)}">
    <span class="cahier-top"><span>Matière${ns>1?' · '+ns+' parties':''}</span>${I.chev}</span>
@@ -6089,9 +6488,11 @@ document.addEventListener('click', async e=>{
       e.preventDefault(); a.setAttribute('aria-busy','true'); let t=null; try{ t=await p; }catch{} a.removeAttribute('aria-busy'); if(!t) break; // le cours se lit encore : copiée, puis un second geste ouvre Claude
       await copyText(t); aiWaitSet(d.k, d.id, t, d.x); aiRepaint(); toast('Consigne copiée : touche encore pour ouvrir '+who+'.', 3600); break; }
     case 'ai-paste': { const F=AIF[d.k]; if(!F) break; let t=''; try{ t=String(await navigator.clipboard.readText()||''); }catch{} aiPerm(); // coller la réponse de Claude, sans appui long
-      if(!t.trim()){ const box=a.closest('.aiduo'), det=box&&box.querySelector('details'); if(det){ det.open=true; const ta=det.querySelector('textarea'); if(ta) ta.focus(); } toast('Je ne peux pas lire ta copie : touche longuement la zone, puis « Coller ».', 4200); break; }
+      if(!t.trim()){ if(!$(F.ta) && UI.aiw && UI.aiw.k===d.k) aiReopen(UI.aiw); const box=a.closest('.aiduo')||$('#sheet .aiduo'), det=box&&box.querySelector('details'); if(det){ det.open=true; const ta=det.querySelector('textarea'); if(ta) ta.focus(); } toast('Je ne peux pas lire ta copie : touche longuement la zone, puis « Coller ».', 4200); break; }
       if(aiIsPrompt(t)){ toast('Ta copie est encore la consigne : dans Claude, touche « Copier » sous sa réponse, puis reviens.', 4600); break; }
+      if(!$(F.ta) && UI.aiw && UI.aiw.k===d.k) aiReopen(UI.aiw); // depuis l'accueil : l'écran qui attend la réponse s'ouvre d'abord
       aiFeed(d.k, t); break; }
+    case 'card-go': { if(!S.cards[d.id]) break; if(UI.sheetStack.length){ UI.sheetStack=[]; paintSheet(); } startSession('list','all',{ids:[d.id]}); break; } // la question du jour
     case 'ot-copy': { const id=d.id; if(!CH[id]) break; const U=otState(id), L=chapObjs(id).list, {miss, all}=otTodo(id, L); if(L.length && !all.length) break;
       const text=await otText(id); if(!text && (miss.length||!L.length)){ U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans «\u00a0Mes notes\u00a0»."; paintSheet(true); break; }
       await copyText(otPrompt(id, text, L)); U.copied=true; U.part=L.length>0 && all.length<L.length; U.err=''; paintSheet(true); break; }
@@ -6285,7 +6686,13 @@ document.addEventListener('click', async e=>{
     case 'copy-export': copyText($('#exportText').value, $('#exportText')); break;
     case 'drive-del': armConfirm(a,'Confirmer : retirer les liens',()=>{ DRV={removed:true, at:now()}; lsSet('xamxam.drive', JSON.stringify(DRV)); if(typeof gsSchedule==='function') gsSchedule(); rerender(); toast('Liens du Drive retirés'); }); break;
     case 'del-examples': armConfirm(a,'Confirmer : supprimer les exemples',()=>{ Object.values(S.cards).filter(c=>c.example).forEach(c=>deleteCard(c.id)); updateDueDot(); rerender(); toast('Exemples supprimés'); }); break;
-    case 'theme': S.prefs.theme=d.k; if(d.k==='neon'||d.k==='sahel'){ S.prefs.font='jakarta'; S.prefs.radius='round'; } savePrefs(); applyTheme(); rerender(); break;
+    case 'theme': S.prefs.theme=d.k; if(!(THEMES[d.k]||{}).style) S.prefs.classicTheme=d.k; if(d.k==='neon'||d.k==='sahel'){ S.prefs.font='jakarta'; S.prefs.radius='round'; } savePrefs(); applyTheme(); rerender(); break;
+    case 'xs-set': { const k=d.k||''; if(k===(xsOf()?S.prefs.theme:'')) break; // style de l'appli : Classique (ton thème), Polycopié, La une ou Nuit
+      if(k && THEMES[k] && THEMES[k].style){ if(!xsOf()) S.prefs.classicTheme=S.prefs.theme; S.prefs.theme=k; }
+      else { const ct=S.prefs.classicTheme; S.prefs.theme=THEMES[ct]&&!THEMES[ct].style?ct:'cahier'; }
+      savePrefs(); applyTheme(); haptic(12); rerender(); toast('Style : '+(XS_LIST.find(x=>x[0]===k)||['','Classique'])[1]+'. Regarde l\'accueil.', 2600); break; }
+    case 'me-open': { UI.meOpen=d.k||''; if(UI.sheetStack.length){ audStop(); UI.sheetStack=[]; paintSheet(); } UI.tab='me'; lsSet('xamxam.tab','me'); window.scrollTo(0,0); render();
+      requestAnimationFrame(()=>{ const el=document.querySelector('details.me-sec[open]'); if(el) el.scrollIntoView({block:'start'}); }); break; }
     case 'theme-std': S.prefs.theme='cahier'; S.prefs.accent=''; S.prefs.mode='light'; savePrefs(); applyTheme(); rerender(); toast('Couleurs des captures remises : thème Cahier, mode clair.'); break;
     case 'accent': S.prefs.accent=d.v; savePrefs(); applyTheme(); rerender(); break;
     case 'pref-set': { const k=d.k; let v=d.v; if(k==='buttons') v=+v; S.prefs[k]=v; savePrefs(); if(k==='haptic'&&v==='1') haptic(14); applyTheme(); rerender(); break; }
@@ -8679,7 +9086,7 @@ function planWeekLabel(mon, d0){ const w=Math.round((midnight(mon)-midnight(d0))
 function planSheet(){
   const P=planBuild(), p=S.prefs, ex=examDate();
   const set=`<section class="panel stack">
-    <label class="field">Date de l'examen <span class="field-hint">${ex.set?'':'Pas encore fixée : estimation au '+esc(fmtShort(ex.date))+'.'}</span><input type="date" data-input="plan-pref" data-k="examDate" value="${esc(p.examDate||'')}"></label>
+    <label class="field">Date de l'examen <span class="field-hint">${ex.set?'':'Pas encore fixée : estimation au '+esc(fmtShort(ex.date).replace(/\.$/,''))+'.'}</span><input type="date" data-input="plan-pref" data-k="examDate" value="${esc(p.examDate||'')}"></label>
     <div class="count-grid">
      <label class="field">Temps par jour<select data-input="plan-pref" data-k="planMin">${PLAN_MINS.map(([v,l])=>`<option value="${v}" ${planMin()===v?'selected':''}>${l}</option>`).join('')}</select></label>
      <label class="field">Pour une leçon<select data-input="plan-pref" data-k="planChap">${PLAN_CHAPS.map(([v,l])=>`<option value="${v}" ${planChapMin()===v?'selected':''}>${l}</option>`).join('')}</select></label>
@@ -8761,7 +9168,7 @@ function dashLearn(){
   const show=UI.learnAll?ids:ids.slice(0,3);
   const rows=show.map(id=>{ const c=CH[id], m=MODS[c.mod];
     const meta=[m?(m.short||m.name):'', seenAgo((S.progress[id]||{}).t)].filter(Boolean).join(' · ');
-    return `<div class="learn-row"><button class="rs-row" data-act="chap" data-id="${id}"><span class="rs-t"><strong>${esc(c.title)}</strong><span class="small muted">${esc(meta)}</span></span>${I.chev}</button><button class="btn btn-soft btn-sm" data-act="learn-done" data-id="${id}" aria-label="Marquer « ${esc(c.title)} » comme apprise">Appris</button></div>`; }).join('');
+    return `<div class="learn-row"><button class="rs-row" data-act="chap" data-id="${id}"><span class="rs-t"><strong>${tMk(c.title,id)}</strong><span class="small muted">${esc(meta)}</span></span>${I.chev}</button><button class="btn btn-soft btn-sm" data-act="learn-done" data-id="${id}" aria-label="Marquer « ${esc(c.title)} » comme apprise">Appris</button></div>`; }).join('');
   return `<section class="panel stack d-half"><h3 style="margin:0">À apprendre <span class="small muted">· ${plural(ids.length,'leçon')}</span></h3>
     <div class="learn-list">${rows}</div>
     ${ids.length>3?`<button class="btn btn-ghost" data-act="learn-all">${UI.learnAll?'Réduire':'Voir les '+ids.length+' leçons'}</button>`:''}</section>`;
@@ -8829,7 +9236,7 @@ function dashTodo(){ // l'appli te dit quoi faire : pour chaque leçon apprise, 
   const ids=mqTodo(); if(!ids.length) return '';
   const show=UI.mqAll?ids:ids.slice(0,3);
   const rows=show.map(id=>{ const c=CH[id], m=MODS[c.mod], meta=[m?(m.short||m.name):'', mqStepTxt(id)].filter(Boolean).join(' · ');
-    return `<div class="learn-row"><button class="rs-row" data-act="mq-open" data-id="${id}"><span class="rs-t"><strong>${esc(c.title)}</strong><span class="small muted">${esc(meta)}</span></span>${I.chev}</button></div>`; }).join('');
+    return `<div class="learn-row"><button class="rs-row" data-act="mq-open" data-id="${id}"><span class="rs-t"><strong>${tMk(c.title,id)}</strong><span class="small muted">${esc(meta)}</span></span>${I.chev}</button></div>`; }).join('');
   return `<section class="panel stack d-half" id="xhTodo"><div class="stack" style="gap:4px"><h3 style="margin:0">Objectifs, puis tes QCM${ids.some(isQroc)?' et QROC':''} <span class="small muted">· ${plural(ids.length,'leçon')}</span></h3>
     <p class="small muted" style="margin:0">Pour chaque leçon apprise : apprends ses objectifs traités, puis fais tes QCM de la fac${ids.some(isQroc)?' (en sémiologie, tes QROC)':''}.</p></div>
     <button class="btn btn-primary" data-act="mq-open" data-id="${ids[0]}">${mqState(ids[0])?'Faire mes '+(isQroc(ids[0])?'QROC':'QCM'):'Mes objectifs traités'}</button>
@@ -9104,7 +9511,7 @@ function mqSheet(){
   const id=UI.mqId, c=CH[id], top=sheetTop('Objectifs, puis '+(c&&isQroc(id)?'QROC':'QCM')); if(!c) return top+'<p>Leçon introuvable.</p>';
   const p=mqOf(id), O=chapObjs(id), L=O.list, n=L.length, st=statusOf(id), fl=!!(UI.flow&&UI.flow.on), U=otState(id);
   const T=n?otTodo(id, L):{m:[], miss:[], adapt:[], noq:[], all:[]}, {m, miss}=T, used=n?otMapAll(id, L).reduce((a,x)=>a+x.length,0):0, loose=n?chapCardsAll(id).filter(x=>!x.suspended).length-used:0, dm=U.lv==='d';
-  const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${st>=2?'Leçon apprise ✓':esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2>
+  const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${st>=2?'Leçon apprise ✓':esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${tMk(c.title,id)}</h2>
     <p class="small muted" style="margin:0">D'abord ses objectifs traités, en gros puis en détail. Ensuite, tes ${isQroc(id)?'QROC':'QCM de la fac'}.</p></div>`;
   const fill=n?otFillHTML(id, U, T, n):'';
   const s1=`<section class="panel stack" id="mqO"><div class="section-title"><h3 style="margin:0">1. Tes objectifs traités${n?` <span class="small muted">· ${n}</span>`:''}</h3>${n?`<button class="btn btn-ghost" data-act="org-open" data-id="${id}">Organigramme</button>`:''}</div>
@@ -9427,7 +9834,7 @@ function rsRow(x){ const v=x.pct!=null?x.pct:x.fac, cls=rsCls(v);
   return `<button class="rsm" data-act="dash-open" data-id="${x.m.id}"><span class="rsm-h"><strong>${esc(x.m.short||x.m.name)}</strong><b class="rsm-p ${cls}">${v==null?'–':v+' %'}</b></span><span class="rsm-bar"><i class="${cls}" style="width:${v||0}%"></i></span><span class="small muted">${meta||'Pas encore de réponse'}</span></button>`; }
 function lsRow(y){ const v=y.r?Math.round(100*y.ok/y.r):y.fac, cls=rsCls(v);
   const meta=[y.r?plural(y.r,'réponse'):'', y.fac!=null?'fac '+y.fac+' %':'', y.e?plural(y.e,'erreur'):''].filter(Boolean).join(' · ');
-  return `<button class="rsm" data-act="chap" data-id="${y.c.id}"><span class="rsm-h"><strong>${esc(y.c.title)}</strong><b class="rsm-p ${cls}">${v==null?'–':v+' %'}</b></span><span class="rsm-bar"><i class="${cls}" style="width:${v||0}%"></i></span><span class="small muted">${meta}</span></button>`; }
+  return `<button class="rsm" data-act="chap" data-id="${y.c.id}"><span class="rsm-h"><strong>${tMk(y.c.title,y.c.id)}</strong><b class="rsm-p ${cls}">${v==null?'–':v+' %'}</b></span><span class="rsm-bar"><i class="${cls}" style="width:${v||0}%"></i></span><span class="small muted">${meta}</span></button>`; }
 function dashFoot(){ const E=errCards().length; return `<div class="duo"><button class="btn btn-soft" data-act="err-open">Mes erreurs${E?' · '+E:''}</button><button class="btn btn-line" data-act="cal-open">Mon calendrier</button></div>`; }
 function dashReussite(){
   const A=rsMods(rateMap(), errByMod()).filter(x=>x.r||x.fac!=null).sort((a,b)=>(b.r+b.nf)-(a.r+a.nf));
@@ -9472,7 +9879,7 @@ function dashGlobal(){
 }
 function dashTiles(){
   const c=counts('all'), n=c.rev+c.lrn+c.nw, t=(k,ic,lab,act)=>`<button class="xt ${k}" ${act}>${ic}<span>${lab}</span></button>`;
-  return `<nav class="xh-tiles" aria-label="Raccourcis">${t('xt1',XI.play,'Réviser maintenant',n?'data-act="start" data-mode="srs" data-scope="all"':'data-act="tab" data-tab="rev"')}${t('xt2',XI.cal,'Mon planning','data-act="plan-open"')}${t('xt3',XI.bars,'Mes statistiques','data-act="tab" data-tab="me"')}${t('xt4',XI.target,'Ma mission','data-act="goal-open"')}</nav>`;
+  return `<nav class="xh-tiles" aria-label="Raccourcis">${t('xt1',XI.play,'Réviser maintenant',n?'data-act="start" data-mode="srs" data-scope="all"':'data-act="tab" data-tab="rev"')}${t('xt2',XI.cal,'Mon planning','data-act="plan-open"')}${t('xt3',XI.bars,'Mes statistiques','data-act="me-open" data-k="stats"')}${t('xt4',XI.target,'Ma mission','data-act="goal-open"')}</nav>`;
 }
 function dashDay(){
   const T=xhTasks(), done=T.filter(x=>x.done).length;
