@@ -56,6 +56,16 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   les fiches s'ouvrent en glissant.
 - **Liste des leçons** : dans la liste d'une matière, toucher une leçon la déplie : tu choisis où tu en es
   (Pas vu, Vu en cours, Appris, Maîtrisé), puis « Ouvrir la leçon ». « Appris » ouvre ses objectifs traités.
+  L'état suit aussi tout seul : « Vu en cours » dès que tu ouvres le cours d'une leçon (Lire toute la leçon, un
+  document), « Maîtrisé » quand ton score de QCM ou de QROC atteint 80 % (séance de l'appli ou score de la fac noté),
+  avec « Annuler » pendant quelques secondes.
+- **Aller-retour avec Claude** : partout où l'appli passe par Claude (objectifs traités, cartes, tests, niveaux,
+  cartes à refaire, internat, épreuves, correction), « Copier et ouvrir Claude » copie la consigne et ouvre Claude
+  d'un geste ; au retour, « Coller la réponse de Claude » lit ta copie et l'ajoute. Si tu autorises XamXam à lire
+  ta copie, sa réponse s'ajoute toute seule dès que tu reviens. Autre IA et collage à la main restent sous
+  « Autre IA, ou coller à la main ».
+- **Après un import** : quand tu ranges ton cours dans tes notes ou que tu ajoutes son fichier à une leçon (ou que
+  tu le partages vers XamXam), ses objectifs sont relevés et « Objectifs traités » s'ouvre, la consigne prête.
 - **Mes erreurs** (Réviser, Accueil, Moi) : chaque question ratée, en séance, en QCM, en QROC ou à un examen, y reste
   jusqu'à ce que tu la réussisses un autre jour, ou que tu touches « Je la sais ». « Refaire mes erreurs », par matière
   ou par jour. Après un entraînement (rien n'est enregistré), « Garder les ratées » les y met.

@@ -90,6 +90,9 @@ button{cursor:pointer}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 18px;border-radius:var(--r-sm);
   border:1px solid var(--line2);background:var(--surface);color:var(--fg);font-weight:700;text-decoration:none;line-height:1.25;text-align:center}
 .btn:active{transform:translateY(1px)}
+.aiduo .ai-man>summary{cursor:pointer;color:var(--muted);font-size:.9rem;font-weight:600;padding:6px 0}
+.aiduo .ai-alt{flex:1;min-height:44px;padding:0 6px}
+.btn[aria-busy="true"]{opacity:.7}
 .btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .btn-soft{background:var(--surface2);border-color:var(--surface2);color:var(--fg)}
 .btn-ghost{background:transparent;border-color:transparent;color:var(--link);padding:0 8px;min-height:44px}
@@ -1701,9 +1704,6 @@ function inkFor(hex){ return lum(hex)>0.42?'#14111B':'#FFFFFF'; }
 function lsGet(k){ try{ return localStorage.getItem(k); }catch{ return null; } }
 function lsSet(k,v){ try{ localStorage.setItem(k,v); return true; }catch{ return false; } }
 let toastTimer, toastUndo=null; // « Annuler » dans le message du bas
-function aiLinks(){ const l=(n,u)=>`<a class="btn btn-ghost" style="flex:1;text-decoration:none;padding-left:4px;padding-right:4px" href="${u}" target="_blank" rel="noopener">${n}</a>`;
-  return `<div class="row" style="gap:6px;flex-wrap:nowrap">${l('Claude','https://claude.ai/new')}${l('ChatGPT','https://chatgpt.com/')}${l('Copilot','https://copilot.microsoft.com/')}${l('Gemini','https://gemini.google.com/')}</div>
-  <p class="small muted">Message trop long pour l'IA (Copilot surtout) ? Colle la leçon en deux fois. Réponse coupée au milieu ? Écris-lui « continue », puis colle ses réponses ci-dessous, l'une après l'autre.</p>`; }
 function appUrl(){ try{ return new URL('./', location.href).href; }catch{ return location.href; } }
 async function copyLink(t){ try{ await navigator.clipboard.writeText(t); toast('Lien copié : '+t, 3600); }catch{ window.prompt('Copie ce lien :', t); } }
 function toast(msg, ms=2600, undo){ const t=$('#toast'); t.textContent=msg; toastUndo=typeof undo==='function'?undo:null; t.classList.toggle('has-act', !!toastUndo);
@@ -1712,6 +1712,65 @@ function toast(msg, ms=2600, undo){ const t=$('#toast'); t.textContent=msg; toas
 async function copyText(text, fallbackEl){
   try{ await navigator.clipboard.writeText(text); toast('Copié'); }
   catch{ if(fallbackEl){ fallbackEl.focus(); fallbackEl.select(); } toast('Sélectionne le texte et copie-le'); }
+}
+// ---------- Aller-retour avec Claude : un geste copie la consigne et ouvre Claude, un geste (ou aucun) ramène sa réponse ----------
+const AI_URL = {Claude:'https://claude.ai/new', ChatGPT:'https://chatgpt.com/', Copilot:'https://copilot.microsoft.com/', Gemini:'https://gemini.google.com/'};
+let AIRD = 'no', aiBusy = false; // lire ta copie : granted (sa réponse s'ajoute toute seule à ton retour), prompt (le téléphone le demandera), denied, no (pas de permission durable)
+function aiPerm(){ try{ navigator.permissions.query({name:'clipboard-read'}).then(st=>{ const o=AIRD; AIRD=st.state; st.onchange=()=>{ AIRD=st.state; }; if(o!==AIRD && UI.aiw) aiRepaint(); }, ()=>{ AIRD='no'; }); }catch{ AIRD='no'; } }
+const aiHash = t => { const x=String(t||''); let h=0; for(let i=0;i<x.length;i++) h=(h*31+x.charCodeAt(i))|0; return x.length+':'+h; };
+function aiWaitSet(k, id, p, x){ UI.aiw=k?{k, id:id||'', x:x||'', t:now(), h:String(p||'').trim().slice(0,160)}:null; lsSet('xamxam.aiw', UI.aiw?JSON.stringify(UI.aiw):''); }
+const aiwOf = (k, id) => { const w=UI.aiw; return w && w.k===k && w.id===(id||'') && now()-w.t<3*HOUR ? w : null; };
+const aiIsPrompt = t => { const w=UI.aiw; return !!(w && w.h && String(t||'').trim().slice(0,160)===w.h); }; // ta copie est encore la consigne
+function aiCopy(t){ // tout de suite, pendant le geste : le lien ouvre Claude juste après
+  let ok=false; const ta=document.createElement('textarea'); ta.value=t; ta.setAttribute('readonly',''); ta.style.cssText='position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none';
+  document.body.appendChild(ta); try{ ta.focus({preventScroll:true}); ta.select(); ta.setSelectionRange(0, t.length); ok=document.execCommand('copy'); }catch{} ta.remove();
+  if(!ok) try{ navigator.clipboard.writeText(t).catch(()=>{}); }catch{} }
+function aiRepaint(){ if(UI.sheetStack.length) paintSheet(true); rerender(); }
+const OTX = new Map(), CTX = new Map(); // le cours de chaque leçon, lu d'avance : la consigne est prête au moment du geste
+function otWarm(id){ OTX.delete(id); otText(id).then(t=>OTX.set(id, t), ()=>{}); }
+function ctxWarm(id){ CTX.delete(id); chapCourseText(id).then(t=>CTX.set(id, t), ()=>{}); }
+const AIF = { // chaque aller-retour : sa consigne (le texte, une promesse si le cours se lit encore, rien s'il manque quelque chose), la zone de sa réponse, le bouton qui l'ajoute, ce qui y reste
+  ot:{ p:id=>otCopyPrompt(id), warm:otWarm, ta:'[data-input="ot-paste"]', go:'ot-parse', ok:t=>otParse(t).length>0, left:()=>(UI.ot||{}).paste },
+  gen:{ p:()=>{ if(!UI.gen.chap){ toast("Choisis d'abord la leçon : les cartes y seront rangées."); return null; } if(!UI.gen.text.trim()){ toast("Colle d'abord le texte de ton cours, ou charge le cours de la leçon."); return null; } return buildCardPrompt(UI.gen); }, ta:'#genPaste', go:'gen-parse', ok:t=>parseLoose(t).length>0, left:()=>UI.gen.paste },
+  ant:{ p:()=>{ if(!ANT.text.trim()){ toast("Colle d'abord le texte de ton cours."); return null; } return antPrompt(); }, ta:'[data-input="ant-paste"]', go:'ant-parse', ok:t=>parseLoose(t).length>0, left:()=>ANT.paste },
+  cls:{ p:()=>UI.cls&&CH[UI.cls.id]?clsPrompt(UI.cls.id):null, ta:'#clsPaste', go:'cls-parse', ok:t=>!!(UI.cls&&CH[UI.cls.id]&&clsParse(UI.cls.id, t).length), left:()=>(UI.cls||{}).paste },
+  redo:{ p:()=>{ const {cur}=redoCurrent(); if(!cur) return null; UI.redo.chap=cur.id; const b=redoBatch(cur.id); return CTX.has(cur.id)?redoPromptOf(cur.id, b, CTX.get(cur.id)):buildRedoPrompt(cur.id, b); }, warm:ctxWarm, ta:'#redoPaste', go:'redo-parse', ok:t=>parseLoose(t).length>0, left:()=>(UI.redo||{}).paste },
+  int:{ p:()=>INTQ[UI.intId]?buildIntPrompt(UI.intId):null, ta:'#intPaste', go:'int-paste', ok:t=>{ const L=parseLesson(t); return !!(L.lecon||L.plan); }, left:()=>($('#intPaste')||{}).value },
+  exam:{ p:()=>buildExamPrompt(UI.imp), ta:'[data-input="imp2-paste"]', go:'imp-exam-read', ok:t=>parseLoose(t).length>0, left:()=>UI.imp.paste },
+  exr:{ p:()=>{ const {items, keys}=exrAiItems(); if(!items.length){ toast('Pas de réponse rédigée à corriger.'); return null; } UI.exrAiKeys=keys; return gradePrompt(items); }, ta:'[data-input="exr-ai-paste"]', go:'exr-ai-apply', ok:t=>/[[{]/.test(t), left:()=>UI.exrAiPaste },
+};
+function aiDuoHTML(k, id, o){ // copier la consigne et ouvrir Claude, puis coller sa réponse ; à la main dans « Autre IA, ou coller à la main »
+  o=o||{}; const F=AIF[k], w=aiwOf(k, id), ia=esc(id||''); if(F&&F.warm&&id) F.warm(id);
+  const ln=(n, cls, txt)=>`<a class="${cls}" data-act="ai-go" data-k="${k}" data-id="${ia}"${o.x?` data-x="${esc(o.x)}"`:''} data-ai="${n}" href="${AI_URL[n]}" target="_blank" rel="noopener">${txt}</a>`;
+  const help=!w?"Un geste : la consigne est copiée et Claude s'ouvre. Colle-la, envoie, puis copie sa réponse."
+    :AIRD==='granted'?"Dans Claude, touche « Copier » sous sa réponse : à ton retour ici, elle s'ajoute toute seule."
+    :"Dans Claude, touche « Copier » sous sa réponse, puis reviens ici et touche « Coller la réponse de Claude »."+(AIRD==='prompt'?" Autorise XamXam à lire ta copie : les fois suivantes, elle s'ajoutera toute seule.":'');
+  return `<div class="aiduo stack" style="gap:8px">
+    ${ln('Claude', 'btn '+(w?'btn-ghost':o.soft?'btn-soft':'btn-primary'), w?'Consigne copiée ✓ · rouvrir Claude':esc(o.label||'Copier et ouvrir Claude'))}
+    <button class="btn ${w?'btn-primary':'btn-soft'}" data-act="ai-paste" data-k="${k}" data-id="${ia}">Coller la réponse de Claude</button>
+    <p class="small muted" style="margin:0">${help}</p>
+    <details class="ai-man" data-key="${k}:${ia}"${UI.aiMan===k+':'+(id||'')?' open':''}><summary>Autre IA, ou coller à la main</summary><div class="stack" style="gap:8px;margin-top:6px">
+      <div class="row" style="gap:6px;flex-wrap:nowrap">${['ChatGPT','Copilot','Gemini'].map(n=>ln(n, 'btn btn-ghost ai-alt', n)).join('')}</div>
+      ${o.ta||''}${o.go||''}
+      <p class="small muted" style="margin:0">Message trop long pour l'IA ? Colle la leçon en deux fois. Réponse coupée ? Écris-lui « continue », puis colle la suite.</p></div></details></div>`;
+}
+function aiFeed(k, t){ // la réponse de Claude, comme si tu l'avais collée puis ajoutée toi-même
+  const F=AIF[k], ta=F&&$(F.ta), go=F&&$(`[data-act="${F.go}"]`); if(!ta||!go) return false;
+  const w=UI.aiw; aiWaitSet(); ta.value=t; ta.dispatchEvent(new Event('input', {bubbles:true})); go.click();
+  if(String(F.left()||'').trim()){ UI.aiw=w; lsSet('xamxam.aiw', w?JSON.stringify(w):''); aiRepaint(); return false; } // pas reconnue : l'écran dit pourquoi, Claude reste attendu
+  return true; }
+function aiReopen(w){ // l'appli s'est relancée pendant que tu étais dans Claude : l'écran qui attend sa réponse se rouvre
+  if(UI.sheetStack.length || SESS) return false;
+  if(w.k==='ot' && CH[w.id]){ UI.mqId=w.id; UI.mq=null; openSheet(mqSheet); mqGo('#otFill'); }
+  else if(w.k==='gen' && CH[w.id] && !AI.sample){ Object.assign(UI.gen, {chap:w.id, results:null, err:''}); UI.newTab='ai'; UI.tab='new'; window.scrollTo(0,0); render(); }
+  return !!$(AIF[w.k].ta); }
+async function aiAuto(n){ // à ton retour de Claude : sa réponse copiée s'ajoute toute seule (si tu as autorisé XamXam à lire ta copie)
+  n=+n||0; const w=UI.aiw; if(!w || aiBusy || AIRD!=='granted' || SESS || document.visibilityState!=='visible' || now()-w.t>3*HOUR) return;
+  if(!document.hasFocus()){ if(n<5) setTimeout(()=>aiAuto(n+1), 700); return; } // l'appli reprend la main : on réessaie un peu plus tard
+  aiBusy=true; let t=''; try{ t=String(await navigator.clipboard.readText()||''); }catch{ aiBusy=false; if(n<3) setTimeout(()=>aiAuto(n+1), 700); return; } aiBusy=false;
+  const F=AIF[w.k], hs=aiHash(t); if(UI.aiw!==w || !F || !t.trim() || aiIsPrompt(t) || hs===w.seen) return;
+  w.seen=hs; lsSet('xamxam.aiw', JSON.stringify(w)); if(!F.ok(t)) return; // autre chose dans ta copie : on n'y touche pas
+  if($(F.ta) || aiReopen(w)) aiFeed(w.k, t);
 }
 function armConfirm(btn, label, fn){
   if(btn.dataset.armed==='1'){ btn.dataset.armed=''; fn(); return; }
@@ -1934,6 +1993,11 @@ function saveCard(c, opts={}){
 }
 function deleteCard(id){ delete S.cards[id]; S.trash[id]=now(); saveLocal(); cloudDel('cards/'+id); cloudPut('trash'); }
 function setStatus(chapId, s){ S.progress[chapId]={...(S.progress[chapId]||{}), s, t:now()}; saveLocal(); cloudPut('progress'); }
+function seenLesson(id){ if(CH[id] && statusOf(id)===0){ setStatus(id, 1); if(UI.sheetStack.length) paintSheet(true); rerender(); } } // tu ouvres son cours : « Vu en cours »
+function autoMaster(id, v, n, pre){ // 80 % ou plus à tes QCM ou à tes QROC : la leçon passe « Maîtrisé » toute seule
+  if(!CH[id] || !(v>=80) || (n!=null && n<3)) return false; const old=statusOf(id); if(old>=3) return false;
+  setStatus(id, 3); if(UI.flow&&UI.flow.learnId===id) UI.flow.learned=true; updateDueDot();
+  toast((pre||'')+'« '+CH[id].title+' » : Maîtrisé ✓ ('+v+' %)', 4600, ()=>{ setStatus(id, old); updateDueDot(); if(UI.sheetStack.length) paintSheet(true); rerender(); }); return true; }
 function statusOf(chapId){ return (S.progress[chapId]||{}).s||0; }
 let noteTimers={};
 function saveNote(chapId, text){
@@ -2219,7 +2283,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 99; // à changer avec VERSION dans sw.js
+const APP_VER = 100; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2329,10 +2393,7 @@ function clsSheet(){
   if(!todo.length) return h+`<section class="panel stack"><p style="margin:0"><strong>Toutes les cartes de cette leçon ont leur niveau.</strong></p><button class="btn btn-primary" data-act="sheet-back">Revenir</button></section>`;
   return h+`<section class="panel stack"><p class="small muted" style="margin:0">${plural(todo.length,'carte sans niveau','cartes sans niveau')}${todo.length>n?' : '+n+' maintenant, la suite ensuite':''}.</p>
    ${AI.sample?(U.busy?`<button class="btn btn-primary btn-lg" disabled>Claude classe tes cartes…</button>`:`<button class="btn btn-primary btn-lg" data-act="cls-go">${n>1?'Classer ces '+n+' cartes':'Classer cette carte'}</button>`)
-    :`<p class="small" style="margin:0">1. Copie la consigne. 2. Colle-la dans Claude. 3. Colle sa réponse ici, puis applique.</p>
-     <button class="btn btn-soft" data-act="cls-copy">Copier la consigne (${plural(n,'carte')})</button>${PWA?aiLinks():''}
-     <label class="field">Réponse de Claude<textarea id="clsPaste" data-input="cls-paste" rows="5" placeholder="[{&quot;id&quot;:&quot;…&quot;,&quot;lvl&quot;:1}, …]">${esc(U.paste||'')}</textarea></label>
-     <button class="btn btn-primary" data-act="cls-parse">Appliquer à mes cartes</button>`}
+    :aiDuoHTML('cls', id, {label:'Copier ('+plural(n,'carte')+') et ouvrir Claude', ta:`<label class="field">Réponse de Claude<textarea id="clsPaste" data-input="cls-paste" rows="5" placeholder="[{&quot;id&quot;:&quot;…&quot;,&quot;lvl&quot;:1}, …]">${esc(U.paste||'')}</textarea></label>`, go:`<button class="btn btn-soft" data-act="cls-parse">Appliquer à mes cartes</button>`})}
    ${U.err?`<div class="notice warn">${esc(U.err)}</div>`:''}</section>`;
 }
 // ---------- Ma fiche : la leçon relue à partir de tes cartes, par objectif, du général au détail ----------
@@ -3080,10 +3141,7 @@ function aiPanel(){
     html+=g.busy?`<div class="row"><button class="btn btn-primary" style="flex:1" disabled>Claude rédige… <span class="mono" id="genCount"></span></button><button class="btn" data-act="gen-stop">Arrêter</button></div>`
       :`<button class="btn btn-primary btn-lg" data-act="gen-go">Créer les cartes avec Claude</button><p class="small muted" style="margin:0">Elles sont enregistrées directement dans la leçon choisie.</p>`;
   } else {
-    html+=`<div class="notice">${AI.ready?(PWA?"Trois gestes : copie la consigne, colle-la dans ton IA (Claude, ChatGPT, Gemini…), puis colle sa réponse ci-dessous.":"Claude n'est pas joignable depuis cette page. Copie la consigne, colle-la dans une conversation avec Claude, puis colle sa réponse ci-dessous."):'Connexion à Claude…'}</div>
-     <div class="row"><button class="btn btn-soft" style="flex:1" data-act="gen-copy">Copier la consigne</button></div>${PWA?aiLinks():''}
-     <label class="field">Réponse de l'IA<textarea id="genPaste" data-input="gen-paste" placeholder="[{&quot;type&quot;:&quot;qa&quot;, …}]">${esc(g.paste)}</textarea></label>
-     <button class="btn btn-primary" data-act="gen-parse">Ajouter ces cartes à la leçon</button>`;
+    html+=`${AI.ready?'':'<div class="notice">Connexion à Claude…</div>'}${aiDuoHTML('gen', g.chap, {ta:`<label class="field">Réponse de l'IA<textarea id="genPaste" data-input="gen-paste" placeholder="[{&quot;type&quot;:&quot;qa&quot;, …}]">${esc(g.paste)}</textarea></label>`, go:`<button class="btn btn-soft" data-act="gen-parse">Ajouter ces cartes à la leçon</button>`})}`;
   }
   if(g.err) html+=`<div class="notice warn">${esc(g.err)}</div>`;
   html+='</section>';
@@ -3508,6 +3566,7 @@ function sessionDone(){
   const missed=[...new Set(s.missed)].filter(id=>S.cards[id]); UI.lastMissed=missed;
   const qn=s.qroc&&s.qa1?s.qa1.size:0, qs=qn?Math.round(100*[...s.qa1].filter(id=>!missed.includes(id)).length/qn):0; // QROC : réussies du premier coup
   if(qn&&CH[s.qroc]){ const p=mqOf(s.qroc); mqSet(s.qroc, {qd:now(), qs, od:p.od||now()}); updateDueDot(); } // tes QROC faites : le score est noté
+  { const lid=s.qroc||(s.qnow&&/^c:/.test(s.scope||'')?s.scope.slice(2):''); if(lid) autoMaster(lid, s.qroc?qs:pct, s.qroc?qn:s.done); } // 80 % ou plus aux QCM ou aux QROC de la leçon : « Maîtrisé »
   const c=counts(s.scope); const left=s.mode==='srs'?c.rev+c.lrn+c.nw:0;
   const a=dayStart()+DAY, tomorrow=Object.values(S.cards).filter(x=>isLive(x)&&x.srs.state!=='new'&&x.srs.due>=a&&x.srs.due<a+DAY).length;
   const more=(s.timeUp||s.serie)&&left>0;
@@ -3626,8 +3685,9 @@ function redoChaps(modId){ // leçons de la matière qui ont des cartes, dans l'
   return modChaps(m).filter(ch=>by[ch.id]).map(ch=>({id:ch.id, title:ch.title, n:by[ch.id].length, left:by[ch.id].filter(redoPending).length}));
 }
 const redoBatch = chapId => Object.values(S.cards).filter(c=>c.chap===chapId && redoPending(c)).sort((a,b)=>(a.created||0)-(b.created||0)).slice(0, REDO_BATCH);
-async function buildRedoPrompt(chapId, batch){
-  const ctx=chapCtx(chapId), text=String(await chapCourseText(chapId)||'').trim();
+async function buildRedoPrompt(chapId, batch){ return redoPromptOf(chapId, batch, await chapCourseText(chapId)); }
+function redoPromptOf(chapId, batch, tx){ // la consigne, une fois le cours de la leçon lu
+  const ctx=chapCtx(chapId), text=String(tx||'').trim();
   const lv=(()=>{ try{ const l=LEVELS.find(x=>x.id===myLvl()); return l?l.name+' ('+l.an+')':'L3'; }catch{ return 'L3'; } })();
   const cards=batch.map(c=>{ const o={id:c.id, type:c.type, front:c.front, back:c.back}; if(c.type==='qcm'){ o.choices=c.choices; o.answer=c.answer; } return o; });
   return `${AI_GO}
@@ -3698,10 +3758,7 @@ function redoSheet(){
     <p class="small muted" style="margin:0">${plural(cur.left,'carte')} à refaire${cur.left>batch.length?' : '+batch.length+' maintenant, la suite ensuite':''}.</p>
     ${AI.sample?(R.busy?`<div class="row"><button class="btn btn-primary" style="flex:1" disabled>Claude réécrit… <span id="redoCount">${esc(R.prog||'')}</span></button><button class="btn" data-act="redo-stop">Arrêter</button></div>`
       :`<button class="btn btn-primary btn-lg" data-act="redo-go">Refaire ces ${batch.length} cartes</button><button class="btn btn-soft" data-act="redo-all">Tout refaire dans cette matière</button>`)
-     :`<p class="small" style="margin:0">1. Copie la consigne. 2. Colle-la dans Claude. 3. Colle sa réponse ici, puis applique.</p>
-       <button class="btn btn-soft" data-act="redo-copy">Copier la consigne (${plural(batch.length,'carte')})</button>${PWA?aiLinks():''}
-       <label class="field">Réponse de Claude<textarea id="redoPaste" data-input="redo-paste" rows="5" placeholder="[{&quot;id&quot;:&quot;…&quot;, …}]">${esc(R.paste||'')}</textarea></label>
-       <button class="btn btn-primary" data-act="redo-parse">Appliquer à mes cartes</button>`}
+     :aiDuoHTML('redo', cur.id, {label:'Copier ('+plural(batch.length,'carte')+') et ouvrir Claude', ta:`<label class="field">Réponse de Claude<textarea id="redoPaste" data-input="redo-paste" rows="5" placeholder="[{&quot;id&quot;:&quot;…&quot;, …}]">${esc(R.paste||'')}</textarea></label>`, go:`<button class="btn btn-soft" data-act="redo-parse">Appliquer à mes cartes</button>`})}
     ${R.err?`<div class="notice warn">${esc(R.err)}</div>`:''}
     <button class="btn-link" data-act="redo-skip" data-id="${cur.id}">Passer cette leçon</button></section>`;
   return html+list;
@@ -4027,10 +4084,7 @@ function docImportPanel(){
   }
   if(exam && m.aiOpen){
     if(AI.sample) html+=m.aiBusy?`<div class="row"><button class="btn btn-primary" style="flex:1" disabled>Claude lit l'épreuve…</button><button class="btn" data-act="gen-stop">Arrêter</button></div>`:'';
-    else html+=`<div class="notice">Copie la consigne, colle-la dans ton IA (Claude, ChatGPT, Gemini…), puis colle sa réponse ci-dessous. L'IA complète les réponses s'il n'y a pas de corrigé.</div>
-      <div class="row"><button class="btn btn-soft" style="flex:1" data-act="imp-exam-copy">Copier la consigne</button></div>${PWA?aiLinks():''}
-      <label class="field">Réponse de l'IA<textarea data-input="imp2-paste" placeholder="[{&quot;type&quot;:&quot;qcm&quot;, …}]">${esc(m.paste)}</textarea></label>
-      <button class="btn btn-primary" data-act="imp-exam-read">Lire la réponse</button>`;
+    else html+=`<p class="small muted" style="margin:0">Claude complète les réponses s'il n'y a pas de corrigé.</p>${aiDuoHTML('exam', '', {ta:`<label class="field">Réponse de l'IA<textarea data-input="imp2-paste" placeholder="[{&quot;type&quot;:&quot;qcm&quot;, …}]">${esc(m.paste)}</textarea></label>`, go:`<button class="btn btn-soft" data-act="imp-exam-read">Lire la réponse</button>`})}`;
   }
   html+='</section>';
   if(exam && m.items) html+=examResultsPanel();
@@ -4100,7 +4154,7 @@ function docsSection(id){
 }
 async function addDocs(chap, files){
   try{ const stored=await storeFiles(files); for(const f of stored){ S.docs[f.id]={...f, chap, created:now()}; }
-    saveLocal(); if(statusOf(chap)===0) setStatus(chap,1); toast(plural(stored.length,'document')+' ajouté'+(stored.length>1?'s':'')+(stored.some(f=>DOC_TK.has(fileKind(f.name, f.type)))?' · je relève les objectifs…':'')); docScan(chap, true); }
+    saveLocal(); if(statusOf(chap)===0) setStatus(chap,1); toast(plural(stored.length,'document')+' ajouté'+(stored.length>1?'s':'')+(stored.some(f=>DOC_TK.has(fileKind(f.name, f.type)))?' · je relève les objectifs…':'')); docScan(chap, true, ()=>{ if(UI.chapId===chap && UI.sheetStack.length && !SESS) otAfterImport(chap); }); }
   catch{ toast("Impossible d'enregistrer ce fichier (mémoire du téléphone pleine ?)"); }
   paintSheet(true);
 }
@@ -5511,10 +5565,8 @@ function intSheet(){
       <p>${C.offline?'Cette leçon est rédigée, mais il faut internet pour la charger la première fois.':'Pas encore de leçon rédigée pour cette question. Apprends d\'abord le plan, puis écris ta leçon à partir de ton cours.'}</p>
       ${C.offline?`<button class="btn btn-soft" data-act="int-retry">Réessayer</button>`:`<button class="btn btn-soft" data-act="int-edit" data-f="lecon">${I.pen} Écrire ma leçon</button>`}</section>
       ${C.offline?'':`<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Avec Claude</h3><span class="small muted">facultatif</span></div>
-       <p class="small muted">Copie la consigne, colle-la dans ton IA (Claude, ChatGPT, Gemini…), puis colle ici sa réponse : la leçon est rangée dans cette fiche. Vérifie-la toujours avec ton cours.</p>
-       <div class="row" style="flex-wrap:nowrap"><button class="btn btn-soft" style="flex:1" data-act="int-copy">Copier la consigne</button></div>${aiLinks()}
-       <label class="field">Réponse de l'IA<textarea id="intPaste" placeholder="@@plan …"></textarea></label>
-       <button class="btn" data-act="int-paste">Ranger dans la fiche</button></section>`}`;
+       <p class="small muted">Claude rédige la leçon, rangée ensuite dans cette fiche. Vérifie-la toujours avec ton cours.</p>
+       ${aiDuoHTML('int', UI.intId, {soft:true, ta:`<label class="field">Réponse de l'IA<textarea id="intPaste" placeholder="@@plan …"></textarea></label>`, go:`<button class="btn btn-soft" data-act="int-paste">Ranger dans la fiche</button>`})}</section>`}`;
   }
   else body=(C.loading?`<section class="panel"><p class="muted">Chargement…</p></section>`:'')
       +(C.expl?`<section class="panel stack"><h3 style="margin:0">Comprendre</h3><div class="rt lz">${mdLesson(C.expl)}</div></section>`:'')
@@ -6020,8 +6072,8 @@ document.addEventListener('click', async e=>{
     case 'mq-od': { const id=UI.mqId; if(!CH[id]) break; if(statusOf(id)<2){ setStatus(id, 2); if(UI.flow&&UI.flow.learnId===id) UI.flow.learned=true; } // objectifs appris : la leçon est apprise
       mqSet(id, {od:now()}); haptic(); UI.mqFocus='qcm'; paintSheet(true); mqFocusGo(); updateDueDot(); rerender(); break; }
     case 'mq-rev': mqGo('#mqO'); break;
-    case 'mq-qs': { const id=UI.mqId; if(!CH[id]) break; const v=+d.v, p=mqOf(id); mqSet(id, {qd:now(), qs:v, od:p.od||now()}); haptic(); updateDueDot(); paintSheet(true);
-      clearTimeout(UI.mqRt); UI.mqRt=setTimeout(rerender, 300); toast('Score noté : '+v+' %.'+(v<60?' Revois les objectifs où tu as fait des erreurs.':v>=80?' Bravo !':''), 2400); break; }
+    case 'mq-qs': { const id=UI.mqId; if(!CH[id]) break; const v=+d.v, p=mqOf(id); mqSet(id, {qd:now(), qs:v, od:p.od||now()}); haptic(); updateDueDot(); const mt=autoMaster(id, v, null, 'Score noté. '); paintSheet(true);
+      clearTimeout(UI.mqRt); UI.mqRt=setTimeout(rerender, 300); if(!mt) toast('Score noté : '+v+' %.'+(v<60?' Revois les objectifs où tu as fait des erreurs.':v>=80?' Bravo !':''), 2400); break; }
     case 'mq-qd': { const id=UI.mqId; if(!CH[id]) break; const p=mqOf(id); mqSet(id, {qd:now(), qs:null, od:p.od||now()}); updateDueDot(); paintSheet(true); rerender(); toast('QCM notés comme faits.', 2000); break; }
     case 'mq-ob-save': { const id=CH[d.id]?d.id:UI.mqId; if(!CH[id]) break; const ed=a.closest('.mq-edit'), ta=ed&&ed.querySelector('textarea'), v=ta?ta.value:String((UI.obDraft||{})[id]||'');
       const rp=/"obj"\s*:/.test(v)?otParse(v):[], ad=rp.length?otAdopt(id, rp):0;
@@ -6031,6 +6083,15 @@ document.addEventListener('click', async e=>{
       mqSet(id, {ob:list, obs:''}); if(UI.obDraft) delete UI.obDraft[id]; paintSheet(true); rerender(); toast((list.length?plural(list.length,'objectif enregistré','objectifs enregistrés')+'.':"Objectifs effacés : ceux de l'appli reviennent.")+(nj?' '+plural(nj,"ligne de l'écran de l'appli laissée","lignes de l'écran de l'appli laissées")+' de côté.':''), 3200); break; }
     case 'mq-ob-reset': { const id=CH[d.id]?d.id:UI.mqId; if(!CH[id]) break; mqSet(id, {ob:[], obs:''}); if(UI.obDraft) delete UI.obDraft[id]; paintSheet(true); rerender(); break; }
     case 'ot-fill': otFill(d.id); break;
+    case 'ai-go': { const F=AIF[d.k]; let p=null; try{ p=F?F.p(d.id||'', d.x||''):null; }catch{ p=null; } // copier la consigne et ouvrir Claude
+      if(!p){ e.preventDefault(); break; } const who=d.ai||'Claude';
+      if(typeof p==='string'){ aiCopy(p); aiWaitSet(d.k, d.id, p, d.x); haptic(); toast('Consigne copiée : colle-la dans '+who+'.', 3000); setTimeout(aiRepaint, 60); break; } // le lien ouvre Claude
+      e.preventDefault(); a.setAttribute('aria-busy','true'); let t=null; try{ t=await p; }catch{} a.removeAttribute('aria-busy'); if(!t) break; // le cours se lit encore : copiée, puis un second geste ouvre Claude
+      await copyText(t); aiWaitSet(d.k, d.id, t, d.x); aiRepaint(); toast('Consigne copiée : touche encore pour ouvrir '+who+'.', 3600); break; }
+    case 'ai-paste': { const F=AIF[d.k]; if(!F) break; let t=''; try{ t=String(await navigator.clipboard.readText()||''); }catch{} aiPerm(); // coller la réponse de Claude, sans appui long
+      if(!t.trim()){ const box=a.closest('.aiduo'), det=box&&box.querySelector('details'); if(det){ det.open=true; const ta=det.querySelector('textarea'); if(ta) ta.focus(); } toast('Je ne peux pas lire ta copie : touche longuement la zone, puis « Coller ».', 4200); break; }
+      if(aiIsPrompt(t)){ toast('Ta copie est encore la consigne : dans Claude, touche « Copier » sous sa réponse, puis reviens.', 4600); break; }
+      aiFeed(d.k, t); break; }
     case 'ot-copy': { const id=d.id; if(!CH[id]) break; const U=otState(id), L=chapObjs(id).list, {miss, all}=otTodo(id, L); if(L.length && !all.length) break;
       const text=await otText(id); if(!text && (miss.length||!L.length)){ U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans «\u00a0Mes notes\u00a0»."; paintSheet(true); break; }
       await copyText(otPrompt(id, text, L)); U.copied=true; U.part=L.length>0 && all.length<L.length; U.err=''; paintSheet(true); break; }
@@ -6077,7 +6138,7 @@ document.addEventListener('click', async e=>{
       if(up){ UI.mqId=d.id; UI.mq=null; UI.sheetStack.push(mqSheet); } // juste après avoir appris : ses objectifs, puis tes QCM
       updateDueDot(); paintSheet(!up); rerender(); if(up) sheetAnim(first?'up':'push'); break; }
     case 'note-edit': { const v=$('#noteView'), ta=$('#noteEdit'), mo=$('#noteMore'); if(ta.hidden){ ta.hidden=false; v.hidden=true; if(mo) mo.hidden=true; a.textContent='Terminé'; ta.focus(); } else paintSheet(true); break; }
-    case 'note-read': UI.chapId=d.id; openSheet(noteReadSheet); break;
+    case 'note-read': UI.chapId=d.id; seenLesson(d.id); openSheet(noteReadSheet); break;
     case 'note-top': { const sh=$('#sheet'); if(sh) sh.scrollTop=0; break; }
     case 'chap-cards': { const open=UI.chapAll===d.id; UI.chapAll=open?null:d.id; paintSheet(true); if(open){ const sc=$('#chapCards'); if(sc) sc.scrollIntoView({block:'nearest'}); } break; }
     case 'lesson': {
@@ -6167,7 +6228,7 @@ document.addEventListener('click', async e=>{
       const old=(S.notes[m.chap]||{}).text||''; saveNote(m.chap, (old?old.trim()+'\n\n':'')+'## '+(m.file?m.file.replace(/\.[a-z0-9]+$/i,''):'Leçon importée')+'\n\n'+m.text.trim());
       { const p=mqOf(m.chap); if(Array.isArray(p.ob) && p.ob.length && !obOk(p.ob).length) mqSet(m.chap, {ob:[], obs:''}); } // le texte de l'écran enregistré par erreur s'en va
       const O=chapObjs(m.chap), no=O.src==='notes'?O.list.length:0;
-      if(statusOf(m.chap)===0) setStatus(m.chap,1); toast('Leçon rangée dans les notes de « '+CH[m.chap].title+' »'+(no?' · '+plural(no,'objectif relevé','objectifs relevés'):O.list.length?'':" · objectifs pas trouvés : Claude les relèvera dans « Objectifs traités »"), 4200); resetImpDoc(); rerender(); break; }
+      if(statusOf(m.chap)===0) setStatus(m.chap,1); toast('Leçon rangée dans les notes de « '+CH[m.chap].title+' »'+(no?' · '+plural(no,'objectif relevé','objectifs relevés'):O.list.length?'':" · objectifs pas trouvés : Claude les relèvera dans « Objectifs traités »"), 4200); const ch=m.chap; resetImpDoc(); rerender(); otAfterImport(ch); break; }
     case 'imp-lesson-cards': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; }
       UI.gen.chap=m.chap; if(CH[m.chap]) UI.gen.types=genTypesFor(m.chap); UI.gen.source='text'; UI.gen.text=m.text; UI.gen.results=null; UI.gen.err=''; UI.newTab='ai'; window.scrollTo(0,0); render(); break; }
     case 'imp-exam-parse': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; } m.items=parseExam(m.text); impRefresh(); const el=$('#impResults'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); break; }
@@ -6211,7 +6272,7 @@ document.addEventListener('click', async e=>{
     case 'exr-retry': { const w=exrWrong(); if(!w.length) break; if(UI.sheetStack[UI.sheetStack.length-1]===examResultSheet) UI.sheetStack.pop(); exrStart(EXR.examId, w); break; }
     case 'exr-cards': { const e=S.exams[EXR.examId]; if(e.kind==='blanc') blRequeue(e, exrWrong()); else examToCards(e, exrWrong()); break; }
     case 'doc-add': UI.docChap=d.id; $('#fileAny').click(); break;
-    case 'doc-open': { const m=S.docs[d.id]; if(m) openDoc(m, m.chap); break; }
+    case 'doc-open': { const m=S.docs[d.id]; if(m){ seenLesson(m.chap); openDoc(m, m.chap); } break; }
     case 'doc-download': { const v=UI.docView; if(v.blob) downloadBlob(v.blob, v.meta.name); else toast('Fichier introuvable sur ce téléphone.'); break; }
     case 'doc-to-notes': { const v=UI.docView; if(!v.blob) break; a.disabled=true; a.textContent='Lecture…';
       try{ const t=cleanText(await textOfBlob(v.blob, v.meta.name)); if(!t){ toast('Pas de texte dans ce document (scan ?). Utilise Créer → Importer → Photos.', 4200); }
@@ -6245,6 +6306,7 @@ document.addEventListener('click', async e=>{
     case 'ed-del': armConfirm(a,'Confirmer la suppression',()=>{ const id=ED.id; deleteCard(id); toast('Carte supprimée'); closeSheet();
       if(SESS&&SESS.cur&&SESS.cur.id===id){ nextCard(); } updateDueDot(); }); break;
   }
+  { const w=UI.aiw, F=w&&AIF[w.k]; if(F && act===F.go && !String(F.left()||'').trim()) aiWaitSet(); } // réponse collée à la main et ajoutée : Claude n'est plus attendu
 });
 document.addEventListener('input', e=>{
   const el=e.target; const k=el.dataset&&el.dataset.input; if(!k) return; const d=el.dataset;
@@ -8728,14 +8790,14 @@ const docsTxt = id => chapDocs(id).filter(d=>DOC_TK.has(fileKind(d.name, d.type)
 async function docText(d){ // null : illisible pour l'instant (fichier absent de cet appareil, hors ligne…)
   if(DOC_TXT.has(d.id)) return DOC_TXT.get(d.id);
   try{ const b=await fget(d.id); if(!b) return null; const t=String(await textOfBlob(b, d.name)||''); DOC_TXT.set(d.id, t); return t; }catch{ return null; } }
-function docScan(id, say){
+function docScan(id, say, then){
   const todo=docsTxt(id).filter(d=>!Array.isArray(d.obj) && !DOC_LD.has(d.id)); if(!todo.length) return;
   todo.forEach(d=>DOC_LD.add(d.id));
   (async()=>{ let n=0, got=0;
     for(const d of todo){ const t=await docText(d), x=S.docs[d.id]; if(t===null||!x) continue; x.obj=obOk(lessonObjs(t)); x.t=now(); n+=x.obj.length; got++; }
     if(!got) return; saveLocal();
     if(say) toast(n?plural(n,'objectif relevé','objectifs relevés')+' dans ton cours.':"Pas d'objectifs écrits trouvés dans ce document : Claude pourra les relever dans « Objectifs traités ».", 3600);
-    if(UI.sheetStack.length) paintSheet(true); rerender(); })();
+    if(UI.sheetStack.length) paintSheet(true); rerender(); if(then) then(n); })();
 }
 const docObjs = id => { const out=[], seen=new Set(); for(const d of docsTxt(id)) for(const t of (Array.isArray(d.obj)?d.obj:[])){ const k=obKey(t); if(!seen.has(k)){ seen.add(k); out.push(t); } } return out.slice(0,30); };
 const otHas = id => !!otNotes(id) || docsTxt(id).length>0 || !!READY[id]; // la leçon a un cours que Claude peut lire
@@ -8801,6 +8863,13 @@ function obTopPanel(id){ // en ouvrant la leçon : ses objectifs d'abord, pour s
     ${obEditHTML(id, O, false)}</section>`;
 }
 // Objectifs traités : pour chaque objectif, sa réponse en gros, puis en détail avec les explications, et l'organigramme qui lui va ; Claude traite ceux qui n'en ont pas encore
+function otAfterImport(id){ // ton cours vient d'arriver : ses objectifs relevés, « Objectifs traités » s'ouvre, la consigne pour Claude prête
+  if(!CH[id] || SESS) return; otWarm(id); UI.mqId=id; UI.mq=null; openSheet(mqSheet); setTimeout(()=>mqGo('#otFill'), 380); }
+function otCopyPrompt(id){ // la consigne d'« Objectifs traités » : tout de suite si le cours est déjà lu, sinon quand il l'est
+  const U=otState(id), L=chapObjs(id).list, {miss, all}=otTodo(id, L); if(L.length && !all.length) return null;
+  const go=text=>{ if(!text && (miss.length||!L.length)){ U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans «\u00a0Mes notes\u00a0»."; paintSheet(true); return null; }
+    U.copied=true; U.part=L.length>0 && all.length<L.length; U.err=''; return otPrompt(id, text, L); };
+  return OTX.has(id)?go(OTX.get(id)):otText(id).then(t=>{ OTX.set(id, t); return go(t); }); }
 const otState = id => { if(!UI.ot||UI.ot.id!==id) UI.ot={id, busy:false, err:'', paste:'', copied:false, lv:'g'}; return UI.ot; };
 const otNotes = id => String((S.notes[id]||{}).text||'').trim();
 async function otText(id){ const n=otNotes(id); if(n.length>=200) return n; // ton cours d'abord : tes notes, puis tes documents, sinon le cours de la promo
@@ -8987,10 +9056,8 @@ function otFindHTML(id, U){ // pas encore d'objectifs : Claude les relève dans 
   if(U.busy) return `<div class="notice stack" style="gap:4px"><strong>Claude relève et traite les objectifs…</strong><p class="small" style="margin:0">À partir de ton cours. Ça prend environ une minute.</p></div>`;
   return `<div class="notice warn stack" style="gap:8px" id="otFill"><strong>Claude peut relever les objectifs écrits dans ton cours, puis les traiter</strong>
     ${AI.sample?`<button class="btn btn-primary" data-act="ot-fill" data-id="${id}">Relever et traiter avec Claude</button>`
-     :`<p class="small" style="margin:0">Copie la consigne, colle-la dans Claude, puis colle ici toute sa réponse : ses objectifs deviennent ceux de la leçon.</p>
-      <button class="btn ${U.copied?'btn-ghost':'btn-primary'}" data-act="ot-copy" data-id="${id}">${U.copied?'Consigne copiée ✓ · la copier à nouveau':'Copier la consigne pour Claude'}</button>
-      <textarea data-input="ot-paste" rows="3" placeholder="Colle ici la réponse de Claude">${esc(U.paste||'')}</textarea>
-      <button class="btn ${U.copied?'btn-primary':'btn-soft'}" data-act="ot-parse" data-id="${id}">Ajouter les réponses</button>`}
+     :`<p class="small" style="margin:0">Ses objectifs deviennent ceux de la leçon.</p>
+      ${aiDuoHTML('ot', id, {ta:`<textarea data-input="ot-paste" rows="3" placeholder="Colle ici la réponse de Claude">${esc(U.paste||'')}</textarea>`, go:`<button class="btn btn-soft" data-act="ot-parse" data-id="${id}">Ajouter les réponses</button>`})}`}
     ${U.err?`<p class="small" style="margin:0;color:var(--bad)">${esc(U.err)}</p>`:''}</div>`;
 }
 function otFillHTML(id, U, T, n){ // ce qui reste à faire : les réponses, l'essentiel et l'organigramme, et les exercices de chaque objectif (QROC en sémiologie, QCM ailleurs)
@@ -9004,10 +9071,7 @@ function otFillHTML(id, U, T, n){ // ce qui reste à faire : les réponses, l'es
   if(miss.length && !has) return `<div class="notice warn stack" style="gap:8px">${head}<p class="small" style="margin:0">Pour que Claude les traite, ajoute d'abord ton cours à la leçon.</p><button class="btn btn-soft" data-act="imp-lesson" data-id="${id}">Importer mon cours</button></div>`;
   return `<div class="notice${miss.length?' warn':''} stack" style="gap:8px" id="otFill">${head}
     ${AI.sample?`<button class="btn ${miss.length?'btn-primary':'btn-soft'}" data-act="ot-fill" data-id="${id}">${miss.length?'Traiter avec Claude':adapt.length?'Adapter avec Claude':'Écrire les '+X+' avec Claude'}</button>`
-     :`<p class="small" style="margin:0">Copie la consigne, colle-la dans Claude, puis colle ici toute sa réponse.</p>
-      <button class="btn ${U.copied?'btn-ghost':miss.length?'btn-primary':'btn-soft'}" data-act="ot-copy" data-id="${id}">${U.copied?'Consigne copiée ✓ · la copier à nouveau':'Copier la consigne pour Claude'}</button>
-      <textarea data-input="ot-paste" rows="3" placeholder="Colle ici la réponse de Claude">${esc(U.paste||'')}</textarea>
-      <button class="btn ${U.copied?'btn-primary':'btn-soft'}" data-act="ot-parse" data-id="${id}">Ajouter les réponses</button>`}
+     :aiDuoHTML('ot', id, {soft:!miss.length, ta:`<textarea data-input="ot-paste" rows="3" placeholder="Colle ici la réponse de Claude">${esc(U.paste||'')}</textarea>`, go:`<button class="btn btn-soft" data-act="ot-parse" data-id="${id}">Ajouter les réponses</button>`})}
     ${U.err?`<p class="small" style="margin:0;color:var(--bad)">${esc(U.err)}</p>`:''}
     ${miss.length||qn?`<p class="small muted" style="margin:0">${mine?'Claude répond seulement avec ton cours (tes notes ou tes documents de la leçon).':has?"Claude répond avec le cours de la promo, des années passées : vérifie avec ton cours. Pour qu'il réponde avec le tien, ajoute-le dans « Mes documents de cours ».":'Claude part des réponses déjà écrites.'} Les réponses restent ici, à apprendre ; ${QC?'les QROC vont dans « Faire mes QROC » et dans tes révisions.':"les QCM vont dans « QCM de l'appli » et dans tes révisions."}</p>`:''}</div>`;
 }
@@ -9558,9 +9622,7 @@ function antSheet(){
      <p class="small muted" style="margin:0"><strong>Nombre de ${W||'cartes'} :</strong> ${(n=>`${K==='qcm'?'un QCM':K==='qroc'?'une QROC':'une carte'} par objectif du cours${n?` (${plural(n,'objectif')} relevé${n>1?'s':''})`:''}.`)(lessonObjs(ANT.text).length)}</p>
      ${ANT.cards.length?`<button class="btn btn-soft" data-act="ant-replay">Refaire le même test (${ANT.cards.length} cartes)</button>`:''}
      ${AI.sample?`<button class="btn btn-primary btn-lg" data-act="ant-go" ${ANT.busy||ANT.loading?'disabled':''}>${ANT.busy?'Claude prépare le test…':ANT.cards.length?'Nouveau test':W?W+' maintenant':'Me tester maintenant'}</button>`
-       :`<button class="btn btn-soft" data-act="ant-copy">Copier la consigne</button>
-         <label class="field">Réponse de l'IA<textarea data-input="ant-paste" placeholder="[{&quot;type&quot;:&quot;qa&quot;, …}]">${esc(ANT.paste)}</textarea></label>
-         <button class="btn btn-primary" data-act="ant-parse">Commencer le test</button>`}
+       :aiDuoHTML('ant', ANT.chap, {x:K, ta:`<label class="field">Réponse de l'IA<textarea data-input="ant-paste" placeholder="[{&quot;type&quot;:&quot;qa&quot;, …}]">${esc(ANT.paste)}</textarea></label>`, go:`<button class="btn btn-soft" data-act="ant-parse">Commencer le test</button>`})}
    </section>
    <p class="small muted">Pour garder des cartes dans tes révisions, utilise plutôt « Préparer des cartes » sur la page de la leçon.</p>`;
 }
@@ -9677,10 +9739,7 @@ function exrAiPanelHTML(){
     :done?'':`<button class="btn btn-soft" data-act="exr-ai">Faire corriger mes réponses par Claude</button>`;
   return `<section class="panel stack"><h3 style="margin:0">Faire corriger par Claude</h3>
     <p class="small muted" style="margin:0">Claude corrige par le sens : synonymes, abréviations et fautes d'orthographe sont acceptés.</p>
-    <ol class="small" style="margin:0;padding-left:1.2em"><li>Copie la consigne.</li><li>Colle-la dans Claude.</li><li>Copie sa réponse et colle-la ici.</li></ol>
-    <button class="btn btn-soft" data-act="exr-ai-copy">Copier la consigne de correction</button>
-    <textarea data-input="exr-ai-paste" rows="3" placeholder="[{&quot;v&quot;:[1,0,1], …}]">${esc(UI.exrAiPaste||'')}</textarea>
-    <button class="btn btn-primary" data-act="exr-ai-apply">Appliquer la correction</button></section>`;
+    ${aiDuoHTML('exr', '', {soft:true, ta:`<textarea data-input="exr-ai-paste" rows="3" placeholder="[{&quot;v&quot;:[1,0,1], …}]">${esc(UI.exrAiPaste||'')}</textarea>`, go:`<button class="btn btn-soft" data-act="exr-ai-apply">Appliquer la correction</button>`})}</section>`;
 }
 // séance « à l'écrit / à l'oral »
 async function sessAiGrade(cur, c){
@@ -9722,6 +9781,12 @@ if(PWA){
   // L'accueil se rafraîchit tout seul (nouveau jour, cartes qui deviennent à revoir)
   setInterval(()=>{ if(document.visibilityState!=='visible' || SESS || UI.sheetStack.length) return; if(UI.tab==='home') render(); }, 3*MIN);
   try{ if(navigator.storage&&navigator.storage.persist) navigator.storage.persist(); }catch{}
+  // Aller-retour avec Claude : à ton retour, sa réponse copiée s'ajoute toute seule (si tu as autorisé XamXam à lire ta copie)
+  try{ const w=JSON.parse(lsGet('xamxam.aiw')||'null'); if(w && AIF[w.k] && now()-w.t<3*HOUR) UI.aiw=w; }catch{}
+  aiPerm(); window.addEventListener('focus', ()=>setTimeout(aiAuto, 300));
+  document.addEventListener('toggle', e=>{ const x=e.target; if(x && x.classList && x.classList.contains('ai-man')) UI.aiMan=x.open?x.dataset.key:(UI.aiMan===x.dataset.key?null:UI.aiMan); }, true); // « coller à la main » reste ouvert
+  document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible') setTimeout(aiAuto, 500); });
+  if(UI.aiw) setTimeout(aiAuto, 1500);
 }
 </script>
 
