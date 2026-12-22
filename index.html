@@ -1997,7 +1997,7 @@ function seenLesson(id){ if(CH[id] && statusOf(id)===0){ setStatus(id, 1); if(UI
 function autoMaster(id, v, n, pre){ // 80 % ou plus à tes QCM ou à tes QROC : la leçon passe « Maîtrisé » toute seule
   if(!CH[id] || !(v>=80) || (n!=null && n<3)) return false; const old=statusOf(id); if(old>=3) return false;
   setStatus(id, 3); if(UI.flow&&UI.flow.learnId===id) UI.flow.learned=true; updateDueDot();
-  toast((pre||'')+'« '+CH[id].title+' » : Maîtrisé ✓ ('+v+' %)', 4600, ()=>{ setStatus(id, old); updateDueDot(); if(UI.sheetStack.length) paintSheet(true); rerender(); }); return true; }
+  toast((pre||'')+'«\u00a0'+CH[id].title+'\u00a0» : Maîtrisé ✓ ('+v+'\u00a0%)', 4600, ()=>{ setStatus(id, old); updateDueDot(); if(UI.sheetStack.length) paintSheet(true); rerender(); }); return true; }
 function statusOf(chapId){ return (S.progress[chapId]||{}).s||0; }
 let noteTimers={};
 function saveNote(chapId, text){
@@ -2283,7 +2283,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 100; // à changer avec VERSION dans sw.js
+const APP_VER = 101; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
