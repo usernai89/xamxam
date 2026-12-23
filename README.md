@@ -57,6 +57,9 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   triades et signes de la matière, sortis d'un geste même si les leçons ne sont pas apprises), les questions
   jamais faites, les leçons les plus payantes, l'annale, l'examen blanc. Chaque étape a sa durée et son
   bouton. « 2 minutes, juste ça » lance une micro-séance. Code : `rushBlocks`, `rushSheet`, `rushSeed`.
+- **Leçons faites** : la liste de tout ce que tu as commencé, numérotée, soit dans l'ordre où tu les as
+  faites (groupées par mois), soit dans l'ordre du programme (groupées par matière), avec filtre
+  Toutes / Apprises / Maîtrisées. Depuis l'accueil et depuis Moi. Code : `lfSheet`, `lfRows`.
 - **Le minimum du jour** : quand le programme du jour dépasse 15 minutes, l'accueil propose
   « 10 minutes, pas plus » : une séance courte sur la matière dont l'examen est le plus proche.
   Code : `miniHTML`.

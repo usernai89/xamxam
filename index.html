@@ -484,6 +484,15 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .sch-forms{margin:0}
 .sch-prev{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);overflow:auto;max-height:48vh;-webkit-overflow-scrolling:touch}
 .sch-prev .pn{position:static;padding:14px 16px}
+.lf-list{gap:0}
+.lf-row{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:10px 2px;cursor:pointer;font:inherit;color:inherit}
+.lf-list .lf-row:first-child,.lf-list h3+.lf-row{border-top:0}
+.lf-row:active{background:var(--soft)}
+.lf-i{flex:0 0 26px;font-size:.78rem;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+.lf-t{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.lf-t strong{font-weight:600}
+.lf-s{flex:0 0 auto;font-size:.72rem;font-weight:700;padding:3px 8px;border-radius:99px;background:var(--soft);color:var(--muted);white-space:nowrap}
+.lf-s.s2{color:var(--accent)} .lf-s.s3{color:var(--good)}
 .exd-list{display:flex;flex-direction:column;gap:2px}
 .exd-row{display:flex;flex-direction:column;gap:6px;width:100%;text-align:left;background:none;border:0;border-radius:var(--r);padding:10px 8px;cursor:pointer;font:inherit;color:inherit}
 .exd-row:active{background:var(--soft)}
@@ -2511,7 +2520,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 107; // à changer avec VERSION dans sw.js
+const APP_VER = 108; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3580,7 +3589,7 @@ function meStatsHTML(){
   let r30=0, ok30=0; for(const [k,v] of Object.entries(S.stats.days)){ if(k>dayKey(now()-30*DAY)){ r30+=v.r||0; ok30+=v.ok||0; } }
   const fc=[]; for(let i=1;i<=7;i++){ const a=dayStart()+i*DAY, b=a+DAY; fc.push(all.filter(c=>isLive(c)&&c.srs.state==='review'&&c.srs.due>=a&&c.srs.due<b).length); }
   const fmax=Math.max(1,...fc);
-  return `<div class="me-links"><button class="btn btn-soft" data-act="cal-open">Mon calendrier</button><button class="btn btn-soft" data-act="dash-open">Réussite par matière</button><button class="btn btn-soft" data-act="err-open">Mes erreurs${(n=>n?' · '+n:'')(errCards().length)}</button></div>
+  return `<div class="me-links"><button class="btn btn-soft" data-act="lf-open">Mes leçons faites</button><button class="btn btn-soft" data-act="cal-open">Mon calendrier</button><button class="btn btn-soft" data-act="dash-open">Réussite par matière</button><button class="btn btn-soft" data-act="err-open">Mes erreurs${(n=>n?' · '+n:'')(errCards().length)}</button></div>
    <div class="kv"><span>Meilleure série</span><b>${plural(bestStreak(),'jour')}</b><span>Cartes revues sur 30 jours</span><b>${r30}</b>
    <span>Nouvelles</span><b>${st.new}</b><span>En apprentissage</span><b>${st.lrn}</b><span>Jeunes (moins de 21 j)</span><b>${st.young}</b><span>Mûres (21 j et plus)</span><b>${st.mature}</b>${st.susp?`<span>Suspendues</span><b>${st.susp}</b>`:''}${st.wait?`<span>En attente (leçon pas encore apprise)</span><b>${st.wait}</b>`:''}${st.ref?`<span>Réponses d'objectifs, à apprendre</span><b>${st.ref}</b>`:''}</div>
    <h3 style="font-size:0.9375rem">Cartes à revoir les 7 prochains jours</h3>
@@ -6325,6 +6334,9 @@ document.addEventListener('click', async e=>{
     case 'bl-hard-open': UI.bl.hard=true; if(UI.bl.n<40) UI.bl.n=40; openSheet(blSheet); break;
     case 'plan-open': openSheet(planSheet); break;
     case 'exd-open': openSheet(exdSheet); break;
+    case 'lf-open': openSheet(lfSheet); break;
+    case 'lf-ord': { (UI.lf=UI.lf||{ord:'time',f:'1'}).ord=d.k; paintSheet(true); break; }
+    case 'lf-f': { (UI.lf=UI.lf||{ord:'time',f:'1'}).f=d.k; paintSheet(true); break; }
     case 'exd-mod': { const x=exdRow(MODS[d.mod]); if(x.date && x.days<=RUSH_SOON && x.days>=0){ UI.rushMod=d.mod; openSheet(rushSheet); } else { UI.modId=d.mod; openSheet(modSheet); } break; }
     case 'rush-open': UI.rushMod=d.mod; openSheet(rushSheet); break;
     case 'rush-2': { const sc='m:'+d.mod, c=counts(sc); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
@@ -9909,14 +9921,56 @@ function exdHomeHTML(){
   const rows=exdRows(), set=rows.filter(x=>x.date && x.days>=0);
   if(!set.length) return `<section class="panel stack exd-empty"><div class="section-title" style="margin-bottom:0"><h3>Mes examens</h3></div>
     <p class="small" style="margin:0">Mets la date de chaque épreuve : l'appli te dira chaque jour si tu es dans les temps, et te sortira un plan express quand ça approche.</p>
-    <button class="btn btn-soft" data-act="exd-open">Mettre mes dates</button></section>`;
+    <div class="row"><button class="btn btn-soft" data-act="exd-open">Mettre mes dates</button>${lfLink()}</div></section>`;
   const li=set.slice(0,5).map(x=>`<button class="exd-row" data-act="exd-mod" data-mod="${x.mod}">
     <span class="exd-h"><strong>${esc(x.m.short||x.m.name)}</strong><span class="exd-j ${x.state}">${x.days===0?"aujourd'hui":'J-'+x.days}</span></span>
     ${exdBar(x)}
     <span class="exd-s"><span>${x.learned}/${x.tot} apprises</span><span class="${x.state}">${esc(EXD_LBL[x.state]||'')}</span></span></button>`).join('');
   return `<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Où j'en suis</h3><button class="btn btn-ghost" data-act="exd-open">Mes dates</button></div>
-    <div class="exd-list">${li}</div></section>`;
+    <div class="exd-list">${li}</div>${lfLink()}</section>`;
 }
+// ---------- Les leçons déjà faites, dans l'ordre ----------
+function lfRows(){ // tout ce qui est au moins « Vu en cours », avec la date du dernier changement
+  return Object.keys(S.progress).filter(id=>CH[id] && statusOf(id)>=1)
+    .map(id=>({id, ch:CH[id], s:statusOf(id), t:(S.progress[id]||{}).t||0})); }
+function lfOrder(){ // l'ordre du programme, tous niveaux confondus
+  if(LF_ORD && LF_ORD.n===Object.keys(CH).length) return LF_ORD.m;
+  const m={}; let i=0; for(const mo of ALLMODS) for(const c of modChaps(mo)) m[c.id]=i++;
+  LF_ORD={n:Object.keys(CH).length, m}; return m; }
+let LF_ORD=null;
+function lfMonth(t){ return capFirst(fmtD(new Date(t), {month:'long', year:'numeric'})); }
+function lfSheet(){
+  const u=UI.lf||(UI.lf={ord:'time', f:'1'});
+  const all=lfRows(), n2=all.filter(x=>x.s>=2).length, n3=all.filter(x=>x.s===3).length;
+  let rows=all.filter(x=>x.s>=+u.f);
+  const head=sheetTop('Leçons faites')+`<section class="panel stack">
+    <div class="stat-grid"><div><b>${all.length}</b><span>commencées</span></div><div><b>${n2}</b><span>apprises</span></div><div><b>${n3}</b><span>maîtrisées</span></div></div>
+    <div class="seg" role="tablist">${[['time','Comme tu les as faites'],['prog','Ordre du programme']].map(([k,l])=>`<button role="tab" aria-selected="${u.ord===k}" data-act="lf-ord" data-k="${k}">${l}</button>`).join('')}</div>
+    <div class="seg" role="tablist">${[['1','Toutes'],['2','Apprises'],['3','Maîtrisées']].map(([k,l])=>`<button role="tab" aria-selected="${u.f===k}" data-act="lf-f" data-k="${k}">${l}</button>`).join('')}</div></section>`;
+  if(!rows.length) return head+`<section class="panel"><p style="margin:0">${all.length?'Aucune leçon à ce stade pour l\'instant.':'Tu n\'as pas encore marqué de leçon. Ouvre un cours : il passe tout seul en « Vu en cours ».'}</p></section>`;
+  const row=(x,i)=>`<button class="lf-row" data-act="chap" data-id="${x.id}">
+    <span class="lf-i">${i}</span>
+    <span class="lf-t"><strong>${esc(x.ch.title)}</strong><span class="small muted">${esc(SUBS[x.ch.sub]?SUBS[x.ch.sub].name:'')}${x.t?' · '+esc(fmtShort(new Date(x.t))):''}</span></span>
+    <span class="lf-s s${x.s}">${esc(STATUS[x.s])}</span></button>`;
+  let body='';
+  if(u.ord==='time'){
+    rows.sort((a,b)=>(a.t||0)-(b.t||0));
+    let cur='';
+    rows.forEach((x,k)=>{ const m=x.t?lfMonth(x.t):'Sans date';
+      if(m!==cur){ cur=m; body+=`<h3 class="syn-sys">${esc(m)}</h3>`; }
+      body+=row(x, k+1); });
+  } else {
+    const ord=lfOrder(); rows.sort((a,b)=>(ord[a.id]??1e9)-(ord[b.id]??1e9));
+    let cur='';
+    rows.forEach((x,k)=>{ const m=MODS[x.ch.mod]?MODS[x.ch.mod].name:'';
+      if(m!==cur){ cur=m; body+=`<h3 class="syn-sys">${esc(m)}</h3>`; }
+      body+=row(x, k+1); });
+  }
+  return head+`<section class="panel stack lf-list">${body}</section>
+    <p class="small muted">Touche une leçon pour la rouvrir. La date est celle du dernier changement d'état.</p>`;
+}
+function lfLink(){ const n=lfRows().length; return `<button class="btn btn-ghost" data-act="lf-open">Leçons faites${n?' · '+n:''}</button>`; }
+
 function miniHTML(D){ // les jours où tout paraît trop : un minimum qui tient en 10 minutes
   const c=counts('all'), n=c.rev+c.lrn+c.nw;
   const mins=(D&&D.mins)||(n?Math.max(1, Math.round(n*avgSec()/60)):0);
