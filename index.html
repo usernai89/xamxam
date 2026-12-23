@@ -484,6 +484,23 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .sch-forms{margin:0}
 .sch-prev{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);overflow:auto;max-height:48vh;-webkit-overflow-scrolling:touch}
 .sch-prev .pn{position:static;padding:14px 16px}
+.exd-list{display:flex;flex-direction:column;gap:2px}
+.exd-row{display:flex;flex-direction:column;gap:6px;width:100%;text-align:left;background:none;border:0;border-radius:var(--r);padding:10px 8px;cursor:pointer;font:inherit;color:inherit}
+.exd-row:active{background:var(--soft)}
+.exd-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.exd-j{font-size:.82rem;font-weight:700;color:var(--muted);white-space:nowrap}
+.exd-j.late,.exd-j.today{color:var(--hard)} .exd-j.tight{color:var(--mid,#b26a00)} .exd-j.ok,.exd-j.ready{color:var(--good)}
+.exd-bar{display:block;height:7px;border-radius:99px;background:var(--soft);overflow:hidden}
+.exd-bar i{display:block;height:100%;border-radius:99px;background:var(--accent);transition:width .4s}
+.exd-bar i.ok,.exd-bar i.ready{background:var(--good)} .exd-bar i.tight{background:var(--mid,#e0a030)} .exd-bar i.late,.exd-bar i.today{background:var(--hard)}
+.exd-s{display:flex;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--muted)}
+.exd-s .late,.exd-s .today{color:var(--hard);font-weight:600} .exd-s .tight{color:var(--mid,#b26a00);font-weight:600} .exd-s .ok,.exd-s .ready{color:var(--good);font-weight:600}
+.rush-ban{border-left:4px solid var(--accent)}
+.rush-ban.hot{border-left-color:var(--hard)}
+.rush-t{font-size:1.25rem;line-height:1.2}
+.rush-b .rush-h{display:flex;gap:10px;align-items:flex-start}
+.rush-n{flex:0 0 26px;height:26px;border-radius:99px;background:var(--soft);display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.rush-m{margin-left:auto;font-size:.8rem;color:var(--muted);white-space:nowrap}
 .mm-ty{display:block;width:max-content;margin-bottom:3px;padding:1px 7px;border-radius:99px;border:1px solid var(--oc);font-size:.6875rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
 .mm-f{display:flex;align-items:flex-start;gap:7px}
 .mm-sch{font-weight:700}
@@ -1849,7 +1866,7 @@ const FONTS = {
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
 const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', cas:'Cas cliniques', img:"Analyse d'images", edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
-const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
+const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
 
@@ -2436,6 +2453,8 @@ function semStart(){ return parseDate(S.prefs.semStart)||new Date(2026,10,19); }
 function examDate(){
   const d=parseDate(S.prefs.examDate);
   if(d) return {date:d, set:true};
+  const e0=Object.values((S.prefs.exd&&typeof S.prefs.exd==='object')?S.prefs.exd:{}).map(parseDate).filter(x=>x&&daysUntil(x)>=0).sort((a,b)=>a-b)[0];
+  if(e0) return {date:e0, set:true}; // la plus proche de tes dates par matière
   const e=new Date(semStart()); e.setDate(e.getDate()+85); return {date:e, set:false};
 }
 function streak(){
@@ -2492,7 +2511,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 105; // à changer avec VERSION dans sw.js
+const APP_VER = 106; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3036,7 +3055,7 @@ function updateDueDot(){ try{ bellSync(); }catch{} const c=counts('all'); const 
 
 // ---------- Vue : Accueil ----------
 function viewHome(){
-  ensureHome(); const xs=xsOf(); if(xs) return (S.prefs.level?'':levelPickHome())+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(xsDay());
+  ensureHome(); const xs=xsOf(); if(xs) return (S.prefs.level?'':levelPickHome())+rushBanner()+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(xsDay())+`<div class="dash">${exdHomeHTML()}</div>`;
   const p=S.prefs; const h=new Date().getHours();
   const hello=(h<5||h>=18)?'Bonsoir':'Bonjour';
   const who=[capFirst(fmtLong(new Date())), S.prefs.level?LV[myLvl()].id+' · semestre '+semNo(myLvl(),mySem()):''].filter(Boolean).join(' · ');
@@ -3044,7 +3063,8 @@ function viewHome(){
   let html=heroOn?`<div class="dash-tools xh-tools"><button class="dash-search" data-act="gs-open">${I.search}<span>Chercher dans tes cours</span></button><button class="btn btn-soft" data-act="tab" data-tab="new">Importer un cours</button></div>`:`<header class="dash-head"><div class="stack" style="gap:4px"><p class="eyebrow">${esc(who)}</p><h1>${hello}${p.name?' '+esc(p.name):''} ! Voici ta journée.</h1></div>
     <div class="dash-tools"><button class="dash-search" data-act="gs-open">${I.search}<span>Chercher dans tes cours</span></button><button class="btn btn-soft" data-act="tab" data-tab="new">Importer un cours</button></div></header>`;
   if(!S.prefs.level) html+=levelPickHome();
-  html+='<div class="dash">'; for(const [key,on] of p.home){ if(on && HOME_SECTIONS[key]) html+=homeSection(key); } html+='</div>';
+  html+=rushBanner();
+  html+='<div class="dash">'+exdHomeHTML(); for(const [key,on] of p.home){ if(on && HOME_SECTIONS[key]) html+=homeSection(key); } html+='</div>';
   return html;
 }
 // ---------- Accueil des styles E (Polycopié), F (La une) et G (Nuit) : la même journée, trois mises en page ----------
@@ -6304,6 +6324,15 @@ document.addEventListener('click', async e=>{
     case 'bl-open': UI.bl.hard=false; openSheet(blSheet); break;
     case 'bl-hard-open': UI.bl.hard=true; if(UI.bl.n<40) UI.bl.n=40; openSheet(blSheet); break;
     case 'plan-open': openSheet(planSheet); break;
+    case 'exd-open': openSheet(exdSheet); break;
+    case 'exd-mod': { const x=exdRow(MODS[d.mod]); if(x.date && x.days<=RUSH_SOON && x.days>=0){ UI.rushMod=d.mod; openSheet(rushSheet); } else { UI.modId=d.mod; openSheet(modSheet); } break; }
+    case 'rush-open': UI.rushMod=d.mod; openSheet(rushSheet); break;
+    case 'rush-2': { const sc='m:'+d.mod, c=counts(sc); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
+      if(c.rev+c.lrn+c.nw) startSession('srs', sc, {minutes:2}); else { const ids=rushList(d.mod,'ref').slice(0,5); if(ids.length) startSession('list', sc, {ids}); else startSession('cram', sc, {minutes:2}); } break; }
+    case 'rush-seed': { const ids=rushSeed(d.mod, 25); if(!ids.length){ toast('Aucune fiche pour cette matière'); break; }
+      UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } updateDueDot(); startSession('list', 'm:'+d.mod, {ids, ordered:true}); break; }
+    case 'rush-go': { const ids=rushList(d.mod, d.k); if(!ids.length){ toast('Rien à faire dans cette étape'); break; }
+      UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'm:'+d.mod, {ids, ordered:true}); break; }
     case 'ant-open': antMode(''); antOpen(d.id); break;
     case 'ant-go': antGo(); break;
     case 'ant-copy': if(!ANT.text.trim()){ toast('Colle d\'abord le texte de ton cours.'); break; } await copyText(antPrompt()); toast('Consigne copiée : colle-la dans Claude, puis colle sa réponse ici.', 3600); break;
@@ -6767,6 +6796,7 @@ document.addEventListener('change', async e=>{
     case 'pref-bool': S.prefs[d.k]=el.checked; savePrefs(); break;
     case 'pref': if(d.k==='semStart'||d.k==='examDate') rerender(); break;
     case 'plan-pref': { S.prefs[d.k]=d.k==='examDate'?el.value:+el.value; savePrefs(); paintSheet(true); rerender(); break; }
+    case 'exd-set': { exdSet(d.mod, el.value); paintSheet(true); rerender(); break; }
     case 'home-toggle': { const row=S.prefs.home.find(r=>r[0]===d.k); if(row) row[1]=el.checked?1:0; savePrefs(); break; }
   }
 });
@@ -9849,6 +9879,136 @@ function schFormSheet(){ // choisir la forme : les 8 formes, celle qui est dessi
    ${schPicked(k)?`<button class="btn btn-ghost" data-act="sch-pick" data-ty="">Revenir à la forme proposée (${esc(otTypeName(base.type))})</button>`:''}
    <button class="btn btn-primary" data-act="sheet-back">C\u2019est bon</button>`;
 }
+// ---------- Mes examens : une date par matière, « suis-je dans les temps », plan express ----------
+const RUSH_SOON = 10; // jours : en dessous, l'appli passe en mode dernier moment
+const exdAll = () => (S.prefs.exd && typeof S.prefs.exd==='object') ? S.prefs.exd : (S.prefs.exd={});
+function exdSet(mod, v){ const e=exdAll(); if(v) e[mod]=v; else delete e[mod]; savePrefs(); }
+function exdMods(){ return modsOf(myLvl(), mySem()).filter(m=>modChaps(m).length); }
+function exdRow(m){ // où j'en suis dans cette matière, et à quel rythme il faudrait avancer
+  const chs=modChaps(m), tot=chs.length, learned=chs.filter(c=>statusOf(c.id)>=2).length, seen=chs.filter(c=>statusOf(c.id)>=1).length;
+  const date=parseDate(exdAll()[m.id]||''), days=date?daysUntil(date):null, left=tot-learned;
+  const perDay=(days!=null&&days>0&&left)?left/days:0;
+  let state='none';
+  if(date){ state = days<0 ? 'past' : !left ? 'ready' : days===0 ? 'today' : perDay<=1.05 ? 'ok' : perDay<=2.5 ? 'tight' : 'late'; }
+  return {m, mod:m.id, tot, learned, seen, left, date, days, perDay, state, pct:tot?Math.round(100*learned/tot):0};
+}
+function exdRows(){ return exdMods().map(exdRow).sort((a,b)=>(a.date?a.date-0:Infinity)-(b.date?b.date-0:Infinity)); }
+const EXD_LBL = {ready:'Tout est appris', ok:'Dans les temps', tight:'Ça se resserre', late:'En retard', today:"C'est aujourd'hui", past:'Passé', none:''};
+function exdPace(x){ // la phrase qui dit quoi faire, sans détour
+  if(x.state==='ready') return 'Tout est appris : il te reste à réviser.';
+  if(x.state==='past') return 'Date passée.';
+  if(x.state==='today') return plural(x.left,'leçon')+" pas encore apprise"+(x.left>1?'s':'')+" : va droit à l'essentiel.";
+  const n=Math.ceil(x.perDay);
+  if(n>3) return "Tout apprendre d'ici là n'est plus jouable : vise l'essentiel, dans l'ordre ci-dessous.";
+  return n<=1 ? 'Une leçon par jour et tu y es.' : n+' leçons par jour et tu y es.';
+}
+const rushHot = x => x.days!=null && (x.days<=3 || x.perDay>3); // vraiment le dernier moment : l'essentiel passe devant
+function exdNext(){ const r=exdRows().filter(x=>x.date && x.days>=0); return r[0]||null; } // le prochain examen
+function exdBar(x){ return `<span class="exd-bar"><i class="${x.state}" style="width:${x.pct}%"></i></span>`; }
+function exdHomeHTML(){
+  const rows=exdRows(), set=rows.filter(x=>x.date && x.days>=0);
+  if(!set.length) return `<section class="panel stack exd-empty"><div class="section-title" style="margin-bottom:0"><h3>Mes examens</h3></div>
+    <p class="small" style="margin:0">Mets la date de chaque épreuve : l'appli te dira chaque jour si tu es dans les temps, et te sortira un plan express quand ça approche.</p>
+    <button class="btn btn-soft" data-act="exd-open">Mettre mes dates</button></section>`;
+  const li=set.slice(0,5).map(x=>`<button class="exd-row" data-act="exd-mod" data-mod="${x.mod}">
+    <span class="exd-h"><strong>${esc(x.m.short||x.m.name)}</strong><span class="exd-j ${x.state}">${x.days===0?"aujourd'hui":'J-'+x.days}</span></span>
+    ${exdBar(x)}
+    <span class="exd-s"><span>${x.learned}/${x.tot} apprises</span><span class="${x.state}">${esc(EXD_LBL[x.state]||'')}</span></span></button>`).join('');
+  return `<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Où j'en suis</h3><button class="btn btn-ghost" data-act="exd-open">Mes dates</button></div>
+    <div class="exd-list">${li}</div></section>`;
+}
+function rushBanner(){
+  const x=exdNext(); if(!x || x.days>RUSH_SOON) return '';
+  const n=rushBlocks(x).length;
+  return `<section class="panel stack rush-ban ${x.days<=2?'hot':''}">
+    <span class="tag-hl">${x.days===0?"C'est aujourd'hui":x.days===1?"C'est demain":'Dans '+x.days+' jours'}</span>
+    <strong class="rush-t">${esc(x.m.name)}</strong>
+    <p class="small" style="margin:0">${esc(x.state==='ready'?'Tout est appris : révise et garde le rythme.':rushHot(x)?"Va droit à l'essentiel : le plan express le met dans l'ordre.":exdPace(x)+" Le plan express met dans l'ordre ce qui compte le plus.")}</p>
+    <div class="dh-btns"><button class="btn btn-primary" data-act="rush-open" data-mod="${x.mod}">Plan express${n?' · '+n+(n>1?' étapes':' étape'):''}</button>
+      <button class="btn btn-soft" data-act="rush-2" data-mod="${x.mod}">2 minutes, juste ça</button></div></section>`;
+}
+function rushMins(n){ return Math.max(1, Math.round(n*avgSec()/60)); }
+function rushBlocks(x){ // ce qu'il faut faire, dans l'ordre de ce que ça rapporte
+  const mod=x.mod, sc='m:'+mod, chs=modChaps(x.m), out=[], q=chs.length&&isQroc(chs[0].id);
+  const mine=c=>c && !c.tmp && !c.suspended && inScope(c, sc);
+  const errs=errCards().filter(mine);
+  if(errs.length>=3) out.push({k:'err', t:'Reprendre tes erreurs', s:plural(errs.length,'question')+' ratée'+(errs.length>1?'s':'')+' et pas encore rattrapée'+(errs.length>1?'s':''),
+    min:rushMins(errs.length), b:'Les refaire', act:`data-act="err-open" data-mod="${mod}"`});
+  const c=counts(sc), due=c.rev+c.lrn;
+  if(due) out.push({k:'due', t:'Tes cartes en retard', s:plural(due,'carte')+' à revoir aujourd\'hui', min:rushMins(due), b:'Réviser',
+    act:`data-act="start" data-mode="srs" data-scope="${sc}"`});
+  const hot=rushHot(x), todo=chs.filter(ch=>statusOf(ch.id)<2);
+  if(todo.length){
+    const rank=[...todo].sort((a,b)=>((READY[b.id]||0)+(preCan(b.id)?50:0))-((READY[a.id]||0)+(preCan(a.id)?50:0)));
+    const pick=hot?rank.slice(0,3):todo, pre=pick.filter(ch=>preCan(ch.id)), first=pre[0]||pick[0];
+    out.push({k:'todo', t:hot?'Les leçons les plus payantes':plural(todo.length,'leçon')+' pas encore apprise'+(todo.length>1?'s':''),
+      s:(hot?plural(todo.length,'leçon')+" pas apprise"+(todo.length>1?'s':'')+" : commence par celles-là. ":'')+(pre.length?"Une question par objectif, tu n'apprends que ce que tu rates.":"Ouvre-les dans l'ordre de tes cours."),
+      min:Math.min(90, pick.length*8), b:pre.length?'Commencer par « '+esc(first.title)+' »':'Ouvrir « '+esc(first.title)+' »',
+      act:pre.length?`data-act="pre-go" data-id="${first.id}"`:`data-act="chap" data-id="${first.id}"`,
+      more:pick.slice(0,hot?3:6).map(ch=>`<button class="pl-chip" data-act="chap" data-id="${ch.id}">${esc(ch.title)}</button>`).join('')});
+  }
+  if(c.nw) out.push({k:'new', t:q?'Des QROC jamais faites':'Des questions jamais faites', s:plural(c.nw,'question')+' que tu n\'as encore jamais vue'+(c.nw>1?'s':''),
+    min:rushMins(Math.min(c.nw,30)), b:'En faire 20 minutes', act:`data-act="rush-go" data-k="new" data-mod="${mod}"`});
+  const hard=liveCards(sc).filter(isHard).length;
+  if(hard>=3) out.push({k:'hard', t:'Tes cartes difficiles', s:plural(hard,'carte')+' que tu rates souvent', min:rushMins(hard), b:'Les travailler',
+    act:`data-act="start" data-mode="hard" data-scope="${sc}"`});
+  const ref=Object.values(S.cards).filter(c2=>mine(c2) && (c2.syn||c2.tri||c2.exa)).length;
+  if(ref<4 && hot && rushSeedable(mod)) out.push({k:'seed', t:"L'essentiel : syndromes, triades et signes", s:'Les fiches des leçons de la matière, en questions : le meilleur rapport temps-points',
+    min:12, b:'Les sortir et les faire', act:`data-act="rush-seed" data-mod="${mod}"`});
+  if(ref>=4) out.push({k:'ref', t:hot?"L'essentiel : syndromes, triades et signes":'Syndromes, triades et signes de la matière',
+    s:plural(ref,'question')+' de tes fiches'+(hot?" : le meilleur rapport temps-points":''), min:rushMins(Math.min(ref,25)), b:'Les revoir',
+    act:`data-act="rush-go" data-k="ref" data-mod="${mod}"`});
+  const an=modExams(x.m.id).filter(e=>e.kind!=='blanc' && (e.items||[]).length);
+  if(an.length && x.days>=1) out.push({k:'annale', t:'L\'épreuve des années passées', s:esc(an[0].title)+' · '+plural(an[0].items.length,'question'), min:Math.max(10, an[0].items.length*2), b:'La refaire',
+    act:`data-act="exam-open" data-id="${an[0].id}"`});
+  if(x.days>=2 && !hot && (c.rev+c.nw+c.lrn+hard)>=20) out.push({k:'blanc', t:'Un examen blanc', s:'En conditions : chronomètre, note sur 20, résultats par leçon', min:35, b:'Le lancer',
+    act:`data-act="bl-open"`});
+  const ord = hot ? ['err','ref','seed','new','due','todo','hard','annale'] : ['err','due','todo','new','hard','ref','seed','annale','blanc'];
+  return out.sort((a,b)=>ord.indexOf(a.k)-ord.indexOf(b.k));
+}
+function rushSeedable(mod){ // y a-t-il des fiches à sortir pour cette matière ?
+  for(const ch of modChaps(MODS[mod])){ const L=lessonSyns(ch.id).strong, T=lessonTris(ch.id).strong; if(L.length||T.length) return true; }
+  return false; }
+function rushSeed(mod, max){ // sortir les questions des fiches de la matière, même si les leçons ne sont pas encore apprises
+  const ids=[]; let made=0;
+  for(const ch of modChaps(MODS[mod])){
+    for(const sid of lessonSyns(ch.id).strong){ if(ids.length>=max) break; made+=synCardsFor(sid, ch.id); for(const c of Object.values(S.cards)) if(c.syn===sid && !ids.includes(c.id)) ids.push(c.id); }
+    for(const tid of lessonTris(ch.id).strong){ if(ids.length>=max) break; made+=triCardsFor(tid, ch.id); for(const c of Object.values(S.cards)) if(c.tri===tid && !ids.includes(c.id)) ids.push(c.id); }
+    if(ids.length>=max) break; }
+  if(made) saveLocal();
+  return ids.slice(0, max); }
+function rushList(mod, k){ // les questions d'une étape du plan express, même celles en attente
+  const sc='m:'+mod, all=Object.values(S.cards).filter(c=>c&&!c.tmp&&!c.suspended&&inScope(c,sc));
+  const a = k==='new' ? all.filter(c=>c.srs&&c.srs.state==='new') : all.filter(c=>c.syn||c.tri||c.exa);
+  return a.sort((x,y)=>lvlOf(x)-lvlOf(y)||(x.created||0)-(y.created||0)).slice(0,25).map(c=>c.id);
+}
+function rushSheet(){
+  const mod=UI.rushMod, m=MODS[mod]; if(!m) return sheetTop('Plan express')+'<p>Choisis une matière.</p>';
+  const x=exdRow(m), B=rushBlocks(x), tot=B.reduce((a,b)=>a+b.min,0);
+  const when=x.days==null?'':x.days<0?'Date passée':x.days===0?"C'est aujourd'hui":x.days===1?"C'est demain":'Dans '+x.days+' jours';
+  const head=`<section class="panel stack"><div class="stat-grid"><div><b>${x.days!=null&&x.days>=0?'J-'+x.days:'—'}</b><span>${x.date?esc(fmtShort(x.date)):'pas de date'}</span></div>
+     <div><b>${x.learned}/${x.tot}</b><span>leçons apprises</span></div><div><b>${fmtMin(tot)}</b><span>de priorités</span></div></div>
+    <p style="margin:0">${esc(exdPace(x))}</p>
+    ${B.length?`<button class="btn btn-primary btn-lg" ${B[0].act}>${B[0].b}</button>`:''}
+    <button class="btn btn-ghost" data-act="rush-2" data-mod="${mod}">Juste 2 minutes</button></section>`;
+  const list=B.map((b,i)=>`<section class="panel stack rush-b"><div class="rush-h"><span class="rush-n">${i+1}</span><div><strong>${b.t}</strong><p class="small muted" style="margin:0">${b.s}</p></div><span class="rush-m">${fmtMin(b.min)}</span></div>
+    ${b.more?`<div class="pl-items">${b.more}</div>`:''}
+    <button class="btn btn-soft" ${b.act}>${b.b}</button></section>`).join('');
+  return sheetTop(esc(m.short||m.name))+`<p class="small muted">${when}${when?' · ':''}Fais-les dans cet ordre : c'est ce qui rapporte le plus en premier.</p>`+head+
+    (B.length?list:'<section class="panel"><p style="margin:0">Rien d\'urgent dans cette matière : tout est appris et tes cartes sont à jour. Garde le rythme.</p></section>')+
+    `<p class="small muted">Tu peux revenir ici à tout moment : la liste se recalcule avec ce que tu viens de faire.</p>`;
+}
+function exdSheet(){
+  const rows=exdRows();
+  const f=rows.map(x=>`<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>${esc(x.m.name)}</h3>${x.date&&x.days>=0?`<span class="exd-j ${x.state}">J-${x.days}</span>`:''}</div>
+    <label class="field">Date de l'épreuve<input type="date" data-input="exd-set" data-mod="${x.mod}" value="${esc(exdAll()[x.mod]||'')}"></label>
+    ${exdBar(x)}
+    <p class="small" style="margin:0">${x.learned} leçon${x.learned>1?'s':''} apprise${x.learned>1?'s':''} sur ${x.tot}${x.seen>x.learned?` · ${x.seen-x.learned} vue${x.seen-x.learned>1?'s':''} en cours`:''}${x.date?' · '+esc(EXD_LBL[x.state]||''):''}</p>
+    ${x.date&&x.days>=0?`<div class="row"><button class="btn btn-soft" data-act="rush-open" data-mod="${x.mod}">Plan express</button><button class="btn btn-ghost" data-act="mod-open" data-id="${x.mod}">Voir les leçons</button></div>`:''}</section>`).join('');
+  return sheetTop('Mes examens')+`<p class="small muted">Une date par épreuve. L'appli s'en sert pour te dire chaque jour si tu es dans les temps, et pour te sortir un plan express dès que l'examen est à moins de ${RUSH_SOON} jours.</p>`+f+
+    `<p class="small muted">La date la plus proche sert aussi à ton programme de révision.</p><button class="btn btn-soft" data-act="plan-open">Mon programme de révision</button>`;
+}
+
 function orgSheet(){ // toute la leçon en carte mentale : rien n'est coupé, on replie les branches, on zoome
   const id=UI.orgId, c=CH[id], top=sheetTop('Organigramme'); if(!c) return top+'<p>Leçon introuvable.</p>';
   const O=chapObjs(id), L=O.list, n=L.length;
@@ -10216,6 +10376,7 @@ function viewExam(){
    <section class="panel stack d-hero"><span class="tag-hl">Examen blanc</span><strong class="dh-big" style="font-size:1.6rem">En conditions d'examen</strong>
      <p class="muted" style="margin:0">Un sujet tiré de tes cartes : chronomètre, questions à rédiger corrigées point par point, QCM, note sur 20 et résultats par leçon.</p>
      <div class="dh-btns"><button class="btn btn-primary" data-act="bl-open">Nouvel examen blanc</button><button class="btn btn-soft" data-act="plan-open">Mon programme</button></div></section>
+   ${exdHomeHTML()}
    <section class="panel stack d-hero hard-hero"><span class="tag-hl">Mode corsé</span><strong class="dh-big" style="font-size:1.6rem">Plus dur que l'examen</strong>
      <p class="muted" style="margin:0">${HARD_SEC} secondes par question, tes points faibles et les détails d'abord, QCM faux à −0,5, pas de retour en arrière. Si tu tiens ${HARD_BAR}/20 ici, l'épreuve sera du gâteau.</p>
      <div class="dh-btns"><button class="btn btn-primary" data-act="bl-hard-open">Lancer l'entraînement corsé</button></div></section>

@@ -48,6 +48,15 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
 
 ## Cours et examens
 
+- **Mes examens, une date par matière** (`S.prefs.exd`) : sur l'accueil, « Où j'en suis » donne pour chaque
+  épreuve le J-, les leçons apprises et une phrase : « Une leçon par jour et tu y es », « 2 leçons par jour »,
+  ou « tout apprendre d'ici là n'est plus jouable : vise l'essentiel ». La date la plus proche sert aussi
+  de date d'examen au programme de révision. Code : `exdRow`, `exdHomeHTML`, `exdSheet`.
+- **Plan express (dernier moment)** : dès qu'une épreuve est à moins de 10 jours, un bandeau ouvre un plan
+  qui met dans l'ordre ce qui rapporte le plus : tes erreurs, tes cartes en retard, l'essentiel (syndromes,
+  triades et signes de la matière, sortis d'un geste même si les leçons ne sont pas apprises), les questions
+  jamais faites, les leçons les plus payantes, l'annale, l'examen blanc. Chaque étape a sa durée et son
+  bouton. « 2 minutes, juste ça » lance une micro-séance. Code : `rushBlocks`, `rushSheet`, `rushSeed`.
 - **Cours → un cours** : documents de cours (tout type de fichier, gardé sur l'appareil), notes, cartes.
 - **Syndromes dans la leçon** : quand une fiche syndrome apparaît dans une leçon (titre, objectifs ou cours importé),
   elle s'affiche dans la leçon. En sémiologie, ses 3 questions (définition, signes, causes) rejoignent les QROC de la leçon
