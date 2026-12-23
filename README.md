@@ -54,6 +54,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   dès qu'elle est « Vu en cours » (en attente jusqu'à « Appris ») : dans la leçon qui porte son nom s'il y en a une,
   sinon dans celle qui la cite. Ailleurs (matières en QCM), la fiche seule. Une question retirée ne revient pas.
   Code : `lessonSyns`, `synAuto`, `synChapPanel` ; les autres noms d'un syndrome sont dans `SYN_ALIAS`.
+- **Triades dans la leçon** : même principe pour les triades. La leçon où chaque triade est au programme est écrite
+  dans `TRI_CH` ; sinon, elle est reconnue par ce qu'elle évoque dans le titre de la leçon (`TRI_KEYS`), ou citée
+  dans ton cours importé. En sémiologie, ses 2 questions (les 3 éléments, et la triade à reconnaître) rejoignent les
+  QROC de la leçon dès « Vu en cours ». Ailleurs, la fiche seule.
+  Code : `lessonTris`, `triAuto`, `triChapPanel`, `triCardsFor`.
 - **L'examen d'abord** : sur une leçon qui a ses objectifs, « Commencer par l'examen » pose une question par objectif,
   avant de lire : la tienne si tu en as une, sinon celle du cours de la promo qui lui correspond. Les questions sont des
   copies temporaires, rien n'est enregistré. L'écran de fin montre ce que tu sais déjà et ce qu'il reste : tu n'apprends

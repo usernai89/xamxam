@@ -2198,7 +2198,7 @@ function saveCard(c, opts={}){
   S.cards[c.id]=c; saveLocal(); cloudPut('cards/'+c.id, opts.fast?300:700);
 }
 function deleteCard(id){ delete S.cards[id]; S.trash[id]=now(); saveLocal(); cloudDel('cards/'+id); cloudPut('trash'); }
-function setStatus(chapId, s){ S.progress[chapId]={...(S.progress[chapId]||{}), s, t:now()}; saveLocal(); cloudPut('progress'); if(s>=1 && synAuto(chapId)) updateDueDot(); }
+function setStatus(chapId, s){ S.progress[chapId]={...(S.progress[chapId]||{}), s, t:now()}; saveLocal(); cloudPut('progress'); if(s>=1 && (synAuto(chapId)+triAuto(chapId))) updateDueDot(); }
 function seenLesson(id){ if(CH[id] && statusOf(id)===0){ setStatus(id, 1); if(UI.sheetStack.length) paintSheet(true); rerender(); } } // tu ouvres son cours : « Vu en cours »
 function autoMaster(id, v, n, pre){ // 80 % ou plus à tes QCM ou à tes QROC : la leçon passe « Maîtrisé » toute seule
   if(!CH[id] || !(v>=80) || (n!=null && n<3)) return false; const old=statusOf(id); if(old>=3) return false;
@@ -2492,7 +2492,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 104; // à changer avec VERSION dans sw.js
+const APP_VER = 105; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3352,6 +3352,7 @@ function chapterSheet(id){
      <textarea id="noteEdit" data-input="note" data-id="${id}" hidden placeholder="## Définition&#10;- …&#10;**Mot-clé** …" style="min-height:220px${long?';height:60vh':''}">${esc(note)}</textarea>
    </section>
    ${synChapPanel(id)}
+   ${triChapPanel(id)}
    <section class="panel" id="chapCards"><div class="section-title"><h3>Cartes${cards.length?' <span class="small muted">· '+cards.length+'</span>':''}</h3><div class="row" style="gap:4px">${cards.length?`<button class="btn btn-ghost" data-act="share-chap" data-id="${id}">Partager</button>`:''}<button class="btn btn-ghost" data-act="edit-card" data-chap="${id}">${I.plus} Ajouter</button></div></div>
      ${cards.length?`<div class="clist">${cardListGrouped(allCards?cards:cards.slice(0,CARDS_SHOW), cards.some(x=>x.lvl))}</div>${cards.length>CARDS_SHOW+2?`<button class="btn btn-ghost" style="width:100%;margin-top:8px" data-act="chap-cards" data-id="${id}">${allCards?'Réduire la liste':'Voir les '+cards.length+' cartes'}</button>`:''}`:'<p class="muted small">Pas encore de carte pour cette leçon.</p>'}
      ${(()=>{ const nl=clsTodo(id).length; return nl?`<button class="btn btn-soft" style="width:100%;margin-top:8px" data-act="cls-open" data-id="${id}">Classer par niveau de lecture (${plural(nl,'carte')})</button>`:''; })()}
@@ -7638,7 +7639,134 @@ const SYNDROMES = [
  h:"Usage cosmétique prolongé de produits dépigmentants (dermocorticoïdes puissants, hydroquinone, sels de mercure), fréquent au Sénégal, responsable de complications cutanées et générales.",
  s:["Cutanées : vergetures, atrophie, acné, mycoses et infections étendues, retard de cicatrisation, ochronose exogène (taches bleu-noir)", "Générales liées aux corticoïdes : syndrome de Cushing, diabète, HTA, insuffisance surrénale à l'arrêt", "Mercure : néphropathie (syndrome néphrotique), troubles neurologiques"],
  c:["Dermocorticoïdes très puissants (clobétasol), hydroquinone, sels de mercure"],
- k:"Toujours interroger sur la dépigmentation devant une infection cutanée inhabituelle, un Cushing ou un syndrome néphrotique chez une femme. L'arrêt brutal peut révéler une insuffisance surrénale."}
+ k:"Toujours interroger sur la dépigmentation devant une infection cutanée inhabituelle, un Cushing ou un syndrome néphrotique chez une femme. L'arrêt brutal peut révéler une insuffisance surrénale."},
+/* ===== Ajouts ===== */
+{id:'x-acidocetose', sys:'endoc', n:"Acidocétose diabétique",
+ e:"Sans insuline, le sucre n'entre plus dans les cellules : le corps brûle les graisses et fabrique des déchets acides, les corps cétoniques. Le sang devient acide, la personne urine beaucoup, se déshydrate et respire très fort pour évacuer l'acide.",
+ h:"Décompensation aiguë du diabète associant hyperglycémie, cétose et acidose métabolique, par carence profonde en insuline. Diagnostic : glycémie supérieure à 2,5 g/L, cétonurie ou cétonémie positive, pH inférieur à 7,30 et bicarbonates inférieurs à 15 mmol/L.",
+ s:["Syndrome cardinal qui s'aggrave : polyurie, polydipsie, amaigrissement rapide","Nausées, vomissements, douleurs abdominales pseudo-chirurgicales","Dyspnée de Kussmaul (respiration ample en 4 temps), haleine acétonique (odeur de pomme)","Déshydratation globale : pli cutané, yeux creux, soif, hypotension, tachycardie","Troubles de conscience, de l'obnubilation au coma (coma calme, sans signe de localisation)"],
+ c:["Diabète de type 1 révélé par l'acidocétose (fréquent chez l'enfant et le sujet jeune)","Arrêt de l'insuline, volontaire ou par rupture d'approvisionnement","Infection intercurrente : paludisme, pneumopathie, infection urinaire, pied diabétique","Corticoïdes, grossesse, infarctus du myocarde"],
+ k:"Devant tout coma ou toute douleur abdominale chez un diabétique : glycémie capillaire et bandelette urinaire (sucre et acétone) immédiatement."},
+{id:'x-hyperosmolaire', sys:'endoc', n:"Coma hyperosmolaire (hyperglycémie hyperosmolaire)",
+ e:"Le sucre monte très haut et entraîne l'eau dans les urines. La personne se vide de son eau sans faire d'acide : elle devient très déshydratée et de plus en plus somnolente, souvent sans s'en rendre compte.",
+ h:"Décompensation hyperglycémique sans cétose significative, avec déshydratation majeure : glycémie supérieure à 6 g/L, osmolalité plasmatique supérieure à 320 mOsm/kg, pH supérieur à 7,30, cétonurie absente ou faible. Mortalité élevée.",
+ s:["Déshydratation intracellulaire et extracellulaire : soif intense, sécheresse des muqueuses, pli cutané, hypotension","Troubles de conscience progressifs, souvent sur plusieurs jours","Signes neurologiques trompeurs : convulsions, déficit focal régressif","Fièvre, oligurie","Pas de dyspnée de Kussmaul ni d'haleine acétonique"],
+ c:["Diabète de type 2 du sujet âgé, souvent méconnu","Perte d'accès à l'eau : personne grabataire, démence, canicule","Infection, diarrhée, vomissements","Diurétiques, corticoïdes, soluté glucosé"],
+ k:"C'est le diabète de type 2 du sujet âgé qui se déshydrate : beaucoup de sucre, beaucoup d'eau perdue, pas d'acétone."},
+{id:'x-isa', sys:'endoc', n:"Insuffisance surrénale aiguë",
+ e:"Les glandes au-dessus des reins ne fabriquent plus les hormones qui retiennent le sel et tiennent la tension. Le corps perd son sel et son eau : la tension s'effondre, la personne vomit et peut mourir en quelques heures.",
+ h:"Urgence vitale par carence brutale en glucocorticoïdes et minéralocorticoïdes, réalisant un tableau de choc hypovolémique avec hyponatrémie, hyperkaliémie et hypoglycémie. Le traitement est institué avant toute confirmation biologique.",
+ s:["Collapsus ou choc, hypotension majeure ne répondant pas au remplissage seul","Déshydratation extracellulaire, pli cutané, oligurie","Troubles digestifs intenses : vomissements, diarrhée, douleurs abdominales","Confusion, obnubilation, convulsions (hypoglycémie), fièvre","Mélanodermie si l'insuffisance surrénale est périphérique et ancienne"],
+ c:["Arrêt brutal d'une corticothérapie prolongée (la cause la plus fréquente)","Décompensation d'une maladie d'Addison : infection, chirurgie, effort, chaleur","Tuberculose surrénalienne, VIH au stade sida","Hémorragie bilatérale des surrénales : purpura fulminans (syndrome de Waterhouse-Friderichsen), anticoagulants"],
+ k:"Hypotension + vomissements + hyponatrémie avec hyperkaliémie : hydrocortisone en intraveineux et sérum salé isotonique tout de suite, sans attendre le cortisol."},
+{id:'x-crise-thyrotoxique', sys:'endoc', n:"Crise aiguë thyrotoxique",
+ e:"L'hyperthyroïdie s'emballe d'un coup : le cœur s'affole, la température monte très haut et la personne délire. C'est le degré le plus grave de l'hyperthyroïdie.",
+ h:"Exacerbation aiguë et menaçante d'une thyrotoxicose, associant hyperthermie, tachyarythmie, troubles neuropsychiques et défaillance multiviscérale. Diagnostic clinique : les dosages hormonaux ne sont pas plus élevés que dans une thyrotoxicose simple.",
+ s:["Fièvre supérieure à 38,5 °C, sueurs profuses, déshydratation","Tachycardie supérieure à 140/min, fibrillation auriculaire, insuffisance cardiaque à débit élevé","Agitation, délire, convulsions puis coma","Vomissements, diarrhée, ictère, douleurs abdominales","Goitre, exophtalmie, tremblement : les signes de la thyrotoxicose de fond"],
+ c:["Hyperthyroïdie non traitée ou mal traitée, surtout maladie de Basedow","Facteur déclenchant : infection, chirurgie (surtout thyroïdienne), accouchement, traumatisme","Surcharge iodée : produit de contraste, amiodarone","Arrêt brutal des antithyroïdiens de synthèse"],
+ k:"Fièvre + tachyarythmie + confusion chez une personne qui a un goitre : pense à la crise thyrotoxique, c'est un diagnostic clinique et une urgence."},
+{id:'x-coma-myxoedemateux', sys:'endoc', n:"Coma myxœdémateux",
+ e:"Quand la thyroïde ne fabrique plus rien pendant longtemps, tout ralentit : le cœur, la respiration, la température. La personne devient somnolente, froide, puis tombe dans le coma.",
+ h:"Forme extrême de l'hypothyroïdie, associant coma, hypothermie et hypoventilation alvéolaire, souvent chez une personne âgée en hiver ou après un facteur déclenchant. Mortalité élevée malgré le traitement.",
+ s:["Coma calme, aréflexique, sans signe de localisation","Hypothermie, parfois inférieure à 32 °C, sans frisson","Bradycardie, hypotension, épanchement péricardique","Hypoventilation avec hypercapnie, apnées","Infiltration myxœdémateuse : visage bouffi, peau sèche et froide, macroglossie, voix rauque, hyponatrémie"],
+ c:["Hypothyroïdie ancienne non traitée ou arrêt du traitement substitutif","Facteur déclenchant : froid, infection, chirurgie, sédatifs, morphiniques","Thyroïdectomie ou iode radioactif sans substitution","Hypothyroïdie centrale (insuffisance antéhypophysaire)"],
+ k:"Coma + hypothermie + bradycardie, surtout chez une personne âgée : cherche la cicatrice de thyroïdectomie et les signes de myxœdème."},
+{id:'x-sheehan', sys:'endoc', n:"Syndrome de Sheehan",
+ e:"Après un accouchement qui a beaucoup saigné, la petite glande du cerveau qui commande les autres meurt par manque de sang. La montée de lait ne vient pas, les règles ne reviennent pas, et la fatigue s'installe pour toujours.",
+ h:"Nécrose ischémique de l'antéhypophyse après une hémorragie de la délivrance, réalisant une insuffisance antéhypophysaire globale, d'installation parfois retardée de plusieurs années.",
+ s:["Absence de montée laiteuse dans le post-partum (déficit en prolactine) : le premier signe","Aménorrhée définitive, dépilation axillaire et pubienne, atrophie génitale","Asthénie majeure, pâleur « cireuse », dépigmentation des aréoles","Signes d'hypothyroïdie et d'insuffisance surrénale : frilosité, constipation, hypotension, hypoglycémie","Pas de syndrome tumoral, pas de diabète insipide (la posthypophyse est épargnée)"],
+ c:["Hémorragie du post-partum avec choc (cause historique et toujours fréquente)","Autres causes d'insuffisance antéhypophysaire à écarter : adénome, craniopharyngiome, hypophysite, traumatisme crânien, tuberculose","Apoplexie hypophysaire"],
+ k:"Devant une femme qui n'a pas allaité après un accouchement hémorragique et qui n'a plus ses règles : insuffisance antéhypophysaire jusqu'à preuve du contraire."},
+{id:'x-siadh', sys:'meta', n:"Sécrétion inappropriée d'hormone antidiurétique (SIADH)",
+ e:"Le corps garde l'eau alors qu'il n'en a pas besoin : le sang se dilue, le sel du sang baisse. La personne n'a pas soif, ne gonfle pas, mais devient confuse quand le sel descend trop vite.",
+ h:"Hyponatrémie de dilution par excès d'ADH, avec euvolémie clinique : natrémie inférieure à 135 mmol/L, osmolalité plasmatique basse, osmolalité urinaire inadaptée supérieure à 100 mOsm/kg et natriurèse conservée supérieure à 30 mmol/L, sans œdème ni déshydratation, fonctions rénale, surrénale et thyroïdienne normales.",
+ s:["Signes de déshydratation intracellulaire absents : pas de soif, pas de sécheresse","Pas d'œdème, pas de pli cutané : le secteur extracellulaire est normal","Nausées, céphalées, dégoût de l'eau","Confusion, crampes, convulsions et coma si la natrémie chute vite ou sous 120 mmol/L","Urines concentrées, peu abondantes, riches en sodium"],
+ c:["Causes pulmonaires : pneumopathie, tuberculose, cancer bronchique à petites cellules (sécrétion ectopique)","Causes neurologiques : méningite, traumatisme crânien, accident vasculaire cérébral, tumeur","Médicaments : carbamazépine, antidépresseurs, neuroleptiques, chimiothérapies, antidiabétiques","Nausées, douleur et période post-opératoire"],
+ k:"Hyponatrémie sans œdème ni déshydratation, avec des urines concentrées et salées : c'est le SIADH ; la correction doit être lente (pas plus de 10 mmol/L par 24 heures)."},
+{id:'x-diabete-insipide', sys:'endoc', n:"Diabète insipide",
+ e:"L'hormone qui dit au rein de garder l'eau manque, ou le rein ne l'écoute plus. La personne urine des litres d'urine claire comme de l'eau et boit sans arrêt, jour et nuit.",
+ h:"Polyurie hypotonique (diurèse supérieure à 3 L/24 h, densité inférieure à 1005, osmolalité urinaire inférieure à 300 mOsm/kg) par déficit en ADH (central) ou par résistance rénale à l'ADH (néphrogénique), avec polydipsie compensatrice.",
+ s:["Polyurie permanente, nocturne comme diurne, urines claires et inodores","Polydipsie intense, préférence pour l'eau glacée","Déshydratation intracellulaire si l'accès à l'eau est limité : soif, fièvre, troubles de conscience","Chez le nourrisson : refus de téter, fièvre inexpliquée, retard de croissance","Glycémie et glycosurie normales : ce n'est pas un diabète sucré"],
+ c:["Central : traumatisme crânien, chirurgie hypophysaire, tumeur, granulomatose, idiopathique","Néphrogénique : hypercalcémie, hypokaliémie, lithium, néphropathie tubulo-interstitielle, drépanocytose","Héréditaire (rare)","À distinguer de la potomanie, où la soif est primitive"],
+ k:"Devant une polyurie, commence par éliminer le diabète sucré ; ensuite, c'est l'épreuve de restriction hydrique puis le test à la desmopressine qui séparent le central du néphrogénique."},
+{id:'x-tamponnade', sys:'cardio', n:"Tamponnade cardiaque",
+ e:"Du liquide s'accumule autour du cœur et l'empêche de se remplir. Le cœur bat mais ne reçoit plus assez de sang : la tension chute et la personne étouffe.",
+ h:"Compression des cavités cardiaques par un épanchement péricardique, réalisant une adiastolie aiguë avec choc obstructif. C'est une urgence : le drainage péricardique est à la fois diagnostique et thérapeutique.",
+ s:["Triade de Beck : hypotension, turgescence jugulaire, bruits du cœur assourdis","Pouls paradoxal supérieur à 10 mmHg","Dyspnée majeure, orthopnée, polypnée, personne penchée en avant","Tachycardie, oligurie, extrémités froides","Radiographie : cœur en « carafe » ; électrocardiogramme : microvoltage, alternance électrique"],
+ c:["Péricardite tuberculeuse (cause majeure au Sénégal) et péricardite purulente","Péricardite néoplasique : cancer du sein, du poumon, lymphome","Hémopéricarde : traumatisme, dissection aortique, rupture de paroi après infarctus, anticoagulants","Péricardite urémique, viral, post-chirurgie cardiaque"],
+ k:"Hypotension + jugulaires turgescentes + poumons libres : pense tamponnade et demande l'échocardiographie en urgence."},
+{id:'x-caveinf', sys:'cardio', n:"Syndrome cave inférieur",
+ e:"La grosse veine qui ramène le sang des jambes au cœur est bouchée ou comprimée. Le sang stagne en bas : les deux jambes gonflent et des veines apparaissent sur le ventre.",
+ h:"Obstruction de la veine cave inférieure, réalisant une hypertension veineuse sous-jacente avec œdèmes bilatéraux des membres inférieurs et circulation veineuse collatérale de type cave inférieur (flux ascendant).",
+ s:["Œdèmes bilatéraux, blancs, mous, prenant le godet, des pieds à la racine des cuisses","Circulation veineuse collatérale abdominale, à flux ascendant vers le thorax","Lourdeurs et douleurs des deux membres inférieurs, cyanose déclive","Hépatomégalie et ascite si l'obstruction est sus-hépatique","Pas de turgescence jugulaire ni de reflux hépato-jugulaire (ce qui le sépare de l'insuffisance cardiaque droite)"],
+ c:["Thrombose de la veine cave inférieure, souvent extension d'une thrombose ilio-fémorale","Compression tumorale : cancer du rein, du foie, lymphome, fibrose rétropéritonéale","Envahissement tumoral : adénocarcinome rénal à cellules claires","Grossesse et volumineuse masse pelvienne (compression positionnelle)"],
+ k:"Deux jambes gonflées + circulation collatérale abdominale ascendante, sans signe de cœur droit : cherche un obstacle sur la veine cave inférieure."},
+{id:'x-shu', sys:'nephro', n:"Syndrome hémolytique et urémique (SHU)",
+ e:"De petits caillots bouchent les tout petits vaisseaux. Les globules rouges se cassent en passant, les plaquettes sont consommées et les reins s'arrêtent. Chez l'enfant, cela arrive souvent après une diarrhée avec du sang.",
+ h:"Microangiopathie thrombotique associant anémie hémolytique mécanique avec schizocytes, thrombopénie de consommation et insuffisance rénale aiguë, avec test de Coombs négatif.",
+ s:["Pâleur et ictère d'installation rapide (hémolyse), urines foncées","Purpura, ecchymoses (thrombopénie)","Oligurie ou anurie, œdèmes, hypertension artérielle","Prodrome digestif : diarrhée glairo-sanglante 3 à 10 jours avant (forme typique de l'enfant)","Biologie : schizocytes, LDH élevées, haptoglobine effondrée, Coombs négatif, créatinine élevée"],
+ c:["Infection à Escherichia coli producteur de shigatoxine, Shigella dysenteriae (forme typique de l'enfant)","Formes atypiques : anomalies du complément, grossesse et post-partum","Médicaments : ciclosporine, mitomycine, quinine","Infection à VIH, cancers, greffe"],
+ k:"Anémie hémolytique à Coombs négatif + thrombopénie + insuffisance rénale aiguë : c'est une microangiopathie thrombotique, cherche les schizocytes sur le frottis."},
+{id:'x-goodpasture', sys:'nephro', n:"Syndrome pneumo-rénal (syndrome de Goodpasture)",
+ e:"Le système de défense attaque en même temps les reins et les poumons. La personne crache du sang et ses reins s'arrêtent en quelques jours.",
+ h:"Association d'une hémorragie intra-alvéolaire et d'une glomérulonéphrite rapidement progressive. La maladie des anticorps anti-membrane basale glomérulaire (Goodpasture) en est le modèle ; les vascularites à ANCA en sont la cause la plus fréquente.",
+ s:["Hémoptysies, dyspnée, anémie d'installation rapide","Infiltrats alvéolaires bilatéraux à la radiographie du thorax","Insuffisance rénale rapidement progressive, oligurie","Hématurie macroscopique ou microscopique, protéinurie, cylindres hématiques","Signes généraux : fièvre, arthralgies, altération de l'état général (vascularites)"],
+ c:["Maladie des anticorps anti-membrane basale glomérulaire (syndrome de Goodpasture)","Vascularites à ANCA : granulomatose avec polyangéite, polyangéite microscopique","Lupus érythémateux systémique","Purpura rhumatoïde, cryoglobulinémie"],
+ k:"Hémoptysie + insuffisance rénale aiguë avec hématurie : urgence diagnostique, il faut les anticorps (anti-MBG, ANCA) et souvent la biopsie rénale sans attendre."},
+{id:'x-fanconi', sys:'nephro', n:"Syndrome de Fanconi (tubulopathie proximale)",
+ e:"Le premier segment du tube rénal ne récupère plus ce qu'il devrait : le sucre, les acides aminés, le phosphore et les bicarbonates partent dans les urines. Les os se ramollissent et les muscles faiblissent.",
+ h:"Dysfonction globale du tube contourné proximal associant glycosurie normoglycémique, aminoacidurie généralisée, hyperphosphaturie avec hypophosphatémie, acidose tubulaire proximale (type 2), uricosurie et protéinurie tubulaire de bas poids moléculaire.",
+ s:["Polyurie, polydipsie, déshydratation","Faiblesse musculaire, parfois paralysie (hypokaliémie)","Douleurs osseuses, fractures, déformations : ostéomalacie chez l'adulte, rachitisme chez l'enfant","Retard de croissance chez l'enfant","Biologie : glycosurie avec glycémie normale, hypophosphatémie, hypokaliémie, bicarbonates bas"],
+ c:["Héréditaire : cystinose, maladie de Wilson, galactosémie, tyrosinémie","Myélome multiple et autres dysglobulinémies (chaînes légères)","Médicaments et toxiques : ténofovir, cisplatine, aminosides, valproate, plomb, cadmium","Hypovitaminose D, transplantation rénale"],
+ k:"Du sucre dans les urines avec une glycémie normale : pense tubulopathie proximale, et cherche l'hypophosphatémie et l'acidose."},
+{id:'x-hepatorenal', sys:'nephro', n:"Syndrome hépato-rénal",
+ e:"Quand le foie est très malade, les vaisseaux du ventre se dilatent et les reins ne reçoivent plus assez de sang. Les reins sont pourtant sains : ils s'arrêtent parce que le foie va mal.",
+ h:"Insuffisance rénale fonctionnelle survenant sur une cirrhose avec ascite, par vasoconstriction rénale intense secondaire à la vasodilatation splanchnique. Diagnostic d'élimination : pas d'amélioration après 48 heures d'arrêt des diurétiques et de remplissage par albumine, pas de choc, pas de néphrotoxique, protéinurie inférieure à 0,5 g/j, échographie rénale normale.",
+ s:["Cirrhose avec ascite réfractaire, ictère, encéphalopathie","Oligurie progressive, natriurèse effondrée (inférieure à 10 mmol/L)","Créatinine qui monte sans cause évidente, urée élevée","Hypotension artérielle, hyponatrémie de dilution","Sédiment urinaire normal : pas d'hématurie, pas de protéinurie significative"],
+ c:["Infection du liquide d'ascite (péritonite bactérienne spontanée) : le facteur déclenchant le plus classique","Ponction d'ascite abondante sans expansion volémique par albumine","Hémorragie digestive, diurétiques à forte dose","Toute cirrhose évoluée décompensée"],
+ k:"Insuffisance rénale chez une personne cirrhotique avec ascite, urines pauvres en sodium et sédiment normal : élimine d'abord l'infection d'ascite et l'hypovolémie."},
+{id:'x-encephalo-hepatique', sys:'dig', n:"Encéphalopathie hépatique",
+ e:"Le foie ne nettoie plus le sang : les déchets, surtout l'ammoniaque, montent au cerveau. La personne devient confuse, inverse le jour et la nuit, a les mains qui battent, puis s'endort profondément.",
+ h:"Trouble neuropsychique réversible compliquant une insuffisance hépatocellulaire ou un shunt porto-systémique, lié à l'accumulation de substances azotées, dont l'ammoniaque. Classée en 4 stades (West Haven).",
+ s:["Stade 1 : inversion du rythme veille-sommeil, troubles de l'attention, euphorie ou irritabilité","Stade 2 : astérixis (flapping tremor), désorientation, comportement inadapté, dysarthrie","Stade 3 : confusion marquée, somnolence mais réveillable, hypertonie","Stade 4 : coma, souvent calme, sans signe de localisation","Foetor hepaticus, signes d'insuffisance hépatocellulaire et d'hypertension portale"],
+ c:["Facteurs déclenchants : hémorragie digestive, infection, constipation, excès protéique","Médicaments : sédatifs, benzodiazépines, diurétiques, dérivés morphiniques","Troubles ioniques : hypokaliémie, alcalose, hyponatrémie","Shunt porto-cave chirurgical ou TIPS, carcinome hépatocellulaire, thrombose porte"],
+ k:"Un astérixis chez une personne cirrhotique : cherche le facteur déclenchant (saignement, infection, médicament, constipation) avant tout."},
+{id:'x-mallory-weiss', sys:'dig', n:"Syndrome de Mallory-Weiss",
+ e:"À force de vomir, la muqueuse se déchire là où l'œsophage rejoint l'estomac. Le sang apparaît après les premiers vomissements, pas avant.",
+ h:"Déchirure longitudinale de la muqueuse du cardia ou du bas œsophage provoquée par des efforts de vomissement, responsable d'une hémorragie digestive haute le plus souvent spontanément résolutive.",
+ s:["Vomissements alimentaires d'abord, puis hématémèse : la chronologie est caractéristique","Hématémèse de sang rouge, souvent peu abondante, parfois méléna","Douleur épigastrique ou rétrosternale","Retentissement hémodynamique rare mais possible si la déchirure est profonde","Endoscopie : déchirure linéaire unique du cardia, diagnostic de certitude"],
+ c:["Vomissements répétés : alcoolisation aiguë, grossesse, gastro-entérite, chimiothérapie","Efforts de toux, de hoquet, convulsions","Hernie hiatale favorisante","Endoscopie digestive haute elle-même (rare)"],
+ k:"« D'abord je vomis, ensuite je vomis du sang » : c'est le Mallory-Weiss ; si le sang vient d'emblée, cherche plutôt des varices ou un ulcère."},
+{id:'x-oesophagien', sys:'dig', n:"Syndrome œsophagien",
+ e:"L'œsophage ne laisse plus bien passer : la personne sent les aliments bloquer derrière le sternum, régurgite ce qu'elle vient d'avaler et peut avoir mal en avalant.",
+ h:"Association de la dysphagie, des régurgitations et des douleurs œsophagiennes, traduisant une atteinte organique ou motrice de l'œsophage. Toute dysphagie organique impose une endoscopie.",
+ s:["Dysphagie : d'abord aux solides puis aux liquides dans les causes organiques, capricieuse et paradoxale dans les troubles moteurs","Régurgitations d'aliments non digérés, non acides, parfois nocturnes","Douleur rétrosternale à la déglutition (odynophagie) ou spontanée","Hypersialorrhée, hoquet, toux à la déglutition (fausses routes)","Amaigrissement et altération de l'état général : signe d'alarme (cancer)"],
+ c:["Cancer de l'œsophage (dysphagie progressive et amaigrissement chez un homme alcoolo-tabagique)","Sténose peptique, œsophagite caustique ou médicamenteuse, anneau et diverticule","Achalasie et autres troubles moteurs, sclérodermie","Compression extrinsèque : goitre plongeant, tumeur médiastinale, cardiomégalie"],
+ k:"Une dysphagie n'est jamais banale : chez l'adulte, elle impose une endoscopie œso-gastro-duodénale, même si elle semble ancienne."},
+{id:'x-plummer-vinson', sys:'dig', n:"Syndrome de Plummer-Vinson (Kelly-Paterson)",
+ e:"Un manque de fer ancien abîme la muqueuse de la bouche et du haut de l'œsophage : une petite membrane se forme et gêne l'avalement, avec une langue lisse et des ongles creux.",
+ h:"Association d'une dysphagie haute par anneau ou membrane œsophagienne, d'une anémie ferriprive chronique et d'une glossite atrophique. Considéré comme un état précancéreux de l'œsophage cervical.",
+ s:["Dysphagie haute, cervicale, intermittente, aux solides","Anémie ferriprive : pâleur, asthénie, dyspnée d'effort, microcytose hypochrome, ferritine basse","Glossite : langue rouge, lisse, dépapillée, brûlante","Koïlonychie (ongles creux, cassants), perlèche, chéilite","Fibroscopie ou transit : membrane de l'œsophage cervical"],
+ c:["Carence martiale chronique : règles abondantes, parasitoses digestives (ankylostomose, bilharziose), saignement digestif occulte","Carence d'apport, malabsorption, gastrite atrophique","Terrain : femme d'âge moyen"],
+ k:"Dysphagie + anémie ferriprive + langue lisse : pense Plummer-Vinson, et surveille l'œsophage (risque de cancer)."},
+{id:'x-buddchiari', sys:'dig', n:"Syndrome de Budd-Chiari",
+ e:"Les veines qui sortent le sang du foie se bouchent. Le sang reste coincé dans le foie : il gonfle, devient douloureux, et le ventre se remplit d'eau.",
+ h:"Obstruction du drainage veineux hépatique, des veines sus-hépatiques à la veine cave inférieure, réalisant une hypertension portale post-sinusoïdale avec ascite riche en protéines.",
+ s:["Triade : douleur de l'hypochondre droit, hépatomégalie, ascite","Ascite abondante et réfractaire, riche en protéines (supérieure à 25 g/L)","Circulation veineuse collatérale abdominale, œdèmes des membres inférieurs si la cave est atteinte","Forme aiguë : hépatite ischémique, insuffisance hépatique, ictère","Forme chronique : hypertension portale, varices œsophagiennes, hypertrophie du lobe caudé à l'imagerie"],
+ c:["États prothrombotiques : syndrome myéloprolifératif, mutation JAK2, hémoglobinurie paroxystique nocturne","Grossesse, post-partum, contraception œstroprogestative","Compression ou envahissement tumoral : carcinome hépatocellulaire, cancer du rein","Infections et causes locales : abcès, kyste hydatique, membrane de la veine cave"],
+ k:"Ascite douloureuse avec grosse hépatomégalie : demande un écho-Doppler des veines sus-hépatiques avant de conclure à une cirrhose."},
+{id:'x-sjogren', sys:'rhumato', n:"Syndrome de Gougerot-Sjögren",
+ e:"Le système de défense attaque les glandes qui fabriquent la salive et les larmes. La bouche et les yeux deviennent secs, et les articulations font mal.",
+ h:"Exocrinopathie auto-immune associant un syndrome sec oculaire et buccal, des manifestations systémiques et des anticorps anti-SSA ou anti-SSB. Primitif, ou secondaire à une autre connectivite.",
+ s:["Xérostomie : bouche sèche, difficulté à avaler les aliments secs, caries multiples, langue dépapillée","Xérophtalmie : sensation de sable dans les yeux, test de Schirmer inférieur à 5 mm en 5 minutes","Hypertrophie des glandes parotides, souvent bilatérale et récidivante","Arthralgies ou arthrites non érosives des petites articulations, phénomène de Raynaud, asthénie","Atteintes systémiques : neuropathie, néphropathie tubulo-interstitielle, pneumopathie, risque de lymphome"],
+ c:["Forme primitive (maladie auto-immune isolée), surtout chez la femme après 40 ans","Secondaire : polyarthrite rhumatoïde, lupus, sclérodermie","À distinguer des autres causes de sécheresse : médicaments anticholinergiques, radiothérapie, VIH, sarcoïdose, diabète"],
+ k:"Bouche sèche + yeux secs + arthralgies : cherche les anticorps anti-SSA et anti-SSB ; le risque à long terme est le lymphome."},
+{id:'x-canal-lombaire', sys:'rhumato', n:"Syndrome du canal lombaire étroit",
+ e:"Le tunnel où passent les nerfs des jambes est trop serré. Debout et à la marche, les jambes deviennent lourdes et fourmillent ; il faut s'asseoir ou se pencher en avant pour que ça passe.",
+ h:"Rétrécissement du canal rachidien lombaire responsable d'une claudication radiculaire intermittente, soulagée par la flexion du tronc, chez une personne âgée. À distinguer de la claudication vasculaire.",
+ s:["Claudication radiculaire : douleurs, paresthésies ou lourdeur des deux jambes après un périmètre de marche fixe","Soulagement en position penchée en avant, assise ou accroupie (« signe du caddie »)","Périmètre de marche allongé en montée ou à vélo (tronc fléchi)","Examen souvent normal au repos ; réflexes et force à réévaluer après effort","Pouls périphériques présents : c'est ce qui l'oppose à l'artérite"],
+ c:["Arthrose : hypertrophie des articulaires postérieures et du ligament jaune, discopathie","Spondylolisthésis dégénératif","Canal constitutionnellement étroit","Autres : maladie de Paget, séquelle de fracture, tumeur"],
+ k:"Deux jambes qui lâchent à la marche et qui vont mieux penché en avant, avec des pouls bien perçus : c'est le canal lombaire étroit, pas l'artérite."}
 ];
 const SYN_BY = {}; SYNDROMES.forEach(x=>{ SYN_BY[x.id]=x; });
 
@@ -7713,7 +7841,13 @@ const synHay = s => ' '+synToks(s).join(' ')+' ';
 const SYN_ALIAS = {anemique:['anémie'], hemolytique:['hémolyse'], tumoralhemato:['adénopathie','splénomégalie'], ascite:['ascite'], 'x-comateux':['coma'], myasthenique:['myasthénie'],
   nephrotique:['syndrome glomérulaire'], nephritique:['syndrome glomérulaire'], gnrp:['syndrome glomérulaire'], hematurierec:['syndrome glomérulaire'],
   addison:['hypocorticisme','insuffisance surrénale'], hypoglycemie:['hypoglycémie'], insufantehypo:['antéhypophyse'],
-  'x-hyperkaliemie':['trouble ionique'], 'x-hypokaliemie':['trouble ionique'], 'x-hyponatremie':['trouble ionique'], 'x-hypernatremie':['trouble ionique']}; // titres de leçons qui nomment le syndrome autrement
+  'x-hyperkaliemie':['trouble ionique'], 'x-hypokaliemie':['trouble ionique'], 'x-hyponatremie':['trouble ionique'], 'x-hypernatremie':['trouble ionique'],
+  'x-acidocetose':['hyperglycémie'], 'x-hyperosmolaire':['hyperglycémie'], 'x-isa':['hypocorticisme','insuffisance surrénale'], 'x-crise-thyrotoxique':['hyperthyroïdie'],
+  'x-coma-myxoedemateux':['hypothyroïdie'], 'x-sheehan':['antéhypophyse'], 'x-siadh':['trouble ionique','hyponatrémie'], 'x-diabete-insipide':['polyurie'],
+  'x-tamponnade':['syndrome péricardique'], 'x-caveinf':['artères et des veines'], 'x-shu':['insuffisance rénale aiguë'], 'x-goodpasture':['syndrome glomérulaire'],
+  'x-fanconi':['néphropathie tubulo-interstitielle'], 'x-hepatorenal':['ascite'], 'x-encephalo-hepatique':['insuffisance hépatocellulaire','hépatomégalie'],
+  'x-mallory-weiss':['hémorragie digestive'], 'x-oesophagien':['dysphagie'], 'x-plummer-vinson':['dysphagie','anémie'], 'x-buddchiari':['hypertension portale'],
+  'x-sjogren':['arthrite'], 'x-canal-lombaire':['sciatique','lombalgie','rachidien']}; // titres de leçons qui nomment le syndrome autrement
 const SYN_KEYS = {}; // all : cherchées dans le titre et les objectifs ; txt : les plus sûres, cherchées dans le cours
 for(const x of SYNDROMES){
   const mt=synToks(x.n.replace(/\s*\([^)]*\)/g,'')), all=[mt], txt=[mt], q=mt.slice(0,-1);
@@ -7891,13 +8025,7 @@ UI.tri={view:'fiches', sys:'all', sn:false, q:''};
 function triMatch(x){ const u=UI.tri; if(u.sys!=='all' && x.sys!==u.sys) return false; if(u.sn && !x.sn) return false; const q=fold(u.q.trim()); if(!q) return true;
   return fold(x.n+' '+x.t.join(' ')+' '+x.m+' '+x.k).includes(q); }
 function triHas(id){ return Object.values(S.cards).some(c=>c.tri===id); }
-function triAdd(id){
-  const x=TRI_BY[id]; if(!x||triHas(id)) return 0;
-  [ {front:'**'+x.n+'**\nQuels sont ses 3 éléments ?', back:x.t.map(s=>'- '+s).join('\n')+'\n\n**Évoque :** '+x.m, hint:''},
-    {front:'Quelle triade associe :\n'+x.t.map(s=>'- '+s).join('\n'), back:'**'+x.n+'**\n\n'+x.m, hint:x.k}
-  ].forEach(f=>saveCard(newCard({...f, type:'qa', tri:id})));
-  return 2;
-}
+function triAdd(id){ return triCardsFor(id, ''); } // mêmes cartes que depuis la leçon
 function triFiche(x){
   const has=triHas(x.id);
   return `<details class="syn" data-tri="${x.id}" ${UI.triOpen===x.id?'open':''}><summary><span>${esc(x.n)}${x.sn?' <span class="badge sn">Sénégal</span>':''}</span>${I.chev}</summary><div class="syn-body">
@@ -7939,6 +8067,78 @@ function triSheet(){
    </div>
    <div id="triList" class="stack">${triList()}</div>`;
 }
+
+// ---------- Triades dans les leçons ----------
+const TRI_CH = { // la ou les leçons où la triade est au programme
+ 'neuro-trepied-meninge':['neuro-5'], 'infect-meningite':['neuro-5'], 'infect-purpura-fulminans':['neuro-5'], 'neuro-encephalite':['neuro-5','neuro-6'],
+ 'neuro-htic':['neuro-4'], 'neuro-cushing':['neuro-4'], 'neuro-foster-kennedy':['neuro-4'],
+ 'neuro-parkinson':['neuro-9'], 'neuro-hakim':['neuro-8'], 'neuro-charcot-sep':['neuro-8'],
+ 'neuro-wernicke':['neuro-6'], 'neuro-korsakoff':['neuro-6'], 'neuro-horner':['neuro-3'], 'orl-meniere':['neuro-3'],
+ 'cardio-beck':['cardio-5'], 'cardio-virchow':['cardio-1'], 'cardio-ra':['cardio-4'], 'cardio-dissection':['cardio-12'],
+ 'cardio-aaa':['cardio-1'], 'cardio-leriche':['cardio-1'], 'cardio-raynaud':['cardio-1'], 'cardio-ep':['cardio-12','cardio-1'],
+ 'cardio-lethale':['cardio-6'], 'pneumo-embolie-graisseuse':['cardio-6'],
+ 'dig-charcot':['dig-7'], 'dig-courvoisier':['dig-7'], 'infect-weil':['dig-7'], 'dig-budd-chiari':['dig-4'], 'dig-hemochromatose':['dig-5'],
+ 'dig-plummer':['dig-1','hemsemio-2'], 'dig-zollinger':['dig-1'], 'dig-pancreatite-chronique':['dig-2'], 'dig-saint':['dig-1'],
+ 'dig-dieulafoy':['dig-3'], 'dig-sandblom':['dig-6'], 'dig-whipple':['endoc-6'],
+ 'hemato-insuff-medullaire':['hemsemio-2'], 'hemato-drepano':['hemsemio-2'], 'hemato-hodgkin':['hemsemio-1'],
+ 'hemato-felty':['hemsemio-3','rhumato-3'], 'hemato-shu':['nephro-8'],
+ 'nephro-nephritique':['nephro-5'], 'nephro-cancer-rein':['nephro-3'], 'nephro-pna':['nephro-6'], 'nephro-alport':['nephro-3'],
+ 'endoc-diabete':['endoc-6'], 'endoc-pheo':['endoc-8'], 'endoc-basedow':['endoc-1'], 'endoc-conn':['cardio-7','gen-5'],
+ 'infect-aeg':['gen-6'], 'infect-rougeole':['gen-4'], 'infect-palu':['parasito-5'], 'infect-katayama':['parasito-19'],
+ 'infect-fontan':['parasito-22'], 'infect-loffler':['parasito-7'], 'infect-kala-azar':['parasito-2'],
+ 'infect-onchocercose':['parasito-13'], 'infect-sabin':['parasito-6'],
+ 'rhumato-sjogren':['rhumato-3'], 'rhumato-behcet':['rhumato-3'], 'infect-pott':['rhumato-3'],
+ 'rhumato-odonoghue':['rhumato-2'], 'rhumato-coude':['rhumato-2'] };
+const TRI_KEYS = {}; // ce que la triade évoque : cherché dans le titre de la leçon et, plus prudemment, dans ton cours
+for(const x of TRIADES){
+  const keys=[], dis=String(x.m||'').split(/[(:;,]/)[0].trim(), k1=synToks(dis);
+  if(dis.length>=7 && k1.length) keys.push(k1);
+  const mt=synToks(x.n.replace(/\s*\([^)]*\)/g,'')); let k2=mt.slice(1);
+  if(/^(de|du|d|des)$/.test(k2[0]||'')) k2=k2.slice(1);
+  if(/^(la|le|l)$/.test(k2[0]||'')) k2=k2.slice(1);
+  if(k2.join(' ').length>=7) keys.push(k2);
+  TRI_KEYS[x.id]=[...new Set(keys.map(k=>' '+k.join(' ')+' '))];
+}
+function lessonTris(id){ // {strong, weak} : au programme de la leçon, ou seulement citée dans ton cours
+  const c=CH[id]; if(!c) return {strong:[], weak:[]};
+  const head=synHay(c.title), note=(S.notes[id]||{}).text||'', body=note?synHay(note):'', strong=[], weak=[];
+  for(const x of TRIADES){ const at=TRI_CH[x.id]||[];
+    if(at.includes(id) || TRI_KEYS[x.id].some(k=>head.includes(k))) strong.push(x.id);
+    else if(!at.length && body && TRI_KEYS[x.id].some(k=>body.includes(k))) weak.push(x.id); }
+  return {strong, weak}; }
+function triHome(tid, id){ // la leçon qui reçoit ses 2 questions : la leçon de sémiologie où elle est au programme, de la même année
+  const L=(TRI_CH[tid]||[]).filter(c=>CH[c]&&isQroc(c)); if(L.includes(id)) return id;
+  const lv=(MODS[CH[id].mod]||{}).lvl, same=L.filter(c=>(MODS[CH[c].mod]||{}).lvl===lv);
+  return same[0]||id; }
+function triCardsFor(tid, chap){ // ses 2 questions ; déjà ajoutées depuis les fiches : elles rejoignent la leçon
+  const x=TRI_BY[tid]; if(!x) return 0; const have=Object.values(S.cards).filter(c=>c.tri===tid);
+  if(have.length){ if(chap) for(const c of have) if(!c.chap){ c.chap=chap; saveCard(c); } return 0; }
+  const li=x.t.map(t=>'- '+t).join('\n'); let n=0;
+  [ {front:'**'+x.n+'**\nQuels sont ses 3 éléments ?', back:li+'\n\nÉvoque : '+x.m, hint:''},
+    {front:'Quelle triade associe :\n'+li, back:'**'+x.n+'**\n\n'+x.m, hint:x.k}
+  ].forEach((f,k)=>{ const cid='tri-'+tid+'-'+(k+1); if(S.cards[cid] || S.trash[cid]) return; saveCard(newCard({...f, id:cid, type:'qa', tri:tid, chap:chap||''})); n++; });
+  return n; }
+function triAuto(id){ // une leçon de sémiologie vue en cours : les triades à son programme y ajoutent leurs questions
+  if(!CH[id] || !isQroc(id) || statusOf(id)<1) return 0; let n=0;
+  for(const tid of lessonTris(id).strong) if(triHome(tid, id)===id) n+=triCardsFor(tid, id);
+  return n; }
+function triSweep(){ let n=0; for(const id of Object.keys(S.progress)) if(CH[id] && statusOf(id)>=1) n+=triAuto(id); return n; }
+function triChapPanel(id){
+  const {strong, weak}=lessonTris(id), all=[...strong, ...weak]; if(!all.length) return '';
+  const sem=isQroc(id), st=statusOf(id);
+  const fiche=tid=>{ const x=TRI_BY[tid], at=(Object.values(S.cards).find(c=>c.tri===tid && c.chap && CH[c.chap])||{}).chap, home=sem?triHome(tid,id):'';
+    const where=!sem||at===id?'':at?`<button class="btn btn-ghost" data-act="chap" data-id="${at}">Ses questions sont dans « ${esc(CH[at].title)} »</button>`
+      :home&&home!==id?`<button class="btn btn-ghost" data-act="chap" data-id="${home}">Ses questions iront dans « ${esc(CH[home].title)} »</button>`:'';
+    return `<details class="syn" data-tri="${x.id}"><summary><span>${esc(x.n)}${x.sn?' <span class="badge sn">Sénégal</span>':''}</span>${I.chev}</summary><div class="syn-body">
+      <ol class="tri-ol">${x.t.map(t=>'<li>'+esc(t)+'</li>').join('')}</ol>
+      <p><strong>Évoque :</strong> ${esc(x.m)}</p>
+      <p class="syn-key"><strong>À retenir.</strong> ${esc(x.k)}</p>${where}</div></details>`; };
+  const mine=Object.values(S.cards).filter(c=>c.tri && c.chap===id && all.includes(c.tri)).length;
+  const later=sem && st<1 && strong.some(tid=>triHome(tid,id)===id && !Object.values(S.cards).some(c=>c.tri===tid));
+  const lead=mine?`${plural(mine,'question')} de ces triades ${mine>1?'sont':'est'} dans tes QROC de cette leçon.`:later?"Leurs questions rejoignent tes QROC de cette leçon dès qu'elle est « Vu en cours »." : '';
+  return `<section class="panel stack" id="chapTri"><div class="section-title" style="margin-bottom:0"><h3>Triades</h3><span class="small muted">${plural(all.length,'triade')}</span></div>
+    ${lead?`<p class="small" style="margin:0">${lead}</p>`:''}${strong.map(fiche).join('')}${weak.length?`<p class="small muted" style="margin:0">Citées dans ton cours</p>${weak.map(fiche).join('')}`:''}
+    <p class="small muted" style="margin:0">Trois éléments à retenir ensemble : c'est le cours de ton professeur qui fait foi.</p></section>`; }
 
 // ---------- Examen clinique : signes et manœuvres ----------
 const EXA_SYS = {gen:'Examen général et peau', cardio:'Cœur et vaisseaux', pneumo:'Poumons et plèvre', dig:'Abdomen et foie', hemato:'Ganglions et rate', neuro:'Neurologie', endoc:'Endocrinologie', nephro:'Reins et voies urinaires', rhumato:'Appareil locomoteur'};
@@ -8144,7 +8344,7 @@ const EXAMENS = [
  r:"Le malade oscille et tombe, ou doit écarter les pieds, quand il ferme les yeux.",
  v:"Romberg vestibulaire : déviation latéralisée du corps, aggravée par la fermeture des yeux, du côté de l'oreille atteinte (avec déviation lente et retardée des index). Romberg proprioceptif : chute dans tous les sens dès la fermeture des yeux, par atteinte de la sensibilité profonde (cordons postérieurs de la moelle, neuropathie).",
  p:"Dans le syndrome cérébelleux, l'instabilité existe déjà les yeux ouverts et n'est pas aggravée par leur fermeture."},
-{id:"cervelet", sys:"neuro", k:"m", n:"Épreuves doigt-nez et talon-genou", ch:["neuro-9"],
+{id:"cervelet", sys:"neuro", k:"m", n:"Épreuves doigt-nez et talon-genou", ch:["neuro-8"],
  t:["Doigt-nez : bras tendu sur le côté, le malade vient toucher le bout de son nez avec l'index, lentement puis vite.","Talon-genou : malade couché, il pose le talon sur le genou opposé puis le fait glisser le long du tibia.","Marionnettes : il fait tourner rapidement ses mains (pronation-supination)."],
  r:"Le geste dépasse le but (dysmétrie), se décompose, tremble en approchant du but ; les marionnettes sont lentes et maladroites (adiadococinésie).",
  v:"Syndrome cérébelleux, du même côté que la lésion du cervelet."},
@@ -8183,12 +8383,12 @@ const EXAMENS = [
  t:["Regarder le malade de face, de profil, et d'en haut (debout derrière lui, en regardant par-dessus son front)."],
  r:"Œil qui fait saillie hors de l'orbite, souvent avec une rétraction de la paupière supérieure (blanc visible au-dessus de l'iris).",
  v:"Bilatérale : orbitopathie de la maladie de Basedow. Unilatérale : penser aussi à une tumeur de l'orbite."},
-{id:"chvostek", sys:"endoc", k:"m", n:"Signe de Chvostek", ch:["endoc-3","gen-5"],
+{id:"chvostek", sys:"endoc", k:"m", n:"Signe de Chvostek", ch:["endoc-5","gen-5"],
  t:["Percuter avec le marteau à réflexes (ou le doigt) la joue, au milieu de la ligne qui va du lobe de l'oreille à la commissure des lèvres (trajet du nerf facial)."],
  r:"Contraction brève de la lèvre supérieure, parfois de l'aile du nez et de la paupière, du même côté.",
  v:"Hyperexcitabilité neuromusculaire (tétanie) : hypocalcémie, hypomagnésémie, alcalose.",
  p:"Il existe chez une partie des sujets normaux : il a moins de valeur que le signe de Trousseau."},
-{id:"trousseau", sys:"endoc", k:"m", n:"Signe de Trousseau", ch:["endoc-3","gen-5"],
+{id:"trousseau", sys:"endoc", k:"m", n:"Signe de Trousseau", ch:["endoc-5","gen-5"],
  t:["Gonfler le brassard du tensiomètre au bras au-dessus de la pression systolique et le laisser 2 à 3 minutes."],
  r:"Contracture de la main « en main d'accoucheur » : doigts tendus et serrés, pouce collé, poignet fléchi.",
  v:"Tétanie : hypocalcémie surtout, hypomagnésémie, alcalose."},
@@ -8270,7 +8470,181 @@ const EXAMENS = [
 {id:"squeeze", sys:"rhumato", k:"m", n:"Squeeze test", ch:["rhumato-2","rhumato-3"],
  t:["Presser transversalement l'avant-pied en appuyant de part et d'autre des métatarso-phalangiennes, du 1er au 5e orteil (ou des métacarpo-phalangiennes à la main)."],
  r:"La pression provoque une douleur.",
- v:"Souffrance des MTP ou des MCP : rhumatisme inflammatoire, surtout polyarthrite rhumatoïde."}
+ v:"Souffrance des MTP ou des MCP : rhumatisme inflammatoire, surtout polyarthrite rhumatoïde."},
+// ----- Signes à nom propre (ajoutés) -----
+{id:"hoffmann", sys:"neuro", k:"m", n:"Signe de Hoffmann", ch:["neuro-2","neuro-1"],
+ t:["Tenir la main, paume vers le bas, doigts relâchés.","Pincer puis relâcher brusquement l'ongle du majeur (flexion forcée de la 3e phalange)."],
+ nl:"Aucun mouvement des autres doigts.",
+ r:"Flexion brusque du pouce et de l'index, parfois des autres doigts.",
+ v:"Syndrome pyramidal au membre supérieur : c'est l'équivalent du signe de Babinski en haut.",
+ p:"Peut exister sans maladie chez une personne très hyperréflexique : il ne compte que s'il est net, asymétrique ou associé aux autres signes pyramidaux."},
+{id:"lhermitte", sys:"neuro", k:"s", n:"Signe de Lhermitte", ch:["neuro-7"],
+ t:["Demander de fléchir vivement la tête en avant, menton vers la poitrine.","Demander ce que ça déclenche."],
+ r:"Décharge électrique qui descend le long du rachis, parfois jusque dans les membres.",
+ v:"Souffrance des cordons postérieurs de la moelle cervicale : compression médullaire, sclérose en plaques, myélopathie cervicarthrosique, carence en vitamine B12.",
+ p:"C'est un signe fonctionnel, raconté par la personne : il ne se voit pas. Il signe le niveau cervical."},
+{id:"stewart", sys:"neuro", k:"m", n:"Épreuve de Stewart-Holmes", ch:["neuro-8"],
+ t:["Demander de fléchir le coude contre ta résistance, poing fermé.","Lâcher brusquement l'avant-bras."],
+ nl:"Le mouvement est freiné aussitôt par les muscles antagonistes.",
+ r:"L'avant-bras part et vient frapper l'épaule : le freinage manque (absence de rebond).",
+ v:"Syndrome cérébelleux (asynergie) : la coordination entre agonistes et antagonistes est perdue.",
+ p:"Protéger l'épaule et le visage avec ta main libre avant de lâcher."},
+{id:"pmfoix", sys:"neuro", k:"m", n:"Manœuvre de Pierre Marie et Foix", ch:["neuro-6"],
+ t:["Chez une personne dans le coma, appuyer fortement derrière les branches montantes de la mandibule, sous les oreilles.","Regarder la grimace et les mouvements des quatre membres."],
+ r:"Grimace asymétrique, ou réaction d'un seul côté du corps (l'autre ne bouge pas).",
+ v:"Déficit moteur localisé chez une personne dans le coma : hémiplégie, paralysie faciale centrale.",
+ p:"C'est la façon de chercher une asymétrie motrice quand la personne ne peut pas obéir à un ordre."},
+{id:"cheyne", sys:"neuro", k:"s", n:"Respiration de Cheyne-Stokes", ch:["neuro-6","cardio-9"],
+ t:["Observer la respiration pendant au moins une minute, sans le dire à la personne."],
+ r:"Cycles réguliers : la respiration s'amplifie, puis diminue, puis s'arrête quelques secondes (apnée), et le cycle recommence.",
+ v:"Souffrance diencéphalique ou hémisphérique bilatérale (coma, accident vasculaire cérébral), insuffisance cardiaque sévère.",
+ p:"À ne pas confondre avec la respiration de Kussmaul (4 temps réguliers, acidose) ni avec les gasps de l'agonie."},
+{id:"kussmaulresp", sys:"neuro", k:"s", n:"Respiration de Kussmaul", ch:["endoc-6","gen-5"],
+ t:["Observer la respiration et compter la fréquence."],
+ r:"Respiration ample, profonde et bruyante, en 4 temps : inspiration, pause, expiration, pause.",
+ v:"Acidose métabolique : acidocétose diabétique, insuffisance rénale, intoxication (le poumon tente d'éliminer le CO2 pour compenser).",
+ p:"Une odeur acétonique de l'haleine et une déshydratation orientent vers l'acidocétose diabétique."},
+{id:"nystagmus", sys:"neuro", k:"m", n:"Recherche du nystagmus", ch:["neuro-3","neuro-8"],
+ t:["Faire suivre ton doigt du regard, lentement, dans les quatre directions, sans dépasser 30 degrés.","Noter le sens de la secousse rapide, et si la secousse change avec la direction du regard."],
+ nl:"Aucune secousse, ou quelques secousses d'épuisement dans le regard extrême.",
+ r:"Secousses rythmées des yeux : une phase lente et une phase rapide qui donne son nom au sens du nystagmus.",
+ v:"Horizonto-rotatoire, qui bat du côté sain, inhibé par la fixation : atteinte vestibulaire périphérique. Vertical, multidirectionnel, non inhibé par la fixation : atteinte centrale (tronc cérébral, cervelet).",
+ p:"Toujours noter ce qui se passe à la fixation : c'est ce qui sépare le périphérique du central."},
+{id:"poulsparadoxal", sys:"cardio", k:"m", n:"Pouls paradoxal (de Kussmaul)", ch:["cardio-5"],
+ t:["Gonfler le brassard au-dessus de la pression systolique, puis dégonfler très lentement.","Noter la pression où les bruits apparaissent seulement à l'expiration, puis celle où ils s'entendent à tous les temps.","Faire la différence entre les deux."],
+ nl:"Différence inférieure à 10 mmHg.",
+ r:"Chute de la pression systolique de plus de 10 mmHg à l'inspiration ; au doigt, le pouls s'affaiblit ou disparaît à l'inspiration.",
+ v:"Tamponnade, péricardite constrictive, asthme aigu grave, embolie pulmonaire massive.",
+ p:"Le nom trompe : ce n'est pas un paradoxe, c'est l'exagération d'un phénomène normal. Il manque si la personne est en hypotension sévère."},
+{id:"kussmaultj", sys:"cardio", k:"s", n:"Signe de Kussmaul", ch:["cardio-5","cardio-9"],
+ t:["Installer la personne à 45 degrés, tête légèrement tournée du côté opposé.","Regarder le jugulaire externe pendant une inspiration profonde."],
+ nl:"La turgescence diminue à l'inspiration (le retour veineux est aspiré par le thorax).",
+ r:"La turgescence jugulaire augmente à l'inspiration au lieu de diminuer.",
+ v:"Gêne au remplissage du cœur droit : péricardite constrictive, tamponnade, infarctus du ventricule droit.",
+ p:"À ne pas confondre avec la respiration de Kussmaul, qui porte le même nom mais concerne l'acidose."},
+{id:"musset", sys:"cardio", k:"s", n:"Signe de Musset", ch:["cardio-4"],
+ t:["Faire asseoir la personne, tête libre, et regarder sans rien dire."],
+ r:"La tête est secouée d'un petit mouvement rythmé par chaque battement du cœur.",
+ v:"Insuffisance aortique importante : le volume éjecté est grand et la pression différentielle élargie.",
+ p:"Il fait partie des signes périphériques de l'insuffisance aortique, avec le pouls de Corrigan, le signe de Durozier et l'hippus pupillaire."},
+{id:"durozier", sys:"cardio", k:"m", n:"Signe de Durozier", ch:["cardio-4"],
+ t:["Poser le stéthoscope sur l'artère fémorale, au pli de l'aine.","Comprimer progressivement l'artère avec le pavillon, en aval puis en amont."],
+ nl:"Un seul souffle systolique, ou rien.",
+ r:"Double souffle, systolique puis diastolique, à la compression de la fémorale.",
+ v:"Insuffisance aortique : le sang reflue dans l'artère pendant la diastole.",
+ p:"Ne pas appuyer trop fort : une compression excessive crée un souffle chez tout le monde."},
+{id:"corrigan", sys:"cardio", k:"s", n:"Pouls de Corrigan", ch:["cardio-4","cardio-1"],
+ t:["Palper le pouls radial, puis soulever le bras au-dessus du niveau du cœur."],
+ r:"Pouls ample, bondissant, qui frappe le doigt puis s'effondre aussitôt (« pouls à marteau d'eau »).",
+ v:"Insuffisance aortique, fistule artério-veineuse, hyperthyroïdie, anémie sévère : la pression différentielle est élargie.",
+ p:"Il va avec une pression artérielle du type 160/40 mmHg : c'est la diastolique basse qui doit t'alerter."},
+{id:"carvallo", sys:"cardio", k:"m", n:"Manœuvre de Carvallo", ch:["cardio-4"],
+ t:["Ausculter le foyer tricuspide (base de l'appendice xiphoïde).","Demander une inspiration profonde maintenue et réécouter."],
+ r:"Le souffle augmente nettement à l'inspiration.",
+ v:"Origine tricuspide du souffle (insuffisance tricuspide) : l'inspiration augmente le retour veineux au cœur droit.",
+ p:"C'est la manœuvre qui sépare un souffle droit d'un souffle gauche : à gauche (insuffisance mitrale), le souffle ne bouge pas ou diminue."},
+{id:"valsalva", sys:"cardio", k:"m", n:"Manœuvre de Valsalva", ch:["cardio-4"],
+ t:["Demander de souffler fort bouche fermée et nez pincé, ou de pousser comme pour aller à la selle, pendant 10 à 15 secondes.","Ausculter pendant l'effort."],
+ r:"Le souffle diminue dans presque tous les cas ; il augmente dans la cardiomyopathie hypertrophique et le prolapsus mitral.",
+ v:"Les deux souffles qui augmentent au Valsalva : cardiomyopathie hypertrophique obstructive et prolapsus de la valve mitrale (le remplissage du ventricule diminue).",
+ p:"Sert aussi à ralentir une tachycardie jonctionnelle (manœuvre vagale)."},
+{id:"frottementperi", sys:"cardio", k:"s", n:"Frottement péricardique", ch:["cardio-5"],
+ t:["Ausculter au bord gauche du sternum, personne penchée en avant, en apnée expiratoire."],
+ r:"Bruit râpeux, superficiel, « de cuir neuf », systolo-diastolique, qui va et vient avec les battements.",
+ v:"Péricardite aiguë : c'est le signe le plus spécifique.",
+ p:"Il persiste en apnée (ce qui le sépare du frottement pleural), il est fugace et change d'un examen à l'autre : son absence n'élimine rien."},
+{id:"mcburney", sys:"dig", k:"m", n:"Point de McBurney", ch:["dig-3"],
+ t:["Repérer le milieu de la ligne qui va de l'ombilic à l'épine iliaque antéro-supérieure droite (union tiers externe / deux tiers internes).","Appuyer doucement puis plus fort à cet endroit."],
+ r:"Douleur vive et reproductible, souvent avec une défense localisée.",
+ v:"Appendicite aiguë.",
+ p:"La douleur de l'appendicite commence souvent à l'épigastre avant de descendre en fosse iliaque droite."},
+{id:"blumberg", sys:"dig", k:"m", n:"Signe de Blumberg (douleur à la décompression)", ch:["dig-3"],
+ t:["Appuyer lentement et profondément sur l'abdomen, loin de la zone douloureuse.","Relâcher brusquement la main."],
+ nl:"Le relâchement ne fait pas mal.",
+ r:"Douleur vive au moment où la main se relève, plus forte qu'à la pression.",
+ v:"Irritation du péritoine : appendicite, péritonite, toute inflammation intrapéritonéale.",
+ p:"Geste douloureux : le garder pour la fin de l'examen. Chez l'enfant, le saut à cloche-pied ou la toux le remplacent."},
+{id:"rovsing", sys:"dig", k:"m", n:"Signe de Rovsing", ch:["dig-3"],
+ t:["Appuyer et masser la fosse iliaque gauche, en remontant vers le côlon gauche."],
+ r:"La pression à gauche réveille une douleur en fosse iliaque droite.",
+ v:"Appendicite aiguë : le gaz poussé à contre-courant distend le cæcum.",
+ p:"Signe d'appoint : il complète le point de McBurney, il ne le remplace pas."},
+{id:"psoas", sys:"dig", k:"m", n:"Signe du psoas", ch:["dig-3"],
+ t:["Personne sur le côté gauche, étendre passivement la cuisse droite en arrière ; ou demander de lever la jambe tendue contre ta main."],
+ r:"Douleur profonde en fosse iliaque droite à l'étirement ou à la contraction du psoas.",
+ v:"Appendicite rétro-cæcale, abcès du psoas, collection rétropéritonéale.",
+ p:"Oriente vers une appendicite de siège inhabituel, quand le point de McBurney est pauvre."},
+{id:"cullen", sys:"dig", k:"s", n:"Signes de Cullen et de Grey Turner", ch:["dig-3","dig-5"],
+ t:["Découvrir tout l'abdomen et les flancs à la lumière du jour.","Regarder autour de l'ombilic (Cullen) et sur les flancs (Grey Turner)."],
+ r:"Taches ecchymotiques bleu-violacé péri-ombilicales (Cullen) ou des flancs (Grey Turner).",
+ v:"Hémorragie rétropéritonéale ou intrapéritonéale : pancréatite aiguë nécrosante, rupture de grossesse extra-utérine, anévrisme rompu.",
+ p:"Tardifs (24 à 72 heures) et rares, mais ils signent la gravité."},
+{id:"pemberton", sys:"endoc", k:"m", n:"Signe de Pemberton", ch:["endoc-1","endoc-2"],
+ t:["Demander de lever les deux bras à la verticale, collés aux oreilles, pendant une minute.","Regarder le visage et écouter la respiration."],
+ nl:"Rien ne change.",
+ r:"Le visage devient rouge et bouffi, les jugulaires se gonflent, la voix s'enroue, la respiration devient difficile.",
+ v:"Goitre plongeant comprimant le défilé cervico-thoracique (syndrome cave supérieur positionnel).",
+ p:"Arrêter aussitôt si la gêne respiratoire apparaît : c'est un signe de compression, pas une épreuve d'endurance."},
+{id:"vongraefe", sys:"endoc", k:"s", n:"Signes oculaires de von Graefe, Dalrymple et Stellwag", ch:["endoc-1"],
+ t:["Faire suivre ton doigt de haut en bas, sans bouger la tête : regarder si la paupière suit le globe (von Graefe).","Regarder l'ouverture des paupières au repos (Dalrymple) et compter les clignements sur une minute (Stellwag)."],
+ r:"Von Graefe : la paupière supérieure reste en retard, une bande de sclérotique blanche apparaît au-dessus de l'iris. Dalrymple : fente palpébrale trop ouverte, regard « fixe et brillant ». Stellwag : clignement rare.",
+ v:"Hyperthyroïdie : ce sont des signes de rétraction palpébrale liés à l'hypertonie sympathique, présents dans toute thyrotoxicose.",
+ p:"À distinguer de l'exophtalmie et de l'ophtalmopathie, propres à la maladie de Basedow : la rétraction palpébrale disparaît quand l'hyperthyroïdie est traitée."},
+{id:"tinel", sys:"rhumato", k:"m", n:"Signe de Tinel", ch:["rhumato-2"],
+ t:["Percuter avec le doigt ou le marteau la face antérieure du poignet, au canal carpien.","Demander ce que ça déclenche."],
+ r:"Décharge électrique dans les trois premiers doigts et la moitié externe de l'annulaire.",
+ v:"Syndrome du canal carpien (compression du nerf médian).",
+ p:"Même principe pour tout nerf comprimé : la percussion sur le point de compression réveille le territoire du nerf."},
+{id:"phalen", sys:"rhumato", k:"m", n:"Manœuvre de Phalen", ch:["rhumato-2"],
+ t:["Demander de coller le dos des deux mains l'un contre l'autre, poignets fléchis à 90 degrés, coudes écartés.","Tenir la position une minute."],
+ nl:"Aucune gêne.",
+ r:"Fourmillements ou engourdissement des trois premiers doigts en moins d'une minute.",
+ v:"Syndrome du canal carpien.",
+ p:"Plus sensible que le signe de Tinel ; les deux ensemble renforcent le diagnostic clinique."},
+{id:"finkelstein", sys:"rhumato", k:"m", n:"Test de Finkelstein", ch:["rhumato-2"],
+ t:["Demander de fermer le poing sur le pouce (pouce dans la paume).","Incliner le poignet du côté du cinquième doigt (inclinaison cubitale)."],
+ r:"Douleur vive sur le bord externe du poignet, à la styloïde radiale.",
+ v:"Ténosynovite de De Quervain (long abducteur et court extenseur du pouce).",
+ p:"Fréquent après une grossesse et chez qui porte souvent un nourrisson."},
+{id:"lachman", sys:"rhumato", k:"m", n:"Test de Lachman", ch:["rhumato-2"],
+ t:["Genou fléchi à 20 ou 30 degrés, personne détendue.","Tenir le fémur d'une main et tirer le tibia vers l'avant de l'autre."],
+ nl:"Le tibia s'arrête net : arrêt dur.",
+ r:"Le tibia avance anormalement, sans arrêt net : arrêt mou.",
+ v:"Rupture du ligament croisé antérieur.",
+ p:"C'est le test le plus fiable du croisé antérieur, y compris en urgence ; il est plus sensible que le tiroir antérieur à 90 degrés."},
+{id:"tiroir", sys:"rhumato", k:"m", n:"Signe du tiroir antérieur et postérieur", ch:["rhumato-2"],
+ t:["Genou fléchi à 90 degrés, pied posé et fixé (s'asseoir doucement dessus).","Tirer le tibia vers l'avant, puis le pousser vers l'arrière."],
+ nl:"Pas de déplacement, arrêt dur dans les deux sens.",
+ r:"Tiroir antérieur : rupture du croisé antérieur. Tiroir postérieur : rupture du croisé postérieur.",
+ v:"Laxité du genou après un traumatisme (entorse grave).",
+ p:"Faussement négatif si la personne contracte les ischio-jambiers : il faut qu'elle soit détendue."},
+{id:"mcmurray", sys:"rhumato", k:"m", n:"Signe de McMurray", ch:["rhumato-2"],
+ t:["Genou fléchi au maximum, une main sur l'interligne.","Tourner le pied en dehors et étendre lentement le genou (ménisque interne), puis en dedans (ménisque externe)."],
+ r:"Ressaut perçu sous le doigt et douleur sur l'interligne pendant l'extension.",
+ v:"Lésion méniscale.",
+ p:"Va avec les autres signes méniscaux : blocage, douleur de l'interligne, signe du grinding test."},
+{id:"trendelenburg", sys:"rhumato", k:"m", n:"Signe de Trendelenburg", ch:["rhumato-2"],
+ t:["Regarder la personne de dos, mains sur les crêtes iliaques.","Demander de lever une jambe et de tenir sur l'autre pendant 30 secondes."],
+ nl:"Le bassin reste horizontal ou se relève du côté levé.",
+ r:"Le bassin bascule du côté de la jambe levée (côté sans appui).",
+ v:"Insuffisance du moyen fessier du côté d'appui : coxarthrose, luxation de hanche, atteinte du nerf glutéal supérieur, myopathie.",
+ p:"Explique la démarche en canard quand les deux côtés sont atteints."},
+{id:"touchepiano", sys:"rhumato", k:"s", n:"Signe de la touche de piano", ch:["rhumato-3","rhumato-2"],
+ t:["Tenir le poignet et appuyer sur la tête de l'ulna, à la face dorsale.","Relâcher."],
+ r:"La tête de l'ulna s'enfonce puis remonte comme une touche de piano, parfois douloureuse.",
+ v:"Luxation de l'articulation radio-ulnaire distale : polyarthrite rhumatoïde évoluée, séquelle de fracture.",
+ p:"Elle accompagne les autres déformations de la polyarthrite : coup de vent cubital, doigts en col de cygne, en boutonnière."},
+{id:"nikolsky", sys:"gen", k:"s", n:"Signe de Nikolsky", ch:["gen-4"],
+ t:["Frotter doucement avec le doigt une zone de peau saine, à côté des lésions.","Regarder si l'épiderme se décolle."],
+ nl:"La peau reste en place.",
+ r:"L'épiderme se décolle au frottement, laissant une surface rouge suintante.",
+ v:"Décollement épidermique : syndrome de Stevens-Johnson et syndrome de Lyell, pemphigus, épidermolyse staphylococcique de l'enfant.",
+ p:"Signe de gravité : il impose l'hospitalisation en urgence et l'arrêt du médicament suspect."},
+{id:"koplik", sys:"gen", k:"s", n:"Signe de Köplik", ch:["gen-4","gen-1"],
+ t:["Examiner la face interne des joues à la lumière du jour, en face des molaires."],
+ r:"Petites taches blanc-bleuté, en « grains de sel », sur une muqueuse rouge.",
+ v:"Rougeole, à la phase d'invasion : il précède l'éruption de 24 à 48 heures.",
+ p:"Signe précoce et quasi certain, mais fugace : il disparaît quand l'éruption apparaît."}
 ];
 const EXA_BY = {}; EXAMENS.forEach(x=>{ EXA_BY[x.id]=x; });
 const EXA_BYCH = {}; EXAMENS.forEach(x=>(x.ch||[]).forEach(c=>{ (EXA_BYCH[c]=EXA_BYCH[c]||[]).push(x.id); }));
@@ -8369,11 +8743,11 @@ function tokMatch(t, words){
 function ansElements(c){
   if(c.type==='cloze'){ const m=[...String(c.front||'').matchAll(/\{\{(.+?)\}\}/g)].map(x=>x[1].split('::')[0].trim()).filter(Boolean); return m.length?m:null; }
   const back=String(c.back||'');
-  const bold=[...new Set([...back.matchAll(/\*\*([^*]+)\*\*/g)].map(x=>x[1].trim()).filter(Boolean))];
+  const bold=[...new Set([...back.matchAll(/\*\*([^*]+)\*\*/g)].map(x=>x[1].trim()).filter(Boolean))].filter(t=>!/[:\u00a0]\s*$/.test(t) && !/^(normal|évoque|evoque|à retenir|a retenir|pourquoi)\s*[:.]?$/i.test(t)); // « Évoque : » est une étiquette, pas une réponse attendue
   if(bold.length) return bold.slice(0,10);
   const lines=back.split('\n').map(l=>l.trim()).filter(l=>/^[-•]\s/.test(l)).map(l=>l.replace(/^[-•]\s+/,''));
   if(lines.length>=2) return lines.slice(0,10);
-  const p=back.replace(/[*_#>`]/g,'').trim(); return p?plainEls(p):null;
+  const p=back.replace(/[*_#>`]/g,'').replace(/(^|\n)\s*(normal|évoque|evoque|à retenir|a retenir|pourquoi)\s*[:.]\s*/gi,'$1').trim(); return p?plainEls(p):null;
 }
 function plainEls(p){ // réponse sans gras ni liste : ses éléments, séparés par virgules, points-virgules et points (hors parenthèses et nombres)
   const out=[]; let d=0, cur='';
@@ -8578,7 +8952,78 @@ const CASES = [
   {d:"Une femme de 45 ans a une diarrhée aqueuse abondante depuis 2 jours. Elle se sent faible et a des vertiges en se levant.", q:"Quels signes de déshydratation extracellulaire recherches-tu ?", a:"Le **pli cutané**, l'**hypotension** (orthostatique), la **tachycardie** et la **perte de poids**.", x:"Les vertiges au lever évoquent déjà l'hypotension orthostatique."},
   {d:"Le pli cutané persiste 5 secondes. PA 85/50 mmHg, pouls 120/min, extrémités froides.", q:"Comment juges-tu la gravité ?", a:"Une déshydratation **sévère** : pli **persistant 5 secondes ou plus**, **hypotension**, pouls rapide, **extrémités froides** (début de **choc**).", x:"C'est une urgence : réhydratation rapide."},
   {d:"Natrémie 136 mmol/L ; kaliémie 2,9 mmol/L ; créatininémie 160 µmol/L.", q:"Quelle anomalie ionique signales-tu, et quel examen fais-tu en urgence ?", a:"Une **hypokaliémie** (potassium inférieur à 3,5 mmol/L) : **ECG** en urgence.", x:"L'hypokaliémie expose aux troubles du rythme."},
-  {d:"La créatinine reviendra à la normale après réhydratation.", q:"Comment expliques-tu la créatinine élevée ?", a:"Une **insuffisance rénale fonctionnelle**, due à la **déshydratation**.", x:"Le rein manque de sang : il n'est pas lésé, d'où la récupération."}]}
+  {d:"La créatinine reviendra à la normale après réhydratation.", q:"Comment expliques-tu la créatinine élevée ?", a:"Une **insuffisance rénale fonctionnelle**, due à la **déshydratation**.", x:"Le rein manque de sang : il n'est pas lésé, d'où la récupération."}]},
+ {id:'tamponnade', n:'Essoufflement et gros cœur', sys:'Cardiologie', ch:['cardio-5'], s:[
+  {d:"M. S., 32 ans, consulte pour une dyspnée qui s'aggrave depuis 15 jours. Il tousse, a maigri de 6 kg et transpire la nuit.", q:"Quels signes cherches-tu à l'inspection et à la palpation ?", a:"La **turgescence des jugulaires**, le **reflux hépato-jugulaire**, un **choc de pointe** faible ou non perçu, et une **tachycardie**.", x:"Une dyspnée avec signes droits chez une personne qui maigrit et sue la nuit fait penser à un épanchement péricardique, souvent tuberculeux."},
+  {d:"Jugulaires turgescentes, bruits du cœur assourdis, PA 85/65 mmHg, pouls 120/min. Les champs pulmonaires sont libres.", q:"Quelle triade reconnais-tu et que nomme-t-elle ?", a:"La **triade de Beck** : **hypotension**, **turgescence jugulaire**, **assourdissement des bruits du cœur**. Elle évoque une **tamponnade**.", x:"Des poumons libres avec des signes droits francs orientent vers le péricarde, pas vers le poumon."},
+  {d:"Tu prends la pression artérielle en dégonflant lentement le brassard.", q:"Quel signe recherches-tu au brassard, et comment le définis-tu ?", a:"Le **pouls paradoxal** : chute de la pression artérielle systolique de **plus de 10 mmHg à l'inspiration**.", x:"Au doigt, le pouls radial s'affaiblit ou disparaît à l'inspiration profonde."},
+  {d:"La radiographie du thorax montre un cœur en « carafe » ; l'électrocardiogramme montre un microvoltage.", q:"Quel examen demandes-tu en urgence, et qu'attends-tu de lui ?", a:"Une **échocardiographie** : elle confirme l'**épanchement péricardique**, montre le **collapsus des cavités droites** et guide le **drainage**.", x:"Le drainage est à la fois diagnostique (analyse du liquide) et thérapeutique."},
+  {d:"Le liquide est un exsudat lymphocytaire ; la recherche de BAAR et le test Xpert sont demandés.", q:"Quelle cause évoques-tu en priorité dans notre contexte ?", a:"Une **péricardite tuberculeuse**.", x:"C'est la première cause d'épanchement péricardique abondant au Sénégal, souvent chez l'adulte jeune, parfois avec le VIH."}]},
+ {id:'angor', n:'Une douleur qui serre la poitrine', sys:'Cardiologie', ch:['cardio-8','cardio-12'], s:[
+  {d:"M. F., 58 ans, hypertendu et fumeur, a une douleur thoracique depuis 40 minutes, au repos, qui ne cède pas.", q:"Quels caractères de la douleur dois-tu préciser ?", a:"Le **siège** (rétrosternal, en barre), le **type** (constrictive, en étau), les **irradiations** (mâchoire, épaule et bras gauche), la **durée**, les **circonstances** (repos ou effort) et les **signes associés**.", x:"Siège, type, irradiation, durée, circonstances : c'est la grille de toute douleur thoracique."},
+  {d:"La douleur est rétrosternale, constrictive, irradie à la mâchoire et au bras gauche, avec des sueurs et des nausées.", q:"Quel diagnostic évoques-tu et quelle est la conduite immédiate ?", a:"Un **syndrome coronarien aigu** : **électrocardiogramme 18 dérivations** en moins de 10 minutes et **troponine**.", x:"Une douleur coronarienne de repos de plus de 20 minutes est un syndrome coronarien aigu jusqu'à preuve du contraire."},
+  {d:"L'électrocardiogramme montre un sus-décalage de ST en D2, D3 et aVF.", q:"Quel territoire est atteint, et quelles dérivations ajoutes-tu ?", a:"Le territoire **inférieur**. Tu ajoutes les dérivations **droites (V3R, V4R)** et **postérieures (V7, V8, V9)**.", x:"Un infarctus inférieur s'étend souvent au ventricule droit : la recherche change la prise en charge (pas de dérivés nitrés)."},
+  {d:"PA 90/60 mmHg, jugulaires turgescentes, champs pulmonaires libres, V4R montre un sus-décalage.", q:"Quelle complication reconnais-tu ?", a:"Un **infarctus du ventricule droit** : **hypotension**, **turgescence jugulaire**, **poumons clairs**.", x:"C'est le piège classique : ces trois signes ressemblent à une tamponnade, mais l'électrocardiogramme tranche."}]},
+ {id:'chocsept', n:'Fièvre et tension imprenable', sys:'Médecine générale', ch:['cardio-6','gen-2'], s:[
+  {d:"Mme T., 45 ans, diabétique, est amenée pour fièvre à 39,5 °C et confusion depuis la veille. Elle a des brûlures mictionnelles depuis 4 jours.", q:"Quels signes de choc cherches-tu tout de suite ?", a:"**Pression artérielle basse**, **tachycardie**, **marbrures**, **extrémités froides**, **temps de recoloration cutanée supérieur à 3 secondes**, **oligurie** et **troubles de conscience**.", x:"Le choc se reconnaît à la mauvaise perfusion des organes, pas seulement au chiffre de tension."},
+  {d:"PA 80/45 mmHg, pouls 128/min, marbrures des genoux, extrémités chaudes au début, diurèse 15 mL/h, Glasgow 13.", q:"Quel type de choc évoques-tu, et pourquoi ?", a:"Un **choc septique** : choc **vasoplégique** (extrémités d'abord chaudes, pression différentielle élargie) sur une **infection urinaire**.", x:"Le choc septique est d'abord chaud (vasodilatation) puis devient froid quand le débit cardiaque chute."},
+  {d:"Tu dois classer la gravité.", q:"Comment définis-tu le choc septique par rapport au sepsis ?", a:"**Sepsis** : infection avec **défaillance d'organe**. **Choc septique** : sepsis avec **hypotension persistante malgré le remplissage**, nécessitant des **vasopresseurs**, et **lactates supérieurs à 2 mmol/L**.", x:"Le lactate mesure la souffrance des tissus : c'est le marqueur de gravité le plus simple."},
+  {d:"Les lactates sont à 4,2 mmol/L. La bandelette urinaire est positive (leucocytes et nitrites).", q:"Quelles mesures des premières heures cites-tu ?", a:"**Remplissage vasculaire**, **hémocultures et ECBU avant les antibiotiques**, **antibiothérapie dans l'heure**, **oxygène**, **surveillance de la diurèse** et **traitement de la porte d'entrée**.", x:"Prélever puis traiter, sans retarder l'antibiotique : chaque heure perdue augmente la mortalité."}]},
+ {id:'tvp', n:'Un mollet gonflé', sys:'Cardiologie', ch:['cardio-1'], s:[
+  {d:"Mme D., 38 ans, est revenue hier d'un voyage en car de 14 heures. Son mollet droit est douloureux depuis ce matin.", q:"Que cherches-tu à l'inspection et à la palpation des deux membres ?", a:"Un **œdème unilatéral**, une **augmentation de la chaleur locale**, une **douleur du mollet**, une **perte du ballottement**, une **dilatation des veines superficielles**, et la **mesure comparative des circonférences**.", x:"La comparaison des deux côtés est le temps essentiel : une phlébite est presque toujours unilatérale."},
+  {d:"Le mollet droit est augmenté de 4 cm, chaud, douloureux, le ballottement est perdu.", q:"Quelle manœuvre nommée recherches-tu, et comment la fais-tu ?", a:"Le **signe de Homans** : **douleur du mollet à la dorsiflexion du pied**, genou en extension.", x:"Il est inconstant et peu spécifique : son absence n'élimine pas la phlébite."},
+  {d:"Il n'y a pas de dyspnée. Tu réfléchis au bilan.", q:"Quels examens demandes-tu, et dans quel ordre ?", a:"L'**écho-Doppler veineux des membres inférieurs** (examen de référence) ; les **D-dimères** n'ont d'intérêt que si la probabilité clinique est faible, pour éliminer.", x:"Des D-dimères négatifs avec une probabilité faible écartent la thrombose ; positifs, ils ne prouvent rien."},
+  {d:"Deux jours plus tard, elle présente une douleur thoracique brutale avec dyspnée et tachycardie à 115/min.", q:"Quelle complication évoques-tu, et quelle triade la résume ?", a:"Une **embolie pulmonaire** : **dyspnée brutale**, **douleur thoracique**, **tachycardie** (avec parfois une hémoptysie).", x:"Phlébite et embolie pulmonaire sont une seule maladie : la maladie thromboembolique veineuse."}]},
+ {id:'neuropalu', n:'Coma fébrile au retour du village', sys:'Neurologie', ch:['neuro-6','neuro-5'], s:[
+  {d:"Un garçon de 9 ans est amené pour fièvre depuis 3 jours et coma depuis ce matin. La famille revient d'un séjour en zone rurale pendant l'hivernage.", q:"Quels gestes et quels examens fais-tu dans les premières minutes ?", a:"**Glycémie capillaire**, **test de diagnostic rapide du paludisme et goutte épaisse**, **température**, évaluation du **score de Glasgow**, recherche d'une **raideur de nuque** et de **signes de localisation**.", x:"Devant tout coma fébrile en zone d'endémie : paludisme grave jusqu'à preuve du contraire, et l'hypoglycémie se cherche d'emblée."},
+  {d:"Glasgow 8, température 39,8 °C, pas de raideur de nuque, glycémie 0,45 g/L, test de diagnostic rapide positif à Plasmodium falciparum.", q:"Comment décris-tu la profondeur du coma, et que signe le Glasgow 8 ?", a:"Un **coma** (**Glasgow inférieur ou égal à 8**) : la personne **n'ouvre pas les yeux**, **ne répond pas**, et ses réponses motrices sont **inadaptées**. C'est le seuil de **protection des voies aériennes**.", x:"Le score de Glasgow cote l'ouverture des yeux (4), la réponse verbale (5) et la réponse motrice (6)."},
+  {d:"Tu examines le reste.", q:"Quels autres critères de gravité du paludisme cherches-tu ?", a:"**Convulsions répétées**, **ictère**, **anémie sévère**, **détresse respiratoire (acidose)**, **collapsus**, **oligurie**, **hémoglobinurie**, **saignements** et **hypoglycémie**.", x:"Un seul critère de gravité suffit à parler de paludisme grave, quelle que soit la parasitémie."},
+  {d:"Il n'y a pas de raideur de nuque, mais la fièvre est élevée et la conscience altérée.", q:"La ponction lombaire est-elle utile ici ? Justifie.", a:"**Oui** : elle **élimine une méningite** associée, qui donne le même tableau chez l'enfant. Elle n'est contre-indiquée qu'en cas de **signes d'engagement** ou de **troubles de l'hémostase**.", x:"Chez l'enfant, la raideur de nuque manque souvent : son absence n'écarte pas la méningite."}]},
+ {id:'htic', n:'Céphalées du matin et vomissements', sys:'Neurologie', ch:['neuro-4'], s:[
+  {d:"Mme N., 40 ans, a des céphalées depuis 2 mois. Elles la réveillent en fin de nuit, sont maximales au réveil et s'accompagnent de vomissements.", q:"Quelle triade reconnais-tu ?", a:"La triade de l'**hypertension intracrânienne** : **céphalées**, **vomissements**, **troubles visuels** (œdème papillaire au fond d'œil).", x:"Les céphalées matinales, soulagées par le vomissement et augmentées par l'effort, sont typiques."},
+  {d:"Elle décrit aussi des éclipses visuelles de quelques secondes quand elle se lève.", q:"Quel examen simple confirme le retentissement, et que cherches-tu ?", a:"Le **fond d'œil** : un **œdème papillaire bilatéral** (papille saillante, bords flous, veines dilatées).", x:"Les éclipses visuelles traduisent la souffrance du nerf optique : elles annoncent la cécité si rien n'est fait."},
+  {d:"Vous constatez une paralysie de l'abduction de l'œil gauche.", q:"Quelle est la valeur localisatrice de ce signe ?", a:"**Aucune** : la paralysie du **VI** est un signe **sans valeur localisatrice**, lié à l'étirement du nerf par l'hypertension intracrânienne.", x:"C'est un piège classique : ce n'est pas le nerf atteint qui dit où est la lésion."},
+  {d:"Elle devient somnolente, avec une bradycardie à 48/min et une pression artérielle à 180/100 mmHg.", q:"Quelle triade reconnais-tu, et que signifie-t-elle ?", a:"La **triade de Cushing** : **hypertension artérielle**, **bradycardie**, **troubles respiratoires**. Elle signe une **menace d'engagement cérébral**.", x:"C'est une urgence absolue : imagerie cérébrale immédiate, pas de ponction lombaire."}]},
+ {id:'cerebel', n:'Une marche en zigzag', sys:'Neurologie', ch:['neuro-8'], s:[
+  {d:"M. B., 52 ans, marche de façon instable depuis 3 semaines. Son entourage pense qu'il a bu.", q:"Comment décris-tu sa marche, et que cherches-tu debout ?", a:"Une **marche ébrieuse**, **titubante**, à **base élargie**, avec un **élargissement du polygone de sustentation** ; le **signe de Romberg est négatif** (l'instabilité ne s'aggrave pas à la fermeture des yeux).", x:"Romberg négatif sépare l'ataxie cérébelleuse de l'ataxie proprioceptive, où la fermeture des yeux aggrave tout."},
+  {d:"Tu testes la coordination des membres.", q:"Quelles épreuves fais-tu, et qu'attends-tu si c'est cérébelleux ?", a:"**Doigt-nez** et **talon-genou** : **dysmétrie** (il dépasse le but) et **tremblement d'action** qui s'aggrave à l'arrivée. **Marionnettes** : **adiadococinésie**.", x:"Le tremblement cérébelleux apparaît au mouvement et s'exagère près du but : il n'existe pas au repos."},
+  {d:"Sa parole est lente et hachée, les yeux ont des secousses au regard latéral.", q:"Comment nommes-tu ces deux signes ?", a:"Une **parole scandée (dysarthrie cérébelleuse)** et un **nystagmus**.", x:"Nystagmus, tremblement intentionnel et parole scandée forment la triade de Charcot de la sclérose en plaques."},
+  {d:"Il n'y a pas de déficit moteur, les réflexes sont pendulaires.", q:"Quelles causes évoques-tu, et quel examen demandes-tu ?", a:"**Accident vasculaire du cervelet**, **tumeur ou abcès de la fosse postérieure**, **sclérose en plaques**, **intoxication alcoolique et carence en B1**, **médicaments (antiépileptiques)**. Examen : **IRM** (ou scanner) **de la fosse postérieure**.", x:"Une ataxie cérébelleuse d'installation récente est une urgence : la fosse postérieure est un espace étroit."}]},
+ {id:'adeno', n:'Des ganglions au cou', sys:'Hématologie', ch:['hemsemio-1'], s:[
+  {d:"Mlle K., 22 ans, consulte pour des ganglions du cou apparus il y a 2 mois. Elle a maigri et transpire la nuit.", q:"Que précises-tu à la palpation de chaque adénopathie ?", a:"Le **siège**, le **nombre**, la **taille**, la **consistance**, la **sensibilité**, la **mobilité par rapport aux plans**, et l'état de la **peau en regard** (inflammation, fistule).", x:"Une adénopathie dure, fixée et indolore inquiète ; molle et douloureuse, elle évoque l'infection."},
+  {d:"Il existe plusieurs ganglions cervicaux de 2 à 3 cm, fermes, indolores, dont un est fistulisé à la peau.", q:"Quelles autres aires ganglionnaires et quels organes examines-tu ?", a:"Toutes les **aires ganglionnaires** (cervicales, sus-claviculaires, axillaires, épitrochléennes, inguinales), le **foie** et la **rate**, et la recherche d'une **porte d'entrée** dans le territoire de drainage.", x:"Une adénopathie localisée fait chercher une porte d'entrée ; des adénopathies diffuses évoquent une maladie générale."},
+  {d:"Les ganglions sont bilatéraux, il n'y a pas de splénomégalie. Elle a une fièvre vespérale.", q:"Quelles causes évoques-tu dans notre contexte ?", a:"La **tuberculose ganglionnaire** (adénopathie fistulisée, sueurs nocturnes), l'**infection à VIH**, un **lymphome**, une **leucémie**, une **toxoplasmose**.", x:"Au Sénégal, une adénopathie cervicale chronique fistulisée est une tuberculose jusqu'à preuve du contraire."},
+  {d:"Tu dois confirmer.", q:"Quel geste diagnostique proposes-tu, et pourquoi pas seulement une ponction ?", a:"La **biopsie ganglionnaire** avec **examen histologique**, **culture et Xpert pour la tuberculose** : la **cytoponction** peut orienter mais ne permet pas de classer un lymphome.", x:"L'architecture du ganglion, que seule la biopsie montre, fait le diagnostic des lymphomes."}]},
+ {id:'spleno', n:'Une grosse rate et des fièvres répétées', sys:'Hématologie', ch:['hemsemio-3'], s:[
+  {d:"M. C., 28 ans, vit en zone rurale. Il est fatigué, pâle, et sent une masse dans le ventre à gauche depuis des mois.", q:"Comment affirmes-tu qu'une masse de l'hypochondre gauche est bien la rate ?", a:"Elle est **superficielle**, **mobile avec la respiration**, descend vers la **fosse iliaque droite**, on perçoit son **bord antérieur crénelé**, et on **ne peut pas passer la main entre elle et le rebord costal**.", x:"C'est ce qui la distingue d'un gros rein, qui donne un contact lombaire et reste profond."},
+  {d:"La rate déborde de 8 cm le rebord costal.", q:"Quelle classification utilises-tu, et que vaut ce stade ?", a:"La **classification de Hackett** : **stade 3** quand la rate atteint la **ligne ombilicale transverse** (le stade se cote de 0 à 5).", x:"Hackett sert surtout aux enquêtes de paludisme : il donne une mesure simple et reproductible."},
+  {d:"Hémogramme : hémoglobine 8 g/dL, plaquettes 90 000/mm³, leucocytes 3 200/mm³.", q:"Comment expliques-tu ces trois anomalies ?", a:"Un **hypersplénisme** : la grosse rate **séquestre** les cellules sanguines et provoque une **pancytopénie** (anémie, thrombopénie, leucopénie).", x:"Il n'y a pas d'atteinte de la moelle : c'est une destruction périphérique."},
+  {d:"Il a des accès fébriles répétés depuis l'enfance.", q:"Quelles causes de splénomégalie évoques-tu dans notre contexte ?", a:"La **splénomégalie palustre hyperréactive**, la **drépanocytose** (séquestration), la **leishmaniose viscérale**, la **bilharziose hépatosplénique**, les **hémopathies** (leucémie myéloïde chronique) et l'**hypertension portale**.", x:"Au Sénégal, une grosse rate avec des fièvres répétées fait d'abord penser au paludisme et à la bilharziose."}]},
+ {id:'hemodig', n:'Du sang dans les vomissements', sys:'Hépato-gastro-entérologie', ch:['dig-6','dig-4'], s:[
+  {d:"M. G., 48 ans, porteur d'une hépatite B connue, vomit du sang rouge depuis une heure.", q:"Quels sont tes trois premiers gestes ?", a:"Évaluer le **retentissement hémodynamique** (pouls, pression artérielle, marbrures, conscience), poser **deux voies veineuses de bon calibre**, et demander **groupe, rhésus, RAI, hémogramme et bilan d'hémostase**.", x:"Devant une hémorragie digestive, on évalue et on remplit avant de chercher la cause."},
+  {d:"Pouls 118/min, PA 95/60 mmHg, extrémités froides. Il a une circulation veineuse collatérale abdominale et une ascite.", q:"Quelle est l'origine la plus probable du saignement ?", a:"Une **rupture de varices œsophagiennes** sur **hypertension portale** (cirrhose post-hépatite B).", x:"La circulation collatérale et l'ascite signent l'hypertension portale : c'est la première cause d'hématémèse abondante ici."},
+  {d:"Tu veux apprécier l'abondance du saignement.", q:"Sur quoi juges-tu l'abondance, et pourquoi pas sur l'hémoglobine seule ?", a:"Sur les **signes de choc** (pouls, pression artérielle, marbrures), la **quantité extériorisée** et le **besoin de transfusion** : l'**hémoglobine est faussement normale au début** (hémodilution retardée).", x:"Une hémoglobine normale dans la première heure n'élimine pas une hémorragie grave."},
+  {d:"Il est stabilisé après remplissage.", q:"Quel examen fais-tu ensuite, et dans quel délai ?", a:"Une **endoscopie œso-gastro-duodénale** dans les **12 premières heures**, une fois la personne stabilisée : elle **affirme l'origine**, **classe les varices** et permet le **traitement (ligature)**.", x:"L'endoscopie est à la fois diagnostique et thérapeutique ; elle se fait après la réanimation, pas avant."}]},
+ {id:'dysphagie', n:'Ça bloque quand j’avale', sys:'Hépato-gastro-entérologie', ch:['dig-1'], s:[
+  {d:"M. L., 60 ans, fumeur et consommateur d'alcool, dit que les aliments bloquent derrière le sternum depuis 3 mois. Il a perdu 9 kg.", q:"Quelles caractéristiques de la dysphagie précises-tu ?", a:"Le **siège** (haute ou basse), l'**ancienneté**, le **caractère progressif ou intermittent**, les **aliments en cause** (solides puis liquides, ou capricieuse), les **signes associés** (régurgitations, douleur, fausses routes) et le **retentissement** (amaigrissement).", x:"Une dysphagie d'abord aux solides, progressive, avec amaigrissement, évoque un obstacle organique."},
+  {d:"La dysphagie a commencé aux solides et touche maintenant les liquides. Elle est permanente.", q:"Organique ou fonctionnelle ? Justifie.", a:"**Organique** : **progressive**, **permanente**, d'abord aux **solides**, avec **amaigrissement**. La dysphagie des troubles moteurs est **capricieuse** et **paradoxale** (plus marquée aux liquides).", x:"Le mot « paradoxale » désigne la gêne aux liquides plus qu'aux solides : c'est l'achalasie."},
+  {d:"Tu cherches les signes associés.", q:"Quels signes d'extension et quelle porte d'entrée examines-tu ?", a:"Les **adénopathies sus-claviculaires (ganglion de Troisier)**, une **hépatomégalie**, une **dysphonie** (nerf récurrent), un **état bucco-dentaire** et un **deuxième cancer ORL** (terrain alcoolo-tabagique).", x:"Le ganglion de Troisier est à gauche, au creux sus-claviculaire : il signe une métastase d'un cancer digestif."},
+  {d:"Il n'y a pas de ganglion palpable.", q:"Quel examen demandes-tu en premier, et pourquoi ?", a:"L'**endoscopie œso-gastro-duodénale avec biopsies** : elle **voit la lésion** et donne le **diagnostic histologique**.", x:"Toute dysphagie de l'adulte impose une endoscopie : c'est la règle, même si la cause semble évidente."}]},
+ {id:'irc', n:'Fatigue et créatinine élevée', sys:'Néphrologie', ch:['nephro-9'], s:[
+  {d:"M. W., 55 ans, hypertendu mal suivi, consulte pour une fatigue, des nausées et des crampes depuis plusieurs mois.", q:"Quels signes cherches-tu à l'examen ?", a:"Une **pâleur**, une **hypertension artérielle**, des **œdèmes**, des **signes de surcharge**, un **prurit**, des **lésions de grattage**, une **haleine urineuse** et des **crampes**.", x:"Fatigue, pâleur et nausées chez un hypertendu : pense à l'insuffisance rénale chronique avant tout."},
+  {d:"Créatininémie 620 µmol/L, urée 32 mmol/L, hémoglobine 8,2 g/dL, calcémie 1,95 mmol/L, phosphorémie élevée, échographie : deux reins de 8 cm, dédifférenciés.", q:"Aiguë ou chronique ? Sur quels arguments ?", a:"**Chronique** : **reins de petite taille et dédifférenciés**, **anémie**, **hypocalcémie avec hyperphosphorémie**, et une **histoire ancienne**.", x:"Trois arguments font la chronicité : petits reins, anémie normochrome normocytaire, troubles phosphocalciques."},
+  {d:"Le débit de filtration glomérulaire estimé est à 9 mL/min/1,73 m².", q:"À quel stade es-tu, et quel est le seuil de l'insuffisance rénale terminale ?", a:"**Stade 5** : débit de filtration glomérulaire **inférieur à 15 mL/min/1,73 m²** : c'est l'**insuffisance rénale chronique terminale**.", x:"Les stades vont de 1 (supérieur à 90) à 5 (inférieur à 15) : retiens surtout 60, 30 et 15."},
+  {d:"Il se plaint de nausées et d'une respiration difficile ; les bicarbonates sont à 12 mmol/L et la kaliémie à 6,8 mmol/L.", q:"Quelles urgences reconnais-tu ?", a:"Une **hyperkaliémie menaçante** et une **acidose métabolique** : **électrocardiogramme en urgence**, puis **épuration extrarénale**.", x:"Hyperkaliémie, acidose, surcharge hydrosodée et péricardite urémique sont les indications urgentes de dialyse."}]},
+ {id:'hypothyr', n:'Fatigue, frilosité et prise de poids', sys:'Endocrinologie', ch:['endoc-2'], s:[
+  {d:"Mme S., 46 ans, est fatiguée depuis un an, a pris 8 kg, a toujours froid et est constipée.", q:"Quels signes d'hypothyroïdie cherches-tu à l'examen ?", a:"Une **bradycardie**, une **peau sèche et froide**, une **infiltration du visage et des paupières**, une **voix rauque**, une **chute des cheveux et de la queue des sourcils**, des **réflexes lents** et une **prise de poids modérée**.", x:"L'infiltration myxœdémateuse ne prend pas le godet : c'est ce qui la distingue d'un œdème."},
+  {d:"Pouls 54/min, visage bouffi, peau sèche, réflexe achilléen à décontraction lente. Pas de goitre palpable.", q:"Quels examens demandes-tu pour confirmer, et dans quel ordre ?", a:"La **TSH** en première intention ; si elle est élevée, la **T4 libre**.", x:"Une TSH élevée avec une T4 libre basse signe une hypothyroïdie périphérique."},
+  {d:"TSH 48 mUI/L, T4 libre effondrée.", q:"Périphérique ou centrale ? Justifie, et quelle cause évoques-tu ?", a:"**Périphérique** (la TSH est **élevée**) : la cause la plus fréquente est la **thyroïdite auto-immune de Hashimoto** (anticorps **anti-TPO**) ; sinon **carence iodée**, **post-chirurgie**, **iode radioactif**, **médicaments**.", x:"Dans une hypothyroïdie centrale, la TSH est basse ou normale alors que la T4 est basse : c'est l'hypophyse qui est en cause."},
+  {d:"Elle devient somnolente en période de froid, avec une température à 34,5 °C.", q:"Quelle complication redoutes-tu ?", a:"Le **coma myxœdémateux** : **coma**, **hypothermie**, **bradycardie**, **hypoventilation**, **hyponatrémie**.", x:"C'est rare mais grave : il survient chez une personne non traitée, souvent après un froid, une infection ou un sédatif."}]},
+ {id:'polyarth', n:'Des doigts gonflés le matin', sys:'Rhumatologie', ch:['rhumato-3','rhumato-2'], s:[
+  {d:"Mme F., 42 ans, a mal aux mains depuis 4 mois. Les doigts sont raides le matin pendant plus d'une heure.", q:"Inflammatoire ou mécanique ? Sur quels arguments ?", a:"**Inflammatoire** : **dérouillage matinal de plus de 30 minutes**, **réveils nocturnes en deuxième partie de nuit**, douleur **améliorée par le mouvement**, **gonflement articulaire**.", x:"La douleur mécanique, elle, augmente à l'effort, cède au repos et n'a pas de dérouillage prolongé."},
+  {d:"Les métacarpo-phalangiennes et les interphalangiennes proximales des deux mains sont gonflées et douloureuses ; les interphalangiennes distales sont libres.", q:"Comment décris-tu cette atteinte ?", a:"Une **polyarthrite** **bilatérale**, **symétrique**, **des petites articulations**, **épargnant les interphalangiennes distales**.", x:"Le respect des interphalangiennes distales oriente vers la polyarthrite rhumatoïde et écarte l'arthrose et le rhumatisme psoriasique."},
+  {d:"Tu veux objectiver la souffrance articulaire.", q:"Quels tests simples fais-tu ?", a:"Le **squeeze test** (pression transversale des métacarpo-phalangiennes et des métatarso-phalangiennes) et la **technique du boîtier** pour chaque interphalangienne.", x:"Le squeeze test dépiste vite une atteinte des petites articulations, même sans gonflement visible."},
+  {d:"Il n'y a ni fièvre, ni psoriasis, ni lésion cutanée ; l'atteinte dure depuis plus de 6 semaines.", q:"Quel diagnostic évoques-tu et quel bilan demandes-tu ?", a:"Une **polyarthrite rhumatoïde** : **facteur rhumatoïde** et **anticorps anti-CCP**, **vitesse de sédimentation et CRP**, **radiographies des mains et des pieds de face**, et **radiographie du thorax**.", x:"Les anticorps anti-CCP sont les plus spécifiques ; les érosions apparaissent d'abord à la tête du 5e métatarsien."}]}
 ];
 // Schémas à légender : repères [x, y, légende] dans le repère 240 × 180 de chaque dessin.
 const SCHEMAS = [
@@ -9947,7 +10392,7 @@ async function casAiGrade(k){
   if(UI.sheetStack[UI.sheetStack.length-1]===casRunSheet) paintSheet(true);
 }
 // ---------- Démarrage ----------
-loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); synSweep(); applyTheme(); updateDueDot(); render();
+loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); synSweep(); triSweep(); applyTheme(); updateDueDot(); render();
 cloudInit(); aiInit();
 if(PWA){ handleSharedLaunch(); setTimeout(()=>gsSync(false), 1500); window.addEventListener('online', ()=>gsSync(false));
   document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible'){ if(now()-GS.last>2*MIN) gsSync(false); else gsCheck(); } else if(document.visibilityState==='hidden'){ clearTimeout(GS.timer); gsSync(false); } });
