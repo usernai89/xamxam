@@ -2511,7 +2511,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 106; // à changer avec VERSION dans sw.js
+const APP_VER = 107; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3055,7 +3055,7 @@ function updateDueDot(){ try{ bellSync(); }catch{} const c=counts('all'); const 
 
 // ---------- Vue : Accueil ----------
 function viewHome(){
-  ensureHome(); const xs=xsOf(); if(xs) return (S.prefs.level?'':levelPickHome())+rushBanner()+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(xsDay())+`<div class="dash">${exdHomeHTML()}</div>`;
+  ensureHome(); const xs=xsOf(); if(xs){ const D=xsDay(); return (S.prefs.level?'':levelPickHome())+rushBanner()+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(D)+`<div class="dash">${miniHTML(D)}${exdHomeHTML()}</div>`; }
   const p=S.prefs; const h=new Date().getHours();
   const hello=(h<5||h>=18)?'Bonsoir':'Bonjour';
   const who=[capFirst(fmtLong(new Date())), S.prefs.level?LV[myLvl()].id+' · semestre '+semNo(myLvl(),mySem()):''].filter(Boolean).join(' · ');
@@ -3064,7 +3064,7 @@ function viewHome(){
     <div class="dash-tools"><button class="dash-search" data-act="gs-open">${I.search}<span>Chercher dans tes cours</span></button><button class="btn btn-soft" data-act="tab" data-tab="new">Importer un cours</button></div></header>`;
   if(!S.prefs.level) html+=levelPickHome();
   html+=rushBanner();
-  html+='<div class="dash">'+exdHomeHTML(); for(const [key,on] of p.home){ if(on && HOME_SECTIONS[key]) html+=homeSection(key); } html+='</div>';
+  html+='<div class="dash">'+miniHTML()+exdHomeHTML(); for(const [key,on] of p.home){ if(on && HOME_SECTIONS[key]) html+=homeSection(key); } html+='</div>';
   return html;
 }
 // ---------- Accueil des styles E (Polycopié), F (La une) et G (Nuit) : la même journée, trois mises en page ----------
@@ -9916,6 +9916,14 @@ function exdHomeHTML(){
     <span class="exd-s"><span>${x.learned}/${x.tot} apprises</span><span class="${x.state}">${esc(EXD_LBL[x.state]||'')}</span></span></button>`).join('');
   return `<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Où j'en suis</h3><button class="btn btn-ghost" data-act="exd-open">Mes dates</button></div>
     <div class="exd-list">${li}</div></section>`;
+}
+function miniHTML(D){ // les jours où tout paraît trop : un minimum qui tient en 10 minutes
+  const c=counts('all'), n=c.rev+c.lrn+c.nw;
+  const mins=(D&&D.mins)||(n?Math.max(1, Math.round(n*avgSec()/60)):0);
+  if(mins<=15) return '';
+  const x=exdNext(), near=!!(x && x.days<=21), sc=near?'m:'+x.mod:'all';
+  return `<section class="panel stack"><p class="small" style="margin:0"><strong>Pas le temps aujourd'hui&nbsp;?</strong> Le programme du jour fait ${fmtMin(mins)}. Fais-en 10 minutes${near?' en '+esc((x.m.short||x.m.name).toLowerCase()):''}&nbsp;: l'appli prend les plus urgentes, le reste attendra demain.</p>
+    <button class="btn btn-soft" data-act="start" data-mode="${n?'srs':'cram'}" data-scope="${sc}" data-min="10">10 minutes, pas plus</button></section>`;
 }
 function rushBanner(){
   const x=exdNext(); if(!x || x.days>RUSH_SOON) return '';

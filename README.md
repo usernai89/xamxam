@@ -57,6 +57,9 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   triades et signes de la matière, sortis d'un geste même si les leçons ne sont pas apprises), les questions
   jamais faites, les leçons les plus payantes, l'annale, l'examen blanc. Chaque étape a sa durée et son
   bouton. « 2 minutes, juste ça » lance une micro-séance. Code : `rushBlocks`, `rushSheet`, `rushSeed`.
+- **Le minimum du jour** : quand le programme du jour dépasse 15 minutes, l'accueil propose
+  « 10 minutes, pas plus » : une séance courte sur la matière dont l'examen est le plus proche.
+  Code : `miniHTML`.
 - **Cours → un cours** : documents de cours (tout type de fichier, gardé sur l'appareil), notes, cartes.
 - **Syndromes dans la leçon** : quand une fiche syndrome apparaît dans une leçon (titre, objectifs ou cours importé),
   elle s'affiche dans la leçon. En sémiologie, ses 3 questions (définition, signes, causes) rejoignent les QROC de la leçon
