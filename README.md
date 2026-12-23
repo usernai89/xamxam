@@ -54,6 +54,19 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   dès qu'elle est « Vu en cours » (en attente jusqu'à « Appris ») : dans la leçon qui porte son nom s'il y en a une,
   sinon dans celle qui la cite. Ailleurs (matières en QCM), la fiche seule. Une question retirée ne revient pas.
   Code : `lessonSyns`, `synAuto`, `synChapPanel` ; les autres noms d'un syndrome sont dans `SYN_ALIAS`.
+- **L'examen d'abord** : sur une leçon qui a ses objectifs, « Commencer par l'examen » pose une question par objectif,
+  avant de lire : la tienne si tu en as une, sinon celle du cours de la promo qui lui correspond. Les questions sont des
+  copies temporaires, rien n'est enregistré. L'écran de fin montre ce que tu sais déjà et ce qu'il reste : tu n'apprends
+  que les objectifs ratés (« Apprendre les N objectifs » ouvre la liste réduite), puis tu refais ces questions-là.
+  Tout juste : « Leçon terminée » passe la leçon « Maîtrisé ». Le point de départ est gardé dans `S.prefs.pre`.
+  Code : `preCan`, `preQuestions`, `preStart`, `preDone`, `preBanner`.
+- **Organigrammes, dans la forme que tu veux** : chaque organigramme existe dans les 8 formes (hiérarchique, arborescent,
+  linéaire, circulaire, fonctionnel, relationnel, en cascade, comparatif). Sa forme se touche, sur la carte (« ▾ ») ou
+  sous l'objectif (« Changer de forme ») : les formes possibles s'affichent avec un aperçu, et le choix reste.
+  Code : `schItems`, `schAs`, `schView`, `schFormSheet` ; choix dans `S.prefs.org`.
+- **Tes QROC, en une fois** : « Faire mes QROC » réunit les QROC de tes objectifs traités, tes cartes question-réponse
+  de la leçon et celles du cours de la promo (ces dernières ne sont pas enregistrées). Le score des QROC de ta fac se
+  touche à part. En sémiologie, pas de QCM : l'examen pose des QROC.
 - **Une leçon** : ses objectifs s'affichent en premier, pour savoir quoi apprendre. L'appli les relève dans ton cours
   dès que tu l'ajoutes (documents PDF, Word, PowerPoint, texte, ou cours importé) ; sinon Claude les relève, et sa réponse
   collée les donne. **Objectifs traités** : chaque objectif

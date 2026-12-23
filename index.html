@@ -472,6 +472,18 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .mm-k{flex:none;min-width:20px;height:20px;padding:0 4px;box-sizing:border-box;border-radius:99px;display:grid;place-items:center;align-self:flex-start;
   border:1.5px solid var(--oc,var(--line2));background:var(--surface);font-size:.75rem;font-weight:800;line-height:1}
 .mm-t[data-d="1"]>.mm-w>.mm-n>.mm-k{margin-top:1px}
+.pre-res{list-style:none;margin:10px 0 0;padding:0;width:100%;text-align:left}
+.pre-res li{display:flex;gap:10px;align-items:baseline;padding:11px 2px;border-bottom:1px solid var(--line);line-height:1.35}
+.pre-res .ic{font-weight:900;width:18px;flex:0 0 18px}
+.pre-res .ok{color:var(--muted)}.pre-res .ok .ic{color:var(--good)}.pre-res .ko .ic{color:var(--hard)}
+.pre-todo{display:block;margin-top:2px;font-size:.8125rem;font-weight:800;color:var(--hard)}
+.pre-bar{display:flex;flex-direction:column;gap:8px;background:var(--hl-soft);border-radius:var(--r);padding:10px 12px}
+.pre-line{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.ot-orgs{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.mm-form{cursor:pointer;background:var(--surface2)}
+.sch-forms{margin:0}
+.sch-prev{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);overflow:auto;max-height:48vh;-webkit-overflow-scrolling:touch}
+.sch-prev .pn{position:static;padding:14px 16px}
 .mm-ty{display:block;width:max-content;margin-bottom:3px;padding:1px 7px;border-radius:99px;border:1px solid var(--oc);font-size:.6875rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
 .mm-f{display:flex;align-items:flex-start;gap:7px}
 .mm-sch{font-weight:700}
@@ -1837,7 +1849,7 @@ const FONTS = {
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
 const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', cas:'Cas cliniques', img:"Analyse d'images", edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
-const DEFAULT_PREFS = {t:0, name:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
+const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
 
@@ -2480,7 +2492,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 103; // à changer avec VERSION dans sw.js
+const APP_VER = 104; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3331,20 +3343,15 @@ function chapterSheet(id){
    <h2 style="font-size:1.5rem">${tMk(c.title,id)}</h2>
    ${flowBanner(id)}
    ${obTopPanel(id)}
-   <div class="seg" role="group" aria-label="Où en es-tu ?">${STATUS.map((l,i)=>`<button data-act="set-status" data-id="${id}" data-s="${i}" aria-pressed="${st===i}">${l}</button>`).join('')}</div>
    ${(()=>{ const held=cards.filter(isHeld).length, live=cards.length-held;
-     return `<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}" ${live?'':'disabled'}>${live?'Réviser cette leçon · '+plural(live,'carte'):'Pas encore de carte à réviser'}</button>${held?`<p class="small muted" style="margin:0">${plural(held,'carte en attente','cartes en attente')} : ${held>1?'elles entreront':'elle entrera'} dans tes révisions quand tu marqueras cette leçon « Appris ».</p>`:''}`; })()}
-   ${cards.some(x=>!x.tmp)?`<button class="btn btn-soft" data-act="fiche-open" data-id="${id}">Ma fiche · lecture 1, 2, 3</button>`:''}
+     return live?`<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}">Réviser cette leçon · ${plural(live,'carte')}</button>`
+      :held?`<p class="small muted" style="margin:0">${plural(held,'carte en attente','cartes en attente')} : ${held>1?'elles entreront':'elle entrera'} dans tes révisions dès que cette leçon sera « Apprise ».</p>`:''; })()}
    <section class="panel"><div class="section-title"><h3>Mes notes</h3><div class="row" style="gap:4px"><button class="btn btn-ghost" data-act="imp-lesson" data-id="${id}">Importer</button><button class="btn btn-ghost" data-act="note-edit" data-id="${id}">${note?'Modifier':'Écrire'}</button></div></div>
      <div id="noteView" class="rt${long?' note-clip':''}">${note?md(note):'<p class="muted small">Écris ou colle ici ton résumé et les points clés du cours.</p>'}</div>
      ${long?`<div class="note-more" id="noteMore"><button class="btn btn-soft" data-act="note-read" data-id="${id}">Lire toute la leçon</button><span class="small muted">${noteStats(note)}</span></div>`:''}
      <textarea id="noteEdit" data-input="note" data-id="${id}" hidden placeholder="## Définition&#10;- …&#10;**Mot-clé** …" style="min-height:220px${long?';height:60vh':''}">${esc(note)}</textarea>
    </section>
    ${synChapPanel(id)}
-   <section class="panel"><div class="section-title"><h3>Avec Claude</h3><span class="small muted">facultatif</span></div>
-     <p class="small muted" id="lessonHelp">Des cartes tirées de ton cours : pour te tester, ou à garder dans la leçon.</p>
-     <div class="row" style="margin-top:10px"><button class="btn btn-soft" style="flex:1" data-act="ant-open" data-id="${id}">Me tester (sans enregistrer)</button><button class="btn btn-soft" style="flex:1" data-act="gen-for" data-id="${id}">Préparer des cartes</button></div>
-   </section>
    <section class="panel" id="chapCards"><div class="section-title"><h3>Cartes${cards.length?' <span class="small muted">· '+cards.length+'</span>':''}</h3><div class="row" style="gap:4px">${cards.length?`<button class="btn btn-ghost" data-act="share-chap" data-id="${id}">Partager</button>`:''}<button class="btn btn-ghost" data-act="edit-card" data-chap="${id}">${I.plus} Ajouter</button></div></div>
      ${cards.length?`<div class="clist">${cardListGrouped(allCards?cards:cards.slice(0,CARDS_SHOW), cards.some(x=>x.lvl))}</div>${cards.length>CARDS_SHOW+2?`<button class="btn btn-ghost" style="width:100%;margin-top:8px" data-act="chap-cards" data-id="${id}">${allCards?'Réduire la liste':'Voir les '+cards.length+' cartes'}</button>`:''}`:'<p class="muted small">Pas encore de carte pour cette leçon.</p>'}
      ${(()=>{ const nl=clsTodo(id).length; return nl?`<button class="btn btn-soft" style="width:100%;margin-top:8px" data-act="cls-open" data-id="${id}">Classer par niveau de lecture (${plural(nl,'carte')})</button>`:''; })()}
@@ -3735,9 +3742,9 @@ function startSession(mode, scope, opt){
   } else {
     if(mode==='hard') cards=cards.filter(isHard);
     if(mode==='recent'){ const lim=t-7*DAY; cards=cards.filter(c=>(c.created||0)>lim); }
-    if(mode==='list'){ const ids=new Set(opt.ids||[]); cards=Object.values(S.cards).filter(c=>ids.has(c.id)&&!c.tmp&&!c.suspended&&inScope(c,scope)); } // liste choisie : même les cartes en attente (rien n'est programmé)
+    if(mode==='list'){ const ids=new Set(opt.ids||[]); cards=Object.values(S.cards).filter(c=>ids.has(c.id)&&(!c.tmp||opt.tmpOk)&&!c.suspended&&inScope(c,scope)); if(opt.tmpOk&&cards.some(c=>c.tmp)) opt.hasTmp=true; } // liste choisie : même les cartes en attente (rien n'est programmé)
     queue=(mode==='list'&&opt.ordered)?(ok=>(opt.ids||[]).filter(id=>ok.has(id)))(new Set(cards.map(c=>c.id))):byLvl(shuffle(cards.slice())).map(x=>x.id); // liste ordonnée : l'ordre choisi (général → détail)
-    SESS={mode, scope, queue, later:[], done:0, ok:0, start:t, shown:0, total:queue.length, missed:[], seen:new Set()}; if(opt.qnow) SESS.qnow=true; if(opt.errs) SESS.errs=true;
+    SESS={mode, scope, queue, later:[], done:0, ok:0, start:t, shown:0, total:queue.length, missed:[], seen:new Set()}; if(opt.hasTmp) SESS.hasTmp=true; if(opt.qnow) SESS.qnow=true; if(opt.errs) SESS.errs=true;
     if(opt.qroc||opt.write){ if(opt.qroc) SESS.qroc=opt.qroc; else SESS.qrocRe=true; if((S.prefs.ans||'flip')==='flip') SESS.ans='write'; } // QROC : on répond par écrit
   }
   if(!SESS.queue.length && !SESS.later.length){ toast('Rien à réviser dans cette sélection.'); SESS=null; return; }
@@ -3796,7 +3803,7 @@ function paintSession(anim){
     : needCheck(c, cur) ? `<p class="small muted" style="margin:0;text-align:center">${cur.aiBusy?'Claude corrige ta réponse…':'Touche les éléments en gris pour dire si tu les avais, puis valide : XamXam classe la carte.'}</p><button class="btn btn-primary btn-lg" data-act="ans-validate">Valider ma correction</button><button class="btn-link" data-act="grade-manual">Choisir moi-même</button>`
     : ansSugg(gradeButtons(c), cur)+swTipHTML(cur);
   const tot=Math.max(s.done+1, s.done+(s.mode==='srs'?r.nw+r.lrn+r.rev:r.n));
-  const where=[s.tmp?'Test de la leçon, rien n\'est enregistré':s.qnow?'QCM de la leçon':s.qroc?'QROC de la leçon':s.qrocRe?'QROC ratées':s.errs?'Mes erreurs':({srs:'Révisions du jour', recent:'Cartes de la semaine', cram:'Bachotage', hard:'Cartes difficiles', list:'Révision ciblée'}[s.mode]||'Révision'), s.scope&&s.scope!=='all'?scopeLabel(s.scope):'', 'carte '+(s.done+1)+' sur '+tot].filter(Boolean).join(' · ');
+  const where=[s.pre?'Avant de lire · une question par objectif':s.tmp?'Test de la leçon, rien n\'est enregistré':s.qnow?'QCM de la leçon':s.qroc?'QROC de la leçon':s.qrocRe?'QROC ratées':s.errs?'Mes erreurs':({srs:'Révisions du jour', recent:'Cartes de la semaine', cram:'Bachotage', hard:'Cartes difficiles', list:'Révision ciblée'}[s.mode]||'Révision'), s.scope&&s.scope!=='all'?scopeLabel(s.scope):'', 'carte '+(s.done+1)+' sur '+tot].filter(Boolean).join(' · ');
   const kind=c.type==='qcm'?'QCM':c.type==='cloze'?'Texte à trous':c.img?'Image à identifier':am?'Question à rédiger':'Question';
   $('#sessIn').innerHTML=`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Quitter la révision">${I.x}</button><div class="sess-bar"><i style="width:${prog}%"></i></div>${counter}${s.undo?'<button class="icon-btn" data-act="sess-undo" aria-label="Annuler la dernière note" title="Annuler la dernière note" style="font-size:1.25rem">↶</button>':''}</div>
    <p class="sess-where">${esc(where)}</p>
@@ -3877,7 +3884,7 @@ function grade(g){
   } else {
     if(em) saveCard(c,{fast:true});
     if(!c.tmp) logReview(g>=3, false, ms, CH[c.chap]&&CH[c.chap].mod, ch);
-    if(g===1){ s.missed.push(c.id); const pos=Math.min(s.queue.length, 3+Math.floor(Math.random()*4)); s.queue.splice(pos,0,c.id); }
+    if(g===1){ s.missed.push(c.id); if(!s.pre){ const pos=Math.min(s.queue.length, 3+Math.floor(Math.random()*4)); s.queue.splice(pos,0,c.id); } } // le test : une seule fois chaque question
   }
   updateDueDot(); nextCard();
 }
@@ -3920,6 +3927,7 @@ function confetti(){ const box=document.createElement('div'); box.className='dn-
   for(let i=0;i<36;i++) h+=`<i style="left:${(Math.random()*100).toFixed(1)}%;background:${col[i%col.length]};animation-delay:${(Math.random()*0.5).toFixed(2)}s;animation-duration:${(1.6+Math.random()*1.2).toFixed(2)}s;--dx:${Math.round(Math.random()*140-70)}px;--r:${Math.round(Math.random()*360)}deg"></i>`;
   box.innerHTML=h; document.body.appendChild(box); setTimeout(()=>box.remove(), 3600); }
 function sessionDone(){
+  if(SESS&&SESS.pre){ preDone(); return; } // l'examen d'abord : ton point de départ
   if(SESS&&SESS.tmp){ antDone(); return; }
   if(typeof gsSchedule==='function' && GS.token && GS.gist){ clearTimeout(GS.timer); GS.timer=setTimeout(()=>gsSync(false), 800); }
   const s=SESS; const mins=Math.max(1,Math.round((now()-s.start)/MIN));
@@ -3948,7 +3956,7 @@ function sessionDone(){
    </div>`);
   SESS.cur=null; SESS.finished=true; requestAnimationFrame(()=>doneFx((qn?qs:pct)>=80 && (qn||s.done)>=5));
 }
-function closeSession(){ recStop(); const tmp=SESS&&SESS.tmp, stack=SESS&&SESS.stack; $('#session').hidden=true; document.body.style.overflow=''; SESS=null; if(tmp) antPurge(); flushAll(); rerender(); histSync(); if(stack&&stack.length){ UI.sheetStack=stack; paintSheet(true); } }
+function closeSession(){ recStop(); const tmp=SESS&&(SESS.tmp||SESS.hasTmp), stack=SESS&&SESS.stack; $('#session').hidden=true; document.body.style.overflow=''; SESS=null; if(tmp) antPurge(); flushAll(); rerender(); histSync(); if(stack&&stack.length){ UI.sheetStack=stack; paintSheet(true); } }
 
 // ---------- Explication / leçon (Claude) ----------
 let aiCtl=null;
@@ -6175,7 +6183,7 @@ function modSheet(){
    <section class="mod-cover" style="${cov(m.color)}"><span class="cahier-ico">${miSvg(m.icon)}</span>
      <div class="stack" style="gap:3px;min-width:0"><p class="eyebrow">Matière · S${semNo(m.lvl,m.sem)}</p><h2>${esc(m.name)}</h2><p class="small">${plural(p.n,'cours','cours')}${subs.length>1?' · '+subs.length+' sous-matières':''} · ${p.pct} % appris</p></div>
      <span class="cahier-bar"><i style="width:${p.pct}%"></i></span></section>
-   <button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="m:${m.id}" ${nCards?'':'disabled'}>${nCards?'Réviser cette matière · '+plural(nCards,'carte'):'Pas encore de carte dans cette matière'}</button>`;
+   ${nCards?`<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="m:${m.id}">Réviser cette matière · ${plural(nCards,'carte')}</button>`:''}`;
   if(subs.length>1) h+=`<div class="section-title" style="margin:0"><h3>Sous-matières</h3><span class="small muted">${subs.length}</span></div>
    <div class="subrows">${subs.map(s=>{ const sp=progOf(s.all); return `<button class="subrow" data-act="sub-open" data-id="${s.id}" style="${cov(m.color)}"><span class="st"><span class="t">${esc(s.name)}</span><span class="m">${plural(s.all.length,'cours','cours')}${sp.pct?' · '+sp.pct+' % appris':''}</span></span>${I.chev}${stBar(sp)}</button>`; }).join('')}</div>`;
   else if(subs.length===1) h+=`<div class="section-title" style="margin:0"><h3>Cours</h3><span class="small muted">${subs[0].all.length}</span></div>
@@ -6208,7 +6216,7 @@ function subSheet(){
   return sheetTop(m.short)+`
    <div class="stack" style="gap:6px"><p class="eyebrow" style="display:flex;align-items:center;gap:6px"><span class="dotc" style="${cov(m.color)}"></span>${esc(m.name)} · S${semNo(m.lvl,m.sem)}</p><h2>${esc(s.name)}</h2>
     <p class="small muted">${plural(s.all.length,'cours','cours')} · ${p.pct} % appris</p>${p.n?stBar(p):''}</div>
-   <button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="s:${s.id}" ${nCards?'':'disabled'}>${nCards?'Réviser · '+plural(nCards,'carte'):'Pas encore de carte ici'}</button>
+   ${nCards?`<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="s:${s.id}">Réviser · ${plural(nCards,'carte')}</button>`:''}
    ${readySubPanel(s)}
    <div class="listbox">${s.all.map(c=>chapRow(c,K)).join('')||''}<button class="add-chap" data-act="add-chap" data-sub="${s.id}">+ Ajouter un cours</button></div>
    ${s.custom?`<button class="btn danger" data-act="sub-del" data-id="${s.id}">Supprimer cette sous-matière</button>`:''}`;
@@ -6474,9 +6482,22 @@ document.addEventListener('click', async e=>{
       for(const r of l){ const c=Object.values(S.cards).find(x=>x&&!x.tmp&&x.chap===ANT.chap&&x.front===r.front)||newCard({chap:ANT.chap, type:r.type, front:r.front, back:r.back||'', hint:r.hint||'', obj:r.obj||'', lvl:r.lvl||0, choices:r.choices||[], answer:r.answer||[]});
         c.err={n:((c.err&&c.err.n)||0)+1, t:now()}; saveCard(c); n++; }
       s.antKept=true; updateDueDot(); a.disabled=true; a.textContent=(n>1?n+' questions gardées':'1 question gardée')+' dans « Mes erreurs »'; toast('Gardées dans « Mes erreurs » et dans les cartes de la leçon.', 3000); break; }
-    case 'qroc-go': { const ids=lessonQrocs(d.id).map(c=>c.id); if(!ids.length) break; const stack=UI.sheetStack.slice(); // tes QROC : les questions de tes objectifs traités
-      UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
-      startSession('list', 'c:'+d.id, {ids, ordered:true, qroc:d.id}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
+    case 'qroc-go': { const id=d.id; if(!CH[id]) break; await preLoad(id); // tes QROC : celles de tes objectifs traités, et celles du cours de la promo
+      const own=lessonQrocs(id), seen=new Set(own.map(c=>preKey(c.front))), ids=own.map(c=>c.id); let tmp=false;
+      antPurge(); for(const q of promoQrocs(id)){ const k=preKey(q.front); if(seen.has(k)) continue; seen.add(k);
+        const c=newCard({chap:id, type:'qa', front:q.front, back:q.back, tmp:true}); S.cards[c.id]=c; ids.push(c.id); tmp=true; }
+      if(!ids.length){ toast('Pas encore de QROC pour cette leçon.'); break; }
+      const stack=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
+      startSession('list', 'c:'+id, {ids, ordered:true, qroc:id, tmpOk:tmp}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
+    case 'pre-go': preStart(d.id); break; // l'examen d'abord
+    case 'pre-retest': { const P=preOf(d.id); preStart(d.id, P?P.ko:null); break; }
+    case 'pre-learn': { const id=d.id; if(!CH[id]) break; UI.preOnly=id; UI.mqId=id; UI.mq=null; if(SESS) closeSession(); otWarm(id); openSheet(mqSheet); mqGo('#mqO'); break; }
+    case 'pre-only': UI.preOnly=d.v==='1'?d.id:''; paintSheet(true); mqGo('#mqO'); break;
+    case 'pre-ok': { const id=d.id, P=preOf(id)||{}; if(!CH[id]) break; const full=(P.n||0)>0 && (P.ok||[]).length>=P.n; // tout su : la leçon est à toi
+      if(statusOf(id)<(full?3:2)) setStatus(id, full?3:2); mqSet(id, {od:mqOf(id).od||now()}); updateDueDot(); if(SESS) closeSession();
+      toast(full?'Leçon terminée : elle passe « Maîtrisé ».':'Leçon terminée : elle passe « Appris ».', 3600); break; }
+    case 'sch-form': { if(!schOf(d.k)) break; UI.schKey=d.k; openSheet(schFormSheet); break; } // la forme de l'organigramme
+    case 'sch-pick': { schSet(UI.schKey, d.ty||''); haptic(); paintSheet(true); break; }
     case 'qroc-promo': { if(!CH[d.id]) break; let r=null; try{ r=await readyLoad(d.id); }catch{} // les QROC du cours de la promo : un entraînement, rien n'est enregistré
       const list=r&&Array.isArray(r.cards)?r.cards.filter(x=>Array.isArray(x)&&x[0]==='q'&&x[1]&&x[2]).map(x=>({type:'qa', front:String(x[1]), back:String(x[2])})):[];
       if(!list.length){ toast(navigator.onLine?'Pas de QROC de la promo pour cette leçon.':'Connecte-toi pour charger les QROC de la promo.'); break; }
@@ -6527,7 +6548,7 @@ document.addEventListener('click', async e=>{
       toast("Ouvre le fichier téléchargé : ton agenda ajoute le rappel de chaque jour.", 4200); break; }
     case 'start': if(d.syn||d.tri||d.exa){ const ids=Object.values(S.cards).filter(c=>d.syn?c.syn===d.syn:d.tri?c.tri===d.tri:c.exa===d.exa).map(c=>c.id); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list','all',{ids}); break; }
       UI.sheetStack=[]; paintSheet(); if(SESS) { $('#session').hidden=true; SESS=null; } startSession(d.mode, d.scope, d.min?{minutes:+d.min}:null); break;
-    case 'start-missed': { const ids=UI.lastMissed||[], o=SESS, q=!!(o&&(o.qroc||o.qrocRe)); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', q?o.scope:'all', {ids, write:q}); if(SESS&&q) SESS.stack=o.stack; break; }
+    case 'start-missed': { const ids=UI.lastMissed||[], o=SESS, q=!!(o&&(o.qroc||o.qrocRe)); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', q?o.scope:'all', {ids, write:q, tmpOk:true}); if(SESS&&q) SESS.stack=o.stack; break; }
     case 'rev-mode': UI.rev.mode=d.m; rerender(); break;
     case 'reveal': { if(a.id==='flash'){ if(e.target.closest('a[href],input,textarea,select,summary,label,video,audio')) break; const sl=window.getSelection&&getSelection(); if(sl && String(sl).trim()) break; tipInc('tap','N'); } reveal(); break; }
     case 'qcm-show': { const cur=SESS&&SESS.cur; if(cur){ const t=$('#qcmRecall'); if(t) cur.recall=t.value; cur.hideQ=false; paintSession(); } break; }
@@ -8651,11 +8672,12 @@ async function schAdd(id){ const x=SCH_BY[id]; if(!x||schHas(id)) return 0; let 
 function schRemove(id){ let n=0; for(const c of Object.values(S.cards)) if(c.sch===id){ deleteCard(c.id); n++; } return n; }
 
 // ---------- S'entraîner sur une leçon : cas cliniques liés et QCM préparés par Claude ----------
-function trainChapPanel(id){ const cs=CASES.filter(x=>x.ch.includes(id));
+function trainChapPanel(id){ const cs=CASES.filter(x=>x.ch.includes(id)), q=isQroc(id); // en sémiologie, l'examen pose des QROC : pas de QCM ici
+  if(q && !cs.length) return '';
   return `<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>S'entraîner sur cette leçon</h3></div>
    ${cs.map(x=>`<button class="btn btn-soft" data-act="cas-start" data-id="${x.id}" style="justify-content:space-between;width:100%"><span>Cas clinique · ${esc(x.n)}</span>${I.chev}</button>`).join('')}
-   <button class="btn btn-soft" data-act="gen-qcm" data-id="${id}" style="justify-content:space-between;width:100%"><span>QCM sur cette leçon, préparés par Claude</span>${I.chev}</button>
-   <p class="small muted">${AI.sample?'Claude prépare les QCM à partir du contenu de la leçon et les ajoute directement à la leçon.':'Ici, XamXam prépare un texte à copier dans Claude ; tu colles ensuite sa réponse et les QCM sont ajoutés à la leçon.'}</p></section>`; }
+   ${q?'':`<button class="btn btn-soft" data-act="gen-qcm" data-id="${id}" style="justify-content:space-between;width:100%"><span>QCM sur cette leçon, préparés par Claude</span>${I.chev}</button>
+   <p class="small muted">${AI.sample?'Claude prépare les QCM à partir du contenu de la leçon et les ajoute directement à la leçon.':'Ici, XamXam prépare un texte à copier dans Claude ; tu colles ensuite sa réponse et les QCM sont ajoutés à la leçon.'}</p>`}</section>`; }
 async function chapCourseText(id){ // ce que XamXam a du cours de ce chapitre : notes de l'étudiant et leçon tirée de son polycopié
   let obj='', rest=''; try{ if(READY[id]){ const r=await readyLoad(id);
     obj=(r.obj||[]).map(o=>'Objectif : '+o).join('\n');
@@ -8913,15 +8935,19 @@ function obTopPanel(id){ // en ouvrant la leçon : ses objectifs d'abord, pour s
   if(!n) return `<section class="panel stack" id="obTop"><h3 style="margin:0">Objectifs de la leçon</h3>${obJunkNote(id, O)}
     <p class="small" style="margin:0">${otHas(id)?"L'appli n'a pas trouvé les objectifs écrits dans ton cours : Claude peut les relever, puis les traiter.":"Importe ton cours : l'appli y relève les objectifs (souvent au début, ou sur la première diapo). C'est ce que tu dois savoir, et ce que tes "+(isQroc(id)?'QROC':'QCM')+" interrogent."}</p>
     <button class="btn btn-primary" data-act="${otHas(id)?'mq-open':'imp-lesson'}" data-id="${id}">${otHas(id)?'Relever les objectifs avec Claude':'Importer mon cours'}</button>${obEditHTML(id, O, false)}</section>`;
-  const tr=otCount(id, L), all=UI.obAll===id||n<=8;
+  const tr=otCount(id, L), all=UI.obAll===id||n<=8, P=preOf(id), st=statusOf(id);
   const line=p.qd?'<strong>'+(isQroc(id)?'QROC faites le ':'QCM de la fac faits le ')+esc(fmtShort(new Date(p.qd)))+(p.qs!=null?' · '+p.qs+'&nbsp;%':'')+'</strong>'
     :!tr?'Pas encore traités : ouvre « Objectifs traités », Claude les traite à partir du cours.':(tr<n?tr+' sur '+n+' traités. ':'')+'Apprends-les, puis fais tes '+(isQroc(id)?'QROC.':'QCM de la fac.');
   return `<section class="panel stack" id="obTop"><div class="stack" style="gap:2px"><p class="eyebrow" style="margin:0">À savoir</p><h3 style="margin:0">Objectifs de la leçon <span class="small muted">· ${n}</span></h3></div>
     ${obJunkNote(id, O)}<ol class="ob-list">${(all?L:L.slice(0,7)).map(t=>`<li>${esc(t)}</li>`).join('')}</ol>
     ${all?'':`<button class="btn-link" style="align-self:flex-start" data-act="ob-all" data-id="${id}">Voir les ${n} objectifs</button>`}
     ${OB_SRC[O.src]?`<p class="small muted" style="margin:0">${esc(OB_SRC[O.src])}</p>`:''}
-    <div class="row"><button class="btn btn-primary" style="flex:1" data-act="mq-open" data-id="${id}">Objectifs traités</button><button class="btn btn-soft" style="flex:1" data-act="org-open" data-id="${id}">Organigramme</button></div>
-    <p class="small muted" style="margin:0">${line}</p>
+    ${P?`<p class="small pre-line" style="margin:0"><strong>Ton point de départ</strong> · ${P.ok.length} sur ${P.n}${P.ko.length?` · ${P.ko.length} à apprendre`:' · rien à réapprendre'} <button class="btn-link" data-act="pre-go" data-id="${id}">Refaire le test</button></p>`
+     :preCan(id)&&st<3?`<button class="btn btn-primary" data-act="pre-go" data-id="${id}">Commencer par l'examen</button>
+      <p class="small muted" style="margin:0">Une question par objectif, avant de lire : tu n'apprends ensuite que ce que tu rates. Rien n'est enregistré.</p>`:''}
+    <div class="row">${P&&P.ko.length?`<button class="btn btn-primary" style="flex:1" data-act="pre-learn" data-id="${id}">Apprendre ${P.ko.length>1?'les '+P.ko.length+' objectifs':"l'objectif"}</button>`
+      :`<button class="btn ${P||!preCan(id)||st>=3?'btn-primary':'btn-soft'}" style="flex:1" data-act="mq-open" data-id="${id}">Objectifs traités</button>`}<button class="btn btn-soft" style="flex:1" data-act="org-open" data-id="${id}">Organigramme</button></div>
+    <p class="small muted" style="margin:0">${st?`<strong>${esc(STATUS[st])}</strong> · `:''}${line}</p>
     ${obEditHTML(id, O, false)}</section>`;
 }
 // Objectifs traités : pour chaque objectif, sa réponse en gros, puis en détail avec les explications, et l'organigramme qui lui va ; Claude traite ceux qui n'en ont pas encore
@@ -9137,29 +9163,29 @@ function otFillHTML(id, U, T, n){ // ce qui reste à faire : les réponses, l'es
     ${U.err?`<p class="small" style="margin:0;color:var(--bad)">${esc(U.err)}</p>`:''}
     ${miss.length||qn?`<p class="small muted" style="margin:0">${mine?'Claude répond seulement avec ton cours (tes notes ou tes documents de la leçon).':has?"Claude répond avec le cours de la promo, des années passées : vérifie avec ton cours. Pour qu'il réponde avec le tien, ajoute-le dans « Mes documents de cours ».":'Claude part des réponses déjà écrites.'} Les réponses restent ici, à apprendre ; ${QC?'les QROC vont dans « Faire mes QROC » et dans tes révisions.':"les QCM vont dans « QCM de l'appli » et dans tes révisions."}</p>`:''}</div>`;
 }
-function otListHTML(id, L, m, mode){ // chaque objectif, puis sa réponse : en gros, ou en détail avec ses explications
+function otListHTML(id, L, m, mode, only){ // chaque objectif, puis sa réponse : en gros, ou en détail avec ses explications
   const {L:lv}=ficheCards(id);
-  return `<ol class="ot-list">${L.map((t,i)=>{ const cs=otSort(m[i]), ok=cs.length>0;
+  return `<ol class="ot-list">${L.map((t,i)=>{ if(only && !only.includes(i)) return ''; const cs=otSort(m[i]), ok=cs.length>0;
     const ans=!ok?'<p class="small muted ot-none">Pas encore traité.</p>'
       :mode!=='d'?`<div class="rt ot-g">${md(otGen(cs))}</div>`
       :(cs.length===1&&cs[0].type==='qa'?(String(cs[0].back||'').trim()?`<div class="rt fiche-a">${md(cs[0].back)}</div>`:''):`<ol class="fiche-l">${cs.map(x=>ficheItem(x, lv)).join('')}</ol>`)
-       +(()=>{ const ss=otSchs(t, cs), ty=[...new Set(ss.map(x=>x.type))]; return `<button class="btn-link ot-org" data-act="org-open" data-id="${id}" data-o="${i}">${ty.length>1?'Ses organigrammes':(ss.length>1?'Ses organigrammes ':'Son organigramme ')+esc(otTypeName(ty[0]))}</button>`; })();
+       +(()=>{ const ss=otSchs(t, cs).map((x,j)=>schView(schKey(id,i,j), x)), ty=[...new Set(ss.map(x=>x.type))];
+         return `<div class="ot-orgs"><button class="btn-link ot-org" data-act="org-open" data-id="${id}" data-o="${i}">${ty.length>1?'Ses organigrammes':(ss.length>1?'Ses organigrammes ':'Son organigramme ')+esc(otTypeName(ty[0]))}</button>${ss.length===1?`<button class="btn-link" data-act="sch-form" data-k="${esc(schKey(id,i,0))}">Changer de forme</button>`:''}</div>`; })();
     return `<li><details class="ot-d${ok?' ok':''}" open><summary><span class="ot-n" aria-hidden="true">${i+1}</span><span class="ot-t">${esc(t)}</span></summary><div class="ot-a">${ans}</div></details></li>`; }).join('')}</ol>`;
 }
 function mqQrocHTML(id, p, n, st, nq){ // étape 2 en sémiologie : les QROC, à l'écrit
-  const nr=lessonQrocs(id).length, rp=!!READY[id];
+  const nr=lessonQrocs(id).length, np=promoQrocs(id).filter(q=>!lessonQrocs(id).some(c=>preKey(c.front)===preKey(q.front))).length, tot=nr+np, P=preOf(id);
   return `<section class="panel stack${UI.mqFocus==='qcm'?' mq-hi':''}" id="mqQ"><h3 style="margin:0">2. Tes QROC</h3>
-    <p class="small" style="margin:0">En sémiologie, l'examen pose des QROC. ${p.od?'Maintenant, réponds':'Ensuite, réponds'} par écrit aux questions de cette leçon : l'appli corrige élément par élément${nr?' et note ton score':''}.</p>
-    ${nr?`<button class="btn btn-primary" data-act="qroc-go" data-id="${id}">Faire mes QROC · ${plural(nr,'question')}</button>`:''}
-    <div class="row">${rp?`<button class="btn btn-soft" style="flex:1" data-act="qroc-promo" data-id="${id}">QROC de la promo</button>`:''}<button class="btn ${nr||rp?'btn-soft':'btn-primary'}" style="flex:1" data-act="qroc-ai" data-id="${id}">QROC préparées par Claude</button></div>
-    <p class="small muted" style="margin:0">${nr?'Tes QROC : celles de tes objectifs traités, et tes cartes question-réponse de la leçon. ':''}${rp?"Celles de la promo viennent du cours des années passées : un entraînement, rien n'est enregistré.":''}</p>
+    <p class="small" style="margin:0">En sémiologie, l'examen pose des QROC. ${p.od?'Maintenant, réponds':'Ensuite, réponds'} par écrit aux questions de cette leçon : l'appli corrige élément par élément${tot?' et note ton score':''}.</p>
+    ${P&&P.ko.length?`<button class="btn btn-primary" data-act="pre-retest" data-id="${id}">Refaire ${P.ko.length>1?'mes '+P.ko.length+' questions ratées':'ma question ratée'}</button>`:''}
+    ${tot?`<button class="btn ${P&&P.ko.length?'btn-soft':'btn-primary'}" data-act="qroc-go" data-id="${id}">Faire mes QROC · ${plural(tot,'question')}</button>`:''}
+    <p class="small muted" style="margin:0">${nr?'Les QROC de tes objectifs traités et tes cartes question-réponse de la leçon':''}${nr&&np?", et les ":''}${np?(nr?'':'Les ')+np+" du cours de la promo, des années passées (elles ne sont pas enregistrées)":''}${tot?'.':''}</p>
     <p class="small" style="margin:0"><strong>QROC de ta fac</strong> (annales, fascicules)&nbsp;: fais-les, puis touche ton score.</p>
     <div class="chips" role="group" aria-label="Ton score aux QROC">${[20,40,60,80,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
     ${p.qd?`<p class="small" style="margin:0"><strong>QROC faites le ${esc(fmtShort(new Date(p.qd)))}${p.qs!=null?' · '+p.qs+'&nbsp;%':''}</strong>${p.qs!=null&&p.qs<60?'. Revois les objectifs où tu as fait des erreurs, puis refais les QROC ratées.':p.qs!=null&&p.qs>=80?'. Bravo !':''}</p>`
      :`<button class="btn-link" data-act="mq-qd">Faites, sans noter de score</button>`}
     ${p.qd&&p.qs!=null&&p.qs<60&&n?`<button class="btn btn-soft" data-act="mq-rev">Revoir mes objectifs traités</button>`:''}
     ${p.qd&&p.qs!=null&&p.qs>=80&&st===2?`<button class="btn btn-soft" data-act="set-status" data-id="${id}" data-s="3">Marquer « Maîtrisé »</button>`:''}
-    <p class="small muted" style="margin:0">Des QCM aussi&nbsp;? ${nq?`<button class="btn-link" data-act="qnow-go" data-id="${id}">QCM de l'appli (${nq})</button> ou `:''}<button class="btn-link" data-act="qnow-ai" data-id="${id}">QCM préparés par Claude</button></p>
    </section>`;
 }
 function mqSheet(){
@@ -9170,9 +9196,9 @@ function mqSheet(){
     <p class="small muted" style="margin:0">D'abord ses objectifs traités, en gros puis en détail. Ensuite, tes ${isQroc(id)?'QROC':'QCM de la fac'}.</p></div>`;
   const fill=n?otFillHTML(id, U, T, n):'';
   const s1=`<section class="panel stack" id="mqO"><div class="section-title"><h3 style="margin:0">1. Tes objectifs traités${n?` <span class="small muted">· ${n}</span>`:''}</h3>${n?`<button class="btn btn-ghost" data-act="org-open" data-id="${id}">Organigramme</button>`:''}</div>
-    ${obJunkNote(id, O)}${n?`<div class="seg" role="group" aria-label="Réponses"><button data-act="ot-lv" data-lv="g" aria-pressed="${!dm}">En gros</button><button data-act="ot-lv" data-lv="d" aria-pressed="${dm}">En détail</button></div>
+    ${preBanner(id)}${obJunkNote(id, O)}${n?`<div class="seg" role="group" aria-label="Réponses"><button data-act="ot-lv" data-lv="g" aria-pressed="${!dm}">En gros</button><button data-act="ot-lv" data-lv="d" aria-pressed="${dm}">En détail</button></div>
      <p class="small" style="margin:0">${dm?'Chaque objectif en détail, avec les explications de la leçon.':"L'essentiel de chaque objectif : apprends-le d'abord, puis passe au détail."}</p>
-     ${miss.length===n?fill:''}${otListHTML(id, L, m, U.lv)}${miss.length<n?fill:''}
+     ${miss.length===n?fill:''}${otListHTML(id, L, m, U.lv, (P0=>P0&&UI.preOnly===id&&P0.ko.length?P0.ko:null)(preOf(id)))}${miss.length<n?fill:''}
      ${!dm&&miss.length<n?`<button class="btn btn-soft" data-act="ot-lv" data-lv="d">Passer au détail</button>`:''}
      ${loose>0?`<p class="small muted" style="margin:0">${loose>1?loose+' autres cartes de cette leçon ne sont rattachées':"1 autre carte de cette leçon n'est rattachée"} à aucun de ces objectifs : <button class="btn-link" data-act="fiche-open" data-id="${id}">Ma fiche</button></p>`:''}
      ${OB_SRC[O.src]?`<p class="small muted" style="margin:0">${esc(OB_SRC[O.src])}</p>`:''}`
@@ -9248,8 +9274,8 @@ const dgTxt = t => inline(esc(nbh(t)));
 const mmN = (h, c, cls, seq) => ({h, c:c||[], cls:cls||'', seq:!!seq});
 const mmLg = t => String(t||'').length>90?'mm-long':'';
 const mmTree = ns => ns.map(x=>mmN(x.h?`<b>${dgTxt(x.t)}</b>`:dgTxt(x.t), mmTree(x.c||[]), x.c&&x.c.length?'':mmLg(x.t)));
-function mmSch(s){ // un organigramme devient une branche : arbre, étapes qui s'enchaînent, cycle, fonctions, liens ou comparaison
-  const lab=(t, d)=>`<span class="mm-ty">${esc(otTypeName(s.type))}</span><span>${dgTxt(t||d)}</span>`, B=t=>`<b>${dgTxt(t)}</b>`;
+function mmSch(s, k){ // un organigramme devient une branche : arbre, étapes qui s'enchaînent, cycle, fonctions, liens ou comparaison
+  const lab=(t, d)=>`<span class="mm-ty${k?' mm-form':''}"${k?` data-act="sch-form" data-k="${esc(k)}"`:''}>${esc(otTypeName(s.type))}${k?' ▾':''}</span><span>${dgTxt(t||d)}</span>`, B=t=>`<b>${dgTxt(t)}</b>`;
   const step=(e,i)=>mmN(`<span class="mm-k">${i+1}</span><span class="mm-st"><b>${dgTxt(e.t)}</b>${e.d?`<small>${dgTxt(e.d)}</small>`:''}</span>`, [], 'mm-f'+(e.d&&e.d.length>110?' mm-long':''));
   switch(s.type){
     case 'hierarchique': case 'arborescent': return mmN(lab(s.titre, 'En détail'), mmTree(s.noeuds), 'mm-sch');
@@ -9266,7 +9292,7 @@ function mmLesson(id, c, L, m){ // la leçon, ses objectifs, puis pour chacun : 
   const num=(i, t)=>`<span class="mm-k">${i+1}</span><span>${esc(nbh(t))}</span>`;
   return mmN(esc(nbh(c.title)), L.map((t,i)=>{ const cs=otSort(m[i]);
     if(!cs.length) return mmN(num(i, t), [mmN(`<span>Pas encore traité.</span><button class="btn-link" data-act="mq-open" data-id="${id}">Le traiter</button>`, [], 'mm-none')], 'mm-f');
-    const why=otWhy(cs), kids=[mmN("<b>L'essentiel</b>", mmTree(orgGen(otGen(cs)))), ...otSchs(t, cs).map(mmSch).filter(Boolean)];
+    const why=otWhy(cs), kids=[mmN("<b>L'essentiel</b>", mmTree(orgGen(otGen(cs)))), ...otSchs(t, cs).map((x,j)=>mmSch(schView(schKey(id,i,j), x), schKey(id,i,j))).filter(Boolean)];
     if(why) kids.push(mmN('<b>Pourquoi</b>', [mmN(dgTxt(why), [], 'mm-long')], 'mm-why'));
     return mmN(num(i, t), kids, 'mm-f'); }));
 }
@@ -9274,6 +9300,109 @@ function mmHtml(n, k, d, o){ // k : le chemin de la case, pour la replier ; d : 
   const has=n.c.length>0, tg=has&&d>0, x=tg&&UI.mm.x.has(k), cls='mm-n'+(n.cls?' '+n.cls:'');
   const node=tg?`<button class="${cls}" data-act="mm-tg" data-k="${k}" aria-expanded="${!x}">${n.h}<span class="mm-tg" aria-hidden="true">${x?'›':'‹'}</span></button>`:`<div class="${cls}">${n.h}</div>`;
   return `<div class="mm-t${x?' mm-x':''}" data-d="${d}"${o!=null?` data-o="${o}"`:''}${d===1?` id="pnO${k.slice(2)}"`:''}><div class="mm-w">${node}</div>${has?`<div class="mm-c${n.seq?' mm-seq':''}">${n.c.map((y,j)=>mmHtml(y, k+'.'+j, d+1, d?o:j%4)).join('')}</div>`:''}</div>`;
+}
+// ---------- L'examen d'abord : une question par objectif, avant d'apprendre ----------
+// Rien n'est enregistré : les questions du test sont des copies temporaires. Seul le résultat (su / à apprendre) est gardé.
+const preOf = id => (S.prefs.pre||{})[id]||null;
+function preSet(id, v){ const p=S.prefs.pre||(S.prefs.pre={}); if(v) p[id]=v; else delete p[id]; savePrefs(); }
+const preWd = t => new Set(fold(String(t||'')).split(/[^a-z0-9]+/).filter(w=>w.length>=4 && !OBJ_PED.has(w) && !OBJ_STOP.has(w)).map(w=>w.slice(0,6)));
+const preHit = (a, b) => { if(!a.size) return 0; let n=0; for(const w of a) if(b.has(w)) n++; return n/a.size; };
+const promoQrocs = id => { const r=READY_DATA[id]; return r&&Array.isArray(r.cards)?r.cards.filter(x=>Array.isArray(x)&&x[0]==='q'&&x[1]&&x[2]).map(x=>({front:String(x[1]), back:String(x[2])})):[]; };
+const preKey = t => fold(plain(t)).replace(/[^a-z0-9]/g,'');
+const preCan = id => !!(CH[id] && chapObjs(id).list.length && (READY[id] || lessonQrocs(id).length)); // de quoi poser une question par objectif
+async function preLoad(id){ if(READY[id] && !READY_DATA[id]){ try{ await readyLoad(id); }catch{} } }
+async function preQuestions(id){ // une question par objectif : la tienne si tu en as une, sinon celle du cours de la promo qui lui va
+  const L=chapObjs(id).list; if(!L.length) return [];
+  await preLoad(id); const mine=otExMap(id, L), promo=promoQrocs(id), PW=promo.map(q=>preWd(q.front+' '+q.back)), used=new Set(), out=[];
+  L.forEach((t,i)=>{
+    const own=otSort(mine[i]).filter(c=>String(c.back||'').trim());
+    if(own.length){ const c=own.find(x=>(x.lvl||1)<=1)||own[0]; out.push({i, front:plain(c.front), back:String(c.back)}); return; }
+    const w=preWd(t); let bi=-1, bs=0.33;
+    PW.forEach((pw,j)=>{ if(used.has(j)) return; const sc=preHit(w, pw); if(sc>bs){ bs=sc; bi=j; } });
+    if(bi>=0){ used.add(bi); out.push({i, front:promo[bi].front, back:promo[bi].back}); }
+  });
+  return out;
+}
+async function preStart(id, only){ // le test : des copies temporaires, jamais enregistrées
+  let qs=[]; try{ qs=await preQuestions(id); }catch{}
+  if(only&&only.length) qs=qs.filter(q=>only.includes(q.i));
+  if(!qs.length){ toast(preCan(id)?"Pas de question pour ces objectifs : traite-les d'abord avec Claude.":"Pas encore de question pour cette leçon."); return; }
+  const stack=UI.sheetStack.length?UI.sheetStack.slice():((SESS&&SESS.stack)||[]);
+  antPurge(); const ids=[], map={};
+  for(const q of qs){ const c=newCard({chap:id, type:'qa', front:q.front, back:q.back, tmp:true}); S.cards[c.id]=c; ids.push(c.id); map[c.id]=q.i; }
+  UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
+  SESS={mode:'list', scope:'c:'+id, tmp:true, pre:{id, map, retest:!!(only&&only.length)}, stack, queue:ids, later:[], done:0, ok:0, start:now(), shown:0, total:ids.length, missed:[], seen:new Set()};
+  if((S.prefs.ans||'flip')==='flip') SESS.ans='write';
+  $('#session').hidden=false; document.body.style.overflow='hidden'; histSync(); nextCard();
+}
+function preDone(){ // ton point de départ : ce que tu sais déjà, ce qu'il te reste à apprendre
+  const s=SESS, P=s.pre, id=P.id, L=chapObjs(id).list, n=L.length, miss=new Set(s.missed), ko=[], ok=[];
+  for(const [cid, i] of Object.entries(P.map)) (miss.has(cid)?ko:ok).push(i);
+  const old=preOf(id)||{}, K=[...new Set(ko)].sort((a,b)=>a-b);
+  const O=[...new Set([...(P.retest?(old.ok||[]):[]), ...ok])].filter(i=>!K.includes(i)).sort((a,b)=>a-b);
+  preSet(id, {t:now(), ok:O, ko:K, n});
+  const done=!K.length, line=i=>`<li class="${K.includes(i)?'ko':'ok'}"><span class="ic" aria-hidden="true">${K.includes(i)?'○':'✓'}</span><span>${i+1}. ${esc(L[i]||'')}${K.includes(i)?'<span class="pre-todo">à apprendre</span>':''}</span></li>`;
+  const seen=[...new Set([...O, ...K])].sort((a,b)=>a-b);
+  $('#sessIn').innerHTML=`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Fermer">${I.x}</button><div class="sess-bar"><i style="width:100%"></i></div></div>
+   <div class="done"><h1 style="margin:0">${done?(P.retest?'Tout juste. La leçon est à toi.':'Tu sais déjà toute la leçon.'):`Tu sais déjà ${O.length} objectif${O.length>1?'s':''} sur ${n}.`}</h1>
+   <p class="muted" style="margin:0">${done?'Rien à réapprendre ici.':`Tu n'apprends que ${K.length>1?'les '+K.length+' autres':"l'autre"}, puis tu refais ${K.length>1?'ces questions':'cette question'}.`}</p>
+   <ul class="pre-res">${seen.map(line).join('')}</ul>
+   ${seen.length<n?`<p class="small muted" style="margin:0">${n-seen.length>1?(n-seen.length)+' objectifs n’ont pas encore de question':"1 objectif n'a pas encore de question"} : Claude peut les traiter dans «&nbsp;Objectifs traités&nbsp;».</p>`:''}
+   ${done?`<button class="btn btn-primary btn-lg" data-act="pre-ok" data-id="${esc(id)}">Leçon terminée</button>`
+     :`<button class="btn btn-primary btn-lg" data-act="pre-learn" data-id="${esc(id)}">Apprendre ${K.length>1?'les '+K.length+' objectifs':"l'objectif"}</button>`}
+   <button class="btn btn-ghost" data-act="sess-close">Fermer</button></div>`;
+  SESS.cur=null; SESS.finished=true; if(done) requestAnimationFrame(()=>doneFx(true));
+}
+function preBanner(id){ // dans « Objectifs traités » : ce que le test a montré
+  const P=preOf(id); if(!P) return '';
+  const only=UI.preOnly===id && P.ko.length;
+  return `<div class="pre-bar"><p class="small" style="margin:0"><strong>Ton point de départ</strong> · ${P.ok.length} sur ${P.n} le ${esc(fmtShort(new Date(P.t)))}${P.ko.length?` · ${P.ko.length} à apprendre`:' · rien à réapprendre'}</p>
+   ${P.ko.length?`<div class="seg" role="group" aria-label="Objectifs à voir"><button data-act="pre-only" data-id="${esc(id)}" data-v="1" aria-pressed="${!!only}">À apprendre · ${P.ko.length}</button><button data-act="pre-only" data-id="${esc(id)}" data-v="0" aria-pressed="${!only}">Tous · ${P.n}</button></div>`:''}</div>`;
+}
+// ---------- Les organigrammes : la même réponse dans la forme que tu veux ----------
+function schItems(s){ // l'organigramme ramené à un titre et des points, pour le redessiner autrement
+  switch(s.type){
+    case 'hierarchique': case 'arborescent': return {t:s.titre||'', it:(s.noeuds||[]).map(n=>({t:n.t, d:'', c:(n.c||[]).map(x=>x.t)}))};
+    case 'lineaire': case 'cascade': case 'circulaire': return {t:s.titre||'', it:(s.etapes||[]).map(e=>({t:e.t, d:e.d||'', c:e.d?[e.d]:[]}))};
+    case 'fonctionnel': return {t:s.centre||s.titre||'', it:(s.fonctions||[]).map(f=>({t:f.t, d:(f.c||[]).join(' ; '), c:(f.c||[]).slice()}))};
+    case 'relationnel': { const g=new Map(); for(const l of s.liens||[]){ const k=fold(l.de); if(!g.has(k)) g.set(k, {t:l.de, c:[]}); g.get(k).c.push((l.lien?l.lien+' : ':'')+l.vers); }
+      return {t:s.titre||'', it:[...g.values()].map(x=>({t:x.t, d:x.c.join(' ; '), c:x.c}))}; }
+    case 'comparatif': return {t:s.titre||'', it:(s.colonnes||[]).map((c,i)=>({t:c, d:'', c:(s.lignes||[]).filter(r=>r.v[i]).map(r=>r.t+' : '+r.v[i])}))};
+  }
+  return {t:'', it:[]};
+}
+function schAs(s, ty){ // le même contenu dans une autre forme ; null si la forme ne lui va pas
+  if(!s||!OT_TYPES[ty]) return null; if(s.type===ty) return s;
+  const {t, it}=schItems(s); if(!it.length) return null;
+  const txt=x=>x.d||(x.c||[]).join(' ; ');
+  if(ty==='hierarchique'||ty==='arborescent') return {type:ty, titre:t, noeuds:it.map(x=>({t:x.t, c:(x.c||[]).map(y=>({t:y, c:[]}))}))};
+  if(ty==='lineaire'||ty==='cascade'||ty==='circulaire') return it.length>=2?{type:ty, titre:t, etapes:it.slice(0,10).map(x=>({t:x.t, d:txt(x)}))}:null;
+  if(ty==='fonctionnel') return it.length>=2?{type:ty, titre:'', centre:t||it[0].t, fonctions:it.slice(0,10).map(x=>({t:x.t, c:(x.c||[]).slice(0,8)}))}:null;
+  if(ty==='relationnel'){ const L=[]; for(const x of it){ const cs=(x.c||[]).slice(0,6); if(cs.length) for(const y of cs) L.push({de:x.t, lien:'', vers:String(y)}); else if(t) L.push({de:t, lien:'', vers:x.t}); }
+    return L.length?{type:ty, titre:t, liens:L.slice(0,14)}:null; }
+  const cols=it.filter(x=>(x.c||[]).length).slice(0,4); if(cols.length<2) return null;
+  const nmax=Math.min(12, Math.max(...cols.map(x=>x.c.length))), lignes=[];
+  for(let i=0;i<nmax;i++){ const vs=cols.map(x=>String(x.c[i]||'')), lab=(vs.find(v=>/^[^:]{1,40}\s:\s/.test(v))||'').split(/\s:\s/)[0];
+    lignes.push({t:lab||('Point '+(i+1)), v:vs.map(v=>v.replace(/^[^:]{1,40}\s:\s/,''))}); }
+  return {type:'comparatif', titre:t, colonnes:cols.map(x=>x.t), lignes};
+}
+const schKey = (id, i, j) => id+'#'+i+'#'+j;
+const schPicked = k => (S.prefs.org||{})[k]||'';
+function schView(k, s){ const ty=schPicked(k); if(!ty||!s||ty===s.type) return s; return schAs(s, ty)||s; }
+function schSet(k, ty){ const o=S.prefs.org||(S.prefs.org={}); if(ty) o[k]=ty; else delete o[k]; savePrefs(); }
+function schOf(k){ const [id, i, j]=String(k||'').split('#'); const L=chapObjs(id).list, t=L[+i]; if(!t) return null;
+  const cs=otSort(otMap(id, L)[+i]||[]); if(!cs.length) return null; return otSchs(t, cs)[+j]||null; }
+function schFormSheet(){ // choisir la forme : les 8 formes, celle qui est dessinée est marquée
+  const k=UI.schKey||'', [id, i]=String(k).split('#'), base=schOf(k), top=sheetTop('Forme de l\u2019organigramme');
+  if(!base) return top+'<p>Organigramme introuvable.</p><button class="btn btn-ghost" data-act="sheet-back">Fermer</button>';
+  const cur=schView(k, base), L=chapObjs(id).list; if(!UI.mm||UI.mm.id!==id) UI.mm={id, x:new Set()}; // l'aperçu se dessine comme sur la carte
+  const ok=Object.keys(OT_TYPES).filter(ty=>ty===base.type||!!schAs(base, ty));
+  return top+`<div class="stack" style="gap:4px"><p class="eyebrow" style="margin:0">Objectif ${+i+1}</p><h2 style="margin:0;font-size:1.25rem">${esc(L[+i]||'')}</h2>
+   <p class="small muted" style="margin:0">La même réponse, dessinée autrement. Touche une forme : elle s\u2019affiche tout de suite et reste choisie.</p></div>
+   <div class="chips sch-forms" role="group" aria-label="Formes">${ok.map(ty=>`<button class="chip" data-act="sch-pick" data-ty="${ty}" aria-pressed="${cur.type===ty}">${esc(otTypeName(ty))}</button>`).join('')}</div>
+   <div class="sch-prev"><div class="pn">${mmHtml(mmSch(cur)||mmN('—', []), 'p', 0, 0)}</div></div>
+   ${schPicked(k)?`<button class="btn btn-ghost" data-act="sch-pick" data-ty="">Revenir à la forme proposée (${esc(otTypeName(base.type))})</button>`:''}
+   <button class="btn btn-primary" data-act="sheet-back">C\u2019est bon</button>`;
 }
 function orgSheet(){ // toute la leçon en carte mentale : rien n'est coupé, on replie les branches, on zoome
   const id=UI.orgId, c=CH[id], top=sheetTop('Organigramme'); if(!c) return top+'<p>Leçon introuvable.</p>';
