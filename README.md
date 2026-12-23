@@ -49,6 +49,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
 ## Cours et examens
 
 - **Cours → un cours** : documents de cours (tout type de fichier, gardé sur l'appareil), notes, cartes.
+- **Syndromes dans la leçon** : quand une fiche syndrome apparaît dans une leçon (titre, objectifs ou cours importé),
+  elle s'affiche dans la leçon. En sémiologie, ses 3 questions (définition, signes, causes) rejoignent les QROC de la leçon
+  dès qu'elle est « Vu en cours » (en attente jusqu'à « Appris ») : dans la leçon qui porte son nom s'il y en a une,
+  sinon dans celle qui la cite. Ailleurs (matières en QCM), la fiche seule. Une question retirée ne revient pas.
+  Code : `lessonSyns`, `synAuto`, `synChapPanel` ; les autres noms d'un syndrome sont dans `SYN_ALIAS`.
 - **Une leçon** : ses objectifs s'affichent en premier, pour savoir quoi apprendre. L'appli les relève dans ton cours
   dès que tu l'ajoutes (documents PDF, Word, PowerPoint, texte, ou cours importé) ; sinon Claude les relève, et sa réponse
   collée les donne. **Objectifs traités** : chaque objectif

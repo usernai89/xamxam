@@ -343,10 +343,6 @@ mark.filled{background:var(--hl)!important;color:var(--hl-ink)!important;font-we
 .pl-wk[open]>summary{margin-bottom:8px}
 .plan-row.pl-ok{opacity:.75}
 .plan-row.pl-ok .pr-n{color:var(--good)}
-.exo-in{display:flex;align-items:center;gap:10px;font-weight:400}
-.exo-in input{flex:1;min-width:0;font-variant-numeric:tabular-nums}
-.exo-in span{font-weight:700;white-space:nowrap}
-.exo-steps{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:4px;font-variant-numeric:tabular-nums}
 /* Cadre des maquettes : barre du haut, onglets en pastille */
 .appbar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:2px;height:calc(56px + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) max(6px,env(safe-area-inset-right,0px)) 0 max(14px,env(safe-area-inset-left,0px));background:var(--surface);border-bottom:1px solid var(--line)}
 .ab-brand{flex:1 1 auto;display:flex;align-items:center;gap:10px;min-height:44px;padding:0;border:0;background:none;color:var(--fg);text-align:left}
@@ -1133,16 +1129,6 @@ details.syn[open]>summary .chev{transform:rotate(90deg)}
 .chbar .track{height:8px;border-radius:999px;background:var(--surface2);overflow:hidden}
 .chbar .track i{display:block;height:100%}
 .chbar b{text-align:right}
-.eng-list{display:flex;flex-direction:column}
-.eng-row{display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
-.eng-row>span{display:flex;flex-direction:column;gap:2px;min-width:0;line-height:1.35}
-.eng-q{margin:0;font-family:var(--font-display);font-size:1.5rem;line-height:1.25}
-.eng-bar{display:block;height:6px;border-radius:999px;background:var(--surface2);overflow:hidden;margin-top:4px}
-.eng-bar i{display:block;height:100%;background:var(--accent2)}
-.eng-res{padding:10px 12px;border-radius:var(--r-sm);line-height:1.5}
-.eng-res.ok{background:var(--good);color:var(--bg)}
-.eng-res.mid{background:var(--hl);color:var(--hl-ink)}
-.eng-res.ko{background:var(--surface2)}
 .cas-steps{list-style:none;margin:0;padding:0;display:flex;gap:6px}
 .cas-steps li{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:5px;font-size:0.75rem;font-weight:700;color:var(--muted)}
 .cas-steps li span{display:block;height:6px;border-radius:999px;background:var(--surface2)}
@@ -1481,10 +1467,8 @@ x-nw{white-space:nowrap}
     <button class="tab sc side-only" data-act="plan-open"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v16H4zM4 10h16M9 3v4M15 3v4"/></svg></span>Mon programme</button>
     <button class="tab sc side-only" data-act="bl-open"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM12 9v4l2.5 1.5M10 2h4"/></svg></span>Examen blanc</button>
     <button class="tab sc side-only" data-act="cas-open"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 12.5-6.6M18 15v6M15 18h6"/></svg></span>Cas cliniques</button>
-    <button class="tab sc side-only" data-act="exo-open"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg></span>Exercices de calcul</button>
     <button class="tab sc side-only" data-act="sch-open"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM4 15l4-4 4 4 3-3 5 5M15 9h.01"/></svg></span>Analyse d'images</button>
     <button class="tab sc side-only" data-act="exa-open"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v5a4 4 0 0 0 8 0V4M10 13v2a5 5 0 0 0 10 0v-1M20 13a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3"/></svg></span>Examen clinique</button>
-    <button class="tab sc side-only" data-act="eng-open"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h11v8H8l-4 3zM15 9h5v8l-3-2h-6v-2"/></svg></span>Anglais médical</button>
     <button class="tab sc side-only" data-act="gs-open"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zM20 20l-4-4"/></svg></span>Chercher partout</button>
   </div>
   <div class="side-foot" id="sideFoot"></div>
@@ -1852,7 +1836,7 @@ const FONTS = {
  jakarta:{name:'Moderne', css:"'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"},
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
-const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', eng:'Anglais médical', cas:'Cas cliniques', img:"Analyse d'images", exo:'Exercices de calcul', edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
+const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', cas:'Cas cliniques', img:"Analyse d'images", edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
 const DEFAULT_PREFS = {t:0, name:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
@@ -2040,7 +2024,8 @@ function loadLocal(){
 // Passage au style « Cahier » : une seule fois (les anciens thèmes restent dans Moi → Apparence).
 // « ui » n'est volontairement pas dans DEFAULT_PREFS : son absence signale des réglages d'avant ce style.
 function migratePrefs(){ const p=S.prefs; if(!p.level && (Object.keys(S.progress||{}).length || Object.keys(S.cards||{}).length)){ p.level='L3'; p.levelSem=1; } if(!(p.ui>=2)){ p.theme='cahier'; p.accent=''; p.font='nunito'; p.heads='expressive'; p.radius='soft'; p.density='normal'; p.ui=2; } if(p.ui<3){ p.font='atkinson'; p.radius='round'; p.ui=3; } if(p.ui<4){ p.theme='neon'; p.mode='dark'; p.accent=''; p.font='jakarta'; p.radius='round'; p.ui=4; }
-  if(p.ui<5){ if(!(THEMES[p.theme]||{}).style) p.classicTheme=p.theme; p.theme='poly'; p.ui=5; } } // une fois : le style « Polycopié » (E) ; « La une » (F), « Nuit » (G) et Classique au choix dans Moi
+  if(p.ui<5){ if(!(THEMES[p.theme]||{}).style) p.classicTheme=p.theme; p.theme='poly'; p.ui=5; } // une fois : le style « Polycopié » (E) ; « La une » (F), « Nuit » (G) et Classique au choix dans Moi
+  delete p.exo; for(const c of Object.values(S.cards||{})) if(c&&c.eng){ delete S.cards[c.id]; S.trash[c.id]=now(); } } // exercices de calcul et anglais médical retirés : leurs données partent aussi
 let localTimer;
 function saveLocal(){ clearTimeout(localTimer); localTimer=setTimeout(writeLocal, 250); }
 function writeLocal(){
@@ -2201,7 +2186,7 @@ function saveCard(c, opts={}){
   S.cards[c.id]=c; saveLocal(); cloudPut('cards/'+c.id, opts.fast?300:700);
 }
 function deleteCard(id){ delete S.cards[id]; S.trash[id]=now(); saveLocal(); cloudDel('cards/'+id); cloudPut('trash'); }
-function setStatus(chapId, s){ S.progress[chapId]={...(S.progress[chapId]||{}), s, t:now()}; saveLocal(); cloudPut('progress'); }
+function setStatus(chapId, s){ S.progress[chapId]={...(S.progress[chapId]||{}), s, t:now()}; saveLocal(); cloudPut('progress'); if(s>=1 && synAuto(chapId)) updateDueDot(); }
 function seenLesson(id){ if(CH[id] && statusOf(id)===0){ setStatus(id, 1); if(UI.sheetStack.length) paintSheet(true); rerender(); } } // tu ouvres son cours : « Vu en cours »
 function autoMaster(id, v, n, pre){ // 80 % ou plus à tes QCM ou à tes QROC : la leçon passe « Maîtrisé » toute seule
   if(!CH[id] || !(v>=80) || (n!=null && n<3)) return false; const old=statusOf(id); if(old>=3) return false;
@@ -2263,7 +2248,6 @@ function inScope(c, scope){
   if(scope==='syn') return !!c.syn;
   if(scope==='tri') return !!c.tri;
   if(scope==='exa') return !!c.exa;
-  if(scope==='eng') return !!c.eng;
   if(scope==='sch') return !!c.sch;
   if(scope==='exam') return !!c.exam;
   if(scope.startsWith('e:')) return c.exam===scope.slice(2);
@@ -2280,7 +2264,6 @@ function scopeLabel(scope){
   if(scope==='syn') return 'Fiches syndromes';
   if(scope==='tri') return 'Triades';
   if(scope==='exa') return 'Examen clinique';
-  if(scope==='eng') return 'Anglais médical';
   if(scope==='sch') return "Analyse d'images";
   if(scope==='exam') return 'Annales';
   if(scope.startsWith('e:')) return annLabel(scope.slice(2));
@@ -2313,7 +2296,7 @@ function todayPlan(scope){
     rev:cards.filter(x=>x.srs.state==='review'&&x.srs.due<end).sort((a,b)=>a.srs.due-b.srs.due).slice(0,c.rev),
     nw:(open=>cards.filter(x=>x.srs.state==='new'&&x.later!==dk&&open(x)).sort((a,b)=>lvlOf(a)-lvlOf(b)||(a.created||0)-(b.created||0)).slice(0,c.nw))(lvlGate(cards)) };
 }
-function cardGroup(c){ const ch=CH[c.chap]; if(ch) return {k:'c:'+c.chap, name:ch.title, sub:SUBS[ch.sub].name}; if(c.syn) return {k:'syn', name:'Fiches syndromes'}; if(c.tri) return {k:'tri', name:'Triades'}; if(c.exa) return {k:'exa', name:'Examen clinique'}; if(c.eng) return {k:'eng', name:'Anglais médical'}; if(c.sch) return {k:'sch', name:"Analyse d'images"}; if(c.exam) return {k:'exam', name:'Annales'}; return {k:'', name:'Sans leçon'}; }
+function cardGroup(c){ const ch=CH[c.chap]; if(ch) return {k:'c:'+c.chap, name:ch.title, sub:SUBS[ch.sub].name}; if(c.syn) return {k:'syn', name:'Fiches syndromes'}; if(c.tri) return {k:'tri', name:'Triades'}; if(c.exa) return {k:'exa', name:'Examen clinique'}; if(c.sch) return {k:'sch', name:"Analyse d'images"}; if(c.exam) return {k:'exam', name:'Annales'}; return {k:'', name:'Sans leçon'}; }
 function planGroups(p){
   const g={}; const add=(c,f)=>{ const o=cardGroup(c); const key=o.k+'|'+o.name; const x=g[key]||(g[key]={k:o.k, name:o.name, sub:o.sub||'', rev:0, lrn:0, nw:0}); x[f]++; };
   p.rev.forEach(c=>add(c,'rev')); p.lrn.forEach(c=>add(c,'lrn')); p.nw.forEach(c=>add(c,'nw'));
@@ -2403,10 +2386,7 @@ function gsResults(){
   const sy=SYNDROMES.filter(x=>hit(x.n+' '+x.s.join(' ')+' '+x.c.join(' ')+' '+x.k)).slice(0,15); if(sy.length) out.push(['Fiches syndromes', sy.map(x=>row('gs-syn',x.id,I.stetho||I.exam,x.n,SYN_SYS[x.sys]))]);
   const tr=TRIADES.filter(x=>hit(x.n+' '+x.t.join(' ')+' '+x.m)).slice(0,15); if(tr.length) out.push(['Triades', tr.map(x=>row('gs-tri',x.id,I.brain||I.exam,x.n,x.t.join(' · ')))]);
   const ex=EXAMENS.filter(x=>hit(x.n+' '+x.v)).slice(0,15); if(ex.length) out.push(['Examen clinique', ex.map(x=>row('gs-exa',x.id,I.stetho||I.exam,x.n,EXA_KIND[x.k]+' · '+EXA_SYS[x.sys]))]);
-  const en=[]; for(const t of ENG) for(const it of t.i) if(hit(it[0]+' '+it[1]+' '+(it[2]||''))) en.push([t,it]);
-  if(en.length) out.push(['Anglais médical', en.slice(0,15).map(([t,it])=>row('eng-theme',t.id,I.ear,(it[2]?it[2]+' · ':'')+engAlt(it[0])[0],it[1]+' · '+t.n))]);
   const cz=CASES.filter(x=>hit(x.n+' '+x.sys+' '+x.s.map(st=>st.d+' '+st.a).join(' '))).slice(0,10); if(cz.length) out.push(['Cas cliniques', cz.map(x=>row('cas-start',x.id,I.stetho||I.exam,x.n,x.sys))]);
-  const xz=EXOS.filter(x=>hit(x.n+' '+x.f+' '+EXO_SYS[x.sys])); if(xz.length) out.push(['Exercices de calcul', xz.map(x=>row('exo-start',x.id,I.pen,x.n,x.f))]);
   const sz=SCHEMAS.filter(x=>hit(x.n+' '+x.m.map(m=>m[2]).join(' '))); if(sz.length) out.push(["Analyse d'images", sz.map(x=>row('sch-start',x.id,I.img||I.exam,x.n,x.m.map(m=>m[2]).join(' · ')))]);
   const cs=Object.values(S.cards).filter(c=>hit(String(c.front)+' '+String(c.back))).slice(0,20); if(cs.length) out.push(['Mes cartes', cs.map(c=>row('gs-card',c.id,I.cards,plain(c.front).slice(0,90),CH[c.chap]?CH[c.chap].title:''))]);
   return out.length?out.map(([h,items])=>`<h3 class="syn-sys">${h} <span class="small muted">· ${items.length}</span></h3><div class="menu">${items.join('')}</div>`).join(''):'<p class="muted">Rien trouvé. Essaie un autre mot.</p>';
@@ -2419,12 +2399,12 @@ function weakSpot(){
 }
 function ensureHome(){
   const h=Array.isArray(S.prefs.home)?S.prefs.home:[];
-  for(const k of Object.keys(HOME_SECTIONS)){ if(!h.some(r=>r[0]===k)){ const i=h.findIndex(r=>r[0]==='today'); h.splice(k==='todo'?(h.findIndex(r=>r[0]==='next')>=0?h.findIndex(r=>r[0]==='next'):i)+1:k==='learn'?Math.max(i,h.findIndex(r=>r[0]==='countdown'),h.findIndex(r=>r[0]==='todo'))+1:k==='tri'?Math.max(i,h.findIndex(r=>r[0]==='syn'))+1:k==='exa'?Math.max(i,h.findIndex(r=>r[0]==='tri'))+1:k==='eng'?Math.max(i,h.findIndex(r=>r[0]==='exa'))+1:k==='cas'?Math.max(i,h.findIndex(r=>r[0]==='eng'))+1:k==='img'?Math.max(i,h.findIndex(r=>r[0]==='cas'))+1:k==='exo'?Math.max(i,h.findIndex(r=>r[0]==='img'))+1:k==='syn'||k==='exams'?i+1:k==='internat'?Math.max(i,h.findIndex(r=>r[0]==='exams'))+1:h.length, 0, [k,1]); } }
+  for(const k of Object.keys(HOME_SECTIONS)){ if(!h.some(r=>r[0]===k)){ const i=h.findIndex(r=>r[0]==='today'); h.splice(k==='todo'?(h.findIndex(r=>r[0]==='next')>=0?h.findIndex(r=>r[0]==='next'):i)+1:k==='learn'?Math.max(i,h.findIndex(r=>r[0]==='countdown'),h.findIndex(r=>r[0]==='todo'))+1:k==='tri'?Math.max(i,h.findIndex(r=>r[0]==='syn'))+1:k==='exa'?Math.max(i,h.findIndex(r=>r[0]==='tri'))+1:k==='cas'?Math.max(i,h.findIndex(r=>r[0]==='exa'))+1:k==='img'?Math.max(i,h.findIndex(r=>r[0]==='cas'))+1:k==='syn'||k==='exams'?i+1:k==='internat'?Math.max(i,h.findIndex(r=>r[0]==='exams'))+1:h.length, 0, [k,1]); } }
   if(!S.prefs.planV){ const j=h.findIndex(r=>r[0]==='plan'); if(j>=0){ const [row]=h.splice(j,1); h.splice(h.findIndex(r=>r[0]==='today')+1,0,row); } S.prefs.planV=1; }
   if((S.prefs.homeV||0)<2){ // une fois : l'accueil prend la forme du tableau de bord des maquettes
     const vis={}; h.forEach(r=>{ vis[r[0]]=r[1]; });
-    const order=['today','countdown','todo','learn','stats','plan','resume','weak','train','edt','progress','heatmap','exams','internat','syn','tri','exa','eng','cas','img','exo'];
-    const moved=new Set(['exams','internat','syn','tri','exa','eng','cas','img','exo']); // rangés dans « S'entraîner » et l'onglet Examens
+    const order=['today','countdown','todo','learn','stats','plan','resume','weak','train','edt','progress','heatmap','exams','internat','syn','tri','exa','cas','img'];
+    const moved=new Set(['exams','internat','syn','tri','exa','cas','img']); // rangés dans « S'entraîner » et l'onglet Examens
     h.length=0; order.forEach(k=>h.push([k, moved.has(k)?0:(vis[k]===0?0:1)])); S.prefs.homeV=2; }
   if((S.prefs.homeV||0)<3){ // une fois : l'accueil « tableau de bord » des maquettes A, B et C
     const on=['hero','next','glob','tiles','day','learn','mix','goal','resume','weak','train'];
@@ -2500,7 +2480,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 102; // à changer avec VERSION dans sw.js
+const APP_VER = 103; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -2711,7 +2691,7 @@ const lessonQcms = id => Object.values(S.cards).filter(c=>c.chap===id && c.type=
 // En sémiologie, l'examen pose des QROC : après les objectifs, on répond par écrit, corrigé élément par élément
 const isQroc = id => { const c=CH[id], m=c&&MODS[c.mod]; return !!m && /semio/.test(fold(m.name||'')); };
 const genTypesFor = id => isQroc(id)?['qa']:['qcm']; // les cartes d'une leçon : questions-réponses en sémiologie, QCM ailleurs
-const lessonQrocs = id => otSort(Object.values(S.cards).filter(c=>c.chap===id && c.type==='qa' && !c.tmp && !c.suspended && !c.ref && !c.eng && String(c.back||'').trim()));
+const lessonQrocs = id => otSort(Object.values(S.cards).filter(c=>c.chap===id && c.type==='qa' && !c.tmp && !c.suspended && !c.ref && String(c.back||'').trim()));
 const mqDone = ids => ids.every(isQroc)?'QROC faites':ids.some(isQroc)?'QCM et QROC faits':'QCM faits';
 // ---------- QCM : propositions mélangées à chaque passage ----------
 // Sinon on retient la place des bonnes réponses (« A, B, D », le dessin vert et rouge) au lieu de ce qu'elles disent.
@@ -3264,12 +3244,6 @@ function homeSection(k){
       <p>Les signes et les manœuvres de l'examen clinique, appareil par appareil : comment faire, ce qu'on trouve, ce que ça évoque.${EXAMENS.some(x=>exaMedia(x).length)?' Avec de vraies photos et de courtes vidéos.':''}</p>
       <div class="row"><button class="btn btn-soft" style="flex:1" data-act="exa-open">Ouvrir les fiches</button>${mine?`<button class="btn" style="flex:1" data-act="start" data-mode="cram" data-scope="exa">Me tester</button>`:''}</div></section>`;
   }
-  if(k==='eng'){
-    const mine=Object.values(S.cards).filter(c=>c.eng).length; const n=ENG.reduce((a,t)=>a+t.i.length,0);
-    return `<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Anglais médical</h3><span class="small muted">${n} expressions</span></div>
-      <p>Les mots et les phrases de la consultation en anglais, avec la prononciation : écouter, traduire, prononcer.</p>
-      <div class="row"><button class="btn btn-soft" style="flex:1" data-act="eng-open">Ouvrir</button>${mine?`<button class="btn" style="flex:1" data-act="start" data-mode="cram" data-scope="eng">Me tester</button>`:''}</div></section>`;
-  }
   if(k==='cas'){
     const done=CASES.filter(x=>casBest(x.id)>=0).length;
     return `<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Cas cliniques</h3><span class="small muted">${CASES.length} cas${done?' · '+done+' faits':''}</span></div>
@@ -3281,12 +3255,6 @@ function homeSection(k){
     return `<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Analyse d'images</h3><span class="small muted">${SCHEMAS.length} schémas</span></div>
       <p>Radiographie du thorax, cœur, ECG, cellule, neurone, frottis de paludisme : des repères à légender.</p>
       <div class="row"><button class="btn btn-soft" style="flex:1" data-act="sch-open">Ouvrir</button>${mine?`<button class="btn" style="flex:1" data-act="start" data-mode="cram" data-scope="sch">Me tester</button>`:''}</div></section>`;
-  }
-  if(k==='exo'){
-    const tried=Object.keys(exoStats()).filter(id=>EXO_BY[id]).length;
-    return `<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Exercices de calcul</h3><span class="small muted">${EXOS.length} calculs${tried?' · '+tried+' essayés':''}</span></div>
-      <p>VGM, trou anionique, clairance, doses selon le poids, débit de perfusion, densité parasitaire… De nouvelles valeurs à chaque fois, et la correction pas à pas.</p>
-      <div class="row"><button class="btn btn-soft" style="flex:1" data-act="exo-open">Ouvrir</button><button class="btn" style="flex:1" data-act="exo-series">Série de 10</button></div></section>`;
   }
   if(k==='countdown'){
     const st=semStart(), dSem=daysUntil(st), ex=examDate(), dEx=daysUntil(ex.date);
@@ -3372,6 +3340,7 @@ function chapterSheet(id){
      ${long?`<div class="note-more" id="noteMore"><button class="btn btn-soft" data-act="note-read" data-id="${id}">Lire toute la leçon</button><span class="small muted">${noteStats(note)}</span></div>`:''}
      <textarea id="noteEdit" data-input="note" data-id="${id}" hidden placeholder="## Définition&#10;- …&#10;**Mot-clé** …" style="min-height:220px${long?';height:60vh':''}">${esc(note)}</textarea>
    </section>
+   ${synChapPanel(id)}
    <section class="panel"><div class="section-title"><h3>Avec Claude</h3><span class="small muted">facultatif</span></div>
      <p class="small muted" id="lessonHelp">Des cartes tirées de ton cours : pour te tester, ou à garder dans la leçon.</p>
      <div class="row" style="margin-top:10px"><button class="btn btn-soft" style="flex:1" data-act="ant-open" data-id="${id}">Me tester (sans enregistrer)</button><button class="btn btn-soft" style="flex:1" data-act="gen-for" data-id="${id}">Préparer des cartes</button></div>
@@ -3427,7 +3396,6 @@ function scopeOptions(sel, withNone){
   if(!withNone && Object.values(S.cards).some(c=>c.syn)) o+=`<option value="syn" ${sel==='syn'?'selected':''}>Fiches syndromes (toutes)</option>`;
   if(!withNone && Object.values(S.cards).some(c=>c.tri)) o+=`<option value="tri" ${sel==='tri'?'selected':''}>Triades (toutes)</option>`;
   if(!withNone && Object.values(S.cards).some(c=>c.exa)) o+=`<option value="exa" ${sel==='exa'?'selected':''}>Examen clinique (toutes)</option>`;
-  if(!withNone && Object.values(S.cards).some(c=>c.eng)) o+=`<option value="eng" ${sel==='eng'?'selected':''}>Anglais médical (toutes)</option>`;
   if(!withNone && Object.values(S.cards).some(c=>c.sch)) o+=`<option value="sch" ${sel==='sch'?'selected':''}>Analyse d'images (toutes)</option>`;
   return o;
 }
@@ -3834,7 +3802,7 @@ function paintSession(anim){
    <p class="sess-where">${esc(where)}</p>
    <div class="sess-grid"><div class="sess-main">
    <article class="flash ${cur.revealed?'rev':''} ${anim&&S.prefs.anim!=='none'?'anim-'+S.prefs.anim:''}${tapR?' fl-tap':''}" id="flash"${tapR?' data-act="reveal"':''}>
-     <div class="spread"><p class="eyebrow">${ch?esc(SUBS[ch.sub].name)+' · '+esc(ch.title):(c.syn&&SYN_BY[c.syn]?'Syndromes · '+esc(SYN_SYS[SYN_BY[c.syn].sys]):c.tri&&TRI_BY[c.tri]?'Triades · '+esc(TRI_SYS[TRI_BY[c.tri].sys]):c.exa&&EXA_BY[c.exa]?'Examen clinique · '+esc(EXA_SYS[EXA_BY[c.exa].sys]):c.eng&&ENG_BY[c.eng]?'Anglais médical · '+esc(ENG_BY[c.eng].n):c.sch&&SCH_BY[c.sch]?"Analyse d'images · "+esc(SCH_BY[c.sch].n):'Sans leçon')}</p><span class="fl-kind">${kind}</span>${c.lvl&&LVL_NAME[c.lvl]?'<span class="badge lvl">'+LVL_NAME[c.lvl]+'</span>':''}${cur.disc?'<span class="badge new">Nouvelle · à découvrir</span>':''}${c.example?'<span class="badge ex">Exemple</span>':''}${c.exam?'<span class="badge">'+esc(annLabel(c.exam))+'</span>':''}</div>
+     <div class="spread"><p class="eyebrow">${ch?esc(SUBS[ch.sub].name)+' · '+esc(ch.title):(c.syn&&SYN_BY[c.syn]?'Syndromes · '+esc(SYN_SYS[SYN_BY[c.syn].sys]):c.tri&&TRI_BY[c.tri]?'Triades · '+esc(TRI_SYS[TRI_BY[c.tri].sys]):c.exa&&EXA_BY[c.exa]?'Examen clinique · '+esc(EXA_SYS[EXA_BY[c.exa].sys]):c.sch&&SCH_BY[c.sch]?"Analyse d'images · "+esc(SCH_BY[c.sch].n):'Sans leçon')}</p><span class="fl-kind">${kind}</span>${c.lvl&&LVL_NAME[c.lvl]?'<span class="badge lvl">'+LVL_NAME[c.lvl]+'</span>':''}${cur.disc?'<span class="badge new">Nouvelle · à découvrir</span>':''}${c.example?'<span class="badge ex">Exemple</span>':''}${c.exam?'<span class="badge">'+esc(annLabel(c.exam))+'</span>':''}</div>
      ${img('front')}${front}${back}${tapR?tapTipHTML(cur):''}
    </article>
    ${cur.revealed?`<div class="tools">${AI.sample?`<button class="btn btn-ghost" data-act="explain">${I.spark} Expliquer</button>`:''}${c.tmp?'<span class="small muted" style="align-self:center">Carte temporaire : elle ne sera pas enregistrée.</span>':`<button class="btn btn-ghost" data-act="sess-edit">${I.pen} Modifier</button>${c.srs.state==='new'&&s.mode==='srs'?'<button class="btn btn-ghost" data-act="sess-later">Pas aujourd\'hui</button>':''}<button class="btn btn-ghost" data-act="sess-suspend">Retirer de mes révisions</button>`}</div>`:''}
@@ -4065,7 +4033,7 @@ function objDoneHTML(oAll, oMiss){ // fin du test : les objectifs à revoir
 }
 // ---------- Refaire mes cartes : même carte, mêmes jours de révision ; nouvelle question et nouvelle réponse ----------
 const REDO_V=2, REDO_BATCH=20; // 2 : avec les niveaux de lecture
-const redoEligible = c => !!(c && !c.tmp && !c.example && CH[c.chap] && !c.syn && !c.tri && !c.exa && !c.eng && !c.sch && !c.exam);
+const redoEligible = c => !!(c && !c.tmp && !c.example && CH[c.chap] && !c.syn && !c.tri && !c.exa && !c.sch && !c.exam);
 const redoPending = c => redoEligible(c) && (c.redo||0)<REDO_V;
 function redoMods(){ // matières qui ont des cartes ; la sémiologie d'abord
   const n={}, left={}; for(const c of Object.values(S.cards)) if(redoEligible(c)){ const m=CH[c.chap].mod; n[m]=(n[m]||0)+1; if(redoPending(c)) left[m]=(left[m]||0)+1; }
@@ -6196,8 +6164,7 @@ function viewLevel(lvl, sem){
   html+=`<div class="cahiers">${mods.map(m=>cahierCard(m)).join('')}<button class="cahier add" data-act="mod-add" data-l="${lvl}" data-s="${sem}">${I.plus}<span>Ajouter une matière</span></button></div>`;
   if(hid.length) html+=`<details class="peek"><summary>${plural(hid.length,'matière masquée','matières masquées')}</summary><div class="chips" style="margin-top:6px">${hid.map(m=>`<button class="chip" data-act="mod-unhide" data-id="${m.id}">Réafficher ${esc(m.short)}</button>`).join('')}</div></details>`;
   if(LV[lvl].i>=2) html+=`<button class="btn btn-soft" data-act="syn-open" style="justify-content:space-between;width:100%"><span>Fiches syndromes · ${SYNDROMES.length} fiches</span>${I.chev}</button><button class="btn btn-soft" data-act="tri-open" style="justify-content:space-between;width:100%"><span>Triades · ${TRIADES.length} triades</span>${I.chev}</button><button class="btn btn-soft" data-act="exa-open" style="justify-content:space-between;width:100%"><span>Examen clinique · ${EXAMENS.length} fiches</span>${I.chev}</button>`;
-  html+=`<button class="btn btn-soft" data-act="eng-open" style="justify-content:space-between;width:100%"><span>Anglais médical · ${ENG.reduce((a,t)=>a+t.i.length,0)} expressions</span>${I.chev}</button>`;
-  html+=`<button class="btn btn-soft" data-act="cas-open" style="justify-content:space-between;width:100%"><span>Cas cliniques · ${CASES.length} cas</span>${I.chev}</button><button class="btn btn-soft" data-act="sch-open" style="justify-content:space-between;width:100%"><span>Analyse d'images · ${SCHEMAS.length} schémas</span>${I.chev}</button><button class="btn btn-soft" data-act="exo-open" style="justify-content:space-between;width:100%"><span>Exercices de calcul · ${EXOS.length} calculs</span>${I.chev}</button>`;
+  html+=`<button class="btn btn-soft" data-act="cas-open" style="justify-content:space-between;width:100%"><span>Cas cliniques · ${CASES.length} cas</span>${I.chev}</button><button class="btn btn-soft" data-act="sch-open" style="justify-content:space-between;width:100%"><span>Analyse d'images · ${SCHEMAS.length} schémas</span>${I.chev}</button>`;
   return html;
 }
 function modSheet(){
@@ -6328,29 +6295,16 @@ document.addEventListener('click', async e=>{
     case 'bl-open': UI.bl.hard=false; openSheet(blSheet); break;
     case 'bl-hard-open': UI.bl.hard=true; if(UI.bl.n<40) UI.bl.n=40; openSheet(blSheet); break;
     case 'plan-open': openSheet(planSheet); break;
-    case 'exo-open': openSheet(exoSheet); break;
     case 'ant-open': antMode(''); antOpen(d.id); break;
     case 'ant-go': antGo(); break;
     case 'ant-copy': if(!ANT.text.trim()){ toast('Colle d\'abord le texte de ton cours.'); break; } await copyText(antPrompt()); toast('Consigne copiée : colle-la dans Claude, puis colle sa réponse ici.', 3600); break;
     case 'ant-parse': { const res=parseLoose(ANT.paste); if(!res.length){ toast("Je n'ai trouvé aucune carte dans ce texte. Colle toute la réponse de l'IA."); break; } ANT.cards=res; ANT.cardsFor=ANT.chap; ANT.paste=''; antStart(res); break; }
     case 'ant-replay': if(ANT.cards.length) antStart(ANT.cards); break;
     case 'ant-missed': { const l=SESS&&SESS.antMissed; if(l&&l.length) antStart(l); break; }
-    case 'exo-resume': exoOpenRun(); break;
     case 'cas-resume': openSheet(casRunSheet); break;
-    case 'exo-start': exoStart(d.id); break;
-    case 'exo-series': exoSeries(d.sys||''); break;
-    case 'exo-pick': if(UI.exo&&!UI.exo.done){ UI.exo.pick=+d.j; paintSheet(true); } break;
-    case 'exo-check': exoCheck(); break;
-    case 'exo-giveup': exoCheck(true); break;
-    case 'exo-next': exoNext(); break;
     case 'plan-blanc': UI.bl.scope='all'; UI.bl.n=+d.n||20; UI.bl.dur=UI.bl.n>=40?60:30; openSheet(blSheet); break;
     case 'bl-go': blStart(); break;
     case 'bl-resume': if(exrLive(d.id)) exrOpen(); break;
-    case 'eng-open': openSheet(engSheet); break;
-    case 'eng-theme': UI.eng.t=d.id; openSheet(engThemeSheet); break;
-    case 'eng-add': { const n=engAdd(d.id); updateDueDot(); paintSheet(true); toast(n?n+' cartes ajoutées à tes révisions':'Déjà dans tes révisions'); break; }
-    case 'eng-del': { if(!confirm('Retirer ce thème de tes révisions ? Sa progression sera effacée, tu pourras le rajouter plus tard.')) break; const n=engRemove(d.id); updateDueDot(); paintSheet(true); toast(n+' cartes retirées de tes révisions'); break; }
-    case 'engp': engpStart(d.m); break;
     case 'cas-open': openSheet(casSheet); break;
     case 'cas-start': casStart(d.id); break;
     case 'cas-other': { const st=UI.sheetStack; if(st[st.length-1]===casRunSheet) st.pop(); if(st[st.length-1]!==casSheet) st.push(casSheet); paintSheet(); break; }
@@ -6370,12 +6324,6 @@ document.addEventListener('click', async e=>{
     case 'sch-add': (async()=>{ const n=await schAdd(d.id); updateDueDot(); paintSheet(true); if(n) toast(n+' cartes ajoutées à tes révisions'); })(); break;
     case 'sch-del': { if(!confirm('Retirer les cartes de ce schéma de tes révisions ?')) break; const n=schRemove(d.id); updateDueDot(); paintSheet(true); toast(n+' cartes retirées'); break; }
     case 'gen-qcm': genQcmFor(d.id); break;
-    case 'engp-play': engpPlay(); break;
-    case 'engp-check': { const p=UI.engp; if(!p||p.res) break; const en=engpCur()[0]; p.res=p.m==='say'?engSaid(p.val,en):engMatch(p.val,en); if(p.res==='ok') p.ok++; paintSheet(true); sayText(engAlt(en)[0],'en-US'); break; }
-    case 'engp-mic': { const p=UI.engp; if(!p||p.res) break; if(p.rec){ recStop(); break; } const en=engpCur()[0]; try{ speechSynthesis.cancel(); }catch{}
-      const ok=recStart('en-US', t=>{ p.heard=t; const el=$('#engHeard'); if(el) el.textContent=t; }, ()=>{ p.rec=false; if(UI.engp!==p) return; if(p.heard){ p.res=engSaid(p.heard,en); if(p.res==='ok') p.ok++; } paintSheet(true); });
-      if(ok){ p.rec=true; p.heard=''; paintSheet(true); } else toast('La dictée ne démarre pas sur ce téléphone.'); break; }
-    case 'engp-next': { const p=UI.engp; if(!p) break; recStop(); p.i++; p.val=''; p.res=null; p.heard=''; p.rec=false; paintSheet(true); if(p.i<p.order.length&&p.m!=='tr') setTimeout(engpPlay,250); break; }
     case 'exa-open': if(d.ch) UI.exa={kind:'all', sys:'all', q:'', ch:d.ch}; else UI.exa.ch=''; UI.exaOpen=null; openSheet(exaSheet); break;
     case 'exa-ch': UI.exa.ch=d.id||''; UI.exaOpen=null; paintSheet(true); break;
     case 'exa-kind': UI.exa.kind=d.v; UI.exaOpen=null; paintSheet(true); break;
@@ -6748,7 +6696,6 @@ document.addEventListener('input', e=>{
     case 'ed': ED[d.f]=el.value; break;
     case 'ed-choice': ED.choices[+d.i]=el.value; break;
     case 'pref': { let v=el.value; if(el.type==='number'){ v=Math.max(+el.min||0, Math.min(+el.max||99999, parseInt(v||'0',10)||0)); } S.prefs[d.k]=v; savePrefs(); clearTimeout(UI.pt); UI.pt=setTimeout(updateDueDot, 300); break; }
-    case 'exo-val': if(UI.exo) UI.exo.val=el.value; break;
     case 'ant-paste': ANT.paste=el.value; break;
     case 'exr-ai-paste': UI.exrAiPaste=el.value; break;
     case 'ant-text': ANT.text=el.value; break;
@@ -6779,7 +6726,6 @@ document.addEventListener('change', async e=>{
     case 'bl-dur': UI.bl.dur=+el.value; break;
     case 'bl-in-open': UI.bl.open=el.checked; paintSheet(true); break;
     case 'bl-in-qcm': UI.bl.qcm=el.checked; paintSheet(true); break;
-    case 'engp-val': if(UI.engp) UI.engp.val=el.value; break;
     case 'cas-text': if(UI.cas) UI.cas.texts[UI.cas.i]=el.value; break;
     case 'sch-pick': { const u=UI.sch; if(!u) break; const i=+el.dataset.i; u.pick[i]=el.value; const nx=u.pick.findIndex(p=>!p); u.cur=nx<0?i:nx; paintSheet(true); break; }
     case 'syn-sys': UI.syn.sys=el.value; UI.synOpen=null; paintSheet(true); break;
@@ -7699,7 +7645,7 @@ function synFiche(x){
     <div><h4>Signes</h4><ul>${x.s.map(t=>'<li>'+esc(t)+'</li>').join('')}</ul></div>
     <div><h4>Causes principales</h4><ul>${x.c.map(t=>'<li>'+esc(t)+'</li>').join('')}</ul></div>
     <p class="syn-key"><strong>À retenir.</strong> ${esc(x.k)}</p>
-    ${has?`<div class="row"><span class="badge">Dans tes révisions</span><button class="btn btn-ghost" data-act="start" data-mode="cram" data-scope="syn" data-syn="${x.id}">Me tester sur cette fiche</button><button class="btn btn-ghost" data-act="syn-del" data-id="${x.id}">Retirer de mes révisions</button></div>`
+    ${has?`<div class="row"><span class="badge">${(()=>{ const at=(Object.values(S.cards).find(c=>c.syn===x.id && c.chap && CH[c.chap])||{}).chap; return at?'Dans la leçon « '+esc(CH[at].title)+' »':'Dans tes révisions'; })()}</span><button class="btn btn-ghost" data-act="start" data-mode="cram" data-scope="syn" data-syn="${x.id}">Me tester sur cette fiche</button><button class="btn btn-ghost" data-act="syn-del" data-id="${x.id}">Retirer de mes révisions</button></div>`
         :`<button class="btn btn-soft" data-act="syn-add" data-id="${x.id}">${I.plus} Ajouter à mes révisions (3 cartes)</button>`}
   </div></details>`;
 }
@@ -7732,10 +7678,79 @@ function synSheet(){
     <div class="stack">${nTest?`<button class="btn btn-primary" data-act="start" data-mode="cram" data-scope="${scope}">Me tester (${nTest} cartes)</button>`:''}
       ${missing?`<button class="btn btn-soft" data-act="syn-add-all">Tout ajouter à mes révisions (${missing})</button>`:''}
       ${mine?`<button class="btn btn-ghost" data-act="syn-del-all">Retirer ${u.sys==='all'?'toutes les fiches':'les fiches de cet appareil'} de mes révisions</button>`:''}</div>
-    <p class="small muted">Rien n'entre dans tes révisions sans ton accord : ajoute une fiche, toutes, ou aucune. ${mine} fiche${mine>1?'s':''} dans tes révisions. Ces fiches sont un résumé : en cas de différence, c'est le cours de ton professeur qui fait foi.</p>
+    <p class="small muted">Une fiche s'affiche aussi dans chaque leçon où le syndrome apparaît ; en sémiologie, ses 3 questions rejoignent les QROC de cette leçon dès qu'elle est « Vu en cours ». Ici, ajoute en plus une fiche, toutes, ou aucune. ${mine} fiche${mine>1?'s':''} dans tes révisions. Ces fiches sont un résumé : en cas de différence, c'est le cours de ton professeur qui fait foi.</p>
    </div>
    <div id="synList" class="stack">${synList()}</div>`;
 }
+
+// ---------- Syndromes dans les leçons ----------
+// Un syndrome des fiches qui apparaît dans une leçon (titre, objectifs, cours importé) s'y affiche directement.
+// En sémiologie, ses 3 questions (définition, signes, causes) rejoignent les QROC de la leçon dès qu'elle est « Vu en cours »
+// (en attente jusqu'à « Appris »), dans la leçon qui porte son nom s'il y en a une. Ailleurs (matières en QCM) : la fiche, sans cartes.
+const synToks = s => fold(String(s||'').replace(/œ/gi,'oe').replace(/æ/gi,'ae')).replace(/[^a-z0-9]+/g,' ').trim().split(' ').filter(Boolean).map(w=>w.length>4&&/aux$/.test(w)?w.slice(0,-3)+'al':w.length>3?w.replace(/[sx]$/,''):w); // pluriels : « syndromes », « pleuraux »
+const synHay = s => ' '+synToks(s).join(' ')+' ';
+const SYN_ALIAS = {anemique:['anémie'], hemolytique:['hémolyse'], tumoralhemato:['adénopathie','splénomégalie'], ascite:['ascite'], 'x-comateux':['coma'], myasthenique:['myasthénie'],
+  nephrotique:['syndrome glomérulaire'], nephritique:['syndrome glomérulaire'], gnrp:['syndrome glomérulaire'], hematurierec:['syndrome glomérulaire'],
+  addison:['hypocorticisme','insuffisance surrénale'], hypoglycemie:['hypoglycémie'], insufantehypo:['antéhypophyse'],
+  'x-hyperkaliemie':['trouble ionique'], 'x-hypokaliemie':['trouble ionique'], 'x-hyponatremie':['trouble ionique'], 'x-hypernatremie':['trouble ionique']}; // titres de leçons qui nomment le syndrome autrement
+const SYN_KEYS = {}; // all : cherchées dans le titre et les objectifs ; txt : les plus sûres, cherchées dans le cours
+for(const x of SYNDROMES){
+  const mt=synToks(x.n.replace(/\s*\([^)]*\)/g,'')), all=[mt], txt=[mt], q=mt.slice(0,-1);
+  if(/^(gauche|droite|aigu|aigue|chronique|lente|lent|maligne|majeur|simple|extracellulaire|intracellulaire)$/.test(mt[mt.length-1]) && q.join(' ').length>=8) all.push(q); // « des insuffisances cardiaques », « des déshydratations »
+  if(mt[0]==='syndrome' && /^(de|d|du|de)$/.test(mt[1]||'')){ let k=mt.slice(2); if(/^(la|l|le)$/.test(k[0]||'')) k=k.slice(1); // « syndrome d'hypertension portale » : « hypertension portale »
+    if(k.join(' ').length>=6) all.push(k); if(k.length>=2) txt.push(k); }
+  for(const m of x.n.matchAll(/\(([^)]*)\)/g)) for(const a of m[1].split(/[,;]/)){ const t=a.trim(), k=synToks(t); if(!k.length) continue;
+    if(/^[A-Z]{3,}$/.test(t) || k.length>=2){ all.push(k); txt.push(k); } else if(t.length>=4) all.push(k); }
+  for(const a of SYN_ALIAS[x.id]||[]) all.push(synToks(a));
+  SYN_KEYS[x.id]={all:[...new Set(all.map(k=>' '+k.join(' ')+' '))], txt:[...new Set(txt.map(k=>' '+k.join(' ')+' '))]};
+}
+let SYN_TITLE=null; // syndrome → leçons de sémiologie dont le titre le nomme
+function synTitleIdx(){ const n=Object.keys(CH).length; if(SYN_TITLE && SYN_TITLE.n===n) return SYN_TITLE.m; const m={};
+  for(const id of Object.keys(CH)){ if(!isQroc(id)) continue; const h=synHay(CH[id].title);
+    for(const x of SYNDROMES) if(SYN_KEYS[x.id].all.some(k=>h.includes(k))) (m[x.id]=m[x.id]||[]).push(id); }
+  SYN_TITLE={n, m}; return m; }
+function lessonSyns(id, objs){ // {strong, weak} : nommés dans le titre ou les objectifs, ou seulement cités dans le cours
+  const c=CH[id]; if(!c) return {strong:[], weak:[]}; const p=mqOf(id), r=READY_DATA[id];
+  const ob=objs||[...(Array.isArray(p.ob)?p.ob:[]), ...(r&&Array.isArray(r.obj)?r.obj:[])];
+  const head=synHay(c.title+' . '+ob.join(' . ')), note=(S.notes[id]||{}).text||'', body=note?synHay(note):'';
+  const strong=[], weak=[];
+  for(const x of SYNDROMES){ const K=SYN_KEYS[x.id]; if(K.all.some(k=>head.includes(k))) strong.push(x.id); else if(body && K.txt.some(k=>body.includes(k))) weak.push(x.id); }
+  return {strong, weak}; }
+function synHome(sid, id){ // la leçon qui reçoit ses questions : celle de sémiologie qui porte son nom, de la même année ; sinon celle-ci
+  const L=synTitleIdx()[sid]||[]; if(L.includes(id)) return id; const lv=(MODS[CH[id].mod]||{}).lvl;
+  return L.find(h=>(MODS[CH[h].mod]||{}).lvl===lv)||id; }
+function synCardsFor(sid, chap){ // ses 3 questions, dans la leçon ; déjà ajoutées depuis les fiches : elles rejoignent la leçon
+  const x=SYN_BY[sid]; if(!x) return 0; const have=Object.values(S.cards).filter(c=>c.syn===sid);
+  if(have.length){ for(const c of have) if(!c.chap){ c.chap=chap; saveCard(c); } return 0; }
+  const li=a=>a.map(t=>'- '+t).join('\n'); let n=0;
+  [ {front:'**'+x.n+'**\nDéfinis ce syndrome en langage hospitalier.', back:x.h, hint:x.e},
+    {front:'**'+x.n+'**\nQuels sont les signes ?', back:li(x.s), hint:x.k},
+    {front:'**'+x.n+'**\nQuelles sont les principales causes ?', back:li(x.c), hint:''}
+  ].forEach((f,k)=>{ const cid='syn-'+sid+'-'+(k+1); if(S.cards[cid] || S.trash[cid]) return; saveCard(newCard({...f, id:cid, type:'qa', syn:sid, chap})); n++; }); // même nom sur tous tes appareils : pas de doublon ; retirée par toi : elle ne revient pas
+  return n; }
+function synAuto(id){ // une leçon de sémiologie vue en cours : les syndromes qu'elle nomme ou cite y ajoutent leurs questions
+  if(!CH[id] || !isQroc(id) || statusOf(id)<1) return 0; const {strong, weak}=lessonSyns(id); let n=0;
+  for(const sid of [...strong, ...weak]) if(synHome(sid, id)===id) n+=synCardsFor(sid, id);
+  return n; }
+function synSweep(){ let n=0; for(const id of Object.keys(S.progress)) if(CH[id] && statusOf(id)>=1) n+=synAuto(id); return n; }
+function synChapPanel(id){
+  const {strong, weak}=lessonSyns(id, chapObjs(id).list), all=[...strong, ...weak]; if(!all.length) return '';
+  const sem=isQroc(id), st=statusOf(id);
+  const fiche=sid=>{ const x=SYN_BY[sid], at=(Object.values(S.cards).find(c=>c.syn===sid && c.chap && CH[c.chap])||{}).chap, home=sem?synHome(sid,id):'';
+    const where=!sem||at===id?'':at?`<button class="btn btn-ghost" data-act="chap" data-id="${at}">Ses questions sont dans « ${esc(CH[at].title)} »</button>`
+      :home!==id?`<button class="btn btn-ghost" data-act="chap" data-id="${home}">Ses questions iront dans « ${esc(CH[home].title)} »</button>`:'';
+    return `<details class="syn" data-syn="${x.id}"><summary><span>${esc(x.n)}</span>${I.chev}</summary><div class="syn-body">
+      <div class="syn-box simple"><p class="eyebrow">En mots simples</p><p>${esc(x.e)}</p></div>
+      <div class="syn-box hosp"><p class="eyebrow">En langage hospitalier</p><p>${esc(x.h)}</p></div>
+      <div><h4>Signes</h4><ul>${x.s.map(t=>'<li>'+esc(t)+'</li>').join('')}</ul></div>
+      <div><h4>Causes principales</h4><ul>${x.c.map(t=>'<li>'+esc(t)+'</li>').join('')}</ul></div>
+      <p class="syn-key"><strong>À retenir.</strong> ${esc(x.k)}</p>${where}</div></details>`; };
+  const mine=Object.values(S.cards).filter(c=>c.syn && c.chap===id && all.includes(c.syn)).length;
+  const later=sem && st<1 && all.some(sid=>synHome(sid,id)===id && !Object.values(S.cards).some(c=>c.syn===sid));
+  const lead=mine?`${plural(mine,'question')} de ces fiches ${mine>1?'sont':'est'} dans tes QROC de cette leçon.`:later?"Leurs questions rejoignent tes QROC de cette leçon dès qu'elle est « Vu en cours ».":'';
+  return `<section class="panel stack" id="chapSyn"><div class="section-title" style="margin-bottom:0"><h3>Syndromes</h3><span class="small muted">${plural(all.length,'fiche')}</span></div>
+    ${lead?`<p class="small" style="margin:0">${lead}</p>`:''}${strong.map(fiche).join('')}${weak.length?`<p class="small muted" style="margin:0">Cités dans ton cours</p>${weak.map(fiche).join('')}`:''}
+    <p class="small muted" style="margin:0">Un résumé : c'est le cours de ton professeur qui fait foi.</p></section>`; }
 
 // ---------- Triades ----------
 const TRI_SYS = {infect:'Infectieux et tropical', neuro:'Neurologie', cardio:'Cardio-vasculaire', pneumo:'Pleuro-pulmonaire', dig:'Digestif', hemato:'Hématologie', nephro:'Néphro-urologie', endoc:'Endocrinologie', gyneco:'Gynécologie-obstétrique', ped:'Pédiatrie', rhumato:'Rhumatologie et traumatologie', orl:'ORL et ophtalmologie', tox:'Toxicologie', psy:'Psychiatrie'};
@@ -8314,67 +8329,6 @@ function exaChapPanel(chap){ const ids=EXA_BYCH[chap]; if(!ids||!ids.length) ret
     <p class="small">${ids.map(i=>esc(EXA_BY[i].n)).join(' · ')}</p>
     <button class="btn btn-soft" data-act="exa-open" data-ch="${chap}">Voir comment faire${ids.some(i=>exaMedia(EXA_BY[i]).length)?', avec photos et vidéos':''}</button></section>`; }
 
-// ---------- Anglais médical : vocabulaire et phrases ----------
-// [anglais (variantes acceptées séparées par « / »), français, abréviation éventuelle]
-const ENG = [
- {id:"corps", n:"Le corps", en:"The body", i:[
-  ["head","la tête"],["neck","le cou"],["chest","la poitrine, le thorax"],["abdomen/belly/tummy","l'abdomen, le ventre"],["back","le dos"],
-  ["shoulder","l'épaule"],["elbow","le coude"],["wrist","le poignet"],["hip","la hanche"],["knee","le genou"],["ankle","la cheville"],
-  ["throat","la gorge"],["heart","le cœur"],["lung","le poumon"],["liver","le foie"],["kidney","le rein"],["spleen","la rate"],
-  ["bladder","la vessie"],["stomach","l'estomac"],["bowel/intestine/gut","l'intestin"],["skin","la peau"],["bone","l'os"],["blood vessel","le vaisseau sanguin"]]},
- {id:"symptomes", n:"Les symptômes", en:"Symptoms", i:[
-  ["pain","la douleur"],["headache","le mal de tête, la céphalée"],["fever","la fièvre"],["cough","la toux"],
-  ["shortness of breath/breathlessness","l'essoufflement, la dyspnée"],["chest pain","la douleur thoracique"],["nausea","la nausée"],
-  ["vomiting","les vomissements"],["diarrhea/diarrhoea","la diarrhée"],["constipation","la constipation"],["dizziness","les vertiges, les étourdissements"],
-  ["tiredness/fatigue","la fatigue"],["weight loss","la perte de poids, l'amaigrissement"],["itching/itch","les démangeaisons, le prurit"],
-  ["swelling","le gonflement, l'œdème"],["bleeding","le saignement"],["rash","l'éruption cutanée"],["sore throat","le mal de gorge"],
-  ["loss of appetite","la perte d'appétit"],["palpitations","les palpitations"],["night sweats","les sueurs nocturnes"],["jaundice","l'ictère, la jaunisse"]]},
- {id:"interrogatoire", n:"L'interrogatoire", en:"History taking", i:[
-  ["What brings you here today?","Qu'est-ce qui vous amène aujourd'hui ?"],["When did it start?","Quand est-ce que cela a commencé ?"],
-  ["Where does it hurt?","Où avez-vous mal ?"],["Can you describe the pain?","Pouvez-vous décrire la douleur ?"],
-  ["Does the pain go anywhere else?","La douleur va-t-elle ailleurs ? (irradiation)"],["What makes it better or worse?","Qu'est-ce qui la soulage ou l'aggrave ?"],
-  ["On a scale of 0 to 10, how bad is the pain?","Sur une échelle de 0 à 10, quelle est l'intensité de la douleur ?"],
-  ["Have you had a fever?","Avez-vous eu de la fièvre ?"],["Have you lost weight?","Avez-vous perdu du poids ?"],
-  ["Do you take any medicines?","Prenez-vous des médicaments ?"],["Are you allergic to anything?","Êtes-vous allergique à quelque chose ?"],
-  ["Have you ever had an operation?","Avez-vous déjà été opéré ?"],["Does anyone in your family have this problem?","Quelqu'un dans votre famille a-t-il ce problème ?"],
-  ["Do you smoke?","Fumez-vous ?"],["How much alcohol do you drink?","Combien d'alcool buvez-vous ?"],
-  ["When was your last period?","Quand avez-vous eu vos dernières règles ?"],["Could you be pregnant?","Pourriez-vous être enceinte ?"],
-  ["Is there anything else you would like to tell me?","Y a-t-il autre chose que vous voudriez me dire ?"]]},
- {id:"examen", n:"L'examen clinique", en:"Physical examination", i:[
-  ["Please lie down on the bed.","Allongez-vous sur le lit, s'il vous plaît."],["Take a deep breath.","Inspirez profondément."],
-  ["Breathe out.","Expirez."],["Hold your breath.","Retenez votre respiration."],["Say ninety-nine.","Dites « trente-trois »."],
-  ["Open your mouth and say ah.","Ouvrez la bouche et dites « ah »."],["Roll up your sleeve.","Remontez votre manche."],
-  ["Tell me if this hurts.","Dites-moi si ça vous fait mal."],["Bend your knee.","Pliez le genou."],["Squeeze my fingers.","Serrez-moi les doigts."],
-  ["Follow my finger with your eyes.","Suivez mon doigt des yeux."],["Close your eyes.","Fermez les yeux."],["Stand up, please.","Levez-vous, s'il vous plaît."],
-  ["Relax your arm.","Détendez votre bras."],["I am going to check your blood pressure.","Je vais prendre votre tension."],
-  ["I am going to listen to your chest.","Je vais écouter votre poitrine."]]},
- {id:"bilan", n:"Les examens complémentaires", en:"Tests and results", i:[
-  ["blood test","la prise de sang, l'analyse de sang"],["full blood count/complete blood count","la numération formule sanguine (NFS)"],
-  ["urine test/urinalysis","l'analyse d'urine"],["chest X-ray","la radiographie du thorax"],["ultrasound scan/ultrasound","l'échographie"],
-  ["CT scan","le scanner"],["blood sugar/blood glucose","la glycémie"],["blood pressure","la tension artérielle"],["heart rate","la fréquence cardiaque"],
-  ["lumbar puncture/spinal tap","la ponction lombaire"],["biopsy","la biopsie"],["thick blood film/thick blood smear","la goutte épaisse"],
-  ["rapid diagnostic test","le test de diagnostic rapide (TDR)"],["normal range","les valeurs normales"],["The results are normal.","Les résultats sont normaux."]]},
- {id:"maladies", n:"Les maladies", en:"Common diseases", i:[
-  ["malaria","le paludisme"],["tuberculosis","la tuberculose"],["high blood pressure/hypertension","l'hypertension artérielle"],["diabetes","le diabète"],
-  ["stroke","l'accident vasculaire cérébral (AVC)"],["heart attack/myocardial infarction","l'infarctus du myocarde"],["heart failure","l'insuffisance cardiaque"],
-  ["kidney failure/renal failure","l'insuffisance rénale"],["anemia/anaemia","l'anémie"],["sickle cell disease","la drépanocytose"],["meningitis","la méningite"],
-  ["typhoid fever","la fièvre typhoïde"],["asthma","l'asthme"],["pneumonia","la pneumonie"],["hepatitis","l'hépatite"],["cirrhosis","la cirrhose"],
-  ["measles","la rougeole"],["schistosomiasis/bilharzia","la bilharziose"]]},
- {id:"abrev", n:"Les abréviations", en:"Abbreviations", i:[
-  ["blood pressure","la pression artérielle","BP"],["heart rate","la fréquence cardiaque","HR"],["respiratory rate","la fréquence respiratoire","RR"],
-  ["shortness of breath","la dyspnée","SOB"],["chest X-ray","la radiographie du thorax","CXR"],["electrocardiogram","l'électrocardiogramme","ECG"],
-  ["full blood count","la numération formule sanguine","FBC"],["urea and electrolytes","l'urée et l'ionogramme","U&E"],["liver function tests","le bilan hépatique","LFT"],
-  ["nothing abnormal detected","rien d'anormal","NAD"],["as needed/when required","si besoin","PRN"],["twice a day/twice daily","deux fois par jour","BD"],
-  ["three times a day/three times daily","trois fois par jour","TDS"],["by mouth/orally","par voie orale","PO"],["intravenous/intravenously","intraveineux, en intraveineuse","IV"],
-  ["intramuscular/intramuscularly","intramusculaire","IM"],["history","l'histoire de la maladie, les antécédents","Hx"],["diagnosis","le diagnostic","Dx"],
-  ["treatment/prescription","le traitement, l'ordonnance","Rx"]]},
- {id:"traitement", n:"Le traitement", en:"Treatment and advice", i:[
-  ["Take one tablet twice a day.","Prenez un comprimé deux fois par jour."],["after meals","après les repas"],["before meals","avant les repas"],
-  ["at bedtime","au coucher"],["side effects","les effets secondaires"],["prescription","l'ordonnance"],["injection","l'injection, la piqûre"],
-  ["dose","la dose"],["syrup","le sirop"],["ointment","la pommade"],["drip/infusion","la perfusion"],["follow-up","le suivi"],
-  ["Drink plenty of water.","Buvez beaucoup d'eau."],["You need to stay in hospital.","Vous devez rester à l'hôpital."],
-  ["Come back in two weeks.","Revenez dans deux semaines."],["Finish the whole course of antibiotics.","Terminez tout le traitement antibiotique."]]}
-];
 // ---------- Réponses écrites ou dites : correction par éléments attendus ----------
 // Les éléments attendus sont les passages en gras du verso (ou les trous d'une carte à trous, ou les lignes d'une liste).
 // Chaque élément vaut la même part des points ; un élément est trouvé si la plupart de ses mots sont dans la réponse
@@ -8447,7 +8401,7 @@ function recStop(){ const r=REC; REC=null; try{ if(r) r.stop(); }catch{} }
 
 // ---------- Séance de révision : répondre dans sa tête, à l'écrit ou à l'oral ----------
 function ansMode(c, cur){ const m=(SESS&&SESS.ans)||S.prefs.ans||'flip'; return (m!=='flip' && cur && !cur.disc && (c.type==='qa'||c.type==='cloze'))?m:null; }
-function ansLang(c){ return c.eng?'en-US':'fr-FR'; }
+function ansLang(c){ return 'fr-FR'; }
 function ansQuestion(c){ return c.type==='cloze'?String(c.front).replace(/\{\{.+?\}\}/g,' … ').replace(/[*#=]/g,''):plain(c.front); }
 function ansModesHTML(){ const m=(SESS&&SESS.ans)||S.prefs.ans||'flip';
   return `<div class="seg ans-modes" role="group" aria-label="Je réponds">${[['flip','Dans ma tête'],['write',"À l'écrit"],['voice',"À l'oral"]].map(([k,l])=>`<button data-act="ans-mode" data-m="${k}" aria-pressed="${m===k}">${l}</button>`).join('')}</div>`; }
@@ -8455,7 +8409,7 @@ function ansBoxHTML(c, cur, am){
   const mic=am==='voice'?(SRX?`<button class="btn ${cur.rec?'btn-primary':''}" data-act="ans-mic">${cur.rec?"J'ai fini de parler":'Parler'}</button>`
     :`<p class="small muted">La dictée de XamXam n'est pas disponible ici : utilise le micro de ton clavier.</p>`):'';
   return `<div class="ans-box">${am==='voice'?`<button class="btn btn-ghost" style="align-self:flex-start" data-act="say" data-l="fr-FR" data-t="${esc(ansQuestion(c))}">${I.ear} Réécouter la question</button>`:''}
-    <label class="field">Ta réponse${c.eng?' en anglais':''}<textarea id="ansText" data-input="ans-text" rows="3" ${c.eng?'lang="en" autocapitalize="off" spellcheck="false"':''} placeholder="${am==='voice'?'Touche « Parler » et réponds à voix haute…':'Écris ta réponse…'}">${esc(cur.text||'')}</textarea></label>${mic}</div>`;
+    <label class="field">Ta réponse<textarea id="ansText" data-input="ans-text" rows="3" placeholder="${am==='voice'?'Touche « Parler » et réponds à voix haute…':'Écris ta réponse…'}">${esc(cur.text||'')}</textarea></label>${mic}</div>`;
 }
 function ansResHTML(c, cur){ const r=cur.res; const n=r.els.length, got=r.els.reduce((a,e)=>a+(e.v||0),0);
   const lab=r.frac==null?(autoOn()&&!cur.manual?fmtPts(got)+' / '+n+' élément'+(n>1?'s':''):'À vérifier'):r.alt?(r.frac?'Juste':'À revoir'):fmtPts(got)+' / '+n+' élément'+(n>1?'s':'');
@@ -8547,62 +8501,6 @@ function blStatsHTML(){
    <div class="fbars">${at.slice(-8).map(a=>`<span class="muted">${esc(fmtD(new Date(a.t),{day:'numeric',month:'short'}))}</span><span class="track"><i style="width:${Math.round(a.score/a.total*100)}%"></i></span><b class="mono">${fmt20(a.score/a.total)}</b>`).join('')}</div>
    ${weak.length?`<h3 style="margin:6px 0 0;font-size:0.9375rem">Leçons à retravailler</h3><div class="menu">${weak.map(w=>`<button data-act="chap" data-id="${w.ch}">${I.book}<span><span class="t">${esc(CH[w.ch].title)}</span><span class="d">${Math.round(w.p*100)} % de réussite en examen blanc</span></span>${I.chev}</button>`).join('')}</div>`:''}</section>`;
 }
-
-// ---------- Anglais médical ----------
-const ENG_BY = {}; ENG.forEach(t=>{ ENG_BY[t.id]=t; });
-UI.eng={t:null}; UI.engp=null;
-function engAlt(s){ return String(s).split('/').map(x=>x.trim()).filter(Boolean); }
-function engHas(id){ return Object.values(S.cards).some(c=>c.eng===id); }
-function engAdd(id){ const t=ENG_BY[id]; if(!t||engHas(id)) return 0; let n=0;
-  for(const [en,fr,ab] of t.i){ const alt=engAlt(en);
-    saveCard(newCard({type:'qa', front:ab?`Que veut dire **${ab}** ?`:`En anglais : **${fr}**`, back:'**'+alt[0]+'**'+(alt.length>1?' (ou '+alt.slice(1).join(', ')+')':'')+(ab?'\n\n'+fr:''), eng:id, say:alt[0], alt})); n++; }
-  return n; }
-function engRemove(id){ let n=0; for(const c of Object.values(S.cards)) if(c.eng===id){ deleteCard(c.id); n++; } return n; }
-function engMatch(ans, en){ const alts=engAlt(en); if(alts.some(x=>engSame(ans,x))) return 'ok'; const a=engNorm(ans); if(!a) return 'ko';
-  return Math.min(...alts.map(x=>lev(a,engNorm(x))/Math.max(1,engNorm(x).length)))<=0.34?'near':'ko'; }
-function engSaid(heard, en){ const h=new Set(engNorm(heard).split(' ')); return engAlt(en).some(x=>{ const w=engNorm(x).split(' ').filter(Boolean); return w.length && w.filter(y=>h.has(y)).length/w.length>=0.8; })?'ok':'ko'; }
-function engSheet(){
-  const n=ENG.reduce((a,t)=>a+t.i.length,0);
-  return sheetTop('Anglais médical')+`<p>${n} mots et phrases de la consultation, avec la prononciation. Dans chaque thème : écouter, traduire, prononcer, puis ajouter ses cartes à tes révisions si tu veux.</p>
-   <div class="menu">${ENG.map(t=>`<button data-act="eng-theme" data-id="${t.id}">${I.ear}<span><span class="t">${esc(t.n)} <span class="muted" lang="en">· ${esc(t.en)}</span></span><span class="d">${plural(t.i.length,'expression')}${engHas(t.id)?' · dans tes révisions':''}</span></span>${I.chev}</button>`).join('')}</div>
-   <p class="small muted">La prononciation utilise la voix anglaise de ton téléphone.${SRX?'':' Pour « Prononcer », XamXam utilisera le micro de ton clavier.'}</p>`;
-}
-function engThemeSheet(){
-  const t=ENG_BY[UI.eng.t]; if(!t) return sheetTop('Anglais médical')+'<p>Thème introuvable.</p>';
-  const has=engHas(t.id);
-  return sheetTop(t.n)+`<p class="small muted" lang="en">${esc(t.en)} · ${plural(t.i.length,'expression')}</p>
-   <div class="row" style="flex-wrap:nowrap"><button class="btn btn-primary" style="flex:1" data-act="engp" data-m="tr">Traduire</button><button class="btn" style="flex:1" data-act="engp" data-m="ear">Écouter</button><button class="btn" style="flex:1" data-act="engp" data-m="say">Prononcer</button></div>
-   ${has?`<div class="row"><span class="badge">Dans tes révisions</span><button class="btn btn-ghost" data-act="start" data-mode="cram" data-scope="eng">Me tester</button><button class="btn btn-ghost" data-act="eng-del" data-id="${t.id}">Retirer de mes révisions</button></div>`
-       :`<button class="btn btn-soft" data-act="eng-add" data-id="${t.id}">${I.plus} Ajouter à mes révisions (${plural(t.i.length,'carte')})</button>`}
-   <div class="eng-list">${t.i.map(([en,fr,ab])=>{ const a=engAlt(en); return `<div class="eng-row"><button class="icon-btn" data-act="say" data-l="en-US" data-t="${esc(a[0])}" aria-label="Écouter : ${esc(a[0])}">${I.ear}</button><span><strong lang="en">${ab?esc(ab)+' · ':''}${esc(a.join(' / '))}</strong><span class="small muted">${esc(fr)}</span></span></div>`; }).join('')}</div>`;
-}
-function engpCur(){ const p=UI.engp; return ENG_BY[p.t].i[p.order[p.i]]; }
-function engpPlay(){ const p=UI.engp; if(!p||p.i>=p.order.length) return; sayText(engAlt(engpCur()[0])[0], 'en-US'); }
-function engpStart(m){ const t=ENG_BY[UI.eng.t]; if(!t) return; recStop();
-  UI.engp={t:t.id, m, order:shuffle(t.i.map((_,j)=>j)).slice(0,10), i:0, ok:0, val:'', res:null, heard:'', rec:false};
-  if(UI.sheetStack[UI.sheetStack.length-1]===engpSheet) paintSheet(); else openSheet(engpSheet);
-  if(m!=='tr') setTimeout(engpPlay, 350); }
-function engpSheet(){
-  const p=UI.engp, t=p&&ENG_BY[p.t]; if(!t) return sheetTop('Anglais médical')+'<p>Exercice terminé.</p>';
-  const n=p.order.length, title={tr:'Traduire', ear:'Écouter', say:'Prononcer'}[p.m];
-  if(p.i>=n) return sheetTop(title+' · '+t.n)+`<section class="panel stack" style="text-align:center;gap:8px"><p class="eyebrow">${esc(t.n)}</p><p class="score">${p.ok}<small>/${n}</small></p>
-    <p>${p.ok===n?'Parfait !':p.ok>=n*0.7?'Très bien.':'Refais l\'exercice dans quelques minutes : la répétition fait la mémoire.'}</p></section>
-    <button class="btn btn-primary btn-lg" data-act="engp" data-m="${p.m}">Recommencer avec d'autres mots</button><button class="btn" data-act="sheet-back">Retour au thème</button>`;
-  const [en,fr,ab]=engpCur(), a=engAlt(en), done=!!p.res;
-  const prompt=p.m==='tr'?`<p class="eyebrow">${ab?'Abréviation':'Comment dit-on en anglais ?'}</p><p class="eng-q">${esc(ab?'Que veut dire '+ab+' ?':fr)}</p>`
-    :p.m==='ear'?`<p class="eyebrow">Écoute, puis écris ce que tu entends</p><button class="btn" style="align-self:flex-start" data-act="engp-play">${I.ear} Réécouter</button>`
-    :`<p class="eyebrow">Lis à voix haute</p><p class="eng-q" lang="en">${esc(ab?ab+' : '+a[0]:a[0])}</p><p class="small muted">${esc(fr)}</p><button class="btn btn-ghost" style="align-self:flex-start" data-act="engp-play">${I.ear} Écouter le modèle</button>`;
-  const typed=p.m!=='say'||!SRX;
-  const input=typed?`<label class="field">${p.m==='say'?'Dicte avec le micro de ton clavier':'Ta réponse en anglais'}<input type="text" id="engVal" data-input="engp-val" value="${esc(p.val)}" lang="en" autocapitalize="off" autocomplete="off" spellcheck="false" ${done?'disabled':''}></label>`
-    :`<button class="btn ${p.rec?'btn-primary':''} btn-lg" data-act="engp-mic" ${done?'disabled':''}>${p.rec?"J'ai fini":'Parler'}</button><p class="small" id="engHeard">${esc(p.heard)}</p>`;
-  const verdict=!done?'':p.res==='ok'?`<div class="eng-res ok"><strong>Juste.</strong> <span lang="en">${esc(a[0])}</span>${a.length>1?' (aussi : '+esc(a.slice(1).join(', '))+')':''}</div>`
-    :p.res==='near'?`<div class="eng-res mid"><strong>Presque : attention à l'orthographe.</strong> <span lang="en">${esc(a.join(' / '))}</span></div>`
-    :`<div class="eng-res ko"><strong>${p.m==='say'?"Ce n'était pas tout à fait ça.":'La bonne réponse :'}</strong> <span lang="en">${esc(a.join(' / '))}</span>${p.m==='say'&&p.heard?'<br><span class="small">Entendu : '+esc(p.heard)+'</span>':''}</div>`;
-  return sheetTop(title+' · '+t.n)+`<span class="eng-bar"><i style="width:${p.i/n*100}%"></i></span><p class="small muted">${p.i+1} sur ${n} · ${p.ok} juste${p.ok>1?'s':''}</p>
-   <section class="panel stack">${prompt}${input}${verdict}</section>
-   ${done?`<button class="btn btn-primary btn-lg" data-act="engp-next">${p.i+1<n?'Suivant':'Voir mon score'}</button>`:typed?`<button class="btn btn-primary btn-lg" data-act="engp-check">Vérifier</button>`:''}`;
-}
-document.addEventListener('keydown', e=>{ if(e.key==='Enter' && e.target && e.target.id==='engVal'){ e.preventDefault(); const b=document.querySelector('[data-act="engp-check"]'); if(b) b.click(); } });
 
 // ---------- Cas cliniques, analyse d'images, entraînement par leçon ----------
 // Cas cliniques progressifs : chaque étape dévoile de nouvelles données (d), pose une question (q),
@@ -8764,249 +8662,6 @@ async function chapCourseText(id){ // ce que XamXam a du cours de ce chapitre : 
     rest=(r.cards||[]).map(([t,f,b])=>t==='c'?String(f).replace(/\{\{(.+?)\}\}/g,'$1'):'Q : '+f+'\nR : '+b).join('\n\n'); } }catch{}
   const note=(S.notes[id]||{}).text||''; return [obj, note, rest].map(x=>String(x||'').trim()).filter(Boolean).join('\n\n'); }
 async function genQcmFor(id){ return genFromLesson(id, ['qcm']); }
-
-// ---------- Exercices de calcul : valeurs tirées au hasard, correction pas à pas ----------
-const exR=(a,b,st=1)=>{ const n=Math.round((b-a)/st); return Math.round((a+Math.floor(Math.random()*(n+1))*st)*1e6)/1e6; };
-const exPick=a=>a[Math.floor(Math.random()*a.length)];
-function exNf(x,d=0){ const neg=x<0; let s=(Math.round(Math.abs(x)*10**d)/10**d).toFixed(d); if(d>0) s=s.replace(/0+$/,'').replace(/\.$/,''); let [i,f]=s.split('.'); i=i.replace(/\B(?=(\d{3})+(?!\d))/g,' '); return (neg?'−':'')+i+(f?','+f:''); }
-const EXP=['','¹','²','³','⁴','⁵'];
-const EXO_SYS={hem:'Hématologie', bio:'Biochimie', rein:'Rein', pha:'Pharmacologie', phy:'Physiologie et clinique', ped:'Pédiatrie', par:'Parasitologie'};
-const EXOS=[
- {id:'vgm', sys:'hem', n:'Volume globulaire moyen (VGM)', f:'VGM = Ht × 10 / GR', g(){
-   const cat=exR(0,2), gr=exR(2.5,5.2,0.1), tgt=[exR(62,77),exR(83,96),exR(104,118)][cat], ht=Math.round(tgt*gr/10*2)/2, a=ht*10/gr;
-   return {q:`Numération : hématocrite **${exNf(ht,1)} %**, globules rouges **${exNf(gr,1)} T/L** (10¹²/L). Calcule le VGM.`, a, d:0, u:'fL', abs:1,
-    steps:['VGM (fL) = Ht (%) × 10 / GR (T/L)', `= ${exNf(ht,1)} × 10 / ${exNf(gr,1)}`, `= ${exNf(a,1)} fL`],
-    ch:{q:'Le VGM montre…', o:['Une microcytose','Un VGM normal','Une macrocytose'], a:a<80?0:a>100?2:1},
-    x:"Normes : 80 à 100 fL. Microcytose (< 80) : carence en fer, thalassémie, inflammation chronique. Macrocytose (> 100) : carence en vitamine B12 ou en folates, alcool, réticulocytose, certains médicaments."}; }},
- {id:'tcmh', sys:'hem', n:'Teneur corpusculaire moyenne en hémoglobine (TCMH)', f:'TCMH = Hb × 10 / GR', g(){
-   const lo=Math.random()<0.5, gr=exR(2.8,5.2,0.1), tgt=lo?exR(19,25,0.5):exR(28,31.5,0.5), hb=Math.round(tgt*gr)/10, a=hb*10/gr;
-   return {q:`Hémoglobine **${exNf(hb,1)} g/dL**, globules rouges **${exNf(gr,1)} T/L**. Calcule la TCMH.`, a, d:1, u:'pg', abs:0.5,
-    steps:['TCMH (pg) = Hb (g/dL) × 10 / GR (T/L)', `= ${exNf(hb,1)} × 10 / ${exNf(gr,1)}`, `= ${exNf(a,1)} pg`],
-    ch:{q:'Interprétation', o:['TCMH basse : hypochromie','TCMH normale'], a:a<27?0:1},
-    x:"Normes : 27 à 32 pg. Une TCMH basse accompagne en général la microcytose (carence martiale, thalassémie). L'hypochromie se juge surtout sur la CCMH."}; }},
- {id:'ccmh', sys:'hem', n:'Concentration corpusculaire moyenne en hémoglobine (CCMH)', f:'CCMH = Hb / Ht × 100', g(){
-   const lo=Math.random()<0.5, ht=exR(24,46,0.5), tgt=lo?exR(26,30.5,0.5):exR(32.5,35.5,0.5), hb=Math.round(tgt*ht/10)/10, a=hb/ht*100;
-   return {q:`Hémoglobine **${exNf(hb,1)} g/dL**, hématocrite **${exNf(ht,1)} %**. Calcule la CCMH.`, a, d:1, u:'g/dL', abs:0.4,
-    steps:['CCMH (g/dL) = Hb (g/dL) / Ht (%) × 100', `= ${exNf(hb,1)} / ${exNf(ht,1)} × 100`, `= ${exNf(a,1)} g/dL`],
-    ch:{q:'Interprétation', o:['Hypochromie (CCMH < 32)','CCMH normale'], a:a<32?0:1},
-    x:"Normes : 32 à 36 g/dL. Une CCMH basse signe l'hypochromie, surtout dans la carence en fer. Au-dessus de 36, pense à une sphérocytose héréditaire, ou à une erreur de mesure."}; }},
- {id:'reti', sys:'hem', n:'Réticulocytes en valeur absolue', f:'Réticulocytes = % × GR × 10', g(){
-   const reg=Math.random()<0.5, gr=exR(1.8,3.8,0.1), tgt=reg?exR(170,380,10):exR(20,95,5), pct=Math.max(0.2,Math.round(tgt/gr)/10), a=pct*gr*10, hb=exR(6,10,0.1);
-   return {q:`Anémie à **${exNf(hb,1)} g/dL**. Globules rouges **${exNf(gr,1)} T/L**, réticulocytes **${exNf(pct,1)} %**. Calcule les réticulocytes en valeur absolue.`, a, d:0, u:'G/L', tol:0.03, abs:2,
-    steps:['Réticulocytes (G/L) = % × GR (T/L) × 10', `= ${exNf(pct,1)} × ${exNf(gr,1)} × 10`, `= ${exNf(a,0)} G/L`],
-    ch:{q:"L'anémie est…", o:['Arégénérative (cause centrale)','Régénérative (cause périphérique)'], a:a>=120?1:0},
-    x:"Seuil : 120 G/L (100 à 150 selon les laboratoires). Au-dessus, l'anémie est régénérative : hémolyse ou saignement aigu. En dessous, elle est arégénérative : atteinte de la moelle, carence, inflammation ou insuffisance rénale."}; }},
- {id:'pnn', sys:'hem', n:'Neutrophiles en valeur absolue', f:'PNN = GB × % / 100', g(){
-   const cat=exR(0,3), gb=[exR(1.2,3,0.1),exR(2,4,0.1),exR(4.5,9,0.1),exR(11,19,0.5)][cat], tgt=[exR(0.1,0.4,0.05),exR(0.6,1.3,0.05),exR(2,6.5,0.1),exR(8.5,15,0.5)][cat];
-   const pct=Math.min(95,Math.max(2,Math.round(tgt/gb*100))), a=gb*pct/100;
-   return {q:`Globules blancs **${exNf(gb,1)} G/L**, dont **${pct} %** de polynucléaires neutrophiles. Calcule les neutrophiles en valeur absolue.`, a, d:2, u:'G/L', abs:0.05,
-    steps:['PNN (G/L) = GB (G/L) × % / 100', `= ${exNf(gb,1)} × ${pct} / 100`, `= ${exNf(a,2)} G/L`],
-    ch:{q:'Interprétation', o:['Agranulocytose (< 0,5 G/L)','Neutropénie (0,5 à 1,5 G/L)','Normal (1,5 à 7 G/L)','Polynucléose neutrophile (> 7,5 G/L)'], a:a<0.5?0:a<1.5?1:a<=7.5?2:3},
-    x:"Raisonne toujours en valeur absolue, jamais en pourcentage. Normes : 1,5 à 7 G/L. Chez beaucoup de personnes d'origine africaine, une neutropénie modérée (1 à 1,5 G/L) peut être constitutionnelle et sans danger. L'agranulocytose est une urgence (risque infectieux)."}; }},
- {id:'ta', sys:'bio', n:'Trou anionique', f:'TA = Na − (Cl + HCO₃⁻)', g(){
-   for(let k=0;k<80;k++){ const na=exR(132,146), acid=Math.random()<0.7, hco=acid?exR(8,18):exR(22,28), high=Math.random()<0.55, ta=high?exR(20,32):exR(8,14), cl=na-hco-ta; if(cl<88||cl>122) continue;
-    const a=na-(cl+hco);
-    return {q:`Ionogramme sanguin : Na⁺ **${na}**, Cl⁻ **${cl}**, HCO₃⁻ **${hco}** mmol/L. Calcule le trou anionique.`, a, d:0, u:'mmol/L', abs:0,
-     steps:['TA = Na⁺ − (Cl⁻ + HCO₃⁻)', `= ${na} − (${cl} + ${hco})`, `= ${a} mmol/L`],
-     ch:acid?{q:'Conclusion', o:['Acidose métabolique à trou anionique normal (hyperchlorémique)','Acidose métabolique à trou anionique augmenté'], a:a>16?1:0}:{q:'Le trou anionique est…', o:['Normal','Augmenté'], a:a>16?1:0},
-     x:"Norme : 12 ± 4 mmol/L (sans le potassium). Augmenté : acidocétose, acidose lactique, insuffisance rénale, intoxications (aspirine, méthanol, éthylène glycol). Normal avec une acidose : perte de bicarbonates digestive (diarrhée) ou rénale (acidose tubulaire)."}; } }},
- {id:'osm', sys:'bio', n:'Osmolarité plasmatique calculée', f:'Osm = 2 × Na + glucose + urée', g(){
-   for(let k=0;k<80;k++){ const cat=exR(0,2), tgt=[exR(250,280),exR(287,293),exR(300,370)][cat], gl=cat===2&&Math.random()<0.5?exR(25,55,0.5):exR(4,9,0.1), ur=exR(3,cat===2?30:9,0.5), na=Math.round((tgt-gl-ur)/2);
-    if(na<112||na>165) continue; const a=2*na+gl+ur; if(Math.abs(a-285)<1.5||Math.abs(a-295)<1.5) continue;
-    return {q:`Na⁺ **${na} mmol/L**, glycémie **${exNf(gl,1)} mmol/L**, urée **${exNf(ur,1)} mmol/L**. Calcule l'osmolarité plasmatique.`, a, d:1, u:'mOsm/L', abs:1,
-     steps:['Osm = 2 × Na⁺ + glycémie + urée (tout en mmol/L)', `= 2 × ${na} + ${exNf(gl,1)} + ${exNf(ur,1)}`, `= ${exNf(a,1)} mOsm/L`],
-     ch:{q:'Interprétation', o:['Hypo-osmolarité (< 285)','Normale (285 à 295)','Hyperosmolarité (> 295)'], a:a<285?0:a>295?2:1},
-     x:"Norme : 285 à 295 mOsm/L. Le sodium compte deux fois, avec ses anions. Une hyperosmolarité avec une glycémie très haute évoque un syndrome d'hyperosmolarité du diabétique de type 2. Une hyponatrémie avec osmolarité basse est une vraie hyponatrémie."}; } }},
- {id:'ca', sys:'bio', n:'Calcémie corrigée', f:'Ca corrigée = Ca + 0,02 × (40 − albumine)', g(){
-   for(let k=0;k<80;k++){ const alb=exR(16,40), ca=exR(1.7,2.7,0.02), a=ca+0.02*(40-alb); if(Math.abs(a-2.2)<0.03||Math.abs(a-2.6)<0.03) continue;
-    return {q:`Calcémie totale **${exNf(ca,2)} mmol/L**, albumine **${alb} g/L**. Calcule la calcémie corrigée.`, a, d:2, u:'mmol/L', abs:0.02,
-     steps:['Ca corrigée = Ca mesurée + 0,02 × (40 − albumine en g/L)', `= ${exNf(ca,2)} + 0,02 × (40 − ${alb})`, `= ${exNf(a,2)} mmol/L`],
-     ch:{q:'Interprétation', o:['Hypocalcémie vraie (< 2,20)','Calcémie normale (2,20 à 2,60)','Hypercalcémie (> 2,60)'], a:a<2.2?0:a>2.6?2:1},
-     x:"Norme : 2,20 à 2,60 mmol/L. Une partie du calcium est liée à l'albumine : quand l'albumine baisse (dénutrition, cirrhose, syndrome néphrotique), la calcémie totale baisse sans vraie hypocalcémie. Il faut corriger, ou doser le calcium ionisé."}; } }},
- {id:'nac', sys:'bio', n:'Natrémie corrigée (hyperglycémie)', f:'Na corrigée = Na + 1,6 × (glycémie en g/L − 1)', g(){
-   for(let k=0;k<80;k++){ const gl=exR(2,9,0.1), na=exR(118,142), a=na+1.6*(gl-1); if(Math.abs(a-135)<1||Math.abs(a-145)<1) continue;
-    return {q:`Diabétique en décompensation : Na⁺ **${na} mmol/L**, glycémie **${exNf(gl,1)} g/L**. Calcule la natrémie corrigée.`, a, d:1, u:'mmol/L', abs:1,
-     steps:['Na corrigée = Na⁺ + 1,6 × (glycémie en g/L − 1)', `= ${na} + 1,6 × (${exNf(gl,1)} − 1)`, `= ${exNf(a,1)} mmol/L`],
-     ch:{q:'Interprétation', o:['Hyponatrémie vraie (Na corrigée < 135)','Natrémie corrigée normale : fausse hyponatrémie due au glucose','Hypernatrémie (Na corrigée > 145) : déshydratation intracellulaire'], a:a<135?0:a>145?2:1},
-     x:"Le glucose attire l'eau hors des cellules et dilue le sodium : la natrémie mesurée baisse. Formule de Katz : + 1,6 mmol/L par g/L de glucose au-dessus de 1 g/L (certains utilisent 2,4). Norme : 135 à 145 mmol/L."}; } }},
- {id:'ldl', sys:'bio', n:'LDL-cholestérol (Friedewald)', f:'LDL = CT − HDL − TG / 5', g(){
-   for(let k=0;k<80;k++){ const ct=exR(1.5,3.2,0.05), hdl=exR(0.3,0.8,0.05), tg=exR(0.5,3.3,0.1), a=ct-hdl-tg/5; if(a<0.5) continue;
-    return {q:`Bilan lipidique (en g/L) : cholestérol total **${exNf(ct,2)}**, HDL **${exNf(hdl,2)}**, triglycérides **${exNf(tg,1)}**. Calcule le LDL-cholestérol.`, a, d:2, u:'g/L', abs:0.03,
-     steps:['LDL = CT − HDL − TG / 5 (en g/L)', `= ${exNf(ct,2)} − ${exNf(hdl,2)} − ${exNf(tg,1)} / 5`, `= ${exNf(a,2)} g/L`],
-     x:"Formule de Friedewald, valable seulement si les triglycérides sont sous 3,4 g/L (sinon, dosage direct du LDL). En mmol/L, on divise les TG par 2,2. L'objectif de LDL dépend du risque cardiovasculaire : plus le risque est élevé, plus l'objectif est bas."}; } }},
- {id:'conv', sys:'bio', n:"Conversions d'unités", f:'mmol/L = g/L × 1000 / masse molaire', g(){
-   const [nm,v,u1,u2,k,how,d1,d2]=exPick([
-     ['glycémie',exR(0.6,4,0.05),'g/L','mmol/L',5.55,'× 5,55',2,1],
-     ['glycémie',exR(3,22,0.1),'mmol/L','g/L',1/5.55,'÷ 5,55',1,2],
-     ['créatininémie',exR(6,60),'mg/L','µmol/L',8.84,'× 8,84',0,0],
-     ['urée',exR(0.15,2.5,0.05),'g/L','mmol/L',16.6,'× 16,6',2,1],
-     ['calcémie',exR(70,125),'mg/L','mmol/L',1/40,'÷ 40',0,2],
-     ['cholestérol total',exR(1.4,3.2,0.05),'g/L','mmol/L',2.58,'× 2,58',2,2]]);
-   const a=v*k;
-   return {q:`Convertis : ${nm} **${exNf(v,d1)} ${u1}** en ${u2}.`, a, d:d2, u:u2, tol:0.02,
-    steps:[`${u1} → ${u2} : ${how}`, `= ${exNf(v,d1)} ${how}`, `= ${exNf(a,d2)} ${u2}`],
-    x:"Des g/L aux mmol/L : × 1 000 / masse molaire. Retiens : glucose (180 g/mol) × 5,55 ; créatinine (113 g/mol), des mg/L aux µmol/L, × 8,84 ; urée (60 g/mol) × 16,6 ; calcium (40 g/mol), des mg/L aux mmol/L, ÷ 40 ; cholestérol (387 g/mol) × 2,58."}; }},
- {id:'cg', sys:'rein', n:'Clairance de la créatinine (Cockcroft et Gault)', f:'Cl = (140 − âge) × poids × k / créatinine', g(){
-   for(let k=0;k<80;k++){ const fe=Math.random()<0.5, age=exR(22,88), w=exR(45,100), cr=exPick([exR(55,110),exR(120,250),exR(260,500),exR(500,900,10)]), kk=fe?1.04:1.23, a=(140-age)*w*kk/cr;
-    if([15,30,60].some(b=>Math.abs(a-b)<2)) continue;
-    return {q:`${fe?'Femme':'Homme'} de **${age} ans**, **${w} kg**, créatininémie **${cr} µmol/L**. Calcule la clairance de la créatinine.`, a, d:0, u:'mL/min', tol:0.03, abs:1,
-     steps:[`Cl (mL/min) = (140 − âge) × poids × k / créatinine (µmol/L), avec k = ${fe?'1,04 chez la femme':'1,23 chez l\'homme'}`, `= (140 − ${age}) × ${w} × ${fe?'1,04':'1,23'} / ${cr}`, `= ${exNf(a,0)} mL/min`],
-     ch:{q:'Interprétation', o:['60 mL/min ou plus','Insuffisance rénale modérée (30 à 59)','Insuffisance rénale sévère (15 à 29)','Insuffisance rénale terminale (< 15)'], a:a>=60?0:a>=30?1:a>=15?2:3},
-     x:"Cockcroft et Gault estime la clairance de la créatinine ; on s'en sert surtout pour adapter les doses de médicaments. Elle est moins fiable chez le sujet âgé, obèse ou dénutri. Pour classer une maladie rénale, on préfère le DFG estimé (CKD-EPI)."}; } }},
- {id:'uvp', sys:'rein', n:'Clairance urinaire (U × V / P)', f:'Cl = U × V / P', g(){
-   const u=exR(4,16,0.5), vol=exR(0.6,2.6,0.1), p=exR(60,400,5), v=vol*1000/1440, a=u*1000*v/p;
-   return {q:`Urines de 24 h : **${exNf(vol,1)} L**, créatinine urinaire **${exNf(u,1)} mmol/L**. Créatininémie **${p} µmol/L**. Calcule la clairance de la créatinine.`, a, d:0, u:'mL/min', tol:0.04, abs:2,
-    steps:['V (mL/min) = volume des 24 h (mL) / 1 440', `V = ${exNf(vol*1000,0)} / 1 440 = ${exNf(v,2)} mL/min`, `U et P dans la même unité : U = ${exNf(u,1)} mmol/L = ${exNf(u*1000,0)} µmol/L`, `Cl = U × V / P = ${exNf(u*1000,0)} × ${exNf(v,2)} / ${p} = ${exNf(a,0)} mL/min`],
-    x:"U et P doivent être dans la même unité, et V en mL/min (1 440 minutes par jour). Norme : environ 90 à 130 mL/min. Si le recueil des urines de 24 h est incomplet, la clairance est sous-estimée."}; }},
- {id:'dose', sys:'pha', n:'Dose selon le poids', f:'Dose = mg/kg × poids', g(){
-   const t=exPick(['para','amox','ceftri','arte']);
-   if(t==='para'){ const w=exR(4,40,0.5), a=15*w; return {q:`Enfant de **${exNf(w,1)} kg**. Paracétamol : **15 mg/kg par prise**, toutes les 6 heures. Quelle dose par prise ?`, a, d:0, u:'mg', tol:0.01,
-     steps:['Dose par prise = 15 mg/kg × poids', `= 15 × ${exNf(w,1)}`, `= ${exNf(a,0)} mg par prise, soit ${exNf(a*4,0)} mg par jour`], x:"Paracétamol : 15 mg/kg toutes les 6 heures, sans dépasser 60 mg/kg par jour chez l'enfant (ni 4 g par jour chez l'adulte)."}; }
-   if(t==='amox'){ const w=exR(5,30,0.5), a=50*w/2; return {q:`Enfant de **${exNf(w,1)} kg**. Prescription : amoxicilline **50 mg/kg/j en 2 prises**. Quelle dose par prise ?`, a, d:0, u:'mg', tol:0.01,
-     steps:[`Dose par jour = 50 mg/kg/j × poids = 50 × ${exNf(w,1)} = ${exNf(50*w,0)} mg`, 'Dose par prise = dose par jour / 2', `= ${exNf(a,0)} mg par prise`], x:"Lis bien si la dose est « par jour » ou « par prise ». Une dose par jour se divise ensuite par le nombre de prises."}; }
-   if(t==='ceftri'){ const w=exPick([exR(8,35,0.5),exR(45,80)]), raw=100*w, a=Math.min(raw,4000); return {q:`Méningite chez un malade de **${exNf(w,1)} kg**. Ceftriaxone **100 mg/kg/j en 1 injection**, sans dépasser **4 g par jour**. Quelle dose par jour ?`, a, d:0, u:'mg', tol:0.01,
-     steps:['Dose = 100 mg/kg/j × poids', `= 100 × ${exNf(w,1)} = ${exNf(raw,0)} mg`, raw>4000?`C'est plus que le maximum : on donne 4 000 mg (4 g)`:`C'est sous le maximum de 4 g : on donne ${exNf(a,0)} mg`], x:"Vérifie toujours la dose maximale : chez le grand enfant et l'adulte, le calcul selon le poids peut la dépasser."}; }
-   const w=exR(20,85), a=2.4*w, fl=Math.ceil(a/60); return {q:`Paludisme grave chez un malade de **${w} kg**. Artésunate IV : **2,4 mg/kg** par injection (à H0, H12 et H24, puis une fois par jour). Quelle dose par injection ?`, a, d:0, u:'mg', tol:0.02,
-     steps:['Dose = 2,4 mg/kg × poids', `= 2,4 × ${w}`, `= ${exNf(a,0)} mg par injection, soit ${fl} flacon${fl>1?'s':''} de 60 mg`], x:"Artésunate IV : 2,4 mg/kg à H0, H12 et H24, puis une fois par jour jusqu'à ce que le malade puisse avaler, avec un relais oral complet (CTA). Chez l'enfant de moins de 20 kg, l'OMS recommande 3 mg/kg."}; }},
- {id:'perf', sys:'pha', n:'Débit de perfusion', f:'gouttes/min = volume × 20 / minutes', g(){
-   const v=exPick([250,500,500,1000,1000,1500,2000]), h=exPick([1,2,4,6,8,12,24]), a=v*20/(h*60);
-   return {q:`Passer **${exNf(v,0)} mL** de soluté en **${h} heure${h>1?'s':''}** avec un perfuseur standard (1 mL = 20 gouttes). Quel débit, en gouttes par minute ?`, a, d:0, u:'gouttes/min', abs:1,
-    steps:['Débit = volume (mL) × 20 / durée (min)', `= ${exNf(v,0)} × 20 / (${h} × 60)`, `= ${exNf(a,1)}, soit environ ${Math.round(a)} gouttes/min`],
-    x:"Perfuseur standard : 1 mL = 20 gouttes. Raccourci : gouttes/min = volume (mL) / (3 × heures). Exemple : 1 L en 8 h ≈ 42 gouttes/min. Au pousse-seringue, on raisonne en mL/h : volume / heures."}; }},
- {id:'t12c', sys:'pha', n:'Concentration après plusieurs demi-vies', f:'C = C₀ / 2ⁿ', g(){
-   const n=exR(1,5), th=exPick([2,3,4,6,8,12]), c0=exPick([8,10,12,16,20,24,32,40,48,64,80,96,120,160]), a=c0/2**n;
-   if(Math.random()<0.3) return {q:`Un médicament a une demi-vie de **${th} heures**. Au bout de combien de temps est-il presque entièrement éliminé (environ 97 %) ?`, a:5*th, d:0, u:'heures', abs:0,
-     steps:['Il faut environ 5 demi-vies', `= 5 × ${th}`, `= ${5*th} heures`], x:"Après 5 demi-vies, il reste 1/32 du médicament, soit environ 3 %. C'est aussi le temps qu'il faut pour atteindre l'état d'équilibre avec des prises répétées."};
-   return {q:`Concentration juste après l'injection : **${c0} mg/L**. Demi-vie : **${th} heures**. Quelle est la concentration **${n*th} heures** plus tard ?`, a, d:2, u:'mg/L', tol:0.02,
-    steps:[`${n*th} h = ${n} demi-vie${n>1?'s':''} (${n*th} / ${th})`, `C = C₀ / 2${EXP[n]} = ${c0} / ${2**n}`, `= ${exNf(a,2)} mg/L`],
-    x:"À chaque demi-vie, la concentration est divisée par 2. Il faut environ 5 demi-vies pour éliminer un médicament (97 %), et autant pour atteindre l'état d'équilibre."}; }},
- {id:'vd', sys:'pha', n:'Volume de distribution et dose de charge', f:'Vd = dose / C₀ ; dose de charge = Vd × C', g(){
-   if(Math.random()<0.5){ const dose=exPick([100,200,250,400,500,750,1000]), c0=exPick([2,4,5,8,10,12.5,20,25,40]), a=dose/c0;
-     return {q:`On injecte **${dose} mg** en IV ; la concentration plasmatique juste après est de **${exNf(c0,1)} mg/L**. Calcule le volume de distribution.`, a, d:1, u:'L', tol:0.02,
-      steps:['Vd = dose / C₀', `= ${dose} / ${exNf(c0,1)}`, `= ${exNf(a,1)} L`], x:"Un Vd plus grand que l'eau totale du corps (environ 42 L chez l'adulte) veut dire que le médicament quitte le sang pour se fixer dans les tissus."}; }
-   const w=exR(40,90), vdk=exPick([0.25,0.3,0.6,0.7,1]), c=exPick([2,4,5,8,10]), a=vdk*w*c;
-   return {q:`Malade de **${w} kg**. Le médicament a un volume de distribution de **${exNf(vdk,2)} L/kg**. On veut une concentration de **${c} mg/L** tout de suite. Quelle dose de charge ?`, a, d:0, u:'mg', tol:0.02,
-    steps:[`Vd = ${exNf(vdk,2)} × ${w} = ${exNf(vdk*w,1)} L`, 'Dose de charge = Vd × concentration voulue', `= ${exNf(vdk*w,1)} × ${c} = ${exNf(a,0)} mg`], x:"La dose de charge remplit tout de suite le volume de distribution ; les doses d'entretien compensent ensuite l'élimination."}; }},
- {id:'t12', sys:'pha', n:'Demi-vie à partir du Vd et de la clairance', f:'T½ = 0,693 × Vd / Cl', g(){
-   const vd=exPick([14,21,28,35,42,50,70,100,140,210,300]), cl=exPick([1.5,2,3,3.5,5,7,10,14]), a=0.693*vd/cl;
-   return {q:`Volume de distribution **${vd} L**, clairance totale **${exNf(cl,1)} L/h**. Calcule la demi-vie.`, a, d:1, u:'heures', tol:0.03,
-    steps:['T½ = 0,693 × Vd / Cl', `= 0,693 × ${vd} / ${exNf(cl,1)}`, `= ${exNf(a,1)} h`], x:"La demi-vie s'allonge quand le volume de distribution augmente ou quand la clairance baisse (insuffisance rénale ou hépatique). On espace alors les prises."}; }},
- {id:'pam', sys:'phy', n:'Pression artérielle moyenne (PAM)', f:'PAM = (PAS + 2 × PAD) / 3', g(){
-   for(let k=0;k<80;k++){ const low=Math.random()<0.35, pas=low?exR(70,95,5):exR(95,210,5), pad=low?exR(35,55,5):exR(50,125,5); if(pad>pas-20) continue; const a=(pas+2*pad)/3; if(Math.abs(a-65)<1.5) continue;
-    return {q:`Tension artérielle **${pas}/${pad} mmHg**. Calcule la pression artérielle moyenne.`, a, d:0, u:'mmHg', abs:1,
-     steps:['PAM = (PAS + 2 × PAD) / 3', `= (${pas} + 2 × ${pad}) / 3`, `= ${exNf(a,1)} mmHg`],
-     ch:{q:'Interprétation', o:['PAM < 65 mmHg : organes mal perfusés','PAM de 65 mmHg ou plus'], a:a<65?0:1},
-     x:"La diastole dure plus longtemps que la systole, d'où le poids double de la PAD. Norme ≈ 70 à 105 mmHg. En cas de choc (septique notamment), on vise une PAM ≥ 65 mmHg."}; } }},
- {id:'imc', sys:'phy', n:'Indice de masse corporelle (IMC)', f:'IMC = poids / taille²', g(){
-   for(let k=0;k<80;k++){ const t=exR(1.48,1.95,0.01), tgt=exPick([exR(15,18,0.1),exR(19,24.5,0.1),exR(25.5,29.5,0.1),exR(30.5,45,0.1)]), w=Math.round(tgt*t*t), a=w/(t*t); if([18.5,25,30].some(b=>Math.abs(a-b)<0.15)) continue;
-    return {q:`Poids **${w} kg**, taille **${exNf(t,2)} m**. Calcule l'IMC.`, a, d:1, u:'kg/m²', abs:0.2,
-     steps:['IMC = poids (kg) / taille² (m)', `= ${w} / (${exNf(t,2)} × ${exNf(t,2)}) = ${w} / ${exNf(t*t,2)}`, `= ${exNf(a,1)} kg/m²`],
-     ch:{q:'Classe (OMS)', o:['Maigreur (< 18,5)','Corpulence normale (18,5 à 24,9)','Surpoids (25 à 29,9)','Obésité (30 ou plus)'], a:a<18.5?0:a<25?1:a<30?2:3},
-     x:"Classes de l'OMS. L'obésité se divise en classe I (30 à 34,9), II (35 à 39,9) et III (40 ou plus). Le tour de taille complète l'IMC pour juger la graisse abdominale."}; } }},
- {id:'sc', sys:'phy', n:'Surface corporelle (Mosteller)', f:'SC = √(taille × poids / 3600)', g(){
-   const kid=Math.random()<0.35, t=kid?exR(75,145):exR(150,192), w=Math.round((kid?exR(14.5,18,0.1):exR(18.5,31,0.1))*(t/100)**2), a=Math.sqrt(t*w/3600);
-   return {q:`${kid?'Enfant':'Adulte'} de **${t} cm** et **${w} kg**. Calcule sa surface corporelle.`, a, d:2, u:'m²', abs:0.02,
-    steps:['SC (m²) = √(taille en cm × poids en kg / 3 600)', `= √(${t} × ${w} / 3 600) = √${exNf(t*w/3600,3)}`, `= ${exNf(a,2)} m²`], x:"Formule de Mosteller. Adulte moyen ≈ 1,7 à 1,9 m². On s'en sert pour doser les chimiothérapies et pour indexer le débit cardiaque ou le DFG (par 1,73 m²)."}; }},
- {id:'dc', sys:'phy', n:'Débit cardiaque', f:'DC = FC × VES', g(){
-   const fc=exR(45,140), ves=exR(35,100,5), a=fc*ves/1000;
-   return {q:`Fréquence cardiaque **${fc} /min**, volume d'éjection systolique **${ves} mL**. Calcule le débit cardiaque.`, a, d:2, u:'L/min', abs:0.05,
-    steps:['DC = FC × VES', `= ${fc} × ${ves} mL = ${exNf(fc*ves,0)} mL/min`, `= ${exNf(a,2)} L/min`], x:"Norme au repos : environ 4 à 8 L/min. Divisé par la surface corporelle, il donne l'index cardiaque (2,5 à 4 L/min/m²). Quand le VES baisse, le cœur compense en accélérant."}; }},
- {id:'fe', sys:'phy', n:"Fraction d'éjection (FE)", f:'FE = (VTD − VTS) / VTD × 100', g(){
-   for(let k=0;k<80;k++){ const vtd=exR(90,260,5), fe=exPick([exR(15,38),exR(42,48),exR(52,72)]), vts=Math.round(vtd*(1-fe/100)), a=(vtd-vts)/vtd*100; if([40,50].some(b=>Math.abs(a-b)<1)) continue;
-    return {q:`Échocardiographie : volume télédiastolique **${vtd} mL**, volume télésystolique **${vts} mL**. Calcule la fraction d'éjection du ventricule gauche.`, a, d:0, u:'%', abs:1,
-     steps:['FE = (VTD − VTS) / VTD × 100', `= (${vtd} − ${vts}) / ${vtd} × 100`, `= ${exNf(a,1)} %`],
-     ch:{q:'Interprétation', o:['FE réduite (40 % ou moins)','FE modérément réduite (41 à 49 %)','FE préservée (50 % ou plus)'], a:a<=40?0:a<50?1:2},
-     x:"Normale : 50 % ou plus (souvent 55 à 70 %). On distingue l'insuffisance cardiaque à FE réduite (≤ 40 %), modérément réduite (41 à 49 %) et préservée (≥ 50 %)."}; } }},
- {id:'pf', sys:'phy', n:'Rapport PaO₂ / FiO₂', f:'P/F = PaO₂ / FiO₂', g(){
-   for(let k=0;k<80;k++){ const fi=exPick([0.21,0.3,0.4,0.5,0.6,0.8,1]), pao=exR(45,120), a=pao/fi; if([100,200,300].some(b=>Math.abs(a-b)<4)) continue;
-    return {q:`Gaz du sang : PaO₂ **${pao} mmHg** sous FiO₂ **${Math.round(fi*100)} %**. Calcule le rapport PaO₂/FiO₂.`, a, d:0, u:'mmHg', abs:2,
-     steps:['P/F = PaO₂ (mmHg) / FiO₂ (en fraction : 40 % = 0,4)', `= ${pao} / ${exNf(fi,2)}`, `= ${exNf(a,0)} mmHg`],
-     ch:{q:'Si les autres critères de SDRA sont réunis', o:['Plus de 300 : pas de SDRA','200 à 300 : SDRA léger','100 à 200 : SDRA modéré','100 ou moins : SDRA sévère'], a:a>300?0:a>200?1:a>100?2:3},
-     x:"Normal ≈ 400 à 500 mmHg. Définition de Berlin du SDRA (début aigu, opacités bilatérales, PEP ≥ 5 cmH₂O) : léger de 200 à 300, modéré de 100 à 200, sévère à 100 ou moins."}; } }},
- {id:'desh', sys:'ped', n:"Pourcentage de déshydratation de l'enfant", f:'Perte (%) = (poids avant − poids actuel) / poids avant × 100', g(){
-   for(let k=0;k<80;k++){ const p0=exR(5,24,0.1), pc=exPick([exR(2,4.5,0.1),exR(5.5,9.5,0.1),exR(10.5,15,0.1)]), p1=Math.round(p0*(1-pc/100)*10)/10, a=(p0-p1)/p0*100; if([5,10].some(b=>Math.abs(a-b)<0.3)) continue;
-    return {q:`Enfant avec une diarrhée : poids la semaine dernière **${exNf(p0,1)} kg**, poids aujourd'hui **${exNf(p1,1)} kg**. Calcule le pourcentage de déshydratation.`, a, d:1, u:'%', abs:0.3,
-     steps:['Perte (%) = (poids avant − poids actuel) / poids avant × 100', `= (${exNf(p0,1)} − ${exNf(p1,1)}) / ${exNf(p0,1)} × 100`, `= ${exNf(a,1)} %`],
-     ch:{q:'Gravité', o:['Légère (moins de 5 %)','Modérée (5 à 10 %)','Sévère (plus de 10 %)'], a:a<5?0:a<=10?1:2},
-     x:"La perte de poids est la meilleure mesure de la déshydratation. Au-delà de 10 %, c'est une urgence (risque de choc) : réhydratation par voie veineuse. En dessous, on privilégie le soluté de réhydratation orale (SRO)."}; } }},
- {id:'hs', sys:'ped', n:"Besoins en eau d'entretien (Holliday et Segar)", f:'100, puis 50, puis 20 mL/kg/j', g(){
-   const w=exPick([exR(3,9.5,0.5),exR(11,19.5,0.5),exR(21,45)]), a=Math.min(w,10)*100+Math.max(0,Math.min(w,20)-10)*50+Math.max(0,w-20)*20;
-   const st=['100 mL/kg pour les 10 premiers kg'+(w<=10?` : 100 × ${exNf(w,1)} = ${exNf(w*100,0)} mL`:' : 1 000 mL')];
-   if(w>10) st.push('+ 50 mL/kg de 10 à 20 kg'+(w<=20?` : 50 × ${exNf(w-10,1)} = ${exNf((w-10)*50,0)} mL`:' : 500 mL'));
-   if(w>20) st.push(`+ 20 mL/kg au-delà de 20 kg : 20 × ${exNf(w-20,1)} = ${exNf((w-20)*20,0)} mL`);
-   st.push(`Total : ${exNf(a,0)} mL par 24 h (≈ ${exNf(a/24,0)} mL/h)`);
-   return {q:`Enfant de **${exNf(w,1)} kg**. Quels sont ses besoins en eau d'entretien par 24 heures ?`, a, d:0, u:'mL/24 h', tol:0.01, abs:5, steps:st,
-    x:"Règle de Holliday et Segar : 100 mL/kg/j pour les 10 premiers kg, 50 mL/kg/j pour les 10 kg suivants, puis 20 mL/kg/j. Ce sont les besoins d'entretien : on y ajoute les pertes (déshydratation, fièvre, diarrhée)."}; }},
- {id:'ge', sys:'par', n:'Densité parasitaire (goutte épaisse)', f:'Parasites/µL = parasites comptés × 8 000 / 200', g(){
-   const n=exR(12,1500), a=n*8000/200;
-   return {q:`Goutte épaisse : **${n} trophozoïtes** comptés pour **200 leucocytes**. Calcule la densité parasitaire (convention : 8 000 leucocytes/µL).`, a, d:0, u:'parasites/µL', tol:0.01,
-    steps:['Densité = parasites comptés × 8 000 / leucocytes comptés', `= ${n} × 8 000 / 200 = ${n} × 40`, `= ${exNf(a,0)} parasites/µL`],
-    x:"On compte les parasites en même temps que 200 leucocytes (500 si on trouve moins de 10 parasites), puis on rapporte à 8 000 leucocytes/µL (convention de l'OMS), ou au vrai nombre de leucocytes du malade s'il est connu. La densité sert aussi à suivre l'efficacité du traitement."}; }},
- {id:'frottis', sys:'par', n:'Parasitémie sur frottis', f:'Parasitémie (%) = hématies parasitées / hématies comptées × 100', g(){
-   for(let k=0;k<80;k++){ const tot=exPick([500,1000,2000]), pc=exPick([exR(0.4,3.5,0.1),exR(4.5,9.5,0.1),exR(11,25,0.5)]), np=Math.round(pc/100*tot), a=np/tot*100; if(np<1||[4,10].some(b=>Math.abs(a-b)<0.15)) continue;
-    return {q:`Frottis mince : **${np} hématies parasitées** sur **${exNf(tot,0)} hématies** comptées. Calcule la parasitémie.`, a, d:1, u:'%', abs:0.1,
-     steps:['Parasitémie = hématies parasitées / hématies comptées × 100', `= ${np} / ${exNf(tot,0)} × 100`, `= ${exNf(a,1)} %`],
-     ch:{q:'Interprétation', o:['Moins de 4 %','4 à 10 % : signe de gravité chez le voyageur non immun','Plus de 10 % : critère de paludisme grave (OMS)'], a:a<4?0:a<=10?1:2},
-     x:"Pour l'OMS, une parasitémie à P. falciparum au-dessus de 10 % est un critère de paludisme grave. Les recommandations françaises retiennent 4 % chez le voyageur non immun. La clinique compte autant : un seul signe de gravité suffit."}; } }},
-];
-const EXO_BY={}; EXOS.forEach(x=>{ EXO_BY[x.id]=x; });
-UI.exo=null;
-function exoGen(id){ const x=EXO_BY[id]; if(!x) return null; for(let k=0;k<6;k++){ const v=x.g(); if(v) return v; } return null; }
-function exoStats(){ if(!S.prefs.exo||typeof S.prefs.exo!=='object') S.prefs.exo={}; return S.prefs.exo; }
-function exoLim(v){ return Math.max(v.abs||0, (v.tol||0)*Math.abs(v.a), 0.5*10**-v.d)+1e-9; } // l'arrondi affiché est toujours accepté
-function exoPnum(v){ const s=String(v||'').replace(/[\s ]/g,'').replace(',','.').replace('−','-'); return s===''||isNaN(+s)?NaN:+s; }
-function exoNew(id, ser){ UI.exo={id, v:exoGen(id), val:'', pick:null, done:false, ok:null, okNum:null, okCh:null, gave:false, ser:ser||null, end:false}; }
-function exoOpenRun(){ const top=UI.sheetStack[UI.sheetStack.length-1]; if(top===exoRunSheet) paintSheet(); else openSheet(exoRunSheet); }
-function exoStart(id){ exoNew(id); exoOpenRun(); }
-function exoSeries(sys){
-  const pool=EXOS.filter(x=>!sys||x.sys===sys).map(x=>x.id); if(!pool.length) return;
-  const n=Math.min(10, sys?pool.length*2:10); let ids=[]; while(ids.length<n) ids=ids.concat(shuffle(pool.slice()));
-  ids=ids.slice(0,n); exoNew(ids[0], {ids, i:0, res:[], sys:sys||''}); exoOpenRun();
-}
-function exoCheck(giveUp){
-  const u=UI.exo; if(!u||u.done||!u.v) return; const v=u.v, num=exoPnum(u.val);
-  if(!giveUp && isNaN(num)){ toast('Écris ton résultat : un nombre.'); return; }
-  if(!giveUp && v.ch && u.pick===null){ toast('Choisis aussi une interprétation.'); return; }
-  const lim=exoLim(v);
-  u.gave=!!giveUp; u.okNum=!giveUp && Math.abs(num-v.a)<=lim; u.okCh=v.ch&&!giveUp?u.pick===v.ch.a:null; u.ok=u.okNum&&u.okCh!==false; u.done=true;
-  const st=exoStats(), r=st[u.id]||[0,0]; st[u.id]=[r[0]+(u.ok?1:0), r[1]+1, now()]; savePrefs();
-  if(u.ser) u.ser.res[u.ser.i]=u.ok;
-  paintSheet(true);
-}
-function exoNext(){ const u=UI.exo; if(!u) return;
-  if(u.ser){ const s=u.ser; s.i++; if(s.i>=s.ids.length){ u.end=true; paintSheet(); return; } Object.assign(u,{id:s.ids[s.i], v:exoGen(s.ids[s.i]), val:'', pick:null, done:false, ok:null, okNum:null, okCh:null, gave:false}); }
-  else exoNew(u.id);
-  paintSheet(); }
-function exoSheet(){
-  const st=exoStats(), groups={}; EXOS.forEach(x=>{ (groups[x.sys]=groups[x.sys]||[]).push(x); });
-  return sheetTop('Exercices de calcul')+`<p>${EXOS.length} calculs de médecine, avec des valeurs qui changent à chaque fois. Tu calcules, puis tu vois la formule, le calcul pas à pas et ce que le résultat veut dire.</p>
-   <button class="btn btn-primary btn-lg" data-act="exo-series">Série de 10 au hasard</button>
-   ${Object.entries(groups).map(([k,L])=>`<div class="spread" style="margin-top:4px"><h3 class="syn-sys" style="margin:0">${EXO_SYS[k]}</h3>${L.length>1?`<button class="btn btn-ghost" data-act="exo-series" data-sys="${k}">Série</button>`:''}</div>
-    <div class="menu">${L.map(x=>{ const r=st[x.id]; return `<button data-act="exo-start" data-id="${x.id}">${I.pen}<span><span class="t">${esc(x.n)}</span><span class="d">${esc(x.f)}${r?' · '+r[0]+' juste'+(r[0]>1?'s':'')+' sur '+r[1]:''}</span></span>${I.chev}</button>`; }).join('')}</div>`).join('')}`;
-}
-function exoRunSheet(){
-  const u=UI.exo; if(!u) return sheetTop('Exercice')+'<p>Exercice introuvable.</p>';
-  if(u.end){ const s=u.ser, n=s.res.filter(Boolean).length, N=s.ids.length;
-    return sheetTop('Série terminée')+`<section class="panel stack" style="align-items:center;text-align:center"><p class="eyebrow">Résultat</p><p class="score">${n}<small>/${N}</small></p><p class="small muted">${n===N?'Parfait !':n>=N*0.7?'Très bien.':'Revois les formules ratées : chaque exercice se refait avec de nouvelles valeurs.'}</p></section>
-     <section class="panel"><div class="menu">${s.ids.map((id,k)=>`<button data-act="exo-start" data-id="${id}"><span class="verdict ${s.res[k]?'ok':'ko'}">${s.res[k]?'Juste':'Faux'}</span><span><span class="t">${esc(EXO_BY[id].n)}</span><span class="d">Refaire avec d'autres valeurs</span></span>${I.chev}</button>`).join('')}</div></section>
-     <div class="row"><button class="btn btn-primary" style="flex:1" data-act="exo-series" data-sys="${esc(s.sys)}">Nouvelle série</button><button class="btn" style="flex:1" data-act="sheet-back">Terminer</button></div>`; }
-  const x=EXO_BY[u.id], v=u.v; if(!x||!v) return sheetTop('Exercice')+'<p>Exercice indisponible.</p>';
-  let h=sheetTop(u.ser?`Série · ${u.ser.i+1} sur ${u.ser.ids.length}`:'Exercice')+`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(EXO_SYS[x.sys])}</p><h2>${esc(x.n)}</h2></div>
-   <section class="panel stack"><div class="rt">${md(v.q)}</div>
-    <label class="field">Ton résultat<span class="exo-in"><input type="text" id="exoVal" inputmode="decimal" autocomplete="off" data-input="exo-val" value="${esc(u.val)}" ${u.done?'disabled':''} placeholder="Par exemple 12,5"><span>${esc(v.u)}</span></span></label>
-    ${v.ch?`<p style="margin:0"><strong>${esc(v.ch.q)}</strong></p><div class="qcm">${v.ch.o.map((o,j)=>`<button data-act="exo-pick" data-j="${j}" class="${u.done?(j===v.ch.a?'ok':j===u.pick?'ko':''):''}" aria-pressed="${u.pick===j}" ${u.done?'disabled':''}><span class="k">${String.fromCharCode(65+j)}</span><span>${esc(o)}</span></button>`).join('')}</div>`:''}
-    ${u.done?'':`<button class="btn btn-primary btn-lg" data-act="exo-check">Vérifier</button><button class="btn btn-ghost" data-act="exo-giveup">Voir la solution</button>`}
-   </section>`;
-  if(u.done) h+=`<section class="panel stack">
-    <p style="margin:0">${u.gave?'<span class="verdict todo">Solution</span>':u.ok?'<span class="verdict ok">Juste</span>':'<span class="verdict ko">Pas tout à fait</span>'}${u.gave?'':` <span class="small">Ton résultat : ${esc(u.val)} ${esc(v.u)} ${u.okNum?'✓':'✗'}</span>`}</p>
-    <p style="margin:0">Résultat attendu : <strong>${exNf(v.a,v.d)} ${esc(v.u)}</strong></p>
-    <ol class="exo-steps">${v.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>
-    ${v.ch?`<p class="small" style="margin:0">Interprétation : <strong>${esc(v.ch.o[v.ch.a])}</strong>${u.okCh===false&&u.pick!==null?' (tu avais choisi : '+esc(v.ch.o[u.pick])+')':''}</p>`:''}
-    <div class="hintbox"><p class="eyebrow">À retenir</p><p class="small" style="margin:0">${esc(v.x)}</p></div></section>
-    <button class="btn btn-primary btn-lg" data-act="exo-next">${u.ser?(u.ser.i+1<u.ser.ids.length?'Exercice suivant':'Voir mon résultat'):'Un autre, avec de nouvelles valeurs'}</button>`;
-  return h;
-}
-document.addEventListener('keydown', e=>{ if(e.key==='Enter' && e.target && e.target.id==='exoVal' && UI.exo && !UI.exo.done){ e.preventDefault(); exoCheck(); } });
 
 // ---------- Programme de révision jusqu'à l'examen ----------
 // Recalculé chaque jour à partir de l'état réel : leçons pas encore « Appris », cartes prévues, examens blancs.
@@ -9510,7 +9165,7 @@ function mqQrocHTML(id, p, n, st, nq){ // étape 2 en sémiologie : les QROC, à
 function mqSheet(){
   const id=UI.mqId, c=CH[id], top=sheetTop('Objectifs, puis '+(c&&isQroc(id)?'QROC':'QCM')); if(!c) return top+'<p>Leçon introuvable.</p>';
   const p=mqOf(id), O=chapObjs(id), L=O.list, n=L.length, st=statusOf(id), fl=!!(UI.flow&&UI.flow.on), U=otState(id);
-  const T=n?otTodo(id, L):{m:[], miss:[], adapt:[], noq:[], all:[]}, {m, miss}=T, used=n?otMapAll(id, L).reduce((a,x)=>a+x.length,0):0, loose=n?chapCardsAll(id).filter(x=>!x.suspended).length-used:0, dm=U.lv==='d';
+  const T=n?otTodo(id, L):{m:[], miss:[], adapt:[], noq:[], all:[]}, {m, miss}=T, used=n?otMapAll(id, L).reduce((a,x)=>a+x.length,0):0, loose=n?chapCardsAll(id).filter(x=>!x.suspended && !x.syn).length-used:0, dm=U.lv==='d';
   const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${st>=2?'Leçon apprise ✓':esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${tMk(c.title,id)}</h2>
     <p class="small muted" style="margin:0">D'abord ses objectifs traités, en gros puis en détail. Ensuite, tes ${isQroc(id)?'QROC':'QCM de la fac'}.</p></div>`;
   const fill=n?otFillHTML(id, U, T, n):'';
@@ -9958,7 +9613,6 @@ function dashResume(){
   const it=[], row=(act,id,t,d,go)=>`<button class="rs-row" data-act="${act}" ${id?`data-id="${esc(id)}"`:''}><span class="rs-t"><strong>${esc(t)}</strong><span class="small muted">${esc(d)}</span></span><span class="rs-go">${go}</span></button>`;
   for(const e of Object.values(S.exams)) if(e.kind!=='cas' && exrLive(e.id)) it.push(row('exr-resume', e.id, e.title, 'Question '+(EXR.i+1)+' sur '+EXR.idx.length+' · en cours', 'Continuer'));
   if(UI.cas && !UI.cas.saved && CAS_BY[UI.cas.id] && UI.cas.i<CAS_BY[UI.cas.id].s.length){ const x=CAS_BY[UI.cas.id]; it.push(row('cas-resume','', 'Cas clinique · '+x.n, 'Étape '+(UI.cas.i+1)+' sur '+x.s.length+' · '+x.sys, 'Continuer')); }
-  if(UI.exo && UI.exo.ser && !UI.exo.end) it.push(row('exo-resume','', 'Exercices de calcul', 'Série · '+(UI.exo.ser.i+1)+' sur '+UI.exo.ser.ids.length, 'Continuer'));
   const lc=lsGet('xamxam.lastChap'); if(lc && CH[lc]) it.push(row('chap', lc, CH[lc].title, 'Dernière leçon ouverte · '+(MODS[CH[lc].mod]?MODS[CH[lc].mod].short:''), 'Ouvrir'));
   if(!it.length) return '';
   return `<section class="panel stack d-half"><h3 style="margin:0">Reprendre</h3><div class="rs">${it.slice(0,4).join('')}</div></section>`;
@@ -9975,13 +9629,12 @@ function dashWeak(){
       <button class="btn btn-line btn-sm" data-act="start" data-mode="cram" data-scope="c:${w.ch}">S'entraîner</button></div>`; }).join('')}</div></section>`;
 }
 function trainTiles(keys){
-  const nEng=ENG.reduce((a,t)=>a+t.i.length,0);
-  const T={bl:['bl-open','Examen blanc','Note sur 20','balance'], cas:['cas-open','Cas cliniques',plural(CASES.length,'cas','cas'),'ecg'], exo:['exo-open','Exercices de calcul',plural(EXOS.length,'calcul'),'courbe'],
-    sch:['sch-open',"Analyse d'images",plural(SCHEMAS.length,'schéma'),'thorax'], exa:['exa-open','Examen clinique',plural(EXAMENS.length,'fiche'),'coeur'], eng:['eng-open','Anglais médical',plural(nEng,'expression'),'bulles'],
+  const T={bl:['bl-open','Examen blanc','Note sur 20','balance'], cas:['cas-open','Cas cliniques',plural(CASES.length,'cas','cas'),'ecg'],
+    sch:['sch-open',"Analyse d'images",plural(SCHEMAS.length,'schéma'),'thorax'], exa:['exa-open','Examen clinique',plural(EXAMENS.length,'fiche'),'coeur'],
     syn:['syn-open','Fiches syndromes',plural(SYNDROMES.length,'fiche'),'neurone'], tri:['tri-open','Triades',plural(TRIADES.length,'triade'),'cellule'], int:['goto-int','Internat','Programme du concours','molecule']};
   return `<div class="tiles">${keys.filter(k=>T[k]).map(k=>{ const [act,t,d,ic]=T[k]; return `<button class="tile" data-act="${act}"><img src="${ILL(ic)}" alt="" loading="lazy"><span class="t">${t}</span><span class="d">${d}</span></button>`; }).join('')}</div>`;
 }
-function dashTrain(){ return `<section class="panel stack"><h3 style="margin:0">S'entraîner</h3>${trainTiles(['bl','cas','exo','sch','exa','eng','syn','tri','int'])}</section>`; }
+function dashTrain(){ return `<section class="panel stack"><h3 style="margin:0">S'entraîner</h3>${trainTiles(['bl','cas','sch','exa','syn','tri','int'])}</section>`; }
 function viewExam(){
   const hasBl=Object.values(S.exams).some(e=>e.kind==='blanc'&&(e.attempts||[]).some(a=>a.total));
   return `<header class="stack" style="gap:4px"><p class="eyebrow">Examens blancs, annales et programme</p><h1>Examens</h1></header>
@@ -9994,7 +9647,7 @@ function viewExam(){
      <div class="dh-btns"><button class="btn btn-primary" data-act="bl-hard-open">Lancer l'entraînement corsé</button></div></section>
    ${hasBl?blStatsHTML():''}
    ${homeSection('exams')}
-   <section class="panel stack"><h3 style="margin:0">S'entraîner autrement</h3>${trainTiles(['cas','exo','sch','exa'])}</section></div>`;
+   <section class="panel stack"><h3 style="margin:0">S'entraîner autrement</h3>${trainTiles(['cas','sch','exa'])}</section></div>`;
 }
 
 // ---------- Séance : panneau « Ce paquet » (ordinateur) ----------
@@ -10165,7 +9818,7 @@ async function casAiGrade(k){
   if(UI.sheetStack[UI.sheetStack.length-1]===casRunSheet) paintSheet(true);
 }
 // ---------- Démarrage ----------
-loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); applyTheme(); updateDueDot(); render();
+loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); synSweep(); applyTheme(); updateDueDot(); render();
 cloudInit(); aiInit();
 if(PWA){ handleSharedLaunch(); setTimeout(()=>gsSync(false), 1500); window.addEventListener('online', ()=>gsSync(false));
   document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible'){ if(now()-GS.last>2*MIN) gsSync(false); else gsCheck(); } else if(document.visibilityState==='hidden'){ clearTimeout(GS.timer); gsSync(false); } });
