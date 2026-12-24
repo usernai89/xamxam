@@ -2610,7 +2610,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 135; // à changer avec VERSION dans sw.js
+const APP_VER = 136; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6517,6 +6517,7 @@ document.addEventListener('click', async e=>{
     case 'sess-resume': sessResume(); break; // la séance laissée en plan reprend où tu en étais
     case 'doc-ocr': docsOcr(d.id, true); break; // tes photos de cours, lues une fois pour toutes
     case 'dup-clean': dupClean(); break; // la même question deux fois : on en garde une
+    case 'exd-ics': icsGo(); break; // tes épreuves dans l'agenda du téléphone, avec rappels
     case 'wk-open': S.prefs.wkSeen=dayKey(); savePrefs(); openSheet(weekSheet); rerender(); break; // le point de la semaine
     case 'docs-all': openSheet(docsAllSheet); break; // tous tes documents, les plus lourds d'abord
     case 'docs-del': armConfirm(a, 'Confirmer le retrait', ()=>docsDel(d.id)); break;
@@ -10668,6 +10669,41 @@ function rushSheet(){
     (B.length?list:'<section class="panel"><p style="margin:0">Rien d\'urgent dans cette matière : tout est appris et tes cartes sont à jour. Garde le rythme.</p></section>')+
     `<p class="small muted">Tu peux revenir ici à tout moment : la liste se recalcule avec ce que tu viens de faire.</p>`;
 }
+// ---------- Tes examens dans l'agenda du téléphone ----------
+const icsEsc = t => String(t).replace(/\\/g,'\\\\').replace(/([,;])/g,'\\$1').replace(/\r?\n/g,'\\n');
+function icsFold(l){ // 75 octets par ligne : certains agendas y tiennent
+  const b=new TextEncoder().encode(l); if(b.length<=75) return l;
+  const out=[]; let cur='', len=0;
+  for(const ch of l){ const n=new TextEncoder().encode(ch).length;
+    if(len+n > (out.length?74:75)){ out.push(cur); cur=''; len=1; }
+    cur+=ch; len+=n; }
+  if(cur) out.push(cur);
+  return out.shift()+out.map(x=>'\r\n '+x).join('');
+}
+function icsDay(d){ const z=new Date(d); return z.getFullYear()+pad(z.getMonth()+1)+pad(z.getDate()); }
+function examsIcs(){ // un événement par épreuve datée, avec des rappels avant
+  const rows=exdRows().filter(x=>x.date && x.days!=null && x.days>=0); if(!rows.length) return '';
+  const st=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//XamXam//FR','CALSCALE:GREGORIAN','METHOD:PUBLISH'];
+  rows.forEach((x,i)=>{ const d0=new Date(x.date), d1=new Date(+d0+DAY);
+    L.push('BEGIN:VEVENT', 'UID:xamxam-'+x.mod+'-'+icsDay(d0)+'@xamxam',
+      'DTSTAMP:'+st, 'DTSTART;VALUE=DATE:'+icsDay(d0), 'DTEND;VALUE=DATE:'+icsDay(d1),
+      'SUMMARY:'+icsEsc('Examen · '+(x.m.name||x.m.short||'')),
+      'DESCRIPTION:'+icsEsc(x.tot+' leçons au programme. Révisions suivies dans XamXam.'),
+      'TRANSP:TRANSPARENT');
+    [['-P10D','Dans 10 jours'],['-P3D','Dans 3 jours'],['-P1D','Demain']].forEach(([tr,w])=>{
+      L.push('BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:'+tr,'DESCRIPTION:'+icsEsc(w+' : '+(x.m.name||x.m.short||'')),'END:VALARM'); });
+    L.push('END:VEVENT'); });
+  L.push('END:VCALENDAR');
+  return L.map(icsFold).join('\r\n');
+}
+async function icsGo(){
+  const txt=examsIcs(); if(!txt){ toast("Mets d'abord une date d'examen."); return; }
+  const name='mes-examens.ics', blob=new Blob([txt], {type:'text/calendar;charset=utf-8'});
+  try{ const f=new File([blob], name, {type:'text/calendar'});
+    if(navigator.canShare && navigator.canShare({files:[f]})){ await navigator.share({files:[f], title:'Mes examens'}); return; } }catch{}
+  downloadBlob(blob, name); toast("Fichier d'agenda enregistré : ouvre-le pour l'ajouter à ton calendrier.", 4200);
+}
 function exdSheet(){
   const rows=exdRows();
   const f=rows.map(x=>`<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>${esc(x.m.name)}</h3>${x.date&&x.days>=0?`<span class="exd-j ${x.state}">J-${x.days}</span>`:''}</div>
@@ -10679,7 +10715,7 @@ function exdSheet(){
     ${misLineHTML(x.mod)}
     ${x.date&&x.days>=0?`<div class="row"><button class="btn btn-soft" data-act="rush-open" data-mod="${x.mod}">Plan express</button><button class="btn btn-ghost" data-act="mod-open" data-id="${x.mod}">Voir les leçons</button></div>`:''}</section>`).join('');
   return sheetTop('Mes examens')+`<p class="small muted">Une date par épreuve. L'appli s'en sert pour te dire chaque jour si tu es dans les temps, et pour te sortir un plan express dès que l'examen est à moins de ${RUSH_SOON} jours.</p>`+f+
-    `<p class="small muted">La date la plus proche sert aussi à ton programme de révision.</p><button class="btn btn-soft" data-act="plan-open">Mon programme de révision</button>`;
+    `<p class="small muted">La date la plus proche sert aussi à ton programme de révision.</p><div class="row"><button class="btn btn-soft" data-act="plan-open">Mon programme de révision</button>${exdRows().some(x=>x.date&&x.days>=0)?'<button class="btn btn-ghost" data-act="exd-ics">Mettre dans mon agenda</button>':''}</div>`;
 }
 
 function orgSheet(){ // toute la leçon en carte mentale : rien n'est coupé, on replie les branches, on zoome
