@@ -65,6 +65,13 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Envoyer et imprimer un organigramme** : « Envoyer » le met en texte propre (étapes numérotées,
+  puces, flèches, sans astérisques) et le passe au partage du téléphone, ou le copie. « Imprimer »
+  sort la leçon entière en fiche de révision : barres, boutons et consignes d'écran disparaissent,
+  les blocs ne se coupent pas entre deux pages. Code : `schText`, `orgText`, `orgShare`, `@media print`.
+- **Les formes qui ne diraient rien ne sont plus proposées** : le sélecteur sur place ne garde que
+  celles qui changent vraiment le dessin de cette réponse. La forme « liens » ne répète plus le
+  titre en tête de la première ligne. Code : `schPickHTML` (`fs`), `rdSch` (`rt`).
 - **Changer la forme sans quitter l'organigramme** : en lecture comme sur la carte, toucher
   l'étiquette (« LINÉAIRE ▾ ») déplie les 8 formes sur place ; le dessin change aussitôt et les
   formes restent ouvertes pour en essayer une autre. L'aperçu de l'écran « Forme de

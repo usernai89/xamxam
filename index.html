@@ -630,6 +630,18 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.rd-qv>*{filter:none;color:transparent;text-shadow:0 0 7px color-mix(in srgb,var(--ink) 55%,transparent)}}
 .rd-miss{font-style:italic;color:var(--muted);font-size:.9375rem;margin:0}
 @media (min-width:620px){.rd-card{padding:16px 18px}.rd-cc{width:30%;max-width:160px}}
+@media print{ /* l'organigramme sur papier : rien que le contenu */
+  body{background:#fff}
+  .appbar,.tabbar,#toast,.pn-bar,.rd-tools,.rd-nav,.seg,.sheet-top,.layer-top,#app{display:none!important}
+  .btn,.btn-link,.mm-ca,.no-print{display:none!important}
+  #sheet{position:static!important;inset:auto!important;max-height:none!important;overflow:visible!important;background:#fff!important;box-shadow:none!important}
+  #sheetIn{max-height:none!important;overflow:visible!important;padding:0!important}
+  .rd-card,.rd>.rd{break-inside:avoid;page-break-inside:avoid}
+  .rd-card{border-color:#999;background:#fff}
+  .rd-qv{background:none!important;box-shadow:none!important}
+  .rd-qv>*{filter:none!important;opacity:1!important}
+  .rd-long{gap:18px}
+}
 .mm-forms{display:flex;flex-wrap:wrap;gap:4px;max-width:268px;margin:2px 0 5px}
 .mm-fc{padding:3px 9px;border-radius:99px;border:1px solid var(--line);background:var(--surface);font-size:.75rem;font-weight:700;cursor:pointer;white-space:nowrap}
 .mm-fc.on{background:var(--oc);border-color:var(--oc);color:#fff}
@@ -2687,7 +2699,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 145; // à changer avec VERSION dans sw.js
+const APP_VER = 146; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6786,6 +6798,9 @@ document.addEventListener('click', async e=>{
     case 'org-go': { const L=chapObjs(UI.orgId).list; const i=Math.max(0, Math.min(L.length-1, (UI.orgI|0)+(+d.d||0))); if(i===(UI.orgI|0)) break; UI.orgI=i; haptic(); paintSheet(); break; }
     case 'org-list': openSheet(orgListSheet); break;
     case 'org-all': UI.orgAll=!UI.orgAll; haptic(); paintSheet(); break;
+    case 'org-share': orgShare(UI.orgId, d.i!=null&&d.i!==''?+d.i:null); break;
+    case 'org-print': { const q=UI.orgQ, a=UI.orgAll; UI.orgQ=false; UI.orgAll=true; paintSheet(); // on imprime la leçon entière, rien de caché
+      setTimeout(()=>{ try{ print(); }finally{ UI.orgQ=q; UI.orgAll=a; paintSheet(); } }, 120); break; }
     case 'org-quiz': UI.orgQ=!UI.orgQ; haptic(); paintSheet(UI.orgQ?false:true); break;
     case 'rd-rev': { const el=e.target.closest('.rd-qv'); if(el){ el.classList.remove('rd-qv'); el.removeAttribute('role'); el.removeAttribute('tabindex'); haptic(); } break; }
     case 'org-tb': { const t=UI.orgTb||(UI.orgTb=new Set()); if(t.has(d.k)) t.delete(d.k); else t.add(d.k); haptic(); paintSheet(true); break; }
@@ -10183,8 +10198,9 @@ function mmSch(s, k){ // chaque forme a son dessin : arbre, étapes, cascade, cy
   }
   return null;
 }
-function schPickHTML(k, cur){ // les 8 formes, là où tu es : une touche et le dessin change, rien à valider
-  return `<span class="mm-forms" role="group" aria-label="Formes de l’organigramme">${Object.keys(OT_TYPES).map(ty=>`<span class="mm-fc${ty===cur?' on':''}" data-act="sch-pick" data-k="${esc(k)}" data-ty="${ty}" role="button" tabindex="0" aria-pressed="${ty===cur}">${esc(otTypeName(ty))}</span>`).join('')}${schPicked(k)?`<span class="mm-fc mm-fc0" data-act="sch-pick" data-k="${esc(k)}" data-ty="" role="button" tabindex="0">forme proposée</span>`:''}</span>`;
+function schPickHTML(k, cur){ // les formes qui valent pour cette réponse, là où tu es : une touche et le dessin change
+  const base=schOf(k), fs=Object.keys(OT_TYPES).filter(ty=>!base||ty===base.type||ty===cur||!!schAs(base, ty)); // une forme qui ne dirait rien de cette réponse n'est pas proposée
+  return `<span class="mm-forms" role="group" aria-label="Formes de l’organigramme">${fs.map(ty=>`<span class="mm-fc${ty===cur?' on':''}" data-act="sch-pick" data-k="${esc(k)}" data-ty="${ty}" role="button" tabindex="0" aria-pressed="${ty===cur}">${esc(otTypeName(ty))}</span>`).join('')}${schPicked(k)?`<span class="mm-fc mm-fc0" data-act="sch-pick" data-k="${esc(k)}" data-ty="" role="button" tabindex="0">forme proposée</span>`:''}</span>`;
 }
 function mmLesson(id, c, L, m){ // la leçon, ses objectifs, puis pour chacun : l'essentiel, son organigramme, le pourquoi
   const num=(i, t)=>`<span class="mm-k">${i+1}</span><span>${esc(nbh(t))}</span>`;
@@ -10867,7 +10883,7 @@ const qvB = (inner, on) => on&&rdQ()?`<div class="rd-qv" data-act="rd-rev" role=
 const rdTree = (ns, cls, d) => `<ul${cls?` class="${cls}"`:''}>${(ns||[]).map(x=>`<li><span class="rd-tn">${qvI(`<span>${x.h?`<b>${dgTxt(x.t)}</b>`:dgTxt(x.t)}${x.d?`<small> — ${dgTxt(x.d)}</small>`:''}</span>`, (d||0)>0)}</span>${x.c&&x.c.length?rdTree(x.c, '', (d||0)+1):''}</li>`).join('')}</ul>`;
 function rdSch(s, k){ // le même organigramme, déroulé verticalement : pleine largeur, rien de coupé
   if(!s) return '';
-  const lab=`<span class="mm-ty mm-form" data-act="sch-form" data-k="${esc(k||'')}" role="button" tabindex="0" aria-label="Forme : ${esc(otTypeName(s.type))}. Toucher pour en changer">${esc(otTypeName(s.type))} ▾</span>`;
+  const lab=`<span class="mm-ty mm-form" data-act="sch-form" data-k="${esc(k||'')}" role="button" tabindex="0" aria-label="Forme : ${esc(otTypeName(s.type))}. Toucher pour en changer">${esc(otTypeName(s.type))} <span class="mm-ca" aria-hidden="true">▾</span></span>`;
   const pick=k&&UI.schPick===k?schPickHTML(k, s.type):'';
   const box=(t, inner)=>`<div class="rd-card"><div class="rd-hd">${lab}${t?`<h3 class="rd-ttl">${dgTxt(t)}</h3>`:''}</div>${pick}${inner}</div>`;
   const kids=e=>{ const a=(e.c||[]).map(x=>typeof x==='string'?x:(x&&x.t)||'').filter(Boolean); return a.length?`<ul>${a.map(x=>`<li>${dgTxt(x)}</li>`).join('')}</ul>`:''; };
@@ -10882,7 +10898,8 @@ function rdSch(s, k){ // le même organigramme, déroulé verticalement : pleine
     case 'fonctionnel': return box('', `${s.centre||s.titre?`<p class="rd-ctr">${dgTxt(s.centre||s.titre)}</p>`:''}<div>${(s.fonctions||[]).map((f,fi)=>`<div class="rd-fn">${qvB(`<b>${dgTxt(f.t)}</b>${f.d?`<span>${dgTxt(f.d)}</span>`:''}${(f.c||[]).length?`<span>${(f.c||[]).map(x=>dgTxt(typeof x==='string'?x:(x&&x.t)||'')).filter(Boolean).join(' · ')}</span>`:''}`, fi>0)}</div>`).join('')}</div>`);
     case 'relationnel': { const g=new Map();
       for(const l of s.liens||[]){ const key=fold(l.de); if(!g.has(key)) g.set(key, {de:l.de, ls:[]}); g.get(key).ls.push(l); }
-      return box(s.titre, [...g.values()].map(x=>`<div class="rd-lkg"><b>${dgTxt(x.de)}</b>${x.ls.map(l=>`<p class="rd-lkr"><i aria-hidden="true">→</i>${qvI(`<span>${l.lien?`<span class="mm-rl">${dgTxt(l.lien)}</span> `:''}<b>${dgTxt(l.vers)}</b></span>`, true)}</p>`).join('')}</div>`).join('')); }
+      const rt=s.titre && ![...g.values()].some(x=>fold(x.de)===fold(s.titre))?s.titre:''; // le titre est déjà le premier départ : pas deux fois
+      return box(rt, [...g.values()].map(x=>`<div class="rd-lkg"><b>${dgTxt(x.de)}</b>${x.ls.map(l=>`<p class="rd-lkr"><i aria-hidden="true">→</i>${qvI(`<span>${l.lien?`<span class="mm-rl">${dgTxt(l.lien)}</span> `:''}<b>${dgTxt(l.vers)}</b></span>`, true)}</p>`).join('')}</div>`).join('')); }
     case 'comparatif': { const cols=s.colonnes||[], rows=(s.lignes||[]).filter(r=>(r.v||[]).some(v=>String(v||'').trim()));
       const lb=rows.some(r=>!/^Point \d+$/.test(r.t)); // pas d'étiquettes de ligne inventées
       if(cols.length<=2 || !lb || (UI.orgTb||new Set()).has(k)) return box(s.titre, `<div class="rd-tbw"><table class="mm-tb"><thead><tr>${lb?'<th scope="col"></th>':''}${cols.map(c=>`<th scope="col">${dgTxt(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${lb?`<th scope="row">${dgTxt(r.t)}</th>`:''}${cols.map((c,i)=>`<td>${qvI(`<span>${dgTxt(String((r.v||[])[i]||'—'))}</span>`, true)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${cols.length>2?`<p class="small muted" style="margin:0">Fais glisser le tableau vers la gauche pour voir le reste.</p><button class="btn btn-soft" data-act="org-tb" data-k="${esc(k||'')}">Revenir aux blocs</button>`:''}`);
@@ -10890,6 +10907,36 @@ function rdSch(s, k){ // le même organigramme, déroulé verticalement : pleine
         +`<button class="btn btn-soft" data-act="org-tb" data-k="${esc(k||'')}">Voir le tableau, tout côte à côte</button>`); }
   }
   return '';
+}
+function schText(s){ // l'organigramme en texte simple, à envoyer ou à coller
+  if(!s) return '';
+  const L=[], T=x=>String(x==null?'':x).replace(/\*\*/g,'').trim(), es=s.etapes||[];
+  if(s.titre) L.push(T(s.titre));
+  const line=(e,p)=>L.push(p+T(e.t)+(e.d?' — '+T(e.d):'')+((e.c||[]).length?' ('+(e.c||[]).map(x=>T(typeof x==='string'?x:x&&x.t)).filter(Boolean).join(', ')+')':''));
+  switch(s.type){
+    case 'lineaire': es.forEach((e,i)=>line(e, (i+1)+'. ')); break;
+    case 'circulaire': es.forEach((e,i)=>line(e, (i+1)+'. ')); if(es.length) L.push('↻ et tout repart de : '+T(es[0].t)); break;
+    case 'cascade': es.forEach((e,i)=>line(e, i?'   '.repeat(Math.min(i,3))+'↳ ':'1. ')); break;
+    case 'hierarchique': case 'arborescent': { const w=(ns,d)=>(ns||[]).forEach(x=>{ L.push('   '.repeat(d)+'• '+T(x.t)+(x.d?' — '+T(x.d):'')); w(x.c, d+1); }); w(s.noeuds, 0); break; }
+    case 'fonctionnel': if(s.centre) L.push(T(s.centre)); (s.fonctions||[]).forEach(f=>L.push('• '+T(f.t)+((f.c||[]).length?' : '+(f.c||[]).map(x=>T(typeof x==='string'?x:x&&x.t)).filter(Boolean).join(', '):''))); break;
+    case 'relationnel': (s.liens||[]).forEach(l=>L.push(T(l.de)+' → '+(l.lien?T(l.lien)+' ':'')+T(l.vers))); break;
+    case 'comparatif': { const c=s.colonnes||[]; (s.lignes||[]).forEach(r=>{ L.push(T(r.t)); c.forEach((x,i)=>L.push('   '+T(x)+' : '+T((r.v||[])[i]||'—'))); }); break; }
+  }
+  return L.join('\n');
+}
+function orgText(id, one){ // tout ce qu'il y a à retenir d'une leçon, en texte
+  const c=CH[id], L=chapObjs(id).list, m=otMap(id, L), out=[c?c.title:''];
+  L.forEach((t,i)=>{ if(one!=null && i!==one) return; const cs=otSort(m[i]||[]); if(!cs.length) return;
+    out.push('', (i+1)+'. '+t);
+    const g=otGen(cs); if(g) out.push(String(g).replace(/\*\*/g,''));
+    otSchs(t, cs).forEach((x,j)=>{ const s=schView(schKey(id,i,j), x), tx=schText(s); if(tx) out.push('', tx); }); });
+  return out.join('\n').trim();
+}
+async function orgShare(id, one){ // l'envoyer à une amie, ou le garder sous la main
+  const text=orgText(id, one); if(!text) return;
+  const title=(CH[id]||{}).title||'XamXam';
+  if(navigator.share){ try{ await navigator.share({title, text}); return; }catch(e){ if(e&&e.name==='AbortError') return; } }
+  copyText(text);
 }
 function rdObj(id, i, t, cs){ // un objectif : son essentiel, ses organigrammes, le pourquoi
   if(!cs.length) return `<div class="rd-card"><p class="rd-miss">Cet objectif n'est pas encore traité : sa réponse et son organigramme viendront de Claude.</p>
@@ -10903,7 +10950,9 @@ function rdObj(id, i, t, cs){ // un objectif : son essentiel, ses organigrammes,
 function rdBody(id, L, m){
   const n=L.length, q=UI.orgQ?'<span class="rd-qt">Réponses cachées : touche pour voir.</span>':'';
   const tools=i=>`<div class="rd-tools"><button class="btn btn-soft" data-act="org-quiz" aria-pressed="${!!UI.orgQ}">${UI.orgQ?'Tout montrer':'Me tester'}</button>
-    <button class="btn btn-soft" data-act="org-all" aria-pressed="${!!UI.orgAll}">${UI.orgAll?'Un objectif à la fois':'Tout lire à la suite'}</button></div>`;
+    <button class="btn btn-soft" data-act="org-all" aria-pressed="${!!UI.orgAll}">${UI.orgAll?'Un objectif à la fois':'Tout lire à la suite'}</button></div>
+   <div class="rd-tools"><button class="btn btn-ghost" data-act="org-share"${i==null?'':` data-i="${i}"`}>Envoyer${i==null?' toute la leçon':''}</button>
+    <button class="btn btn-ghost" data-act="org-print">Imprimer</button></div>`;
   if(UI.orgAll) return `<div class="rd rd-long">${q}${L.map((t,i)=>`<div class="rd o${i%4}"><p class="rd-ob"><span class="mm-k">${i+1}</span><span>${dgTxt(t)}</span></p>${rdObj(id, i, t, otSort(m[i]||[]))}</div>`).join('')}${tools()}</div>`;
   const i=Math.max(0, Math.min(n-1, UI.orgI|0)), t=L[i], cs=otSort(m[i]||[]);
   return `<div class="rd o${i%4}">
@@ -10927,7 +10976,7 @@ function orgSheet(){ // toute la leçon en carte mentale : rien n'est coupé, on
   const O=chapObjs(id), L=O.list, n=L.length;
   const MO=orgMode();
   const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2>
-    <p class="small muted" style="margin:0">${MO==='lire'?"Un objectif à la fois : son essentiel, puis son organigramme, déroulés de haut en bas. Rien à zoomer.":"Toute la leçon sur une carte : chaque objectif, son essentiel, puis son organigramme. Touche une case pour replier ou déplier sa branche ; zoome avec deux doigts ou les boutons."}</p>
+    <p class="small muted no-print" style="margin:0">${MO==='lire'?"Un objectif à la fois : son essentiel, puis son organigramme, déroulés de haut en bas. Rien à zoomer.":"Toute la leçon sur une carte : chaque objectif, son essentiel, puis son organigramme. Touche une case pour replier ou déplier sa branche ; zoome avec deux doigts ou les boutons."}</p>
     <div class="seg" role="group" aria-label="Affichage de l’organigramme" style="margin-top:6px"><button data-act="org-mode" data-v="lire" aria-pressed="${MO==='lire'}">Lecture</button><button data-act="org-mode" data-v="carte" aria-pressed="${MO==='carte'}">Carte</button></div></div>`;
   if(!n) return top+head+`<section class="panel stack"><p style="margin:0">L'organigramme se fait à partir des objectifs de la leçon : ils ne sont pas encore relevés. Dans « Objectifs traités », Claude les relève dans ton cours.</p><button class="btn btn-primary" data-act="mq-open" data-id="${id}">Objectifs traités</button></section><button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
   if(!UI.mm||UI.mm.id!==id){ UI.mm={id, x:new Set()}; if(L.length>2 && (!UI.pn||UI.pn.id!==id||UI.pn.focus==null)) L.forEach((t,i)=>UI.mm.x.add('0.'+i)); } // la carte s'ouvre pliée sur les objectifs : lisible sans zoomer, on déplie celui qu'on veut
