@@ -65,6 +65,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Programme de révision : la date et le rythme justes** : le champ « Date de l'examen » reprend
+  la date la plus proche de « Mes examens » (et le dit) au lieu de rester vide alors que le J-…
+  s'affiche ; le « par semaine » ne vaut plus le total quand il ne reste plus de jour libre avant
+  la révision générale. Code : `isoDay`, `planSheet`, `perWeek` dans `planBuild`.
+- **« Mes erreurs » : plus de titre en double** — deux lignes gagnées sur un écran de téléphone.
 - **Tes examens dans l'agenda du téléphone** : « Mes examens » propose « Mettre dans mon agenda » —
   un fichier .ics avec une journée par épreuve et trois rappels (J-10, J-3, la veille). Partage
   direct quand le téléphone le permet, téléchargement sinon. Code : `examsIcs`, `icsGo`, `icsFold`,

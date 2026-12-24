@@ -2549,6 +2549,7 @@ function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.rand
 
 // ---------- Dates du semestre ----------
 function semStart(){ return parseDate(S.prefs.semStart)||new Date(2026,10,19); }
+const isoDay = d => d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); // une date pour un champ « date »
 function examDate(){
   const d=parseDate(S.prefs.examDate);
   if(d) return {date:d, set:true};
@@ -2610,7 +2611,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 136; // à changer avec VERSION dans sw.js
+const APP_VER = 137; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -9446,7 +9447,7 @@ function planBuild(){
   if(K && need>budget*1.05){ const cap=(budget-revMin)/planChapMin();
     if(cap>0.05){ let left=K, d=new Date(d0); for(let i=0;i<400&&left>0;i++){ if(d.getDay()!==rest||rest<0) left-=cap; if(left>0) d.setDate(d.getDate()+1); } finish=d; } }
   const learnSpan=days.filter(x=>!x.rev).length;
-  return {ex, N, days, K, learn:learn.length, catchup, revFrom, load, revMin, need, budget, finish, weak, perWeek:learnSpan?K*7/learnSpan:K, rest};
+  return {ex, N, days, K, learn:learn.length, catchup, revFrom, load, revMin, need, budget, finish, weak, perWeek:K*7/Math.max(1, learnSpan||N||1), rest};
 }
 function planDone(c){ return statusOf(c.id)>=2; }
 const planDateTxt = d => fmtD(d, d.getFullYear()===new Date().getFullYear()?{day:'numeric',month:'short'}:{day:'numeric',month:'short',year:'numeric'});
@@ -9468,7 +9469,7 @@ function planWeekLabel(mon, d0){ const w=Math.round((midnight(mon)-midnight(d0))
 function planSheet(){
   const P=planBuild(), p=S.prefs, ex=examDate();
   const set=`<section class="panel stack">
-    <label class="field">Date de l'examen <span class="field-hint">${ex.set?'':'Pas encore fixée : estimation au '+esc(fmtShort(ex.date).replace(/\.$/,''))+'.'}</span><input type="date" data-input="plan-pref" data-k="examDate" value="${esc(p.examDate||'')}"></label>
+    <label class="field">Date de l'examen <span class="field-hint">${!ex.set?'Pas encore fixée : estimation au '+esc(fmtShort(ex.date).replace(/\.$/,''))+'.':(!S.prefs.examDate?'Reprise de « Mes examens » : la plus proche.':'')}</span><input type="date" data-input="plan-pref" data-k="examDate" value="${esc(p.examDate || (ex.set?isoDay(ex.date):''))}"></label>
     <div class="count-grid">
      <label class="field">Temps par jour<select data-input="plan-pref" data-k="planMin">${PLAN_MINS.map(([v,l])=>`<option value="${v}" ${planMin()===v?'selected':''}>${l}</option>`).join('')}</select></label>
      <label class="field">Pour une leçon<select data-input="plan-pref" data-k="planChap">${PLAN_CHAPS.map(([v,l])=>`<option value="${v}" ${planChapMin()===v?'selected':''}>${l}</option>`).join('')}</select></label>
@@ -10867,7 +10868,7 @@ function errSheet(){
   const L=errCards().sort((a,b)=>(b.err.t||0)-(a.err.t||0)), X=errExams(), by={};
   for(const c of L){ const m=CH[c.chap]?CH[c.chap].mod:'_'; (by[m]=by[m]||[]).push(c); }
   const mods=Object.keys(by).sort((a,b)=>by[b].length-by[a].length), f=UI.errMod&&by[UI.errMod]?UI.errMod:'', name=m=>MODS[m]?(MODS[m].short||MODS[m].name):'Autres';
-  let h=sheetTop('Mes erreurs')+`<div class="stack" style="gap:4px"><h2>Mes erreurs</h2><p class="small muted" style="margin:0">Chaque question ratée reste ici. Elle s'en va quand tu la réussis un autre jour, ou quand tu touches « Je la sais ».</p></div>`;
+  let h=sheetTop('Mes erreurs')+`<div class="stack" style="gap:4px"><p class="small muted" style="margin:0">Chaque question ratée reste ici. Elle s'en va quand tu la réussis un autre jour, ou quand tu touches « Je la sais ».</p></div>`;
   if(!L.length && !X.length) return h+`<div class="notice">Aucune erreur pour l'instant. Les questions que tu rates en séance, en QCM ou en QROC arriveront ici toutes seules.</div>`;
   if(L.length){ const n=f?by[f].length:L.length;
     h+=`<button class="btn btn-primary btn-lg" data-act="err-go"${f?` data-mod="${f}"`:''}>Refaire ${n>1?'mes '+n+' erreurs':'mon erreur'}${f?' · '+esc(name(f)):''}</button>`;
