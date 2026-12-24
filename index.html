@@ -2603,7 +2603,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 120; // à changer avec VERSION dans sw.js
+const APP_VER = 121; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3213,6 +3213,15 @@ function xsNow(id){ // la leçon en cours : ce qu'il faut faire maintenant, dit 
     head:`${T}&nbsp;: ${nWord(n)} objectif${n>1?'s':''} à apprendre`, dek:`Ils sont traités. Apprends-les, en gros puis en détail, puis fais tes ${exl}.`,
     btn:{label:'Mes objectifs traités', act:`data-act="mq-open" data-id="${id}"`}};
 }
+function xsResume(v){ // la séance laissée en plan : c'est elle qu'on reprend d'abord
+  const n=v.ids.length, m=Math.max(1, Math.round(n*avgSec()/60)), where=scopeLabel(v.scope||'all');
+  return {k:'resume', n, m, unit:n>1?'cartes à reprendre':'carte à reprendre', t:plural(n,'carte')+' à reprendre', s:where+' · séance interrompue', gs:where,
+    f:`<strong>${plural(n,'carte')}</strong> à reprendre`, act:'data-act="sess-resume"',
+    title:'Reprendre ta séance', kick:'Séance interrompue', sub:where,
+    line:`Ta séance s'est arrêtée&nbsp;: <span class="hl">${plural(n,'carte')}</span> t'attendent, là où tu en étais.`,
+    head:'Reprends ta séance', dek:`${plural(n,'carte')} là où tu t'es arrêtée. Environ ${m} minutes.`,
+    btn:{label:'Reprendre', act:'data-act="sess-resume"'}};
+}
 function xsNowOf(x){ // une ligne du programme (cartes, erreurs, leçon à apprendre) devenue la tâche du moment
   if(x.k==='cards') return {...x, title:'Cartes du jour', kick:'Révisions', sub:x.s,
     line:`<span class="hl">${esc(x.t)}</span>, de toutes tes leçons${x.mods?' ('+esc(x.mods.toLowerCase())+')':''}.`, head:esc(x.t)+" aujourd'hui",
@@ -3243,7 +3252,9 @@ function xsDay(){ // ce qui est fait aujourd'hui, ce qu'il faut faire maintenant
     if((p.qd||0)>=t0) done.push({t:(isQroc(id)?'QROC':'QCM')+' · '+CH[id].title, s:typeof p.qs==='number'?p.qs+'\u00a0%':''});
     else if((p.od||0)>=t0) done.push({t:'Objectifs appris · '+CH[id].title}); }
   if(td.r && !n) done.push({t:'Cartes du jour', s:plural(td.r,'carte révisée','cartes révisées')});
-  let cur=T[0]?xsNow(T[0]):n?xsNowOf(xsCards(c,n)):E.length?xsNowOf(xsErr(E)):L.length?xsNowOf(xsLearn(L)):null;
+  const RS=sessSaved(); // une séance interrompue passe avant tout : tu reprends où tu étais
+  let cur=RS?xsResume(RS):T[0]?xsNow(T[0]):n?xsNowOf(xsCards(c,n)):E.length?xsNowOf(xsErr(E)):L.length?xsNowOf(xsLearn(L)):null;
+  if(RS && T[0]) next.push(xsMqRow(T[0]));
   if(T[0] && mqState(T[0])===0 && chapObjs(T[0]).list.length) next.push(xsStep2(T[0]));
   T.slice(1,3).forEach(id=>next.push(xsMqRow(id)));
   if(n && (!cur||cur.k!=='cards')) next.push(xsCards(c,n));
@@ -3865,6 +3876,30 @@ function startSession(mode, scope, opt){
   $('#session').hidden=false; document.body.style.overflow='hidden'; histSync();
   nextCard();
 }
+// ---------- La séance interrompue se reprend : le téléphone sonne, tu reviens où tu étais ----------
+const RS_KEY='xamxam.sess', RS_MAX=14*3600*1000; // une séance se reprend dans la journée
+function sessSave(){ // à chaque carte : de quoi reprendre, rien de plus
+  try{ const s=SESS;
+    if(!s || s.finished || s.tmp || s.hasTmp || s.qnow){ lsSet(RS_KEY, ''); return; }
+    const left=[...(s.queue||[]), ...(s.later||[])].filter(id=>S.cards[id]);
+    if(left.length<2){ lsSet(RS_KEY, ''); return; }
+    lsSet(RS_KEY, JSON.stringify({t:now(), mode:s.mode, scope:s.scope, ids:left, done:s.done||0, ok:s.ok||0, total:s.total||left.length, ans:s.ans||'', qroc:s.qroc||null, qrocRe:!!s.qrocRe, errs:!!s.errs}));
+  }catch{}
+}
+function sessClear(){ try{ lsSet(RS_KEY, ''); }catch{} }
+function sessSaved(){ // la séance laissée en plan, si elle tient encore debout
+  try{ const r=lsGet(RS_KEY); if(!r) return null; const v=JSON.parse(r);
+    if(!v || !Array.isArray(v.ids) || now()-(v.t||0)>RS_MAX) return null;
+    const ids=v.ids.filter(id=>{ const c=S.cards[id]; return c && !c.tmp && !c.suspended; });
+    return ids.length>=2?{...v, ids}:null;
+  }catch{ return null; }
+}
+function sessResume(){ const v=sessSaved(); if(!v){ toast('Cette séance n\u2019est plus reprenable.'); sessClear(); rerender(); return; }
+  if(SESS){ $('#session').hidden=true; SESS=null; }
+  UI.sheetStack=[]; paintSheet();
+  startSession('list', v.scope||'all', {ids:v.ids, ordered:true, errs:v.errs, qroc:v.qroc||undefined, write:v.qrocRe});
+  if(SESS){ SESS.done=v.done||0; SESS.ok=v.ok||0; SESS.total=v.total||v.ids.length; SESS.resumed=true; if(v.ans) SESS.ans=v.ans; paintSession(); }
+}
 function nextCard(force){
   recStop(); if((S.prefs.ans||'flip')==='voice'){ try{ speechSynthesis.cancel(); }catch{} }
   const s=SESS; const t=now();
@@ -3878,6 +3913,7 @@ function nextCard(force){
   } else if(s.queue.length) id=s.queue.shift();
   while(id && !S.cards[id]){ id=s.queue.shift()||null; }
   if(!id){ sessionDone(); return; }
+  sessSave(); // de quoi reprendre si tu es coupée
   const cc=S.cards[id]; const disc=s.mode==='srs' && cc.srs.state==='new';
   s.cur={id, revealed:disc, disc, picked:new Set(), t0:now(), hideQ:cc.type==='qcm' && !disc && qcmRecallOn(), ord:cc.type==='qcm'?qcmNext(cc, id):null};
   paintSession();
@@ -4072,7 +4108,7 @@ function sessionDone(){
    </div>`);
   SESS.cur=null; SESS.finished=true; requestAnimationFrame(()=>doneFx((qn?qs:pct)>=80 && (qn||s.done)>=5));
 }
-function closeSession(){ recStop(); const tmp=SESS&&(SESS.tmp||SESS.hasTmp), stack=SESS&&SESS.stack; $('#session').hidden=true; document.body.style.overflow=''; SESS=null; if(tmp) antPurge(); flushAll(); rerender(); histSync(); if(stack&&stack.length){ UI.sheetStack=stack; paintSheet(true); } }
+function closeSession(){ recStop(); sessClear(); const tmp=SESS&&(SESS.tmp||SESS.hasTmp), stack=SESS&&SESS.stack; $('#session').hidden=true; document.body.style.overflow=''; SESS=null; if(tmp) antPurge(); flushAll(); rerender(); histSync(); if(stack&&stack.length){ UI.sheetStack=stack; paintSheet(true); } }
 
 // ---------- Explication / leçon (Claude) ----------
 let aiCtl=null;
@@ -6455,6 +6491,7 @@ document.addEventListener('click', async e=>{
     case 'bl-hard-open': UI.bl.hard=true; if(UI.bl.n<40) UI.bl.n=40; openSheet(blSheet); break;
     case 'plan-open': openSheet(planSheet); break;
     case 'exd-open': openSheet(exdSheet); break;
+    case 'sess-resume': sessResume(); break; // la séance laissée en plan reprend où tu en étais
     case 'mis-open': UI.misMod=d.mod||''; openSheet(misSheet); break; // les cours que je n'ai pas encore déposés
     case 'cu-off': { S.prefs.cuOff='1'; delete S.prefs.cu; savePrefs(); updateDueDot(); rerender(); if(UI.sheetStack.length) paintSheet(true); toast('Tout t\u2019est montré d\u2019un coup.', 4000, ()=>{ S.prefs.cuOff=''; savePrefs(); cuSweep(); }); break; }
     case 'exd-clear': { exdSet(d.mod, ''); toast('Matière rangée'); paintSheet(true); rerender(); break; }
@@ -10745,6 +10782,7 @@ function dashResume(){
   const it=[], row=(act,id,t,d,go)=>`<button class="rs-row" data-act="${act}" ${id?`data-id="${esc(id)}"`:''}><span class="rs-t"><strong>${esc(t)}</strong><span class="small muted">${esc(d)}</span></span><span class="rs-go">${go}</span></button>`;
   for(const e of Object.values(S.exams)) if(e.kind!=='cas' && exrLive(e.id)) it.push(row('exr-resume', e.id, e.title, 'Question '+(EXR.i+1)+' sur '+EXR.idx.length+' · en cours', 'Continuer'));
   if(UI.cas && !UI.cas.saved && CAS_BY[UI.cas.id] && UI.cas.i<CAS_BY[UI.cas.id].s.length){ const x=CAS_BY[UI.cas.id]; it.push(row('cas-resume','', 'Cas clinique · '+x.n, 'Étape '+(UI.cas.i+1)+' sur '+x.s.length+' · '+x.sys, 'Continuer')); }
+  const sv=sessSaved(); if(sv) it.push(row('sess-resume', '', 'Ta séance de cartes', plural(sv.ids.length,'carte')+' qu\'il te restait · '+scopeLabel(sv.scope||'all'), 'Reprendre'));
   const lc=lsGet('xamxam.lastChap'); if(lc && CH[lc]) it.push(row('chap', lc, CH[lc].title, 'Dernière leçon ouverte · '+(MODS[CH[lc].mod]?MODS[CH[lc].mod].short:''), 'Ouvrir'));
   if(!it.length) return '';
   return `<section class="panel stack d-half"><h3 style="margin:0">Reprendre</h3><div class="rs">${it.slice(0,4).join('')}</div></section>`;

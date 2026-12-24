@@ -65,6 +65,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **La séance interrompue se reprend** : à chaque carte, l'appli garde ce qui reste (jusqu'à 14 h).
+  Le téléphone sonne, tu fermes, tu reviens : « Reprendre ta séance · 14 cartes » est en tête du
+  programme du jour, avec ton compte de départ. Fermer la séance efface la reprise ; les QCM du
+  cours (cartes temporaires) n'y entrent pas. Code : `sessSave`, `sessSaved`, `sessResume`, `xsResume`.
 - **Les annales liées à la date d'examen** : « Mes examens » montre, matière par matière, les
   annales et ta meilleure note (ou « Pas encore d'annale · Ajouter ») à côté de la date et des cours
   manquants. Le plan express rappelle la note et, quand il n'y a aucune annale, propose de l'ajouter ;
