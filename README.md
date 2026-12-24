@@ -65,6 +65,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Tes cartes se font à partir de ton cours à toi** : une leçon où un cours est déposé mais qui
+  n'a pas encore de cartes propose « Fais tes cartes à partir de ton cours ». Un clic ouvre le
+  créateur avec la leçon choisie et le texte du document déjà chargé — aucune carte n'est inventée
+  en dehors de ce texte. Code : `genLineHTML`, actions `gen-from-doc` et `gen-load-doc`.
 - **Chercher dans tes notes, tes objectifs et tes documents** : la recherche globale fouille aussi
   ce que tu as écrit (extrait centré sur le mot), les objectifs relevés de chaque leçon et le nom de
   tes fichiers déposés, en plus des cours, cartes, syndromes, triades et annales. Code : `gsResults`.

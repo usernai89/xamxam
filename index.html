@@ -2608,7 +2608,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 122; // à changer avec VERSION dans sw.js
+const APP_VER = 123; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3470,7 +3470,7 @@ function chapterSheet(id){
   return sheetTop(s.name+' · '+c.n+'/'+s.all.length)+`
    <h2 style="font-size:1.5rem">${tMk(c.title,id)}</h2>
    ${flowBanner(id)}
-   ${chapDocs(id).length?'':`<button class="mis-line" data-act="doc-add" data-id="${id}"><span>Ton cours n'est pas encore déposé<span class="small muted" style="display:block">PDF, Word, photos</span></span><span class="mis-go">Déposer</span></button>`}
+   ${genLineHTML(id)}${chapDocs(id).length?'':`<button class="mis-line" data-act="doc-add" data-id="${id}"><span>Ton cours n'est pas encore déposé<span class="small muted" style="display:block">PDF, Word, photos</span></span><span class="mis-go">Déposer</span></button>`}
    ${obTopPanel(id)}
    ${(()=>{ const held=cards.filter(isHeld).length, live=cards.length-held;
      return live?`<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}">Réviser cette leçon · ${plural(live,'carte')}</button>`
@@ -3603,9 +3603,11 @@ function genObjsHTML(){ // ce que la consigne va demander : une carte par object
 function aiPanel(){
   const g=UI.gen; const hasNotes=g.chap&&S.notes[g.chap]&&S.notes[g.chap].text;
   const canLoad=g.chap&&READY[g.chap];
+  const myDocs=g.chap?docsTxt(g.chap):[]; // ton cours à toi, déposé dans la leçon : c'est lui la source
   let html=`<section class="panel stack">
    <label class="field">Leçon<select id="genChap" data-input="gen-chap">${scopeOptions(g.chap,true)}</select></label>
-   <label class="field">Ton cours <span class="field-hint">Les cartes viennent uniquement de ce texte. Colle un passage de ton polycopié ou de tes notes${canLoad||hasNotes?', ou reprends ce que XamXam a déjà pour cette leçon':''}.</span><textarea id="genText" data-input="gen-text" placeholder="Colle ici le texte de ton cours…">${esc(g.text)}</textarea></label>
+   <label class="field">Ton cours <span class="field-hint">Les cartes viennent uniquement de ce texte. Colle un passage de ton polycopié ou de tes notes${myDocs.length?', ou reprends le cours que tu as déposé dans cette leçon':(canLoad||hasNotes?', ou reprends ce que XamXam a déjà pour cette leçon':'')}.</span><textarea id="genText" data-input="gen-text" placeholder="Colle ici le texte de ton cours…">${esc(g.text)}</textarea></label>
+   ${myDocs.length?`<div class="row"><button class="btn ${g.text.trim()?'btn-soft':'btn-primary'}" style="flex:1" data-act="gen-load-doc">${g.text.trim()?'Recharger':'Reprendre'} mon cours déposé${myDocs.length>1?' ('+myDocs.length+')':''}</button></div><p class="small muted" style="margin:0">${esc(myDocs.map(d=>d.name).join(' · '))}</p>`:''}
    ${canLoad||hasNotes?`<div class="row">${canLoad?'<button class="btn btn-soft" data-act="gen-load-chap">Charger le cours de cette leçon</button>':''}${hasNotes?'<button class="btn btn-ghost" data-act="gen-use-notes">Utiliser mes notes de cette leçon</button>':''}</div>`:''}`;
   html+=`<div class="small muted gen-objs" id="genObjs">${genObjsHTML()}</div>
    <div class="field"><span>Types</span><div class="chips">${[['qa','Question / réponse'],['cloze','Texte à trous'],['qcm','QCM']].map(([k,l])=>`<button class="chip" data-act="gen-type" data-t="${k}" aria-pressed="${g.types.includes(k)}">${l}</button>`).join('')}</div></div>
@@ -6497,6 +6499,9 @@ document.addEventListener('click', async e=>{
     case 'plan-open': openSheet(planSheet); break;
     case 'exd-open': openSheet(exdSheet); break;
     case 'sess-resume': sessResume(); break; // la séance laissée en plan reprend où tu en étais
+    case 'gen-from-doc': { // la leçon ouvre le créateur, déjà réglé sur elle et sur ton cours
+      const id=d.id; if(!id) break; UI.sheetStack=[]; paintSheet(); Object.assign(UI.gen, {chap:id, results:null, err:''}); UI.newTab='ai'; UI.tab='new'; lsSet('xamxam.tab','new'); window.scrollTo(0,0); render();
+      setTimeout(()=>{ const b=document.querySelector('[data-act="gen-load-doc"]'); if(b) b.click(); }, 60); break; }
     case 'bk-go': { S.prefs.bkSeen=dayKey(); savePrefs(); exportJSON(); rerender(); break; } // la sauvegarde, en un geste
     case 'mis-open': UI.misMod=d.mod||''; openSheet(misSheet); break; // les cours que je n'ai pas encore déposés
     case 'cu-off': { S.prefs.cuOff='1'; delete S.prefs.cu; savePrefs(); updateDueDot(); rerender(); if(UI.sheetStack.length) paintSheet(true); toast('Tout t\u2019est montré d\u2019un coup.', 4000, ()=>{ S.prefs.cuOff=''; savePrefs(); cuSweep(); }); break; }
@@ -6805,6 +6810,13 @@ document.addEventListener('click', async e=>{
       break; }
     case 'gen-stop': if(aiCtl) aiCtl.abort(); break;
     case 'gen-copy': if(!UI.gen.chap){ toast('Choisis d\'abord la leçon : les cartes y seront rangées.'); break; } if(!UI.gen.text.trim()){ toast('Colle d\'abord le texte de ton cours, ou charge le cours de la leçon.'); break; } await copyText(buildCardPrompt(UI.gen)); break;
+    case 'gen-load-doc': { // tes cartes se font sur TON cours, pas sur un cours générique
+      const id=UI.gen.chap; if(!id) break; const ds=docsTxt(id); if(!ds.length){ toast("Aucun cours lisible déposé dans cette leçon."); break; }
+      toast('Lecture de ton cours…', 1200);
+      const parts=[]; for(const d of ds){ const t=await docText(d); if(t && t.trim()) parts.push(t.trim()); }
+      if(!parts.length){ toast("Je n'arrive pas à lire le texte de ce document. S'il s'agit de photos, écris ou colle le texte à la main."); break; }
+      UI.gen.text=parts.join('\n\n'); rerender();
+      toast('Ton cours est chargé : relis-le, puis lance la création.'); break; }
     case 'gen-load-chap': { const id=UI.gen.chap; if(!id) break; const txt=await chapCourseText(id); if(!txt){ toast('Impossible de charger cette leçon. Vérifie ta connexion.'); break; } UI.gen.text=txt; rerender(); toast('Leçon chargée : relis le texte, puis lance la création.'); break; }
     case 'gen-parse': { if(!UI.gen.chap){ toast('Choisis d\'abord la leçon : les cartes y seront rangées.'); break; } const res=parseLoose(UI.gen.paste); if(!res.length){ UI.gen.err="Je n'ai trouvé aucune carte dans ce texte. Colle toute la réponse de l'IA."; rerender(); } else { UI.gen.err=''; UI.gen.results=res; UI.gen.paste=''; saveGenerated(); } break; }
     case 'gen-review': { const ids=((UI.gen.saved||{}).ids||[]).filter(id=>S.cards[id]); if(!ids.length) break; if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list','all',{ids}); break; }
@@ -10168,6 +10180,11 @@ function bkLineHTML(){ // la sauvegarde : rappelée quand il y a vraiment de quo
   if(days!=null && days<21) return '';
   if(dayKey()===String(S.prefs.bkSeen||'')) return '';             // une fois par jour, pas plus
   return `<button class="mis-line" data-act="bk-go"><span>${last?'Dernière sauvegarde il y a '+plural(days,'jour'):'Aucune sauvegarde de tes '+n+' cartes'}<span class="small muted" style="display:block">Un fichier sur ton téléphone, en un geste</span></span><span class="mis-go">Sauvegarder</span></button>`;
+}
+function genLineHTML(id){ // un cours déposé, pas encore de cartes : le chemin direct, depuis TON cours
+  if(Object.values(S.cards).some(c=>c.chap===id && !c.tmp)) return '';
+  const ds=docsTxt(id); if(!ds.length) return '';
+  return `<button class="mis-line" data-act="gen-from-doc" data-id="${id}"><span>Fais tes cartes à partir de ton cours<span class="small muted" style="display:block">${esc(ds[0].name)}${ds.length>1?' · +'+(ds.length-1):''}</span></span><span class="mis-go">Créer</span></button>`;
 }
 function exdAnHTML(mod){ // les annales de la matière : ce qui tombe vraiment, et ta meilleure note
   const an=modExams(mod).filter(e=>e.kind!=='blanc' && (e.items||[]).length);
