@@ -65,6 +65,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Mémoire pleine : les cartes passent avant tout** : quand le téléphone refuse d'enregistrer,
+  l'appli allège par étapes — images des cartes, puis texte des documents (il se relit depuis le
+  fichier), puis historique ramené à 120 jours — et prévient une fois si rien ne rentre, au lieu
+  de perdre la journée en silence. Code : `writeLocal`, `FULL_SAID`. Mesuré : 2 030 cartes et
+  400 jours d'historique = 1,27 Mo, ouverture en 0,43 s, chaque écran sous 30 ms.
 - **Déposer plusieurs cours d'un coup** : dans « Les cours qui manquent », un bouton prend jusqu'à
   40 fichiers, propose une leçon par fichier d'après son nom (pluriels compris), laisse corriger au
   menu déroulant, puis range tout et relève les objectifs de chacun. Ce qui n'a pas trouvé de leçon

@@ -2112,13 +2112,21 @@ function loadLocal(){
 function migratePrefs(){ const p=S.prefs; if(!p.level && (Object.keys(S.progress||{}).length || Object.keys(S.cards||{}).length)){ p.level='L3'; p.levelSem=1; } if(!(p.ui>=2)){ p.theme='cahier'; p.accent=''; p.font='nunito'; p.heads='expressive'; p.radius='soft'; p.density='normal'; p.ui=2; } if(p.ui<3){ p.font='atkinson'; p.radius='round'; p.ui=3; } if(p.ui<4){ p.theme='neon'; p.mode='dark'; p.accent=''; p.font='jakarta'; p.radius='round'; p.ui=4; }
   if(p.ui<5){ if(!(THEMES[p.theme]||{}).style) p.classicTheme=p.theme; p.theme='poly'; p.ui=5; } // une fois : le style « Polycopié » (E) ; « La une » (F), « Nuit » (G) et Classique au choix dans Moi
   delete p.exo; for(const c of Object.values(S.cards||{})) if(c&&c.eng){ delete S.cards[c.id]; S.trash[c.id]=now(); } } // exercices de calcul et anglais médical retirés : leurs données partent aussi
-let localTimer;
+let localTimer, FULL_SAID=false; // on ne prévient qu'une fois par session que la mémoire est pleine
 function saveLocal(){ clearTimeout(localTimer); localTimer=setTimeout(writeLocal, 250); }
 function writeLocal(){
   const d={cards:Object.values(S.cards).some(c=>c&&c.tmp)?Object.fromEntries(Object.entries(S.cards).filter(([,c])=>!(c&&c.tmp))):S.cards, progress:S.progress, notes:S.notes, custom:S.custom, stats:S.stats, prefs:S.prefs, trash:S.trash, docs:S.docs, exams:S.exams, internat:S.internat, fsync:S.fsync};
-  if(!lsSet(LS_KEY, JSON.stringify(d))){ // trop lourd (images) : on garde le texte sur le téléphone, les images restent dans la sauvegarde en ligne
-    const light={...d, cards:Object.fromEntries(Object.entries(d.cards).map(([k,c])=>[k, c.img?{...c, img:'', imgCloud:true}:c]))};
-    lsSet(LS_KEY, JSON.stringify(light));
+  if(!lsSet(LS_KEY, JSON.stringify(d))){ // plus de place : on allège par étapes, les cartes et la progression passent avant tout
+    const light={...d, cards:Object.fromEntries(Object.entries(d.cards).map(([k,c])=>[k, c.img?{...c, img:'', imgCloud:true}:c]))}; // 1. les images des cartes restent dans la sauvegarde en ligne
+    if(!lsSet(LS_KEY, JSON.stringify(light))){
+      const noTxt={...light, docs:Object.fromEntries(Object.entries(light.docs||{}).map(([k,x])=>[k, x&&x.txt?{...x, txt:'', txtOff:1}:x]))}; // 2. le texte des documents se relit depuis le fichier
+      if(!lsSet(LS_KEY, JSON.stringify(noTxt))){
+        const ks=Object.keys(noTxt.stats&&noTxt.stats.days||{}).sort().slice(-120); // 3. l'historique garde les 120 derniers jours
+        const short={...noTxt, stats:{...noTxt.stats, days:Object.fromEntries(ks.map(k=>[k, noTxt.stats.days[k]]))}};
+        if(!lsSet(LS_KEY, JSON.stringify(short)) && !FULL_SAID){ FULL_SAID=true;
+          toast("La mémoire du téléphone est pleine : tes dernières révisions ne sont pas enregistrées. Retire des documents dans Moi · Réviser sans connexion.", 7000); }
+      }
+    }
   }
   if(typeof gsSchedule==='function') gsSchedule();
 }
@@ -2612,7 +2620,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 140; // à changer avec VERSION dans sw.js
+const APP_VER = 141; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
