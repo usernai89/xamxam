@@ -2258,7 +2258,7 @@ function mergeData(inc){
     for(const k of Object.keys(S.stats.days)) if(!days[k]) toInc.docs.add('stats');
   } else if(Object.keys(S.stats.days).length) toInc.docs.add('stats');
   // préférences
-  if(inc.prefs){ if((inc.prefs.t||0)>(S.prefs.t||0) || (!S.prefs.t && Object.keys(inc.prefs).length)){ S.prefs={...clone(DEFAULT_PREFS), ...inc.prefs}; fromInc.docs.add('prefs'); } else if((S.prefs.t||0)>(inc.prefs.t||0)) toInc.docs.add('prefs'); }
+  if(inc.prefs){ if(inc.prefsWin || (inc.prefs.t||0)>(S.prefs.t||0) || (!S.prefs.t && Object.keys(inc.prefs).length)){ S.prefs={...clone(DEFAULT_PREFS), ...inc.prefs, t:Math.max(inc.prefs.t||0, S.prefs.t||0)}; fromInc.docs.add('prefs'); } else if((S.prefs.t||0)>(inc.prefs.t||0)) toInc.docs.add('prefs'); } // prefsWin : téléphone vierge, la sauvegarde fait foi
   else if(S.prefs.t) toInc.docs.add('prefs');
   migratePrefs();
   return {fromInc, toInc};
@@ -2611,7 +2611,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 137; // à changer avec VERSION dans sw.js
+const APP_VER = 138; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -4348,8 +4348,9 @@ function importBackup(text){
   if(!d||d.app!=='xamxam'){ toast("Ce fichier n'est pas une sauvegarde XamXam."); return; }
   if(d.kind==='share'){ importShare(d); return; }
   if(d.kind==='drive'){ importDrive(d); return; }
-  const notes=Object.entries(d.notes||{}).map(([id,n])=>({...n, id}));
-  const r=mergeData({cards:d.cards||[], notes, progress:{map:d.progress||{}, custom:d.custom||[]}, stats:d.stats||{days:{}}, prefs:d.prefs||null, trash:d.trash||{}});
+  const notes=Object.entries(d.notes||{}).map(([id,n])=>(typeof n==='string'?{id, text:n, t:0, created:now()}:{...n, id})); // une vieille note écrite en texte reste une note
+  const fresh=!Object.keys(S.cards).length && !Object.keys(S.progress).length && !Object.keys((S.stats||{}).days||{}).length; // téléphone remis à neuf : la sauvegarde l'emporte sur les réglages par défaut
+  const r=mergeData({cards:d.cards||[], notes, progress:{map:d.progress||{}, custom:d.custom||[]}, stats:d.stats||{days:{}}, prefs:d.prefs||null, trash:d.trash||{}, prefsWin:fresh});
   r.fromInc.cards.forEach(id=>cloudPut('cards/'+id,200)); r.fromInc.notes.forEach(id=>cloudPut('notes/'+id,200)); r.fromInc.docs.forEach(k=>cloudPut(k,200));
   for(const e of Object.values(d.exams||{})){ if(e&&e.id&&(!S.exams[e.id]||(S.exams[e.id].t||0)<(e.t||0))) S.exams[e.id]=e; }
   for(const x of Object.values(d.docs||{})){ if(x&&x.id&&!S.docs[x.id]) S.docs[x.id]=x; }

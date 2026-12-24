@@ -65,6 +65,13 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Changer de téléphone sans rien perdre** : sur une installation neuve, importer sa sauvegarde
+  ne rendait pas les réglages (dates d'examen, année, apparence, programme) — les préférences par
+  défaut écrites au premier lancement passaient pour « plus récentes » que celles du fichier. La
+  sauvegarde fait foi quand le téléphone est vierge, et une note écrite au format texte d'une
+  vieille sauvegarde est reprise au lieu d'être vidée. Code : `importBackup` (`fresh`/`prefsWin`),
+  `mergeData`. Vérifié de bout en bout par `bk2.js` : cartes, avancement, notes, progression,
+  historique, dates, documents.
 - **Programme de révision : la date et le rythme justes** : le champ « Date de l'examen » reprend
   la date la plus proche de « Mes examens » (et le dit) au lieu de rester vide alors que le J-…
   s'affiche ; le « par semaine » ne vaut plus le total quand il ne reste plus de jour libre avant
