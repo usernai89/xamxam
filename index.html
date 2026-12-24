@@ -2610,7 +2610,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 134; // à changer avec VERSION dans sw.js
+const APP_VER = 135; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -4030,6 +4030,13 @@ function reveal(){
   if(c && ansMode(c,cur) && (cur.text||'').trim()){ cur.base=gradeAnswer(gradeRef(c), cur.text); cur.res=combineEls(cur.base, null, null); if(cur.res && AI.sample) sessAiGrade(cur, gradeRef(c)); }
   cur.revealed=true; paintSession(true);
   const v=autoVerdict(c, cur); if(v) haptic(v.ok?10:[18,70,18]); // juste ou faux : on le sent aussi
+  revScroll(); // la correction amenée sous les yeux : sinon elle reste sous l'écran
+}
+function revScroll(){ // après « Afficher la réponse » : amener l'explication à l'écran
+  requestAnimationFrame(()=>{ const el=document.querySelector('#session .fl-back') || document.querySelector('#session .ans-box');
+    if(!el) return; const r=el.getBoundingClientRect(), h=innerHeight, pad=120;
+    if(r.top < h-pad && r.bottom < h-pad) return; // déjà visible : on ne bouge pas
+    el.scrollIntoView({block:'center', behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}); });
 }
 function grade(g){
   const s=SESS, cur=s.cur, c=S.cards[cur.id]; if(!c) return nextCard();

@@ -65,6 +65,9 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **La correction arrive sous les yeux** : sur un QCM à cinq propositions, « Les bonnes réponses »
+  et l'explication tombaient sous l'écran ; la carte s'y amène toute seule quand tu affiches la
+  réponse (et ne bouge pas quand la réponse est déjà visible). Code : `revScroll` dans `reveal`.
 - **Ta semaine** : le bilan des sept derniers jours (leçons apprises, cartes revues, réussite,
   jours travaillés), les leçons apprises cette semaine, puis, par matière avec une date, le nombre
   de leçons par semaine pour être prête le jour J, et les trois leçons à prendre tout de suite.
