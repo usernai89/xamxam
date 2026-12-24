@@ -617,8 +617,9 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .rd-cr{border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden;margin-bottom:9px}
 .rd-cr:last-child{margin-bottom:0}
 .rd-crt{padding:5px 10px;background:var(--surface2);font-weight:800;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em}
-.rd-cv{display:flex;gap:9px;padding:6px 10px;border-top:1px solid var(--line);font-size:.9375rem;line-height:1.4}
-.rd-cc{flex:0 0 34%;max-width:132px;font-weight:700;color:var(--oc);hyphens:auto}
+.rd-cv{display:flex;flex-wrap:wrap;gap:1px 9px;padding:6px 10px;border-top:1px solid var(--line);font-size:.9375rem;line-height:1.4}
+.rd-cv>:last-child{flex:1 1 140px}
+.rd-cc{flex:0 0 42%;max-width:152px;font-weight:700;color:var(--oc)} /* assez large pour « Staphylocoque » sans césure */
 .rd-tbw{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .rd-tbw .mm-tb{font-size:.9375rem}
 .rd-tools{display:flex;gap:8px;margin-top:2px}
@@ -630,7 +631,7 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .rd-qv>*{filter:blur(4.5px);opacity:.62}
 @media (prefers-reduced-motion:reduce){.rd-qv>*{filter:none;color:transparent;text-shadow:0 0 7px color-mix(in srgb,var(--ink) 55%,transparent)}}
 .rd-miss{font-style:italic;color:var(--muted);font-size:.9375rem;margin:0}
-@media (min-width:620px){.rd-card{padding:16px 18px}.rd-cc{width:30%;max-width:160px}}
+@media (min-width:620px){.rd-card{padding:16px 18px}.rd-cc{flex-basis:32%;max-width:190px}}
 @media print{ /* l'organigramme sur papier : rien que le contenu */
   body{background:#fff}
   .appbar,.tabbar,#toast,.pn-bar,.rd-tools,.rd-nav,.seg,.sheet-top,.layer-top,#app{display:none!important}
@@ -2700,7 +2701,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 150; // à changer avec VERSION dans sw.js
+const APP_VER = 151; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){

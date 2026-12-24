@@ -65,6 +65,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Les noms de germes ne se coupent plus en deux** : dans une comparaison, la colonne des
+  étiquettes était trop étroite et « Pneumocoque » s'écrivait « Pneumo-coque ». Elle est élargie,
+  la valeur garde sa place, et seules les étiquettes vraiment longues passent sur deux lignes —
+  sans césure. Code : `.rd-cc`, `.rd-cv`.
 - **Une leçon pas encore traitée ne montre que ce qui sert** : quand aucun objectif n'a sa
   réponse, l'écran n'affiche plus « Me tester », « Tout lire », « Envoyer » ni « Imprimer » — rien
   à tester ni à imprimer — mais garde la liste des objectifs à feuilleter et le bouton pour les
