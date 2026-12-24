@@ -65,6 +65,12 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Les cours pas encore déposés sont signalés** : dans la liste des leçons, une pastille creuse
+  quand le document manque, et « cours à déposer » en toutes lettres dès que la leçon est commencée.
+  Chaque matière (et chaque sous-matière) affiche « Tes cours : X déposés sur Y » qui ouvre la liste
+  de ce qui manque, l'examen le plus proche et les leçons commencées en tête, un bouton « Déposer »
+  par ligne. L'accueil montre la ligne de la matière du prochain examen, et la leçon ouverte sans
+  document le dit en haut avec le bouton. Code : `misList`, `misN`, `misLineHTML`, `misSheet`, `docMap`.
 - **L'examen passé se range tout seul** : le lendemain de l'épreuve, la matière quitte « Où j'en
   suis », la suivante prend sa place et un mot annonce le J- de la prochaine. Rien à presser, rien
   de perdu : la matière rangée reste dans « Derrière toi » avec ses leçons apprises, « Annuler »

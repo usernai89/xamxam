@@ -232,6 +232,19 @@ details.mod>summary+.sub-h{border-top:0}
 .chap-n svg{width:20px;height:20px;color:var(--fg)}
 .chap-t{min-width:0;font-weight:700;font-size:1rem;line-height:1.35}
 .chap-meta{display:block;font-weight:400;font-size:0.8125rem;color:var(--muted);margin-top:3px}
+.chap-meta .miss{color:var(--accent2);font-weight:700}
+.miss-dot{display:inline-block;width:8px;height:8px;margin-left:7px;border-radius:50%;border:1.5px solid var(--line2);vertical-align:middle}
+.mis-line{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:10px 14px;border:1px dashed var(--line2);border-radius:var(--r);background:transparent;color:var(--fg);font:inherit;text-align:left}
+.mis-line b{font-weight:800}
+.mis-go{color:var(--link);font-weight:700;white-space:nowrap}
+.mis-list{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--surface)}
+.mis-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--line)}
+.mis-row:first-child{border-top:0}
+.mis-t{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
+.mis-t b{display:block;font-size:0.9375rem;line-height:1.3;overflow-wrap:anywhere}
+.mis-t .small{display:block}
+.mis-n{flex:none;min-width:26px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+.mis-b{flex:none;min-height:40px;padding:8px 14px}
 .add-chap{width:100%;border:0;border-top:1px dashed var(--line2);background:transparent;color:var(--link);font-weight:700;padding:calc(12px*var(--sp)) 16px;text-align:left;font-size:0.9375rem}
 
 /* Listes de cartes */
@@ -2551,7 +2564,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 117; // à changer avec VERSION dans sw.js
+const APP_VER = 118; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3402,6 +3415,7 @@ function chapterSheet(id){
   return sheetTop(s.name+' · '+c.n+'/'+s.all.length)+`
    <h2 style="font-size:1.5rem">${tMk(c.title,id)}</h2>
    ${flowBanner(id)}
+   ${chapDocs(id).length?'':`<button class="mis-line" data-act="doc-add" data-id="${id}"><span>Ton cours n'est pas encore déposé<span class="small muted" style="display:block">PDF, Word, photos</span></span><span class="mis-go">Déposer</span></button>`}
    ${obTopPanel(id)}
    ${(()=>{ const held=cards.filter(isHeld).length, live=cards.length-held;
      return live?`<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}">Réviser cette leçon · ${plural(live,'carte')}</button>`
@@ -4576,6 +4590,35 @@ function fileIcon(k){ return {pdf:'PDF',img:'Photo',docx:'Word',pptx:'Diapos',tx
 
 // --- Documents d'un chapitre (leçon) ---
 function chapDocs(id){ return Object.values(S.docs).filter(d=>d.chap===id).sort((a,b)=>a.created-b.created); }
+// ---------- Les cours que je n'ai pas encore déposés : l'appli me le dit, je n'ai pas à chercher ----------
+function docMap(){ const dc={}; for(const d of Object.values(S.docs)) dc[d.chap]=(dc[d.chap]||0)+1; return dc; }
+const misDays = mod => { const d=parseDate((S.prefs.exd||{})[mod]||''); const n=d?daysUntil(d):null; return (n!=null&&n>=0)?n:null; };
+function misList(modId){ // les cours pas encore déposés : l'examen le plus proche devant, puis les leçons commencées
+  const dc=docMap(), mods=modId?[MODS[modId]].filter(Boolean):modsOf(myLvl(), mySem()), out=[];
+  for(const m of mods){ const days=misDays(m.id), so={}; m.allSubs.forEach((x,i)=>{ so[x.id]=i; }); // l'ordre des sous-matières, comme dans le cours
+    for(const c of modChaps(m)) if(!dc[c.id]) out.push({c, m, days, st:statusOf(c.id), so:so[c.sub]||0}); }
+  const w=o=>(o.days!=null?o.days:900)-(o.st>=1?500:0);
+  return out.sort((x,y)=>w(x)-w(y) || x.so-y.so || x.c.n-y.c.n);
+}
+const misN = modId => misList(modId).length;
+const misUrge = o => o.st>=1; // tu as commencé la leçon et son cours n'est pas là : c'est celui-là qu'il faut déposer
+function misLineHTML(modId){ // la ligne qui le dit, là où tu regardes déjà
+  const n=misN(modId); if(!n) return '';
+  const tot=modId?modChaps(MODS[modId]).length:modsOf(myLvl(),mySem()).reduce((a,m)=>a+modChaps(m).length,0);
+  return `<button class="mis-line" data-act="mis-open"${modId?` data-mod="${modId}"`:''}><span>Tes cours : <b>${tot-n} déposé${tot-n>1?'s':''} sur ${tot}</b><span class="small muted"> · ${n} à déposer</span></span><span class="mis-go">Voir</span></button>`;
+}
+function misSheet(){
+  const mod=UI.misMod||'', m=mod?MODS[mod]:null, L=misList(mod), dc=docMap();
+  const top=sheetTop('Les cours qui manquent'+(m?' · '+(m.short||m.name):''));
+  if(!L.length) return top+`<section class="panel stack"><p style="margin:0">Tous tes cours sont déposés${m?' en '+esc(m.name.toLowerCase()):''}. Rien à aller chercher.</p></section><button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
+  const row=o=>`<div class="mis-row"><span class="mis-t"><span class="mis-n">${pad(o.c.n)}</span><span style="min-width:0"><b>${esc(o.c.title)}</b><span class="small muted">${esc((mod?SUBS[o.c.sub].name:(o.m.short||o.m.name)+' › '+SUBS[o.c.sub].name))}${o.days!=null?' · J-'+o.days:''}${o.st>=1?' · '+STATUS[o.st].toLowerCase():''}</span></span></span>
+    <button class="btn btn-soft mis-b" data-act="doc-add" data-id="${o.c.id}">Déposer</button></div>`;
+  const hot=L.filter(misUrge), rest=L.filter(x=>!misUrge(x));
+  return top+`<p class="small muted">Dépose ton cours (PDF, Word, photos) et l'appli relève les objectifs toute seule. Tu peux aussi l'envoyer depuis une autre appli : Partager, puis XamXam.</p>
+   ${hot.length?`<div class="section-title" style="margin:0"><h3>À déposer en premier</h3><span class="small muted">${hot.length}</span></div><div class="mis-list">${hot.map(row).join('')}</div>`:''}
+   ${rest.length?`<div class="section-title" style="margin:0"><h3>${hot.length?'Le reste':'À déposer'}</h3><span class="small muted">${rest.length}</span></div><div class="mis-list">${rest.map(row).join('')}</div>`:''}
+   <button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
+}
 function docsSection(id){
   const list=chapDocs(id);
   return `<section class="panel"><div class="section-title"><h3>Mes documents de cours</h3><button class="btn btn-ghost" data-act="doc-add" data-id="${id}">${I.plus} Ajouter</button></div>
@@ -6192,8 +6235,9 @@ function stBar(p){ const w=i=>p.n?p.st[i]/p.n*100:0; return `<span class="bar" r
 function myScopeMods(){ const set=new Set(modsOf(myLvl(),0).map(m=>m.id)); for(const c of Object.values(S.cards)){ const ch=CH[c.chap]; if(ch) set.add(ch.mod); } return ALLMODS.filter(m=>set.has(m.id)); }
 function chapMetaMaps(){ const cc={}, dc={}; for(const c of Object.values(S.cards)) cc[c.chap]=(cc[c.chap]||0)+1; for(const d of Object.values(S.docs)) dc[d.chap]=(dc[d.chap]||0)+1; return {cc, dc}; }
 function chapRow(c, K, path){ const st=statusOf(c.id), n=K.cc[c.id]||0, open=UI.chOpen===c.id;
-  const meta=[path?esc(MODS[c.mod].short+' › '+SUBS[c.sub].name):'', n?plural(n,'carte'):'', S.notes[c.id]&&S.notes[c.id].text?'notes':'', K.dc[c.id]?plural(K.dc[c.id],'document'):''].filter(Boolean).join(' · ');
-  return `<div class="chap-c${open?' open':''}"><button class="chap chap-xp" data-act="chap-x" data-id="${c.id}" aria-expanded="${open}"><span class="chap-n">${pad(c.n)}</span><span class="chap-t">${tMk(c.title,c.id)}${meta?`<span class="chap-meta">${meta}</span>`:''}</span><span class="pill s${st}">${STATUS[st]}</span><span class="chap-ch" aria-hidden="true">${I.down}</span></button>${open?chapStHTML(c.id, st):''}</div>`; }
+  const miss=!K.dc[c.id], press=miss&&st>=1; // leçon commencée sans son cours : c'est dit en toutes lettres ; sinon une pastille discrète
+  const meta=[path?esc(MODS[c.mod].short+' › '+SUBS[c.sub].name):'', n?plural(n,'carte'):'', S.notes[c.id]&&S.notes[c.id].text?'notes':'', K.dc[c.id]?plural(K.dc[c.id],'document'):'', press?'<span class="miss">cours à déposer</span>':''].filter(Boolean).join(' · ');
+  return `<div class="chap-c${open?' open':''}"><button class="chap chap-xp" data-act="chap-x" data-id="${c.id}" aria-expanded="${open}"><span class="chap-n">${pad(c.n)}</span><span class="chap-t">${tMk(c.title,c.id)}${miss&&!press?'<span class="miss-dot" role="img" aria-label="Cours pas encore déposé"></span>':''}${meta?`<span class="chap-meta">${meta}</span>`:''}</span><span class="pill s${st}">${STATUS[st]}</span><span class="chap-ch" aria-hidden="true">${I.down}</span></button>${open?chapStHTML(c.id, st):''}</div>`; }
 function cahierCard(m, preview){ const p=progOf(modChaps(m)), ns=m.allSubs.length; const tag=preview?'div':'button';
   return `<${tag} class="cahier" ${preview?'':`data-act="mod-open" data-id="${m.id}"`} style="${cov(m.color)}">
    <span class="cahier-top"><span>Matière${ns>1?' · '+ns+' parties':''}</span>${I.chev}</span>
@@ -6246,7 +6290,8 @@ function modSheet(){
    <section class="mod-cover" style="${cov(m.color)}"><span class="cahier-ico">${miSvg(m.icon)}</span>
      <div class="stack" style="gap:3px;min-width:0"><p class="eyebrow">Matière · S${semNo(m.lvl,m.sem)}</p><h2>${esc(m.name)}</h2><p class="small">${plural(p.n,'cours','cours')}${subs.length>1?' · '+subs.length+' sous-matières':''} · ${p.pct} % appris</p></div>
      <span class="cahier-bar"><i style="width:${p.pct}%"></i></span></section>
-   ${nCards?`<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="m:${m.id}">Réviser cette matière · ${plural(nCards,'carte')}</button>`:''}`;
+   ${nCards?`<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="m:${m.id}">Réviser cette matière · ${plural(nCards,'carte')}</button>`:''}
+   ${misLineHTML(m.id)}`;
   if(subs.length>1) h+=`<div class="section-title" style="margin:0"><h3>Sous-matières</h3><span class="small muted">${subs.length}</span></div>
    <div class="subrows">${subs.map(s=>{ const sp=progOf(s.all); return `<button class="subrow" data-act="sub-open" data-id="${s.id}" style="${cov(m.color)}"><span class="st"><span class="t">${esc(s.name)}</span><span class="m">${plural(s.all.length,'cours','cours')}${sp.pct?' · '+sp.pct+' % appris':''}</span></span>${I.chev}${stBar(sp)}</button>`; }).join('')}</div>`;
   else if(subs.length===1) h+=`<div class="section-title" style="margin:0"><h3>Cours</h3><span class="small muted">${subs[0].all.length}</span></div>
@@ -6284,6 +6329,7 @@ function subSheet(){
     <p class="small muted">${plural(s.all.length,'cours','cours')} · ${p.pct} % appris</p>${p.n?stBar(p):''}</div>
    ${nCards?`<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="s:${s.id}">Réviser · ${plural(nCards,'carte')}</button>`:''}
    ${readySubPanel(s)}
+   ${misLineHTML(m.id)}
    <div class="listbox">${s.all.map(c=>chapRow(c,K)).join('')||''}<button class="add-chap" data-act="add-chap" data-sub="${s.id}">+ Ajouter un cours</button></div>
    ${s.custom?`<button class="btn danger" data-act="sub-del" data-id="${s.id}">Supprimer cette sous-matière</button>`:''}`;
 }
@@ -6317,6 +6363,7 @@ document.addEventListener('click', e=>{
       toast(`C'est noté : ${LV[d.l].name}, semestre ${S.prefs.levelSem}.`); if(act==='set-level'){ UI.tab='prog'; UI.progView='l3'; lsSet('xamxam.tab','prog'); window.scrollTo(0,0); render(); } else rerender(); break; }
     case 'pref-lsem': S.prefs.levelSem=+d.s===2?2:1; if(!S.prefs.level) S.prefs.level=myLvl(); savePrefs(); rerender(); break;
     case 'mod-open': UI.modId=d.id; openSheet(modSheet); break;
+    case 'mis-open': UI.misMod=d.mod||''; openSheet(misSheet); break; // les cours que je n'ai pas encore déposés
     case 'sub-open': UI.subId=d.id; openSheet(subSheet); break;
     case 'mod-add': UI.modAdd={lvl:d.l, sem:+d.s===2?2:1, name:'', icon:'book', color:(modsOf(d.l,+d.s,true).length+3)%10}; openSheet(modAddSheet); break;
     case 'mod-add-ico': UI.modAdd.icon=d.k; paintSheet(true); break;
@@ -10052,6 +10099,7 @@ function exdHomeHTML(){
     <div class="exd-list">${li}</div>
     ${past.map(x=>`<p class="small muted exd-past" style="margin:0"><span>${esc(x.m.short||x.m.name)} · examen passé</span><button class="btn btn-ghost" data-act="exd-clear" data-mod="${x.mod}">Ranger</button></p>`).join('')}
     ${exdPastHTML()}
+    ${(()=>{ const x=exdNext(); return x?misLineHTML(x.mod):''; })()}
     ${lfLink()}</section>`;
 }
 // ---------- Apprendre par catégorie : tout ce qui se ressemble, ensemble ----------
