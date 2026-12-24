@@ -65,6 +65,8 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Une seule ligne d'entretien à la fois** : rattrapage du retard, sauvegarde, doublons — l'accueil
+  n'en montre qu'une, la plus urgente, jamais trois l'une sous l'autre. Code : `careLineHTML`.
 - **Les doublons déjà là, retirés d'un geste** : s'il reste des cartes en double d'avant, une ligne
   l'annonce sur l'accueil (« 2 cartes en double · Retirer »). On garde celle qui a le plus de
   passages, les autres vont à la corbeille, et « Annuler » les remet. Code : `dupGroups`, `dupN`,

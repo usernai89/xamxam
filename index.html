@@ -2608,7 +2608,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 129; // à changer avec VERSION dans sw.js
+const APP_VER = 130; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3152,7 +3152,7 @@ function updateDueDot(){ try{ bellSync(); }catch{} const c=counts('all'); const 
 
 // ---------- Vue : Accueil ----------
 function viewHome(){
-  ensureHome(); const xs=xsOf(); if(xs){ const D=xsDay(); return (S.prefs.level?'':levelPickHome())+rushBanner()+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(D)+`<div class="dash">${miniHTML(D)}${dupLineHTML()}${bkLineHTML()}${cuLineHTML()}${exdHomeHTML()}</div>`; }
+  ensureHome(); const xs=xsOf(); if(xs){ const D=xsDay(); return (S.prefs.level?'':levelPickHome())+rushBanner()+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(D)+`<div class="dash">${miniHTML(D)}${careLineHTML()}${exdHomeHTML()}</div>`; }
   const p=S.prefs; const h=new Date().getHours();
   const hello=(h<5||h>=18)?'Bonsoir':'Bonjour';
   const who=[capFirst(fmtLong(new Date())), S.prefs.level?LV[myLvl()].id+' · semestre '+semNo(myLvl(),mySem()):''].filter(Boolean).join(' · ');
@@ -10293,9 +10293,14 @@ function dupGroups(){ // même question, même leçon : des cartes créées deux
   for(const c of Object.values(S.cards)){ if(c.tmp||c.suspended) continue; const k=(c.chap||'')+'|'+preKey(c.front); if(!k.endsWith('|')) (by[k]=by[k]||[]).push(c); }
   return Object.values(by).filter(g=>g.length>1);
 }
-const dupN = () => dupGroups().reduce((a,g)=>a+g.length-1, 0);
+let DUPC={k:'', n:0};
+const dupN = () => { const k=Object.keys(S.cards).length+':'+Object.keys(S.trash).length; // recompté seulement quand tes cartes changent
+  if(DUPC.k===k) return DUPC.n; DUPC={k, n:dupGroups().reduce((a,g)=>a+g.length-1, 0)}; return DUPC.n; };
 function dupKeep(g){ // on garde celle qui a le plus travaillé : le plus de passages, puis la plus ancienne
   return g.slice().sort((a,b)=>((b.srs&&b.srs.reps)||0)-((a.srs&&a.srs.reps)||0) || ((b.srs&&b.srs.ivl)||0)-((a.srs&&a.srs.ivl)||0) || (a.created||0)-(b.created||0))[0];
+}
+function careLineHTML(){ // une seule ligne d'entretien à la fois : l'accueil reste court
+  return cuLineHTML() || bkLineHTML() || dupLineHTML() || '';
 }
 function dupLineHTML(){
   const n=dupN(); if(!n) return '';
