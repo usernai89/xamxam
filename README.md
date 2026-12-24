@@ -57,6 +57,13 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   triades et signes de la matière, sortis d'un geste même si les leçons ne sont pas apprises), les questions
   jamais faites, les leçons les plus payantes, l'annale, l'examen blanc. Chaque étape a sa durée et son
   bouton. « 2 minutes, juste ça » lance une micro-séance. Code : `rushBlocks`, `rushSheet`, `rushSeed`.
+- **Commencer petit** : l'accueil propose toujours « Juste une question » (une seule carte, la plus
+  urgente) ; à la fin, « Encore une » et « Puisque j'y suis : 10 minutes ». Code : `oneId`, `one-go`.
+- **Reprise après une pause** : au bout de 3 jours sans réviser, l'accueil ne montre pas la pile mais
+  « Reprendre en douceur » (15 min sur les plus urgentes). Code : `daysOff`, `miniHTML`.
+- **La veille et le jour J** : plus de nouvelle notion, un bloc « relire » (erreurs, cartes difficiles,
+  fiches), ni annale ni examen blanc. Code : `rushCalm`, `rushCalmIds`.
+- **Après l'examen** : la matière passée propose « Ranger » et l'épreuve suivante prend sa place.
 - **Leçons faites** : la liste de tout ce que tu as commencé, numérotée, soit dans l'ordre où tu les as
   faites (groupées par mois), soit dans l'ordre du programme (groupées par matière), avec filtre
   Toutes / Apprises / Maîtrisées. Depuis l'accueil et depuis Moi. Code : `lfSheet`, `lfRows`.

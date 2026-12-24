@@ -504,6 +504,7 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .exd-bar i.ok,.exd-bar i.ready{background:var(--good)} .exd-bar i.tight{background:var(--mid,#e0a030)} .exd-bar i.late,.exd-bar i.today{background:var(--hard)}
 .exd-s{display:flex;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--muted)}
 .exd-s .late,.exd-s .today{color:var(--hard);font-weight:600} .exd-s .tight{color:var(--mid,#b26a00);font-weight:600} .exd-s .ok,.exd-s .ready{color:var(--good);font-weight:600}
+.exd-past{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:4px}
 .rush-ban{border-left:4px solid var(--accent)}
 .rush-ban.hot{border-left-color:var(--hard)}
 .rush-t{font-size:1.25rem;line-height:1.2}
@@ -2520,7 +2521,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 108; // à changer avec VERSION dans sw.js
+const APP_VER = 109; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3977,10 +3978,12 @@ function sessionDone(){
    ${qn?`<p class="notice" style="margin:0">Score noté : ${qs}&nbsp;%, les QROC justes du premier coup.${qs<60?' Revois les objectifs où tu as fait des erreurs.':qs>=80?' Bravo !':''}</p>`:''}
    ${dayBarHTML()}${errKeptHTML(s)}
    <!--flow-->
+   ${s.one?`<button class="btn btn-primary btn-lg" data-act="one-go" data-scope="${esc(s.one)}">Encore une</button>
+     <button class="btn" data-act="start" data-mode="srs" data-scope="${esc(s.one)}" data-min="10">Puisque j'y suis : 10 minutes</button>`:''}
    ${more?`<p>Il reste ${plural(left,'carte')} pour aujourd'hui. Tu peux t'arrêter ici : ce que tu as fait compte.</p>
      <button class="btn btn-primary btn-lg" data-act="sess-close">Terminer</button>
      ${s.timeUp?`<button class="btn" data-act="start" data-mode="srs" data-scope="${esc(s.scope)}" data-min="${s.minutes}">Encore ${s.minutes} minutes</button>`:`<button class="btn" data-act="start" data-mode="srs" data-scope="${esc(s.scope)}">Encore une série (${plural(Math.min(left, serieN()),'carte')})</button>`}`
-   :`<button class="btn btn-primary btn-lg" data-act="sess-close">Terminer</button>`}
+   :`<button class="btn ${s.one?'':'btn-primary btn-lg'}" data-act="sess-close">Terminer</button>`}
    ${missed.length?`<button class="btn" data-act="start-missed">${s.qroc||s.qrocRe?'Refaire '+(missed.length>1?'les '+missed.length+' QROC ratées':'la QROC ratée'):'Revoir '+(missed.length>1?'les '+missed.length+' cartes ratées':'la carte ratée')}</button>`:''}
    ${s.mode==='srs'&&!more?`<button class="btn" data-act="start" data-mode="cram" data-scope="${esc(s.scope)}">Bachoter cette sélection</button>`:''}
    </div>`);
@@ -6334,13 +6337,18 @@ document.addEventListener('click', async e=>{
     case 'bl-hard-open': UI.bl.hard=true; if(UI.bl.n<40) UI.bl.n=40; openSheet(blSheet); break;
     case 'plan-open': openSheet(planSheet); break;
     case 'exd-open': openSheet(exdSheet); break;
+    case 'exd-clear': { exdSet(d.mod, ''); toast('Matière rangée'); paintSheet(true); rerender(); break; }
     case 'lf-open': openSheet(lfSheet); break;
+    case 'one-go': { const sc=d.scope||'all', id=oneId(sc); if(!id){ toast('Rien à réviser pour le moment'); break; }
+      UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', sc, {ids:[id]}); if(SESS) SESS.one=sc; break; }
     case 'lf-ord': { (UI.lf=UI.lf||{ord:'time',f:'1'}).ord=d.k; paintSheet(true); break; }
     case 'lf-f': { (UI.lf=UI.lf||{ord:'time',f:'1'}).f=d.k; paintSheet(true); break; }
     case 'exd-mod': { const x=exdRow(MODS[d.mod]); if(x.date && x.days<=RUSH_SOON && x.days>=0){ UI.rushMod=d.mod; openSheet(rushSheet); } else { UI.modId=d.mod; openSheet(modSheet); } break; }
     case 'rush-open': UI.rushMod=d.mod; openSheet(rushSheet); break;
     case 'rush-2': { const sc='m:'+d.mod, c=counts(sc); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
       if(c.rev+c.lrn+c.nw) startSession('srs', sc, {minutes:2}); else { const ids=rushList(d.mod,'ref').slice(0,5); if(ids.length) startSession('list', sc, {ids}); else startSession('cram', sc, {minutes:2}); } break; }
+    case 'rush-relire': { const ids=rushCalmIds(d.mod); if(!ids.length){ toast('Rien à relire ici'); break; }
+      UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'm:'+d.mod, {ids, ordered:true}); break; }
     case 'rush-seed': { const ids=rushSeed(d.mod, 25); if(!ids.length){ toast('Aucune fiche pour cette matière'); break; }
       UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } updateDueDot(); startSession('list', 'm:'+d.mod, {ids, ordered:true}); break; }
     case 'rush-go': { const ids=rushList(d.mod, d.k); if(!ids.length){ toast('Rien à faire dans cette étape'); break; }
@@ -9915,19 +9923,23 @@ function exdPace(x){ // la phrase qui dit quoi faire, sans détour
   return n<=1 ? 'Une leçon par jour et tu y es.' : n+' leçons par jour et tu y es.';
 }
 const rushHot = x => x.days!=null && (x.days<=3 || x.perDay>3); // vraiment le dernier moment : l'essentiel passe devant
+const rushCalm = x => x.days===0 || x.days===1; // la veille et le jour J : on relit, on n'apprend plus
 function exdNext(){ const r=exdRows().filter(x=>x.date && x.days>=0); return r[0]||null; } // le prochain examen
 function exdBar(x){ return `<span class="exd-bar"><i class="${x.state}" style="width:${x.pct}%"></i></span>`; }
 function exdHomeHTML(){
   const rows=exdRows(), set=rows.filter(x=>x.date && x.days>=0);
-  if(!set.length) return `<section class="panel stack exd-empty"><div class="section-title" style="margin-bottom:0"><h3>Mes examens</h3></div>
+  if(!set.length && !rows.some(x=>x.date)) return `<section class="panel stack exd-empty"><div class="section-title" style="margin-bottom:0"><h3>Mes examens</h3></div>
     <p class="small" style="margin:0">Mets la date de chaque épreuve : l'appli te dira chaque jour si tu es dans les temps, et te sortira un plan express quand ça approche.</p>
     <div class="row"><button class="btn btn-soft" data-act="exd-open">Mettre mes dates</button>${lfLink()}</div></section>`;
-  const li=set.slice(0,5).map(x=>`<button class="exd-row" data-act="exd-mod" data-mod="${x.mod}">
+  const past=rows.filter(x=>x.date && x.days<0);
+  const li=(set.length?set:[]).slice(0,5).map(x=>`<button class="exd-row" data-act="exd-mod" data-mod="${x.mod}">
     <span class="exd-h"><strong>${esc(x.m.short||x.m.name)}</strong><span class="exd-j ${x.state}">${x.days===0?"aujourd'hui":'J-'+x.days}</span></span>
     ${exdBar(x)}
     <span class="exd-s"><span>${x.learned}/${x.tot} apprises</span><span class="${x.state}">${esc(EXD_LBL[x.state]||'')}</span></span></button>`).join('');
   return `<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Où j'en suis</h3><button class="btn btn-ghost" data-act="exd-open">Mes dates</button></div>
-    <div class="exd-list">${li}</div>${lfLink()}</section>`;
+    <div class="exd-list">${li}</div>
+    ${past.map(x=>`<p class="small muted exd-past" style="margin:0"><span>${esc(x.m.short||x.m.name)} · examen passé</span><button class="btn btn-ghost" data-act="exd-clear" data-mod="${x.mod}">Ranger</button></p>`).join('')}
+    ${lfLink()}</section>`;
 }
 // ---------- Les leçons déjà faites, dans l'ordre ----------
 function lfRows(){ // tout ce qui est au moins « Vu en cours », avec la date du dernier changement
@@ -9971,13 +9983,28 @@ function lfSheet(){
 }
 function lfLink(){ const n=lfRows().length; return `<button class="btn btn-ghost" data-act="lf-open">Leçons faites${n?' · '+n:''}</button>`; }
 
-function miniHTML(D){ // les jours où tout paraît trop : un minimum qui tient en 10 minutes
-  const c=counts('all'), n=c.rev+c.lrn+c.nw;
+function lastStudyDay(){ const d=S.stats.days||{}; const ks=Object.keys(d).filter(k=>(d[k].r||0)>0).sort(); return ks[ks.length-1]||''; }
+function daysOff(){ const k=lastStudyDay(); if(!k) return 0; const p=k.split('-').map(Number), t=new Date(p[0], p[1]-1, p[2]).setHours(0,0,0,0);
+  return Math.max(0, Math.round((new Date().setHours(0,0,0,0)-t)/DAY)); }
+function oneId(sc){ // la question la plus urgente : celle par laquelle commencer
+  const live=liveCards(sc); if(!live.length) return '';
+  const t=now();
+  const due=live.filter(c=>c.srs.state!=='new'&&c.srs.due<=t).sort((a,b)=>a.srs.due-b.srs.due); if(due.length) return due[0].id;
+  const lrn=live.filter(isLearning).sort((a,b)=>a.srs.due-b.srs.due); if(lrn.length) return lrn[0].id;
+  const nw=live.filter(c=>c.srs.state==='new').sort((a,b)=>lvlOf(a)-lvlOf(b)||(a.created||0)-(b.created||0));
+  return (nw[0]||live[0]).id; }
+function miniHTML(D){ // le plus dur, c'est de commencer : une seule question, ou un minimum qui tient
+  const c=counts('all'), n=c.rev+c.lrn+c.nw, off=daysOff();
   const mins=(D&&D.mins)||(n?Math.max(1, Math.round(n*avgSec()/60)):0);
-  if(mins<=15) return '';
-  const x=exdNext(), near=!!(x && x.days<=21), sc=near?'m:'+x.mod:'all';
-  return `<section class="panel stack"><p class="small" style="margin:0"><strong>Pas le temps aujourd'hui&nbsp;?</strong> Le programme du jour fait ${fmtMin(mins)}. Fais-en 10 minutes${near?' en '+esc((x.m.short||x.m.name).toLowerCase()):''}&nbsp;: l'appli prend les plus urgentes, le reste attendra demain.</p>
-    <button class="btn btn-soft" data-act="start" data-mode="${n?'srs':'cram'}" data-scope="${sc}" data-min="10">10 minutes, pas plus</button></section>`;
+  const x=exdNext(), near=!!(x && x.days<=21), sc=near?'m:'+x.mod:'all', où=near?' en '+esc((x.m.short||x.m.name).toLowerCase()):'';
+  const petit=n?`<button class="btn btn-ghost" data-act="one-go" data-scope="${sc}">Juste une question</button>`:'';
+  if(off>=3 && n) return `<section class="panel stack"><p style="margin:0"><strong>${plural(off,'jour')} sans réviser.</strong> On ne rattrape pas tout d'un coup&nbsp;: 15 minutes sur les plus urgentes${où}, le reste suivra tout seul.</p>
+    <div class="row"><button class="btn btn-primary" data-act="start" data-mode="srs" data-scope="${sc}" data-min="15">Reprendre en douceur</button>${petit}</div></section>`;
+  if(mins>15) return `<section class="panel stack"><p class="small" style="margin:0"><strong>Pas le temps aujourd'hui&nbsp;?</strong> Le programme du jour fait ${fmtMin(mins)}. Fais-en 10 minutes${où}&nbsp;: l'appli prend les plus urgentes, le reste attendra demain.</p>
+    <div class="row"><button class="btn btn-soft" data-act="start" data-mode="${n?'srs':'cram'}" data-scope="${sc}" data-min="10">10 minutes, pas plus</button>${petit}</div></section>`;
+  if(n) return `<section class="panel stack"><p class="small" style="margin:0"><strong>Commence petit.</strong> Une question, maintenant&nbsp;: la suite vient presque toujours toute seule.</p>
+    <div class="row"><button class="btn btn-soft" data-act="one-go" data-scope="${sc}">Juste une question</button></div></section>`;
+  return '';
 }
 function rushBanner(){
   const x=exdNext(); if(!x || x.days>RUSH_SOON) return '';
@@ -9985,13 +10012,13 @@ function rushBanner(){
   return `<section class="panel stack rush-ban ${x.days<=2?'hot':''}">
     <span class="tag-hl">${x.days===0?"C'est aujourd'hui":x.days===1?"C'est demain":'Dans '+x.days+' jours'}</span>
     <strong class="rush-t">${esc(x.m.name)}</strong>
-    <p class="small" style="margin:0">${esc(x.state==='ready'?'Tout est appris : révise et garde le rythme.':rushHot(x)?"Va droit à l'essentiel : le plan express le met dans l'ordre.":exdPace(x)+" Le plan express met dans l'ordre ce qui compte le plus.")}</p>
-    <div class="dh-btns"><button class="btn btn-primary" data-act="rush-open" data-mod="${x.mod}">Plan express${n?' · '+n+(n>1?' étapes':' étape'):''}</button>
+    <p class="small" style="margin:0">${esc(x.days===0?"Aujourd'hui, on ne découvre plus rien : une relecture de 15 minutes et tu y vas.":x.days===1?"Ce soir, pas de nouvelle notion : relis ce que tu rates et les fiches de la matière.":x.state==='ready'?'Tout est appris : révise et garde le rythme.':rushHot(x)?"Va droit à l'essentiel : le plan express le met dans l'ordre.":exdPace(x)+" Le plan express met dans l'ordre ce qui compte le plus.")}</p>
+    <div class="dh-btns"><button class="btn btn-primary" data-act="rush-open" data-mod="${x.mod}">${rushCalm(x)?(x.days===0?'Ma relecture':'Mon programme de ce soir'):'Plan express'+(n?' · '+n+(n>1?' étapes':' étape'):'')}</button>
       <button class="btn btn-soft" data-act="rush-2" data-mod="${x.mod}">2 minutes, juste ça</button></div></section>`;
 }
 function rushMins(n){ return Math.max(1, Math.round(n*avgSec()/60)); }
 function rushBlocks(x){ // ce qu'il faut faire, dans l'ordre de ce que ça rapporte
-  const mod=x.mod, sc='m:'+mod, chs=modChaps(x.m), out=[], q=chs.length&&isQroc(chs[0].id);
+  const mod=x.mod, sc='m:'+mod, chs=modChaps(x.m), q=chs.length&&isQroc(chs[0].id); let out=[];
   const mine=c=>c && !c.tmp && !c.suspended && inScope(c, sc);
   const errs=errCards().filter(mine);
   if(errs.length>=3) out.push({k:'err', t:'Reprendre tes erreurs', s:plural(errs.length,'question')+' ratée'+(errs.length>1?'s':'')+' et pas encore rattrapée'+(errs.length>1?'s':''),
@@ -9999,7 +10026,11 @@ function rushBlocks(x){ // ce qu'il faut faire, dans l'ordre de ce que ça rappo
   const c=counts(sc), due=c.rev+c.lrn;
   if(due) out.push({k:'due', t:'Tes cartes en retard', s:plural(due,'carte')+' à revoir aujourd\'hui', min:rushMins(due), b:'Réviser',
     act:`data-act="start" data-mode="srs" data-scope="${sc}"`});
-  const hot=rushHot(x), todo=chs.filter(ch=>statusOf(ch.id)<2);
+  const hot=rushHot(x), calm=rushCalm(x), todo=calm?[]:chs.filter(ch=>statusOf(ch.id)<2);
+  if(calm){ const ids=rushCalmIds(mod);
+    if(ids.length) out.push({k:'relire', t:x.days===0?'Relecture : ce que tu rates le plus':'Ce soir : relis, n\'apprends plus',
+      s:plural(ids.length,'question')+' : tes erreurs, tes cartes difficiles et les fiches de la matière', min:15, b:'Relire 15 minutes',
+      act:`data-act="rush-relire" data-mod="${mod}"`}); }
   if(todo.length){
     const rank=[...todo].sort((a,b)=>((READY[b.id]||0)+(preCan(b.id)?50:0))-((READY[a.id]||0)+(preCan(a.id)?50:0)));
     const pick=hot?rank.slice(0,3):todo, pre=pick.filter(ch=>preCan(ch.id)), first=pre[0]||pick[0];
@@ -10021,11 +10052,12 @@ function rushBlocks(x){ // ce qu'il faut faire, dans l'ordre de ce que ça rappo
     s:plural(ref,'question')+' de tes fiches'+(hot?" : le meilleur rapport temps-points":''), min:rushMins(Math.min(ref,25)), b:'Les revoir',
     act:`data-act="rush-go" data-k="ref" data-mod="${mod}"`});
   const an=modExams(x.m.id).filter(e=>e.kind!=='blanc' && (e.items||[]).length);
-  if(an.length && x.days>=1) out.push({k:'annale', t:'L\'épreuve des années passées', s:esc(an[0].title)+' · '+plural(an[0].items.length,'question'), min:Math.max(10, an[0].items.length*2), b:'La refaire',
+  if(an.length && x.days>=2) out.push({k:'annale', t:'L\'épreuve des années passées', s:esc(an[0].title)+' · '+plural(an[0].items.length,'question'), min:Math.max(10, an[0].items.length*2), b:'La refaire',
     act:`data-act="exam-open" data-id="${an[0].id}"`});
   if(x.days>=2 && !hot && (c.rev+c.nw+c.lrn+hard)>=20) out.push({k:'blanc', t:'Un examen blanc', s:'En conditions : chronomètre, note sur 20, résultats par leçon', min:35, b:'Le lancer',
     act:`data-act="bl-open"`});
-  const ord = hot ? ['err','ref','seed','new','due','todo','hard','annale'] : ['err','due','todo','new','hard','ref','seed','annale','blanc'];
+  const ord = calm ? ['relire','err','hard','ref','seed','due'] : hot ? ['err','ref','seed','new','due','todo','hard','annale'] : ['err','due','todo','new','hard','ref','seed','annale','blanc'];
+  if(calm) out=out.filter(b=>ord.includes(b.k));
   return out.sort((a,b)=>ord.indexOf(a.k)-ord.indexOf(b.k));
 }
 function rushSeedable(mod){ // y a-t-il des fiches à sortir pour cette matière ?
@@ -10039,6 +10071,13 @@ function rushSeed(mod, max){ // sortir les questions des fiches de la matière, 
     if(ids.length>=max) break; }
   if(made) saveLocal();
   return ids.slice(0, max); }
+function rushCalmIds(mod){ // la veille : erreurs, cartes difficiles, fiches — rien de neuf
+  const sc='m:'+mod, mine=c=>c&&!c.tmp&&!c.suspended&&inScope(c,sc), seen=new Set(), out=[];
+  const add=a=>{ for(const c of a){ if(!seen.has(c.id)){ seen.add(c.id); out.push(c.id); } } };
+  add(errCards().filter(mine));
+  add(Object.values(S.cards).filter(c=>mine(c)&&isHard(c)));
+  add(Object.values(S.cards).filter(c=>mine(c)&&(c.syn||c.tri||c.exa)));
+  return out.slice(0,30); }
 function rushList(mod, k){ // les questions d'une étape du plan express, même celles en attente
   const sc='m:'+mod, all=Object.values(S.cards).filter(c=>c&&!c.tmp&&!c.suspended&&inScope(c,sc));
   const a = k==='new' ? all.filter(c=>c.srs&&c.srs.state==='new') : all.filter(c=>c.syn||c.tri||c.exa);
