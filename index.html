@@ -1906,7 +1906,7 @@ const FONTS = {
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
 const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', cas:'Cas cliniques', img:"Analyse d'images", edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
-const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
+const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
 
@@ -2551,7 +2551,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 116; // à changer avec VERSION dans sw.js
+const APP_VER = 117; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6861,7 +6861,7 @@ document.addEventListener('change', async e=>{
     case 'pref-bool': S.prefs[d.k]=el.checked; savePrefs(); break;
     case 'pref': if(d.k==='semStart'||d.k==='examDate') rerender(); break;
     case 'plan-pref': { S.prefs[d.k]=d.k==='examDate'?el.value:+el.value; savePrefs(); paintSheet(true); rerender(); break; }
-    case 'exd-set': { exdSet(d.mod, el.value); paintSheet(true); rerender(); break; }
+    case 'exd-set': { exdSet(d.mod, el.value); if(exdPast()[d.mod] && el.value && parseDate(el.value) && daysUntil(parseDate(el.value))>=0){ delete exdPast()[d.mod]; savePrefs(); } exdSweep(); paintSheet(true); rerender(); break; } // une date déjà passée se range aussitôt ; une nouvelle date fait ressortir la matière
     case 'home-toggle': { const row=S.prefs.home.find(r=>r[0]===d.k); if(row) row[1]=el.checked?1:0; savePrefs(); break; }
   }
 });
@@ -10015,6 +10015,28 @@ function exdPace(x){ // la phrase qui dit quoi faire, sans détour
 const rushHot = x => x.days!=null && (x.days<=3 || x.perDay>3); // vraiment le dernier moment : l'essentiel passe devant
 const rushCalm = x => x.days===0 || x.days===1; // la veille et le jour J : on relit, on n'apprend plus
 function exdNext(){ const r=exdRows().filter(x=>x.date && x.days>=0); return r[0]||null; } // le prochain examen
+const exdPast = () => (S.prefs.exdPast && typeof S.prefs.exdPast==='object') ? S.prefs.exdPast : (S.prefs.exdPast={});
+function exdName(mod){ const m=MODS[mod]; return m?(m.short||m.name):mod; }
+function exdSweep(){ // le lendemain de l'épreuve, la matière se range d'elle-même et la suivante prend sa place
+  const e=exdAll(), P=exdPast(), old={}, names=[];
+  for(const k of Object.keys(e)){ const d=parseDate(e[k]); if(!d || daysUntil(d)>=0) continue;
+    const m=MODS[k], chs=m?modChaps(m):[];
+    P[k]={d:e[k], learned:chs.filter(c=>statusOf(c.id)>=2).length, tot:chs.length, t:now()};
+    old[k]=e[k]; delete e[k]; names.push(exdName(k)); }
+  if(!names.length) return 0;
+  savePrefs();
+  const nx=exdNext(), suite=nx?' La suite : '+exdName(nx.mod)+(nx.days===0?", c'est aujourd'hui.":', J-'+nx.days+'.'):'';
+  rerender(); if(UI.sheetStack.length) paintSheet(true); // l'écran suit tout de suite
+  toast(names.join(' et ')+(names.length>1?' : examens passés, matières rangées.':' : examen passé, matière rangée.')+suite, 7000,
+    ()=>{ const e2=exdAll(), P2=exdPast(); for(const k in old){ e2[k]=old[k]; delete P2[k]; } savePrefs(); rerender(); if(UI.sheetStack.length) paintSheet(true); toast('Remise comme avant.', 2200); });
+  return names.length;
+}
+function exdPastHTML(){ // ce qui est derrière toi, en une ligne : tu vois que c'est fait, ça ne te prend plus de place
+  const P=exdPast(), ks=Object.keys(P).filter(k=>MODS[k]).sort((a,b)=>(P[b].t||0)-(P[a].t||0));
+  if(!ks.length) return '';
+  const one=k=>esc(exdName(k))+(P[k].tot?' '+P[k].learned+'/'+P[k].tot:'');
+  return `<p class="small muted exd-past" style="margin:0">Derrière toi : ${ks.slice(0,4).map(one).join(' · ')}${ks.length>4?' · +'+(ks.length-4):''}</p>`;
+}
 function exdBar(x){ return `<span class="exd-bar"><i class="${x.state}" style="width:${x.pct}%"></i></span>`; }
 function exdHomeHTML(){
   const rows=exdRows(), set=rows.filter(x=>x.date && x.days>=0);
@@ -10029,6 +10051,7 @@ function exdHomeHTML(){
   return `<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Où j'en suis</h3><button class="btn btn-ghost" data-act="exd-open">Mes dates</button></div>
     <div class="exd-list">${li}</div>
     ${past.map(x=>`<p class="small muted exd-past" style="margin:0"><span>${esc(x.m.short||x.m.name)} · examen passé</span><button class="btn btn-ghost" data-act="exd-clear" data-mod="${x.mod}">Ranger</button></p>`).join('')}
+    ${exdPastHTML()}
     ${lfLink()}</section>`;
 }
 // ---------- Apprendre par catégorie : tout ce qui se ressemble, ensemble ----------
@@ -10271,6 +10294,7 @@ function exdSheet(){
     <label class="field">Date de l'épreuve<input type="date" data-input="exd-set" data-mod="${x.mod}" value="${esc(exdAll()[x.mod]||'')}"></label>
     ${exdBar(x)}
     <p class="small" style="margin:0">${x.learned} leçon${x.learned>1?'s':''} apprise${x.learned>1?'s':''} sur ${x.tot}${x.seen>x.learned?` · ${x.seen-x.learned} vue${x.seen-x.learned>1?'s':''} en cours`:''}${x.date?' · '+esc(EXD_LBL[x.state]||''):''}</p>
+    ${(!x.date&&exdPast()[x.mod])?`<p class="small muted" style="margin:0">Épreuve passée le ${esc(fmtShort(parseDate(exdPast()[x.mod].d)).replace(/\.$/,''))} : rangée toute seule. Remets une date s'il y a un rattrapage.</p>`:''}
     ${x.date&&x.days>=0?`<div class="row"><button class="btn btn-soft" data-act="rush-open" data-mod="${x.mod}">Plan express</button><button class="btn btn-ghost" data-act="mod-open" data-id="${x.mod}">Voir les leçons</button></div>`:''}</section>`).join('');
   return sheetTop('Mes examens')+`<p class="small muted">Une date par épreuve. L'appli s'en sert pour te dire chaque jour si tu es dans les temps, et pour te sortir un plan express dès que l'examen est à moins de ${RUSH_SOON} jours.</p>`+f+
     `<p class="small muted">La date la plus proche sert aussi à ton programme de révision.</p><button class="btn btn-soft" data-act="plan-open">Mon programme de révision</button>`;
@@ -10828,7 +10852,7 @@ async function casAiGrade(k){
   if(UI.sheetStack[UI.sheetStack.length-1]===casRunSheet) paintSheet(true);
 }
 // ---------- Démarrage ----------
-loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); synSweep(); triSweep(); setTimeout(()=>{ qcmFix().catch(()=>{}); }, 1500); applyTheme(); updateDueDot(); render();
+loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); synSweep(); triSweep(); setTimeout(()=>{ exdSweep(); }, 900); setTimeout(()=>{ qcmFix().catch(()=>{}); }, 1500); applyTheme(); updateDueDot(); render();
 cloudInit(); aiInit();
 if(PWA){ handleSharedLaunch(); setTimeout(()=>gsSync(false), 1500); window.addEventListener('online', ()=>gsSync(false));
   document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible'){ if(now()-GS.last>2*MIN) gsSync(false); else gsCheck(); } else if(document.visibilityState==='hidden'){ clearTimeout(GS.timer); gsSync(false); } });

@@ -65,6 +65,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **L'examen passé se range tout seul** : le lendemain de l'épreuve, la matière quitte « Où j'en
+  suis », la suivante prend sa place et un mot annonce le J- de la prochaine. Rien à presser, rien
+  de perdu : la matière rangée reste dans « Derrière toi » avec ses leçons apprises, « Annuler »
+  revient en arrière, et remettre une date la fait ressortir pour un rattrapage.
+  Code : `exdSweep`, `exdPast`, `exdPastHTML` (`S.prefs.exdPast`).
 - **Organigrammes : les 8 formes, sur place** : le ▾ de l'organigramme ouvre les 8 formes là où
   tu es (hiérarchique, arborescent, linéaire, circulaire, fonctionnel, relationnel, en cascade,
   comparatif) ; une touche et le dessin change aussitôt, rien à valider, la carte s'approche pour
