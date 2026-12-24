@@ -65,6 +65,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Se tester sur l'organigramme, et tout lire d'un trait** : « Me tester » voile les réponses
+  (la première étape reste en clair pour amorcer) ; une touche en découvre une. Les colonnes d'une
+  comparaison et le départ d'un lien restent lisibles, seules les réponses se cachent. « Tout lire
+  à la suite » déroule les objectifs de la leçon les uns après les autres, pour la révision de la
+  veille. Code : `rdQ`, `qvI`, `qvB`, actions `org-quiz`, `org-all`, `rd-rev`.
 - **Les organigrammes, enfin lisibles sur téléphone** : la carte s'ouvrait à 15 % de zoom,
   illisible. Deux affichages désormais, au choix d'une touche, et le choix est retenu :
   - **Lecture** (par défaut) : un objectif à la fois, déroulé de haut en bas sur toute la largeur.

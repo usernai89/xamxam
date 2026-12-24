@@ -620,6 +620,14 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .rd-cc{flex:none;width:34%;max-width:124px;font-weight:700;color:var(--oc)}
 .rd-tbw{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .rd-tbw .mm-tb{font-size:.9375rem}
+.rd-tools{display:flex;gap:8px;margin-top:2px}
+.rd-tools>.btn{flex:1}
+.rd-long{gap:26px}
+.rd-long>.rd{gap:12px}
+.rd-qt{display:block;font-size:.8125rem;color:var(--muted);font-style:italic}
+.rd-qv{flex:1;min-width:0;cursor:pointer;border-radius:6px;background:color-mix(in srgb,var(--oc) 13%,var(--surface2));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--oc) 30%,transparent)}
+.rd-qv>*{filter:blur(4.5px);opacity:.62}
+@media (prefers-reduced-motion:reduce){.rd-qv>*{filter:none;color:transparent;text-shadow:0 0 7px color-mix(in srgb,var(--ink) 55%,transparent)}}
 .rd-miss{font-style:italic;color:var(--muted);font-size:.9375rem;margin:0}
 @media (min-width:620px){.rd-card{padding:16px 18px}.rd-cc{width:30%;max-width:160px}}
 .mm-forms{display:flex;flex-wrap:wrap;gap:4px;max-width:268px;margin:2px 0 5px}
@@ -2679,7 +2687,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 142; // à changer avec VERSION dans sw.js
+const APP_VER = 143; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6777,6 +6785,9 @@ document.addEventListener('click', async e=>{
     case 'org-mode': S.prefs.orgMode=d.v==='carte'?'carte':'lire'; savePrefs(); haptic(); paintSheet(); break;
     case 'org-go': { const L=chapObjs(UI.orgId).list; const i=Math.max(0, Math.min(L.length-1, (UI.orgI|0)+(+d.d||0))); if(i===(UI.orgI|0)) break; UI.orgI=i; haptic(); paintSheet(); break; }
     case 'org-list': openSheet(orgListSheet); break;
+    case 'org-all': UI.orgAll=!UI.orgAll; haptic(); paintSheet(); break;
+    case 'org-quiz': UI.orgQ=!UI.orgQ; haptic(); paintSheet(UI.orgQ?false:true); break;
+    case 'rd-rev': { const el=e.target.closest('.rd-qv'); if(el){ el.classList.remove('rd-qv'); el.removeAttribute('role'); el.removeAttribute('tabindex'); haptic(); } break; }
     case 'org-tb': { const t=UI.orgTb||(UI.orgTb=new Set()); if(t.has(d.k)) t.delete(d.k); else t.add(d.k); haptic(); paintSheet(true); break; }
     case 'org-pick': UI.orgI=Math.max(0, +d.i||0); closeSheet(); break;
     case 'org-open': { if(!CH[d.id]) break; const o=d.o!=null&&d.o!==''?+d.o:null, ss=UI.sheetStack;
@@ -10842,28 +10853,31 @@ function exdSheet(){
 
 // ---------- L'organigramme en vue lecture : un objectif à la fois, de haut en bas, rien à zoomer ----------
 const orgMode = () => S.prefs.orgMode==='carte'?'carte':'lire';
-const rdTree = (ns, cls) => `<ul${cls?` class="${cls}"`:''}>${(ns||[]).map(x=>`<li><span class="rd-tn"><span>${x.h?`<b>${dgTxt(x.t)}</b>`:dgTxt(x.t)}${x.d?`<small> — ${dgTxt(x.d)}</small>`:''}</span></span>${x.c&&x.c.length?rdTree(x.c):''}</li>`).join('')}</ul>`;
+const rdQ = () => !!UI.orgQ; // « Me tester » : les réponses sont voilées, une touche les montre
+const qvI = (inner, on) => on&&rdQ()?`<span class="rd-qv" data-act="rd-rev" role="button" tabindex="0" aria-label="Caché : toucher pour voir">${inner}</span>`:inner;
+const qvB = (inner, on) => on&&rdQ()?`<div class="rd-qv" data-act="rd-rev" role="button" tabindex="0" aria-label="Caché : toucher pour voir">${inner}</div>`:inner;
+const rdTree = (ns, cls, d) => `<ul${cls?` class="${cls}"`:''}>${(ns||[]).map(x=>`<li><span class="rd-tn">${qvI(`<span>${x.h?`<b>${dgTxt(x.t)}</b>`:dgTxt(x.t)}${x.d?`<small> — ${dgTxt(x.d)}</small>`:''}</span>`, (d||0)>0)}</span>${x.c&&x.c.length?rdTree(x.c, '', (d||0)+1):''}</li>`).join('')}</ul>`;
 function rdSch(s, k){ // le même organigramme, déroulé verticalement : pleine largeur, rien de coupé
   if(!s) return '';
   const lab=`<span class="mm-ty mm-form" data-act="sch-form" data-k="${esc(k||'')}" role="button" tabindex="0" aria-label="Forme : ${esc(otTypeName(s.type))}. Toucher pour en changer">${esc(otTypeName(s.type))} ▾</span>`;
   const box=(t, inner)=>`<div class="rd-card"><div class="rd-hd">${lab}${t?`<h3 class="rd-ttl">${dgTxt(t)}</h3>`:''}</div>${inner}</div>`;
   const kids=e=>{ const a=(e.c||[]).map(x=>typeof x==='string'?x:(x&&x.t)||'').filter(Boolean); return a.length?`<ul>${a.map(x=>`<li>${dgTxt(x)}</li>`).join('')}</ul>`:''; };
-  const bd=e=>`<div class="rd-bd"><b>${dgTxt(e.t)}</b>${e.d?`<small>${dgTxt(e.d)}</small>`:''}${kids(e)}</div>`;
+  const bd=(e,i)=>qvB(`<div class="rd-bd"><b>${dgTxt(e.t)}</b>${e.d?`<small>${dgTxt(e.d)}</small>`:''}${kids(e)}</div>`, i>0);
   const es=s.etapes||[];
   switch(s.type){
-    case 'lineaire': return box(s.titre, `<ol class="rd-steps">${es.map((e,i)=>`<li><span class="rd-nm">${i+1}</span>${bd(e)}</li>`).join('')}</ol>`);
-    case 'cascade': return box(s.titre, `<ol class="rd-steps rd-casc">${es.map((e,i)=>`<li style="--i:${Math.min(i,3)}"><span class="rd-nm">${i?'↳':'1'}</span>${bd(e)}</li>`).join('')}</ol>`); // chaque étape découle de la précédente
-    case 'circulaire': return box(s.titre, `<ol class="rd-steps">${es.map((e,i)=>`<li><span class="rd-nm">${i+1}</span>${bd(e)}</li>`).join('')}</ol>`
+    case 'lineaire': return box(s.titre, `<ol class="rd-steps">${es.map((e,i)=>`<li><span class="rd-nm">${i+1}</span>${bd(e,i)}</li>`).join('')}</ol>`);
+    case 'cascade': return box(s.titre, `<ol class="rd-steps rd-casc">${es.map((e,i)=>`<li style="--i:${Math.min(i,3)}"><span class="rd-nm">${i?'↳':'1'}</span>${bd(e,i)}</li>`).join('')}</ol>`); // chaque étape découle de la précédente
+    case 'circulaire': return box(s.titre, `<ol class="rd-steps">${es.map((e,i)=>`<li><span class="rd-nm">${i+1}</span>${bd(e,i)}</li>`).join('')}</ol>`
       +(es.length?`<p class="rd-loop"><span class="rd-nm" aria-hidden="true">↻</span><span>Et tout repart de : <b>${dgTxt(es[0].t)}</b></span></p>`:''));
-    case 'hierarchique': case 'arborescent': return box(s.titre, rdTree(s.noeuds||[], 'rd-tree'));
-    case 'fonctionnel': return box('', `${s.centre||s.titre?`<p class="rd-ctr">${dgTxt(s.centre||s.titre)}</p>`:''}<div>${(s.fonctions||[]).map(f=>`<div class="rd-fn"><b>${dgTxt(f.t)}</b>${f.d?`<span>${dgTxt(f.d)}</span>`:''}${(f.c||[]).length?`<span>${(f.c||[]).map(x=>dgTxt(typeof x==='string'?x:(x&&x.t)||'')).filter(Boolean).join(' · ')}</span>`:''}</div>`).join('')}</div>`);
+    case 'hierarchique': case 'arborescent': return box(s.titre, rdTree(s.noeuds||[], 'rd-tree', 0));
+    case 'fonctionnel': return box('', `${s.centre||s.titre?`<p class="rd-ctr">${dgTxt(s.centre||s.titre)}</p>`:''}<div>${(s.fonctions||[]).map((f,fi)=>`<div class="rd-fn">${qvB(`<b>${dgTxt(f.t)}</b>${f.d?`<span>${dgTxt(f.d)}</span>`:''}${(f.c||[]).length?`<span>${(f.c||[]).map(x=>dgTxt(typeof x==='string'?x:(x&&x.t)||'')).filter(Boolean).join(' · ')}</span>`:''}`, fi>0)}</div>`).join('')}</div>`);
     case 'relationnel': { const g=new Map();
       for(const l of s.liens||[]){ const key=fold(l.de); if(!g.has(key)) g.set(key, {de:l.de, ls:[]}); g.get(key).ls.push(l); }
-      return box(s.titre, [...g.values()].map(x=>`<div class="rd-lkg"><b>${dgTxt(x.de)}</b>${x.ls.map(l=>`<p class="rd-lkr"><i aria-hidden="true">→</i><span>${l.lien?`<span class="mm-rl">${dgTxt(l.lien)}</span> `:''}<b>${dgTxt(l.vers)}</b></span></p>`).join('')}</div>`).join('')); }
+      return box(s.titre, [...g.values()].map(x=>`<div class="rd-lkg"><b>${dgTxt(x.de)}</b>${x.ls.map(l=>`<p class="rd-lkr"><i aria-hidden="true">→</i>${qvI(`<span>${l.lien?`<span class="mm-rl">${dgTxt(l.lien)}</span> `:''}<b>${dgTxt(l.vers)}</b></span>`, true)}</p>`).join('')}</div>`).join('')); }
     case 'comparatif': { const cols=s.colonnes||[], rows=(s.lignes||[]).filter(r=>(r.v||[]).some(v=>String(v||'').trim()));
       const lb=rows.some(r=>!/^Point \d+$/.test(r.t)); // pas d'étiquettes de ligne inventées
-      if(cols.length<=2 || !lb || (UI.orgTb||new Set()).has(k)) return box(s.titre, `<div class="rd-tbw"><table class="mm-tb"><thead><tr>${lb?'<th scope="col"></th>':''}${cols.map(c=>`<th scope="col">${dgTxt(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${lb?`<th scope="row">${dgTxt(r.t)}</th>`:''}${cols.map((c,i)=>`<td>${dgTxt(String((r.v||[])[i]||'—'))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${cols.length>2?`<p class="small muted" style="margin:0">Fais glisser le tableau vers la gauche pour voir le reste.</p><button class="btn btn-soft" data-act="org-tb" data-k="${esc(k||'')}">Revenir aux blocs</button>`:''}`);
-      return box(s.titre, rows.map(r=>`<div class="rd-cr"><div class="rd-crt">${dgTxt(r.t)}</div>${cols.map((c,i)=>`<div class="rd-cv"><span class="rd-cc">${dgTxt(c)}</span><span>${dgTxt(String((r.v||[])[i]||'—'))}</span></div>`).join('')}</div>`).join('')
+      if(cols.length<=2 || !lb || (UI.orgTb||new Set()).has(k)) return box(s.titre, `<div class="rd-tbw"><table class="mm-tb"><thead><tr>${lb?'<th scope="col"></th>':''}${cols.map(c=>`<th scope="col">${dgTxt(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${lb?`<th scope="row">${dgTxt(r.t)}</th>`:''}${cols.map((c,i)=>`<td>${qvI(`<span>${dgTxt(String((r.v||[])[i]||'—'))}</span>`, true)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${cols.length>2?`<p class="small muted" style="margin:0">Fais glisser le tableau vers la gauche pour voir le reste.</p><button class="btn btn-soft" data-act="org-tb" data-k="${esc(k||'')}">Revenir aux blocs</button>`:''}`);
+      return box(s.titre, rows.map(r=>`<div class="rd-cr"><div class="rd-crt">${dgTxt(r.t)}</div>${cols.map((c,i)=>`<div class="rd-cv"><span class="rd-cc">${dgTxt(c)}</span>${qvI(`<span>${dgTxt(String((r.v||[])[i]||'—'))}</span>`, true)}</div>`).join('')}</div>`).join('')
         +`<button class="btn btn-soft" data-act="org-tb" data-k="${esc(k||'')}">Voir le tableau, tout côte à côte</button>`); }
   }
   return '';
@@ -10878,15 +10892,20 @@ function rdObj(id, i, t, cs){ // un objectif : son essentiel, ses organigrammes,
   return ess+schs+w;
 }
 function rdBody(id, L, m){
-  const n=L.length, i=Math.max(0, Math.min(n-1, UI.orgI|0)), t=L[i], cs=otSort(m[i]||[]);
+  const n=L.length, q=UI.orgQ?'<span class="rd-qt">Réponses cachées : touche pour voir.</span>':'';
+  const tools=i=>`<div class="rd-tools"><button class="btn btn-soft" data-act="org-quiz" aria-pressed="${!!UI.orgQ}">${UI.orgQ?'Tout montrer':'Me tester'}</button>
+    <button class="btn btn-soft" data-act="org-all" aria-pressed="${!!UI.orgAll}">${UI.orgAll?'Un objectif à la fois':'Tout lire à la suite'}</button></div>`;
+  if(UI.orgAll) return `<div class="rd rd-long">${q}${L.map((t,i)=>`<div class="rd o${i%4}"><p class="rd-ob"><span class="mm-k">${i+1}</span><span>${dgTxt(t)}</span></p>${rdObj(id, i, t, otSort(m[i]||[]))}</div>`).join('')}${tools()}</div>`;
+  const i=Math.max(0, Math.min(n-1, UI.orgI|0)), t=L[i], cs=otSort(m[i]||[]);
   return `<div class="rd o${i%4}">
     <div class="rd-nav">
       <button class="btn btn-soft rd-arw" data-act="org-go" data-d="-1"${i?'':' disabled'} aria-label="Objectif précédent">‹</button>
       <button class="rd-pos" data-act="org-list" aria-label="Choisir l'objectif"><b>Objectif ${i+1} sur ${n}</b><small>Changer d'objectif</small></button>
       <button class="btn btn-soft rd-arw" data-act="org-go" data-d="1"${i<n-1?'':' disabled'} aria-label="Objectif suivant">›</button></div>
-    <p class="rd-ob"><span class="mm-k">${i+1}</span><span>${dgTxt(t)}</span></p>
+    <p class="rd-ob"><span class="mm-k">${i+1}</span><span>${dgTxt(t)}</span></p>${q}
     ${rdObj(id, i, t, cs)}
-    ${i<n-1?`<button class="btn btn-soft" data-act="org-go" data-d="1">Objectif suivant ›</button>`:''}</div>`;
+    ${i<n-1?`<button class="btn btn-soft" data-act="org-go" data-d="1">Objectif suivant ›</button>`:''}
+    ${tools(i)}</div>`;
 }
 function orgListSheet(){ // choisir l'objectif : ce qui est traité, et sous quelle forme
   const id=UI.orgId, L=chapObjs(id).list, m=otMap(id, L);
