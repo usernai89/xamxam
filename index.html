@@ -2608,7 +2608,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 125; // à changer avec VERSION dans sw.js
+const APP_VER = 126; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -9556,9 +9556,10 @@ const obOk = L => { const bad=L.filter(obJunk).length; return !bad?L:bad*3>=L.le
 // Tes documents de cours (PDF, Word, PowerPoint, texte) : l'appli lit leur texte et y relève les objectifs, une fois pour toutes
 const DOC_TK=new Set(['pdf','docx','pptx','txt']), DOC_LD=new Set(), DOC_TXT=new Map();
 const DOC_IMG_MAX=40000; // le texte lu dans tes photos, gardé avec le document
-const docsImg = id => chapDocs(id).filter(d=>fileKind(d.name, d.type)==='img' && !d.txt);
+const PDF_THIN=160; // en dessous, le PDF est une suite de photos : il faut le lire à l'œil
+const docsImg = id => chapDocs(id).filter(d=>!d.txt && (fileKind(d.name, d.type)==='img' || d.scan===1));
 async function docsOcr(id, say){ // tes photos de cours deviennent du texte : objectifs, puis cartes
-  const ds=docsImg(id); if(!ds.length){ toast('Aucune photo à lire dans cette leçon.'); return 0; }
+  const ds=docsImg(id); if(!ds.length){ toast('Rien à lire : tes documents sont déjà en texte.'); return 0; }
   if(DOC_LD.has('ocr:'+id)) return 0; DOC_LD.add('ocr:'+id);
   const upd=t=>{ const el=$('#ocrProg'); if(el) el.textContent=t; else toast(t, 1500); };
   let n=0;
@@ -9566,15 +9567,21 @@ async function docsOcr(id, say){ // tes photos de cours deviennent du texte : ob
     upd('Préparation de la lecture (la première fois, environ 4 Mo à télécharger)…');
     for(let i=0;i<ds.length;i++){ const d=ds[i];
       const b=await fget(d.id); if(!b) continue;
-      const {canvas}=await toJpegBlob(b, 2400, 0.9);
-      const t=cleanText(await ocrImage(canvas, pr=>upd('Photo '+(i+1)+'/'+ds.length+' · '+Math.round(pr*100)+' %')));
+      let t='';
+      if(fileKind(d.name, d.type)==='pdf'){ // un PDF fait de photos se lit page par page
+        const lib=await loadPdf(); const doc=await lib.getDocument({data:await b.arrayBuffer()}).promise;
+        t=cleanText(await pdfOcr(doc, (pg,n,pr)=>upd('Page '+pg+'/'+n+' · '+Math.round(pr*100)+' %')));
+      } else {
+        const {canvas}=await toJpegBlob(b, 2400, 0.9);
+        t=cleanText(await ocrImage(canvas, pr=>upd('Photo '+(i+1)+'/'+ds.length+' · '+Math.round(pr*100)+' %')));
+      }
       const x=S.docs[d.id]; if(!x) continue;
-      x.txt=String(t||'').slice(0, DOC_IMG_MAX); DOC_TXT.set(d.id, x.txt); if(x.txt.trim()) n++;
+      x.txt=String(t||'').slice(0, DOC_IMG_MAX); DOC_TXT.set(d.id, x.txt); delete x.obj; if(x.txt.trim()) n++; // les objectifs seront relevés dans ce texte-là
     }
     saveLocal();
   }catch(e){ toast("La lecture des photos a échoué. Vérifie ta connexion (nécessaire la première fois), puis réessaie."); }
   DOC_LD.delete('ocr:'+id);
-  if(say) toast(n?plural(n,'photo lue','photos lues')+' : le texte est prêt, tu peux en faire tes cartes.':"Aucun texte reconnu. Prends la photo bien à plat, nette et éclairée.", 4000);
+  if(say) toast(n?plural(n,'document lu','documents lus')+' : le texte est prêt, tu peux en faire tes cartes.':"Aucun texte reconnu. Prends la photo bien à plat, nette et éclairée.", 4000);
   docScan(id, false); if(UI.sheetStack.length) paintSheet(true); rerender();
   return n;
 }
@@ -9582,14 +9589,19 @@ const docsTxt = id => chapDocs(id).filter(d=>DOC_TK.has(fileKind(d.name, d.type)
 async function docText(d){ // null : illisible pour l'instant (fichier absent de cet appareil, hors ligne…)
   const saved=(S.docs[d.id]||{}).txt; if(saved && String(saved).trim()) return String(saved);
   if(DOC_TXT.has(d.id)) return DOC_TXT.get(d.id);
-  try{ const b=await fget(d.id); if(!b) return null; const t=String(await textOfBlob(b, d.name)||''); DOC_TXT.set(d.id, t); return t; }catch{ return null; } }
+  try{ const b=await fget(d.id); if(!b) return null; const t=String(await textOfBlob(b, d.name)||'');
+    const x=S.docs[d.id]; if(x && fileKind(d.name, d.type)==='pdf'){ const sc=t.trim().length<PDF_THIN?1:0; if(x.scan!==sc){ x.scan=sc; saveLocal(); } } // PDF fait de photos : à lire à l'œil
+    DOC_TXT.set(d.id, t); return t; }catch{ return null; } }
 function docScan(id, say, then){
   const todo=docsTxt(id).filter(d=>!Array.isArray(d.obj) && !DOC_LD.has(d.id)); if(!todo.length) return;
   todo.forEach(d=>DOC_LD.add(d.id));
   (async()=>{ let n=0, got=0;
     for(const d of todo){ const t=await docText(d), x=S.docs[d.id]; if(t===null||!x) continue; x.obj=obOk(lessonObjs(t)); x.t=now(); n+=x.obj.length; got++; }
     if(!got) return; saveLocal();
-    if(say) toast(n?plural(n,'objectif relevé','objectifs relevés')+' dans ton cours.':"Pas d'objectifs écrits trouvés dans ce document : Claude pourra les relever dans « Objectifs traités ».", 3600);
+    const scanned=todo.some(d=>(S.docs[d.id]||{}).scan===1 && !(S.docs[d.id]||{}).txt);
+    if(say) toast(n?plural(n,'objectif relevé','objectifs relevés')+' dans ton cours.'
+      :scanned?"Ce PDF est fait de photos : appuie sur « Lire le texte » dans la leçon, et tout devient utilisable."
+      :"Pas d'objectifs écrits trouvés dans ce document : Claude pourra les relever dans « Objectifs traités ».", 3600);
     if(UI.sheetStack.length) paintSheet(true); rerender(); if(then) then(n); })();
 }
 const docObjs = id => { const out=[], seen=new Set(); for(const d of docsTxt(id)) for(const t of (Array.isArray(d.obj)?d.obj:[])){ const k=obKey(t); if(!seen.has(k)){ seen.add(k); out.push(t); } } return out.slice(0,30); };
@@ -10241,9 +10253,11 @@ async function offAll(){ // on les demande un par un : le service worker les gar
   toast(got>=ids.length?'Tes '+ids.length+' cours sont sur ton téléphone. Tu peux réviser sans connexion.'
     :'Gardé '+got+' cours sur '+ids.length+'. Appuie encore une fois pour finir, avec une meilleure connexion.', 4000);
 }
-function ocrLineHTML(id){ // des photos du cours, pas encore lues : un bouton, et elles deviennent du texte
-  const n=docsImg(id).length; if(!n) return '';
-  return `<button class="mis-line" data-act="doc-ocr" data-id="${id}"><span>Lire le texte de ${n>1?'tes '+n+' photos':'ta photo'}<span class="small muted" style="display:block" id="ocrProg">Ensuite : objectifs relevés et cartes faites dessus</span></span><span class="mis-go">Lire</span></button>`;
+function ocrLineHTML(id){ // des photos ou un PDF scanné, pas encore lus : un bouton, et ça devient du texte
+  const ds=docsImg(id), n=ds.length; if(!n) return '';
+  const pdf=ds.filter(d=>d.scan===1).length, img=n-pdf;
+  const what = pdf&&img ? 'tes '+n+' documents' : pdf ? (pdf>1?'tes '+pdf+' PDF scannés':'ton PDF scanné') : (img>1?'tes '+img+' photos':'ta photo');
+  return `<button class="mis-line" data-act="doc-ocr" data-id="${id}"><span>Lire le texte de ${what}<span class="small muted" style="display:block" id="ocrProg">Ensuite : objectifs relevés et cartes faites dessus</span></span><span class="mis-go">Lire</span></button>`;
 }
 function genLineHTML(id){ // un cours déposé, pas encore de cartes : le chemin direct, depuis TON cours
   if(Object.values(S.cards).some(c=>c.chap===id && !c.tmp)) return '';
