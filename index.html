@@ -484,6 +484,18 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .sch-forms{margin:0}
 .sch-prev{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);overflow:auto;max-height:48vh;-webkit-overflow-scrolling:touch}
 .sch-prev .pn{position:static;padding:14px 16px}
+.cat-list{gap:0}
+.cat-row{display:flex;flex-direction:column;gap:7px;padding:12px 0;border-top:1px solid var(--line)}
+.cat-list .cat-row:first-child{border-top:0}
+.cat-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.cat-h strong{font-weight:600}
+.cat-h .small{flex:1 1 100%;order:3}
+.cat-n{margin-left:auto;font-size:.8rem;color:var(--muted);white-space:nowrap}
+.cat-n b{font-size:1.05rem;color:var(--ink)}
+.cat-bar{height:5px;border-radius:99px;background:var(--soft);overflow:hidden}
+.cat-bar{position:relative}
+.cat-bar i{display:block;height:100%;border-radius:99px;background:var(--accent);opacity:.35}
+.cat-bar b{position:absolute;inset:0 auto 0 0;border-radius:99px;background:var(--accent)}
 .lf-list{gap:0}
 .lf-row{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:10px 2px;cursor:pointer;font:inherit;color:inherit}
 .lf-list .lf-row:first-child,.lf-list h3+.lf-row{border-top:0}
@@ -2521,7 +2533,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 109; // à changer avec VERSION dans sw.js
+const APP_VER = 110; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3590,7 +3602,7 @@ function meStatsHTML(){
   let r30=0, ok30=0; for(const [k,v] of Object.entries(S.stats.days)){ if(k>dayKey(now()-30*DAY)){ r30+=v.r||0; ok30+=v.ok||0; } }
   const fc=[]; for(let i=1;i<=7;i++){ const a=dayStart()+i*DAY, b=a+DAY; fc.push(all.filter(c=>isLive(c)&&c.srs.state==='review'&&c.srs.due>=a&&c.srs.due<b).length); }
   const fmax=Math.max(1,...fc);
-  return `<div class="me-links"><button class="btn btn-soft" data-act="lf-open">Mes leçons faites</button><button class="btn btn-soft" data-act="cal-open">Mon calendrier</button><button class="btn btn-soft" data-act="dash-open">Réussite par matière</button><button class="btn btn-soft" data-act="err-open">Mes erreurs${(n=>n?' · '+n:'')(errCards().length)}</button></div>
+  return `<div class="me-links"><button class="btn btn-soft" data-act="lf-open">Mes leçons faites</button><button class="btn btn-soft" data-act="cat-open">Apprendre par catégorie</button><button class="btn btn-soft" data-act="cal-open">Mon calendrier</button><button class="btn btn-soft" data-act="dash-open">Réussite par matière</button><button class="btn btn-soft" data-act="err-open">Mes erreurs${(n=>n?' · '+n:'')(errCards().length)}</button></div>
    <div class="kv"><span>Meilleure série</span><b>${plural(bestStreak(),'jour')}</b><span>Cartes revues sur 30 jours</span><b>${r30}</b>
    <span>Nouvelles</span><b>${st.new}</b><span>En apprentissage</span><b>${st.lrn}</b><span>Jeunes (moins de 21 j)</span><b>${st.young}</b><span>Mûres (21 j et plus)</span><b>${st.mature}</b>${st.susp?`<span>Suspendues</span><b>${st.susp}</b>`:''}${st.wait?`<span>En attente (leçon pas encore apprise)</span><b>${st.wait}</b>`:''}${st.ref?`<span>Réponses d'objectifs, à apprendre</span><b>${st.ref}</b>`:''}</div>
    <h3 style="font-size:0.9375rem">Cartes à revoir les 7 prochains jours</h3>
@@ -6339,6 +6351,12 @@ document.addEventListener('click', async e=>{
     case 'exd-open': openSheet(exdSheet); break;
     case 'exd-clear': { exdSet(d.mod, ''); toast('Matière rangée'); paintSheet(true); rerender(); break; }
     case 'lf-open': openSheet(lfSheet); break;
+    case 'cat-open': openSheet(catSheet); break;
+    case 'cat-v': { (UI.cat=UI.cat||{v:'type'}).v=d.k; paintSheet(true); break; }
+    case 'cat-go': { catStart(d.sys?['syn','tri','exa'].flatMap(k=>catIds(k, d.sys)):catIds(d.k)); break; }
+    case 'cat-add': { let m=0;
+      if(d.sys){ for(const k of ['syn','tri','exa']){ if(m>=CAT_N) break; m+=catAdd(k, CAT_N-m, d.sys); } } else m=catAdd(d.k, CAT_N);
+      toast(m?m+(m>1?' questions ajoutées':' question ajoutée')+' à tes révisions':'Plus rien à sortir ici'); paintSheet(true); rerender(); break; }
     case 'one-go': { const sc=d.scope||'all', id=oneId(sc); if(!id){ toast('Rien à réviser pour le moment'); break; }
       UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', sc, {ids:[id]}); if(SESS) SESS.one=sc; break; }
     case 'lf-ord': { (UI.lf=UI.lf||{ord:'time',f:'1'}).ord=d.k; paintSheet(true); break; }
@@ -9941,6 +9959,66 @@ function exdHomeHTML(){
     ${past.map(x=>`<p class="small muted exd-past" style="margin:0"><span>${esc(x.m.short||x.m.name)} · examen passé</span><button class="btn btn-ghost" data-act="exd-clear" data-mod="${x.mod}">Ranger</button></p>`).join('')}
     ${lfLink()}</section>`;
 }
+// ---------- Apprendre par catégorie : tout ce qui se ressemble, ensemble ----------
+const CATS = [
+  {k:'syn', n:'Les syndromes', d:'Définition, signes, causes', src:()=>SYNDROMES, by:()=>SYN_BY, sysL:()=>SYN_SYS, add:id=>synAdd(id)},
+  {k:'tri', n:'Les triades', d:'Trois éléments, un diagnostic', src:()=>TRIADES, by:()=>TRI_BY, sysL:()=>TRI_SYS, add:id=>triAdd(id)},
+  {k:'exa', n:'Les signes et les manœuvres', d:'Comment on cherche, ce que ça évoque', src:()=>EXAMENS, by:()=>EXA_BY, sysL:()=>EXA_SYS, add:id=>exaAdd(id)},
+];
+const CAT_BY = {}; CATS.forEach(c=>{ CAT_BY[c.k]=c; });
+const CAT_N = 10; // ce qu'on sort d'un coup : assez pour avancer, pas de quoi décourager
+function catIdx(){ // ce qui est déjà sorti en questions, et ce que tu sais déjà
+  const have={syn:new Set(), tri:new Set(), exa:new Set()}, know={syn:new Set(), tri:new Set(), exa:new Set()};
+  for(const c of Object.values(S.cards)){ if(c.tmp||c.suspended) continue;
+    for(const k of ['syn','tri','exa']){ const v=c[k]; if(!v) continue; have[k].add(v);
+      if(c.srs && c.srs.state!=='new' && !isHard(c)) know[k].add(v); } }
+  return {have, know}; }
+function catPrio(k){ // ce qui tombe dans tes cours passe devant
+  const out=new Set(), seen=Object.keys(S.progress).filter(id=>CH[id]&&statusOf(id)>=1);
+  if(k==='exa'){ const L=new Set(seen); for(const x of EXAMENS) if((x.ch||[]).some(c=>L.has(c))) out.add(x.id); return out; }
+  for(const id of seen){ const r=(k==='syn'?lessonSyns(id):lessonTris(id)); for(const s of r.strong) out.add(s); }
+  return out; }
+function catMiss(k, sys, have){ const H=have||catIdx().have[k], prio=catPrio(k);
+  return CAT_BY[k].src().filter(x=>!H.has(x.id) && (!sys||x.sys===sys)).sort((a,b)=>(prio.has(b.id)?1:0)-(prio.has(a.id)?1:0)); }
+function catAdd(k, n, sys){ let m=0; for(const x of catMiss(k, sys).slice(0, n)) m+=CAT_BY[k].add(x.id); if(m){ saveLocal(); updateDueDot(); } return m; }
+function catIds(k, sys){ return Object.values(S.cards).filter(c=>!c.tmp&&!c.suspended&&c[k]&&(!sys||(CAT_BY[k].by()[c[k]]||{}).sys===sys)).map(c=>c.id); }
+function catStart(ids){ if(!ids.length){ toast('Rien à réviser ici'); return; }
+  UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'all', {ids}); }
+function catSysAll(){ const m={}; for(const c of CATS){ const L=c.sysL(); for(const k in L) if(!m[k]) m[k]=L[k]; } return m; }
+function catRow(o){ const p=n=>o.tot?Math.round(100*n/o.tot):0;
+  return `<div class="cat-row"><div class="cat-h"><strong>${esc(o.n)}</strong>${o.d?`<span class="small muted">${esc(o.d)}</span>`:''}
+    <span class="cat-n"><b>${o.have}</b> sur ${o.tot}</span></div>
+   <div class="cat-bar"><i style="width:${p(o.have)}%"></i><b style="width:${p(o.know)}%"></b></div>
+   <p class="small muted" style="margin:0">${o.line!=null?esc(o.line):(o.have?(o.know?o.know+' que tu sais déjà · ':'')+(o.tot-o.have)+' encore à sortir':o.tot+' à découvrir, rien de sorti pour le moment')}</p>
+   <div class="row">${o.btns}</div></div>`; }
+function catSheet(){
+  const u=UI.cat||(UI.cat={v:'type'}), idx=catIdx();
+  let body='';
+  if(u.v==='type'){
+    for(const c of CATS){ const tot=c.src().length, have=idx.have[c.k].size, know=idx.know[c.k].size, miss=tot-have;
+      body+=catRow({n:c.n, d:c.d, tot, have, know, btns:
+        `${have?`<button class="btn btn-soft" data-act="cat-go" data-k="${c.k}">Réviser</button>`:''}
+         ${miss?`<button class="btn ${have?'btn-ghost':'btn-soft'}" data-act="cat-add" data-k="${c.k}">En sortir ${Math.min(CAT_N,miss)}</button>`:'<span class="small muted">Tout est sorti</span>'}`}); }
+    { const cd=CASES.filter(x=>casBest(x.id)>=0).length;
+    body+=catRow({n:'Les cas cliniques', d:'Une histoire, étape par étape', tot:CASES.length, have:cd, know:cd,
+      line:'Tout est prêt : rien à sortir, tu les fais quand tu veux', btns:`<button class="btn btn-soft" data-act="cas-open">Voir les cas</button>`}); }
+  } else {
+    const L=catSysAll();
+    const rows=Object.keys(L).map(sys=>{ let tot=0, have=0, know=0;
+      for(const c of CATS){ const a=c.src().filter(x=>x.sys===sys); tot+=a.length;
+        have+=a.filter(x=>idx.have[c.k].has(x.id)).length; know+=a.filter(x=>idx.know[c.k].has(x.id)).length; }
+      return {sys, n:L[sys], tot, have, know}; }).filter(r=>r.tot).sort((a,b)=>b.tot-a.tot);
+    for(const r of rows) body+=catRow({n:r.n, d:'', tot:r.tot, have:r.have, know:r.know, btns:
+      `${r.have?`<button class="btn btn-soft" data-act="cat-go" data-sys="${r.sys}">Réviser</button>`:''}
+       ${r.tot>r.have?`<button class="btn ${r.have?'btn-ghost':'btn-soft'}" data-act="cat-add" data-sys="${r.sys}">En sortir ${Math.min(CAT_N, r.tot-r.have)}</button>`:'<span class="small muted">Tout est sorti</span>'}`});
+  }
+  return sheetTop('Apprendre par catégorie')+`<section class="panel stack">
+    <p class="small" style="margin:0">Tout ce qui se ressemble, ensemble&nbsp;: dix syndromes à la suite entrent bien mieux qu'un syndrome par leçon.</p>
+    <div class="seg" role="tablist">${[['type','Par type'],['sys','Par appareil']].map(([k,l])=>`<button role="tab" aria-selected="${u.v===k}" data-act="cat-v" data-k="${k}">${l}</button>`).join('')}</div></section>
+   <section class="panel stack cat-list">${body}</section>
+   <p class="small muted">« En sortir ${CAT_N} » ajoute les questions à tes révisions, en commençant par ce qui est dans tes cours.</p>`;
+}
+
 // ---------- Les leçons déjà faites, dans l'ordre ----------
 function lfRows(){ // tout ce qui est au moins « Vu en cours », avec la date du dernier changement
   return Object.keys(S.progress).filter(id=>CH[id] && statusOf(id)>=1)
@@ -9950,6 +10028,14 @@ function lfOrder(){ // l'ordre du programme, tous niveaux confondus
   const m={}; let i=0; for(const mo of ALLMODS) for(const c of modChaps(mo)) m[c.id]=i++;
   LF_ORD={n:Object.keys(CH).length, m}; return m; }
 let LF_ORD=null;
+function lfNext(n){ // là où tu en es : les prochaines leçons du programme, dans tes matières commencées
+  const ord=lfOrder(), done=new Set(Object.keys(S.progress).filter(id=>CH[id]&&statusOf(id)>=1));
+  const mods=new Set([...done].map(id=>CH[id].mod)), out=[];
+  for(const id of Object.keys(ord).sort((a,b)=>ord[a]-ord[b])){
+    if(out.length>=n) break;
+    if(!CH[id]||done.has(id)||(mods.size&&!mods.has(CH[id].mod))) continue;
+    out.push(CH[id]); }
+  return out; }
 function lfMonth(t){ return capFirst(fmtD(new Date(t), {month:'long', year:'numeric'})); }
 function lfSheet(){
   const u=UI.lf||(UI.lf={ord:'time', f:'1'});
@@ -9974,14 +10060,22 @@ function lfSheet(){
   } else {
     const ord=lfOrder(); rows.sort((a,b)=>(ord[a.id]??1e9)-(ord[b.id]??1e9));
     let cur='';
+    const tot={}, dn={};
+    for(const x of all){ dn[x.ch.mod]=(dn[x.ch.mod]||0)+1; }
     rows.forEach((x,k)=>{ const m=MODS[x.ch.mod]?MODS[x.ch.mod].name:'';
-      if(m!==cur){ cur=m; body+=`<h3 class="syn-sys">${esc(m)}</h3>`; }
+      if(m!==cur){ cur=m; if(tot[x.ch.mod]==null) tot[x.ch.mod]=MODS[x.ch.mod]?modChaps(MODS[x.ch.mod]).length:0;
+        body+=`<h3 class="syn-sys">${esc(m)} <span class="small muted">· ${dn[x.ch.mod]||0} sur ${tot[x.ch.mod]}</span></h3>`; }
       body+=row(x, k+1); });
   }
+  const nx=lfNext(3);
   return head+`<section class="panel stack lf-list">${body}</section>
+   ${nx.length?`<section class="panel stack lf-list"><div class="section-title" style="margin-bottom:0"><h3>La suite</h3><span class="small muted">le programme</span></div>
+     ${nx.map(ch=>`<button class="lf-row" data-act="chap" data-id="${ch.id}"><span class="lf-i">→</span>
+       <span class="lf-t"><strong>${esc(ch.title)}</strong><span class="small muted">${esc(SUBS[ch.sub]?SUBS[ch.sub].name:'')}</span></span></button>`).join('')}</section>`:''}
     <p class="small muted">Touche une leçon pour la rouvrir. La date est celle du dernier changement d'état.</p>`;
 }
-function lfLink(){ const n=lfRows().length; return `<button class="btn btn-ghost" data-act="lf-open">Leçons faites${n?' · '+n:''}</button>`; }
+function lfLink(){ const n=lfRows().length;
+  return `<button class="btn btn-ghost" data-act="lf-open">Leçons faites${n?' · '+n:''}</button><button class="btn btn-ghost" data-act="cat-open">Par catégorie</button>`; }
 
 function lastStudyDay(){ const d=S.stats.days||{}; const ks=Object.keys(d).filter(k=>(d[k].r||0)>0).sort(); return ks[ks.length-1]||''; }
 function daysOff(){ const k=lastStudyDay(); if(!k) return 0; const p=k.split('-').map(Number), t=new Date(p[0], p[1]-1, p[2]).setHours(0,0,0,0);

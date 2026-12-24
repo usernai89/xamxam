@@ -57,6 +57,12 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   triades et signes de la matière, sortis d'un geste même si les leçons ne sont pas apprises), les questions
   jamais faites, les leçons les plus payantes, l'annale, l'examen blanc. Chaque étape a sa durée et son
   bouton. « 2 minutes, juste ça » lance une micro-séance. Code : `rushBlocks`, `rushSheet`, `rushSeed`.
+- **Apprendre par catégorie** : tout ce qui se ressemble, ensemble. Par type (syndromes, triades,
+  signes et manœuvres, cas cliniques) ou par appareil (18). Chaque ligne : sorties / total, ce que
+  tu sais déjà, « Réviser » et « En sortir 10 » (en commençant par ce qui est dans tes cours).
+  Code : `CATS`, `catSheet`, `catAdd`, `catPrio`.
+- **Le fil du semestre** : dans « Leçons faites », le compte par matière et « La suite » (les trois
+  prochaines leçons du programme). Code : `lfNext`.
 - **Commencer petit** : l'accueil propose toujours « Juste une question » (une seule carte, la plus
   urgente) ; à la fin, « Encore une » et « Puisque j'y suis : 10 minutes ». Code : `oneId`, `one-go`.
 - **Reprise après une pause** : au bout de 3 jours sans réviser, l'accueil ne montre pas la pile mais
