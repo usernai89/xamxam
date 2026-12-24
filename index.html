@@ -2608,7 +2608,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 123; // à changer avec VERSION dans sw.js
+const APP_VER = 124; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3665,6 +3665,7 @@ function viewMe(){ // Moi : trois chiffres, le style de l'appli, puis des rubriq
    ${meSec('look', xs?'Texte':'Couleurs et texte', xs?'Taille '+p.size+' px':esc(cl.name)+' · police '+esc(ft)+' · '+p.size+' px', meLookHTML)}
    ${xs?'':meSec('home',"Ma page d'accueil",'Les blocs affichés et leur ordre', layoutPanel)}
    ${meSec('sync', PWA?'Téléphone et ordinateur':'Drive de la promo', PWA?((GS.token&&GS.gist)?'Reliés':'Pas encore reliés')+' · version '+APP_VER:'Fichiers du Drive', ()=>(PWA?gsPanel():'')+drivePanel())}
+   ${meSec('off','Réviser sans connexion', '<span id="offSub">'+offSub()+'</span>', meOffHTML)}
    ${meSec('save','Sauvegarde et rappel', p.lastExport?'Dernière sauvegarde le '+esc(fmtShort(new Date(p.lastExport))):'Exporter, importer, rappel du soir', meSaveHTML)}
    ${meSec('app', PWA?'Installer et partager XamXam':'Installer sur ton téléphone', PWA&&window.matchMedia('(display-mode: standalone)').matches?'Installée sur ce téléphone':'', meAppHTML)}
   </div>`;
@@ -3672,7 +3673,7 @@ function viewMe(){ // Moi : trois chiffres, le style de l'appli, puis des rubriq
 function meSec(k, title, sub, body){ const open=UI.meOpen===k; // le contenu n'est construit qu'une fois la rubrique ouverte
   return `<details class="me-sec" data-k="${k}"${open?' open':''}><summary class="me-row"><span class="me-rt"><strong>${title}</strong>${sub?`<span>${sub}</span>`:''}</span>${I.chev}</summary>${open?`<div class="me-body stack">${body()}</div>`:''}</details>`; }
 document.addEventListener('toggle', e=>{ const d=e.target; if(!d||!d.classList||!d.classList.contains('me-sec')) return; const k=d.dataset.k;
-  if(d.open && UI.meOpen!==k){ UI.meOpen=k; rerender(); requestAnimationFrame(()=>{ const el=document.querySelector('details.me-sec[open]'); if(el) el.scrollIntoView({block:'start'}); }); }
+  if(d.open && UI.meOpen!==k){ UI.meOpen=k; rerender(); if(k==='off') offSync(); requestAnimationFrame(()=>{ const el=document.querySelector('details.me-sec[open]'); if(el) el.scrollIntoView({block:'start'}); }); }
   else if(!d.open && UI.meOpen===k) UI.meOpen=''; }, true);
 function reMe(){ if(UI.sheetStack.length) paintSheet(true); rerender(); }
 const XS_LIST=[['','Classique'],['poly','Polycopié'],['une','La une'],['nuitg','Nuit']];
@@ -6499,6 +6500,7 @@ document.addEventListener('click', async e=>{
     case 'plan-open': openSheet(planSheet); break;
     case 'exd-open': openSheet(exdSheet); break;
     case 'sess-resume': sessResume(); break; // la séance laissée en plan reprend où tu en étais
+    case 'off-all': offAll(); break; // tes cours gardés sur le téléphone
     case 'gen-from-doc': { // la leçon ouvre le créateur, déjà réglé sur elle et sur ton cours
       const id=d.id; if(!id) break; UI.sheetStack=[]; paintSheet(); Object.assign(UI.gen, {chap:id, results:null, err:''}); UI.newTab='ai'; UI.tab='new'; lsSet('xamxam.tab','new'); window.scrollTo(0,0); render();
       setTimeout(()=>{ const b=document.querySelector('[data-act="gen-load-doc"]'); if(b) b.click(); }, 60); break; }
@@ -10180,6 +10182,39 @@ function bkLineHTML(){ // la sauvegarde : rappelée quand il y a vraiment de quo
   if(days!=null && days<21) return '';
   if(dayKey()===String(S.prefs.bkSeen||'')) return '';             // une fois par jour, pas plus
   return `<button class="mis-line" data-act="bk-go"><span>${last?'Dernière sauvegarde il y a '+plural(days,'jour'):'Aucune sauvegarde de tes '+n+' cartes'}<span class="small muted" style="display:block">Un fichier sur ton téléphone, en un geste</span></span><span class="mis-go">Sauvegarder</span></button>`;
+}
+// ---------- Réviser sans connexion : les cours gardés sur le téléphone ----------
+const OFF_CACHE='xamxam-cards-1';
+const OFF={n:null, tot:Object.keys(READY).length, busy:false, done:0};
+async function offCount(){ // combien de cours sont déjà sur le téléphone
+  try{ if(!('caches' in window)) return null; const c=await caches.open(OFF_CACHE); const ks=await c.keys();
+    return ks.filter(r=>r.url.includes('/cours/cartes/')).length; }catch{ return null; }
+}
+function offSync(){ offCount().then(n=>{ if(n===OFF.n) return; OFF.n=n; const el=$('#offBody'); if(el) el.innerHTML=meOffHTML(); const sb=$('#offSub'); if(sb) sb.textContent=offSub(); }); }
+const offSub = () => OFF.n==null?'Garder tes cours pour le bus et les coupures':(OFF.n>=OFF.tot?'Tous tes cours sont sur le téléphone':OFF.n+' cours sur '+OFF.tot+' gardés');
+function meOffHTML(){
+  const n=OFF.n, tot=OFF.tot, pct=n==null?0:Math.round(100*Math.min(n,tot)/tot);
+  return `<div id="offBody" class="stack">
+   <p class="small" style="margin:0">Les cours que tu as ouverts restent sur ton téléphone. Tu peux aussi tout garder d'un coup : <strong>environ 200 Ko</strong>, moins qu'une photo. Ensuite tu révises dans le bus, sans connexion et sans consommer.</p>
+   ${n==null?'':`<div class="bar"><i class="b3" style="width:${pct}%"></i></div><p class="small muted" style="margin:0">${n>=tot?'Tous tes cours sont là ('+tot+').':n+' cours sur '+tot+' déjà gardés.'}</p>`}
+   ${OFF.busy?`<button class="btn" disabled>Téléchargement… ${OFF.done}/${tot}</button>`
+     :`<button class="btn ${n!=null&&n>=tot?'btn-soft':'btn-primary'}" data-act="off-all">${n!=null&&n>=tot?'Tout revérifier':'Garder tous mes cours sur le téléphone'}</button>`}
+   <p class="small muted" style="margin:0">Tes cartes, tes notes et ta progression sont déjà sur ton téléphone : elles marchent sans connexion.</p></div>`;
+}
+async function offAll(){ // on les demande un par un : le service worker les garde au passage
+  if(OFF.busy) return; OFF.busy=true; OFF.done=0; const ids=Object.keys(READY); let err=0;
+  const paint=()=>{ const el=$('#offBody'); if(el) el.innerHTML=meOffHTML(); };
+  paint();
+  for(let i=0;i<ids.length;i+=4){
+    await Promise.all(ids.slice(i,i+4).map(id=>fetch('cours/cartes/'+id+'.json').then(r=>{ if(!r.ok) err++; }).catch(()=>{ err++; })));
+    OFF.done=Math.min(ids.length, i+4); if(OFF.done%20<4) paint();
+  }
+  OFF.busy=false;
+  for(let k=0;k<4;k++){ await new Promise(r=>setTimeout(r, 300)); OFF.n=await offCount(); if(OFF.n>=ids.length) break; } // le service worker finit d'écrire
+  paint(); const sb=$('#offSub'); if(sb) sb.textContent=offSub();
+  const got=OFF.n==null?ids.length-err:Math.min(OFF.n, ids.length);
+  toast(got>=ids.length?'Tes '+ids.length+' cours sont sur ton téléphone. Tu peux réviser sans connexion.'
+    :'Gardé '+got+' cours sur '+ids.length+'. Appuie encore une fois pour finir, avec une meilleure connexion.', 4000);
 }
 function genLineHTML(id){ // un cours déposé, pas encore de cartes : le chemin direct, depuis TON cours
   if(Object.values(S.cards).some(c=>c.chap===id && !c.tmp)) return '';

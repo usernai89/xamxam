@@ -1,12 +1,14 @@
 // XamXam : fonctionnement hors ligne.
 // Changer VERSION à chaque mise à jour de l'appli pour rafraîchir le cache.
-const VERSION = 'xamxam-v123';
+const VERSION = 'xamxam-v124';
 // Ces caches-là sont gardés d'une version à l'autre : les bibliothèques (lecture des PDF et des photos, environ 10 Mo)
 // et les polices ne sont pas retéléchargées à chaque mise à jour.
 const LIB = 'xamxam-lib-1', FONTS = 'xamxam-fonts-1', SHARE = 'xamxam-share', LESSONS = 'xamxam-internat-2';
+// Cartes des cours : gardées d'une version à l'autre, pour réviser sans connexion et sans retélécharger.
+const CARDS = 'xamxam-cards-1';
 // Photos de l'examen clinique : gardées sur l'appareil après la première ouverture, d'une version à l'autre.
 const MEDIA = 'xamxam-media-1';
-const KEEP = [VERSION, LIB, FONTS, SHARE, LESSONS, MEDIA];
+const KEEP = [VERSION, LIB, FONTS, SHARE, LESSONS, MEDIA, CARDS];
 const SHELL = [
   './',
   'index.html',
@@ -18,6 +20,7 @@ const SHELL = [
 ];
 const isFont = u => u.hostname === 'fonts.googleapis.com' || u.hostname === 'fonts.gstatic.com';
 const isLib = u => u.origin === self.location.origin && u.pathname.includes('/lib/');
+const isCards = u => u.origin === self.location.origin && u.pathname.includes('/cours/cartes/');
 
 // À l'installation, les fichiers sont pris sur le serveur (pas dans le cache du navigateur, qui peut garder
 // l'ancienne version quelques minutes) : la version gardée pour le hors ligne est bien la nouvelle.
@@ -33,7 +36,7 @@ self.addEventListener('activate', e => {
         const old = await caches.open(k);
         for (const req of await old.keys()) {
           const u = new URL(req.url);
-          const to = isFont(u) ? FONTS : isLib(u) ? LIB : null;
+          const to = isFont(u) ? FONTS : isLib(u) ? LIB : isCards(u) ? CARDS : null;
           if (!to) continue;
           const res = await old.match(req);
           if (res) await (await caches.open(to)).put(req, res);
@@ -97,6 +100,18 @@ self.addEventListener('fetch', e => {
   if (url.pathname.includes('/internat/')) {
     e.respondWith((async () => {
       const cache = await caches.open(LESSONS);
+      const hit = await cache.match(req);
+      const net = fetch(req).then(res => { if (res.ok) cache.put(req, res.clone()); return res; });
+      if (hit) { net.catch(() => {}); return hit; }
+      return net;
+    })());
+    return;
+  }
+  // Cartes des cours : la version gardée s'affiche tout de suite (même sans réseau), et elle est
+  // rafraîchie en arrière-plan pour la prochaine fois.
+  if (isCards(url)) {
+    e.respondWith((async () => {
+      const cache = await caches.open(CARDS);
       const hit = await cache.match(req);
       const net = fetch(req).then(res => { if (res.ok) cache.put(req, res.clone()); return res; });
       if (hit) { net.catch(() => {}); return hit; }
