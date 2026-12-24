@@ -496,6 +496,9 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .cat-bar{position:relative}
 .cat-bar i{display:block;height:100%;border-radius:99px;background:var(--accent);opacity:.35}
 .cat-bar b{position:absolute;inset:0 auto 0 0;border-radius:99px;background:var(--accent)}
+.rd-qcm{margin:0 0 8px;padding-left:20px}
+.rd-qcm li{padding:2px 0}
+.rd-qcm li.ok{font-weight:600;color:var(--good)}
 .lf-list{gap:0}
 .lf-row{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:10px 2px;cursor:pointer;font:inherit;color:inherit}
 .lf-list .lf-row:first-child,.lf-list h3+.lf-row{border-top:0}
@@ -2533,7 +2536,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 110; // à changer avec VERSION dans sw.js
+const APP_VER = 111; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6251,7 +6254,10 @@ function readyPanel(chap){ return ''; }
 function readySubPanel(s){ return ''; }
 // Accueil : propose les cartes des leçons apprises qui ne sont pas encore dans les révisions
 function readyProposeHTML(){ return ''; }
-function readyReadHTML(d){ return d.cards.map(c=>c[0]==='c'
+function readyReadHTML(d){ return d.cards.map(c=>c[0]==='m'
+    ? `<div class="panel" style="padding:12px"><p style="margin:0 0 6px"><strong>${esc(c[1])}</strong></p>
+       <ol class="rd-qcm">${(c[2]||[]).map((t,i)=>`<li class="${(c[3]||[]).includes(i)?'ok':''}">${esc(t)}</li>`).join('')}</ol>${c[4]?md(c[4]):''}</div>`
+    : c[0]==='c'
     ? `<div class="panel" style="padding:12px">${md(c[1].replace(/\{\{(.+?)\}\}/g,'**$1**'))}</div>`
     : `<div class="panel" style="padding:12px"><p style="margin:0 0 6px"><strong>${esc(c[1])}</strong></p>${md(c[2]||'')}</div>`).join(''); }
 function subSheet(){
@@ -6526,7 +6532,11 @@ document.addEventListener('click', async e=>{
     case 'fb-open': UI.fb={id:d.id, lv:[1,2,3].includes(+d.lv)?+d.lv:1, text:'', res:null}; openSheet(fbSheet); break;
     case 'fb-check': { const F=UI.fb; if(!F) break; const t=$('#fbText'); if(t) F.text=t.value; if(!String(F.text||'').trim()){ toast("Écris d'abord ce dont tu te souviens."); break; } fbCheck(); paintSheet(); break; }
     case 'fb-again': if(UI.fb){ UI.fb.res=null; UI.fb.text=''; paintSheet(); } break;
-    case 'qnow-go': { const ids=lessonQcms(d.id).map(c=>c.id); if(!ids.length) break; const stack=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+d.id, {ids, qnow:true}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
+    case 'qnow-go': { const id0=d.id; await preLoad(id0);
+      const own0=lessonQcms(id0), seen0=new Set(own0.map(c=>preKey(c.front))), ids=own0.map(c=>c.id); let tmp0=false;
+      antPurge(); for(const q of promoQcms(id0)){ const k=preKey(q.front); if(seen0.has(k)) continue; seen0.add(k);
+        const c=newCard({chap:id0, type:'qcm', front:q.front, back:q.back, choices:q.choices, answer:q.answer, tmp:true}); S.cards[c.id]=c; ids.push(c.id); tmp0=true; }
+      if(!ids.length) break; const stack=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+d.id, {ids, qnow:true, tmpOk:tmp0}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
     case 'qnow-ai': antMode('qcm'); antOpen(d.id); break;
     case 'qroc-ai': antMode('qroc'); antOpen(d.id); break; // QROC préparées par Claude, rien n'est enregistré
     case 'sh-how': if(UI.share){ UI.share.how=d.k; paintSheet(true); } break;
@@ -9720,7 +9730,7 @@ function mqSheet(){
     ${p.od?`<p class="small ok-txt" style="margin:0"><strong>Objectifs appris le ${esc(fmtShort(new Date(p.od)))} ✓</strong></p>`
      :`<button class="btn btn-primary" id="mqOd" data-act="mq-od">J'ai appris mes objectifs</button>`}
    </section>`;
-  const nq=lessonQcms(id).length;
+  const nq=lessonQcms(id).length+promoQcms(id).filter(q=>!lessonQcms(id).some(c=>preKey(c.front)===preKey(q.front))).length;
   const s2=isQroc(id)?mqQrocHTML(id, p, n, st, nq):`<section class="panel stack${UI.mqFocus==='qcm'?' mq-hi':''}" id="mqQ"><h3 style="margin:0">2. Tes QCM de la fac</h3>
     <p class="small" style="margin:0">${p.od?'Maintenant, fais':'Ensuite, fais'} les QCM de ta fac sur cette leçon&nbsp;: annales, fascicules, QCM de ta promo.</p>
     <p class="small" style="margin:0"><strong>${p.qd?'Ton score':'Puis touche ton score'}</strong></p>
@@ -9820,19 +9830,22 @@ const preOf = id => (S.prefs.pre||{})[id]||null;
 function preSet(id, v){ const p=S.prefs.pre||(S.prefs.pre={}); if(v) p[id]=v; else delete p[id]; savePrefs(); }
 const preWd = t => new Set(fold(String(t||'')).split(/[^a-z0-9]+/).filter(w=>w.length>=4 && !OBJ_PED.has(w) && !OBJ_STOP.has(w)).map(w=>w.slice(0,6)));
 const preHit = (a, b) => { if(!a.size) return 0; let n=0; for(const w of a) if(b.has(w)) n++; return n/a.size; };
+const promoQcms = id => { const r=READY_DATA[id]; return r&&Array.isArray(r.cards)?r.cards.filter(x=>Array.isArray(x)&&x[0]==='m'&&x[1]&&Array.isArray(x[2])&&Array.isArray(x[3]))
+  .map(x=>({type:'qcm', front:String(x[1]), choices:x[2].map(String), answer:x[3].slice(), back:String(x[4]||'')})):[]; }; // hors sémio : le cours de la promo en QCM
 const promoQrocs = id => { const r=READY_DATA[id]; return r&&Array.isArray(r.cards)?r.cards.filter(x=>Array.isArray(x)&&x[0]==='q'&&x[1]&&x[2]).map(x=>({front:String(x[1]), back:String(x[2])})):[]; };
 const preKey = t => fold(plain(t)).replace(/[^a-z0-9]/g,'');
 const preCan = id => !!(CH[id] && chapObjs(id).list.length && (READY[id] || lessonQrocs(id).length)); // de quoi poser une question par objectif
 async function preLoad(id){ if(READY[id] && !READY_DATA[id]){ try{ await readyLoad(id); }catch{} } }
 async function preQuestions(id){ // une question par objectif : la tienne si tu en as une, sinon celle du cours de la promo qui lui va
+  await preLoad(id); // le cours de la promo d'abord : c'est lui qui porte les objectifs quand tu n'en as pas saisi
   const L=chapObjs(id).list; if(!L.length) return [];
-  await preLoad(id); const mine=otExMap(id, L), promo=promoQrocs(id), PW=promo.map(q=>preWd(q.front+' '+q.back)), used=new Set(), out=[];
+  const mine=otExMap(id, L), promo=isQroc(id)?promoQrocs(id):promoQcms(id), PW=promo.map(q=>preWd(q.front+' '+q.back)), used=new Set(), out=[];
   L.forEach((t,i)=>{
     const own=otSort(mine[i]).filter(c=>String(c.back||'').trim());
-    if(own.length){ const c=own.find(x=>(x.lvl||1)<=1)||own[0]; out.push({i, front:plain(c.front), back:String(c.back)}); return; }
+    if(own.length){ const c=own.find(x=>(x.lvl||1)<=1)||own[0]; out.push({i, front:c.type==='qcm'?String(c.front):plain(c.front), back:String(c.back), choices:c.choices||[], answer:c.answer||[]}); return; }
     const w=preWd(t); let bi=-1, bs=0.33;
     PW.forEach((pw,j)=>{ if(used.has(j)) return; const sc=preHit(w, pw); if(sc>bs){ bs=sc; bi=j; } });
-    if(bi>=0){ used.add(bi); out.push({i, front:promo[bi].front, back:promo[bi].back}); }
+    if(bi>=0){ used.add(bi); out.push({i, front:promo[bi].front, back:promo[bi].back, choices:promo[bi].choices||[], answer:promo[bi].answer||[]}); }
   });
   return out;
 }
@@ -9842,7 +9855,7 @@ async function preStart(id, only){ // le test : des copies temporaires, jamais e
   if(!qs.length){ toast(preCan(id)?"Pas de question pour ces objectifs : traite-les d'abord avec Claude.":"Pas encore de question pour cette leçon."); return; }
   const stack=UI.sheetStack.length?UI.sheetStack.slice():((SESS&&SESS.stack)||[]);
   antPurge(); const ids=[], map={};
-  for(const q of qs){ const c=newCard({chap:id, type:'qa', front:q.front, back:q.back, tmp:true}); S.cards[c.id]=c; ids.push(c.id); map[c.id]=q.i; }
+  for(const q of qs){ const qc=q.choices&&q.choices.length>1; const c=newCard({chap:id, type:qc?'qcm':'qa', front:q.front, back:q.back, choices:qc?q.choices:[], answer:qc?(q.answer||[]):[], tmp:true}); S.cards[c.id]=c; ids.push(c.id); map[c.id]=q.i; }
   UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
   SESS={mode:'list', scope:'c:'+id, tmp:true, pre:{id, map, retest:!!(only&&only.length)}, stack, queue:ids, later:[], done:0, ok:0, start:now(), shown:0, total:ids.length, missed:[], seen:new Set()};
   if((S.prefs.ans||'flip')==='flip') SESS.ans='write';
@@ -9884,16 +9897,20 @@ function schItems(s){ // l'organigramme ramené à un titre et des points, pour 
   }
   return {t:'', it:[]};
 }
-function schAs(s, ty){ // le même contenu dans une autre forme ; null si la forme ne lui va pas
+function schAs(s, ty){ // le même contenu dans une autre forme : les 8 formes sont toujours proposées
   if(!s||!OT_TYPES[ty]) return null; if(s.type===ty) return s;
-  const {t, it}=schItems(s); if(!it.length) return null;
+  let {t, it}=schItems(s); if(!it.length) return null;
+  if(it.length<2 && (it[0].c||[]).length>=2){ t=t||it[0].t; it=it[0].c.map(y=>({t:String(y), c:[], d:''})); } // un seul bloc : ses éléments deviennent les items
   const txt=x=>x.d||(x.c||[]).join(' ; ');
   if(ty==='hierarchique'||ty==='arborescent') return {type:ty, titre:t, noeuds:it.map(x=>({t:x.t, c:(x.c||[]).map(y=>({t:y, c:[]}))}))};
   if(ty==='lineaire'||ty==='cascade'||ty==='circulaire') return it.length>=2?{type:ty, titre:t, etapes:it.slice(0,10).map(x=>({t:x.t, d:txt(x)}))}:null;
-  if(ty==='fonctionnel') return it.length>=2?{type:ty, titre:'', centre:t||it[0].t, fonctions:it.slice(0,10).map(x=>({t:x.t, c:(x.c||[]).slice(0,8)}))}:null;
+  if(ty==='fonctionnel') return {type:ty, titre:'', centre:t||it[0].t, fonctions:it.slice(0,10).map(x=>({t:x.t, c:(x.c||[]).slice(0,8)}))};
   if(ty==='relationnel'){ const L=[]; for(const x of it){ const cs=(x.c||[]).slice(0,6); if(cs.length) for(const y of cs) L.push({de:x.t, lien:'', vers:String(y)}); else if(t) L.push({de:t, lien:'', vers:x.t}); }
+    if(!L.length && it.length>=2) for(let i=0;i<it.length-1;i++) L.push({de:it[i].t, lien:'puis', vers:it[i+1].t}); // sans sous-éléments : on relie les items entre eux
     return L.length?{type:ty, titre:t, liens:L.slice(0,14)}:null; }
-  const cols=it.filter(x=>(x.c||[]).length).slice(0,4); if(cols.length<2) return null;
+  const cols=it.filter(x=>(x.c||[]).length).slice(0,4);
+  if(cols.length<2){ const c2=it.slice(0,4); // sans sous-éléments : chaque item devient une colonne
+    return c2.length>=2?{type:'comparatif', titre:t, colonnes:c2.map(x=>x.t), lignes:[{t:'En bref', v:c2.map(x=>txt(x)||x.t)}]}:null; }
   const nmax=Math.min(12, Math.max(...cols.map(x=>x.c.length))), lignes=[];
   for(let i=0;i<nmax;i++){ const vs=cols.map(x=>String(x.c[i]||'')), lab=(vs.find(v=>/^[^:]{1,40}\s:\s/.test(v))||'').split(/\s:\s/)[0];
     lignes.push({t:lab||('Point '+(i+1)), v:vs.map(v=>v.replace(/^[^:]{1,40}\s:\s/,''))}); }
@@ -9911,7 +9928,7 @@ function schFormSheet(){ // choisir la forme : les 8 formes, celle qui est dessi
   const cur=schView(k, base), L=chapObjs(id).list; if(!UI.mm||UI.mm.id!==id) UI.mm={id, x:new Set()}; // l'aperçu se dessine comme sur la carte
   const ok=Object.keys(OT_TYPES).filter(ty=>ty===base.type||!!schAs(base, ty));
   return top+`<div class="stack" style="gap:4px"><p class="eyebrow" style="margin:0">Objectif ${+i+1}</p><h2 style="margin:0;font-size:1.25rem">${esc(L[+i]||'')}</h2>
-   <p class="small muted" style="margin:0">La même réponse, dessinée autrement. Touche une forme : elle s\u2019affiche tout de suite et reste choisie.</p></div>
+   <p class="small muted" style="margin:0">La même réponse, dessinée autrement. Touche une forme : elle s\u2019affiche tout de suite et reste choisie. Tu peux en changer quand tu veux : le ▾ est toujours l\u00e0 sur l\u2019organigramme.</p></div>
    <div class="chips sch-forms" role="group" aria-label="Formes">${ok.map(ty=>`<button class="chip" data-act="sch-pick" data-ty="${ty}" aria-pressed="${cur.type===ty}">${esc(otTypeName(ty))}</button>`).join('')}</div>
    <div class="sch-prev"><div class="pn">${mmHtml(mmSch(cur)||mmN('—', []), 'p', 0, 0)}</div></div>
    ${schPicked(k)?`<button class="btn btn-ghost" data-act="sch-pick" data-ty="">Revenir à la forme proposée (${esc(otTypeName(base.type))})</button>`:''}

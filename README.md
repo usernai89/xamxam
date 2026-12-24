@@ -57,6 +57,13 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   triades et signes de la matière, sortis d'un geste même si les leçons ne sont pas apprises), les questions
   jamais faites, les leçons les plus payantes, l'annale, l'examen blanc. Chaque étape a sa durée et son
   bouton. « 2 minutes, juste ça » lance une micro-séance. Code : `rushBlocks`, `rushSheet`, `rushSeed`.
+- **Hors sémiologie, tout est QCM** : les paquets du cours des matières non sémio sont écrits en
+  QCM à 5 propositions (`["m", énoncé, [props], [bonnes], explication]`). L'examen d'abord et
+  « QCM de l'appli » servent ces QCM ; les QROC restent à la sémiologie seule.
+  Code : `promoQcms`, `preQuestions`, `qnow-go`. Converties : biochimie (90).
+- **Organigrammes : les 8 formes, toujours** : hiérarchique, arborescent, linéaire, circulaire,
+  fonctionnel, relationnel, en cascade, comparatif — même pour une liste sans sous-éléments.
+  Le ▾ sur l'organigramme ouvre le choix à tout moment. Code : `schAs`, `schFormSheet`.
 - **Apprendre par catégorie** : tout ce qui se ressemble, ensemble. Par type (syndromes, triades,
   signes et manœuvres, cas cliniques) ou par appareil (18). Chaque ligne : sorties / total, ce que
   tu sais déjà, « Réviser » et « En sortir 10 » (en commençant par ce qui est dans tes cours).
