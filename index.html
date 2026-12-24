@@ -2687,7 +2687,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 144; // à changer avec VERSION dans sw.js
+const APP_VER = 145; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6879,7 +6879,7 @@ document.addEventListener('click', async e=>{
       if(statusOf(id)<(full?3:2)) setStatus(id, full?3:2); mqSet(id, {od:mqOf(id).od||now()}); updateDueDot(); if(SESS) closeSession();
       toast(full?'Leçon terminée : elle passe « Maîtrisé ».':'Leçon terminée : elle passe « Appris ».', 3600); break; }
     case 'sch-form': { if(!d.k||!schOf(d.k)) break; haptic(); // la forme de l'organigramme
-      if($('#pnP')){ const o=UI.schPick!==d.k; UI.schPick=o?d.k:''; paintSheet(true); if(o) schFocus(); break; } // sur la carte : les formes s'ouvrent sur place, lisibles
+      if($('#pnP')||$('.rd')){ const o=UI.schPick!==d.k; UI.schPick=o?d.k:''; paintSheet(true); if(o) schFocus(); break; } // sur la carte comme en lecture : les formes s'ouvrent sur place
       UI.schKey=d.k; openSheet(schFormSheet); break; }
     case 'sch-pick': { const k=d.k||UI.schKey; if(!k) break; schSet(k, d.ty||''); haptic(); paintSheet(true); schFocus(); break; }
     case 'qroc-promo': { if(!CH[d.id]) break; let r=null; try{ r=await readyLoad(d.id); }catch{} // les QROC du cours de la promo : un entraînement, rien n'est enregistré
@@ -10349,7 +10349,7 @@ function schFormSheet(){ // choisir la forme : les 8 formes, celle qui est dessi
   return top+`<div class="stack" style="gap:4px"><p class="eyebrow" style="margin:0">Objectif ${+i+1}</p><h2 style="margin:0;font-size:1.25rem">${esc(L[+i]||'')}</h2>
    <p class="small muted" style="margin:0">La même réponse, dessinée autrement. Touche une forme : elle s\u2019affiche aussit\u00f4t, rien \u00e0 valider. Sur la carte, le ▾ de l\u2019organigramme ouvre les formes sur place.</p></div>
    <div class="chips sch-forms" role="group" aria-label="Formes">${ok.map(ty=>`<button class="chip" data-act="sch-pick" data-ty="${ty}" aria-pressed="${cur.type===ty}">${esc(otTypeName(ty))}</button>`).join('')}</div>
-   <div class="sch-prev"><div class="pn">${mmHtml(mmSch(cur)||mmN('—', []), 'p', 0, 0)}</div></div>
+   ${orgMode()==='lire'?`<div class="sch-prev"><div class="rd" style="padding:12px">${rdSch(cur)||'<p>—</p>'}</div></div>`:`<div class="sch-prev"><div class="pn">${mmHtml(mmSch(cur)||mmN('—', []), 'p', 0, 0)}</div></div>`}
    ${schPicked(k)?`<button class="btn btn-ghost" data-act="sch-pick" data-ty="">Revenir à la forme proposée (${esc(otTypeName(base.type))})</button>`:''}
    <button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
 }
@@ -10868,7 +10868,8 @@ const rdTree = (ns, cls, d) => `<ul${cls?` class="${cls}"`:''}>${(ns||[]).map(x=
 function rdSch(s, k){ // le même organigramme, déroulé verticalement : pleine largeur, rien de coupé
   if(!s) return '';
   const lab=`<span class="mm-ty mm-form" data-act="sch-form" data-k="${esc(k||'')}" role="button" tabindex="0" aria-label="Forme : ${esc(otTypeName(s.type))}. Toucher pour en changer">${esc(otTypeName(s.type))} ▾</span>`;
-  const box=(t, inner)=>`<div class="rd-card"><div class="rd-hd">${lab}${t?`<h3 class="rd-ttl">${dgTxt(t)}</h3>`:''}</div>${inner}</div>`;
+  const pick=k&&UI.schPick===k?schPickHTML(k, s.type):'';
+  const box=(t, inner)=>`<div class="rd-card"><div class="rd-hd">${lab}${t?`<h3 class="rd-ttl">${dgTxt(t)}</h3>`:''}</div>${pick}${inner}</div>`;
   const kids=e=>{ const a=(e.c||[]).map(x=>typeof x==='string'?x:(x&&x.t)||'').filter(Boolean); return a.length?`<ul>${a.map(x=>`<li>${dgTxt(x)}</li>`).join('')}</ul>`:''; };
   const bd=(e,i)=>qvB(`<div class="rd-bd"><b>${dgTxt(e.t)}</b>${e.d?`<small>${dgTxt(e.d)}</small>`:''}${kids(e)}</div>`, i>0);
   const es=s.etapes||[];

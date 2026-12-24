@@ -65,6 +65,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Changer la forme sans quitter l'organigramme** : en lecture comme sur la carte, toucher
+  l'étiquette (« LINÉAIRE ▾ ») déplie les 8 formes sur place ; le dessin change aussitôt et les
+  formes restent ouvertes pour en essayer une autre. L'aperçu de l'écran « Forme de
+  l'organigramme » est dessiné dans l'affichage où tu es. Code : `sch-form`, `rdSch` (`pick`).
 - **La bonne forme, et plus rien qui se perd** : « Décrire les étapes du myélogramme » donnait un
   arbre au lieu d'étapes numérotées quand la réponse était écrite en rubriques `**Titre** : texte` ;
   et dans un mécanisme écrit `**Mécanisme** : première ligne` puis la suite, cette première ligne
