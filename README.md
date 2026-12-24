@@ -65,6 +65,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Une leçon pas encore traitée ne montre que ce qui sert** : quand aucun objectif n'a sa
+  réponse, l'écran n'affiche plus « Me tester », « Tout lire », « Envoyer » ni « Imprimer » — rien
+  à tester ni à imprimer — mais garde la liste des objectifs à feuilleter et le bouton pour les
+  faire traiter ; les outils reviennent dès le premier objectif traité. Sans aucun objectif relevé,
+  la bascule Lecture / Carte disparaît aussi. Code : `rdBody` (`any`), `orgSheet`.
 - **Rien ne déborde, même avec les mots de médecine** : « Pneumonoultramicroscopicsilico… » et
   « Glucose-6-phosphate-déshydrogénase » sortaient de l'écran dans un arbre, et les en-têtes d'un
   tableau à six colonnes étaient rognés. Éprouvé sur 360 px avec un arbre à quatre étages, des

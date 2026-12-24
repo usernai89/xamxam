@@ -2700,7 +2700,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 149; // à changer avec VERSION dans sw.js
+const APP_VER = 150; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -10958,8 +10958,8 @@ function rdObj(id, i, t, cs){ // un objectif : son essentiel, ses organigrammes,
   return ess+schs+w;
 }
 function rdBody(id, L, m){
-  const n=L.length, q=UI.orgQ?'<span class="rd-qt">Réponses cachées : touche pour voir.</span>':'';
-  const tools=i=>`<div class="rd-tools"><button class="btn btn-soft" data-act="org-quiz" aria-pressed="${!!UI.orgQ}">${UI.orgQ?'Tout montrer':'Me tester'}</button>
+  const n=L.length, any=L.some((t,i)=>(m[i]||[]).length), q=UI.orgQ?'<span class="rd-qt">Réponses cachées : touche pour voir.</span>':'';
+  const tools=i=>!any?'':`<div class="rd-tools"><button class="btn btn-soft" data-act="org-quiz" aria-pressed="${!!UI.orgQ}">${UI.orgQ?'Tout montrer':'Me tester'}</button>
     <button class="btn btn-soft" data-act="org-all" aria-pressed="${!!UI.orgAll}">${UI.orgAll?'Un objectif à la fois':'Tout lire à la suite'}</button></div>
    <div class="rd-tools"><button class="btn btn-ghost" data-act="org-share"${i==null?'':` data-i="${i}"`}>Envoyer${i==null?' toute la leçon':''}</button>
     <button class="btn btn-ghost" data-act="org-print">Imprimer</button></div>`;
@@ -10988,7 +10988,7 @@ function orgSheet(){ // toute la leçon en carte mentale : rien n'est coupé, on
   const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2>
     <p class="small muted no-print" style="margin:0">${MO==='lire'?"Un objectif à la fois : son essentiel, puis son organigramme, déroulés de haut en bas. Rien à zoomer.":"Toute la leçon sur une carte : chaque objectif, son essentiel, puis son organigramme. Touche une case pour replier ou déplier sa branche ; zoome avec deux doigts ou les boutons."}</p>
     <div class="seg" role="group" aria-label="Affichage de l’organigramme" style="margin-top:6px"><button data-act="org-mode" data-v="lire" aria-pressed="${MO==='lire'}">Lecture</button><button data-act="org-mode" data-v="carte" aria-pressed="${MO==='carte'}">Carte</button></div></div>`;
-  if(!n) return top+head+`<section class="panel stack"><p style="margin:0">L'organigramme se fait à partir des objectifs de la leçon : ils ne sont pas encore relevés. Dans « Objectifs traités », Claude les relève dans ton cours.</p><button class="btn btn-primary" data-act="mq-open" data-id="${id}">Objectifs traités</button></section><button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
+  if(!n) return top+head.replace(/<div class="seg"[\s\S]*?<\/div>/, '')+`<section class="panel stack"><p style="margin:0">L'organigramme se fait à partir des objectifs de la leçon : ils ne sont pas encore relevés. Dans « Objectifs traités », Claude les relève dans ton cours.</p><button class="btn btn-primary" data-act="mq-open" data-id="${id}">Objectifs traités</button></section><button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
   if(!UI.mm||UI.mm.id!==id){ UI.mm={id, x:new Set()}; if(L.length>2 && (!UI.pn||UI.pn.id!==id||UI.pn.focus==null)) L.forEach((t,i)=>UI.mm.x.add('0.'+i)); } // la carte s'ouvre pliée sur les objectifs : lisible sans zoomer, on déplie celui qu'on veut
   if(UI.orgOf!==id){ UI.orgOf=id; UI.orgI=0; }
   const M=otMap(id, L);
