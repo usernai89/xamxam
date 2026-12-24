@@ -2608,7 +2608,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 124; // à changer avec VERSION dans sw.js
+const APP_VER = 125; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3470,7 +3470,7 @@ function chapterSheet(id){
   return sheetTop(s.name+' · '+c.n+'/'+s.all.length)+`
    <h2 style="font-size:1.5rem">${tMk(c.title,id)}</h2>
    ${flowBanner(id)}
-   ${genLineHTML(id)}${chapDocs(id).length?'':`<button class="mis-line" data-act="doc-add" data-id="${id}"><span>Ton cours n'est pas encore déposé<span class="small muted" style="display:block">PDF, Word, photos</span></span><span class="mis-go">Déposer</span></button>`}
+   ${genLineHTML(id)}${ocrLineHTML(id)}${chapDocs(id).length?'':`<button class="mis-line" data-act="doc-add" data-id="${id}"><span>Ton cours n'est pas encore déposé<span class="small muted" style="display:block">PDF, Word, photos</span></span><span class="mis-go">Déposer</span></button>`}
    ${obTopPanel(id)}
    ${(()=>{ const held=cards.filter(isHeld).length, live=cards.length-held;
      return live?`<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="c:${id}">Réviser cette leçon · ${plural(live,'carte')}</button>`
@@ -6500,6 +6500,7 @@ document.addEventListener('click', async e=>{
     case 'plan-open': openSheet(planSheet); break;
     case 'exd-open': openSheet(exdSheet); break;
     case 'sess-resume': sessResume(); break; // la séance laissée en plan reprend où tu en étais
+    case 'doc-ocr': docsOcr(d.id, true); break; // tes photos de cours, lues une fois pour toutes
     case 'off-all': offAll(); break; // tes cours gardés sur le téléphone
     case 'gen-from-doc': { // la leçon ouvre le créateur, déjà réglé sur elle et sur ton cours
       const id=d.id; if(!id) break; UI.sheetStack=[]; paintSheet(); Object.assign(UI.gen, {chap:id, results:null, err:''}); UI.newTab='ai'; UI.tab='new'; lsSet('xamxam.tab','new'); window.scrollTo(0,0); render();
@@ -9554,8 +9555,32 @@ function obJunk(t){
 const obOk = L => { const bad=L.filter(obJunk).length; return !bad?L:bad*3>=L.length?[]:L.filter(t=>!obJunk(t)); }; // surtout du texte de l'écran : toute la liste est écartée
 // Tes documents de cours (PDF, Word, PowerPoint, texte) : l'appli lit leur texte et y relève les objectifs, une fois pour toutes
 const DOC_TK=new Set(['pdf','docx','pptx','txt']), DOC_LD=new Set(), DOC_TXT=new Map();
-const docsTxt = id => chapDocs(id).filter(d=>DOC_TK.has(fileKind(d.name, d.type)));
+const DOC_IMG_MAX=40000; // le texte lu dans tes photos, gardé avec le document
+const docsImg = id => chapDocs(id).filter(d=>fileKind(d.name, d.type)==='img' && !d.txt);
+async function docsOcr(id, say){ // tes photos de cours deviennent du texte : objectifs, puis cartes
+  const ds=docsImg(id); if(!ds.length){ toast('Aucune photo à lire dans cette leçon.'); return 0; }
+  if(DOC_LD.has('ocr:'+id)) return 0; DOC_LD.add('ocr:'+id);
+  const upd=t=>{ const el=$('#ocrProg'); if(el) el.textContent=t; else toast(t, 1500); };
+  let n=0;
+  try{
+    upd('Préparation de la lecture (la première fois, environ 4 Mo à télécharger)…');
+    for(let i=0;i<ds.length;i++){ const d=ds[i];
+      const b=await fget(d.id); if(!b) continue;
+      const {canvas}=await toJpegBlob(b, 2400, 0.9);
+      const t=cleanText(await ocrImage(canvas, pr=>upd('Photo '+(i+1)+'/'+ds.length+' · '+Math.round(pr*100)+' %')));
+      const x=S.docs[d.id]; if(!x) continue;
+      x.txt=String(t||'').slice(0, DOC_IMG_MAX); DOC_TXT.set(d.id, x.txt); if(x.txt.trim()) n++;
+    }
+    saveLocal();
+  }catch(e){ toast("La lecture des photos a échoué. Vérifie ta connexion (nécessaire la première fois), puis réessaie."); }
+  DOC_LD.delete('ocr:'+id);
+  if(say) toast(n?plural(n,'photo lue','photos lues')+' : le texte est prêt, tu peux en faire tes cartes.':"Aucun texte reconnu. Prends la photo bien à plat, nette et éclairée.", 4000);
+  docScan(id, false); if(UI.sheetStack.length) paintSheet(true); rerender();
+  return n;
+}
+const docsTxt = id => chapDocs(id).filter(d=>DOC_TK.has(fileKind(d.name, d.type)) || (d.txt&&String(d.txt).trim()));
 async function docText(d){ // null : illisible pour l'instant (fichier absent de cet appareil, hors ligne…)
+  const saved=(S.docs[d.id]||{}).txt; if(saved && String(saved).trim()) return String(saved);
   if(DOC_TXT.has(d.id)) return DOC_TXT.get(d.id);
   try{ const b=await fget(d.id); if(!b) return null; const t=String(await textOfBlob(b, d.name)||''); DOC_TXT.set(d.id, t); return t; }catch{ return null; } }
 function docScan(id, say, then){
@@ -10215,6 +10240,10 @@ async function offAll(){ // on les demande un par un : le service worker les gar
   const got=OFF.n==null?ids.length-err:Math.min(OFF.n, ids.length);
   toast(got>=ids.length?'Tes '+ids.length+' cours sont sur ton téléphone. Tu peux réviser sans connexion.'
     :'Gardé '+got+' cours sur '+ids.length+'. Appuie encore une fois pour finir, avec une meilleure connexion.', 4000);
+}
+function ocrLineHTML(id){ // des photos du cours, pas encore lues : un bouton, et elles deviennent du texte
+  const n=docsImg(id).length; if(!n) return '';
+  return `<button class="mis-line" data-act="doc-ocr" data-id="${id}"><span>Lire le texte de ${n>1?'tes '+n+' photos':'ta photo'}<span class="small muted" style="display:block" id="ocrProg">Ensuite : objectifs relevés et cartes faites dessus</span></span><span class="mis-go">Lire</span></button>`;
 }
 function genLineHTML(id){ // un cours déposé, pas encore de cartes : le chemin direct, depuis TON cours
   if(Object.values(S.cards).some(c=>c.chap===id && !c.tmp)) return '';

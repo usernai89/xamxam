@@ -65,6 +65,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Les photos du cours deviennent du texte** : une leçon où des photos sont déposées propose
+  « Lire le texte de tes photos ». La reconnaissance se fait sur le téléphone (Tesseract, lib
+  locale), le texte est gardé avec le document, les objectifs en sont relevés et les cartes
+  peuvent s'en faire. Code : `docsOcr`, `ocrLineHTML`, `docsImg`, action `doc-ocr`.
 - **Réviser sans connexion** : les cours ouverts restent sur le téléphone dans leur propre cache
   (`xamxam-cards-1`), gardé d'une version de l'appli à l'autre et rafraîchi en arrière-plan. Dans
   « Moi · Réviser sans connexion », un bouton garde les 117 cours d'un coup (~200 Ko) avec une barre
