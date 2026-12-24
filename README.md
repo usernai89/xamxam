@@ -65,6 +65,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Mes documents et la place prise** : « Moi · Réviser sans connexion » affiche le nombre de
+  fichiers déposés, leur poids et la place utilisée sur le téléphone (alerte au-delà de 80 %).
+  « Gérer » ouvre la liste, les plus lourds d'abord, avec retrait (et « Annuler »). Code :
+  `stLineHTML`, `stSync`, `docsAllSheet`, `docsDel`, actions `docs-all` / `docs-del`.
 - **Le plan express n'est jamais une page vide** : ouvert sans matière choisie, il prend celle du
   prochain examen ; s'il n'y a aucune date, il propose la liste des matières (avec J-… et les leçons
   apprises) et un raccourci « Mettre mes dates ». Code : `rushSheet`, `rushPickHTML`.

@@ -2608,7 +2608,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 132; // à changer avec VERSION dans sw.js
+const APP_VER = 133; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3674,7 +3674,7 @@ function viewMe(){ // Moi : trois chiffres, le style de l'appli, puis des rubriq
 function meSec(k, title, sub, body){ const open=UI.meOpen===k; // le contenu n'est construit qu'une fois la rubrique ouverte
   return `<details class="me-sec" data-k="${k}"${open?' open':''}><summary class="me-row"><span class="me-rt"><strong>${title}</strong>${sub?`<span>${sub}</span>`:''}</span>${I.chev}</summary>${open?`<div class="me-body stack">${body()}</div>`:''}</details>`; }
 document.addEventListener('toggle', e=>{ const d=e.target; if(!d||!d.classList||!d.classList.contains('me-sec')) return; const k=d.dataset.k;
-  if(d.open && UI.meOpen!==k){ UI.meOpen=k; rerender(); if(k==='off') offSync(); requestAnimationFrame(()=>{ const el=document.querySelector('details.me-sec[open]'); if(el) el.scrollIntoView({block:'start'}); }); }
+  if(d.open && UI.meOpen!==k){ UI.meOpen=k; rerender(); if(k==='off'){ offSync(); stSync(); } requestAnimationFrame(()=>{ const el=document.querySelector('details.me-sec[open]'); if(el) el.scrollIntoView({block:'start'}); }); }
   else if(!d.open && UI.meOpen===k) UI.meOpen=''; }, true);
 function reMe(){ if(UI.sheetStack.length) paintSheet(true); rerender(); }
 const XS_LIST=[['','Classique'],['poly','Polycopié'],['une','La une'],['nuitg','Nuit']];
@@ -6508,6 +6508,8 @@ document.addEventListener('click', async e=>{
     case 'sess-resume': sessResume(); break; // la séance laissée en plan reprend où tu en étais
     case 'doc-ocr': docsOcr(d.id, true); break; // tes photos de cours, lues une fois pour toutes
     case 'dup-clean': dupClean(); break; // la même question deux fois : on en garde une
+    case 'docs-all': openSheet(docsAllSheet); break; // tous tes documents, les plus lourds d'abord
+    case 'docs-del': armConfirm(a, 'Confirmer le retrait', ()=>docsDel(d.id)); break;
     case 'off-all': offAll(); break; // tes cours gardés sur le téléphone
     case 'gen-from-doc': { // la leçon ouvre le créateur, déjà réglé sur elle et sur ton cours
       const id=d.id; if(!id) break; UI.sheetStack=[]; paintSheet(); Object.assign(UI.gen, {chap:id, results:null, err:'', types:genTypesFor(id)}); UI.newTab='ai'; UI.tab='new'; lsSet('xamxam.tab','new'); window.scrollTo(0,0); render();
@@ -10265,7 +10267,8 @@ function meOffHTML(){
    ${n==null?'':`<div class="bar"><i class="b3" style="width:${pct}%"></i></div><p class="small muted" style="margin:0">${n>=tot?'Tous tes cours sont là ('+tot+').':n+' cours sur '+tot+' déjà gardés.'}</p>`}
    ${OFF.busy?`<button class="btn" disabled>Téléchargement… ${OFF.done}/${tot}</button>`
      :`<button class="btn ${n!=null&&n>=tot?'btn-soft':'btn-primary'}" data-act="off-all">${n!=null&&n>=tot?'Tout revérifier':'Garder tous mes cours sur le téléphone'}</button>`}
-   <p class="small muted" style="margin:0">Tes cartes, tes notes et ta progression sont déjà sur ton téléphone : elles marchent sans connexion.</p></div>`;
+   <p class="small muted" style="margin:0">Tes cartes, tes notes et ta progression sont déjà sur ton téléphone : elles marchent sans connexion.</p>
+   ${stLineHTML()}</div>`;
 }
 async function offAll(){ // on les demande un par un : le service worker les garde au passage
   if(OFF.busy) return; OFF.busy=true; OFF.done=0; const ids=Object.keys(READY); let err=0;
@@ -10299,6 +10302,30 @@ const dupN = () => { const k=Object.keys(S.cards).length+':'+Object.keys(S.trash
   if(DUPC.k===k) return DUPC.n; DUPC={k, n:dupGroups().reduce((a,g)=>a+g.length-1, 0)}; return DUPC.n; };
 function dupKeep(g){ // on garde celle qui a le plus travaillé : le plus de passages, puis la plus ancienne
   return g.slice().sort((a,b)=>((b.srs&&b.srs.reps)||0)-((a.srs&&a.srs.reps)||0) || ((b.srs&&b.srs.ivl)||0)-((a.srs&&a.srs.ivl)||0) || (a.created||0)-(b.created||0))[0];
+}
+// ---------- La place prise sur le téléphone : visible, et tu gardes la main ----------
+const DOCS_ST={used:null, quota:null};
+async function stSync(){ try{ if(!navigator.storage||!navigator.storage.estimate) return; const e=await navigator.storage.estimate();
+  DOCS_ST.used=e.usage||0; DOCS_ST.quota=e.quota||0; const el=$('#stLine'); if(el) el.outerHTML=stLineHTML(); }catch{} }
+const docsSize = () => Object.values(S.docs).reduce((a,d)=>a+(+d.size||0), 0);
+function stLineHTML(){
+  const ds=Object.values(S.docs), tot=docsSize();
+  const q=DOCS_ST.quota, u=DOCS_ST.used, pct=(q&&u)?Math.round(100*u/q):null;
+  const full = pct!=null && pct>=80;
+  return `<p class="small" id="stLine" style="margin:0">${ds.length?`Tes documents : <strong>${plural(ds.length,'fichier')}</strong> · ${fmtSize(tot)}`:'Aucun document déposé pour l\'instant'}${pct!=null?` · place utilisée sur le téléphone : ${pct}\u00a0%`:''}${full?' <strong>— ça devient juste</strong>':''}${ds.length?' <button class="btn btn-ghost" data-act="docs-all">Gérer</button>':''}</p>`;
+}
+function docsAllSheet(){ // tous tes documents, les plus lourds d'abord
+  const ds=Object.values(S.docs).filter(d=>d&&d.id).sort((a,b)=>(+b.size||0)-(+a.size||0));
+  const row=d=>`<div class="mis-row"><button class="mis-t" data-act="doc-open" data-id="${esc(d.id)}"><span class="q">${esc(d.name)}</span><span class="meta">${esc((CH[d.chap]||{}).title||'Sans leçon')} · ${fmtSize(+d.size||0)}${d.txt?' · lu':''}</span></button><button class="btn btn-soft mis-b" data-act="docs-del" data-id="${esc(d.id)}">Retirer</button></div>`;
+  return sheetTop('Mes documents')+`<section class="panel stack">
+   <p style="margin:0">${plural(ds.length,'fichier')} · ${fmtSize(docsSize())} en tout. Les plus lourds en premier : si la mémoire devient juste, c'est par là qu'il faut commencer.</p>
+   ${(DOCS_ST.quota&&DOCS_ST.used)?`<p class="small muted" style="margin:0">Place utilisée sur ce téléphone : ${Math.round(100*DOCS_ST.used/DOCS_ST.quota)}\u00a0%${(100*DOCS_ST.used/DOCS_ST.quota)>=80?' — ça devient juste.':''}</p>`:''}</section>
+   ${ds.length?`<section class="panel stack"><div class="mis-list">${ds.map(row).join('')}</div></section>`:'<section class="panel"><p class="muted small" style="margin:0">Tu n\'as encore déposé aucun document.</p></section>'}`;
+}
+function docsDel(id){ const d=S.docs[id]; if(!d) return; const keep=clone(d);
+  delete S.docs[id]; S.trash[id]=now(); FHAVE.delete(id); saveLocal(); fdel(id).catch(()=>{});
+  paintSheet(true); rerender(); stSync();
+  toast('« '+d.name+' » retiré.', 6000, ()=>{ S.docs[id]=keep; delete S.trash[id]; saveLocal(); paintSheet(true); rerender(); stSync(); toast('Remis.', 1800); });
 }
 function careLineHTML(){ // une seule ligne d'entretien à la fois : l'accueil reste court
   return cuLineHTML() || bkLineHTML() || dupLineHTML() || '';
