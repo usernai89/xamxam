@@ -563,6 +563,65 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .mm-tb th,.mm-tb td{border:1px solid var(--line);padding:5px 9px;text-align:left;vertical-align:top;max-width:220px}
 .mm-tb thead th{background:var(--surface2);font-size:.75rem;text-transform:uppercase;letter-spacing:.04em}
 .mm-tb tbody th{background:var(--surface2);font-weight:700;white-space:nowrap}
+/* ---------- L'organigramme en vue lecture : pleine largeur, lisible sans zoomer ---------- */
+.rd{display:flex;flex-direction:column;gap:14px}
+.rd-nav{display:flex;align-items:center;gap:6px}
+.rd-arw{flex:none;width:46px;min-width:46px;padding:0;font-size:1.1rem;line-height:1}
+.rd-pos{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px;align-items:center;justify-content:center;min-height:46px;padding:4px 6px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface);cursor:pointer;font:inherit;color:inherit}
+.rd-pos>b{font-size:.9375rem;line-height:1.2;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rd-pos>small{font-size:.75rem;color:var(--muted)}
+.rd-ob{display:flex;gap:9px;align-items:flex-start;margin:0;font-family:var(--font-display);font-size:1.0625rem;line-height:1.35;font-weight:700}
+.rd-ob>.mm-k{margin-top:2px;background:color-mix(in srgb,var(--oc) 26%,var(--surface));border:1.5px solid var(--oc);color:var(--ink)}
+.rd-card{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);padding:12px 13px;display:flex;flex-direction:column;gap:9px}
+.rd{--oc:var(--xm0)}.rd.o1{--oc:var(--xm1)}.rd.o2{--oc:var(--xm3)}.rd.o3{--oc:var(--xm2)}
+.rd-hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rd-ttl{flex:1;min-width:120px;margin:0;font-family:var(--font-display);font-size:1rem;line-height:1.3;font-weight:800}
+.rd-ess{font-size:.9375rem;line-height:1.5}
+.rd-ess ul{list-style:none;margin:0;padding:0}
+.rd-ess ul ul{margin:2px 0 2px 10px;padding-left:12px;border-left:2px solid color-mix(in srgb,var(--oc) 45%,transparent)}
+.rd-ess li{margin:0 0 3px}
+.rd-ess>ul>li>.rd-tn{font-weight:500}
+.rd-steps{list-style:none;margin:0;padding:0}
+.rd-steps>li{position:relative;display:flex;gap:11px;padding-bottom:13px}
+.rd-steps>li:last-child{padding-bottom:0}
+.rd-steps>li::before{content:"";position:absolute;left:14px;top:30px;bottom:1px;width:2px;background:var(--oc);opacity:.4}
+.rd-steps>li:last-child::before{display:none}
+.rd-nm{flex:none;width:30px;height:30px;box-sizing:border-box;border-radius:99px;display:grid;place-items:center;font-size:.8125rem;font-weight:800;background:color-mix(in srgb,var(--oc) 22%,var(--surface));border:1.5px solid var(--oc)}
+.rd-bd{flex:1;min-width:0;padding-top:4px}
+.rd-bd>b{display:block;font-size:.9375rem;line-height:1.35}
+.rd-bd>small,.rd-bd>ul{display:block;margin-top:3px;font-size:.875rem;line-height:1.45;color:var(--muted)}
+.rd-bd>ul{padding-left:17px}
+.rd-casc>li{padding-left:calc(var(--i) * 12px)}
+.rd-casc>li::before{left:calc(var(--i) * 12px + 14px)}
+.rd-loop{display:flex;gap:11px;align-items:center;margin-top:11px;padding:7px 10px;border:1px dashed var(--oc);border-radius:var(--r-sm);font-size:.875rem;line-height:1.4;color:var(--muted)}
+.rd-tree,.rd-tree ul{list-style:none;margin:0;padding:0}
+.rd-tree ul{margin:2px 0 2px 10px;padding-left:12px;border-left:2px solid color-mix(in srgb,var(--oc) 45%,transparent)}
+.rd-tree li{padding:2px 0}
+.rd-tn{display:flex;gap:8px;align-items:baseline;line-height:1.4}
+.rd-tn::before{content:"";flex:none;width:7px;height:7px;border-radius:2px;background:var(--oc);transform:translateY(-1px)}
+.rd-tree>li>.rd-tn{font-weight:800;font-size:.9375rem}
+.rd-tree ul .rd-tn{font-size:.9375rem;font-weight:500}
+.rd-tree ul ul .rd-tn{font-size:.875rem;color:var(--muted)}
+.rd-tree ul ul .rd-tn::before{width:5px;height:5px;border-radius:99px}
+.rd-ctr{align-self:flex-start;max-width:100%;padding:6px 13px;border-radius:99px;background:var(--accent);color:var(--accent-ink);font-family:var(--font-display);font-weight:700;font-size:.9375rem;line-height:1.3}
+.rd-fn{border-left:3px solid var(--oc);padding:1px 0 1px 11px;margin-bottom:9px}
+.rd-fn:last-child{margin-bottom:0}
+.rd-fn>b{display:block;font-size:.9375rem;line-height:1.35}
+.rd-fn>span{display:block;margin-top:2px;font-size:.875rem;line-height:1.45;color:var(--muted)}
+.rd-lkg{margin-bottom:11px}
+.rd-lkg:last-child{margin-bottom:0}
+.rd-lkg>b{display:block;margin-bottom:4px;font-size:.9375rem}
+.rd-lkr{display:flex;gap:7px;align-items:baseline;padding:2px 0 2px 11px;font-size:.9375rem;line-height:1.4}
+.rd-lkr>i{flex:none;color:var(--oc);font-weight:800;font-style:normal}
+.rd-cr{border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden;margin-bottom:9px}
+.rd-cr:last-child{margin-bottom:0}
+.rd-crt{padding:5px 10px;background:var(--surface2);font-weight:800;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em}
+.rd-cv{display:flex;gap:9px;padding:6px 10px;border-top:1px solid var(--line);font-size:.9375rem;line-height:1.4}
+.rd-cc{flex:none;width:34%;max-width:124px;font-weight:700;color:var(--oc)}
+.rd-tbw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rd-tbw .mm-tb{font-size:.9375rem}
+.rd-miss{font-style:italic;color:var(--muted);font-size:.9375rem;margin:0}
+@media (min-width:620px){.rd-card{padding:16px 18px}.rd-cc{width:30%;max-width:160px}}
 .mm-forms{display:flex;flex-wrap:wrap;gap:4px;max-width:268px;margin:2px 0 5px}
 .mm-fc{padding:3px 9px;border-radius:99px;border:1px solid var(--line);background:var(--surface);font-size:.75rem;font-weight:700;cursor:pointer;white-space:nowrap}
 .mm-fc.on{background:var(--oc);border-color:var(--oc);color:#fff}
@@ -1923,7 +1982,7 @@ const FONTS = {
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
 const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', cas:'Cas cliniques', img:"Analyse d'images", edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
-const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, cu:null, cuOff:'', bkSeen:'', wkSeen:'', qcmSync:0, theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
+const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, cu:null, cuOff:'', bkSeen:'', wkSeen:'', qcmSync:0, orgMode:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
 
@@ -2620,7 +2679,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 141; // à changer avec VERSION dans sw.js
+const APP_VER = 142; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6715,8 +6774,13 @@ document.addEventListener('click', async e=>{
       UI.mqId=d.id; UI.mq=null; if(mqState(d.id)===1||d.f==='qcm') UI.mqFocus='qcm'; openSheet(mqSheet); if(UI.mqFocus) mqFocusGo(); break; }
     case 'mq-all': UI.mqAll=!UI.mqAll; rerender(); break;
     case 'ob-all': UI.obAll=d.id; paintSheet(true); break;
+    case 'org-mode': S.prefs.orgMode=d.v==='carte'?'carte':'lire'; savePrefs(); haptic(); paintSheet(); break;
+    case 'org-go': { const L=chapObjs(UI.orgId).list; const i=Math.max(0, Math.min(L.length-1, (UI.orgI|0)+(+d.d||0))); if(i===(UI.orgI|0)) break; UI.orgI=i; haptic(); paintSheet(); break; }
+    case 'org-list': openSheet(orgListSheet); break;
+    case 'org-tb': { const t=UI.orgTb||(UI.orgTb=new Set()); if(t.has(d.k)) t.delete(d.k); else t.add(d.k); haptic(); paintSheet(true); break; }
+    case 'org-pick': UI.orgI=Math.max(0, +d.i||0); closeSheet(); break;
     case 'org-open': { if(!CH[d.id]) break; const o=d.o!=null&&d.o!==''?+d.o:null, ss=UI.sheetStack;
-      if(o!=null){ if(!UI.pn||UI.pn.id!==d.id) UI.pn={id:d.id, s:0, user:false, focus:null}; UI.pn.focus=o; } // l'organigramme de cet objectif, sur le plan
+      if(o!=null){ if(!UI.pn||UI.pn.id!==d.id) UI.pn={id:d.id, s:0, user:false, focus:null}; UI.pn.focus=o; UI.orgOf=d.id; UI.orgI=o; } // l'organigramme de cet objectif, en lecture comme sur le plan
       if(ss.length>1 && ss[ss.length-2]===orgSheet && UI.orgId===d.id) closeSheet(); else { UI.orgId=d.id; openSheet(orgSheet); } // déjà ouvert juste derrière : on y revient
       break; }
     case 'pn-zoom': { const e=pnEls(); if(!e||!UI.pn) break;
@@ -10776,14 +10840,73 @@ function exdSheet(){
     `<p class="small muted">La date la plus proche sert aussi à ton programme de révision.</p><div class="row"><button class="btn btn-soft" data-act="plan-open">Mon programme de révision</button>${exdRows().some(x=>x.date&&x.days>=0)?'<button class="btn btn-ghost" data-act="exd-ics">Mettre dans mon agenda</button>':''}</div>`;
 }
 
+// ---------- L'organigramme en vue lecture : un objectif à la fois, de haut en bas, rien à zoomer ----------
+const orgMode = () => S.prefs.orgMode==='carte'?'carte':'lire';
+const rdTree = (ns, cls) => `<ul${cls?` class="${cls}"`:''}>${(ns||[]).map(x=>`<li><span class="rd-tn"><span>${x.h?`<b>${dgTxt(x.t)}</b>`:dgTxt(x.t)}${x.d?`<small> — ${dgTxt(x.d)}</small>`:''}</span></span>${x.c&&x.c.length?rdTree(x.c):''}</li>`).join('')}</ul>`;
+function rdSch(s, k){ // le même organigramme, déroulé verticalement : pleine largeur, rien de coupé
+  if(!s) return '';
+  const lab=`<span class="mm-ty mm-form" data-act="sch-form" data-k="${esc(k||'')}" role="button" tabindex="0" aria-label="Forme : ${esc(otTypeName(s.type))}. Toucher pour en changer">${esc(otTypeName(s.type))} ▾</span>`;
+  const box=(t, inner)=>`<div class="rd-card"><div class="rd-hd">${lab}${t?`<h3 class="rd-ttl">${dgTxt(t)}</h3>`:''}</div>${inner}</div>`;
+  const kids=e=>{ const a=(e.c||[]).map(x=>typeof x==='string'?x:(x&&x.t)||'').filter(Boolean); return a.length?`<ul>${a.map(x=>`<li>${dgTxt(x)}</li>`).join('')}</ul>`:''; };
+  const bd=e=>`<div class="rd-bd"><b>${dgTxt(e.t)}</b>${e.d?`<small>${dgTxt(e.d)}</small>`:''}${kids(e)}</div>`;
+  const es=s.etapes||[];
+  switch(s.type){
+    case 'lineaire': return box(s.titre, `<ol class="rd-steps">${es.map((e,i)=>`<li><span class="rd-nm">${i+1}</span>${bd(e)}</li>`).join('')}</ol>`);
+    case 'cascade': return box(s.titre, `<ol class="rd-steps rd-casc">${es.map((e,i)=>`<li style="--i:${Math.min(i,3)}"><span class="rd-nm">${i?'↳':'1'}</span>${bd(e)}</li>`).join('')}</ol>`); // chaque étape découle de la précédente
+    case 'circulaire': return box(s.titre, `<ol class="rd-steps">${es.map((e,i)=>`<li><span class="rd-nm">${i+1}</span>${bd(e)}</li>`).join('')}</ol>`
+      +(es.length?`<p class="rd-loop"><span class="rd-nm" aria-hidden="true">↻</span><span>Et tout repart de : <b>${dgTxt(es[0].t)}</b></span></p>`:''));
+    case 'hierarchique': case 'arborescent': return box(s.titre, rdTree(s.noeuds||[], 'rd-tree'));
+    case 'fonctionnel': return box('', `${s.centre||s.titre?`<p class="rd-ctr">${dgTxt(s.centre||s.titre)}</p>`:''}<div>${(s.fonctions||[]).map(f=>`<div class="rd-fn"><b>${dgTxt(f.t)}</b>${f.d?`<span>${dgTxt(f.d)}</span>`:''}${(f.c||[]).length?`<span>${(f.c||[]).map(x=>dgTxt(typeof x==='string'?x:(x&&x.t)||'')).filter(Boolean).join(' · ')}</span>`:''}</div>`).join('')}</div>`);
+    case 'relationnel': { const g=new Map();
+      for(const l of s.liens||[]){ const key=fold(l.de); if(!g.has(key)) g.set(key, {de:l.de, ls:[]}); g.get(key).ls.push(l); }
+      return box(s.titre, [...g.values()].map(x=>`<div class="rd-lkg"><b>${dgTxt(x.de)}</b>${x.ls.map(l=>`<p class="rd-lkr"><i aria-hidden="true">→</i><span>${l.lien?`<span class="mm-rl">${dgTxt(l.lien)}</span> `:''}<b>${dgTxt(l.vers)}</b></span></p>`).join('')}</div>`).join('')); }
+    case 'comparatif': { const cols=s.colonnes||[], rows=(s.lignes||[]).filter(r=>(r.v||[]).some(v=>String(v||'').trim()));
+      const lb=rows.some(r=>!/^Point \d+$/.test(r.t)); // pas d'étiquettes de ligne inventées
+      if(cols.length<=2 || !lb || (UI.orgTb||new Set()).has(k)) return box(s.titre, `<div class="rd-tbw"><table class="mm-tb"><thead><tr>${lb?'<th scope="col"></th>':''}${cols.map(c=>`<th scope="col">${dgTxt(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${lb?`<th scope="row">${dgTxt(r.t)}</th>`:''}${cols.map((c,i)=>`<td>${dgTxt(String((r.v||[])[i]||'—'))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${cols.length>2?`<p class="small muted" style="margin:0">Fais glisser le tableau vers la gauche pour voir le reste.</p><button class="btn btn-soft" data-act="org-tb" data-k="${esc(k||'')}">Revenir aux blocs</button>`:''}`);
+      return box(s.titre, rows.map(r=>`<div class="rd-cr"><div class="rd-crt">${dgTxt(r.t)}</div>${cols.map((c,i)=>`<div class="rd-cv"><span class="rd-cc">${dgTxt(c)}</span><span>${dgTxt(String((r.v||[])[i]||'—'))}</span></div>`).join('')}</div>`).join('')
+        +`<button class="btn btn-soft" data-act="org-tb" data-k="${esc(k||'')}">Voir le tableau, tout côte à côte</button>`); }
+  }
+  return '';
+}
+function rdObj(id, i, t, cs){ // un objectif : son essentiel, ses organigrammes, le pourquoi
+  if(!cs.length) return `<div class="rd-card"><p class="rd-miss">Cet objectif n'est pas encore traité : sa réponse et son organigramme viendront de Claude.</p>
+    <button class="btn btn-soft" data-act="mq-open" data-id="${id}">Le traiter maintenant</button></div>`;
+  const gen=orgGen(otGen(cs)), why=otWhy(cs);
+  const ess=gen&&gen.length?`<div class="rd-card"><div class="rd-hd"><span class="mm-ty">L'essentiel</span></div><div class="rd-ess">${rdTree(gen)}</div></div>`:'';
+  const schs=otSchs(t, cs).map((x,j)=>rdSch(schView(schKey(id,i,j), x), schKey(id,i,j))).join('');
+  const w=why?`<div class="rd-card"><div class="rd-hd"><span class="mm-ty">Pourquoi</span></div><p class="rd-ess" style="margin:0">${dgTxt(why)}</p></div>`:'';
+  return ess+schs+w;
+}
+function rdBody(id, L, m){
+  const n=L.length, i=Math.max(0, Math.min(n-1, UI.orgI|0)), t=L[i], cs=otSort(m[i]||[]);
+  return `<div class="rd o${i%4}">
+    <div class="rd-nav">
+      <button class="btn btn-soft rd-arw" data-act="org-go" data-d="-1"${i?'':' disabled'} aria-label="Objectif précédent">‹</button>
+      <button class="rd-pos" data-act="org-list" aria-label="Choisir l'objectif"><b>Objectif ${i+1} sur ${n}</b><small>Changer d'objectif</small></button>
+      <button class="btn btn-soft rd-arw" data-act="org-go" data-d="1"${i<n-1?'':' disabled'} aria-label="Objectif suivant">›</button></div>
+    <p class="rd-ob"><span class="mm-k">${i+1}</span><span>${dgTxt(t)}</span></p>
+    ${rdObj(id, i, t, cs)}
+    ${i<n-1?`<button class="btn btn-soft" data-act="org-go" data-d="1">Objectif suivant ›</button>`:''}</div>`;
+}
+function orgListSheet(){ // choisir l'objectif : ce qui est traité, et sous quelle forme
+  const id=UI.orgId, L=chapObjs(id).list, m=otMap(id, L);
+  return sheetTop('Les objectifs')+`<div class="mis-list">${L.map((t,i)=>{ const cs=otSort(m[i]||[]);
+    return `<button class="mis-row" data-act="org-pick" data-i="${i}"${i===(UI.orgI|0)?' aria-current="true"':''}><span class="mm-k">${i+1}</span><span class="mis-line"><span class="t">${esc(t)}</span><span class="d">${cs.length?esc(otSchs(t, cs).map(x=>otTypeName(x.type)).join(' · ')):'pas encore traité'}</span></span></button>`;}).join('')}</div>
+    <button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
+}
 function orgSheet(){ // toute la leçon en carte mentale : rien n'est coupé, on replie les branches, on zoome
   const id=UI.orgId, c=CH[id], top=sheetTop('Organigramme'); if(!c) return top+'<p>Leçon introuvable.</p>';
   const O=chapObjs(id), L=O.list, n=L.length;
+  const MO=orgMode();
   const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2>
-    <p class="small muted" style="margin:0">Toute la leçon sur une carte : chaque objectif, son essentiel, puis son organigramme. Touche une case pour replier ou déplier sa branche ; zoome avec deux doigts ou les boutons.</p></div>`;
+    <p class="small muted" style="margin:0">${MO==='lire'?"Un objectif à la fois : son essentiel, puis son organigramme, déroulés de haut en bas. Rien à zoomer.":"Toute la leçon sur une carte : chaque objectif, son essentiel, puis son organigramme. Touche une case pour replier ou déplier sa branche ; zoome avec deux doigts ou les boutons."}</p>
+    <div class="seg" role="group" aria-label="Affichage de l’organigramme" style="margin-top:6px"><button data-act="org-mode" data-v="lire" aria-pressed="${MO==='lire'}">Lecture</button><button data-act="org-mode" data-v="carte" aria-pressed="${MO==='carte'}">Carte</button></div></div>`;
   if(!n) return top+head+`<section class="panel stack"><p style="margin:0">L'organigramme se fait à partir des objectifs de la leçon : ils ne sont pas encore relevés. Dans « Objectifs traités », Claude les relève dans ton cours.</p><button class="btn btn-primary" data-act="mq-open" data-id="${id}">Objectifs traités</button></section><button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
-  if(!UI.mm||UI.mm.id!==id) UI.mm={id, x:new Set()};
-  const m=otMap(id, L), miss=m.filter(x=>!x.length).length, P=UI.pn&&UI.pn.id===id&&UI.pn.s?UI.pn:null, fo=L.some((t,i)=>UI.mm.x.has('0.'+i));
+  if(!UI.mm||UI.mm.id!==id){ UI.mm={id, x:new Set()}; if(L.length>2 && (!UI.pn||UI.pn.id!==id||UI.pn.focus==null)) L.forEach((t,i)=>UI.mm.x.add('0.'+i)); } // la carte s'ouvre pliée sur les objectifs : lisible sans zoomer, on déplie celui qu'on veut
+  if(UI.orgOf!==id){ UI.orgOf=id; UI.orgI=0; }
+  const M=otMap(id, L);
+  if(MO==='lire') return top+head+rdBody(id, L, M)+`<div class="row"><button class="btn btn-soft" style="flex:1" data-act="mq-open" data-id="${id}">Objectifs traités</button><button class="btn btn-ghost" style="flex:1" data-act="sheet-back">Fermer</button></div>`;
+  const m=M, miss=m.filter(x=>!x.length).length, P=UI.pn&&UI.pn.id===id&&UI.pn.s?UI.pn:null, fo=L.some((t,i)=>UI.mm.x.has('0.'+i));
   return top+head+`<div class="pn-bar" id="pnBar" role="group" aria-label="Zoom de la carte">
       <button class="btn btn-soft pn-zb" data-act="pn-zoom" data-z="-1" aria-label="Dézoomer">−</button>
       <button class="btn btn-soft pn-pct" id="pnPct" data-act="pn-zoom" data-z="1:1" aria-label="Taille réelle">${P?Math.round(P.s*100):100}&nbsp;%</button>

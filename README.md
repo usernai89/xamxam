@@ -65,6 +65,15 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Les organigrammes, enfin lisibles sur téléphone** : la carte s'ouvrait à 15 % de zoom,
+  illisible. Deux affichages désormais, au choix d'une touche, et le choix est retenu :
+  - **Lecture** (par défaut) : un objectif à la fois, déroulé de haut en bas sur toute la largeur.
+    Chaque forme a son dessin — étapes numérotées reliées par un fil, cascade en escalier, cycle
+    avec son retour, arbre à filets, fonctions en colonnes, liens fléchés, comparaison en blocs
+    (ou en tableau côte à côte, au choix). Flèches ‹ › et liste pour passer d'un objectif à l'autre.
+  - **Carte** : la leçon entière, mais pliée sur ses objectifs à l'ouverture — 61 % au lieu de 15 %.
+    Une touche déplie la branche voulue ; le zoom à deux doigts reste là pour qui veut tout voir.
+  Code : `rdSch`, `rdObj`, `rdBody`, `orgListSheet`, `orgMode`, styles `.rd-*`.
 - **Mémoire pleine : les cartes passent avant tout** : quand le téléphone refuse d'enregistrer,
   l'appli allège par étapes — images des cartes, puis texte des documents (il se relit depuis le
   fichier), puis historique ramené à 120 jours — et prévient une fois si rien ne rentre, au lieu
