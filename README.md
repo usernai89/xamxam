@@ -65,6 +65,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Les doublons déjà là, retirés d'un geste** : s'il reste des cartes en double d'avant, une ligne
+  l'annonce sur l'accueil (« 2 cartes en double · Retirer »). On garde celle qui a le plus de
+  passages, les autres vont à la corbeille, et « Annuler » les remet. Code : `dupGroups`, `dupN`,
+  `dupKeep`, `dupClean`, `dupLineHTML`, action `dup-clean`.
 - **Jamais deux fois la même carte** : à l'enregistrement, une question dont l'énoncé existe déjà
   dans la leçon (comparaison insensible à la casse et à la ponctuation) n'est pas recréée, et
   l'appli le dit : « 12 cartes ajoutées · 3 étaient déjà là ». Code : `saveGenerated`.

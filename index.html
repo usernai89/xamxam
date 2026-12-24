@@ -2608,7 +2608,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 128; // à changer avec VERSION dans sw.js
+const APP_VER = 129; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3152,7 +3152,7 @@ function updateDueDot(){ try{ bellSync(); }catch{} const c=counts('all'); const 
 
 // ---------- Vue : Accueil ----------
 function viewHome(){
-  ensureHome(); const xs=xsOf(); if(xs){ const D=xsDay(); return (S.prefs.level?'':levelPickHome())+rushBanner()+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(D)+`<div class="dash">${miniHTML(D)}${bkLineHTML()}${cuLineHTML()}${exdHomeHTML()}</div>`; }
+  ensureHome(); const xs=xsOf(); if(xs){ const D=xsDay(); return (S.prefs.level?'':levelPickHome())+rushBanner()+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(D)+`<div class="dash">${miniHTML(D)}${dupLineHTML()}${bkLineHTML()}${cuLineHTML()}${exdHomeHTML()}</div>`; }
   const p=S.prefs; const h=new Date().getHours();
   const hello=(h<5||h>=18)?'Bonsoir':'Bonjour';
   const who=[capFirst(fmtLong(new Date())), S.prefs.level?LV[myLvl()].id+' · semestre '+semNo(myLvl(),mySem()):''].filter(Boolean).join(' · ');
@@ -6506,6 +6506,7 @@ document.addEventListener('click', async e=>{
     case 'exd-open': openSheet(exdSheet); break;
     case 'sess-resume': sessResume(); break; // la séance laissée en plan reprend où tu en étais
     case 'doc-ocr': docsOcr(d.id, true); break; // tes photos de cours, lues une fois pour toutes
+    case 'dup-clean': dupClean(); break; // la même question deux fois : on en garde une
     case 'off-all': offAll(); break; // tes cours gardés sur le téléphone
     case 'gen-from-doc': { // la leçon ouvre le créateur, déjà réglé sur elle et sur ton cours
       const id=d.id; if(!id) break; UI.sheetStack=[]; paintSheet(); Object.assign(UI.gen, {chap:id, results:null, err:'', types:genTypesFor(id)}); UI.newTab='ai'; UI.tab='new'; lsSet('xamxam.tab','new'); window.scrollTo(0,0); render();
@@ -10285,6 +10286,28 @@ function ocrLineHTML(id){ // des photos ou un PDF scanné, pas encore lus : un b
   const pdf=ds.filter(d=>d.scan===1).length, img=n-pdf;
   const what = pdf&&img ? 'tes '+n+' documents' : pdf ? (pdf>1?'tes '+pdf+' PDF scannés':'ton PDF scanné') : (img>1?'tes '+img+' photos':'ta photo');
   return `<button class="mis-line" data-act="doc-ocr" data-id="${id}"><span>Lire le texte de ${what}<span class="small muted" style="display:block" id="ocrProg">Ensuite : objectifs relevés et cartes faites dessus</span></span><span class="mis-go">Lire</span></button>`;
+}
+// ---------- Les cartes en double : repérées, et retirées si tu le veux ----------
+function dupGroups(){ // même question, même leçon : des cartes créées deux fois
+  const by={};
+  for(const c of Object.values(S.cards)){ if(c.tmp||c.suspended) continue; const k=(c.chap||'')+'|'+preKey(c.front); if(!k.endsWith('|')) (by[k]=by[k]||[]).push(c); }
+  return Object.values(by).filter(g=>g.length>1);
+}
+const dupN = () => dupGroups().reduce((a,g)=>a+g.length-1, 0);
+function dupKeep(g){ // on garde celle qui a le plus travaillé : le plus de passages, puis la plus ancienne
+  return g.slice().sort((a,b)=>((b.srs&&b.srs.reps)||0)-((a.srs&&a.srs.reps)||0) || ((b.srs&&b.srs.ivl)||0)-((a.srs&&a.srs.ivl)||0) || (a.created||0)-(b.created||0))[0];
+}
+function dupLineHTML(){
+  const n=dupN(); if(!n) return '';
+  return `<button class="mis-line" data-act="dup-clean"><span>${n>1?n+' cartes en double':'Une carte en double'}<span class="small muted" style="display:block">La même question deux fois : tu la révises deux fois pour rien</span></span><span class="mis-go">Retirer</span></button>`;
+}
+function dupClean(){
+  const gs=dupGroups(); if(!gs.length){ toast('Aucune carte en double.'); return; }
+  const gone=[];
+  for(const g of gs){ const keep=dupKeep(g); for(const c of g) if(c.id!==keep.id){ gone.push(clone(c)); deleteCard(c.id); } }
+  updateDueDot(); rerender(); if(UI.sheetStack.length) paintSheet(true);
+  toast(plural(gone.length,'carte en double retirée','cartes en double retirées')+' · ta progression est gardée sur celle qui reste.', 6000,
+    ()=>{ for(const c of gone){ S.cards[c.id]=c; delete S.trash[c.id]; } saveLocal(); updateDueDot(); rerender(); if(UI.sheetStack.length) paintSheet(true); toast('Remises comme avant.', 2200); });
 }
 function genLineHTML(id){ // un cours déposé, pas encore de cartes : le chemin direct, depuis TON cours
   if(Object.values(S.cards).some(c=>c.chap===id && !c.tmp)) return '';
