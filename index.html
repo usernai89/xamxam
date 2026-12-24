@@ -301,9 +301,9 @@ mark.filled{background:var(--hl)!important;color:var(--hl-ink)!important;font-we
 .qcm button .k{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--fg);background:transparent;font-weight:700;font-size:0.8125rem}
 .qcm button[aria-pressed=true]{border-color:var(--fg);background:var(--hl-soft)}
 .qcm button[aria-pressed=true] .k{background:var(--fg);color:var(--surface)}
-.qcm button.ok{border-color:var(--good);background:var(--good-soft)}
+.qcm button.ok{border-color:var(--good-ink);background:var(--good-soft)}
 .qcm button.ok .k{background:var(--good);border-color:var(--good);color:var(--surface)}
-.qcm button.ko{border-color:var(--bad);background:var(--bad-soft)}
+.qcm button.ko{border-color:var(--bad-ink);background:var(--bad-soft)}
 .qcm button.ko .k{background:var(--bad);border-color:var(--bad);color:var(--surface)}
 .qcm button.miss{border-style:dashed;border-color:var(--good);background:var(--surface)}
 .qcm button.miss .k{background:transparent;border-color:var(--good);color:var(--good)}
@@ -313,8 +313,8 @@ mark.filled{background:var(--hl)!important;color:var(--hl-ink)!important;font-we
 .grades.two{grid-template-columns:1fr 1fr}
 .grade{border:1.5px solid currentColor;border-radius:var(--r-sm);min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-weight:700;font-size:0.9375rem;padding:4px 2px}
 .grade small{font-size:0.75rem;font-weight:400}
-.g1{background:var(--bad-soft);color:var(--bad)} .g2{background:var(--hard-soft);color:var(--hard)}
-.g3{background:var(--good-soft);color:var(--good)} .g4{background:var(--easy-soft);color:var(--easy)}
+.g1{background:var(--bad-soft);color:var(--bad-ink)} .g2{background:var(--hard-soft);color:var(--hard-ink)}
+.g3{background:var(--good-soft);color:var(--good-ink)} .g4{background:var(--easy-soft);color:var(--easy-ink)}
 .tools{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}
 .anim-flip{animation:flip .34s ease}
 .anim-fade{animation:fade .3s ease}
@@ -334,9 +334,9 @@ mark.filled{background:var(--hl)!important;color:var(--hl-ink)!important;font-we
 .score{font-family:var(--font-display);font-size:3rem;font-weight:700;line-height:1;font-variant-numeric:lining-nums}
 .score small{font-size:1.25rem;color:var(--muted);font-weight:700}
 .verdict{display:inline-flex;align-items:center;font-size:0.75rem;font-weight:700;padding:2px 8px;border-radius:4px;white-space:nowrap}
-.verdict.ok{background:var(--good-soft);color:var(--good)}
-.verdict.ko{background:var(--bad-soft);color:var(--bad)}
-.verdict.todo{background:var(--hard-soft);color:var(--hard)}
+.verdict.ok{background:var(--good-soft);color:var(--good-ink)}
+.verdict.ko{background:var(--bad-soft);color:var(--bad-ink)}
+.verdict.todo{background:var(--hard-soft);color:var(--hard-ink)}
 
 .pl-week{padding-top:4px;padding-bottom:4px}
 .pl-day{display:grid;grid-template-columns:98px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line)}
@@ -347,10 +347,10 @@ mark.filled{background:var(--hl)!important;color:var(--hl-ink)!important;font-we
 .pl-day.rest .pl-date b{color:var(--muted)}
 .pl-items{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-width:0}
 .pl-chip{display:inline-block;max-width:100%;min-height:32px;padding:5px 10px;border-radius:var(--r-sm);border:1px solid var(--line2);background:var(--surface);color:var(--fg);font:inherit;font-size:.875rem;line-height:1.3;text-align:left;cursor:pointer;overflow-wrap:anywhere}
-.pl-chip.done{background:var(--good-soft);border-color:transparent;color:var(--good)}
+.pl-chip.done{background:var(--good-soft);border-color:transparent;color:var(--good-ink)}
 .pl-chip.focus{background:var(--accent2-soft);border-color:transparent;color:var(--accent2);font-weight:700}
 .pl-chip.blanc{background:var(--hl-soft);border-color:var(--hl);color:var(--fg);font-weight:700}
-.pl-chip.weak{background:var(--hard-soft);border-color:transparent;color:var(--hard)}
+.pl-chip.weak{background:var(--hard-soft);border-color:transparent;color:var(--hard-ink)}
 .pl-note{font-size:.8125rem;color:var(--muted)}
 .pl-wk>summary{cursor:pointer;list-style:none}
 .pl-wk>summary::-webkit-details-marker{display:none}
@@ -440,7 +440,7 @@ button.kpi:disabled{opacity:1;cursor:default}
 .ot-d>summary::after{content:"";width:7px;height:7px;margin-top:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg)}
 .ot-d[open]>summary::after{transform:rotate(-135deg);margin-top:10px}
 .ot-n{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--surface2);font-size:.8125rem;font-weight:800;line-height:1}
-.ot-d.ok .ot-n{background:var(--good-soft);color:var(--good)}
+.ot-d.ok .ot-n{background:var(--good-soft);color:var(--good-ink)}
 .ot-a{padding:10px 12px 12px;border-top:1px solid var(--line)}
 .ot-a .lvl-tag{display:none}
 .ot-a .fiche-a{margin-left:0}
@@ -772,9 +772,10 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .flash>.spread:first-child .eyebrow{flex:1 1 auto;min-width:0;font-size:.8125rem}
 .fl-kind{font-size:.8125rem;color:var(--muted);white-space:nowrap}
 .fl-back{display:flex;flex-direction:column;gap:10px;padding:14px 16px;border-radius:18px;background:var(--hl-soft)}
-.fl-lab{margin:0;font-size:.8125rem;font-weight:700;color:var(--muted)}
+.fl-lab{margin:0;font-size:.8125rem;font-weight:700;color:var(--fg);opacity:.72} /* sur fond teinté, le gris passait sous le seuil de lisibilité la nuit */
 .fl-back .hintbox{background:var(--surface)}
 .qcm-ans{padding:12px 14px;border-radius:14px;background:var(--easy-soft);color:var(--fg);font-size:.9375rem}
+.qcm-ans .eyebrow{color:var(--fg);opacity:.72}
 .qcm-ans ul{margin:4px 0 0;padding-left:18px}.qcm-ans li{margin:2px 0;font-weight:600}
 .qcm button{grid-template-columns:30px 1fr auto;border-width:2px;border-color:var(--line);border-radius:14px}
 .qcm button .k{width:30px;height:30px;border-radius:9px}
@@ -815,7 +816,7 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .exr-main{display:flex;flex-direction:column;gap:14px;min-width:0}
 .exr-aside{display:none}
 .exr-btns .btn-line{flex:none;padding:0 14px}
-.qnav .ans{background:var(--easy-soft);border-color:var(--easy-soft);color:var(--easy)}
+.qnav .ans{background:var(--easy-soft);border-color:var(--easy-soft);color:var(--easy-ink)}
 .qnav .cur{background:var(--fg);border-color:var(--fg);color:var(--surface)}
 .qnav .flag{box-shadow:inset 0 0 0 2.5px var(--hl)}
 .qnav .cur.flag{box-shadow:inset 0 0 0 2.5px var(--hl)}
@@ -893,7 +894,7 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .xd-go{background:var(--accent);color:var(--accent-ink);border:0}
 .xd-todo{background:transparent;border:1.5px solid var(--line2);color:var(--fg)}
 .xd-go svg,.xd-todo svg{width:12px;height:12px}
-.xd-ok{display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border-radius:999px;background:var(--good-soft);color:var(--good);font-size:.8125rem;font-weight:800;flex:none}
+.xd-ok{display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border-radius:999px;background:var(--good-soft);color:var(--good-ink);font-size:.8125rem;font-weight:800;flex:none}
 .xd-ok svg{width:13px;height:13px}
 .xh-mix{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:10px}
 .xh-mix.solo{grid-template-columns:minmax(0,1fr)}
@@ -942,8 +943,8 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .auto-bar{display:block;width:120px;height:4px;margin:6px auto 2px;border-radius:999px;background:color-mix(in srgb,var(--good) 25%,transparent);overflow:hidden}
 .auto-bar i{display:block;height:100%;width:100%;background:var(--good);transform-origin:left;animation:autobar 2s linear forwards}
 @keyframes autobar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.verdict.ok{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--good)}
-.verdict.ko{background:color-mix(in srgb,var(--bad) 16%,transparent);color:var(--bad)}
+.verdict.ok{background:color-mix(in srgb,var(--good) 18%,transparent);color:var(--good-ink)}
+.verdict.ko{background:color-mix(in srgb,var(--bad) 16%,transparent);color:var(--bad-ink)}
 .hard-rules{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
 .hard-res.ok{border:2px solid var(--good)!important}
 .hard-res.ko{border:2px solid var(--bad)!important}
@@ -1385,8 +1386,8 @@ button.chip:active,.cal-d:not(:disabled):active,.grade:active,.qcm button:not(:d
 #flash.sw-in{animation:swIn .22s cubic-bezier(.2,.8,.2,1)}
 @keyframes swIn{from{opacity:0;transform:scale(.96) translateY(10px)}to{opacity:1;transform:none}}
 #flash[data-sw]::after{content:attr(data-lab);position:absolute;top:16px;padding:6px 14px;border-radius:999px;border:2px solid currentColor;font-weight:800;font-size:.9375rem;opacity:var(--sw,0);pointer-events:none}
-#flash[data-sw=ok]::after{left:16px;color:var(--good);background:var(--good-soft);transform:rotate(-8deg)}
-#flash[data-sw=ko]::after{right:16px;color:var(--bad);background:var(--bad-soft);transform:rotate(8deg)}
+#flash[data-sw=ok]::after{left:16px;color:var(--good-ink);background:var(--good-soft);transform:rotate(-8deg)}
+#flash[data-sw=ko]::after{right:16px;color:var(--bad-ink);background:var(--bad-soft);transform:rotate(8deg)}
 #flash[data-sw=ok]{box-shadow:0 0 0 calc(var(--sw,0) * 3px) var(--good)}
 #flash[data-sw=ko]{box-shadow:0 0 0 calc(var(--sw,0) * 3px) var(--bad)}
 .sw-tip{margin:8px 0 0;text-align:center;font-size:.8125rem;color:var(--muted)}
@@ -1531,7 +1532,8 @@ a.xs-alt{display:inline-flex;align-items:center}
 [data-skin=nuitg] .ab-date{display:block;margin-right:6px;font-size:.875rem;color:var(--muted);white-space:nowrap}
 [data-skin=nuitg] #abNew{border:1.5px solid var(--line2);margin-left:6px}
 [data-skin=nuitg] h1,[data-skin=nuitg] h2,[data-skin=nuitg] h3{font-weight:800;letter-spacing:-.02em}
-[data-skin=nuitg] .eyebrow{color:var(--accent);font-weight:700}
+[data-skin=nuitg] .eyebrow{color:var(--accent-text);font-weight:700}
+[data-skin=nuitg] .qcm-ans .eyebrow,[data-skin=nuitg] .hintbox .eyebrow,[data-skin=nuitg] .fl-back .eyebrow,[data-skin=nuitg] .rd-card .eyebrow{color:var(--fg)} /* sur une pastille teintée, l'orange ne se lirait pas */
 [data-skin=nuitg] .btn{font-weight:800}
 [data-skin=nuitg] .xs-alt{color:var(--muted);font-weight:600}
 @media (max-width:1099px){
@@ -2043,7 +2045,7 @@ const uid = p => (p||'c') + Date.now().toString(36) + Math.random().toString(36)
 const clone = o => JSON.parse(JSON.stringify(o));
 function dayKey(t=now()){ const d=new Date(t-CUT); return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
 function dayStart(t=now()){ const d=new Date(t-CUT); d.setHours(0,0,0,0); return d.getTime()+CUT; }
-function parseDate(s){ if(!s) return null; const [y,m,d]=s.split('-').map(Number); if(!y||!m||!d) return null; return new Date(y,m-1,d); }
+function parseDate(s){ if(!s || typeof s!=='string') return null; const [y,m,d]=s.split('-').map(Number); if(!y||!m||!d) return null; return new Date(y,m-1,d); }
 function midnight(d){ const x=new Date(d); x.setHours(0,0,0,0); return x; }
 function daysUntil(d){ return Math.round((midnight(d)-midnight(new Date()))/DAY); }
 const fmtD = (d,o) => new Intl.DateTimeFormat('fr-FR',o).format(d);
@@ -2059,7 +2061,14 @@ function fmtIvl(ms){
 }
 function lum(hex){ const h=hex.replace('#',''); const [r,g,b]=[0,2,4].map(i=>parseInt(h.substr(i,2),16)/255).map(c=>c<=.03928?c/12.92:Math.pow((c+.055)/1.055,2.4)); return .2126*r+.7152*g+.0722*b; }
 function mix(a,b,t){ const pa=a.replace('#',''), pb=b.replace('#',''); const o=[0,2,4].map(i=>Math.round(parseInt(pa.substr(i,2),16)*t+parseInt(pb.substr(i,2),16)*(1-t))); return '#'+o.map(v=>pad(v.toString(16))).join(''); }
-function inkFor(hex){ return lum(hex)>0.42?'#14111B':'#FFFFFF'; }
+const ctr=(a,b)=>{ const x=lum(a), y=lum(b); return (Math.max(x,y)+.05)/(Math.min(x,y)+.05); }; // le rapport de lisibilité entre deux couleurs
+function inkFor(hex){ return ctr('#14111B', hex) >= ctr('#FFFFFF', hex) ? '#14111B' : '#FFFFFF'; }
+function fit(c, bg, min){ // rapproche la couleur du noir ou du blanc juste ce qu'il faut pour qu'elle se lise sur son fond
+  if(!c || !bg || ctr(c,bg)>=min) return c;
+  const to = lum(bg)>0.35 ? '#000000' : '#FFFFFF'; let last=c;
+  for(let t=0.08; t<=1.0001; t+=0.08){ last=mix(to, c, t); if(ctr(last,bg)>=min) return last; }
+  return last;
+} // on prend l'encre qui se lit le mieux, pas celle qu'on devine
 function lsGet(k){ try{ return localStorage.getItem(k); }catch{ return null; } }
 function lsSet(k,v){ try{ localStorage.setItem(k,v); return true; }catch{ return false; } }
 let toastTimer, toastUndo=null; // « Annuler » dans le message du bas
@@ -2666,12 +2675,14 @@ function applyTheme(){
   const p=S.prefs, dark=isDark(), th=(THEMES[p.theme]||THEMES.cahier)[dark?'dark':'light'], sem=SEM[dark?'dark':'light'];
   const v={...sem, ...th}, XT=THEMES[p.theme]||THEMES.cahier; const custom=!!p.accent && !XT.style;
   if(custom){ let a=p.accent; if(dark && lum(a)<0.12) a=mix(a,'#FFFFFF',0.55); if(!dark && lum(a)>0.5) a=mix(a,'#000000',0.6); v.accent=a; }
-  v['accent-ink']=(!custom && th.ink) ? th.ink : inkFor(v.accent);
+  v['accent-ink']=(!custom && th.ink && ctr(th.ink, v.accent)>=4.5) ? th.ink : inkFor(v.accent); // une encre de thème qui ne se lit pas est remplacée
   const softT=dark?0.22:0.13;
   v['accent-soft']=mix(v.accent, v.surface, softT); v.a28=mix(v.accent,v.surface,0.28); v.a55=mix(v.accent,v.surface,0.55); v.a78=mix(v.accent,v.surface,0.78); v['accent2-soft']=mix(v.accent2, v.surface, softT);
   for(const k of ['bad','hard','good','easy']) v[k+'-soft']=mix(v[k], v.surface, dark?0.18:0.12);
+  for(const k of ['bad','hard','good','easy']) v[k+'-ink']=fit(v[k], mix(v[k], v.surface, 0.18), 4.9); // l'encre d'un verdict se lit toujours sur sa pastille
   if(!v.line2) v.line2=mix(v.fg, v.surface, dark?0.3:0.32);
-  v.link=custom ? v.accent : (th.link||v.accent);
+  v.link=fit(custom ? v.accent : (th.link||v.accent), v.surface, 4.9); // un lien doit se lire sur le fond des panneaux, même légèrement teintés
+  v['accent-text']=fit(v.accent, v.surface, 4.9);
   // surligneur : jaune dans le thème Cahier, teinte de la couleur principale ailleurs
   if(th.hl){ v['hl-ink']='#1E1C18'; } else { v.hl=mix(v.accent, v.surface, dark?0.4:0.24); v['hl-ink']=v.fg; }
   v['hl-soft']=mix(v.hl, v.surface, dark?0.28:0.38);
@@ -2701,7 +2712,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 151; // à changer avec VERSION dans sw.js
+const APP_VER = 152; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3228,7 +3239,24 @@ const UI = { tab:(lsGet('xamxam.tab')||'home'), progFilter:'all', progQuery:'', 
   newTab:'hand', sheetStack:[] };
 if(!['home','prog','rev','new','me'].includes(UI.tab)) UI.tab='home';
 
-function render(){
+function render(){ // un filet : si un écran ne peut pas se dessiner, on ne laisse jamais l'appli vide
+  try{ renderMain(); SAFE=0; }
+  catch(e){ console.error(e); SAFE++;
+    try{ safeScreen(e); }
+    catch(e2){ const v=document.getElementById('view'); if(v) v.textContent="Cet écran n'a pas pu s'afficher. Ferme puis rouvre l'appli : tes cartes sont intactes."; } }
+}
+let SAFE=0;
+function safeScreen(e){ // l'écran de secours : tes cartes sont là, on te donne de quoi t'en sortir
+  const v=$('#view'); if(!v) return;
+  v.innerHTML=`<section class="panel stack"><h2 style="margin:0">Cet écran n'a pas pu s'afficher</h2>
+    <p style="margin:0">Tes cartes et ta progression sont intactes. Essaie l'une de ces trois choses.</p>
+    <button class="btn btn-primary" data-act="safe-retry">Réessayer</button>
+    <button class="btn btn-soft" data-act="bk-go">Enregistrer ma sauvegarde d'abord</button>
+    <button class="btn btn-ghost" data-act="safe-reset">Remettre l'affichage à zéro</button>
+    <p class="small muted" style="margin:0">« Remettre l'affichage à zéro » ne touche ni tes cartes, ni tes notes, ni ta progression : seulement tes réglages d'affichage.</p>
+    <details><summary class="small muted">Détail technique</summary><p class="small muted" style="word-break:break-word">${esc(String(e&&e.message||e))}</p></details></section>`;
+}
+function renderMain(){
   const v=$('#view');
   const fn={home:viewHome, prog:viewProg, rev:viewRev, new:viewNew, me:viewMe, exam:viewExam}[UI.tab]||viewHome;
   const y=window.scrollY; v.innerHTML=fn(); if(UI.keepScroll){ window.scrollTo(0,y); UI.keepScroll=false; }
@@ -6801,6 +6829,9 @@ document.addEventListener('click', async e=>{
     case 'org-mode': S.prefs.orgMode=d.v==='carte'?'carte':'lire'; savePrefs(); haptic(); paintSheet(); break;
     case 'org-go': { const L=chapObjs(UI.orgId).list; const i=Math.max(0, Math.min(L.length-1, (UI.orgI|0)+(+d.d||0))); if(i===(UI.orgI|0)) break; UI.orgI=i; haptic(); paintSheet(); break; }
     case 'org-list': openSheet(orgListSheet); break;
+    case 'safe-retry': SAFE=0; UI.tab='home'; UI.sheetStack=[]; render(); break;
+    case 'safe-reset': { const keep={t:now(), name:S.prefs.name||'', level:S.prefs.level||'', levelSem:S.prefs.levelSem, exd:{}, org:{}, pre:S.prefs.pre||{}}; // l'affichage repart à neuf, le travail reste
+      S.prefs={...clone(DEFAULT_PREFS), ...keep}; savePrefs(); applyTheme(); SAFE=0; UI.tab='home'; UI.sheetStack=[]; UI.mm=null; UI.pn=null; render(); toast('Affichage remis à zéro. Tes cartes et ta progression n\u2019ont pas bougé.', 5000); break; }
     case 'org-all': UI.orgAll=!UI.orgAll; haptic(); paintSheet(); break;
     case 'org-share': orgShare(UI.orgId, d.i!=null&&d.i!==''?+d.i:null); break;
     case 'org-print': { const q=UI.orgQ, a=UI.orgAll; UI.orgQ=false; UI.orgAll=true; paintSheet(); // on imprime la leçon entière, rien de caché

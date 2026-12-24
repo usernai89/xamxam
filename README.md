@@ -65,6 +65,17 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Tout se lit, dans les douze thèmes, de jour comme de nuit** : chaque texte de l'appli a été
+  mesuré sur son vrai fond, écran par écran, dans les 21 combinaisons thème × mode. Vingt-sept
+  textes passaient sous le seuil de lisibilité — le pire à 2,26 : le « Plan express » de l'accueil
+  s'écrivait en blanc sur violet clair dans quatre thèmes de nuit. Les encres sont maintenant
+  calculées pour se lire sur leur fond au lieu d'être devinées. Code : `inkFor`, `fit`,
+  `applyTheme` (`--good-ink`, `--accent-text`, `link`).
+- **L'appli ne reste jamais sur un écran vide** : si un écran ne peut pas se dessiner, elle affiche
+  un message clair, dit que les cartes sont intactes, et propose Réessayer, enregistrer la
+  sauvegarde, ou remettre l'affichage à zéro — ce dernier ne touche ni les cartes, ni les notes,
+  ni la progression. Cause corrigée au passage : une date d'examen enregistrée sous une forme
+  inattendue bloquait l'accueil à chaque ouverture. Code : `render`, `safeScreen`, `parseDate`.
 - **Les noms de germes ne se coupent plus en deux** : dans une comparaison, la colonne des
   étiquettes était trop étroite et « Pneumocoque » s'écrivait « Pneumo-coque ». Elle est élargie,
   la valeur garde sa place, et seules les étiquettes vraiment longues passent sur deux lignes —
