@@ -60,7 +60,9 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
 - **Hors sémiologie, tout est QCM** : les paquets du cours des matières non sémio sont écrits en
   QCM à 5 propositions (`["m", énoncé, [props], [bonnes], explication]`). L'examen d'abord et
   « QCM de l'appli » servent ces QCM ; les QROC restent à la sémiologie seule.
-  Code : `promoQcms`, `preQuestions`, `qnow-go`. Converties : biochimie (90), botanique (85), mycologie (88).
+  Code : `promoQcms`, `preQuestions`, `qnow-go`. Converties : biochimie (90), botanique (85), mycologie (88), pharmacologie (112). Chaque QCM garde
+  la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
+  cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
 - **Organigrammes : les 8 formes, toujours** : hiérarchique, arborescent, linéaire, circulaire,
   fonctionnel, relationnel, en cascade, comparatif — même pour une liste sans sous-éléments.
   Le ▾ sur l'organigramme ouvre le choix à tout moment. Code : `schAs`, `schFormSheet`.

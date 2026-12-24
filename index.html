@@ -2536,7 +2536,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 112; // à changer avec VERSION dans sw.js
+const APP_VER = 113; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -9733,13 +9733,15 @@ function mqSheet(){
   const nq=lessonQcms(id).length+promoQcms(id).filter(q=>!lessonQcms(id).some(c=>preKey(c.front)===preKey(q.front))).length;
   const s2=isQroc(id)?mqQrocHTML(id, p, n, st, nq):`<section class="panel stack${UI.mqFocus==='qcm'?' mq-hi':''}" id="mqQ"><h3 style="margin:0">2. Tes QCM de la fac</h3>
     <p class="small" style="margin:0">${p.od?'Maintenant, fais':'Ensuite, fais'} les QCM de ta fac sur cette leçon&nbsp;: annales, fascicules, QCM de ta promo.</p>
+    ${nq?`<button class="btn btn-soft" data-act="qnow-go" data-id="${id}">Les QCM du cours · ${plural(nq,'question')}</button>
+      <p class="small muted" style="margin:0">Dans l'appli, tout de suite, rien à préparer.</p>`:''}
     <p class="small" style="margin:0"><strong>${p.qd?'Ton score':'Puis touche ton score'}</strong></p>
     <div class="chips" role="group" aria-label="Ton score aux QCM">${[20,40,60,80,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
     ${p.qd?`<p class="small" style="margin:0"><strong>QCM faits le ${esc(fmtShort(new Date(p.qd)))}${p.qs!=null?' · '+p.qs+'&nbsp;%':''}</strong>${p.qs!=null&&p.qs<60?'. Revois les objectifs où tu as fait des erreurs, puis refais les QCM ratés.':p.qs!=null&&p.qs>=80?'. Bravo !':''}</p>`
      :`<button class="btn-link" data-act="mq-qd">Faits, sans noter de score</button>`}
     ${p.qd&&p.qs!=null&&p.qs<60&&n?`<button class="btn btn-soft" data-act="mq-rev">Revoir mes objectifs traités</button>`:''}
     ${p.qd&&p.qs!=null&&p.qs>=80&&st===2?`<button class="btn btn-soft" data-act="set-status" data-id="${id}" data-s="3">Marquer « Maîtrisé »</button>`:''}
-    <p class="small muted" style="margin:0">Pas de QCM de la fac sur cette leçon&nbsp;? ${nq?`<button class="btn-link" data-act="qnow-go" data-id="${id}">QCM de l'appli (${nq})</button> ou `:''}<button class="btn-link" data-act="qnow-ai" data-id="${id}">QCM préparés par Claude</button></p>
+    <p class="small muted" style="margin:0">Pas de QCM de la fac sur cette leçon&nbsp;? <button class="btn-link" data-act="qnow-ai" data-id="${id}">QCM préparés par Claude</button></p>
    </section>`;
   return top+head+s1+s2+(fl?`<button class="btn ${p.qd?'btn-primary btn-lg':'btn-ghost'}" data-act="flow-next">Continuer ma journée</button>`:`<button class="btn btn-ghost" data-act="sheet-back">${p.qd?'Fermer':'Plus tard'}</button>`);
 }
@@ -9830,6 +9832,23 @@ const preOf = id => (S.prefs.pre||{})[id]||null;
 function preSet(id, v){ const p=S.prefs.pre||(S.prefs.pre={}); if(v) p[id]=v; else delete p[id]; savePrefs(); }
 const preWd = t => new Set(fold(String(t||'')).split(/[^a-z0-9]+/).filter(w=>w.length>=4 && !OBJ_PED.has(w) && !OBJ_STOP.has(w)).map(w=>w.slice(0,6)));
 const preHit = (a, b) => { if(!a.size) return 0; let n=0; for(const w of a) if(b.has(w)) n++; return n/a.size; };
+const QCM_FIX = 2; // monte d'un cran chaque fois que d'autres matières passent en QCM
+async function qcmFix(){ // tes anciennes questions-réponses hors sémio deviennent les QCM du cours, toutes seules
+  if((S.prefs.qcmFix||0) >= QCM_FIX) return 0;
+  const by={};
+  for(const c of Object.values(S.cards)){ if(c.tmp||c.type!=='qa'||!c.chap||!CH[c.chap]||isQroc(c.chap)||!READY[c.chap]) continue; (by[c.chap]=by[c.chap]||[]).push(c); }
+  let n=0;
+  for(const id of Object.keys(by)){
+    try{ await readyLoad(id); }catch{ continue; }
+    const r=READY_DATA[id]; if(!r||!Array.isArray(r.cards)) continue;
+    const map={}; for(const x of r.cards) if(x[0]==='m' && x[5]) map[preKey(String(x[5]))]=x;
+    for(const c of by[id]){ const x=map[preKey(c.front)]; if(!x) continue;
+      c.type='qcm'; c.front=String(x[1]); c.choices=x[2].map(String); c.answer=x[3].slice(); c.back=String(x[4]||c.back); saveCard(c); n++; }
+  }
+  S.prefs.qcmFix=QCM_FIX; savePrefs();
+  if(n){ updateDueDot(); rerender(); toast(n>1?n+' de tes questions-réponses sont devenues des QCM':'Une de tes questions-réponses est devenue un QCM', 4500); }
+  return n;
+}
 const promoQcms = id => { const r=READY_DATA[id]; return r&&Array.isArray(r.cards)?r.cards.filter(x=>Array.isArray(x)&&x[0]==='m'&&x[1]&&Array.isArray(x[2])&&Array.isArray(x[3]))
   .map(x=>({type:'qcm', front:String(x[1]), choices:x[2].map(String), answer:x[3].slice(), back:String(x[4]||'')})):[]; }; // hors sémio : le cours de la promo en QCM
 const promoQrocs = id => { const r=READY_DATA[id]; return r&&Array.isArray(r.cards)?r.cards.filter(x=>Array.isArray(x)&&x[0]==='q'&&x[1]&&x[2]).map(x=>({front:String(x[1]), back:String(x[2])})):[]; };
@@ -10765,7 +10784,7 @@ async function casAiGrade(k){
   if(UI.sheetStack[UI.sheetStack.length-1]===casRunSheet) paintSheet(true);
 }
 // ---------- Démarrage ----------
-loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); synSweep(); triSweep(); applyTheme(); updateDueDot(); render();
+loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); synSweep(); triSweep(); setTimeout(()=>{ qcmFix().catch(()=>{}); }, 1500); applyTheme(); updateDueDot(); render();
 cloudInit(); aiInit();
 if(PWA){ handleSharedLaunch(); setTimeout(()=>gsSync(false), 1500); window.addEventListener('online', ()=>gsSync(false));
   document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible'){ if(now()-GS.last>2*MIN) gsSync(false); else gsCheck(); } else if(document.visibilityState==='hidden'){ clearTimeout(GS.timer); gsSync(false); } });
