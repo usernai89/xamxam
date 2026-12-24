@@ -65,6 +65,12 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Chercher dans tes notes, tes objectifs et tes documents** : la recherche globale fouille aussi
+  ce que tu as écrit (extrait centré sur le mot), les objectifs relevés de chaque leçon et le nom de
+  tes fichiers déposés, en plus des cours, cartes, syndromes, triades et annales. Code : `gsResults`.
+- **La sauvegarde rappelée au bon moment** : sans sauvegarde en ligne, dès 80 cartes et après
+  3 semaines sans copie, une ligne discrète sur l'accueil propose « Sauvegarder » (une fois par
+  jour, jamais plus). Code : `bkLineHTML`, action `bk-go`.
 - **La séance interrompue se reprend** : à chaque carte, l'appli garde ce qui reste (jusqu'à 14 h).
   Le téléphone sonne, tu fermes, tu reviens : « Reprendre ta séance · 14 cartes » est en tête du
   programme du jour, avec ton compte de départ. Fermer la séance efface la reprise ; les QCM du

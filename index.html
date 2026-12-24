@@ -1920,7 +1920,7 @@ const FONTS = {
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
 const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', cas:'Cas cliniques', img:"Analyse d'images", edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
-const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, cu:null, cuOff:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
+const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, cu:null, cuOff:'', bkSeen:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
 
@@ -2510,6 +2510,11 @@ function gsResults(){
   const cz=CASES.filter(x=>hit(x.n+' '+x.sys+' '+x.s.map(st=>st.d+' '+st.a).join(' '))).slice(0,10); if(cz.length) out.push(['Cas cliniques', cz.map(x=>row('cas-start',x.id,I.stetho||I.exam,x.n,x.sys))]);
   const sz=SCHEMAS.filter(x=>hit(x.n+' '+x.m.map(m=>m[2]).join(' '))); if(sz.length) out.push(["Analyse d'images", sz.map(x=>row('sch-start',x.id,I.img||I.exam,x.n,x.m.map(m=>m[2]).join(' · ')))]);
   const cs=Object.values(S.cards).filter(c=>hit(String(c.front)+' '+String(c.back))).slice(0,20); if(cs.length) out.push(['Mes cartes', cs.map(c=>row('gs-card',c.id,I.cards,plain(c.front).slice(0,90),CH[c.chap]?CH[c.chap].title:''))]);
+  const around=(t,n)=>{ const f=fold(t), k=f.indexOf(q); if(k<0) return String(t).slice(0,n); const a0=Math.max(0,k-30); return (a0?'… ':'')+String(t).slice(a0, a0+n).replace(/\s+/g,' ').trim()+'…'; };
+  const nt=Object.entries(S.notes).filter(([id,x])=>CH[id]&&x&&x.text&&hit(x.text)).slice(0,15); if(nt.length) out.push(['Mes notes', nt.map(([id,x])=>row('chap',id,I.book,CH[id].title, around(plain(x.text),90)))]);
+  const ob=Object.entries(S.progress).filter(([id,x])=>CH[id]&&x&&Array.isArray(x.ob)&&x.ob.some(o=>hit(String(o)))).slice(0,15);
+  if(ob.length) out.push(['Objectifs', ob.map(([id,x])=>row('chap',id,I.book,CH[id].title, String(x.ob.find(o=>hit(String(o)))||'').slice(0,90)))]);
+  const dc=Object.values(S.docs).filter(d=>d&&hit(String(d.name||''))).slice(0,15); if(dc.length) out.push(['Mes documents', dc.map(d=>row('doc-open',d.id,I.book,d.name,(CH[d.chap]||{}).title||''))]);
   return out.length?out.map(([h,items])=>`<h3 class="syn-sys">${h} <span class="small muted">· ${items.length}</span></h3><div class="menu">${items.join('')}</div>`).join(''):'<p class="muted">Rien trouvé. Essaie un autre mot.</p>';
 }
 function gsSheet(){ return sheetTop('Chercher partout')+`<div class="search">${I.search}<input type="search" id="gsQ" placeholder="Ex. drépanocytose, Charcot, ictère…" value="${esc(GSR.q)}" data-input="gs-q" aria-label="Chercher dans tout XamXam"></div><div id="gsRes" class="stack">${gsResults()}</div>`; }
@@ -2603,7 +2608,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 121; // à changer avec VERSION dans sw.js
+const APP_VER = 122; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3147,7 +3152,7 @@ function updateDueDot(){ try{ bellSync(); }catch{} const c=counts('all'); const 
 
 // ---------- Vue : Accueil ----------
 function viewHome(){
-  ensureHome(); const xs=xsOf(); if(xs){ const D=xsDay(); return (S.prefs.level?'':levelPickHome())+rushBanner()+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(D)+`<div class="dash">${miniHTML(D)}${cuLineHTML()}${exdHomeHTML()}</div>`; }
+  ensureHome(); const xs=xsOf(); if(xs){ const D=xsDay(); return (S.prefs.level?'':levelPickHome())+rushBanner()+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(D)+`<div class="dash">${miniHTML(D)}${bkLineHTML()}${cuLineHTML()}${exdHomeHTML()}</div>`; }
   const p=S.prefs; const h=new Date().getHours();
   const hello=(h<5||h>=18)?'Bonsoir':'Bonjour';
   const who=[capFirst(fmtLong(new Date())), S.prefs.level?LV[myLvl()].id+' · semestre '+semNo(myLvl(),mySem()):''].filter(Boolean).join(' · ');
@@ -6492,6 +6497,7 @@ document.addEventListener('click', async e=>{
     case 'plan-open': openSheet(planSheet); break;
     case 'exd-open': openSheet(exdSheet); break;
     case 'sess-resume': sessResume(); break; // la séance laissée en plan reprend où tu en étais
+    case 'bk-go': { S.prefs.bkSeen=dayKey(); savePrefs(); exportJSON(); rerender(); break; } // la sauvegarde, en un geste
     case 'mis-open': UI.misMod=d.mod||''; openSheet(misSheet); break; // les cours que je n'ai pas encore déposés
     case 'cu-off': { S.prefs.cuOff='1'; delete S.prefs.cu; savePrefs(); updateDueDot(); rerender(); if(UI.sheetStack.length) paintSheet(true); toast('Tout t\u2019est montré d\u2019un coup.', 4000, ()=>{ S.prefs.cuOff=''; savePrefs(); cuSweep(); }); break; }
     case 'exd-clear': { exdSet(d.mod, ''); toast('Matière rangée'); paintSheet(true); rerender(); break; }
@@ -10154,6 +10160,14 @@ function exdSweep(){ // le lendemain de l'épreuve, la matière se range d'elle-
   toast(names.join(' et ')+(names.length>1?' : examens passés, matières rangées.':' : examen passé, matière rangée.')+suite, 7000,
     ()=>{ const e2=exdAll(), P2=exdPast(); for(const k in old){ e2[k]=old[k]; delete P2[k]; } savePrefs(); rerender(); if(UI.sheetStack.length) paintSheet(true); toast('Remise comme avant.', 2200); });
   return names.length;
+}
+function bkLineHTML(){ // la sauvegarde : rappelée quand il y a vraiment de quoi perdre, jamais plus
+  if(W.status==='ok') return '';                                   // la sauvegarde en ligne fait déjà le travail
+  const n=Object.keys(S.cards).length; if(n<80) return '';
+  const last=+S.prefs.lastExport||0, days=last?Math.floor((now()-last)/DAY):null;
+  if(days!=null && days<21) return '';
+  if(dayKey()===String(S.prefs.bkSeen||'')) return '';             // une fois par jour, pas plus
+  return `<button class="mis-line" data-act="bk-go"><span>${last?'Dernière sauvegarde il y a '+plural(days,'jour'):'Aucune sauvegarde de tes '+n+' cartes'}<span class="small muted" style="display:block">Un fichier sur ton téléphone, en un geste</span></span><span class="mis-go">Sauvegarder</span></button>`;
 }
 function exdAnHTML(mod){ // les annales de la matière : ce qui tombe vraiment, et ta meilleure note
   const an=modExams(mod).filter(e=>e.kind!=='blanc' && (e.items||[]).length);
