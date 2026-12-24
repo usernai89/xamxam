@@ -65,6 +65,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Déposer plusieurs cours d'un coup** : dans « Les cours qui manquent », un bouton prend jusqu'à
+  40 fichiers, propose une leçon par fichier d'après son nom (pluriels compris), laisse corriger au
+  menu déroulant, puis range tout et relève les objectifs de chacun. Ce qui n'a pas trouvé de leçon
+  reste à l'écran. Code : `bulkStart`, `bulkSheet`, `bulkGo`, actions `bulk-add` / `bulk-go` /
+  `bulk-cancel`, entrée `bulk-chap`.
 - **Partage : la matière devinée ne part plus à côté** : « semio respiratoire dyspnee » proposait
   « Virus respiratoire syncytial » (bactério-viro). Quand le nom du fichier nomme une matière, la
   leçon est cherchée dans cette matière ; à égalité entre deux matières (sémio médicale et

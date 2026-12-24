@@ -1564,6 +1564,7 @@ x-nw{white-space:nowrap}
 <div id="toast" role="status" hidden></div>
 <input type="file" id="fileImg" accept="image/*" hidden>
 <input type="file" id="fileAny" multiple hidden>
+<input type="file" id="fileBulk" multiple hidden>
 <input type="file" id="fileDoc" accept=".pdf,.docx,.pptx,.txt,.md,.doc,.ppt,application/pdf,text/plain,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.openxmlformats-officedocument.presentationml.presentation" hidden>
 <input type="file" id="fileJson" accept=".json,application/json,text/plain" hidden>
 
@@ -2611,7 +2612,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 139; // à changer avec VERSION dans sw.js
+const APP_VER = 140; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -4707,6 +4708,41 @@ function misLineHTML(modId){ // la ligne qui le dit, là où tu regardes déjà
   const tot=modId?modChaps(MODS[modId]).length:modsOf(myLvl(),mySem()).reduce((a,m)=>a+modChaps(m).length,0);
   return `<button class="mis-line" data-act="mis-open"${modId?` data-mod="${modId}"`:''}><span>Tes cours : <b>${tot-n} déposé${tot-n>1?'s':''} sur ${tot}</b><span class="small muted"> · ${n} à déposer</span></span><span class="mis-go">Voir</span></button>`;
 }
+// ---------- Déposer plusieurs cours d'un coup : l'appli les range, tu corriges ----------
+let BULK=null; // {rows:[{f, chap, name, kind}], busy}
+function bulkStart(files){
+  const fs=Array.from(files||[]).slice(0,40); if(!fs.length) return;
+  BULK={rows:fs.map(f=>{ const g=shGuess(String(f.name||'').replace(/\.[a-z0-9]+$/i,'')); return {f, name:f.name||'Fichier', kind:fileKind(f.name, f.type), chap:g.chap||'', mod:g.mod||(g.chap?CH[g.chap].mod:'')}; }), busy:false};
+  UI.sheetStack=[]; openSheet(bulkSheet);
+}
+function bulkSheet(){
+  const B=BULK; if(!B||!B.rows.length) return sheetTop('Ranger mes cours')+'<p>Rien à ranger.</p>';
+  const mods=modsOf(myLvl(), mySem(), true);
+  const n=B.rows.filter(r=>r.chap).length;
+  const row=(r,i)=>`<div class="mis-row"><span class="mis-t" style="flex-direction:column;align-items:flex-start;gap:2px">
+     <b style="word-break:break-word">${esc(r.name)}</b>
+     <select data-input="bulk-chap" data-i="${i}" style="max-width:100%">
+       <option value="">À quelle leçon ?</option>
+       ${mods.map(m=>`<optgroup label="${esc(m.short||m.name)}">${modChaps(m).map(c=>`<option value="${c.id}" ${r.chap===c.id?'selected':''}>${esc(c.title)}</option>`).join('')}</optgroup>`).join('')}
+     </select></span></div>`;
+  return sheetTop('Ranger mes cours')+`<section class="panel stack">
+    <p style="margin:0">${plural(B.rows.length,'fichier')} · <strong>${n} rangé${n>1?'s':''} tout seul${n>1?'s':''}</strong> d'après son nom. Corrige ce qui ne va pas, puis valide : l'appli relèvera les objectifs de chacun.</p>
+    <div class="mis-list">${B.rows.map(row).join('')}</div>
+    <button class="btn btn-primary btn-lg" data-act="bulk-go"${B.busy?' disabled':''}>${B.busy?'Je range…':'Ranger '+(n?plural(n,'cours','cours'):'')}</button>
+    <button class="btn btn-ghost" data-act="bulk-cancel">Annuler</button></section>`;
+}
+async function bulkGo(){
+  const B=BULK; if(!B||B.busy) return; const todo=B.rows.filter(r=>r.chap&&CH[r.chap]);
+  if(!todo.length){ toast('Choisis au moins une leçon.'); return; }
+  B.busy=true; paintSheet(true);
+  const by={}; for(const r of todo) (by[r.chap]=by[r.chap]||[]).push(r.f);
+  for(const [chap, fs] of Object.entries(by)){ try{ await addDocs(chap, fs); }catch{} }
+  const left=B.rows.filter(r=>!r.chap||!CH[r.chap]);
+  BULK=left.length?{rows:left, busy:false}:null;
+  if(BULK) paintSheet(true); else { UI.sheetStack=[]; paintSheet(); } // ce qui reste sans leçon ne disparaît pas de l'écran
+  rerender();
+  toast(plural(todo.length,'cours rangé','cours rangés')+' dans '+plural(Object.keys(by).length,'leçon')+(left.length?' · '+plural(left.length,'fichier')+' sans leçon':''), 4200);
+}
 function misSheet(){
   const mod=UI.misMod||'', m=mod?MODS[mod]:null, L=misList(mod), dc=docMap();
   const top=sheetTop('Les cours qui manquent'+(m?' · '+(m.short||m.name):''));
@@ -4717,7 +4753,7 @@ function misSheet(){
   return top+`<p class="small muted">Dépose ton cours (PDF, Word, photos) et l'appli relève les objectifs toute seule. Tu peux aussi l'envoyer depuis une autre appli : Partager, puis XamXam.</p>
    ${hot.length?`<div class="section-title" style="margin:0"><h3>À déposer en premier</h3><span class="small muted">${hot.length}</span></div><div class="mis-list">${hot.map(row).join('')}</div>`:''}
    ${rest.length?`<div class="section-title" style="margin:0"><h3>${hot.length?'Le reste':'À déposer'}</h3><span class="small muted">${rest.length}</span></div><div class="mis-list">${rest.map(row).join('')}</div>`:''}
-   <button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
+   <div class="row"><button class="btn btn-soft" data-act="bulk-add">Déposer plusieurs cours d'un coup</button><button class="btn btn-ghost" data-act="sheet-back">Fermer</button></div>`;
 }
 function docsSection(id){
   const list=chapDocs(id);
@@ -5174,7 +5210,7 @@ const SH_HOW=[
   ['qcm', 'QCM ou QROC de la fac', "Annale, fascicule, TD : les questions deviennent des cartes, avec le corrigé s'il y en a un."]];
 const shKind = f => fileKind(f.name, f.type);
 function shGuess(src){ // la leçon (sinon la matière) dont les mots rares sont dans le nom du fichier ou le début du texte
-  const W=x=>[...new Set(fold(x).replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w.length>=3))], got=new Set(W(src)); if(!got.size) return {};
+  const W=x=>[...new Set(fold(x).replace(/[^a-z0-9]+/g,' ').split(' ').filter(w=>w.length>=3).map(w=>w.length>=5?w.replace(/[sx]$/,''):w))], got=new Set(W(src)); if(!got.size) return {}; // « amibiases » et « amibiase », c'est pareil
   const pick=(items, words)=>{ const df={}, ws=items.map(x=>{ const w=words(x); w.forEach(t=>df[t]=(df[t]||0)+1); return w; }); let b=-1, bs=0, s2=0;
     items.forEach((x,i)=>{ const sc=ws[i].filter(t=>got.has(t)).reduce((a,t)=>a+Math.log(1+items.length/df[t]),0); if(sc>bs){ s2=bs; bs=sc; b=i; } else if(sc>s2) s2=sc; });
     return b>=0 && bs>s2 && bs>=Math.log(1+items.length/3)?items[b]:null; };
@@ -6526,6 +6562,9 @@ document.addEventListener('click', async e=>{
     case 'sess-resume': sessResume(); break; // la séance laissée en plan reprend où tu en étais
     case 'doc-ocr': docsOcr(d.id, true); break; // tes photos de cours, lues une fois pour toutes
     case 'dup-clean': dupClean(); break; // la même question deux fois : on en garde une
+    case 'bulk-add': $('#fileBulk').click(); break; // plusieurs cours d'un coup
+    case 'bulk-go': bulkGo(); break;
+    case 'bulk-cancel': BULK=null; UI.sheetStack=[]; paintSheet(); rerender(); break;
     case 'exd-ics': icsGo(); break; // tes épreuves dans l'agenda du téléphone, avec rappels
     case 'wk-open': S.prefs.wkSeen=dayKey(); savePrefs(); openSheet(weekSheet); rerender(); break; // le point de la semaine
     case 'docs-all': openSheet(docsAllSheet); break; // tous tes documents, les plus lourds d'abord
@@ -7003,12 +7042,14 @@ document.addEventListener('change', async e=>{
     return;
   }
   if(el.id==='fileAny'){ const fs=Array.from(el.files||[]); el.value=''; if(fs.length) addDocs(UI.docChap, fs); return; }
+  if(el.id==='fileBulk'){ const fs=Array.from(el.files||[]); el.value=''; if(fs.length) bulkStart(fs); return; } // plusieurs cours : l'appli propose une leçon par fichier
   if(el.id==='fileDoc'){ const f=el.files&&el.files[0]; el.value=''; if(f) readDocFile(f); return; }
   if(el.id==='fileJson'){ const f=el.files&&el.files[0]; el.value=''; if(!f) return; const text=await f.text(); if(UI.tab==='new' && !/"app"\s*:\s*"xamxam"/.test(text)){ UI.impText=text; UI.newTab='hand'; rerender(); toast('Ce fichier contient des cartes : vérifie-les puis ajoute-les.', 3600); return; } importBackup(text); return; }
   if(!k) return;
   switch(k){
     case 'tri-sys': UI.tri.sys=el.value; UI.triOpen=null; paintSheet(true); break;
     case 'exa-sys': UI.exa.sys=el.value; UI.exaOpen=null; paintSheet(true); break;
+    case 'bulk-chap': { const r=BULK&&BULK.rows[+el.dataset.i]; if(r){ r.chap=el.value; r.mod=CH[r.chap]?CH[r.chap].mod:''; paintSheet(true); } break; }
     case 'ans-text': if(SESS&&SESS.cur) SESS.cur.text=el.value; break;
     case 'bl-scope': UI.bl.scope=el.value; paintSheet(true); break;
     case 'bl-n': UI.bl.n=+el.value; paintSheet(true); break;
