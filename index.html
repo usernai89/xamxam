@@ -2603,7 +2603,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 119; // à changer avec VERSION dans sw.js
+const APP_VER = 120; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -10118,6 +10118,12 @@ function exdSweep(){ // le lendemain de l'épreuve, la matière se range d'elle-
     ()=>{ const e2=exdAll(), P2=exdPast(); for(const k in old){ e2[k]=old[k]; delete P2[k]; } savePrefs(); rerender(); if(UI.sheetStack.length) paintSheet(true); toast('Remise comme avant.', 2200); });
   return names.length;
 }
+function exdAnHTML(mod){ // les annales de la matière : ce qui tombe vraiment, et ta meilleure note
+  const an=modExams(mod).filter(e=>e.kind!=='blanc' && (e.items||[]).length);
+  if(!an.length) return `<button class="mis-line" data-act="exam-new" data-mod="${mod}"><span>Pas encore d'annale<span class="small muted" style="display:block">Les épreuves des années passées</span></span><span class="mis-go">Ajouter</span></button>`;
+  const best=an.map(bestScore).reduce((a,b)=>Math.max(a,b), -1);
+  return `<button class="mis-line" data-act="exam-open" data-id="${an[0].id}"><span>${plural(an.length,'annale')}<span class="small muted" style="display:block">${esc(an[0].title)}${best>=0?' · ta meilleure note : '+fmt20(best):' · jamais faite'}</span></span><span class="mis-go">${best>=0?'Refaire':'Faire'}</span></button>`;
+}
 function exdPastHTML(){ // ce qui est derrière toi, en une ligne : tu vois que c'est fait, ça ne te prend plus de place
   const P=exdPast(), ks=Object.keys(P).filter(k=>MODS[k]).sort((a,b)=>(P[b].t||0)-(P[a].t||0));
   if(!ks.length) return '';
@@ -10329,11 +10335,14 @@ function rushBlocks(x){ // ce qu'il faut faire, dans l'ordre de ce que ça rappo
     s:plural(ref,'question')+' de tes fiches'+(hot?" : le meilleur rapport temps-points":''), min:rushMins(Math.min(ref,25)), b:'Les revoir',
     act:`data-act="rush-go" data-k="ref" data-mod="${mod}"`});
   const an=modExams(x.m.id).filter(e=>e.kind!=='blanc' && (e.items||[]).length);
-  if(an.length && x.days>=2) out.push({k:'annale', t:'L\'épreuve des années passées', s:esc(an[0].title)+' · '+plural(an[0].items.length,'question'), min:Math.max(10, an[0].items.length*2), b:'La refaire',
-    act:`data-act="exam-open" data-id="${an[0].id}"`});
+  if(an.length && x.days>=2){ const bs=bestScore(an[0]);
+    out.push({k:'annale', t:'L\'épreuve des années passées', s:esc(an[0].title)+' · '+plural(an[0].items.length,'question')+(bs>=0?' · ta meilleure note : '+fmt20(bs):''), min:Math.max(10, an[0].items.length*2), b:bs>=0?'La refaire':'La faire',
+      act:`data-act="exam-open" data-id="${an[0].id}"`}); }
+  if(!an.length && x.days>=1) out.push({k:'annale0', t:"L'épreuve des années passées", s:"Tu ne l'as pas encore mise dans l'appli : c'est le meilleur aperçu de ce qui tombe",
+    min:5, b:'Ajouter une annale', act:`data-act="exam-new" data-mod="${mod}"`}); // au dernier moment, c'est elle qui rapporte le plus
   if(x.days>=2 && !hot && (c.rev+c.nw+c.lrn+hard)>=20) out.push({k:'blanc', t:'Un examen blanc', s:'En conditions : chronomètre, note sur 20, résultats par leçon', min:35, b:'Le lancer',
     act:`data-act="bl-open"`});
-  const ord = calm ? ['relire','err','hard','ref','seed','due'] : hot ? ['err','ref','seed','new','due','todo','hard','annale'] : ['err','due','todo','new','hard','ref','seed','annale','blanc'];
+  const ord = calm ? ['relire','err','hard','ref','seed','due'] : hot ? ['err','ref','seed','annale','annale0','new','due','todo','hard'] : ['err','due','todo','new','hard','ref','seed','annale','annale0','blanc'];
   if(calm) out=out.filter(b=>ord.includes(b.k));
   return out.sort((a,b)=>ord.indexOf(a.k)-ord.indexOf(b.k));
 }
@@ -10383,6 +10392,8 @@ function exdSheet(){
     ${exdBar(x)}
     <p class="small" style="margin:0">${x.learned} leçon${x.learned>1?'s':''} apprise${x.learned>1?'s':''} sur ${x.tot}${x.seen>x.learned?` · ${x.seen-x.learned} vue${x.seen-x.learned>1?'s':''} en cours`:''}${x.date?' · '+esc(EXD_LBL[x.state]||''):''}</p>
     ${(!x.date&&exdPast()[x.mod])?`<p class="small muted" style="margin:0">Épreuve passée le ${esc(fmtShort(parseDate(exdPast()[x.mod].d)).replace(/\.$/,''))} : rangée toute seule. Remets une date s'il y a un rattrapage.</p>`:''}
+    ${exdAnHTML(x.mod)}
+    ${misLineHTML(x.mod)}
     ${x.date&&x.days>=0?`<div class="row"><button class="btn btn-soft" data-act="rush-open" data-mod="${x.mod}">Plan express</button><button class="btn btn-ghost" data-act="mod-open" data-id="${x.mod}">Voir les leçons</button></div>`:''}</section>`).join('');
   return sheetTop('Mes examens')+`<p class="small muted">Une date par épreuve. L'appli s'en sert pour te dire chaque jour si tu es dans les temps, et pour te sortir un plan express dès que l'examen est à moins de ${RUSH_SOON} jours.</p>`+f+
     `<p class="small muted">La date la plus proche sert aussi à ton programme de révision.</p><button class="btn btn-soft" data-act="plan-open">Mon programme de révision</button>`;
