@@ -65,6 +65,9 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **« Va chercher ton cours » n'est jamais la première chose à faire** : quand la leçon en tête des
+  tâches n'a ni cours déposé ni objectifs, elle cède la première place aux cartes du jour (qui se
+  font tout de suite, sur le téléphone) et passe en deuxième. Code : `xsDay` (`T0`).
 - **Une seule ligne d'entretien à la fois** : rattrapage du retard, sauvegarde, doublons — l'accueil
   n'en montre qu'une, la plus urgente, jamais trois l'une sous l'autre. Code : `careLineHTML`.
 - **Les doublons déjà là, retirés d'un geste** : s'il reste des cartes en double d'avant, une ligne

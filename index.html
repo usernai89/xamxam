@@ -2608,7 +2608,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 130; // à changer avec VERSION dans sw.js
+const APP_VER = 131; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3258,9 +3258,10 @@ function xsDay(){ // ce qui est fait aujourd'hui, ce qu'il faut faire maintenant
     else if((p.od||0)>=t0) done.push({t:'Objectifs appris · '+CH[id].title}); }
   if(td.r && !n) done.push({t:'Cartes du jour', s:plural(td.r,'carte révisée','cartes révisées')});
   const RS=sessSaved(); // une séance interrompue passe avant tout : tu reprends où tu étais
-  let cur=RS?xsResume(RS):T[0]?xsNow(T[0]):n?xsNowOf(xsCards(c,n)):E.length?xsNowOf(xsErr(E)):L.length?xsNowOf(xsLearn(L)):null;
-  if(RS && T[0]) next.push(xsMqRow(T[0]));
-  if(T[0] && mqState(T[0])===0 && chapObjs(T[0]).list.length) next.push(xsStep2(T[0]));
+  const T0=T[0] && !otHas(T[0]) && !chapObjs(T[0]).list.length ? null : T[0]; // « va chercher ton cours » n'est jamais la première chose à faire : ça, c'est quand tu as le fichier sous la main
+  let cur=RS?xsResume(RS):T0?xsNow(T0):n?xsNowOf(xsCards(c,n)):E.length?xsNowOf(xsErr(E)):L.length?xsNowOf(xsLearn(L)):null;
+  if((RS||!T0) && T[0]) next.push(xsMqRow(T[0]));
+  if(T0 && mqState(T0)===0 && chapObjs(T0).list.length) next.push(xsStep2(T0));
   T.slice(1,3).forEach(id=>next.push(xsMqRow(id)));
   if(n && (!cur||cur.k!=='cards')) next.push(xsCards(c,n));
   if(E.length && (!cur||cur.k!=='err')) next.push(xsErr(E));
