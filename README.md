@@ -65,6 +65,12 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Audit des 1 921 cartes du cours** : 10 QCM avaient leurs 5 propositions vraies (on cochait tout
+  et c'était juste). Pour chacun, la proposition la moins distinctive a été remplacée par son
+  contraire, tiré du cours, et l'information est passée dans l'explication. `qcmSync` (version
+  `QCM_SYNC`) corrige au démarrage les cartes déjà créées — uniquement celles dont toutes les
+  propositions étaient cochées — en gardant leur progression. Aucune autre anomalie dans les
+  117 paquets (990 QCM, 905 QROC, 26 textes à trous).
 - **Les photos et les PDF scannés deviennent du texte** : une leçon où des photos sont déposées,
   ou un PDF sans texte (repéré automatiquement, `scan:1`), propose « Lire le texte de tes photos /
   de ton PDF scanné ». La reconnaissance se fait sur le téléphone (Tesseract, lib locale), le texte

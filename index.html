@@ -1920,7 +1920,7 @@ const FONTS = {
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
 const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', cas:'Cas cliniques', img:"Analyse d'images", edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
-const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, cu:null, cuOff:'', bkSeen:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
+const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, cu:null, cuOff:'', bkSeen:'', qcmSync:0, theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
 
@@ -2608,7 +2608,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 126; // à changer avec VERSION dans sw.js
+const APP_VER = 127; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6503,7 +6503,7 @@ document.addEventListener('click', async e=>{
     case 'doc-ocr': docsOcr(d.id, true); break; // tes photos de cours, lues une fois pour toutes
     case 'off-all': offAll(); break; // tes cours gardés sur le téléphone
     case 'gen-from-doc': { // la leçon ouvre le créateur, déjà réglé sur elle et sur ton cours
-      const id=d.id; if(!id) break; UI.sheetStack=[]; paintSheet(); Object.assign(UI.gen, {chap:id, results:null, err:''}); UI.newTab='ai'; UI.tab='new'; lsSet('xamxam.tab','new'); window.scrollTo(0,0); render();
+      const id=d.id; if(!id) break; UI.sheetStack=[]; paintSheet(); Object.assign(UI.gen, {chap:id, results:null, err:'', types:genTypesFor(id)}); UI.newTab='ai'; UI.tab='new'; lsSet('xamxam.tab','new'); window.scrollTo(0,0); render();
       setTimeout(()=>{ const b=document.querySelector('[data-act="gen-load-doc"]'); if(b) b.click(); }, 60); break; }
     case 'bk-go': { S.prefs.bkSeen=dayKey(); savePrefs(); exportJSON(); rerender(); break; } // la sauvegarde, en un geste
     case 'mis-open': UI.misMod=d.mod||''; openSheet(misSheet); break; // les cours que je n'ai pas encore déposés
@@ -10045,6 +10045,28 @@ function preSet(id, v){ const p=S.prefs.pre||(S.prefs.pre={}); if(v) p[id]=v; el
 const preWd = t => new Set(fold(String(t||'')).split(/[^a-z0-9]+/).filter(w=>w.length>=4 && !OBJ_PED.has(w) && !OBJ_STOP.has(w)).map(w=>w.slice(0,6)));
 const preHit = (a, b) => { if(!a.size) return 0; let n=0; for(const w of a) if(b.has(w)) n++; return n/a.size; };
 const QCM_FIX = 4; // monte d'un cran chaque fois que d'autres matières passent en QCM
+const QCM_SYNC = 1; // monte d'un cran quand un QCM du cours est corrigé : la correction arrive toute seule
+async function qcmSync(){ // un QCM dont toutes les propositions étaient vraies : le cours l'a corrigé, tes cartes suivent
+  if((S.prefs.qcmSync||0) >= QCM_SYNC) return 0;
+  const by={};
+  for(const c of Object.values(S.cards)){
+    if(c.tmp || c.type!=='qcm' || !c.chap || !CH[c.chap] || !READY[c.chap]) continue;
+    const ch=(c.choices||[]).length, an=(c.answer||[]).length;
+    if(ch<2 || an!==ch) continue; // seules les cartes « tout est vrai » sont reprises
+    (by[c.chap]=by[c.chap]||[]).push(c);
+  }
+  let n=0;
+  for(const id of Object.keys(by)){
+    try{ await readyLoad(id); }catch{ continue; }
+    const r=READY_DATA[id]; if(!r||!Array.isArray(r.cards)) continue;
+    const map={}; for(const x of r.cards) if(x[0]==='m' && Array.isArray(x[2]) && Array.isArray(x[3]) && x[3].length<x[2].length) map[preKey(String(x[1]))]=x;
+    for(const c of by[id]){ const x=map[preKey(c.front)]; if(!x) continue;
+      c.choices=x[2].map(String); c.answer=x[3].slice(); c.back=String(x[4]||c.back); saveCard(c); n++; }
+  }
+  S.prefs.qcmSync=QCM_SYNC; savePrefs();
+  if(n){ rerender(); toast(n>1?n+' QCM corrigés dans tes cartes : une proposition fausse a été remise à la place.':'Un QCM corrigé dans tes cartes.', 4500); }
+  return n;
+}
 async function qcmFix(){ // tes anciennes questions-réponses hors sémio deviennent les QCM du cours, toutes seules
   if((S.prefs.qcmFix||0) >= QCM_FIX) return 0;
   const by={};
@@ -11098,7 +11120,7 @@ async function casAiGrade(k){
   if(UI.sheetStack[UI.sheetStack.length-1]===casRunSheet) paintSheet(true);
 }
 // ---------- Démarrage ----------
-loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); synSweep(); triSweep(); setTimeout(()=>{ exdSweep(); cuSweep(); }, 900); setTimeout(()=>{ qcmFix().catch(()=>{}); }, 1500); applyTheme(); updateDueDot(); render();
+loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); synSweep(); triSweep(); setTimeout(()=>{ exdSweep(); cuSweep(); }, 900); setTimeout(()=>{ qcmFix().catch(()=>{}).then(()=>qcmSync().catch(()=>{})); }, 1500); applyTheme(); updateDueDot(); render();
 cloudInit(); aiInit();
 if(PWA){ handleSharedLaunch(); setTimeout(()=>gsSync(false), 1500); window.addEventListener('online', ()=>gsSync(false));
   document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible'){ if(now()-GS.last>2*MIN) gsSync(false); else gsCheck(); } else if(document.visibilityState==='hidden'){ clearTimeout(GS.timer); gsSync(false); } });
