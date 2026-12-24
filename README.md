@@ -65,6 +65,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **L'organigramme là où il sert : juste après une erreur** : quand la correction d'une carte liée
+  à un objectif s'affiche, un lien « Revoir l'organigramme de cet objectif » ouvre la bonne page
+  par-dessus la séance ; on referme et la séance reprend où elle en était. Les cartes sans objectif
+  n'affichent rien. Code : rendu de la réponse (`og`), action `org-open`.
 - **Un objectif traité en plusieurs morceaux reste un seul objectif** : quand la réponse de Claude
   revenait découpée (une entrée par entité, même intitulé d'objectif), la liste affichait le même
   objectif deux ou trois fois et seule la première réponse était gardée. Les intitulés en double

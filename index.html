@@ -2699,7 +2699,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 147; // à changer avec VERSION dans sw.js
+const APP_VER = 148; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -4043,7 +4043,9 @@ function paintSession(anim){
     const qo=c.type==='qcm'?qcmOrd(c, cur.ord):[];
     const qa=c.type==='qcm'&&(c.answer||[]).length?`<div class="qcm-ans"><p class="eyebrow" style="margin:0">${c.answer.length>1?'Les bonnes réponses':'La bonne réponse'}</p><ul>${qo.filter(i=>c.answer.includes(i)).map(i=>`<li>${esc(qcmShow(c.choices[i], qo))}</li>`).join('')}</ul></div>`:'';
     const gn=c.type==='qa'?String(c.gen||'').trim():''; // objectif traité : en gros, puis en détail
-    const inner=`${cur.res?ansResHTML(c,cur):''}${img('back')}${gn?`<p class="eyebrow" style="margin:0">En gros</p><div class="rt">${md(gn)}</div>${c.back?'<p class="eyebrow" style="margin:0">En détail</p>':''}`:''}${c.back?`<div class="rt">${md(c.type==='qcm'?qcmRelabel(c.back, cur.ord):c.back)}</div>`:''}${c.say?`<button class="btn btn-ghost" style="align-self:flex-start" data-act="say" data-l="en-US" data-t="${esc(c.say)}">${I.ear} Écouter en anglais</button>`:''}${c.hint?`<div class="hintbox"><p class="eyebrow">Pour retenir</p><div class="rt">${md(c.hint)}</div></div>`:''}`;
+    const oi=c.chap&&c.obj&&CH[c.chap]?otIdx(chapObjs(c.chap).list, c.obj):-1; // son organigramme, là où il sert : quand on vient de se tromper
+    const og=oi>=0&&otSort(otMap(c.chap, chapObjs(c.chap).list)[oi]||[]).length?`<p style="margin:2px 0 0"><button class="btn-link" data-act="org-open" data-id="${esc(c.chap)}" data-o="${oi}">Revoir l'organigramme de cet objectif</button></p>`:'';
+    const inner=`${cur.res?ansResHTML(c,cur):''}${img('back')}${gn?`<p class="eyebrow" style="margin:0">En gros</p><div class="rt">${md(gn)}</div>${c.back?'<p class="eyebrow" style="margin:0">En détail</p>':''}`:''}${c.back?`<div class="rt">${md(c.type==='qcm'?qcmRelabel(c.back, cur.ord):c.back)}</div>`:''}${c.say?`<button class="btn btn-ghost" style="align-self:flex-start" data-act="say" data-l="en-US" data-t="${esc(c.say)}">${I.ear} Écouter en anglais</button>`:''}${c.hint?`<div class="hintbox"><p class="eyebrow">Pour retenir</p><div class="rt">${md(c.hint)}</div></div>`:''}${og}`;
     back=qa+(inner?`<div class="fl-back"><p class="fl-lab">${c.type==='qcm'?'Explication':'Réponse'}</p>${inner}</div>`:'');
   }
   const vd=autoVerdict(c, cur), tapR=!cur.revealed && !cur.disc && c.type!=='qcm' && !am; // toucher la carte montre la réponse
