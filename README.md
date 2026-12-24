@@ -63,9 +63,13 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   Code : `promoQcms`, `preQuestions`, `qnow-go`. Converties : biochimie (90), botanique (85), mycologie (88), pharmacologie (112), immunologie (105), hématologie (190). Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
-- **Organigrammes : les 8 formes, toujours** : hiérarchique, arborescent, linéaire, circulaire,
-  fonctionnel, relationnel, en cascade, comparatif — même pour une liste sans sous-éléments.
-  Le ▾ sur l'organigramme ouvre le choix à tout moment. Code : `schAs`, `schFormSheet`.
+- **Organigrammes : les 8 formes, sur place** : le ▾ de l'organigramme ouvre les 8 formes là où
+  tu es (hiérarchique, arborescent, linéaire, circulaire, fonctionnel, relationnel, en cascade,
+  comparatif) ; une touche et le dessin change aussitôt, rien à valider, la carte s'approche pour
+  que ce soit lisible. Chaque forme a son dessin : la cascade descend marche par marche, le
+  relationnel montre les liens, le comparatif est un vrai tableau. Le contenu passe entier d'une
+  forme à l'autre, sous-éléments et détails compris. Code : `schNodes`, `schAs`, `mmSch`,
+  `schPickHTML`, `schFocus`.
 - **Apprendre par catégorie** : tout ce qui se ressemble, ensemble. Par type (syndromes, triades,
   signes et manœuvres, cas cliniques) ou par appareil (18). Chaque ligne : sorties / total, ce que
   tu sais déjà, « Réviser » et « En sortir 10 » (en commençant par ce qui est dans tes cours).

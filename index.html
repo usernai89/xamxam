@@ -535,7 +535,22 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .mm-why,.mm-none,.mm-loop{border-style:dashed}
 .mm-none{color:var(--muted);font-style:italic}
 .mm-none .btn-link{min-height:0;padding:0;font-style:normal}
-.mm-rl{font-style:italic;color:var(--muted)}
+.mm-rl{font-style:italic;color:var(--muted);font-size:.8125rem}
+.mm-wd{display:flex;flex-direction:column;gap:2px}
+.mm-wd>small{font-size:.8125rem;line-height:1.35;color:var(--muted);font-weight:500}
+.mm-casc>.mm-k{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
+.mm-fn{flex:none;font-size:.55rem;line-height:1.9;color:var(--oc)}
+.mm-lk>.mm-ar2{flex:none;color:var(--oc);font-weight:800}
+.mm-de{font-weight:700}
+.mm-tbw{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.mm-tb{border-collapse:collapse;font-weight:500;font-size:.875rem;background:var(--surface);border-radius:10px;overflow:hidden}
+.mm-tb th,.mm-tb td{border:1px solid var(--line);padding:5px 9px;text-align:left;vertical-align:top;max-width:220px}
+.mm-tb thead th{background:var(--surface2);font-size:.75rem;text-transform:uppercase;letter-spacing:.04em}
+.mm-tb tbody th{background:var(--surface2);font-weight:700;white-space:nowrap}
+.mm-forms{display:flex;flex-wrap:wrap;gap:4px;max-width:268px;margin:2px 0 5px}
+.mm-fc{padding:3px 9px;border-radius:99px;border:1px solid var(--line);background:var(--surface);font-size:.75rem;font-weight:700;cursor:pointer;white-space:nowrap}
+.mm-fc.on{background:var(--oc);border-color:var(--oc);color:#fff}
+.mm-fc0{font-style:italic;font-weight:600;color:var(--muted)}
 @media (prefers-reduced-motion: reduce){.mq-hi{animation:none}}
 /* v93 : fin de séance animée, calendrier, cartes de cours, Mes erreurs, réussite par matière */
 .dn-ring{position:relative;width:136px;height:136px;align-self:center}
@@ -2536,7 +2551,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 114; // à changer avec VERSION dans sw.js
+const APP_VER = 115; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6574,8 +6589,10 @@ document.addEventListener('click', async e=>{
     case 'pre-ok': { const id=d.id, P=preOf(id)||{}; if(!CH[id]) break; const full=(P.n||0)>0 && (P.ok||[]).length>=P.n; // tout su : la leçon est à toi
       if(statusOf(id)<(full?3:2)) setStatus(id, full?3:2); mqSet(id, {od:mqOf(id).od||now()}); updateDueDot(); if(SESS) closeSession();
       toast(full?'Leçon terminée : elle passe « Maîtrisé ».':'Leçon terminée : elle passe « Appris ».', 3600); break; }
-    case 'sch-form': { if(!schOf(d.k)) break; UI.schKey=d.k; openSheet(schFormSheet); break; } // la forme de l'organigramme
-    case 'sch-pick': { schSet(UI.schKey, d.ty||''); haptic(); paintSheet(true); break; }
+    case 'sch-form': { if(!d.k||!schOf(d.k)) break; haptic(); // la forme de l'organigramme
+      if($('#pnP')){ const o=UI.schPick!==d.k; UI.schPick=o?d.k:''; paintSheet(true); if(o) schFocus(); break; } // sur la carte : les formes s'ouvrent sur place, lisibles
+      UI.schKey=d.k; openSheet(schFormSheet); break; }
+    case 'sch-pick': { const k=d.k||UI.schKey; if(!k) break; schSet(k, d.ty||''); haptic(); paintSheet(true); schFocus(); break; }
     case 'qroc-promo': { if(!CH[d.id]) break; let r=null; try{ r=await readyLoad(d.id); }catch{} // les QROC du cours de la promo : un entraînement, rien n'est enregistré
       const list=r&&Array.isArray(r.cards)?r.cards.filter(x=>Array.isArray(x)&&x[0]==='q'&&x[1]&&x[2]).map(x=>({type:'qa', front:String(x[1]), back:String(x[2])})):[];
       if(!list.length){ toast(navigator.onLine?'Pas de QROC de la promo pour cette leçon.':'Connecte-toi pour charger les QROC de la promo.'); break; }
@@ -9798,20 +9815,34 @@ const dgTxt = t => inline(esc(nbh(t)));
 // La carte : toute la leçon en carte mentale, comme NotebookLM. Chaque organigramme y devient une branche, rangée selon son type
 const mmN = (h, c, cls, seq) => ({h, c:c||[], cls:cls||'', seq:!!seq});
 const mmLg = t => String(t||'').length>90?'mm-long':'';
-const mmTree = ns => ns.map(x=>mmN(x.h?`<b>${dgTxt(x.t)}</b>`:dgTxt(x.t), mmTree(x.c||[]), x.c&&x.c.length?'':mmLg(x.t)));
-function mmSch(s, k){ // un organigramme devient une branche : arbre, étapes qui s'enchaînent, cycle, fonctions, liens ou comparaison
-  const lab=(t, d)=>`<span class="mm-ty${k?' mm-form':''}"${k?` data-act="sch-form" data-k="${esc(k)}"`:''}>${esc(otTypeName(s.type))}${k?' ▾':''}</span><span>${dgTxt(t||d)}</span>`, B=t=>`<b>${dgTxt(t)}</b>`;
-  const step=(e,i)=>mmN(`<span class="mm-k">${i+1}</span><span class="mm-st"><b>${dgTxt(e.t)}</b>${e.d?`<small>${dgTxt(e.d)}</small>`:''}</span>`, [], 'mm-f'+(e.d&&e.d.length>110?' mm-long':''));
+const mmTree = ns => ns.map(x=>mmN((x.h?`<b>${dgTxt(x.t)}</b>`:dgTxt(x.t))+(x.d?`<small>${dgTxt(x.d)}</small>`:''), mmTree(x.c||[]), (x.d?'mm-wd ':'')+((x.c&&x.c.length)?'':mmLg(x.t+' '+(x.d||'')))));
+function mmSch(s, k){ // chaque forme a son dessin : arbre, étapes, cascade, cycle, fonctions, liens, tableau
+  const open=!!k && UI.schPick===k;
+  const lab=(t, d)=>`<span class="mm-ty${k?' mm-form':''}"${k?` data-act="sch-form" data-k="${esc(k)}" role="button" tabindex="0" aria-expanded="${open}" aria-label="Forme : ${esc(otTypeName(s.type))}. Toucher pour changer"`:''}>${esc(otTypeName(s.type))}${k?' ▾':''}</span>${open?schPickHTML(k, s.type):''}<span>${dgTxt(t||d)}</span>`;
+  const B=t=>`<b>${dgTxt(t)}</b>`;
+  const kid=e=>mmTree(e&&e.c&&e.c.length?e.c:[]);
+  const stepH=(e,i,m)=>`<span class="mm-k">${m||i+1}</span><span class="mm-st"><b>${dgTxt(e.t)}</b>${e.d?`<small>${dgTxt(e.d)}</small>`:''}</span>`;
+  const step=(e,i)=>mmN(stepH(e,i), kid(e), 'mm-f'+(e.d&&e.d.length>110?' mm-long':''));
   switch(s.type){
     case 'hierarchique': case 'arborescent': return mmN(lab(s.titre, 'En détail'), mmTree(s.noeuds), 'mm-sch');
-    case 'lineaire': case 'cascade': return mmN(lab(s.titre, s.type==='cascade'?'Le mécanisme':'Les étapes'), s.etapes.map(step), 'mm-sch', true);
+    case 'lineaire': return mmN(lab(s.titre, 'Les étapes'), s.etapes.map(step), 'mm-sch', true);
+    case 'cascade': { const es=s.etapes||[]; // en cascade : chaque étape découle de la précédente, une marche plus loin
+      const nest=i=>i>=es.length?[]:[mmN(stepH(es[i], i, i?'↳':'1'), [...kid(es[i]), ...nest(i+1)], 'mm-f mm-casc')];
+      return mmN(lab(s.titre, 'Le mécanisme'), nest(0), 'mm-sch'); }
     case 'circulaire': return mmN(lab(s.titre, 'Le cycle'), [...s.etapes.map(step), mmN(`<span class="mm-k">↻</span><span>Retour à l'étape 1 : ${dgTxt(s.etapes[0].t)}</span>`, [], 'mm-loop mm-f')], 'mm-sch', true);
-    case 'fonctionnel': return mmN(lab(s.centre||s.titre, 'Ses fonctions'), s.fonctions.map(f=>mmN(B(f.t), f.c.map(y=>mmN(dgTxt(y), [], mmLg(y))))), 'mm-sch');
-    case 'relationnel': { const g=new Map(); for(const l of s.liens){ const k=fold(l.de); if(!g.has(k)) g.set(k, {de:l.de, ls:[]}); g.get(k).ls.push(l); }
-      return mmN(lab(s.titre, 'Les liens'), [...g.values()].map(x=>mmN(B(x.de), x.ls.map(l=>mmN(`${l.lien?`<span class="mm-rl">${dgTxt(l.lien)}</span> `:''}<span>→ ${dgTxt(l.vers)}</span>`)))), 'mm-sch'); }
-    case 'comparatif': return mmN(lab(s.titre, 'Comparaison'), s.colonnes.map((c,i)=>mmN(B(c), s.lignes.filter(r=>r.v[i]).map(r=>mmN(`<span><b>${dgTxt(r.t)}</b> : ${dgTxt(r.v[i])}</span>`, [], mmLg(r.t+' : '+r.v[i]))))), 'mm-sch');
+    case 'fonctionnel': return mmN(lab(s.centre||s.titre, 'Ses fonctions'), (s.fonctions||[]).map(f=>mmN(`<span class="mm-fn" aria-hidden="true">●</span><span class="mm-st">${B(f.t)}${f.d?`<small>${dgTxt(f.d)}</small>`:''}</span>`, mmTree((f.c||[]).map(y=>typeof y==='string'?{t:y}:y)), 'mm-f')), 'mm-sch');
+    case 'relationnel': { const g=new Map(); // les liens : qui entraîne quoi, groupé par point de départ
+      for(const l of s.liens||[]){ const key=fold(l.de); if(!g.has(key)) g.set(key, {de:l.de, ls:[]}); g.get(key).ls.push(l); }
+      return mmN(lab(s.titre, 'Les liens'), [...g.values()].map(x=>mmN(B(x.de), x.ls.map(l=>mmN(`<span class="mm-ar2" aria-hidden="true">→</span><span class="mm-st">${l.lien?`<span class="mm-rl">${dgTxt(l.lien)}</span>`:''}<b>${dgTxt(l.vers)}</b></span>`, [], 'mm-f mm-lk')), 'mm-de')), 'mm-sch'); }
+    case 'comparatif': { const cs=s.colonnes||[], rs=(s.lignes||[]).filter(r=>(r.v||[]).some(v=>String(v||'').trim())); // un vrai tableau : tout se compare d'un coup d'œil
+      const lb=rs.some(r=>!/^Point \d+$/.test(r.t)); // pas dʼétiquettes de ligne inventées : on les enlève
+      const tb=`<table class="mm-tb"><thead><tr>${lb?`<th scope="col"></th>`:``}${cs.map(c=>`<th scope="col">${dgTxt(c)}</th>`).join('')}</tr></thead><tbody>${rs.map(r=>`<tr>${lb?`<th scope="row">${dgTxt(r.t)}</th>`:``}${cs.map((c,i)=>`<td>${dgTxt(String((r.v||[])[i]||'').trim()||'—')}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+      return mmN(lab(s.titre, 'Comparaison')+tb, [], 'mm-sch mm-tbw'); }
   }
   return null;
+}
+function schPickHTML(k, cur){ // les 8 formes, là où tu es : une touche et le dessin change, rien à valider
+  return `<span class="mm-forms" role="group" aria-label="Formes de l’organigramme">${Object.keys(OT_TYPES).map(ty=>`<span class="mm-fc${ty===cur?' on':''}" data-act="sch-pick" data-k="${esc(k)}" data-ty="${ty}" role="button" tabindex="0" aria-pressed="${ty===cur}">${esc(otTypeName(ty))}</span>`).join('')}${schPicked(k)?`<span class="mm-fc mm-fc0" data-act="sch-pick" data-k="${esc(k)}" data-ty="" role="button" tabindex="0">forme proposée</span>`:''}</span>`;
 }
 function mmLesson(id, c, L, m){ // la leçon, ses objectifs, puis pour chacun : l'essentiel, son organigramme, le pourquoi
   const num=(i, t)=>`<span class="mm-k">${i+1}</span><span>${esc(nbh(t))}</span>`;
@@ -9905,35 +9936,40 @@ function preBanner(id){ // dans « Objectifs traités » : ce que le test a mont
    ${P.ko.length?`<div class="seg" role="group" aria-label="Objectifs à voir"><button data-act="pre-only" data-id="${esc(id)}" data-v="1" aria-pressed="${!!only}">À apprendre · ${P.ko.length}</button><button data-act="pre-only" data-id="${esc(id)}" data-v="0" aria-pressed="${!only}">Tous · ${P.n}</button></div>`:''}</div>`;
 }
 // ---------- Les organigrammes : la même réponse dans la forme que tu veux ----------
-function schItems(s){ // l'organigramme ramené à un titre et des points, pour le redessiner autrement
+function schNodes(s){ // l'organigramme ramené à un arbre (titre + nœuds, détails compris) : rien ne se perd en changeant de forme
+  const N=(t,d,c)=>({t:String(t==null?'':t).trim(), d:String(d||'').trim(), c:c||[]});
+  const tree=ns=>(ns||[]).map(n=>typeof n==='string'?N(n):N(n.t||n.titre||n.nom||'', n.d||'', tree(n.c))).filter(n=>n.t||n.d);
   switch(s.type){
-    case 'hierarchique': case 'arborescent': return {t:s.titre||'', it:(s.noeuds||[]).map(n=>({t:n.t, d:'', c:(n.c||[]).map(x=>x.t)}))};
-    case 'lineaire': case 'cascade': case 'circulaire': return {t:s.titre||'', it:(s.etapes||[]).map(e=>({t:e.t, d:e.d||'', c:e.d?[e.d]:[]}))};
-    case 'fonctionnel': return {t:s.centre||s.titre||'', it:(s.fonctions||[]).map(f=>({t:f.t, d:(f.c||[]).join(' ; '), c:(f.c||[]).slice()}))};
-    case 'relationnel': { const g=new Map(); for(const l of s.liens||[]){ const k=fold(l.de); if(!g.has(k)) g.set(k, {t:l.de, c:[]}); g.get(k).c.push((l.lien?l.lien+' : ':'')+l.vers); }
-      return {t:s.titre||'', it:[...g.values()].map(x=>({t:x.t, d:x.c.join(' ; '), c:x.c}))}; }
-    case 'comparatif': return {t:s.titre||'', it:(s.colonnes||[]).map((c,i)=>({t:c, d:'', c:(s.lignes||[]).filter(r=>r.v[i]).map(r=>r.t+' : '+r.v[i])}))};
+    case 'hierarchique': case 'arborescent': return {t:s.titre||'', it:tree(s.noeuds)};
+    case 'lineaire': case 'cascade': case 'circulaire': return {t:s.titre||'', it:(s.etapes||[]).map(e=>N(e.t, e.d, tree(e.c)))};
+    case 'fonctionnel': return {t:s.centre||s.titre||'', it:(s.fonctions||[]).map(f=>N(f.t, f.d, tree(f.c)))};
+    case 'relationnel': { const g=new Map();
+      for(const l of s.liens||[]){ const key=fold(l.de); if(!g.has(key)) g.set(key, N(l.de)); g.get(key).c.push(N(l.vers, l.lien)); }
+      return {t:s.titre||'', it:[...g.values()]}; }
+    case 'comparatif': return {t:s.titre||'', it:(s.colonnes||[]).map((c,i)=>N(c, '', (s.lignes||[]).filter(r=>String((r.v||[])[i]||'').trim()).map(r=>N(r.v[i], r.t))))};
   }
   return {t:'', it:[]};
 }
-function schAs(s, ty){ // le même contenu dans une autre forme : les 8 formes sont toujours proposées
+function schAs(s, ty){ // la même réponse dans une autre forme : les 8 formes marchent toujours et gardent tout
   if(!s||!OT_TYPES[ty]) return null; if(s.type===ty) return s;
-  let {t, it}=schItems(s); if(!it.length) return null;
-  if(it.length<2 && (it[0].c||[]).length>=2){ t=t||it[0].t; it=it[0].c.map(y=>({t:String(y), c:[], d:''})); } // un seul bloc : ses éléments deviennent les items
-  const txt=x=>x.d||(x.c||[]).join(' ; ');
-  if(ty==='hierarchique'||ty==='arborescent') return {type:ty, titre:t, noeuds:it.map(x=>({t:x.t, c:(x.c||[]).map(y=>({t:y, c:[]}))}))};
-  if(ty==='lineaire'||ty==='cascade'||ty==='circulaire') return it.length>=2?{type:ty, titre:t, etapes:it.slice(0,10).map(x=>({t:x.t, d:txt(x)}))}:null;
-  if(ty==='fonctionnel') return {type:ty, titre:'', centre:t||it[0].t, fonctions:it.slice(0,10).map(x=>({t:x.t, c:(x.c||[]).slice(0,8)}))};
-  if(ty==='relationnel'){ const L=[]; for(const x of it){ const cs=(x.c||[]).slice(0,6); if(cs.length) for(const y of cs) L.push({de:x.t, lien:'', vers:String(y)}); else if(t) L.push({de:t, lien:'', vers:x.t}); }
-    if(!L.length && it.length>=2) for(let i=0;i<it.length-1;i++) L.push({de:it[i].t, lien:'puis', vers:it[i+1].t}); // sans sous-éléments : on relie les items entre eux
-    return L.length?{type:ty, titre:t, liens:L.slice(0,14)}:null; }
-  const cols=it.filter(x=>(x.c||[]).length).slice(0,4);
-  if(cols.length<2){ const c2=it.slice(0,4); // sans sous-éléments : chaque item devient une colonne
-    return c2.length>=2?{type:'comparatif', titre:t, colonnes:c2.map(x=>x.t), lignes:[{t:'En bref', v:c2.map(x=>txt(x)||x.t)}]}:null; }
-  const nmax=Math.min(12, Math.max(...cols.map(x=>x.c.length))), lignes=[];
-  for(let i=0;i<nmax;i++){ const vs=cols.map(x=>String(x.c[i]||'')), lab=(vs.find(v=>/^[^:]{1,40}\s:\s/.test(v))||'').split(/\s:\s/)[0];
-    lignes.push({t:lab||('Point '+(i+1)), v:vs.map(v=>v.replace(/^[^:]{1,40}\s:\s/,''))}); }
-  return {type:'comparatif', titre:t, colonnes:cols.map(x=>x.t), lignes};
+  let {t, it}=schNodes(s); if(!it.length) return null;
+  if(it.length<2 && it[0].c.length>=2){ t=t||it[0].t; it=it[0].c; } // un seul bloc : ses éléments deviennent les items
+  const deep=n=>n.t+(n.d?' : '+n.d:'')+(n.c.length?' ('+n.c.map(deep).join(', ')+')':''); // dans un tableau, les sous-éléments tiennent dans la case
+  const flat=n=>[n.d, ...n.c.map(deep)].filter(Boolean).join(' ; ');
+  if(ty==='hierarchique'||ty==='arborescent') return {type:ty, titre:t, noeuds:it};
+  if(ty==='lineaire'||ty==='cascade'||ty==='circulaire') return it.length>=2?{type:ty, titre:t, etapes:it.map(n=>({t:n.t, d:n.d, c:n.c}))}:null;
+  if(ty==='fonctionnel') return {type:ty, titre:'', centre:t||it[0].t, fonctions:(t?it:it.slice(1)).map(n=>({t:n.t, d:n.d, c:n.c}))};
+  if(ty==='relationnel'){ const L=[], seen=new Set();
+    const walk=(from, ns)=>{ for(const n of ns){ const sig=from+'>'+n.t; if(!seen.has(sig)){ seen.add(sig); L.push({de:from, lien:n.d, vers:n.t}); } if(n.c.length) walk(n.t, n.c); } };
+    if(t) walk(t, it); else walk(it[0].t, [...it[0].c, ...it.slice(1)]);
+    return L.length?{type:ty, titre:t, liens:L}:null; }
+  const cols=it.slice(0,6); if(cols.length<2) return null;
+  const mx=Math.max(0, ...cols.map(n=>n.c.length)), lignes=[];
+  if(cols.some(n=>n.d)) lignes.push({t:'En bref', v:cols.map(n=>n.d||'')});
+  for(let i=0;i<Math.min(14, mx);i++){ const cs=cols.map(n=>n.c[i]||null), lab=(cs.find(x=>x&&x.d)||{}).d||'';
+    lignes.push({t:lab||('Point '+(i+1)), v:cs.map(x=>!x?'':(x.d&&x.d!==lab?x.d+' : ':'')+x.t+(x.c.length?' ('+x.c.map(deep).join(', ')+')':''))}); }
+  if(!lignes.length) lignes.push({t:'En bref', v:cols.map(n=>flat(n)||'—')});
+  return {type:'comparatif', titre:t, colonnes:cols.map(n=>n.t), lignes};
 }
 const schKey = (id, i, j) => id+'#'+i+'#'+j;
 const schPicked = k => (S.prefs.org||{})[k]||'';
@@ -9947,11 +9983,11 @@ function schFormSheet(){ // choisir la forme : les 8 formes, celle qui est dessi
   const cur=schView(k, base), L=chapObjs(id).list; if(!UI.mm||UI.mm.id!==id) UI.mm={id, x:new Set()}; // l'aperçu se dessine comme sur la carte
   const ok=Object.keys(OT_TYPES).filter(ty=>ty===base.type||!!schAs(base, ty));
   return top+`<div class="stack" style="gap:4px"><p class="eyebrow" style="margin:0">Objectif ${+i+1}</p><h2 style="margin:0;font-size:1.25rem">${esc(L[+i]||'')}</h2>
-   <p class="small muted" style="margin:0">La même réponse, dessinée autrement. Touche une forme : elle s\u2019affiche tout de suite et reste choisie. Tu peux en changer quand tu veux : le ▾ est toujours l\u00e0 sur l\u2019organigramme.</p></div>
+   <p class="small muted" style="margin:0">La même réponse, dessinée autrement. Touche une forme : elle s\u2019affiche aussit\u00f4t, rien \u00e0 valider. Sur la carte, le ▾ de l\u2019organigramme ouvre les formes sur place.</p></div>
    <div class="chips sch-forms" role="group" aria-label="Formes">${ok.map(ty=>`<button class="chip" data-act="sch-pick" data-ty="${ty}" aria-pressed="${cur.type===ty}">${esc(otTypeName(ty))}</button>`).join('')}</div>
    <div class="sch-prev"><div class="pn">${mmHtml(mmSch(cur)||mmN('—', []), 'p', 0, 0)}</div></div>
    ${schPicked(k)?`<button class="btn btn-ghost" data-act="sch-pick" data-ty="">Revenir à la forme proposée (${esc(otTypeName(base.type))})</button>`:''}
-   <button class="btn btn-primary" data-act="sheet-back">C\u2019est bon</button>`;
+   <button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
 }
 // ---------- Mes examens : une date par matière, « suis-je dans les temps », plan express ----------
 const RUSH_SOON = 10; // jours : en dessous, l'appli passe en mode dernier moment
@@ -10286,6 +10322,14 @@ function mmLayout(e){ // les cases de même profondeur alignées en colonnes, pu
       pv=b; } }
   svg.setAttribute('width', p.offsetWidth); svg.setAttribute('height', p.offsetHeight);
   svg.innerHTML=D.map((d,o)=>d?`<path class="o${o}" d="${d}"/>`:'').join('')+A.map((d,o)=>d?`<path class="o${o} mm-ar" d="${d}"/>`:'').join('');
+}
+function schFocus(){ // les formes ouvertes : la carte s'approche pour qu'elles soient lisibles, et elles restent au milieu
+  const e=pnEls(), f=$('#pnP .mm-forms'); if(!e||!UI.pn||!f) return;
+  const r0=f.getBoundingClientRect(), s0=UI.pn.s, sc=Math.max(s0, .9), z=e.sz.getBoundingClientRect();
+  const px=(r0.left+r0.width/2-z.left)/s0, py=(r0.top+r0.height/2-z.top)/s0;
+  pnApply(e, sc); const r1=e.sz.getBoundingClientRect(), v=e.vp.getBoundingClientRect();
+  e.vp.scrollLeft+=r1.left+px*sc-(v.left+v.width/2);
+  $('#sheet').scrollTop+=r1.top+py*sc-(pnTop()+Math.min(innerHeight, v.bottom))/2; UI.pn.user=true;
 }
 const mmObjs = () => $$('#pnP .mm-t[data-d="1"]>.mm-w>button.mm-n');
 const mmFolded = () => !!UI.mm && mmObjs().some(a=>UI.mm.x.has(a.dataset.k));
