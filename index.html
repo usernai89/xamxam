@@ -245,6 +245,7 @@ details.mod>summary+.sub-h{border-top:0}
 .mis-t .small{display:block}
 .mis-n{flex:none;min-width:26px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
 .mis-b{flex:none;min-height:40px;padding:8px 14px}
+.cu-box{border:1px solid var(--line2)}
 .add-chap{width:100%;border:0;border-top:1px dashed var(--line2);background:transparent;color:var(--link);font-weight:700;padding:calc(12px*var(--sp)) 16px;text-align:left;font-size:0.9375rem}
 
 /* Listes de cartes */
@@ -1919,7 +1920,7 @@ const FONTS = {
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
 const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', cas:'Cas cliniques', img:"Analyse d'images", edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
-const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
+const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, cu:null, cuOff:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
 
@@ -2357,6 +2358,40 @@ function scopeLabel(scope){
   return '';
 }
 function liveCards(scope){ return Object.values(S.cards).filter(c=>isLive(c) && inScope(c,scope)); }
+// ---------- Le retard rattrapé sans douleur : les cartes en retard sont étalées, jamais empilées ----------
+const CU_MIN = 60;       // en dessous, pas de rattrapage : ça se fait d'une traite
+const CU_PER = 40;       // ce qu'on ajoute par jour, en plus des cartes du jour
+const CU_DAYS = 6;       // jamais plus de six jours de rattrapage
+const cuOff = () => String(S.prefs.cuOff||'')==='1';
+function cuLate(){ const end=dayStart()+DAY-DAY; let n=0; // les cartes dues avant aujourd'hui
+  for(const c of Object.values(S.cards)){ if(!isLive(c)||c.srs.state==='new'||isLearning(c)) continue; if(c.srs.due<end) n++; }
+  return n; }
+function cuPlan(){ const cu=S.prefs.cu; return (cu&&cu.per>0&&dayKey()<=String(cu.until||''))?cu:null; }
+function cuSweep(){ // au réveil : s'il y a du retard, l'appli l'étale elle-même et le dit
+  if(cuOff()) return 0;
+  const late=cuLate(), cu=S.prefs.cu;
+  if(late===0){ if(cu){ delete S.prefs.cu; savePrefs(); if(cu.n0>=CU_MIN) toast('Tu es à jour. Le rattrapage est terminé.', 5000); } return 0; }
+  if(cuPlan()) return 0;                       // un rattrapage est déjà en cours
+  if(late<CU_MIN){ if(cu){ delete S.prefs.cu; savePrefs(); } return 0; }
+  const ex=exdNext(), lim=ex?Math.max(1, ex.days):CU_DAYS;
+  const days=Math.max(1, Math.min(CU_DAYS, lim, Math.ceil(late/CU_PER))), per=Math.ceil(late/days);
+  const end=new Date(dayStart()+(days-1)*DAY+CUT);
+  S.prefs.cu={per, days, n0:late, until:dayKey(end.getTime()), t:now()}; savePrefs();
+  rerender(); updateDueDot();
+  toast(late+' cartes en retard : je les étale sur '+plural(days,'jour')+', '+per+' par jour. À jour le '+fmtShort(end)+'.', 7000,
+    ()=>{ S.prefs.cuOff='1'; delete S.prefs.cu; savePrefs(); rerender(); updateDueDot(); toast('D\u2019accord : tout t\u2019est montré d\u2019un coup.', 3000); });
+  return per;
+}
+function cuLineHTML(){ // où j'en suis de mon rattrapage, sans jamais parler de faute
+  const cu=cuPlan(); if(!cu) return '';
+  const late=cuLate(); if(!late) return '';
+  const done=Math.max(0, cu.n0-late), pct=cu.n0?Math.round(100*done/cu.n0):0;
+  const left=Math.max(1, Math.ceil(late/cu.per)), end=new Date(dayStart()+(left-1)*DAY+CUT);
+  return `<section class="panel stack cu-box"><div class="section-title" style="margin-bottom:0"><h3>Rattrapage en cours</h3><span class="small muted">${pct} %</span></div>
+    <span class="exd-bar"><i class="ok" style="width:${pct}%"></i></span>
+    <p class="small" style="margin:0">${cu.per} cartes en retard par jour, en plus de tes cartes du jour. ${late} restent · à jour le ${esc(fmtShort(end))}.</p>
+    <div class="row"><button class="btn btn-soft" data-act="start" data-mode="srs" data-scope="all">Faire mes cartes</button><button class="btn btn-ghost" data-act="cu-off">Tout me montrer</button></div></section>`;
+}
 function counts(scope){
   const t=now(), end=dayStart(t)+DAY, today=S.stats.days[dayKey()]||{n:0,r:0};
   let rev=0, lrn=0, nw=0, late=0; const dk=dayKey(); const cs=liveCards(scope), open=lvlGate(cs);
@@ -2366,8 +2401,9 @@ function counts(scope){
     else if(c.srs.due<end){ rev++; if(c.srs.due<end-DAY) late++; }
   }
   const newLeft=Math.max(0,(S.prefs.newPerDay||0)-(today.n||0));
-  const revLeft=Math.max(0,(S.prefs.maxRev||9999)-Math.max(0,(today.r||0)-(today.n||0)));
-  return {rev:Math.min(rev,revLeft), lrn, nw:Math.min(nw,newLeft), newTotal:nw, revTotal:rev, late:Math.min(late,revLeft)};
+  let revLeft=Math.max(0,(S.prefs.maxRev||9999)-Math.max(0,(today.r||0)-(today.n||0)));
+  const cu=cuPlan(); if(cu) revLeft=Math.min(revLeft, Math.max(0, rev-late) + cu.per); // le retard est étalé : aujourd'hui, sa part et pas plus
+  return {rev:Math.min(rev,revLeft), lrn, nw:Math.min(nw,newLeft), newTotal:nw, revTotal:rev, late:Math.min(late,revLeft), cu:cu?cu.per:0};
 }
 const isHard = c => c.srs.lapses>0||c.srs.lastGrade===1||c.srs.lastGrade===2;
 function recentCards(scope){ const t=now()-7*DAY; return liveCards(scope).filter(c=>(c.created||0)>t); }
@@ -2375,7 +2411,10 @@ function avgSec(){ let r=0, ms=0; const from=dayKey(now()-30*DAY); for(const [k,
 function todayPlan(scope){
   const t=now(), end=dayStart(t)+DAY, c=counts(scope), dk=dayKey(); const cards=liveCards(scope);
   return { lrn:cards.filter(x=>isLearning(x)&&x.srs.due<=end),
-    rev:cards.filter(x=>x.srs.state==='review'&&x.srs.due<end).sort((a,b)=>a.srs.due-b.srs.due).slice(0,c.rev),
+    rev:(()=>{ const due=cards.filter(x=>x.srs.state==='review'&&x.srs.due<end).sort((a,b)=>a.srs.due-b.srs.due), cu=cuPlan();
+      if(!cu) return due.slice(0,c.rev);
+      const lateC=due.filter(x=>x.srs.due<end-DAY), todayC=due.filter(x=>x.srs.due>=end-DAY); // la part du retard, puis tout ce qui tombe aujourd'hui
+      return [...lateC.slice(0,cu.per), ...todayC].slice(0,c.rev); })(),
     nw:(open=>cards.filter(x=>x.srs.state==='new'&&x.later!==dk&&open(x)).sort((a,b)=>lvlOf(a)-lvlOf(b)||(a.created||0)-(b.created||0)).slice(0,c.nw))(lvlGate(cards)) };
 }
 function cardGroup(c){ const ch=CH[c.chap]; if(ch) return {k:'c:'+c.chap, name:ch.title, sub:SUBS[ch.sub].name}; if(c.syn) return {k:'syn', name:'Fiches syndromes'}; if(c.tri) return {k:'tri', name:'Triades'}; if(c.exa) return {k:'exa', name:'Examen clinique'}; if(c.sch) return {k:'sch', name:"Analyse d'images"}; if(c.exam) return {k:'exam', name:'Annales'}; return {k:'', name:'Sans leçon'}; }
@@ -2564,7 +2603,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 118; // à changer avec VERSION dans sw.js
+const APP_VER = 119; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3108,7 +3147,7 @@ function updateDueDot(){ try{ bellSync(); }catch{} const c=counts('all'); const 
 
 // ---------- Vue : Accueil ----------
 function viewHome(){
-  ensureHome(); const xs=xsOf(); if(xs){ const D=xsDay(); return (S.prefs.level?'':levelPickHome())+rushBanner()+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(D)+`<div class="dash">${miniHTML(D)}${exdHomeHTML()}</div>`; }
+  ensureHome(); const xs=xsOf(); if(xs){ const D=xsDay(); return (S.prefs.level?'':levelPickHome())+rushBanner()+({E:xsHomeE, F:xsHomeF, G:xsHomeG}[xs])(D)+`<div class="dash">${miniHTML(D)}${cuLineHTML()}${exdHomeHTML()}</div>`; }
   const p=S.prefs; const h=new Date().getHours();
   const hello=(h<5||h>=18)?'Bonsoir':'Bonjour';
   const who=[capFirst(fmtLong(new Date())), S.prefs.level?LV[myLvl()].id+' · semestre '+semNo(myLvl(),mySem()):''].filter(Boolean).join(' · ');
@@ -6363,7 +6402,6 @@ document.addEventListener('click', e=>{
       toast(`C'est noté : ${LV[d.l].name}, semestre ${S.prefs.levelSem}.`); if(act==='set-level'){ UI.tab='prog'; UI.progView='l3'; lsSet('xamxam.tab','prog'); window.scrollTo(0,0); render(); } else rerender(); break; }
     case 'pref-lsem': S.prefs.levelSem=+d.s===2?2:1; if(!S.prefs.level) S.prefs.level=myLvl(); savePrefs(); rerender(); break;
     case 'mod-open': UI.modId=d.id; openSheet(modSheet); break;
-    case 'mis-open': UI.misMod=d.mod||''; openSheet(misSheet); break; // les cours que je n'ai pas encore déposés
     case 'sub-open': UI.subId=d.id; openSheet(subSheet); break;
     case 'mod-add': UI.modAdd={lvl:d.l, sem:+d.s===2?2:1, name:'', icon:'book', color:(modsOf(d.l,+d.s,true).length+3)%10}; openSheet(modAddSheet); break;
     case 'mod-add-ico': UI.modAdd.icon=d.k; paintSheet(true); break;
@@ -6417,6 +6455,8 @@ document.addEventListener('click', async e=>{
     case 'bl-hard-open': UI.bl.hard=true; if(UI.bl.n<40) UI.bl.n=40; openSheet(blSheet); break;
     case 'plan-open': openSheet(planSheet); break;
     case 'exd-open': openSheet(exdSheet); break;
+    case 'mis-open': UI.misMod=d.mod||''; openSheet(misSheet); break; // les cours que je n'ai pas encore déposés
+    case 'cu-off': { S.prefs.cuOff='1'; delete S.prefs.cu; savePrefs(); updateDueDot(); rerender(); if(UI.sheetStack.length) paintSheet(true); toast('Tout t\u2019est montré d\u2019un coup.', 4000, ()=>{ S.prefs.cuOff=''; savePrefs(); cuSweep(); }); break; }
     case 'exd-clear': { exdSet(d.mod, ''); toast('Matière rangée'); paintSheet(true); rerender(); break; }
     case 'lf-open': openSheet(lfSheet); break;
     case 'cat-open': openSheet(catSheet); break;
@@ -10900,7 +10940,7 @@ async function casAiGrade(k){
   if(UI.sheetStack[UI.sheetStack.length-1]===casRunSheet) paintSheet(true);
 }
 // ---------- Démarrage ----------
-loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); synSweep(); triSweep(); setTimeout(()=>{ exdSweep(); }, 900); setTimeout(()=>{ qcmFix().catch(()=>{}); }, 1500); applyTheme(); updateDueDot(); render();
+loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); synSweep(); triSweep(); setTimeout(()=>{ exdSweep(); cuSweep(); }, 900); setTimeout(()=>{ qcmFix().catch(()=>{}); }, 1500); applyTheme(); updateDueDot(); render();
 cloudInit(); aiInit();
 if(PWA){ handleSharedLaunch(); setTimeout(()=>gsSync(false), 1500); window.addEventListener('online', ()=>gsSync(false));
   document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible'){ if(now()-GS.last>2*MIN) gsSync(false); else gsCheck(); } else if(document.visibilityState==='hidden'){ clearTimeout(GS.timer); gsSync(false); } });

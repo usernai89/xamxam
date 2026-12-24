@@ -65,6 +65,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Le retard rattrapé sans douleur** : au-delà de 60 cartes en retard, l'appli les étale elle-même
+  sur 6 jours au plus (40 par jour, jamais au-delà du prochain examen) au lieu d'afficher le mur.
+  La séance sert la part du retard la plus ancienne puis toutes les cartes du jour ; une ligne dit
+  où tu en es et quand tu seras à jour ; « Tout me montrer » rend la pile entière, et le rattrapage
+  se termine tout seul. Code : `cuLate`, `cuSweep`, `cuPlan`, `cuLineHTML` (`S.prefs.cu`, `cuOff`).
 - **Les cours pas encore déposés sont signalés** : dans la liste des leçons, une pastille creuse
   quand le document manque, et « cours à déposer » en toutes lettres dès que la leçon est commencée.
   Chaque matière (et chaque sous-matière) affiche « Tes cours : X déposés sur Y » qui ouvre la liste
