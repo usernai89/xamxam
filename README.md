@@ -65,6 +65,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Rien ne déborde, même avec les mots de médecine** : « Pneumonoultramicroscopicsilico… » et
+  « Glucose-6-phosphate-déshydrogénase » sortaient de l'écran dans un arbre, et les en-têtes d'un
+  tableau à six colonnes étaient rognés. Éprouvé sur 360 px avec un arbre à quatre étages, des
+  étapes de 300 caractères, six colonnes et 18 objectifs déroulés d'un trait : plus rien ne
+  déborde ni n'est coupé. Code : `.rd` (`overflow-wrap`), `.rd-cc`.
 - **L'organigramme là où il sert : juste après une erreur** : quand la correction d'une carte liée
   à un objectif s'affiche, un lien « Revoir l'organigramme de cet objectif » ouvre la bonne page
   par-dessus la séance ; on referme et la séance reprend où elle en était. Les cartes sans objectif
