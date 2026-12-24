@@ -2551,7 +2551,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 115; // à changer avec VERSION dans sw.js
+const APP_VER = 116; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -9863,7 +9863,7 @@ const preOf = id => (S.prefs.pre||{})[id]||null;
 function preSet(id, v){ const p=S.prefs.pre||(S.prefs.pre={}); if(v) p[id]=v; else delete p[id]; savePrefs(); }
 const preWd = t => new Set(fold(String(t||'')).split(/[^a-z0-9]+/).filter(w=>w.length>=4 && !OBJ_PED.has(w) && !OBJ_STOP.has(w)).map(w=>w.slice(0,6)));
 const preHit = (a, b) => { if(!a.size) return 0; let n=0; for(const w of a) if(b.has(w)) n++; return n/a.size; };
-const QCM_FIX = 3; // monte d'un cran chaque fois que d'autres matières passent en QCM
+const QCM_FIX = 4; // monte d'un cran chaque fois que d'autres matières passent en QCM
 async function qcmFix(){ // tes anciennes questions-réponses hors sémio deviennent les QCM du cours, toutes seules
   if((S.prefs.qcmFix||0) >= QCM_FIX) return 0;
   const by={};
