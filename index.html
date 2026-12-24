@@ -2611,7 +2611,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 138; // à changer avec VERSION dans sw.js
+const APP_VER = 139; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -5178,9 +5178,16 @@ function shGuess(src){ // la leçon (sinon la matière) dont les mots rares sont
   const pick=(items, words)=>{ const df={}, ws=items.map(x=>{ const w=words(x); w.forEach(t=>df[t]=(df[t]||0)+1); return w; }); let b=-1, bs=0, s2=0;
     items.forEach((x,i)=>{ const sc=ws[i].filter(t=>got.has(t)).reduce((a,t)=>a+Math.log(1+items.length/df[t]),0); if(sc>bs){ s2=bs; bs=sc; b=i; } else if(sc>s2) s2=sc; });
     return b>=0 && bs>s2 && bs>=Math.log(1+items.length/3)?items[b]:null; };
+  const top=(items, words)=>{ const df={}, ws=items.map(x=>{ const w=words(x); w.forEach(t=>df[t]=(df[t]||0)+1); return w; }); // tous ceux qui arrivent en tête, pas seulement le premier
+    const sc=items.map((x,i)=>ws[i].filter(t=>got.has(t)).reduce((a,t)=>a+Math.log(1+items.length/df[t]),0));
+    const bs=Math.max(0,...sc); return bs>=Math.log(1+items.length/3) ? items.filter((x,i)=>sc[i]===bs) : []; };
   const mods=myScopeMods(), mine=new Set(mods.map(m=>m.id));
-  const c=pick(allChapters().filter(x=>mine.has(x.mod)), x=>W(x.title).filter(w=>w.length>=4)); if(c) return {chap:c.id, mod:c.mod};
-  const m=pick(mods, x=>W([x.id, x.name, x.short, ...x.allSubs.map(u=>u.id+' '+u.name)].join(' '))); return m?{mod:m.id}:{};
+  const ms=top(mods, x=>W([x.id, x.name, x.short, ...x.allSubs.map(u=>u.id+' '+u.name)].join(' '))); // « semio », « parasito », « pharmaco » : le nom dit déjà la matière
+  const sem=new Set(modsOf(myLvl(), mySem()).map(m=>m.id)), msS=ms.filter(m=>sem.has(m.id)), M=msS.length?msS:ms; // à égalité, le semestre en cours tranche
+  const inM=M.length?allChapters().filter(x=>M.some(m=>m.id===x.mod)):[]; // alors la leçon se cherche là, pas ailleurs
+  const c=pick(inM.length?inM:allChapters().filter(x=>mine.has(x.mod)), x=>W(x.title).filter(w=>w.length>=4));
+  if(c) return {chap:c.id, mod:c.mod};
+  return M.length===1?{mod:M[0].id}:{};
 }
 function shareIn(p){
   const files=(p.files||[]).filter(f=>f&&f.size).slice(0,20), t=String(p.text||'').trim(), ti=String(p.title||'').trim(), u=String(p.url||'').trim();

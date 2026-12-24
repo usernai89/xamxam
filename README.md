@@ -65,6 +65,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Partage : la matière devinée ne part plus à côté** : « semio respiratoire dyspnee » proposait
+  « Virus respiratoire syncytial » (bactério-viro). Quand le nom du fichier nomme une matière, la
+  leçon est cherchée dans cette matière ; à égalité entre deux matières (sémio médicale et
+  chirurgicale), c'est celle du semestre en cours. Code : `shGuess` (`top`, `msS`).
 - **Changer de téléphone sans rien perdre** : sur une installation neuve, importer sa sauvegarde
   ne rendait pas les réglages (dates d'examen, année, apparence, programme) — les préférences par
   défaut écrites au premier lancement passaient pour « plus récentes » que celles du fichier. La
