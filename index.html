@@ -237,6 +237,8 @@ details.mod>summary+.sub-h{border-top:0}
 .mis-line{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:44px;padding:10px 14px;border:1px dashed var(--line2);border-radius:var(--r);background:transparent;color:var(--fg);font:inherit;text-align:left}
 .mis-line b{font-weight:800}
 .mis-go{color:var(--link);font-weight:700;white-space:nowrap}
+.mis-line .t{display:block;font-weight:700;line-height:1.3}
+.mis-line .d{display:block;font-size:.8125rem;color:var(--muted);margin-top:2px}
 .mis-list{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--surface)}
 .mis-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--line)}
 .mis-row:first-child{border-top:0}
@@ -1920,7 +1922,7 @@ const FONTS = {
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
 const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', cas:'Cas cliniques', img:"Analyse d'images", edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
-const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, cu:null, cuOff:'', bkSeen:'', qcmSync:0, theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
+const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, cu:null, cuOff:'', bkSeen:'', wkSeen:'', qcmSync:0, theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
 
@@ -2608,7 +2610,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 133; // à changer avec VERSION dans sw.js
+const APP_VER = 134; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6508,6 +6510,7 @@ document.addEventListener('click', async e=>{
     case 'sess-resume': sessResume(); break; // la séance laissée en plan reprend où tu en étais
     case 'doc-ocr': docsOcr(d.id, true); break; // tes photos de cours, lues une fois pour toutes
     case 'dup-clean': dupClean(); break; // la même question deux fois : on en garde une
+    case 'wk-open': S.prefs.wkSeen=dayKey(); savePrefs(); openSheet(weekSheet); rerender(); break; // le point de la semaine
     case 'docs-all': openSheet(docsAllSheet); break; // tous tes documents, les plus lourds d'abord
     case 'docs-del': armConfirm(a, 'Confirmer le retrait', ()=>docsDel(d.id)); break;
     case 'off-all': offAll(); break; // tes cours gardés sur le téléphone
@@ -10327,8 +10330,42 @@ function docsDel(id){ const d=S.docs[id]; if(!d) return; const keep=clone(d);
   paintSheet(true); rerender(); stSync();
   toast('« '+d.name+' » retiré.', 6000, ()=>{ S.docs[id]=keep; delete S.trash[id]; saveLocal(); paintSheet(true); rerender(); stSync(); toast('Remis.', 1800); });
 }
+// ---------- Ta semaine : ce qui est fait, et ce qu'il faut pour rester dans les temps ----------
+function wkStats(){ // les 7 derniers jours
+  const t7=now()-7*DAY; let r=0, ok=0, nw=0, ms=0, days=0;
+  for(let i=0;i<7;i++){ const d=S.stats.days[dayKey(now()-i*DAY)]; if(!d) continue;
+    r+=d.r||0; ok+=d.ok||0; nw+=d.n||0; ms+=d.ms||0; if((d.r||0)>0) days++; }
+  const learned=Object.entries(S.progress).filter(([id,p])=>CH[id]&&p&&(p.t||0)>=t7&&(p.s||0)>=2).map(([id])=>id);
+  return {r, ok, nw, ms, days, learned, rate:r?Math.round(100*ok/r):null};
+}
+function wkNeed(x){ // combien de leçons par semaine pour être prête le jour J
+  if(!x.date || x.days==null || x.days<0 || !x.left) return 0;
+  return Math.ceil(x.left/Math.max(1, Math.ceil((x.days||1)/7)));
+}
+function weekSheet(){
+  const w=wkStats(), rows=exdRows().filter(x=>x.date), todo=rows.reduce((a,x)=>a+wkNeed(x), 0);
+  const L=[...learnList(), ...planChaps()].filter((v,i,a)=>a.indexOf(v)===i).slice(0,3);
+  const g=(b,s)=>`<div><b>${b}</b><span>${s}</span></div>`;
+  const chRow=(id,pre,go)=>`<button class="mis-line" data-act="chap" data-id="${id}"><span><span class="t">${pre||''}${esc((CH[id]||{}).title||'')}</span><span class="d">${esc((SUBS[(CH[id]||{}).sub]||{}).name||'')}</span></span><span class="mis-go">${go}</span></button>`;
+  const line=x=>`<button class="mis-line" data-act="rush-open" data-mod="${x.mod}"><span><span class="t">${esc(x.m.short||x.m.name)}</span><span class="d">${x.days!=null&&x.days>=0?'J-'+x.days+' · ':''}${x.learned}/${x.tot} leçons apprises${wkNeed(x)?' · '+plural(wkNeed(x),'leçon')+' cette semaine pour y être':x.left?'':' · tout est appris'}</span></span><span class="mis-go">Plan</span></button>`;
+  return sheetTop('Ta semaine')+`<section class="panel stack">
+    <div class="stat-grid">${g(w.learned.length, w.learned.length>1?'leçons apprises':'leçon apprise')}${g(w.r, w.r>1?'cartes revues':'carte revue')}${g(w.rate==null?'—':w.rate+'\u00a0%','de bonnes réponses')}</div>
+    <p style="margin:0">${w.r?`${w.days} jour${w.days>1?'s':''} sur 7, ${fmtMin(Math.round(w.ms/60000))} de révision${w.nw?' et '+plural(w.nw,'carte')+' découverte'+(w.nw>1?'s':''):''}.`:"Semaine blanche pour l'instant : une séance de deux minutes suffit à relancer."}</p>
+  </section>
+  ${w.learned.length?`<section class="panel stack"><h3 style="margin:0">Apprises cette semaine</h3><div class="mis-list">${w.learned.slice(0,8).map(id=>chRow(id,'','Voir')).join('')}</div></section>`:''}
+  ${rows.length?`<section class="panel stack"><h3 style="margin:0">Pour être prête le jour J</h3><div class="mis-list">${rows.map(line).join('')}</div>
+    ${todo?`<p class="small muted" style="margin:0">En tout : ${plural(todo,'leçon')} cette semaine. ${todo<=7?'Une par jour et tu y es.':'Soit '+Math.ceil(todo/7)+' par jour.'}</p>`:''}</section>`
+   :`<section class="panel stack"><p style="margin:0">Tu n'as pas encore mis tes dates d'examen : c'est ce qui permet de dire combien de leçons par semaine il te faut.</p><button class="btn btn-primary" data-act="exd-open">Mettre mes dates</button></section>`}
+  ${L.length?`<section class="panel stack"><h3 style="margin:0">À prendre maintenant</h3><div class="mis-list">${L.map((id,i)=>chRow(id,(i+1)+'. ','Ouvrir')).join('')}</div></section>`:''}`;
+}
+function wkLineHTML(){ // le dimanche et le lundi : le point de la semaine, une fois par jour
+  const d=new Date().getDay(); if(d!==0 && d!==1) return '';
+  if(S.prefs.wkSeen===dayKey()) return '';
+  const w=wkStats(); if(!w.r && !w.learned.length) return '';
+  return `<button class="mis-line" data-act="wk-open"><span><span class="t">Ta semaine en un coup d'\u0153il</span><span class="d">${plural(w.learned.length,'leçon')} apprise${w.learned.length>1?'s':''} · ${plural(w.r,'carte')} revue${w.r>1?'s':''} · ce qu'il faut pour rester dans les temps</span></span><span class="mis-go">Voir</span></button>`;
+}
 function careLineHTML(){ // une seule ligne d'entretien à la fois : l'accueil reste court
-  return cuLineHTML() || bkLineHTML() || dupLineHTML() || '';
+  return wkLineHTML() || cuLineHTML() || bkLineHTML() || dupLineHTML() || '';
 }
 function dupLineHTML(){
   const n=dupN(); if(!n) return '';

@@ -65,6 +65,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Ta semaine** : le bilan des sept derniers jours (leçons apprises, cartes revues, réussite,
+  jours travaillés), les leçons apprises cette semaine, puis, par matière avec une date, le nombre
+  de leçons par semaine pour être prête le jour J, et les trois leçons à prendre tout de suite.
+  Proposé à l'accueil le dimanche et le lundi, une fois. Code : `wkStats`, `wkNeed`, `weekSheet`,
+  `wkLineHTML`, action `wk-open`, préférence `wkSeen`.
 - **Mes documents et la place prise** : « Moi · Réviser sans connexion » affiche le nombre de
   fichiers déposés, leur poids et la place utilisée sur le téléphone (alerte au-delà de 80 %).
   « Gérer » ouvre la liste, les plus lourds d'abord, avec retrait (et « Annuler »). Code :
