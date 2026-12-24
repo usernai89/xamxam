@@ -2608,7 +2608,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 131; // à changer avec VERSION dans sw.js
+const APP_VER = 132; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -10502,6 +10502,14 @@ function rushBanner(){
       <button class="btn btn-soft" data-act="rush-2" data-mod="${x.mod}">2 minutes, juste ça</button></div></section>`;
 }
 function rushMins(n){ return Math.max(1, Math.round(n*avgSec()/60)); }
+function rushPickHTML(){ // pour quelle matière ? avec les dates si tu en as mis
+  const e=exdAll(), mods=modsOf(myLvl(), mySem());
+  const row=m=>{ const d=parseDate(e[m.id]||''), n=d?daysUntil(d):null, chs=modChaps(m), lr=chs.filter(c=>statusOf(c.id)>=2).length;
+    return `<button data-act="rush-open" data-mod="${m.id}"><span><span class="t">${esc(m.short||m.name)}</span><span class="d">${n!=null&&n>=0?'J-'+n+' · ':''}${lr}/${chs.length} leçons apprises</span></span>${I.chev}</button>`; };
+  return `<section class="panel stack"><p style="margin:0">Pour quelle matière ? Le plan express met dans l'ordre ce qui compte le plus d'ici l'épreuve.</p>
+   <div class="menu">${mods.map(row).join('')}</div>
+   <p class="small muted" style="margin:0">Avec la date de l'épreuve, le plan devient plus précis. <button class="btn btn-ghost" data-act="exd-open">Mettre mes dates</button></p></section>`;
+}
 function rushBlocks(x){ // ce qu'il faut faire, dans l'ordre de ce que ça rapporte
   const mod=x.mod, sc='m:'+mod, chs=modChaps(x.m), q=chs.length&&isQroc(chs[0].id); let out=[];
   const mine=c=>c && !c.tmp && !c.suspended && inScope(c, sc);
@@ -10572,7 +10580,9 @@ function rushList(mod, k){ // les questions d'une étape du plan express, même 
   return a.sort((x,y)=>lvlOf(x)-lvlOf(y)||(x.created||0)-(y.created||0)).slice(0,25).map(c=>c.id);
 }
 function rushSheet(){
-  const mod=UI.rushMod, m=MODS[mod]; if(!m) return sheetTop('Plan express')+'<p>Choisis une matière.</p>';
+  let mod=UI.rushMod, m=MODS[mod];
+  if(!m){ const nx=exdNext(); if(nx && MODS[nx.mod]){ UI.rushMod=mod=nx.mod; m=MODS[mod]; } } // pas de matière choisie : celle du prochain examen
+  if(!m) return sheetTop('Plan express')+rushPickHTML(); // aucune date : on te demande, sans page vide
   const x=exdRow(m), B=rushBlocks(x), tot=B.reduce((a,b)=>a+b.min,0);
   const when=x.days==null?'':x.days<0?'Date passée':x.days===0?"C'est aujourd'hui":x.days===1?"C'est demain":'Dans '+x.days+' jours';
   const head=`<section class="panel stack"><div class="stat-grid"><div><b>${x.days!=null&&x.days>=0?'J-'+x.days:'—'}</b><span>${x.date?esc(fmtShort(x.date)):'pas de date'}</span></div>
