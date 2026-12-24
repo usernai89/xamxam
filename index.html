@@ -2608,7 +2608,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 127; // à changer avec VERSION dans sw.js
+const APP_VER = 128; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -4153,10 +4153,15 @@ async function generate(){
 function saveGenerated(){ // les cartes de Claude vont directement dans la leçon, sans étape de relecture
   const g=UI.gen; const ids=[];
   const base=now(); let k=0; // créées du général au détail : les nouvelles cartes arrivent dans cet ordre
-  for(const r of byLvl((g.results||[]).filter(r=>!r.off))){ const c=newCard({chap:g.chap, type:r.type, front:r.front, back:r.back, hint:r.hint||'', obj:r.obj||'', lvl:r.lvl||0, redo:REDO_V, created:base+(k++)*10, choices:r.choices||[], answer:r.answer||[]}); saveCard(c); ids.push(c.id); }
+  const have=new Set(Object.values(S.cards).filter(c=>c.chap===g.chap && !c.tmp).map(c=>preKey(c.front))); let dup=0; // une question déjà dans la leçon n'y entre pas deux fois
+  for(const r of byLvl((g.results||[]).filter(r=>!r.off))){
+    const k2=preKey(r.front); if(k2 && have.has(k2)){ dup++; continue; } if(k2) have.add(k2);
+    const c=newCard({chap:g.chap, type:r.type, front:r.front, back:r.back, hint:r.hint||'', obj:r.obj||'', lvl:r.lvl||0, redo:REDO_V, created:base+(k++)*10, choices:r.choices||[], answer:r.answer||[]}); saveCard(c); ids.push(c.id); }
   if(g.chap && statusOf(g.chap)===0) setStatus(g.chap,1);
   g.results=null; g.saved=ids.length?{ids, chap:g.chap, text:g.text, objs:lessonObjs(g.text)}:null; updateDueDot();
-  toast(ids.length?plural(ids.length,'carte')+' ajoutée'+(ids.length>1?'s':'')+' à la leçon':'Aucune carte à ajouter.', 3200); rerender();
+  const same=dup?' · '+(dup>1?dup+' étaient déjà là':'une était déjà là'):'';
+  toast(ids.length?plural(ids.length,'carte')+' ajoutée'+(ids.length>1?'s':'')+' à la leçon'+same
+    :dup?'Ces '+(dup>1?dup+' questions sont déjà':'cette question est déjà')+' dans ta leçon : rien à ajouter.':'Aucune carte à ajouter.', 3600); rerender();
 }
 function savedPanel(){
   const sv=UI.gen.saved, cs=sv.ids.map(id=>S.cards[id]).filter(Boolean), ch=CH[sv.chap], wait=cs.some(isHeld);

@@ -65,6 +65,9 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Jamais deux fois la même carte** : à l'enregistrement, une question dont l'énoncé existe déjà
+  dans la leçon (comparaison insensible à la casse et à la ponctuation) n'est pas recréée, et
+  l'appli le dit : « 12 cartes ajoutées · 3 étaient déjà là ». Code : `saveGenerated`.
 - **Audit des 1 921 cartes du cours** : 10 QCM avaient leurs 5 propositions vraies (on cochait tout
   et c'était juste). Pour chacun, la proposition la moins distinctive a été remplacée par son
   contraire, tiré du cours, et l'information est passée dans l'explication. `qcmSync` (version
