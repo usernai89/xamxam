@@ -2699,7 +2699,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 146; // à changer avec VERSION dans sw.js
+const APP_VER = 147; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -9999,20 +9999,27 @@ function otParse(text){
 }
 const otIdx = (L, obj) => objCardMap(L, [{obj}]).findIndex(x=>x.length>0);
 function otAdopt(id, items){ // les objectifs traités par Claude deviennent ceux de la leçon
-  const list=items.map(it=>String(it.obj||'').replace(/^\s*\d{1,2}\s*[.)\-–:]\s*/,'').trim()).filter(t=>t && !obJunk(t)).slice(0,30).map(x=>x.slice(0,220));
+  const seen=new Set(), list=[]; // le même objectif écrit deux fois ne fait qu'une ligne
+  for(const it of items){ const t=String(it.obj||'').replace(/^\s*\d{1,2}\s*[.)\-–:]\s*/,'').trim();
+    if(!t || obJunk(t)) continue; const k=preKey(t); if(seen.has(k)) continue; seen.add(k); list.push(t.slice(0,220)); if(list.length>=30) break; }
   if(list.length) mqSet(id, {ob:list, obs:'claude'}); return list.length;
 }
 function otApply(id, items, ad, part){ // la réponse existante reste ; l'essentiel et l'organigramme s'y ajoutent, les objectifs sans réponse ont leur carte ; chacun a ses exercices : QROC en sémiologie, QCM ailleurs
   let L=chapObjs(id).list; const wo=items.filter(it=>it.obj), hit=wo.filter(it=>otIdx(L, it.obj)>=0).length; ad=ad||0;
   if(!ad && !part && wo.length && hit*2<wo.length && (ad=otAdopt(id, wo))) L=chapObjs(id).list; // surtout d'autres objectifs que la liste : ceux écrits dans la leçon, que Claude a pris
   const QC=isQroc(id), m=otMap(id, L), mx=otExMap(id, L), base=now(); let k=0, up=0, nx=0, t=0;
+  const dup={}; for(const it of items){ const i=otIdx(L, it.obj); if(i>=0) dup[i]=(dup[i]||0)+1; } // un objectif traité en plusieurs morceaux
   for(const it of items){ const i=otIdx(L, it.obj); if(i<0) continue; let a=otSort(m[i])[0]||null;
     if(a){ const ch={}; if(it.g && !String(a.gen||'').trim()) ch.gen=it.g; if(it.sch && !a.sch) ch.sch=it.sch; if(!String(a.back||'').trim() && it.d) ch.back=it.d;
-      if(Object.keys(ch).length){ Object.assign(a, ch); saveCard(a); up++; } }
+      if(Object.keys(ch).length){ Object.assign(a, ch); saveCard(a); up++; }
+      const nd=String(it.d||'').trim(); // les morceaux suivants s'ajoutent : chacun aura son organigramme
+      if(dup[i]>1 && nd && !otSort(m[i]).some(c=>preKey(String(c.back||''))===preKey(nd))){
+        const b=newCard({chap:id, type:'qa', front:it.q||L[i], back:nd, gen:it.g||'', sch:it.sch||null, obj:(i+1)+'. '+L[i], lvl:1, redo:REDO_V, created:base+(t++)*10});
+        saveCard(b); m[i].push(b); k++; } }
     else if(it.d||it.g){ a=newCard({chap:id, type:'qa', front:it.q||L[i], back:it.d||it.g, gen:it.g||'', sch:it.sch||null, obj:(i+1)+'. '+L[i], lvl:1, redo:REDO_V, created:base+(t++)*10}); saveCard(a); m[i].push(a); k++; }
     if(!mx[i].length) for(const x of ((QC?it.qroc:it.qcm)||[]).slice(0,5)){ const f={chap:id, front:x.front, back:x.back||'', hint:x.hint||'', obj:(i+1)+'. '+L[i], lvl:[1,2,3].includes(x.lvl)?x.lvl:1, redo:REDO_V, created:base+(t++)*10};
       const c=newCard(QC?{...f, type:'qa', qroc:1}:{...f, type:'qcm', choices:x.choices, answer:x.answer}); saveCard(c); mx[i].push(c); nx++; }
-    if(a && a.type!=='qcm' && !a.qroc && !a.ref && mx[i].length){ a.ref=1; saveCard(a); } } // ses exercices vont en révision, sa réponse reste à apprendre
+    if(mx[i].length) for(const c of otSort(m[i])){ if(c.type!=='qcm' && !c.qroc && !c.ref){ c.ref=1; saveCard(c); } } } // ses exercices vont en révision, ses réponses restent à apprendre
   if((k||nx) && statusOf(id)===0) setStatus(id,1);
   if(k||up||ad||nx){ updateDueDot(); toast([ad?plural(ad,'objectif repris de la réponse de Claude','objectifs repris de la réponse de Claude'):'', k?plural(k,'objectif traité','objectifs traités'):'', up?plural(up,'objectif complété','objectifs complétés'):'', nx?(QC?plural(nx,'QROC ajoutée','QROC ajoutées'):plural(nx,'QCM ajouté','QCM ajoutés')):''].filter(Boolean).join(', ')+'.', 3200); }
   return k+up+ad+nx;

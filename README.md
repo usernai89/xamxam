@@ -65,6 +65,11 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Un objectif traité en plusieurs morceaux reste un seul objectif** : quand la réponse de Claude
+  revenait découpée (une entrée par entité, même intitulé d'objectif), la liste affichait le même
+  objectif deux ou trois fois et seule la première réponse était gardée. Les intitulés en double
+  sont fusionnés, chaque morceau garde sa réponse — et donc son propre organigramme, titré par son
+  entité (« Carence en fer », « Carence en B12 »…). Code : `otAdopt` (`seen`), `otApply` (`dup`).
 - **Envoyer et imprimer un organigramme** : « Envoyer » le met en texte propre (étapes numérotées,
   puces, flèches, sans astérisques) et le passe au partage du téléphone, ou le copie. « Imprimer »
   sort la leçon entière en fiche de révision : barres, boutons et consignes d'écran disparaissent,
