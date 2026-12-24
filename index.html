@@ -2687,7 +2687,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 143; // à changer avec VERSION dans sw.js
+const APP_VER = 144; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -10122,7 +10122,15 @@ function otAuto(t, cs){ // sans organigramme de Claude : le type selon le mécan
   let nodes=(cs.length===1?orgCard(cs[0]):cs.map(x=>x.type==='cloze'?orgCard(x)[0]:{t:plain(x.front), h:1, c:orgCard(x).filter(keep)})).filter(keep), root='';
   if(nodes.length===1&&nodes[0].h&&nodes[0].c.length){ root=nodes[0].t; nodes=nodes[0].c; } // une seule rubrique : elle devient le titre
   const tree=ns=>ns.map(x=>({t:x.t, c:tree(x.c||[])}));
-  const list=k=>{ if(nodes.length===1&&nodes[0].c.length>=k) return nodes[0].c.map(x=>x.t); const lf=nodes.filter(x=>!x.h&&!(x.c&&x.c.length)); return lf.length>=k&&lf.length>=nodes.length-1?lf.map(x=>x.t):null; };
+  let lh=''; // le nom de la rubrique qui ouvre la série : il fait le titre
+  const list=k=>{ lh='';
+    if(nodes.length===1&&nodes[0].c.length>=k){ if(nodes[0].h) lh=nodes[0].t; return nodes[0].c.map(x=>x.t); }
+    const lf=nodes.filter(x=>!x.h&&!(x.c&&x.c.length)); if(!(lf.length>=k&&lf.length>=nodes.length-1)) return null;
+    const n0=nodes[0]; // « **Mécanisme** : première ligne » puis la suite : la première ligne ne se perd pas
+    if(n0&&n0.h&&n0.c&&n0.c.length&&n0!==lf[0]){ lh=n0.t; return n0.c.map(x=>x.t).concat(lf.map(x=>x.t)); }
+    return lf.map(x=>x.t); };
+  const heads=k=>{ const hs=nodes.filter(x=>x.h && x.c && x.c.length); // une réponse en rubriques « **Titre** : texte » fait aussi des étapes
+    return hs.length>=k && hs.length>=nodes.length-1 ? hs.map(x=>`**${x.t}** : ${x.c.map(y=>y.t).join(' ')}`) : null; };
   const steps=a=>a.slice(0,10).map(x=>{ const m=String(x).match(/^\*\*([^*]{1,60})\*\*\s*:?\s*(.*)$/); return m?{t:m[1], d:m[2]}:{t:x, d:''}; });
   if(cs.length>=2 && /compar|differenci|distingu|oppos/.test(f)){ const P=cs.slice(0,4).map(c=>orgParse(c.back)), R=P.map(ps=>{ const r={}; for(const x of ps) if(x.h) r[fold(x.t)]={t:x.t, v:x.c.map(y=>y.t).join(' ; ')}; return r; });
     const ks=[...new Set(R.flatMap(r=>Object.keys(r)))].filter(k=>k!=='pourquoi' && R.filter(r=>r[k]).length>=2);
@@ -10130,9 +10138,9 @@ function otAuto(t, cs){ // sans organigramme de Claude : le type selon le mécan
   const mech=nodes.find(x=>x.h && x.c && x.c.length>=2 && /^(?:mecanisme|physiopathologie|pathogenie)/.test(fold(x.t).replace(/[^a-z]/g,'')));
   if(mech && /expliqu|mecanisme|physiopath|pathogen/.test(f)) return {type:'cascade', titre:mech.t, etapes:steps(mech.c.map(y=>y.t))};
   let a;
-  if(/cycle|retrocontrole|boucle/.test(f) && (a=list(3))) return {type:'circulaire', titre:root||otSubj(t), etapes:steps(a)};
-  if(/mecanisme|physiopath|pathogen|consequence|complication|evolution|expliqu/.test(f) && (a=list(2))) return {type:'cascade', titre:root, etapes:steps(a)};
-  if(/etape|deroulement|demarche|conduite a tenir|technique|protocole|principe|methode|realis|dosage|prise en charge/.test(f) && (a=list(2))) return {type:'lineaire', titre:root, etapes:steps(a)};
+  if(/cycle|retrocontrole|boucle/.test(f) && (a=list(3)||heads(3))) return {type:'circulaire', titre:root||lh||otSubj(t), etapes:steps(a)};
+  if(/mecanisme|physiopath|pathogen|consequence|complication|evolution|expliqu/.test(f) && (a=list(2))) return {type:'cascade', titre:root||lh, etapes:steps(a)};
+  if(/etape|deroulement|demarche|conduite a tenir|technique|protocole|principe|methode|realis|dosage|prise en charge/.test(f) && (a=list(2)||heads(2))) return {type:'lineaire', titre:root||lh, etapes:steps(a)};
   if(/\bfonctions\b|\broles?\b|\bfonction (?:de|du|des|d['’])/.test(f) && nodes.filter(x=>x.h).length>=2){ const sub=(t.match(/(?:fonctions?|r[ôo]les?)\s+(?:de la |du |des |de l['’]|de |d['’])(.+)$/i)||[])[1];
     return {type:'fonctionnel', titre:'', centre:sub?sub.charAt(0).toUpperCase()+sub.slice(1):otSubj(t), fonctions:nodes.filter(x=>x.h).slice(0,10).map(x=>({t:x.t, c:(x.c||[]).map(y=>y.t)}))}; }
   if(/class|stade|grade|categor|types? d/.test(f) && nodes.length>=2) return {type:'hierarchique', titre:root||otSubj(t), noeuds:tree(nodes)};
