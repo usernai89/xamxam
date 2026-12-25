@@ -65,6 +65,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Revoir la clé qui relie le téléphone et l'ordinateur** : sur un appareil déjà relié, Moi ·
+  Téléphone et ordinateur affiche maintenant la clé de synchronisation, avec un bouton pour la
+  copier. Avant, elle n'était saisie qu'une fois et plus jamais visible : impossible de relier un
+  nouvel appareil sans en recréer une sur GitHub. Code : `gsPanel`, `gs-key`, `gs-copy`.
 - **Tout se lit, dans les douze thèmes, de jour comme de nuit** : chaque texte de l'appli a été
   mesuré sur son vrai fond, écran par écran, dans les 21 combinaisons thème × mode. Vingt-sept
   textes passaient sous le seuil de lisibilité — le pire à 2,26 : le « Plan express » de l'accueil

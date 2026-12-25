@@ -2712,7 +2712,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 152; // à changer avec VERSION dans sw.js
+const APP_VER = 153; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -5266,7 +5266,12 @@ function gsPanel(){
    <button class="btn btn-soft" data-act="upd-check">Rechercher une mise à jour</button>
    ${on?`<p class="small">Relié au compte GitHub <strong>${esc(GS.login||'?')}</strong>. ${GS.busy?'Synchronisation…':GS.last?'Dernière synchronisation : '+ago(GS.last)+'.':''}</p>
      <p class="small muted">Tes cartes, le statut de tes leçons, tes notes, tes documents (PDF, photos, fichiers), tes examens et tes réglages sont mis en commun avec tes autres appareils dès qu'il y a internet. Les documents de plus de 5 Mo restent sur l'appareil où tu les as ajoutés.</p>
-     <div class="row"><button class="btn btn-soft" style="flex:1" data-act="gs-now" ${GS.busy?'disabled':''}>Synchroniser maintenant</button><button class="btn" style="flex:1" data-act="gs-off">Déconnecter</button></div>`
+     <div class="row"><button class="btn btn-soft" style="flex:1" data-act="gs-now" ${GS.busy?'disabled':''}>Synchroniser maintenant</button><button class="btn" style="flex:1" data-act="gs-off">Déconnecter</button></div>
+     ${UI.gsKey?`<div class="hintbox"><p class="eyebrow">Ma clé, pour relier un autre appareil</p>
+       <p class="mono small" style="margin:0;word-break:break-all;user-select:all">${esc(GS.token)}</p>
+       <div class="row" style="margin-top:8px"><button class="btn btn-soft" style="flex:1" data-act="gs-copy">Copier la clé</button><button class="btn btn-ghost" style="flex:1" data-act="gs-key">Masquer</button></div>
+       <p class="small muted" style="margin:6px 0 0">Colle-la sur ton autre appareil, dans ce même écran. Ne la montre à personne d'autre.</p></div>`
+      :`<button class="btn btn-ghost" data-act="gs-key">Revoir ma clé (pour relier un autre appareil)</button>`}`
    :`<p class="small">Pour retrouver les mêmes cartes, notes et examens sur ton téléphone et ton ordinateur. Ça passe par ton compte GitHub, une seule fois par appareil :</p>
      <ol class="small" style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px">
       <li>Touche <strong>Créer ma clé</strong> (connecte-toi à GitHub si besoin).</li>
@@ -7052,6 +7057,8 @@ document.addEventListener('click', async e=>{
     case 'exam-save': saveModuleExam(); break;
     case 'gs-link': { const t=($('#gsToken')||{}).value||''; if(!/^(ghp_|github_pat_|gho_)/.test(t.trim())){ toast('Colle la clé copiée sur GitHub (elle commence par ghp_).'); break; } gsConnect(t); break; }
     case 'gs-now': gsSync(true); break;
+    case 'gs-key': UI.gsKey=!UI.gsKey; haptic(); gsPaint(); break; // la clé reste lisible depuis l'appareil déjà relié
+    case 'gs-copy': copyText(GS.token); break;
     case 'gs-off': armConfirm(a,'Confirmer : déconnecter cet appareil', gsDisconnect); break;
     case 'share-exam': { const e=S.exams[UI.examId]; shareFile(e.title, [], [e]); break; }
     case 'share-chap': { const ch=CH[d.id]; shareFile(ch.title, Object.values(S.cards).filter(c=>c.chap===d.id && !c.example), []); break; }
