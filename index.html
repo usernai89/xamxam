@@ -633,6 +633,13 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 .rd-miss{font-style:italic;color:var(--muted);font-size:.9375rem;margin:0}
 @media (min-width:620px){.rd-card{padding:16px 18px}.rd-cc{flex-basis:32%;max-width:190px}}
 /* Le sujet d'examen : la mise en page d'une épreuve sur papier */
+/* Les valeurs et leurs seuils, alignés : on lit la valeur à gauche, ce qu'elle veut dire à droite */
+.vt{margin:8px 0 0;display:grid;grid-template-columns:minmax(0,max-content) 1fr;gap:0;align-items:baseline}
+.vt dt,.vt dd{padding:7px 0;border-top:1px solid var(--line);min-width:0;overflow-wrap:break-word}
+.vt dt{font-weight:700;font-variant-numeric:tabular-nums;padding-right:16px}
+.vt dd{margin:0}
+.vt dt.solo{grid-column:1/-1}
+.vt dt:first-child,.vt dt:first-child+dd{border-top:0}
 .ex-paper{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 16px;font-size:.9375rem;line-height:1.5}
 .ex-hd{text-align:center;border-bottom:2px solid var(--fg);padding-bottom:12px;margin-bottom:18px}
 .ex-hd h2{margin:0 0 6px;font-size:1.25rem;line-height:1.25;text-transform:uppercase;letter-spacing:.02em}
@@ -2169,6 +2176,32 @@ function armConfirm(btn, label, fn){
 
 // Markdown léger : ## titres, - listes, 1. listes, **gras**, *italique*, ==surligné==
 function inline(s){ return s.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/==(.+?)==/g,'<mark>$1</mark>').replace(/(^|[\s(])\*([^*\s][^*]*?)\*(?=[\s).,;:!?]|$)/g,'$1<em>$2</em>'); }
+// Une réponse pleine de seuils tient mal en un seul paragraphe : on aligne chaque valeur
+// en face de ce qu'elle veut dire. On ne change ni les mots, ni l'ordre : seulement la mise en page.
+const V_UNIT = "(?:mg\\/dL|mg\\/kg|mg\\/mL|mg\\/L|µg\\/mL|µg\\/kg|µg\\/L|ng\\/mL|ng\\/L|pg\\/mL|g\\/dL|g\\/24h|g\\/L|mmol\\/L|µmol\\/L|nmol\\/L|mEq\\/L|UI\\/mL|UI\\/L|U\\/L|G\\/L|T\\/L|mL\\/min|mL\\/kg|\\/mm3|\\/mm³|\\/µL|\\/min|mm\\/h|mmHg|cmH2O|mOsm|mm|cm|mL|dL|kg|bpm|°C|%|‰|L|g|ans?|jours?|semaines?|mois|heures?|minutes?|min|h)";
+const RE_VAL = new RegExp("[<>≤≥=~±]?\\s*\\d[\\d\\s.,]*(?:\\s*(?:à|a|-|–|—|et)\\s*[<>≤≥]?\\s*\\d[\\d\\s.,]*)?\\s*" + V_UNIT + "(?![a-zà-ÿ0-9\\/])", "i");
+function valRows(text){
+  const raw=String(text||''); if(!raw.trim() || /\n/.test(raw.trim()) || raw.length>460) return null; // déjà en lignes, ou trop long : on n'y touche pas
+  if(/[*_`#|]/.test(raw)) return null; // du gras, une liste, un tableau : la mise en forme est déjà voulue
+  const t=raw.replace(/\s+/g,' ').trim();
+  const out=[];
+  for(const p of t.split(/\s*[;]\s*/))
+    for(const q of p.split(/(?<=[^\d\s])\.\s+(?=[<>≤≥]?\s*\d)/)){ const x=q.trim().replace(/[.;]\s*$/,'').trim(); if(x) out.push(x); }
+  if(out.length<2 || out.length>9) return null;
+  const rows=[];
+  for(const x of out){ const m=x.match(RE_VAL); if(!m) return null; // une ligne sans valeur : ce n'est pas un tableau de seuils
+    const pre=x.slice(0, m.index).replace(/\s*[:=]\s*$/,'').trim(); // « VS normale < 20 mm/h » : l'étiquette passe à droite
+    if(pre.length>34) return null;
+    const post=x.slice(m.index+m[0].length).replace(/^\s*(?:[:=–—-]|→|=>)\s*/,'').trim();
+    rows.push({v:m[0].trim(), t:[pre, post].filter(Boolean).join(' '), pre:!!pre}); }
+  if(rows.filter(r=>!r.pre).length*2 < rows.length) return null; // trop de phrases : c'est un texte, pas un tableau
+  if(rows.filter(r=>r.t).length<2) return null; // il faut au moins deux interprétations, sinon une phrase suffit
+  return rows;
+}
+function valTableHTML(rows){ // une grille : toutes les valeurs dans la même colonne, toutes les interprétations dans l'autre
+  return `<dl class="vt">${rows.map(r=>`<dt${r.t?'':' class="solo"'}>${esc(r.v)}</dt>${r.t?`<dd>${esc(r.t)}</dd>`:''}`).join('')}</dl>`;
+}
+const rtHTML = text => { const r=valRows(text); return r?valTableHTML(r):`<div class="rt">${md(text)}</div>`; };
 function md(text){
   const lines=esc(text||'').split(/\r?\n/); let html='', list=null;
   const close=()=>{ if(list){ html+='</'+list+'>'; list=null; } };
@@ -2746,7 +2779,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 156; // à changer avec VERSION dans sw.js
+const APP_VER = 157; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -4109,7 +4142,7 @@ function paintSession(anim){
     const gn=c.type==='qa'?String(c.gen||'').trim():''; // objectif traité : en gros, puis en détail
     const oi=c.chap&&c.obj&&CH[c.chap]?otIdx(chapObjs(c.chap).list, c.obj):-1; // son organigramme, là où il sert : quand on vient de se tromper
     const og=oi>=0&&otSort(otMap(c.chap, chapObjs(c.chap).list)[oi]||[]).length?`<p style="margin:2px 0 0"><button class="btn-link" data-act="org-open" data-id="${esc(c.chap)}" data-o="${oi}">Revoir l'organigramme de cet objectif</button></p>`:'';
-    const inner=`${cur.res?ansResHTML(c,cur):''}${img('back')}${gn?`<p class="eyebrow" style="margin:0">En gros</p><div class="rt">${md(gn)}</div>${c.back?'<p class="eyebrow" style="margin:0">En détail</p>':''}`:''}${c.back?`<div class="rt">${md(c.type==='qcm'?qcmRelabel(c.back, cur.ord):c.back)}</div>`:''}${c.say?`<button class="btn btn-ghost" style="align-self:flex-start" data-act="say" data-l="en-US" data-t="${esc(c.say)}">${I.ear} Écouter en anglais</button>`:''}${c.hint?`<div class="hintbox"><p class="eyebrow">Pour retenir</p><div class="rt">${md(c.hint)}</div></div>`:''}${og}`;
+    const inner=`${cur.res?ansResHTML(c,cur):''}${img('back')}${gn?`<p class="eyebrow" style="margin:0">En gros</p><div class="rt">${md(gn)}</div>${c.back?'<p class="eyebrow" style="margin:0">En détail</p>':''}`:''}${c.back?rtHTML(c.type==='qcm'?qcmRelabel(c.back, cur.ord):c.back):''}${c.say?`<button class="btn btn-ghost" style="align-self:flex-start" data-act="say" data-l="en-US" data-t="${esc(c.say)}">${I.ear} Écouter en anglais</button>`:''}${c.hint?`<div class="hintbox"><p class="eyebrow">Pour retenir</p><div class="rt">${md(c.hint)}</div></div>`:''}${og}`;
     back=qa+(inner?`<div class="fl-back"><p class="fl-lab">${c.type==='qcm'?'Explication':'Réponse'}</p>${inner}</div>`:'');
   }
   const vd=autoVerdict(c, cur), tapR=!cur.revealed && !cur.disc && c.type!=='qcm' && !am; // toucher la carte montre la réponse
@@ -5065,7 +5098,7 @@ function examPaperSheet(id){ // le sujet tel qu'on le lit sur papier : en-tête,
     const ch=qcm?`<ol class="ex-ch">${it.choices.map((c,j)=>`<li class="${show&&ans.has(j)?'ex-ok':''}"><span class="ex-k">${String.fromCharCode(65+j)}.</span><span>${esc(c)}</span></li>`).join('')}</ol>`:'';
     const bk=String(it.back||'').trim(), hasKey=qcm?ans.size:!!bk; // la réponse et son explication dans un seul bloc
     const head=qcm?`Réponse : <strong>${[...ans].sort((a,b)=>a-b).map(j=>String.fromCharCode(65+j)).join(', ')}</strong>`:'<strong>Réponse attendue</strong>';
-    const key=!show?'':hasKey?`<div class="ex-key"><p style="margin:0">${head}</p>${bk?`<div class="rt">${md(bk)}</div>`:''}</div>`
+    const key=!show?'':hasKey?`<div class="ex-key"><p style="margin:0">${head}</p>${bk?rtHTML(bk):''}</div>`
       :'<p class="ex-key ex-none">Pas de corrigé pour cette question.</p>';
     return `<div class="ex-q"><p class="ex-qt"><span class="ex-qn">${esc(it.num||String(i+1))}.</span> ${esc(it.front)}</p>${ch}${key}</div>`;
   }).join('');

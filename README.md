@@ -65,6 +65,14 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Les valeurs et leurs seuils se lisent d'un coup d'œil** : une réponse comme « < 5 mg/L.
+  > 100 mg/L : infection bactérienne ; 10 à 100 mg/L : maladie inflammatoire » tenait en un seul
+  paragraphe, impossible à lire. Chaque valeur passe maintenant dans sa colonne, en face de ce
+  qu'elle veut dire, séparées par un filet. Les mots et l'ordre ne changent pas : c'est de la mise
+  en page, rien d'autre. Une étiquette placée avant la valeur (« VS normale < 20 mm/h ») passe à
+  droite. Une phrase ordinaire, une réponse déjà en liste ou déjà mise en forme n'est pas touchée,
+  et il faut au moins deux valeurs avec leur interprétation pour qu'un tableau se forme.
+  Code : `valRows`, `valTableHTML`, `rtHTML`, `.vt`.
 - **Un sujet photographié de travers donne quand même ses questions** : la lecture automatique
   abîme surtout les repères de structure — « l. » pour « 1. », « À. » pour « A. », une virgule à
   la place du point, une puce collée devant la lettre, le point du numéro perdu. Ces repères sont
