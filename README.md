@@ -65,6 +65,12 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **« 4 objectifs attendent leurs QCM » : un rappel à l'accueil, et c'est fait** : quand des
+  objectifs ont leur réponse mais rien pour t'interroger dessus, l'accueil l'annonce en une ligne.
+  Touche-la : Claude prépare les exercices de toutes les leçons concernées, l'une après l'autre,
+  en montrant où il en est, avec un bouton pour arrêter. Sans Claude intégré, elle ouvre la leçon
+  avec la consigne déjà prête. Il parle de QCM, ou de QROC en sémiologie.
+  Code : `qcmGaps`, `qxLineHTML`, `qxRun`.
 - **Hors sémiologie, la révision se fait en QCM, sans exception** : des questions-réponses
   s'étaient glissées en révision en pharmacologie. Cause : la réponse d'un objectif ne sortait de
   la révision que si cet objectif avait aussi des QCM — sans eux, elle était interrogée telle

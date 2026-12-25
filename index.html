@@ -2725,7 +2725,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 154; // à changer avec VERSION dans sw.js
+const APP_VER = 155; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6847,6 +6847,8 @@ document.addEventListener('click', async e=>{
     case 'org-mode': S.prefs.orgMode=d.v==='carte'?'carte':'lire'; savePrefs(); haptic(); paintSheet(); break;
     case 'org-go': { const L=chapObjs(UI.orgId).list; const i=Math.max(0, Math.min(L.length-1, (UI.orgI|0)+(+d.d||0))); if(i===(UI.orgI|0)) break; UI.orgI=i; haptic(); paintSheet(); break; }
     case 'org-list': openSheet(orgListSheet); break;
+    case 'qx-go': qxRun(); break;
+    case 'qx-stop': if(UI.qx) UI.qx.stop=true; haptic(); rerender(); break;
     case 'safe-retry': SAFE=0; UI.tab='home'; UI.sheetStack=[]; render(); break;
     case 'safe-reset': { const keep={t:now(), name:S.prefs.name||'', level:S.prefs.level||'', levelSem:S.prefs.levelSem, exd:{}, org:{}, pre:S.prefs.pre||{}}; // l'affichage repart à neuf, le travail reste
       S.prefs={...clone(DEFAULT_PREFS), ...keep}; savePrefs(); applyTheme(); SAFE=0; UI.tab='home'; UI.sheetStack=[]; UI.mm=null; UI.pn=null; render(); toast('Affichage remis à zéro. Tes cartes et ta progression n\u2019ont pas bougé.', 5000); break; }
@@ -10592,7 +10594,31 @@ function wkLineHTML(){ // le dimanche et le lundi : le point de la semaine, une 
   return `<button class="mis-line" data-act="wk-open"><span><span class="t">Ta semaine en un coup d'\u0153il</span><span class="d">${plural(w.learned.length,'leçon')} apprise${w.learned.length>1?'s':''} · ${plural(w.r,'carte')} revue${w.r>1?'s':''} · ce qu'il faut pour rester dans les temps</span></span><span class="mis-go">Voir</span></button>`;
 }
 function careLineHTML(){ // une seule ligne d'entretien à la fois : l'accueil reste court
-  return wkLineHTML() || cuLineHTML() || bkLineHTML() || dupLineHTML() || '';
+  return wkLineHTML() || cuLineHTML() || bkLineHTML() || qxLineHTML() || dupLineHTML() || '';
+}
+function qcmGaps(){ // les objectifs qui ont déjà leur réponse, mais rien pour t'interroger dessus
+  const mods=new Set(myScopeMods().map(m=>m.id)), out=[];
+  for(const id of Object.keys(S.progress)){ const c=CH[id]; if(!c || !mods.has(c.mod)) continue;
+    const L=chapObjs(id).list; if(!L.length) continue;
+    const T=otTodo(id, L), miss=new Set(T.miss), n=T.noq.filter(i=>!miss.has(i)).length;
+    if(n) out.push({id, n}); }
+  return out.sort((a,b)=>b.n-a.n);
+}
+function qxLineHTML(){
+  const U=UI.qx;
+  if(U) return `<button class="mis-line" data-act="qx-stop"><span>Claude prépare tes exercices… ${U.n} leçon${U.n>1?'s':''} sur ${U.tot}<span class="small muted" style="display:block">Tu peux fermer l'appli, ça continue tant qu'elle est ouverte</span></span><span class="mis-go">Arrêter</span></button>`;
+  const g=qcmGaps(); if(!g.length) return '';
+  const n=g.reduce((s,x)=>s+x.n,0), X=g.every(x=>isQroc(x.id))?'QROC':g.some(x=>isQroc(x.id))?'exercices':'QCM';
+  return `<button class="mis-line" data-act="qx-go"><span>${plural(n,'objectif attend ses '+X,'objectifs attendent leurs '+X)}<span class="small muted" style="display:block">${plural(g.length,'leçon','leçons')} · tu as la réponse, il manque de quoi t'interroger dessus</span></span><span class="mis-go">Les faire</span></button>`;
+}
+async function qxRun(){
+  const g=qcmGaps(); if(!g.length){ toast('Chaque objectif a déjà ses exercices.'); return; }
+  if(!AI.sample){ const id=g[0].id; UI.mqId=id; UI.mq=null; UI.mqFocus=''; openSheet(mqSheet); return; } // la consigne est prête : un seul aller-retour
+  UI.qx={n:0, tot:g.length, stop:false}; rerender();
+  for(const x of g){ if(!UI.qx || UI.qx.stop) break; try{ await otFill(x.id); }catch{} if(UI.qx) UI.qx.n++; rerender(); }
+  UI.qx=null; updateDueDot(); rerender();
+  const left=qcmGaps().reduce((s,x)=>s+x.n,0);
+  toast(left?plural(left,'objectif attend encore ses exercices','objectifs attendent encore leurs exercices')+' : réessaie plus tard.':'Chaque objectif a maintenant ses exercices.', 5000);
 }
 function dupLineHTML(){
   const n=dupN(); if(!n) return '';
