@@ -2184,6 +2184,19 @@ function buildIndex(){
 }
 const allChapters = () => Object.values(CH);
 
+let QSWEEP={fix:0, libres:0}; // ce que le ménage des questions-réponses a trouvé au démarrage
+// Hors sémiologie, la révision se fait en QCM : une question-réponse qui s'y était glissée redevient une fiche à apprendre.
+function qrocSweep(){
+  let fix=0, libres=0;
+  for(const c of Object.values(S.cards||{})){
+    if(!c || c.ref || c.tmp || c.type==='qcm' || c.type==='cloze') continue;
+    if(!c.chap || !CH[c.chap] || isQroc(c.chap)) continue; // la sémiologie garde ses questions-réponses
+    c.ref=1; saveCard(c); fix++; if(!c.obj && !c.qroc) libres++; // objectif, exercice ou carte libre : hors sémiologie, aucune ne part en révision en question-réponse
+  }
+  if(fix) saveLocal();
+  return {fix, libres};
+}
+
 // ---------- État ----------
 const S = { cards:{}, progress:{}, notes:{}, custom:[], stats:{days:{}}, prefs:clone(DEFAULT_PREFS), trash:{}, docs:{}, exams:{}, internat:{prog:{}, fiches:{}, tries:{}, custom:[]}, fsync:{gist:'', up:{}} };
 const LS_KEY='xamxam.v1';
@@ -2712,7 +2725,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 153; // à changer avec VERSION dans sw.js
+const APP_VER = 154; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -10061,7 +10074,7 @@ function otApply(id, items, ad, part){ // la réponse existante reste ; l'essent
     else if(it.d||it.g){ a=newCard({chap:id, type:'qa', front:it.q||L[i], back:it.d||it.g, gen:it.g||'', sch:it.sch||null, obj:(i+1)+'. '+L[i], lvl:1, redo:REDO_V, created:base+(t++)*10}); saveCard(a); m[i].push(a); k++; }
     if(!mx[i].length) for(const x of ((QC?it.qroc:it.qcm)||[]).slice(0,5)){ const f={chap:id, front:x.front, back:x.back||'', hint:x.hint||'', obj:(i+1)+'. '+L[i], lvl:[1,2,3].includes(x.lvl)?x.lvl:1, redo:REDO_V, created:base+(t++)*10};
       const c=newCard(QC?{...f, type:'qa', qroc:1}:{...f, type:'qcm', choices:x.choices, answer:x.answer}); saveCard(c); mx[i].push(c); nx++; }
-    if(mx[i].length) for(const c of otSort(m[i])){ if(c.type!=='qcm' && !c.qroc && !c.ref){ c.ref=1; saveCard(c); } } } // ses exercices vont en révision, ses réponses restent à apprendre
+    if(!QC || mx[i].length) for(const c of otSort(m[i])){ if(c.type!=='qcm' && !c.qroc && !c.ref){ c.ref=1; saveCard(c); } } } // hors sémiologie la réponse d'un objectif reste toujours à apprendre, même sans QCM ; en sémiologie elle sert de QROC tant qu'il n'y a pas d'exercices : elle ne part jamais en révision, même si l'objectif n'a pas encore d'exercices
   if((k||nx) && statusOf(id)===0) setStatus(id,1);
   if(k||up||ad||nx){ updateDueDot(); toast([ad?plural(ad,'objectif repris de la réponse de Claude','objectifs repris de la réponse de Claude'):'', k?plural(k,'objectif traité','objectifs traités'):'', up?plural(up,'objectif complété','objectifs complétés'):'', nx?(QC?plural(nx,'QROC ajoutée','QROC ajoutées'):plural(nx,'QCM ajouté','QCM ajoutés')):''].filter(Boolean).join(', ')+'.', 3200); }
   return k+up+ad+nx;
@@ -11578,7 +11591,7 @@ async function casAiGrade(k){
   if(UI.sheetStack[UI.sheetStack.length-1]===casRunSheet) paintSheet(true);
 }
 // ---------- Démarrage ----------
-loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); itrLoad(); dropAutoCards(); synSweep(); triSweep(); setTimeout(()=>{ exdSweep(); cuSweep(); }, 900); setTimeout(()=>{ qcmFix().catch(()=>{}).then(()=>qcmSync().catch(()=>{})); }, 1500); applyTheme(); updateDueDot(); render();
+loadLocal(); if(!S.prefs.qcmV){ S.prefs.qcmRecall='0'; S.prefs.qcmV=1; try{ savePrefs(); }catch{} } exrLoad(); buildIndex(); QSWEEP=qrocSweep(); itrLoad(); dropAutoCards(); synSweep(); triSweep(); setTimeout(()=>{ exdSweep(); cuSweep(); }, 900); setTimeout(()=>{ if(QSWEEP.fix && !S.prefs.qrocSaid){ S.prefs.qrocSaid=1; savePrefs(); toast(plural(QSWEEP.fix, "carte en question-réponse est repassée en fiche à apprendre : hors sémiologie, la révision se fait en QCM.", "cartes en question-réponse sont repassées en fiches à apprendre : hors sémiologie, la révision se fait en QCM."), 7000); } }, 2600); setTimeout(()=>{ qcmFix().catch(()=>{}).then(()=>qcmSync().catch(()=>{})); }, 1500); applyTheme(); updateDueDot(); render();
 cloudInit(); aiInit();
 if(PWA){ handleSharedLaunch(); setTimeout(()=>gsSync(false), 1500); window.addEventListener('online', ()=>gsSync(false));
   document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible'){ if(now()-GS.last>2*MIN) gsSync(false); else gsCheck(); } else if(document.visibilityState==='hidden'){ clearTimeout(GS.timer); gsSync(false); } });

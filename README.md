@@ -65,6 +65,12 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Hors sémiologie, la révision se fait en QCM, sans exception** : des questions-réponses
+  s'étaient glissées en révision en pharmacologie. Cause : la réponse d'un objectif ne sortait de
+  la révision que si cet objectif avait aussi des QCM — sans eux, elle était interrogée telle
+  quelle. Désormais une réponse d'objectif reste toujours une fiche à apprendre hors sémiologie,
+  et au démarrage l'appli reclasse celles qui étaient déjà parties en révision, en le disant une
+  fois. La sémiologie garde ses questions-réponses, intactes. Code : `otApply`, `qrocSweep`.
 - **Revoir la clé qui relie le téléphone et l'ordinateur** : sur un appareil déjà relié, Moi ·
   Téléphone et ordinateur affiche maintenant la clé de synchronisation, avec un bouton pour la
   copier. Avant, elle n'était saisie qu'une fois et plus jamais visible : impossible de relier un
