@@ -65,6 +65,21 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Un sujet photographié de travers donne quand même ses questions** : la lecture automatique
+  abîme surtout les repères de structure — « l. » pour « 1. », « À. » pour « A. », une virgule à
+  la place du point, une puce collée devant la lettre, le point du numéro perdu. Ces repères sont
+  réparés avant le découpage, sans jamais toucher au texte de la question : un sujet mal lu donne
+  désormais exactement le même résultat qu'un sujet bien lu. Code : `examFix`.
+- **Corriger le texte lu et relire les questions** : le texte modifié était enregistré mais le
+  découpage n'était jamais refait dessus — les corrections ne servaient à rien. Dès qu'on touche
+  au texte, un bandeau apparaît sous lui, pendant la frappe, avec « Relire les questions du texte
+  corrigé ». Code : `impReparseHTML`, `impWarnSync`, `m.textAt`.
+- **Voir l'examen comme un vrai sujet** : « Voir le sujet » présente l'épreuve en page d'examen —
+  en-tête centré avec matière, date, durée et nombre de questions, questions numérotées,
+  propositions A–E alignées. Le corrigé est masqué : un bouton le révèle, les bonnes propositions
+  se surlignent et la réponse s'écrit en clair sous la question, avec son explication. Une
+  question sans corrigé le dit au lieu de laisser un blanc. Imprimable.
+  Code : `examPaperSheet`, `.ex-paper`.
 - **« 4 objectifs attendent leurs QCM » : un rappel à l'accueil, et c'est fait** : quand des
   objectifs ont leur réponse mais rien pour t'interroger dessus, l'accueil l'annonce en une ligne.
   Touche-la : Claude prépare les exercices de toutes les leçons concernées, l'une après l'autre,

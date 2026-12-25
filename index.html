@@ -632,6 +632,26 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.rd-qv>*{filter:none;color:transparent;text-shadow:0 0 7px color-mix(in srgb,var(--ink) 55%,transparent)}}
 .rd-miss{font-style:italic;color:var(--muted);font-size:.9375rem;margin:0}
 @media (min-width:620px){.rd-card{padding:16px 18px}.rd-cc{flex-basis:32%;max-width:190px}}
+/* Le sujet d'examen : la mise en page d'une épreuve sur papier */
+.ex-paper{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 16px;font-size:.9375rem;line-height:1.5}
+.ex-hd{text-align:center;border-bottom:2px solid var(--fg);padding-bottom:12px;margin-bottom:18px}
+.ex-hd h2{margin:0 0 6px;font-size:1.25rem;line-height:1.25;text-transform:uppercase;letter-spacing:.02em}
+.ex-meta{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px;margin:0;font-size:.8125rem;color:var(--muted)}
+.ex-meta span+span::before{content:'·';margin-right:14px;opacity:.6}
+.ex-q{margin:0 0 18px;break-inside:avoid;page-break-inside:avoid}
+.ex-q:last-of-type{margin-bottom:0}
+.ex-qt{margin:0;font-weight:600}
+.ex-qn{font-weight:800;margin-right:2px}
+.ex-ch{list-style:none;margin:7px 0 0;padding:0 0 0 18px;display:flex;flex-direction:column;gap:3px}
+.ex-ch li{display:flex;gap:9px;padding:2px 6px;border-radius:var(--r-sm)}
+.ex-k{flex:none;width:1.5em;font-weight:700;color:var(--muted)}
+.ex-ok{background:var(--good-soft)}
+.ex-ok .ex-k{color:var(--good-ink)}
+.ex-key{margin:8px 0 0;padding:8px 10px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 var(--r-sm) var(--r-sm) 0;font-size:.875rem}
+.ex-key>.rt{margin:2px 0 0}
+.ex-none{color:var(--muted);font-style:italic;border-left-color:var(--line);background:transparent}
+.ex-end{margin:20px 0 0;padding-top:12px;border-top:1px solid var(--line);text-align:center;font-size:.8125rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+@media (min-width:620px){.ex-paper{padding:28px 32px}}
 @media print{ /* l'organigramme sur papier : rien que le contenu */
   body{background:#fff}
   .appbar,.tabbar,#toast,.pn-bar,.rd-tools,.rd-nav,.seg,.sheet-top,.layer-top,#app{display:none!important}
@@ -639,6 +659,7 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
   #sheet{position:static!important;inset:auto!important;max-height:none!important;overflow:visible!important;background:#fff!important;box-shadow:none!important}
   #sheetIn{max-height:none!important;overflow:visible!important;padding:0!important}
   .rd-card,.rd>.rd{break-inside:avoid;page-break-inside:avoid}
+  .ex-paper{border:0!important;padding:0!important;background:#fff!important} .ex-q{break-inside:avoid;page-break-inside:avoid}
   .rd-card{border-color:#999;background:#fff}
   .rd-qv{background:none!important;box-shadow:none!important}
   .rd-qv>*{filter:none!important;opacity:1!important}
@@ -2725,7 +2746,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 155; // à changer avec VERSION dans sw.js
+const APP_VER = 156; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -4622,9 +4643,24 @@ function parseKey(text){
   while((m=re.exec(text))){ const idx=lettersToIdx(m[2]); if(idx.length && !key[m[1]]) key[m[1]]=idx; }
   return key;
 }
+// Ce que la lecture automatique abîme le plus souvent : les repères de structure. On ne touche
+// qu'à eux, en début de ligne, jamais au contenu de la question.
+function examFix(text){
+  return String(text||'').split('\n').map(raw=>{
+    let l=raw;
+    l=l.replace(/^(\s*)[-–—•*·]\s*(?=(?:\(?[A-Ha-h]|\d{1,3})\s*[.)])/, '$1');         // une puce collée devant « A. » ou « 3. »
+    l=l.replace(/^(\s*)[lI|]\s*([.)])\s+/, '$1' + '1$2 ');                             // « l. » ou « I. » lus pour « 1. »
+    l=l.replace(/^(\s*)([A-Ha-h0-9]{1,3})\s*[,;]\s+/, '$1$2. ');                       // virgule lue à la place du point
+    l=l.replace(/^(\s*)[ÀÁÂÃÄÅàáâãäå]\s*([.)])\s+/, '$1A$2 ');                          // « À. » pour « A. »
+    l=l.replace(/^(\s*)[ÈÉÊËèéêë]\s*([.)])\s+/, '$1E$2 ');                              // « É. » pour « E. »
+    l=l.replace(/^(\s*)(\d{1,3})\s{2,}(?=[A-ZÀ-Ý«"(])/, '$1$2. ');                      // le point du numéro perdu
+    l=l.replace(/^(\s*)([A-H])\s{2,}(?=[A-Za-zÀ-ÿ])/, '$1$2. ');                         // le point de la proposition perdu
+    return l;
+  }).join('\n');
+}
 function examLines(text){
   const out=[];
-  for(const raw of cleanText(text).split('\n')){ const l=raw.trim(); if(!l) continue;
+  for(const raw of examFix(cleanText(text)).split('\n')){ const l=raw.trim(); if(!l) continue;
     // propositions écrites sur une seule ligne : « A. … B. … C. … »
     if(/^\(?A\s*[.)\-]\s/.test(l) || /\s\(?A\s*[.)]\s.+\s\(?B\s*[.)]\s/.test(l)) out.push(...l.split(/\s+(?=\(?[A-H]\s*[.)]\s)/)); else out.push(l); }
   return out;
@@ -4687,7 +4723,7 @@ ${o.text.trim().slice(0,14000)}
 }
 const IMP_MAX=200000;
 function impRefresh(){ if(UI.sheetStack.length) paintSheet(true); else rerender(); }
-function resetImpDoc(){ const m=UI.imp; m.blobs=[]; m.text=''; m.file=''; m.items=null; m.msg=''; m.err=''; m.scanned=null; m.paste=''; }
+function resetImpDoc(){ const m=UI.imp; m.blobs=[]; m.text=''; m.textAt=''; m.file=''; m.items=null; m.msg=''; m.err=''; m.scanned=null; m.paste=''; }
 async function readDocFile(f){
   const m=UI.imp; resetImpDoc(); m.blobs=[f]; m.file=f.name; m.busy=true; m.msg='Lecture de « '+f.name+' »…'; impRefresh();
   const prog=t=>{ const el=$('#impProg'); if(el) el.textContent=t; };
@@ -4708,7 +4744,7 @@ async function readDocFile(f){
   }catch(e){
     m.msg=''; m.err=e&&e.old?"Ancien format Word/PowerPoint (.doc, .ppt) : ouvre-le et enregistre-le en .docx, .pptx ou PDF, puis réessaie.":(!navigator.onLine?"Pas de connexion : la première lecture d'un PDF a besoin d'internet. Réessaie une fois connecté.":"Impossible de lire ce fichier. Essaie de l'exporter en PDF, ou colle le texte.");
   }
-  m.busy=false; if(m.text && m.kind==='exam') m.items=parseExam(m.text); impRefresh();
+  m.busy=false; if(m.text && m.kind==='exam') m.items=parseExam(m.text); m.textAt=m.text; impRefresh();
 }
 async function runOcr(kind, files){
   const m=UI.imp; m.busy=true; m.err=''; impRefresh();
@@ -4724,7 +4760,7 @@ async function runOcr(kind, files){
     if(!m.text.trim()) m.err="Aucun texte reconnu. Prends la photo bien à plat, nette et éclairée.";
     else m.msg=(m.msg?m.msg+' ':'')+'Texte reconnu automatiquement : relis-le, il peut y avoir des erreurs.';
   }catch(e){ m.err="La lecture automatique a échoué. Vérifie ta connexion internet (nécessaire la première fois), puis réessaie."; }
-  m.busy=false; if(m.text && m.kind==='exam') m.items=parseExam(m.text); impRefresh();
+  m.busy=false; if(m.text && m.kind==='exam') m.items=parseExam(m.text); m.textAt=m.text; impRefresh();
 }
 function examLabel(){ return (UI.imp.year||'').trim() || 'Sans année'; }
 function saveExamItems(){
@@ -4766,9 +4802,14 @@ function docImportPanel(){
     else html+=`<p class="small muted" style="margin:0">Claude complète les réponses s'il n'y a pas de corrigé.</p>${aiDuoHTML('exam', '', {ta:`<label class="field">Réponse de l'IA<textarea data-input="imp2-paste" placeholder="[{&quot;type&quot;:&quot;qcm&quot;, …}]">${esc(m.paste)}</textarea></label>`, go:`<button class="btn btn-soft" data-act="imp-exam-read">Lire la réponse</button>`})}`;
   }
   html+='</section>';
-  if(exam && m.items) html+=examResultsPanel();
+  if(exam && m.items) html+=`<div id="impReparse">${impReparseHTML()}</div>`+examResultsPanel();
   return html;
 }
+const impReparseHTML = () => { const m=UI.imp; // le texte a bougé depuis le découpage : on le dit pendant qu'elle corrige, sans tout redessiner
+  return (m.kind==='exam' && m.items && (m.text||'')!==(m.textAt||''))?`<div class="notice warn stack" style="gap:8px"><strong>Tu as modifié le texte lu</strong>
+    <p class="small" style="margin:0">Les questions ci-dessous viennent encore de l'ancien texte. Relis-les pour prendre tes corrections — ce que tu as déjà retouché question par question sera remplacé.</p>
+    <button class="btn btn-primary" data-act="imp-exam-parse">Relire les questions du texte corrigé</button></div>`:''; };
+function impWarnSync(){ const el=$('#impReparse'); if(el) el.innerHTML=impReparseHTML(); }
 function examResultsPanel(){
   const m=UI.imp; const items=m.items;
   if(!items.length) return `<section class="panel"><p>Je n'ai reconnu aucune question numérotée. Vérifie que les questions commencent par un numéro (1., 2.…) et les propositions par une lettre (A., B.…), ou utilise « Avec Claude ».</p></section>`;
@@ -5000,6 +5041,7 @@ function examSheet(id){
     <p class="small muted">${e.date?fmtExamDate(e.date)+' · ':''}${plural(n,'question')} · ${k===n?'corrigé complet':k?k+' avec corrigé, '+(n-k)+' sans':'pas de corrigé'}</p></div>
    ${live?`<button class="btn btn-primary btn-lg" data-act="exr-resume">Reprendre · question ${EXR.i+1} sur ${EXR.idx.length}</button><button class="btn" data-act="exr-start">Recommencer à zéro</button>`
      :`<button class="btn btn-primary btn-lg" data-act="exr-start" ${n?'':'disabled'}>Faire l'examen</button>`}
+   <button class="btn btn-soft" data-act="ex-paper" ${n?'':'disabled'}>Voir le sujet</button>
    <label class="field">Durée<select data-input="ex-dur">${DURS.map(([v,l])=>`<option value="${v}" ${(+e.dur||0)===v?'selected':''}>${l}</option>`).join('')}</select>
     <span class="field-hint">Le chronomètre s'arrête quand tu quittes l'examen.${k<n?' Sans corrigé, tu indiques les bonnes réponses pendant la correction.':''}</span></label>
    ${at.length?`<section class="panel"><div class="section-title"><h3>Mes résultats</h3>${best>=0?`<span class="small muted">meilleure note : ${fmt20(best)}</span>`:''}</div>
@@ -5012,6 +5054,30 @@ function examSheet(id){
    </div></section>
    <label class="field">Date de l'examen<input type="date" data-input="ex-date" value="${esc(e.date)}"></label>
    <button class="btn danger" data-act="exam-del">Supprimer cet examen</button>`;
+}
+
+function examPaperSheet(id){ // le sujet tel qu'on le lit sur papier : en-tête, questions numérotées, propositions A-E
+  const e=S.exams[id]; if(!e) return sheetTop('Sujet')+'<p>Examen introuvable.</p>';
+  const show=!!UI.exPaperKey, n=e.items.length, k=examKeyCount(e);
+  const meta=[fmtExamDate(e.date), (MODS[e.mod]||{}).name||'', +e.dur?fmtDur(+e.dur*MIN):'Sans limite de temps', plural(n,'question')].filter(Boolean);
+  const body=e.items.map((it,i)=>{
+    const qcm=it.type==='qcm' && (it.choices||[]).length, ans=new Set(it.answer||[]);
+    const ch=qcm?`<ol class="ex-ch">${it.choices.map((c,j)=>`<li class="${show&&ans.has(j)?'ex-ok':''}"><span class="ex-k">${String.fromCharCode(65+j)}.</span><span>${esc(c)}</span></li>`).join('')}</ol>`:'';
+    const bk=String(it.back||'').trim(), hasKey=qcm?ans.size:!!bk; // la réponse et son explication dans un seul bloc
+    const head=qcm?`Réponse : <strong>${[...ans].sort((a,b)=>a-b).map(j=>String.fromCharCode(65+j)).join(', ')}</strong>`:'<strong>Réponse attendue</strong>';
+    const key=!show?'':hasKey?`<div class="ex-key"><p style="margin:0">${head}</p>${bk?`<div class="rt">${md(bk)}</div>`:''}</div>`
+      :'<p class="ex-key ex-none">Pas de corrigé pour cette question.</p>';
+    return `<div class="ex-q"><p class="ex-qt"><span class="ex-qn">${esc(it.num||String(i+1))}.</span> ${esc(it.front)}</p>${ch}${key}</div>`;
+  }).join('');
+  return sheetTop('Le sujet')+`
+   <div class="row no-print"><button class="btn btn-soft" style="flex:1" data-act="ex-paper-key">${show?'Masquer le corrigé':'Voir le corrigé'}</button><button class="btn btn-soft" style="flex:1" data-act="ex-paper-print">Imprimer</button></div>
+   ${show&&k<n?`<p class="small muted no-print" style="margin:0">${n-k} question${n-k>1?'s':''} sans corrigé : tu peux le compléter dans « Questions et corrigé ».</p>`:''}
+   <section class="ex-paper">
+    <div class="ex-hd"><h2>${esc(e.title)}</h2><p class="ex-meta">${meta.map(x=>`<span>${esc(x)}</span>`).join('')}</p></div>
+    ${n?body:'<p>Aucune question dans cet examen.</p>'}
+    ${n?'<p class="ex-end">Fin du sujet</p>':''}
+   </section>
+   <button class="btn no-print" data-act="exr-start" ${n?'':'disabled'}>Faire l'examen</button>`;
 }
 
 // --- Faire l'examen ---
@@ -5406,7 +5472,7 @@ async function shGo(){
   else { resetImpDoc(); m.target=''; m.editId=null; m.kind=u.how==='qcm'?'exam':'lesson'; m.chap=chap; m.year=''; UI.tab='new'; UI.newTab='import'; window.scrollTo(0,0); render(); }
   if(docs.length) await readDocFile(docs[0]);
   else if(imgs.length) await runOcr('photos', imgs);
-  else { m.text=cleanText(u.text).slice(0,IMP_MAX); if(m.kind==='exam') m.items=parseExam(m.text); impRefresh(); }
+  else { m.text=cleanText(u.text).slice(0,IMP_MAX); if(m.kind==='exam') m.items=parseExam(m.text); m.textAt=m.text; impRefresh(); }
   if(docs.length>1) toast('Un fichier à la fois : « '+docs[0].name+' » est lu. Partage les autres ensuite.', 4200);
 }
 
@@ -6847,6 +6913,10 @@ document.addEventListener('click', async e=>{
     case 'org-mode': S.prefs.orgMode=d.v==='carte'?'carte':'lire'; savePrefs(); haptic(); paintSheet(); break;
     case 'org-go': { const L=chapObjs(UI.orgId).list; const i=Math.max(0, Math.min(L.length-1, (UI.orgI|0)+(+d.d||0))); if(i===(UI.orgI|0)) break; UI.orgI=i; haptic(); paintSheet(); break; }
     case 'org-list': openSheet(orgListSheet); break;
+    case 'ex-paper': UI.exPaperKey=false; openSheet(()=>examPaperSheet(UI.examId)); break;
+    case 'ex-paper-key': UI.exPaperKey=!UI.exPaperKey; haptic(); paintSheet(true); break;
+    case 'ex-paper-print': { const was=UI.exPaperKey; UI.exPaperKey=true; paintSheet(true);
+      setTimeout(()=>{ try{ print(); }finally{ UI.exPaperKey=was; paintSheet(true); } }, 120); break; }
     case 'qx-go': qxRun(); break;
     case 'qx-stop': if(UI.qx) UI.qx.stop=true; haptic(); rerender(); break;
     case 'safe-retry': SAFE=0; UI.tab='home'; UI.sheetStack=[]; render(); break;
@@ -7050,7 +7120,7 @@ document.addEventListener('click', async e=>{
     case 'imp-go': { const res=parseLoose(UI.impText||''); if(!res.length){ toast('Aucune carte reconnue. Vérifie le format.'); break; }
       res.forEach(r=>saveCard(newCard({chap:UI.impChap||'', ...r}))); UI.impText=''; toast(plural(res.length,'carte')+' importée'+(res.length>1?'s':'')); updateDueDot(); rerender(); break; }
     case 'import-json': $('#fileJson').click(); break;
-    case 'imp-kind': UI.imp.kind=d.k; if(d.k==='exam' && UI.imp.text && !UI.imp.items) UI.imp.items=parseExam(UI.imp.text); impRefresh(); break;
+    case 'imp-kind': UI.imp.kind=d.k; if(d.k==='exam' && UI.imp.text && !UI.imp.items) UI.imp.items=parseExam(UI.imp.text); UI.imp.textAt=UI.imp.text; impRefresh(); break;
     case 'imp-file': $('#fileDoc').click(); break;
     case 'imp-photo': UI.fileFor='ocr'; $('#fileImg').multiple=true; $('#fileImg').click(); break;
     case 'imp-ocr-pdf': runOcr('pdf'); break;
@@ -7062,7 +7132,7 @@ document.addEventListener('click', async e=>{
       if(statusOf(m.chap)===0) setStatus(m.chap,1); toast('Leçon rangée dans les notes de « '+CH[m.chap].title+' »'+(no?' · '+plural(no,'objectif relevé','objectifs relevés'):O.list.length?'':" · objectifs pas trouvés : Claude les relèvera dans « Objectifs traités »"), 4200); const ch=m.chap; resetImpDoc(); rerender(); otAfterImport(ch); break; }
     case 'imp-lesson-cards': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; }
       UI.gen.chap=m.chap; if(CH[m.chap]) UI.gen.types=genTypesFor(m.chap); UI.gen.source='text'; UI.gen.text=m.text; UI.gen.results=null; UI.gen.err=''; UI.newTab='ai'; window.scrollTo(0,0); render(); break; }
-    case 'imp-exam-parse': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; } m.items=parseExam(m.text); impRefresh(); const el=$('#impResults'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); break; }
+    case 'imp-exam-parse': { const m=UI.imp; if(!m.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; } m.items=parseExam(m.text); m.textAt=m.text; impRefresh(); const el=$('#impResults'); if(el) el.scrollIntoView({behavior:'smooth', block:'start'}); break; }
     case 'imp-exam-ai': if(!UI.imp.text.trim()){ toast("Ajoute d'abord un fichier ou colle le texte."); break; } examWithClaude(); break;
     case 'imp-exam-copy': await copyText(buildExamPrompt(UI.imp)); break;
     case 'imp-exam-read': { const m=UI.imp; const res=parseLoose(m.paste); if(!res.length){ m.err="Je n'ai trouvé aucune question dans ce texte. Colle toute la réponse de l'IA."; } else { m.err=''; m.items=res; m.aiOpen=false; m.paste=''; } impRefresh(); break; }
@@ -7174,7 +7244,7 @@ document.addEventListener('input', e=>{
     case 'exn-date': UI.imp.date=el.value; break;
     case 'ex-date': { const e=S.exams[UI.examId]; if(e){ e.date=el.value; e.t=now(); saveExams(); } break; }
     case 'exr-text': EXR.texts[EXR.i]=el.value; break;
-    case 'imp2-text': UI.imp.text=el.value; break;
+    case 'imp2-text': UI.imp.text=el.value; clearTimeout(UI.itw); UI.itw=setTimeout(impWarnSync, 250); break;
     case 'imp2-paste': UI.imp.paste=el.value; break;
     case 'imp2-edit': UI.imp.items[+d.i][d.f]=el.value; break;
     case 'ed': ED[d.f]=el.value; break;
