@@ -65,6 +65,23 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **La correction d'un QCM dit pourquoi** : elle juge chaque proposition, une ligne chacune, et
+  donne la raison tirée du cours — le rôle, le mécanisme, le critère qui fait entrer ou sortir
+  cette proposition. « C'est cité dans le cours », « c'est évident », « par définition » sont
+  interdits. Pour une proposition fausse, la correction dit ce qu'elle est en réalité : ce avec
+  quoi on la confond, ou ce à quoi elle sert vraiment. Les QCM déjà faits peuvent être repris
+  d'un bouton, les QROC de sémiologie ne sont pas touchées.
+  Code : `cardRules`, `REDO_V`, `redoPending`.
+- **La fiche d'une leçon tient sur un écran et demi** : elle faisait près de 3 800 px, elle en
+  fait 1 700. Les six phrases qui expliquaient les boutons sont retirées ; les syndromes, les
+  triades, la leçon rédigée, les examens, l'entraînement, l'internat et les documents sont
+  regroupés sous « Plus sur cette leçon », replié, qui se souvient de son état. La liste des
+  cartes en montre quatre au lieu de six. Restent visibles : les objectifs, le bouton de
+  révision, les notes et les cartes. Code : `chapterSheet`, `.ch-more`, `CARDS_SHOW`.
+- **En parasitologie, l'épidémiologie et le diagnostic biologique d'abord** : la consigne de
+  préparation des cartes demande d'y consacrer le plus de place — répartition, cycle, mode de
+  contamination, facteurs favorisants, prélèvement, technique, ce qu'on observe — et ne reprend
+  la thérapeutique que si un objectif du cours la demande. Code : `buildCardPrompt`.
 - **Un espace dédié au concours de l'internat** : sixième onglet de l'appli. Il porte la date des
   épreuves (décembre, au début de la 5e année — estimée depuis l'année en cours, modifiable),
   le temps qui reste dit en clair, et l'étape du moment parmi sept, des fondations à la dernière

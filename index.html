@@ -634,6 +634,11 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.rd-qv>*{filter:none;color:transparent;text-shadow:0 0 7px color-mix(in srgb,var(--ink) 55%,transparent)}}
 .rd-miss{font-style:italic;color:var(--muted);font-size:.9375rem;margin:0}
 @media (min-width:620px){.rd-card{padding:16px 18px}.rd-cc{flex-basis:32%;max-width:190px}}
+/* Le reste de la leçon, replié : les panneaux imbriqués perdent leur cadre */
+.ch-more>summary{cursor:pointer}
+.ch-more-in{display:flex;flex-direction:column;gap:18px;margin-top:12px}
+.ch-more-in>section.panel{border:0;border-radius:0;padding:0;background:transparent;box-shadow:none}
+.ch-more-in>section.panel+section.panel{border-top:1px solid var(--line);padding-top:16px}
 /* Six onglets : le libellé rétrécit avec l'écran, quel que soit le thème */
 @media (max-width:429px){ body .tabbar .tab{font-size:0.625rem;letter-spacing:-.01em} body .tabbar .tab-ic{width:100%;max-width:56px} body .tabbar .tab-ic svg{width:21px;height:21px}
   body .tabbar .tab[aria-current=page]::after{width:min(64px,100%);margin-left:0;transform:translateX(-50%)} }
@@ -2807,7 +2812,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 158; // à changer avec VERSION dans sw.js
+const APP_VER = 159; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3072,7 +3077,7 @@ ${o.redo?"- Elles suivent les objectifs : reprends leur verbe (définir, décrir
 - Objectif « Définir … » : la carte demande la définition, et la réponse donne la définition COMPLÈTE de la leçon, mot pour mot, sans en couper une partie.
 ${o.redo?"":"- Un objectif qui porte sur plusieurs entités distinctes, chacune avec sa propre description (plusieurs douleurs, plusieurs syndromes, plusieurs maladies…), donne une carte par entité, chacune complète. Ce qui appartient à une même entité (les signes d'un syndrome, les causes d'une maladie…) reste dans une seule carte.\n"}- Avant tout, faire comprendre : si la leçon explique le pourquoi, la réponse le donne, sur une ligne « **Pourquoi** : … ». La compréhension mène à la mémorisation.
 - Texte à trous : dans "front", entoure 1 ou 2 mots-clés avec {{ et }} ; "back" donne une courte explication tirée de la leçon.
-- QCM : 4 ou 5 propositions dans "choices", une ou plusieurs justes ; "answer" = liste des indices (à partir de 0) de TOUTES les bonnes propositions ; "back" explique pourquoi, avec ce que dit la leçon, en citant les propositions par leur contenu, jamais par leur lettre (elles sont mélangées à chaque passage).
+- QCM : 4 ou 5 propositions dans "choices", une ou plusieurs justes ; "answer" = liste des indices (à partir de 0) de TOUTES les bonnes propositions ; "back" explique pourquoi chacune est vraie ou fausse, avec la raison que donne la leçon, en citant les propositions par leur contenu, jamais par leur lettre (elles sont mélangées à chaque passage).
 - ${o.hint?'"hint" : une astuce pour retenir ce que dit la leçon (moyen mnémotechnique, analogie ou mini-histoire de 1 à 2 phrases, en tutoyant ; exemples du quotidien sénégalais bienvenus), sans ajouter de connaissance médicale absente de la leçon.':'"hint" : chaîne vide.'}
 
 ${LVL_DEF}
@@ -3083,7 +3088,11 @@ Les réponses ("back") : complètes, ordonnées, rangées, classées. JAMAIS un 
 - Puis les rubriques, une par ligne : son nom en **gras**, suivi de « : » et de son contenu. Plusieurs éléments dans une rubrique : une liste en dessous, un élément par ligne, avec « - ».
 - Si une explication aide à comprendre, termine par une ligne « **Pourquoi** : … » tirée de la leçon.
 - Phrases courtes (20 mots au plus), jamais de paragraphe, en français médical correct.
-- QCM : dans "back", une ligne par proposition, par exemple « A. Vrai : … » puis « B. Faux : … ».
+- QCM : dans "back", juge CHAQUE proposition, une ligne chacune, dans l'ordre : « A. Vrai : … », « B. Faux : … ».
+- Chaque ligne donne la RAISON tirée de la leçon — le rôle, le mécanisme, le critère qui fait entrer ou sortir cette proposition. Jamais une redite de l'énoncé ni de la question.
+- Interdit dans une correction : « c'est cité dans le cours », « fait partie de la liste », « c'est évident », « par définition », « voir la leçon ». Si la leçon ne donne pas la raison, donne le critère qui sépare les bonnes des mauvaises propositions.
+- Pour une proposition fausse, dis ce qu'elle est en réalité quand la leçon le permet : ce avec quoi on la confond, ou ce à quoi elle sert vraiment.
+- Ton attendu : « B. Vrai : cofacteur de la synthèse de l'hème — sans elle la maturation s'arrête. » Et non : « B. Vrai : elle est citée dans le cours. »
 - Dans le JSON, chaque retour à la ligne s'écrit \\n et une ligne vide \\n\\n.
 
 ${AI_PLANS}
@@ -3191,11 +3200,13 @@ function buildCardPrompt(o){
   const types=o.types.map(t=>typesTxt[t]).join(', ');
   const lv=(()=>{ try{ const l=LEVELS.find(x=>x.id===myLvl()); return l?l.name+' ('+l.an+')':'L3'; }catch{ return 'L3'; } })();
   const objs=o.objs||lessonObjs(o.text), only=(o.only||[]).filter(n=>n>=1&&n<=objs.length);
+  // En parasitologie, les épreuves portent surtout sur l'épidémiologie et le diagnostic biologique.
+  const focus = /parasit/.test(fold(ctx.mod||'')) ? `\n\nDans ce module, les épreuves portent surtout sur l'épidémiologie (répartition géographique, cycle, mode de contamination, facteurs favorisants) et sur le diagnostic biologique (prélèvement, technique, ce qu'on observe). Donne-leur le plus de place. La thérapeutique n'est reprise que si un objectif du cours la demande, et alors brièvement.` : '';
   return `${AI_GO}
 
 Tu es un enseignant de médecine qui prépare des flashcards pour un étudiant en ${lv} de la Faculté de médecine de l'UCAD à Dakar (Sénégal). Les cartes se font UNIQUEMENT à partir de son cours, donné ci-dessous.
 
-Module : ${ctx.mod}${ctx.sub?' › '+ctx.sub:''}
+Module : ${ctx.mod}${ctx.sub?' › '+ctx.sub:''}${focus}
 ${ctx.title?'Leçon : '+ctx.title:''}
 
 Voici la leçon (le cours de l'étudiant) :
@@ -3697,21 +3708,17 @@ function chapterSheet(id){
      ${long?`<div class="note-more" id="noteMore"><button class="btn btn-soft" data-act="note-read" data-id="${id}">Lire toute la leçon</button><span class="small muted">${noteStats(note)}</span></div>`:''}
      <textarea id="noteEdit" data-input="note" data-id="${id}" hidden placeholder="## Définition&#10;- …&#10;**Mot-clé** …" style="min-height:220px${long?';height:60vh':''}">${esc(note)}</textarea>
    </section>
-   ${synChapPanel(id)}
-   ${triChapPanel(id)}
    <section class="panel" id="chapCards"><div class="section-title"><h3>Cartes${cards.length?' <span class="small muted">· '+cards.length+'</span>':''}</h3><div class="row" style="gap:4px">${cards.length?`<button class="btn btn-ghost" data-act="share-chap" data-id="${id}">Partager</button>`:''}<button class="btn btn-ghost" data-act="edit-card" data-chap="${id}">${I.plus} Ajouter</button></div></div>
      ${cards.length?`<div class="clist">${cardListGrouped(allCards?cards:cards.slice(0,CARDS_SHOW), cards.some(x=>x.lvl))}</div>${cards.length>CARDS_SHOW+2?`<button class="btn btn-ghost" style="width:100%;margin-top:8px" data-act="chap-cards" data-id="${id}">${allCards?'Réduire la liste':'Voir les '+cards.length+' cartes'}</button>`:''}`:'<p class="muted small">Pas encore de carte pour cette leçon.</p>'}
      ${(()=>{ const nl=clsTodo(id).length; return nl?`<button class="btn btn-soft" style="width:100%;margin-top:8px" data-act="cls-open" data-id="${id}">Classer par niveau de lecture (${plural(nl,'carte')})</button>`:''; })()}
      ${cards.some(redoPending)?`<button class="btn btn-soft" style="width:100%;margin-top:8px" data-act="redo-open" data-id="${id}">Refaire ces cartes avec les nouvelles règles (${cards.filter(redoPending).length})</button>`:''}
    </section>
-   ${readyPanel(id)}
-   ${exaChapPanel(id)}
-   ${trainChapPanel(id)}
-   ${intChapPanel(id)}
-   ${docsSection(id)}
+   ${(()=>{ // le reste est là, replié : l'écran reste court
+     const more=[synChapPanel(id), triChapPanel(id), readyPanel(id), exaChapPanel(id), trainChapPanel(id), intChapPanel(id), docsSection(id)].filter(x=>x&&x.trim()).join('');
+     return more?`<details class="panel ch-more"${UI.chMore?' open':''}><summary data-act="ch-more"><strong>Plus sur cette leçon</strong></summary><div class="ch-more-in">${more}</div></details>`:''; })()}
    ${c.custom?`<button class="btn danger" data-act="del-chap" data-id="${id}">Supprimer cette leçon</button>`:''}`;
 }
-const CARDS_SHOW=6;
+const CARDS_SHOW=4;
 function noteLong(t){ return !!t && (t.length>1200 || t.split('\n').length>18); }
 function noteStats(t){ const n=(String(t||'').match(/\S+/g)||[]).length; return n.toLocaleString('fr-FR')+' mots · environ '+Math.max(1,Math.round(n/200))+' min de lecture'; }
 function noteReadSheet(){
@@ -4431,9 +4438,10 @@ function objDoneHTML(oAll, oMiss){ // fin du test : les objectifs à revoir
     <ul class="obj-miss">${oMiss.map(g=>`<li><strong>${esc(g.t)}</strong> <span class="small muted">· ${plural(g.cards.length,'carte ratée','cartes ratées')}</span></li>`).join('')}</ul></section>`;
 }
 // ---------- Refaire mes cartes : même carte, mêmes jours de révision ; nouvelle question et nouvelle réponse ----------
-const REDO_V=2, REDO_BATCH=20; // 2 : avec les niveaux de lecture
+const REDO_V=3, REDO_BATCH=20; // 3 : la correction d'un QCM dit pourquoi, proposition par proposition
 const redoEligible = c => !!(c && !c.tmp && !c.example && CH[c.chap] && !c.syn && !c.tri && !c.exa && !c.sch && !c.exam);
-const redoPending = c => redoEligible(c) && (c.redo||0)<REDO_V;
+// Le passage à la règle 3 ne concerne que les QCM : ce sont leurs corrections qui changent.
+const redoPending = c => redoEligible(c) && (c.redo||0)<REDO_V && ((c.redo||0)<2 || c.type==='qcm');
 function redoMods(){ // matières qui ont des cartes ; la sémiologie d'abord
   const n={}, left={}; for(const c of Object.values(S.cards)) if(redoEligible(c)){ const m=CH[c.chap].mod; n[m]=(n[m]||0)+1; if(redoPending(c)) left[m]=(left[m]||0)+1; }
   return Object.keys(n).filter(id=>MODS[id]).map(id=>({id, name:MODS[id].name, n:n[id], left:left[id]||0}))
@@ -4993,7 +5001,7 @@ function docsSection(id){
   const list=chapDocs(id);
   return `<section class="panel"><div class="section-title"><h3>Mes documents de cours</h3><button class="btn btn-ghost" data-act="doc-add" data-id="${id}">${I.plus} Ajouter</button></div>
    ${list.length?`<div class="clist">${list.map(d=>`<button class="citem" data-act="doc-open" data-id="${d.id}"><span style="min-width:0"><span class="q">${esc(d.name)}</span><span class="meta"><span class="badge">${fileIcon(fileKind(d.name,d.type))}</span><span>${fmtSize(d.size)} · ${fmtShort(new Date(d.created))}${d.big?' · trop lourd pour la synchro (plus de 5 Mo)':''}</span></span></span>${I.chev}</button>`).join('')}</div>`
-     :'<p class="muted small">Ajoute ton cours : PDF, Word, PowerPoint, photos ou tout autre fichier. Il s\'ouvre même sans internet, et passe sur tes autres appareils reliés.</p>'}
+     :''}
    ${drv('chap',id).length?`<h4 class="drv-h">Sur le Drive de la promo</h4>${driveList(drv('chap',id))}`:''}
   </section>`;
 }
@@ -6667,7 +6675,6 @@ function viewItr(){
 }
 function intChapPanel(chapId){ const ids=(L3INT[chapId]||[]).filter(id=>INTQ[id]); if(!ids.length) return '';
   return `<section class="panel"><div class="section-title"><h3>À l'internat</h3><span class="small muted">épreuves de ${INT_DUR/60} h</span></div>
-    <p class="small muted" style="margin-bottom:8px">Cette leçon prépare ${ids.length>1?'des questions':'une question'} du concours. Apprends-la aussi au format de l'internat : le plan d'abord, puis la leçon type.</p>
     <div class="menu">${ids.map(id=>{ const x=INTQ[id], ep=INT.find(e=>e.id===x.ep); return `<button data-act="int-open" data-id="${id}">${I.exam}<span><span class="t">${esc(x.t)}</span><span class="d">${esc(ep.name)} · ${INT_STATUS[intSt(id)]}${intReady(id)?' · leçon rédigée':''}</span></span>${I.chev}</button>`; }).join('')}</div></section>`;
 }
 document.addEventListener('click', async e=>{
@@ -6680,6 +6687,7 @@ document.addEventListener('click', async e=>{
     case 'itr-date': openSheet(itrDateSheet); break;
     case 'itr-date-auto': intSet(null); paintSheet(true); rerender(); toast('Date estimée depuis ton année.'); break;
     case 'itr-more': UI.itrAll=!UI.itrAll; rerender(); break;
+    case 'ch-more': UI.chMore=!UI.chMore; break; // on se souvient que le volet était ouvert
     case 'int-f': UI.intFilter=d.f; rerender(); break;
     case 'int-open': intOpen(d.id); break;
     case 'int-tab': UI.intTab=d.t; UI.intRecite=null; paintSheet(true); break;
@@ -8593,7 +8601,7 @@ function synChapPanel(id){
   const lead=mine?`${plural(mine,'question')} de ces fiches ${mine>1?'sont':'est'} dans tes QROC de cette leçon.`:later?"Leurs questions rejoignent tes QROC de cette leçon dès qu'elle est « Vu en cours ».":'';
   return `<section class="panel stack" id="chapSyn"><div class="section-title" style="margin-bottom:0"><h3>Syndromes</h3><span class="small muted">${plural(all.length,'fiche')}</span></div>
     ${lead?`<p class="small" style="margin:0">${lead}</p>`:''}${strong.map(fiche).join('')}${weak.length?`<p class="small muted" style="margin:0">Cités dans ton cours</p>${weak.map(fiche).join('')}`:''}
-    <p class="small muted" style="margin:0">Un résumé : c'est le cours de ton professeur qui fait foi.</p></section>`; }
+    </section>`; }
 
 // ---------- Triades ----------
 const TRI_SYS = {infect:'Infectieux et tropical', neuro:'Neurologie', cardio:'Cardio-vasculaire', pneumo:'Pleuro-pulmonaire', dig:'Digestif', hemato:'Hématologie', nephro:'Néphro-urologie', endoc:'Endocrinologie', gyneco:'Gynécologie-obstétrique', ped:'Pédiatrie', rhumato:'Rhumatologie et traumatologie', orl:'ORL et ophtalmologie', tox:'Toxicologie', psy:'Psychiatrie'};
@@ -8826,7 +8834,7 @@ function triChapPanel(id){
   const lead=mine?`${plural(mine,'question')} de ces triades ${mine>1?'sont':'est'} dans tes QROC de cette leçon.`:later?"Leurs questions rejoignent tes QROC de cette leçon dès qu'elle est « Vu en cours »." : '';
   return `<section class="panel stack" id="chapTri"><div class="section-title" style="margin-bottom:0"><h3>Triades</h3><span class="small muted">${plural(all.length,'triade')}</span></div>
     ${lead?`<p class="small" style="margin:0">${lead}</p>`:''}${strong.map(fiche).join('')}${weak.length?`<p class="small muted" style="margin:0">Citées dans ton cours</p>${weak.map(fiche).join('')}`:''}
-    <p class="small muted" style="margin:0">Trois éléments à retenir ensemble : c'est le cours de ton professeur qui fait foi.</p></section>`; }
+    </section>`; }
 
 // ---------- Examen clinique : signes et manœuvres ----------
 const EXA_SYS = {gen:'Examen général et peau', cardio:'Cœur et vaisseaux', pneumo:'Poumons et plèvre', dig:'Abdomen et foie', hemato:'Ganglions et rate', neuro:'Neurologie', endoc:'Endocrinologie', nephro:'Reins et voies urinaires', rhumato:'Appareil locomoteur'};
@@ -9809,8 +9817,7 @@ function trainChapPanel(id){ const cs=CASES.filter(x=>x.ch.includes(id)), q=isQr
   if(q && !cs.length) return '';
   return `<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>S'entraîner sur cette leçon</h3></div>
    ${cs.map(x=>`<button class="btn btn-soft" data-act="cas-start" data-id="${x.id}" style="justify-content:space-between;width:100%"><span>Cas clinique · ${esc(x.n)}</span>${I.chev}</button>`).join('')}
-   ${q?'':`<button class="btn btn-soft" data-act="gen-qcm" data-id="${id}" style="justify-content:space-between;width:100%"><span>QCM sur cette leçon, préparés par Claude</span>${I.chev}</button>
-   <p class="small muted">${AI.sample?'Claude prépare les QCM à partir du contenu de la leçon et les ajoute directement à la leçon.':'Ici, XamXam prépare un texte à copier dans Claude ; tu colles ensuite sa réponse et les QCM sont ajoutés à la leçon.'}</p>`}</section>`; }
+   ${q?'':`<button class="btn btn-soft" data-act="gen-qcm" data-id="${id}" style="justify-content:space-between;width:100%"><span>QCM sur cette leçon, préparés par Claude</span>${I.chev}</button>`}</section>`; }
 async function chapCourseText(id){ // ce que XamXam a du cours de ce chapitre : notes de l'étudiant et leçon tirée de son polycopié
   let obj='', rest=''; try{ if(READY[id]){ const r=await readyLoad(id);
     obj=(r.obj||[]).map(o=>'Objectif : '+o).join('\n');
@@ -10090,7 +10097,7 @@ function dashTodo(){ // l'appli te dit quoi faire : pour chaque leçon apprise, 
     ${ids.length>3?`<button class="btn btn-ghost" data-act="mq-all">${UI.mqAll?'Réduire la liste':'Voir les '+ids.length+' leçons'}</button>`:''}</section>`;
 }
 function haptic(p){ if(String(S.prefs.haptic==null?'1':S.prefs.haptic)==='0') return; try{ if(navigator.vibrate) navigator.vibrate(p||8); }catch{} } // petit retour au toucher (Android), réglable dans Moi
-const OB_SRC = {mine:'Les objectifs que tu as notés.', claude:"Relevés par Claude dans ton cours : corrige-les s'il le faut.", notes:'Relevés dans tes notes de cours.', doc:'Relevés dans tes documents de cours.', cards:'Tirés de tes cartes.', promo:"Ceux du cours de la promo, des années passées : garde-les s'ils sont dans ton cours, sinon écris les tiens."};
+const OB_SRC = {mine:'', claude:'', notes:'', doc:'', cards:''};
 function obEditHTML(id, O, open){ // recopier ou corriger les objectifs de son cours
   const dr=(UI.obDraft||{})[id];
   return `<details class="mq-edit"${open?' open':''}><summary class="small">${O.src==='mine'||O.src==='claude'?'Modifier mes objectifs':O.list.length?'Modifier ces objectifs':'Écrire les objectifs de mon cours'}</summary>
@@ -10106,7 +10113,7 @@ function obTopPanel(id){ // en ouvrant la leçon : ses objectifs d'abord, pour s
     <button class="btn btn-primary" data-act="${otHas(id)?'mq-open':'imp-lesson'}" data-id="${id}">${otHas(id)?'Relever les objectifs avec Claude':'Importer mon cours'}</button>${obEditHTML(id, O, false)}</section>`;
   const tr=otCount(id, L), all=UI.obAll===id||n<=8, P=preOf(id), st=statusOf(id);
   const line=p.qd?'<strong>'+(isQroc(id)?'QROC faites le ':'QCM de la fac faits le ')+esc(fmtShort(new Date(p.qd)))+(p.qs!=null?' · '+p.qs+'&nbsp;%':'')+'</strong>'
-    :!tr?'Pas encore traités : ouvre « Objectifs traités », Claude les traite à partir du cours.':(tr<n?tr+' sur '+n+' traités. ':'')+'Apprends-les, puis fais tes '+(isQroc(id)?'QROC.':'QCM de la fac.');
+    :!tr?'':(tr<n?tr+' sur '+n+' traités':'');
   return `<section class="panel stack" id="obTop"><div class="stack" style="gap:2px"><p class="eyebrow" style="margin:0">À savoir</p><h3 style="margin:0">Objectifs de la leçon <span class="small muted">· ${n}</span></h3></div>
     ${obJunkNote(id, O)}<ol class="ob-list">${(all?L:L.slice(0,7)).map(t=>`<li>${esc(t)}</li>`).join('')}</ol>
     ${all?'':`<button class="btn-link" style="align-self:flex-start" data-act="ob-all" data-id="${id}">Voir les ${n} objectifs</button>`}
