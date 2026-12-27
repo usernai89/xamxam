@@ -138,8 +138,8 @@ input::placeholder,textarea::placeholder{color:var(--muted);opacity:.75}
 /* Barre d'onglets */
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line2);
   padding:6px max(10px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px))}
-.tabbar-in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);gap:2px}
-.tab{position:relative;border:0;background:transparent;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 0 5px;color:var(--muted);font-size:0.75rem;font-weight:700}
+.tabbar-in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr);gap:1px}
+.tab{position:relative;border:0;background:transparent;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 0 5px;color:var(--muted);font-size:0.75rem;font-weight:700;min-width:0;white-space:nowrap}
 .tab svg{width:24px;height:24px}
 .tab[aria-current=page]{color:var(--fg)}
 .tab[aria-current=page] svg{stroke-width:2.2}
@@ -370,6 +370,8 @@ mark.filled{background:var(--hl)!important;color:var(--hl-ink)!important;font-we
 #app{padding-top:calc(56px + env(safe-area-inset-top,0px) + 16px*var(--sp))}
 .side-only{display:none!important}
 .tab{gap:4px;padding:6px 0 4px;font-size:0.6875rem}
+  .tabbar{padding-left:max(4px,env(safe-area-inset-left,0px));padding-right:max(4px,env(safe-area-inset-right,0px))}
+  .tab-ic svg{width:21px;height:21px}
 .tab-ic{width:56px;height:30px;border-radius:999px;display:grid;place-items:center;transition:background-color .15s}
 .tab-ic svg{width:22px;height:22px}
 .tab[aria-current=page]{color:var(--fg)}
@@ -632,6 +634,27 @@ button.mm-n:focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.rd-qv>*{filter:none;color:transparent;text-shadow:0 0 7px color-mix(in srgb,var(--ink) 55%,transparent)}}
 .rd-miss{font-style:italic;color:var(--muted);font-size:.9375rem;margin:0}
 @media (min-width:620px){.rd-card{padding:16px 18px}.rd-cc{flex-basis:32%;max-width:190px}}
+/* Six onglets : le libellé rétrécit avec l'écran, quel que soit le thème */
+@media (max-width:429px){ body .tabbar .tab{font-size:0.625rem;letter-spacing:-.01em} body .tabbar .tab-ic{width:100%;max-width:56px} body .tabbar .tab-ic svg{width:21px;height:21px}
+  body .tabbar .tab[aria-current=page]::after{width:min(64px,100%);margin-left:0;transform:translateX(-50%)} }
+@media (max-width:374px){ body .tabbar .tab{font-size:0.5625rem} body .tabbar .tab-ic svg{width:20px;height:20px} }
+/* L'espace Internat : la date, l'étape, le chemin */
+.itr-top{gap:12px}
+.itr-when{display:flex;flex-direction:column;gap:2px;align-items:flex-start;text-align:left;width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface2);color:inherit}
+.itr-when b{font-family:var(--font-display);font-size:1.375rem;line-height:1.15}
+.itr-when .small{color:var(--muted)}
+.itr-ph{padding:12px 14px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 var(--r) var(--r) 0}
+.itr-ph p:last-child{font-size:.9375rem;line-height:1.5}
+.itr-path{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:0}
+.itr-path li{display:flex;flex-direction:column;gap:2px;padding:10px 0 10px 18px;border-left:2px solid var(--line);position:relative}
+.itr-path li::before{content:'';position:absolute;left:-6px;top:14px;width:10px;height:10px;border-radius:50%;background:var(--line)}
+.itr-path li.done::before{background:var(--good)}
+.itr-path li.cur{border-left-color:var(--accent)}
+.itr-path li.cur::before{background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.itr-path li.cur b{color:var(--accent-text)}
+.itr-path b{font-size:.9375rem}
+.itr-path span{font-size:.8125rem;color:var(--muted);line-height:1.45}
+.itr-path li.done span{opacity:.75}
 /* Le sujet d'examen : la mise en page d'une épreuve sur papier */
 /* Les valeurs et leurs seuils, alignés : on lit la valeur à gauche, ce qu'elle veut dire à droite */
 .vt{margin:8px 0 0;display:grid;grid-template-columns:minmax(0,max-content) 1fr;gap:0;align-items:baseline}
@@ -1657,6 +1680,7 @@ x-nw{white-space:nowrap}
     <button class="tab" data-act="tab" data-tab="prog"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5 2.5 2.5 0 0 0 6.5 23H20M8 7h8M8 11h6"/></svg></span>Cours</button>
     <button class="tab" data-act="tab" data-tab="rev"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h10a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2zM7 3h12a2 2 0 0 1 2 2v12"/></svg></span>Réviser<span class="dot mono" id="dueDot" hidden></span></button>
     <button class="tab" data-act="tab" data-tab="exam"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v4H9zM7 5H5v16h14V5h-2M8.5 13l2.5 2.5 4.5-5"/></svg></span>Examens</button>
+    <button class="tab" data-act="tab" data-tab="itr"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.6 5.6 6.1.7-4.6 4.1 1.3 6-5.4-3-5.4 3 1.3-6-4.6-4.1 6.1-.7z"/></svg></span>Internat</button>
     <button class="tab" data-act="tab" data-tab="me"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21a8 8 0 0 1 16 0"/></svg></span>Moi</button>
     <button class="tab side-only" data-act="tab" data-tab="new"><span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.5h13a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2zM12 8v8M8 12h8"/></svg></span>Créer</button>
     <p class="side-h side-only">Raccourcis</p>
@@ -1771,8 +1795,8 @@ const LEVELS=[
  {id:'L1', cyc:'Licence', name:'Licence 1', an:'1re année', old:'ancien PCEM1', color:1},
  {id:'L2', cyc:'Licence', name:'Licence 2', an:'2e année', old:'ancien PCEM2', color:6},
  {id:'L3', cyc:'Licence', name:'Licence 3', an:'3e année', old:'ancien DCEM1', color:2},
- {id:'M1', cyc:'Master', name:'Master 1', an:'4e année', old:'ancien DCEM2', color:0, note:"année du concours de l'internat"},
- {id:'M2', cyc:'Master', name:'Master 2', an:'5e année', old:'ancien DCEM3', color:5},
+ {id:'M1', cyc:'Master', name:'Master 1', an:'4e année', old:'ancien DCEM2', color:0, note:"la dernière année avant le concours"},
+ {id:'M2', cyc:'Master', name:'Master 2', an:'5e année', old:'ancien DCEM3', color:5, note:"le concours de l'internat se passe en décembre"},
  {id:'D1', cyc:'Doctorat', name:'Doctorat 1', an:'6e année', old:'ancien DCEM4', color:4},
  {id:'D2', cyc:'Doctorat', name:'Doctorat 2', an:'7e année', old:'stages et thèse', color:7}];
 const CYCLES=['Licence','Master','Doctorat'];
@@ -2468,8 +2492,8 @@ function examCap(){
   const ex=examDate(); if(!ex.set) return Infinity;
   const left=daysUntil(ex.date); return left>2 ? left-1 : Infinity;
 }
-function nextSrs(srs, g, fuzz=true){
-  const s={...srs}; const t=now(); const cap=examCap();
+function nextSrs(srs, g, fuzz=true, cap=null){
+  const s={...srs}; const t=now(); if(cap==null) cap=examCap();
   const reviewIn = ivl => { ivl=Math.min(ivl, Math.max(1,cap)); if(fuzz && ivl>=3) ivl=Math.max(1, Math.round(ivl*(0.95+Math.random()*0.1))); s.ivl=ivl; s.due=dayStart(t)+ivl*DAY; };
   if(s.state==='review'){
     const overdue=Math.max(0,(dayStart(t)-dayStart(s.due||t))/DAY);
@@ -2501,6 +2525,7 @@ function inScope(c, scope){
   if(scope==='exa') return !!c.exa;
   if(scope==='sch') return !!c.sch;
   if(scope==='exam') return !!c.exam;
+  if(scope==='itr') return !!(c.chap && isInt(c.chap)); // les leçons du programme du concours
   if(scope.startsWith('e:')) return c.exam===scope.slice(2);
   const [k,v]=scope.split(':'); const ch=CH[c.chap];
   if(k==='y') return !!c.syn && !!SYN_BY[c.syn] && SYN_BY[c.syn].sys===v;
@@ -2771,15 +2796,18 @@ function applyTheme(){
 }
 function xsChrome(){ // barre du bas et barre du haut selon le style : « Aujourd'hui », « La une » ou « Maintenant », et la date
   const xs=xsOf(), b=document.querySelector('.tabbar .tab[data-tab=home]'); if(!b) return;
-  const tn=[...b.childNodes].reverse().find(n=>n.nodeType===3 && n.nodeValue.trim()); if(tn) tn.nodeValue={E:"Aujourd'hui", F:'La une', G:'Maintenant'}[xs]||'Accueil';
+  // six onglets : sur un écran étroit le libellé long ne tient pas, « Accueil » dit la même chose
+  const wide=innerWidth>=430;
+  const tn=[...b.childNodes].reverse().find(n=>n.nodeType===3 && n.nodeValue.trim()); if(tn) tn.nodeValue=(wide&&{E:"Aujourd'hui", F:'La une', G:'Maintenant'}[xs])||'Accueil';
   const d=document.getElementById('abDate'); if(d) d.textContent=xs==='G'?fmtD(new Date(),{weekday:'short',day:'numeric',month:'short'}):'';
 }
+addEventListener('resize', ()=>{ clearTimeout(window.__xsr); window.__xsr=setTimeout(xsChrome, 150); });
 if(mql){ try{ mql.addEventListener('change', applyTheme); }catch{ try{ mql.addListener(applyTheme); }catch{} } }
 try{ new MutationObserver(applyTheme).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']}); }catch{}
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 157; // à changer avec VERSION dans sw.js
+const APP_VER = 158; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3304,7 +3332,7 @@ const UI = { tab:(lsGet('xamxam.tab')||'home'), progFilter:'all', progQuery:'', 
   gen:{chap:'', source:'text', focus:'', text:'', photos:[], types:['qa','cloze','qcm'], level:'l3', hint:true, busy:false, err:'', stream:'', results:null, paste:''},
   imp:{target:'', mod:'', blobs:[], editId:null, title:'', date:'', kind:'lesson', chap:'', year:'', text:'', file:'', msg:'', err:'', busy:false, items:null, scanned:null, paste:'', aiOpen:false, aiBusy:false},
   newTab:'hand', sheetStack:[] };
-if(!['home','prog','rev','new','me'].includes(UI.tab)) UI.tab='home';
+if(!['home','prog','rev','new','me','exam','itr'].includes(UI.tab)) UI.tab='home';
 
 function render(){ // un filet : si un écran ne peut pas se dessiner, on ne laisse jamais l'appli vide
   try{ renderMain(); SAFE=0; }
@@ -3325,7 +3353,7 @@ function safeScreen(e){ // l'écran de secours : tes cartes sont là, on te donn
 }
 function renderMain(){
   const v=$('#view');
-  const fn={home:viewHome, prog:viewProg, rev:viewRev, new:viewNew, me:viewMe, exam:viewExam}[UI.tab]||viewHome;
+  const fn={home:viewHome, prog:viewProg, rev:viewRev, new:viewNew, me:viewMe, exam:viewExam, itr:viewItr}[UI.tab]||viewHome;
   const y=window.scrollY; v.innerHTML=fn(); if(UI.keepScroll){ window.scrollTo(0,y); UI.keepScroll=false; }
   $$('.tab').forEach(b=>b.setAttribute('aria-current', b.dataset.tab===UI.tab?'page':'false'));
   const an=$('#abNew'); if(an) an.setAttribute('aria-pressed', UI.tab==='new');
@@ -4233,7 +4261,7 @@ function grade(g){
   s.done++; if(g>=3) s.ok++; if(s.qroc) (s.qa1=s.qa1||new Set()).add(c.id);
   const ch=CH[c.chap]?c.chap:'', em=!c.tmp&&!cur.disc&&errMark(s, c, g); // une carte nouvelle, découverte, n'est pas une erreur
   if(s.mode==='srs'){
-    c.srs=nextSrs(c.srs,g); saveCard(c,{fast:true});
+    c.srs=nextSrs(c.srs,g,true,capFor(c)); saveCard(c,{fast:true});
     if(g===1) s.missed.push(c.id);
     if(isLearning(c)) s.later.push(c.id);
     logReview(g>=3, wasNew, ms, CH[c.chap]&&CH[c.chap].mod, ch);
@@ -6291,6 +6319,38 @@ function buildInt(){
 }
 // Leçons qui préparent aussi une question de l'internat : une petite étoile à côté du titre, sans le mot (dessinée au stylo dans le style Polycopié)
 const isInt = id => !!(L3INT[id]&&L3INT[id].length);
+
+// ---------- Le concours : quand, et ce qu'il faut faire d'ici là ----------
+// Il se passe en décembre, au début de la 5e année : deux ans après la L3.
+const INT_LVL='M2';
+function intDefDate(){
+  const lv=LV[S.prefs.level]||LV.L3, gap=Math.max(0, LV[INT_LVL].i-lv.i), d=new Date();
+  let y=d.getFullYear()+gap; if(gap===0 && d.getMonth()>=11) y++; // décembre déjà commencé
+  return y+'-12-01';
+}
+const intDate = () => parseDate(S.internat.date || intDefDate());
+const intSet = d => { if(d) S.internat.date=d; else delete S.internat.date; saveLocal(); };
+const intLeft = () => { const d=intDate(); return d?daysUntil(d):null; };
+const intMonths = () => { const n=intLeft(); return n==null?null:Math.round(n/30.44); };
+// Les étapes, de la plus lointaine à la plus proche. Chacune dit ce qu'il y a à faire maintenant.
+const INT_PH=[
+ {min:548, n:'Les fondations', w:"Apprends tes leçons de l'année comme d'habitude. Celles qui portent une étoile reviendront au concours : ce que tu apprends maintenant, tu ne le réapprendras pas.", a:'rev'},
+ {min:366, n:'Les plans d\'abord', w:"Pour chaque question du programme, sache annoncer le plan. Le détail viendra après : un plan su, c'est la moitié des points.", a:'plans'},
+ {min:183, n:'Les leçons en entier', w:"Passe du plan à la leçon complète, question par question. Garde la révision de tes cartes à jour en même temps.", a:'q'},
+ {min:92,  n:'Les épreuves blanches', w:"Écris en temps limité. C'est là que se gagne le concours : savoir n'est pas rédiger.", a:'blanche'},
+ {min:31,  n:'Le dernier tour', w:"Tout revoir, en commençant par ce qui résiste. Pas de nouvelle question à ce stade.", a:'rev'},
+ {min:8,   n:'La dernière ligne droite', w:"Les questions les plus lourdes, les plans, tes erreurs. Dors.", a:'rev'},
+ {min:0,   n:"C'est cette semaine", w:"Relis tes plans et tes erreurs. Rien de neuf.", a:'rev'}];
+function intPhase(){ const n=intLeft(); if(n==null || n<0) return null; return INT_PH.find(p=>n>=p.min) || INT_PH[INT_PH.length-1]; }
+// Les cartes qui comptent pour le concours : celles des leçons liées à une question du programme.
+const intChapIds = () => Object.keys(L3INT).filter(id=>CH[id] && L3INT[id].length);
+function intCards(){ return Object.values(S.cards).filter(c=>c && isLive(c) && c.chap && isInt(c.chap)); }
+function capFor(c){ // une carte qui compte pour le concours ne doit pas revenir après lui
+  let cap=examCap();
+  if(S.internat.cap!==0 && c && c.chap && isInt(c.chap)){
+    const n=intLeft(); if(n!=null && n>2) cap=Math.min(cap, Math.max(7, Math.floor(n/3))); } // la revoir au moins trois fois d'ici là
+  return cap;
+}
 const INT_MK = '<svg class="int-mk" viewBox="0 0 24 24" role="img" aria-label="(internat)"><path class="f" d="M12 2.6l2.8 6 6.5.7-4.9 4.4 1.4 6.4L12 16.9l-5.8 3.2 1.4-6.4-4.9-4.4 6.5-.7z"/><path class="h" d="M12.4 3.2 15.6 20 3.4 9.9 20.8 9.4 8.3 20.3 12.1 3.6"/></svg>';
 const nwTail = h => { const m=h.match(/^([\s\S]*?)([^\s<>]+)$/); return m? m[1]+'<x-nw>'+m[2]+INT_MK+'</x-nw>' : h+INT_MK; };
 const tMk = (t,id) => isInt(id)? nwTail(esc(t)) : esc(t); // titre + étoile collée au dernier mot
@@ -6358,7 +6418,7 @@ function mdLesson(text){
 }
 
 // --- Vue : Internat (dans l'onglet Programme) ---
-Object.assign(UI,{progView:lsGet('xamxam.progView')==='int'?'int':'l3', intFilter:'all', intQuery:'', intId:null, intTab:'plan', intEdit:null, intRecite:null});
+Object.assign(UI,{progView:lsGet('xamxam.progView')==='int'?'int':'l3', intFilter:'all', intQuery:'', intId:null, intTab:'plan', intEdit:null, intRecite:null, itrAll:false});
 function progSeg(){ return `<div class="seg" role="group" aria-label="Quel programme"><button data-act="prog-view" data-v="l3" aria-pressed="${UI.progView!=='int'}">Mes cours</button><button data-act="prog-view" data-v="int" aria-pressed="${UI.progView==='int'}">Internat</button></div>`; }
 function viewInt(){
   intPrefetch();
@@ -6550,6 +6610,61 @@ function intHomeBlock(){
     ${ITR?`<div class="exam-row"><span style="min-width:0"><span class="t">${esc(INTQ[ITR.id].t)}</span><span class="m">Épreuve blanche en cours</span></span><button class="btn btn-primary" data-act="itr-resume">Reprendre</button></div>`
      :next?`<div class="exam-row"><button style="text-align:left;padding:0;border:0;background:none;color:inherit;min-width:0" data-act="int-open" data-id="${next.id}"><span class="t">${esc(next.t)}</span><span class="m">${intSeen(next)?'Vue en cours : à apprendre au format de l\'internat':'Leçon rédigée, prête à apprendre'}</span></button><button class="btn" data-act="int-open" data-id="${next.id}">Ouvrir</button></div>`:''}</section>`;
 }
+// ---------- L'espace Internat : un seul endroit pour préparer le concours ----------
+function itrDueCount(){ const t=dayStart(now())+DAY; return intCards().filter(c=>c.srs && c.srs.due<t).length; }
+function itrChapRows(){ // mes leçons qui comptent pour le concours, les moins sûres d'abord
+  const out=[];
+  for(const id of intChapIds()){ const c=CH[id]; if(!c) continue;
+    const cards=Object.values(S.cards).filter(x=>x && isLive(x) && x.chap===id);
+    if(!cards.length && statusOf(id)===0) continue;
+    const mature=cards.filter(x=>x.srs && x.srs.state==='review' && x.srs.ivl>=21).length;
+    out.push({id, name:c.title||c.name||id, mod:c.mod, n:cards.length, mature, q:(L3INT[id]||[]).length,
+      pct:cards.length?Math.round(mature*100/cards.length):0}); }
+  return out.sort((a,b)=>a.pct-b.pct || b.q-a.q);
+}
+function itrDateSheet(){
+  const d=S.internat.date||intDefDate(), auto=!S.internat.date;
+  return sheetTop('La date du concours')+`
+   <p class="small muted" style="margin:0">Le concours se passe en décembre, au début de la 5e année. Si tu connais la date exacte, mets-la : tout le reste s'y accroche.</p>
+   <div class="field"><span>Date</span><input type="date" value="${esc(d)}" data-input="itr-date"></div>
+   ${auto?`<p class="small muted" style="margin:0">Pour l'instant c'est une estimation, calculée depuis ton année.</p>`
+     :`<button class="btn btn-ghost" data-act="itr-date-auto">Revenir à la date estimée</button>`}`;
+}
+function viewItr(){
+  intPrefetch();
+  const all=Object.values(INTQ), c=intCounts(all), ph=intPhase(), n=intLeft(), m=intMonths();
+  const d=intDate(), due=itrDueCount(), tot=intCards().length, rows=itrChapRows();
+  const when = n==null?'' : n<0?'Le concours est passé.' : n===0?"C'est aujourd'hui." : n<=31?plural(n,'jour')+' avant le concours'
+    : m<=1?'dans un mois' : m<24?'dans '+m+' mois' : 'dans '+Math.floor(m/12)+' ans et '+(m%12)+' mois';
+  let html=`<header class="stack" style="gap:4px"><p class="eyebrow">Concours des hôpitaux de Dakar</p><h1>Internat</h1></header>
+   <section class="panel stack itr-top">
+     <button class="itr-when" data-act="itr-date"><span class="eyebrow">Épreuves écrites</span>
+       <b>${d?fmtExamDate(d.toISOString().slice(0,10)):'Date à mettre'}</b><span class="small">${esc(when)}</span></button>
+     ${ph?`<div class="itr-ph"><p class="eyebrow" style="margin:0">Ton étape · ${esc(ph.n)}</p><p style="margin:4px 0 0">${esc(ph.w)}</p></div>`:''}
+   </section>`;
+  // ce qu'il y a à faire aujourd'hui, et rien d'autre
+  html+=`<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Aujourd'hui</h3></div>
+    ${tot?`<p class="small muted" style="margin:0">${due?plural(due,'carte du programme attend','cartes du programme attendent'):'Rien ne t\u2019attend dans tes leçons du programme.'} · ${plural(tot,'carte en tout','cartes en tout')}</p>
+      <button class="btn btn-primary" data-act="itr-rev" ${due?'':'disabled'}>Réviser l'internat${due?' · '+due:''}</button>`
+     :`<p class="small muted" style="margin:0">Dès que tu auras des cartes dans une leçon du programme, elles se réviseront ici.</p>`}
+    ${ITR?`<div class="exam-row"><span style="min-width:0"><span class="t">${esc((INTQ[ITR.id]||{}).t||'Épreuve')}</span><span class="m">Épreuve blanche en cours</span></span><button class="btn btn-primary" data-act="itr-resume">Reprendre</button></div>`:''}
+  </section>`;
+  // le programme
+  html+=`<section class="panel stack" style="gap:10px"><div class="spread"><strong>Le programme</strong><span class="small muted">${c[1]+c[2]+c[3]} plans sus · ${c[2]+c[3]} leçons sues</span></div>${intBar(c,all.length)}
+    <div class="row" style="flex-wrap:nowrap"><button class="btn btn-soft" style="flex:1" data-act="goto-int">Les ${all.length} questions</button><button class="btn btn-soft" style="flex:1" data-act="int-train">Épreuve blanche</button></div></section>`;
+  // mes leçons qui comptent
+  if(rows.length){ const show=UI.itrAll?rows:rows.slice(0,6);
+    html+=`<section class="panel stack"><div class="section-title" style="margin-bottom:0"><h3>Mes leçons qui comptent</h3><span class="small muted">${rows.length}</span></div>
+     <p class="small muted" style="margin:0">Les moins sûres en premier. Le pourcentage, c'est ce qui tient déjà dans la durée.</p>
+     <div class="menu">${show.map(r=>`<button data-act="chap" data-id="${esc(r.id)}">${INT_MK}<span><span class="t">${esc(r.name)}</span><span class="d">${(MODS[r.mod]||{}).name||''} · ${r.n?r.pct+' % acquis sur '+plural(r.n,'carte'):'pas encore de cartes'}</span></span></button>`).join('')}</div>
+     ${rows.length>6?`<button class="btn btn-ghost" data-act="itr-more">${UI.itrAll?'Voir moins':'Voir les '+rows.length}</button>`:''}</section>`;
+  }
+  // le chemin, replié
+  html+=`<details class="panel"><summary><strong>Le chemin jusqu'au concours</strong></summary>
+    <ol class="itr-path">${INT_PH.map(p=>{ const cur=ph&&p.n===ph.n, done=n!=null&&n<p.min;
+      return `<li class="${cur?'cur':done?'done':''}"><b>${esc(p.n)}</b><span>${esc(p.w)}</span></li>`; }).join('')}</ol></details>`;
+  return html;
+}
 function intChapPanel(chapId){ const ids=(L3INT[chapId]||[]).filter(id=>INTQ[id]); if(!ids.length) return '';
   return `<section class="panel"><div class="section-title"><h3>À l'internat</h3><span class="small muted">épreuves de ${INT_DUR/60} h</span></div>
     <p class="small muted" style="margin-bottom:8px">Cette leçon prépare ${ids.length>1?'des questions':'une question'} du concours. Apprends-la aussi au format de l'internat : le plan d'abord, puis la leçon type.</p>
@@ -6561,6 +6676,10 @@ document.addEventListener('click', async e=>{
   switch(act){
     case 'prog-view': UI.progView=d.v==='int'?'int':'l3'; lsSet('xamxam.progView', UI.progView); window.scrollTo(0,0); render(); break;
     case 'goto-int': UI.tab='prog'; UI.progView='int'; lsSet('xamxam.tab','prog'); lsSet('xamxam.progView','int'); window.scrollTo(0,0); render(); break;
+    case 'itr-rev': { const n=itrDueCount(); if(!n){ toast('Rien à réviser dans le programme du concours.'); break; } startSession('srs','itr',null); break; }
+    case 'itr-date': openSheet(itrDateSheet); break;
+    case 'itr-date-auto': intSet(null); paintSheet(true); rerender(); toast('Date estimée depuis ton année.'); break;
+    case 'itr-more': UI.itrAll=!UI.itrAll; rerender(); break;
     case 'int-f': UI.intFilter=d.f; rerender(); break;
     case 'int-open': intOpen(d.id); break;
     case 'int-tab': UI.intTab=d.t; UI.intRecite=null; paintSheet(true); break;
@@ -7278,6 +7397,7 @@ document.addEventListener('input', e=>{
     case 'ex-date': { const e=S.exams[UI.examId]; if(e){ e.date=el.value; e.t=now(); saveExams(); } break; }
     case 'exr-text': EXR.texts[EXR.i]=el.value; break;
     case 'imp2-text': UI.imp.text=el.value; clearTimeout(UI.itw); UI.itw=setTimeout(impWarnSync, 250); break;
+    case 'itr-date': { const v=el.value; if(v && parseDate(v)){ intSet(v); paintSheet(true); rerender(); } break; }
     case 'imp2-paste': UI.imp.paste=el.value; break;
     case 'imp2-edit': UI.imp.items[+d.i][d.f]=el.value; break;
     case 'ed': ED[d.f]=el.value; break;
@@ -10697,7 +10817,8 @@ function wkLineHTML(){ // le dimanche et le lundi : le point de la semaine, une 
   return `<button class="mis-line" data-act="wk-open"><span><span class="t">Ta semaine en un coup d'\u0153il</span><span class="d">${plural(w.learned.length,'leçon')} apprise${w.learned.length>1?'s':''} · ${plural(w.r,'carte')} revue${w.r>1?'s':''} · ce qu'il faut pour rester dans les temps</span></span><span class="mis-go">Voir</span></button>`;
 }
 function careLineHTML(){ // une seule ligne d'entretien à la fois : l'accueil reste court
-  return wkLineHTML() || cuLineHTML() || bkLineHTML() || qxLineHTML() || dupLineHTML() || '';
+  // La plus pressante d'abord : un retard à rattraper passe avant un bilan de semaine.
+  return cuLineHTML() || wkLineHTML() || bkLineHTML() || qxLineHTML() || dupLineHTML() || '';
 }
 function qcmGaps(){ // les objectifs qui ont déjà leur réponse, mais rien pour t'interroger dessus
   const mods=new Set(myScopeMods().map(m=>m.id)), out=[];

@@ -65,6 +65,19 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Un espace dédié au concours de l'internat** : sixième onglet de l'appli. Il porte la date des
+  épreuves (décembre, au début de la 5e année — estimée depuis l'année en cours, modifiable),
+  le temps qui reste dit en clair, et l'étape du moment parmi sept, des fondations à la dernière
+  semaine, chacune avec ce qu'il y a à faire maintenant. En dessous : la révision du jour
+  restreinte aux leçons du programme, l'avancement des questions officielles, l'épreuve blanche,
+  et les leçons qui comptent, les moins sûres en premier. Aucune leçon nouvelle n'est créée :
+  l'espace s'appuie sur les cartes déjà là. Code : `viewItr`, `intDate`, `INT_PH`, `intCards`.
+- **Une carte du programme ne revient jamais après le concours** : pour les leçons liées à une
+  question de l'internat, l'intervalle est plafonné au tiers du temps restant — au moins trois
+  passages d'ici là. Invisible à deux ans, décisif dans la dernière année. Code : `capFor`.
+- **Un retard à rattraper passe avant un bilan de semaine** : l'accueil n'affiche qu'une ligne
+  d'entretien à la fois, et le bilan hebdomadaire masquait le plan de rattrapage le dimanche.
+  L'ordre est corrigé. Code : `careLineHTML`.
 - **Les valeurs et leurs seuils se lisent d'un coup d'œil** : une réponse comme « < 5 mg/L.
   > 100 mg/L : infection bactérienne ; 10 à 100 mg/L : maladie inflammatoire » tenait en un seul
   paragraphe, impossible à lire. Chaque valeur passe maintenant dans sa colonne, en face de ce
