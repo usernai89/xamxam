@@ -65,6 +65,16 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Les QCM et QROC d'une leçon restent, et reviennent** : « Les QCM du cours » et « Les QROC
+  du cours » créaient des cartes temporaires, effacées à la fermeture. Elles sont maintenant
+  enregistrées dans la leçon comme n'importe quelle carte. Surtout, une note donnée hors d'une
+  séance de révision n'entrait dans aucun planning : faire ses QCM juste après la leçon ne
+  programmait aucun rappel. Désormais une carte neuve ou due qu'on note compte comme une
+  révision — le jour même, puis le lendemain, puis plus loin. Une carte déjà planifiée et pas
+  encore due ne bouge pas : s'entraîner en avance ne dérègle rien. Relancer les QCM ne crée pas
+  de doublon. Code : `grade`, `qnow-go`, `qroc-go`.
+- **La fiche n'ouvre plus aucune carte d'avance** : la section « Cartes » montre le compte et un
+  bouton « Voir N cartes ». Avant, quatre cartes se dépliaient toutes seules. Code : `CARDS_SHOW`.
 - **Une révision interrompue se reprend** : sortir d'une séance, par la croix ou par le bouton
   Retour du téléphone, ne l'efface plus. La carte qui était à l'écran revient en premier, le
   compte des cartes faites est gardé, et l'accueil propose « Reprendre ». La séance tient
