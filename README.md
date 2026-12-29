@@ -65,6 +65,20 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Une révision interrompue se reprend** : sortir d'une séance, par la croix ou par le bouton
+  Retour du téléphone, ne l'efface plus. La carte qui était à l'écran revient en premier, le
+  compte des cartes faites est gardé, et l'accueil propose « Reprendre ». La séance tient
+  quatorze heures ; une fois finie, elle ne se repropose pas.
+  Code : `closeSession`, `sessSave`, `sessResume`, `RS_KEY`.
+- **Mes leçons, rangées par où j'en suis** : « Pas vues », « En cours », « Apprises »,
+  « Maîtrisées », chacune avec son compte, et « Toutes ». L'écran s'ouvre sur « En cours ».
+  Les leçons jamais ouvertes y figurent enfin : avant, seules les leçons commencées étaient
+  listées. Dans chaque groupe, l'ordre où tu les as faites, ou l'ordre du programme. Un bouton
+  « Où j'en suis, leçon par leçon » y mène depuis ton semestre.
+  Code : `lfSheet`, `lfAll`, `UI.lf.st`.
+- **L'onglet choisi se voit** : les sélecteurs à deux ou trois choix écrivaient `aria-selected`
+  là où le style attendait `aria-pressed`. Quatorze écrans n'indiquaient donc pas leur choix
+  courant. Corrigé dans la feuille de style, pour tous.
 - **La correction d'un QCM dit pourquoi** : elle juge chaque proposition, une ligne chacune, et
   donne la raison tirée du cours — le rôle, le mécanisme, le critère qui fait entrer ou sortir
   cette proposition. « C'est cité dans le cours », « c'est évident », « par définition » sont

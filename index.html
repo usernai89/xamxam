@@ -117,7 +117,7 @@ input::placeholder,textarea::placeholder{color:var(--muted);opacity:.75}
 /* Choix (segments) et filtres : le choix actif est surligné */
 .seg{display:flex;background:var(--surface);border:1px solid var(--line2);border-radius:var(--r-sm);padding:3px;gap:3px}
 .seg button{flex:1 1 0;min-width:0;min-height:44px;border:0;border-radius:calc(var(--r-sm) - 3px);background:transparent;font-weight:700;font-size:0.9375rem;color:var(--muted);padding:0 6px;line-height:1.2}
-.seg button[aria-pressed=true]{background:var(--hl);color:var(--hl-ink)}
+.seg button[aria-pressed=true],.seg button[aria-selected=true]{background:var(--hl);color:var(--hl-ink)}
 .seg.grid2{display:grid;grid-template-columns:1fr 1fr}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{min-height:40px;padding:0 13px;border-radius:var(--r-sm);border:1px solid var(--line2);background:var(--surface);color:var(--fg);font-weight:700;font-size:0.9375rem;display:inline-flex;align-items:center;gap:6px}
@@ -1470,7 +1470,7 @@ details.share-help ol{margin:2px 0 0;padding-left:20px;display:flex;flex-directi
 [data-xs] .notice{border-radius:0}
 [data-xs] .flash{border-radius:var(--r);box-shadow:none}
 [data-xs] .btn-soft{background:transparent;border-color:var(--line2);color:var(--fg)}
-[data-xs] .seg button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+[data-xs] .seg button[aria-pressed=true],[data-xs] .seg button[aria-selected=true]{background:var(--fg);color:var(--bg)}
 [data-xs] .ab-brand svg,[data-xs] .side-brand svg{display:none}
 [data-xs] .appbar{background:var(--bg)}
 [data-xs] .tabbar{background:var(--bg)}
@@ -2812,7 +2812,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 159; // à changer avec VERSION dans sw.js
+const APP_VER = 160; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3916,7 +3916,7 @@ function meStatsHTML(){
   let r30=0, ok30=0; for(const [k,v] of Object.entries(S.stats.days)){ if(k>dayKey(now()-30*DAY)){ r30+=v.r||0; ok30+=v.ok||0; } }
   const fc=[]; for(let i=1;i<=7;i++){ const a=dayStart()+i*DAY, b=a+DAY; fc.push(all.filter(c=>isLive(c)&&c.srs.state==='review'&&c.srs.due>=a&&c.srs.due<b).length); }
   const fmax=Math.max(1,...fc);
-  return `<div class="me-links"><button class="btn btn-soft" data-act="lf-open">Mes leçons faites</button><button class="btn btn-soft" data-act="cat-open">Apprendre par catégorie</button><button class="btn btn-soft" data-act="cal-open">Mon calendrier</button><button class="btn btn-soft" data-act="dash-open">Réussite par matière</button><button class="btn btn-soft" data-act="err-open">Mes erreurs${(n=>n?' · '+n:'')(errCards().length)}</button></div>
+  return `<div class="me-links"><button class="btn btn-soft" data-act="lf-open">Mes leçons</button><button class="btn btn-soft" data-act="cat-open">Apprendre par catégorie</button><button class="btn btn-soft" data-act="cal-open">Mon calendrier</button><button class="btn btn-soft" data-act="dash-open">Réussite par matière</button><button class="btn btn-soft" data-act="err-open">Mes erreurs${(n=>n?' · '+n:'')(errCards().length)}</button></div>
    <div class="kv"><span>Meilleure série</span><b>${plural(bestStreak(),'jour')}</b><span>Cartes revues sur 30 jours</span><b>${r30}</b>
    <span>Nouvelles</span><b>${st.new}</b><span>En apprentissage</span><b>${st.lrn}</b><span>Jeunes (moins de 21 j)</span><b>${st.young}</b><span>Mûres (21 j et plus)</span><b>${st.mature}</b>${st.susp?`<span>Suspendues</span><b>${st.susp}</b>`:''}${st.wait?`<span>En attente (leçon pas encore apprise)</span><b>${st.wait}</b>`:''}${st.ref?`<span>Réponses d'objectifs, à apprendre</span><b>${st.ref}</b>`:''}</div>
    <h3 style="font-size:0.9375rem">Cartes à revoir les 7 prochains jours</h3>
@@ -4113,7 +4113,8 @@ const RS_KEY='xamxam.sess', RS_MAX=14*3600*1000; // une séance se reprend dans 
 function sessSave(){ // à chaque carte : de quoi reprendre, rien de plus
   try{ const s=SESS;
     if(!s || s.finished || s.tmp || s.hasTmp || s.qnow){ lsSet(RS_KEY, ''); return; }
-    const left=[...(s.queue||[]), ...(s.later||[])].filter(id=>S.cards[id]);
+    const cur=(s.cur && S.cards[s.cur.id])?[s.cur.id]:[]; // la carte à l'écran n'a pas été notée : elle revient en premier
+    const left=[...cur, ...(s.queue||[]), ...(s.later||[])].filter(id=>S.cards[id]);
     if(left.length<2){ lsSet(RS_KEY, ''); return; }
     lsSet(RS_KEY, JSON.stringify({t:now(), mode:s.mode, scope:s.scope, ids:left, done:s.done||0, ok:s.ok||0, total:s.total||left.length, ans:s.ans||'', qroc:s.qroc||null, qrocRe:!!s.qrocRe, errs:!!s.errs}));
   }catch{}
@@ -4145,9 +4146,9 @@ function nextCard(force){
   } else if(s.queue.length) id=s.queue.shift();
   while(id && !S.cards[id]){ id=s.queue.shift()||null; }
   if(!id){ sessionDone(); return; }
-  sessSave(); // de quoi reprendre si tu es coupée
   const cc=S.cards[id]; const disc=s.mode==='srs' && cc.srs.state==='new';
   s.cur={id, revealed:disc, disc, picked:new Set(), t0:now(), hideQ:cc.type==='qcm' && !disc && qcmRecallOn(), ord:cc.type==='qcm'?qcmNext(cc, id):null};
+  sessSave(); // de quoi reprendre si tu es coupée, carte affichée comprise
   paintSession();
 }
 function remaining(){ const s=SESS; if(s.mode!=='srs') return {n:s.queue.length+(s.cur?1:0)};
@@ -4347,9 +4348,10 @@ function sessionDone(){
    ${missed.length?`<button class="btn" data-act="start-missed">${s.qroc||s.qrocRe?'Refaire '+(missed.length>1?'les '+missed.length+' QROC ratées':'la QROC ratée'):'Revoir '+(missed.length>1?'les '+missed.length+' cartes ratées':'la carte ratée')}</button>`:''}
    ${s.mode==='srs'&&!more?`<button class="btn" data-act="start" data-mode="cram" data-scope="${esc(s.scope)}">Bachoter cette sélection</button>`:''}
    </div>`);
-  SESS.cur=null; SESS.finished=true; requestAnimationFrame(()=>doneFx((qn?qs:pct)>=80 && (qn||s.done)>=5));
+  SESS.cur=null; SESS.finished=true; sessClear(); requestAnimationFrame(()=>doneFx((qn?qs:pct)>=80 && (qn||s.done)>=5));
 }
-function closeSession(){ recStop(); sessClear(); const tmp=SESS&&(SESS.tmp||SESS.hasTmp), stack=SESS&&SESS.stack; $('#session').hidden=true; document.body.style.overflow=''; SESS=null; if(tmp) antPurge(); flushAll(); rerender(); histSync(); if(stack&&stack.length){ UI.sheetStack=stack; paintSheet(true); } }
+// Sortir d'une séance en cours ne l'efface pas : on garde de quoi la reprendre.
+function closeSession(){ recStop(); if(SESS && !SESS.finished) sessSave(); else sessClear(); const tmp=SESS&&(SESS.tmp||SESS.hasTmp), stack=SESS&&SESS.stack; $('#session').hidden=true; document.body.style.overflow=''; SESS=null; if(tmp) antPurge(); flushAll(); rerender(); histSync(); if(stack&&stack.length){ UI.sheetStack=stack; paintSheet(true); } }
 
 // ---------- Explication / leçon (Claude) ----------
 let aiCtl=null;
@@ -6779,6 +6781,7 @@ function viewLevel(lvl, sem){
    <section class="hero">${ECG}<p class="eyebrow">${L.an}${isMine?' · mon semestre':''}${L.note&&sem===1?' · '+L.note:''}</p><h2>${L.name} · Semestre ${sem}</h2><p>Choisis une matière</p>
      <div class="hero-stats"><span>${plural(p.n,'cours','cours')}</span><span>${plural(mods.length,'matière')}</span><span>${p.pct} % appris</span></div></section>
    ${isMine?'':`<button class="btn" data-act="pv-mine" data-l="${lvl}" data-s="${sem}">${S.prefs.level?'Passer à ce semestre : c\'est le mien':'C\'est mon année et mon semestre'}</button>`}
+   ${isMine?`<button class="btn btn-soft" data-act="lf-open">Où j'en suis, leçon par leçon</button>`:''}
    <div class="search">${I.search}<input type="search" id="progSearch" placeholder="Chercher un cours en ${esc(L.name)}" value="${esc(UI.progQuery)}" data-input="progq" aria-label="Chercher un cours"></div>`;
   if(q){ const K=chapMetaMaps(); const hits=modsOf(lvl,0).flatMap(modChaps).filter(c=>fold(c.title).includes(q)||fold(SUBS[c.sub].name).includes(q)||fold(MODS[c.mod].name).includes(q));
     return html+(hits.length?`<p class="small muted">${plural(hits.length,'cours trouvé','cours trouvés')}</p><div class="listbox">${hits.slice(0,80).map(c=>chapRow(c,K,true)).join('')}</div>`:'<p class="muted">Aucun cours ne correspond.</p>'); }
@@ -6949,8 +6952,8 @@ document.addEventListener('click', async e=>{
       toast(m?m+(m>1?' questions ajoutées':' question ajoutée')+' à tes révisions':'Plus rien à sortir ici'); paintSheet(true); rerender(); break; }
     case 'one-go': { const sc=d.scope||'all', id=oneId(sc); if(!id){ toast('Rien à réviser pour le moment'); break; }
       UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', sc, {ids:[id]}); if(SESS) SESS.one=sc; break; }
-    case 'lf-ord': { (UI.lf=UI.lf||{ord:'time',f:'1'}).ord=d.k; paintSheet(true); break; }
-    case 'lf-f': { (UI.lf=UI.lf||{ord:'time',f:'1'}).f=d.k; paintSheet(true); break; }
+    case 'lf-ord': { (UI.lf=UI.lf||{ord:'time',st:'1'}).ord=d.k; paintSheet(true); break; }
+    case 'lf-st': (UI.lf||(UI.lf={ord:'time',st:'1'})).st=d.k; paintSheet(true); break;
     case 'exd-mod': { const x=exdRow(MODS[d.mod]); if(x.date && x.days<=RUSH_SOON && x.days>=0){ UI.rushMod=d.mod; openSheet(rushSheet); } else { UI.modId=d.mod; openSheet(modSheet); } break; }
     case 'rush-open': UI.rushMod=d.mod; openSheet(rushSheet); break;
     case 'rush-2': { const sc='m:'+d.mod, c=counts(sc); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
@@ -10601,7 +10604,7 @@ function preDone(){ // ton point de départ : ce que tu sais déjà, ce qu'il te
    ${done?`<button class="btn btn-primary btn-lg" data-act="pre-ok" data-id="${esc(id)}">Leçon terminée</button>`
      :`<button class="btn btn-primary btn-lg" data-act="pre-learn" data-id="${esc(id)}">Apprendre ${K.length>1?'les '+K.length+' objectifs':"l'objectif"}</button>`}
    <button class="btn btn-ghost" data-act="sess-close">Fermer</button></div>`;
-  SESS.cur=null; SESS.finished=true; if(done) requestAnimationFrame(()=>doneFx(true));
+  SESS.cur=null; SESS.finished=true; sessClear(); if(done) requestAnimationFrame(()=>doneFx(true));
 }
 function preBanner(id){ // dans « Objectifs traités » : ce que le test a montré
   const P=preOf(id); if(!P) return '';
@@ -10962,6 +10965,11 @@ function catSheet(){
 function lfRows(){ // tout ce qui est au moins « Vu en cours », avec la date du dernier changement
   return Object.keys(S.progress).filter(id=>CH[id] && statusOf(id)>=1)
     .map(id=>({id, ch:CH[id], s:statusOf(id), t:(S.progress[id]||{}).t||0})); }
+function lfAll(){ // toutes les leçons de mes matières, y compris celles que je n'ai pas encore ouvertes
+  const out=[];
+  for(const mo of myScopeMods()) for(const ch of modChaps(mo))
+    out.push({id:ch.id, ch, s:statusOf(ch.id), t:(S.progress[ch.id]||{}).t||0});
+  return out; }
 function lfOrder(){ // l'ordre du programme, tous niveaux confondus
   if(LF_ORD && LF_ORD.n===Object.keys(CH).length) return LF_ORD.m;
   const m={}; let i=0; for(const mo of ALLMODS) for(const c of modChaps(mo)) m[c.id]=i++;
@@ -10977,44 +10985,38 @@ function lfNext(n){ // là où tu en es : les prochaines leçons du programme, d
   return out; }
 function lfMonth(t){ return capFirst(fmtD(new Date(t), {month:'long', year:'numeric'})); }
 function lfSheet(){
-  const u=UI.lf||(UI.lf={ord:'time', f:'1'});
-  const all=lfRows(), n2=all.filter(x=>x.s>=2).length, n3=all.filter(x=>x.s===3).length;
-  let rows=all.filter(x=>x.s>=+u.f);
-  const head=sheetTop('Leçons faites')+`<section class="panel stack">
-    <div class="stat-grid"><div><b>${all.length}</b><span>commencées</span></div><div><b>${n2}</b><span>apprises</span></div><div><b>${n3}</b><span>maîtrisées</span></div></div>
-    <div class="seg" role="tablist">${[['time','Comme tu les as faites'],['prog','Ordre du programme']].map(([k,l])=>`<button role="tab" aria-selected="${u.ord===k}" data-act="lf-ord" data-k="${k}">${l}</button>`).join('')}</div>
-    <div class="seg" role="tablist">${[['1','Toutes'],['2','Apprises'],['3','Maîtrisées']].map(([k,l])=>`<button role="tab" aria-selected="${u.f===k}" data-act="lf-f" data-k="${k}">${l}</button>`).join('')}</div></section>`;
-  if(!rows.length) return head+`<section class="panel"><p style="margin:0">${all.length?'Aucune leçon à ce stade pour l\'instant.':'Tu n\'as pas encore marqué de leçon. Ouvre un cours : il passe tout seul en « Vu en cours ».'}</p></section>`;
+  const u=UI.lf||(UI.lf={ord:'time', st:'1'});
+  const all=lfAll(), by=[0,1,2,3].map(k=>all.filter(x=>x.s===k));
+  const LAB=['Pas vues','En cours','Apprises','Maîtrisées'];
+  let rows=(u.st==='all')?all.slice():by[+u.st].slice();
+  const head=sheetTop('Mes leçons')+`<section class="panel stack">
+    <div class="chips" role="group" aria-label="Où j'en suis">${[1,0,2,3].map(k=>`<button class="chip" data-act="lf-st" data-k="${k}" aria-pressed="${u.st===String(k)}">${LAB[k]} · ${by[k].length}</button>`).join('')}<button class="chip" data-act="lf-st" data-k="all" aria-pressed="${u.st==='all'}">Toutes · ${all.length}</button></div>
+    <div class="seg" role="tablist">${[['time','Comme tu les as faites'],['prog','Ordre du programme']].map(([k,l])=>`<button role="tab" aria-selected="${u.ord===k}" data-act="lf-ord" data-k="${k}">${l}</button>`).join('')}</div></section>`;
+  if(!rows.length) return head+`<section class="panel"><p style="margin:0">${u.st==='0'?'Toutes tes leçons sont commencées.':'Rien ici pour l\'instant.'}</p></section>`;
   const row=(x,i)=>`<button class="lf-row" data-act="chap" data-id="${x.id}">
     <span class="lf-i">${i}</span>
     <span class="lf-t"><strong>${esc(x.ch.title)}</strong><span class="small muted">${esc(SUBS[x.ch.sub]?SUBS[x.ch.sub].name:'')}${x.t?' · '+esc(fmtShort(new Date(x.t))):''}</span></span>
     <span class="lf-s s${x.s}">${esc(STATUS[x.s])}</span></button>`;
   let body='';
-  if(u.ord==='time'){
-    rows.sort((a,b)=>(a.t||0)-(b.t||0));
+  const ord=lfOrder();
+  if(u.ord==='time'){ // les leçons jamais ouvertes n'ont pas de date : elles suivent le programme, à la fin
+    rows.sort((a,b)=>(a.t?0:1)-(b.t?0:1) || (a.t||0)-(b.t||0) || (ord[a.id]??1e9)-(ord[b.id]??1e9));
     let cur='';
-    rows.forEach((x,k)=>{ const m=x.t?lfMonth(x.t):'Sans date';
+    rows.forEach((x,k)=>{ const m=x.t?lfMonth(x.t):'Pas encore ouvertes';
       if(m!==cur){ cur=m; body+=`<h3 class="syn-sys">${esc(m)}</h3>`; }
       body+=row(x, k+1); });
   } else {
-    const ord=lfOrder(); rows.sort((a,b)=>(ord[a.id]??1e9)-(ord[b.id]??1e9));
+    rows.sort((a,b)=>(ord[a.id]??1e9)-(ord[b.id]??1e9));
     let cur='';
-    const tot={}, dn={};
-    for(const x of all){ dn[x.ch.mod]=(dn[x.ch.mod]||0)+1; }
     rows.forEach((x,k)=>{ const m=MODS[x.ch.mod]?MODS[x.ch.mod].name:'';
-      if(m!==cur){ cur=m; if(tot[x.ch.mod]==null) tot[x.ch.mod]=MODS[x.ch.mod]?modChaps(MODS[x.ch.mod]).length:0;
-        body+=`<h3 class="syn-sys">${esc(m)} <span class="small muted">· ${dn[x.ch.mod]||0} sur ${tot[x.ch.mod]}</span></h3>`; }
+      if(m!==cur){ cur=m; const t=all.filter(y=>y.ch.mod===x.ch.mod).length, d=all.filter(y=>y.ch.mod===x.ch.mod&&y.s>=1).length;
+        body+=`<h3 class="syn-sys">${esc(m)} <span class="small muted">· ${d} sur ${t}</span></h3>`; }
       body+=row(x, k+1); });
   }
-  const nx=lfNext(3);
-  return head+`<section class="panel stack lf-list">${body}</section>
-   ${nx.length?`<section class="panel stack lf-list"><div class="section-title" style="margin-bottom:0"><h3>La suite</h3><span class="small muted">le programme</span></div>
-     ${nx.map(ch=>`<button class="lf-row" data-act="chap" data-id="${ch.id}"><span class="lf-i">→</span>
-       <span class="lf-t"><strong>${esc(ch.title)}</strong><span class="small muted">${esc(SUBS[ch.sub]?SUBS[ch.sub].name:'')}</span></span></button>`).join('')}</section>`:''}
-    <p class="small muted">Touche une leçon pour la rouvrir. La date est celle du dernier changement d'état.</p>`;
+  return head+`<section class="panel stack lf-list">${body}</section>`;
 }
 function lfLink(){ const n=lfRows().length;
-  return `<button class="btn btn-ghost" data-act="lf-open">Leçons faites${n?' · '+n:''}</button><button class="btn btn-ghost" data-act="cat-open">Par catégorie</button>`; }
+  return `<button class="btn btn-ghost" data-act="lf-open">Mes leçons${n?' · '+n+' commencées':''}</button><button class="btn btn-ghost" data-act="cat-open">Par catégorie</button>`; }
 
 function lastStudyDay(){ const d=S.stats.days||{}; const ks=Object.keys(d).filter(k=>(d[k].r||0)>0).sort(); return ks[ks.length-1]||''; }
 function daysOff(){ const k=lastStudyDay(); if(!k) return 0; const p=k.split('-').map(Number), t=new Date(p[0], p[1]-1, p[2]).setHours(0,0,0,0);
