@@ -65,6 +65,15 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Les QCM au clavier, sur ordinateur** : pendant une séance, A, B, C, D, E cochent la
+  proposition de ce rang, telle qu'elle est affichée (l'ordre change à chaque passage).
+  Réappuyer décoche. Entrée ou Espace donne la réponse, puis valide et passe à la suivante.
+  Une fois la correction affichée, les lettres ne changent plus rien.
+  Code : le gestionnaire `keydown`.
+- **Noter son score de 10 en 10, ou au chiffre exact** : les paliers allaient de 20 en 20, donc
+  un 70 % obligeait à choisir entre 60 et 80. Onze paliers maintenant, de 0 à 100 par dix, et un
+  champ pour le chiffre précis (37, 45…), ramené dans les bornes s'il sort de 0–100.
+  Code : `mqSheet`, `mq-qx`, `.sc-x`.
 - **Les QCM et QROC d'une leçon restent, et reviennent** : « Les QCM du cours » et « Les QROC
   du cours » créaient des cartes temporaires, effacées à la fermeture. Elles sont maintenant
   enregistrées dans la leçon comme n'importe quelle carte. Surtout, une note donnée hors d'une

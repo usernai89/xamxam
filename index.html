@@ -119,6 +119,9 @@ input::placeholder,textarea::placeholder{color:var(--muted);opacity:.75}
 .seg button{flex:1 1 0;min-width:0;min-height:44px;border:0;border-radius:calc(var(--r-sm) - 3px);background:transparent;font-weight:700;font-size:0.9375rem;color:var(--muted);padding:0 6px;line-height:1.2}
 .seg button[aria-pressed=true],.seg button[aria-selected=true]{background:var(--hl);color:var(--hl-ink)}
 .seg.grid2{display:grid;grid-template-columns:1fr 1fr}
+.sc-x{display:flex;align-items:center;gap:8px;font-size:0.9375rem;color:var(--muted)}
+.sc-x input{width:84px;min-height:44px;padding:0 10px;border:1px solid var(--line2);border-radius:var(--r-sm);background:var(--surface);color:var(--fg);font:inherit;font-weight:700;font-variant-numeric:tabular-nums;text-align:center}
+.sc-x input:focus-visible{outline:2px solid var(--hl);outline-offset:1px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{min-height:40px;padding:0 13px;border-radius:var(--r-sm);border:1px solid var(--line2);background:var(--surface);color:var(--fg);font-weight:700;font-size:0.9375rem;display:inline-flex;align-items:center;gap:6px}
 .chip[aria-pressed=true]{background:var(--hl);border-color:var(--hl-ink);color:var(--hl-ink)}
@@ -2812,7 +2815,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 161; // à changer avec VERSION dans sw.js
+const APP_VER = 162; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -7427,6 +7430,12 @@ document.addEventListener('input', e=>{
 });
 document.addEventListener('change', async e=>{
   const el=e.target; const k=el.dataset&&el.dataset.input; const d=el.dataset||{};
+  if(k==='mq-qx'){ const id=UI.mqId; if(!CH[id]) return; const raw=String(el.value||'').trim();
+    if(!raw){ return; } const v=Math.max(0, Math.min(100, Math.round(+raw)));
+    if(isNaN(v)){ el.value=''; return; }
+    const pr=mqOf(id); mqSet(id, {qd:now(), qs:v, od:pr.od||now()}); haptic(); updateDueDot();
+    const mt=autoMaster(id, v, null, 'Score noté. '); paintSheet(true); rerender();
+    if(!mt) toast('Score noté : '+v+' %.', 2000); return; }
   if(el.id==='fileImg'){
     const files=Array.from(el.files||[]); el.value=''; if(!files.length) return;
     if(UI.fileFor==='ocr'){ runOcr('photos', files.slice(0,20)); return; }
@@ -7478,6 +7487,11 @@ document.addEventListener('keydown', e=>{
   if(e.key==='Escape' && !e.target.closest('input,textarea,select')){ if(UI.sheetStack.length){ closeSheet(); return; } if(!$('#session').hidden){ closeSession(); return; } }
   if(!SESS||!SESS.cur||$('#session').hidden||!$('#sheet').hidden) return;
   if(e.target.closest('input,textarea,select')) return;
+  // Au clavier : A, B, C… cochent la proposition de ce rang, telle qu'elle est affichée (l'ordre change à chaque passage).
+  if(!SESS.cur.revealed && !SESS.cur.hideQ && !e.ctrlKey && !e.metaKey && !e.altKey && /^[a-zA-Z]$/.test(e.key) && (S.cards[SESS.cur.id]||{}).type==='qcm'){
+    const bs=$$('#sessIn .qcm [data-act="qcm-pick"]'), b=bs[e.key.toUpperCase().charCodeAt(0)-65];
+    if(b && !b.disabled){ e.preventDefault(); b.click(); b.focus({preventScroll:true}); return; }
+  }
   if(e.key===' '||e.key==='Enter'){ if(!SESS.cur.revealed){ e.preventDefault(); if(SESS.cur.hideQ){ const b=document.querySelector('[data-act="qcm-show"]'); if(b) b.click(); } else reveal(); } else { e.preventDefault(); const c0=S.cards[SESS.cur.id], v=autoVerdict(c0, SESS.cur); if(v) grade(v.g); else if(needCheck(c0, SESS.cur)){ const b=document.querySelector('[data-act="ans-validate"]'); if(b) b.click(); } else grade(3); } }
   else if(SESS.cur.revealed && ['1','2','3','4'].includes(e.key)){ const g=+e.key; if(SESS.mode!=='srs'&&(g===2||g===4)) return; grade(g); }
   else if(SESS.cur.revealed && !SESS.cur.disc && (e.key==='ArrowRight'||e.key==='ArrowLeft') && $('#sessIn .grades')){ e.preventDefault(); grade(e.key==='ArrowRight'?3:1); } // comme le geste : → je savais, ← à revoir
@@ -10371,7 +10385,8 @@ function mqQrocHTML(id, p, n, st, nq){ // étape 2 en sémiologie : les QROC, à
     ${tot?`<button class="btn ${P&&P.ko.length?'btn-soft':'btn-primary'}" data-act="qroc-go" data-id="${id}">Faire mes QROC · ${plural(tot,'question')}</button>`:''}
     <p class="small muted" style="margin:0">${nr?'Les QROC de tes objectifs traités et tes cartes question-réponse de la leçon':''}${nr&&np?", et les ":''}${np?(nr?'':'Les ')+np+" du cours de la promo, des années passées (elles ne sont pas enregistrées)":''}${tot?'.':''}</p>
     <p class="small" style="margin:0"><strong>QROC de ta fac</strong> (annales, fascicules)&nbsp;: fais-les, puis touche ton score.</p>
-    <div class="chips" role="group" aria-label="Ton score aux QROC">${[20,40,60,80,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
+    <div class="chips" role="group" aria-label="Ton score aux QROC">${[0,10,20,30,40,50,60,70,80,90,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
+    <label class="sc-x">ou mon chiffre exact <input type="number" min="0" max="100" step="1" inputmode="numeric" data-input="mq-qx" value="${p.qd&&p.qs!=null?p.qs:''}" aria-label="Mon score exact en pour cent"> %</label>
     ${p.qd?`<p class="small" style="margin:0"><strong>QROC faites le ${esc(fmtShort(new Date(p.qd)))}${p.qs!=null?' · '+p.qs+'&nbsp;%':''}</strong>${p.qs!=null&&p.qs<60?'. Revois les objectifs où tu as fait des erreurs, puis refais les QROC ratées.':p.qs!=null&&p.qs>=80?'. Bravo !':''}</p>`
      :`<button class="btn-link" data-act="mq-qd">Faites, sans noter de score</button>`}
     ${p.qd&&p.qs!=null&&p.qs<60&&n?`<button class="btn btn-soft" data-act="mq-rev">Revoir mes objectifs traités</button>`:''}
@@ -10403,7 +10418,8 @@ function mqSheet(){
     ${nq?`<button class="btn btn-soft" data-act="qnow-go" data-id="${id}">Les QCM du cours · ${plural(nq,'question')}</button>
       <p class="small muted" style="margin:0">Dans l'appli, tout de suite, rien à préparer.</p>`:''}
     <p class="small" style="margin:0"><strong>${p.qd?'Ton score':'Puis touche ton score'}</strong></p>
-    <div class="chips" role="group" aria-label="Ton score aux QCM">${[20,40,60,80,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
+    <div class="chips" role="group" aria-label="Ton score aux QCM">${[0,10,20,30,40,50,60,70,80,90,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
+    <label class="sc-x">ou mon chiffre exact <input type="number" min="0" max="100" step="1" inputmode="numeric" data-input="mq-qx" value="${p.qd&&p.qs!=null?p.qs:''}" aria-label="Mon score exact en pour cent"> %</label>
     ${p.qd?`<p class="small" style="margin:0"><strong>QCM faits le ${esc(fmtShort(new Date(p.qd)))}${p.qs!=null?' · '+p.qs+'&nbsp;%':''}</strong>${p.qs!=null&&p.qs<60?'. Revois les objectifs où tu as fait des erreurs, puis refais les QCM ratés.':p.qs!=null&&p.qs>=80?'. Bravo !':''}</p>`
      :`<button class="btn-link" data-act="mq-qd">Faits, sans noter de score</button>`}
     ${p.qd&&p.qs!=null&&p.qs<60&&n?`<button class="btn btn-soft" data-act="mq-rev">Revoir mes objectifs traités</button>`:''}
