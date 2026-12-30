@@ -65,6 +65,29 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Les QCM du cours arrivent tout seuls** : ils se téléchargent au premier passage avec du réseau,
+  une seule fois (environ 860 Ko pour tout le niveau, gardés ensuite d'une version à l'autre). Avant,
+  une leçon ouverte sans connexion n'en montrait aucun, et il fallait passer par
+  Moi · Réviser sans connexion.
+- **Une leçon tout juste finie ne revient plus le jour même** : une carte réussie passait par un rappel
+  à dix minutes avant de partir au lendemain. Résultat : les QCM d'une leçon à peine terminée
+  reparaissaient aussitôt dans « à revoir ». Réussie, une carte part maintenant directement à demain
+  (J0, J1, J3). Ratée ou hésitante, elle garde le rattrapage du jour même, et une carte ratée en la
+  refaisant redescend en réapprentissage même si elle n'était pas prévue aujourd'hui.
+- **« Les QCM du cours » ne reprend plus tout depuis le début** : le bouton ne propose que ce qu'il
+  reste — jamais vu, ou redemandé aujourd'hui. Quand tout est fait, la fiche l'indique et ne garde
+  qu'un « Les refaire quand même » discret. Pareil pour les QROC de sémiologie.
+- **La réponse écrite est retenue dès la frappe** : en mode « À l'écrit » (et dans un cas clinique),
+  ce qui était tapé n'était enregistré qu'en quittant le champ. Toucher « Afficher la réponse » juste
+  après avoir écrit pouvait donc perdre la réponse, et la correction élément par élément ne se faisait
+  pas du tout : l'appli affichait la bonne réponse sans dire ce qui avait été trouvé ou oublié.
+- **Des données abîmées ne bloquent plus l'appli** : une sauvegarde incomplète (vieille version,
+  import, synchro interrompue) pouvait empêcher le démarrage et laisser un écran blanc sans retour
+  possible. Chaque champ est maintenant remis en forme au chargement, et les cartes auxquelles il
+  manque une liste de propositions ou un planning sont réparées. Les cartes et la progression passent avant tout.
+- **La correction par Claude ne se mélange plus** : si une épreuve était quittée pendant que Claude
+  corrigeait les réponses rédigées, le résultat pouvait arriver sur une autre copie.
+- **« 1,5 point »** au singulier, et non « 1,5 points ».
 - **Les QCM au clavier, sur ordinateur** : pendant une séance, A, B, C, D, E cochent la
   proposition de ce rang, telle qu'elle est affichée (l'ordre change à chaque passage).
   Réappuyer décoche. Entrée ou Espace donne la réponse, puis valide et passe à la suivante.

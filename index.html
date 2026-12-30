@@ -2289,10 +2289,17 @@ const LS_KEY='xamxam.v1';
 function loadLocal(){
   const raw=lsGet(LS_KEY); if(!raw){ migratePrefs(); return; }
   try{ const d=JSON.parse(raw);
-    S.cards=d.cards||{}; S.progress=d.progress||{}; S.notes=d.notes||{}; S.custom=d.custom||[];
-    S.stats=d.stats||{days:{}}; S.prefs={...clone(DEFAULT_PREFS), ...(d.prefs||{})}; S.trash=d.trash||{}; S.docs=d.docs||{}; S.exams=d.exams||{};
-    S.internat={prog:{}, fiches:{}, tries:{}, custom:[], ...(d.internat||{})};
-    S.fsync={gist:'', up:{}, ...(d.fsync||{})};
+    // Données abîmées (vieille version, import, synchro) : on garde ce qui tient debout. Un champ du mauvais
+    // type ferait planter le démarrage, et l'écran resterait blanc sans moyen de revenir en arrière.
+    const ob=x=>(x&&typeof x==='object'&&!Array.isArray(x))?x:{}, ar=x=>Array.isArray(x)?x:[];
+    S.cards=ob(d.cards); S.progress=ob(d.progress); S.notes=ob(d.notes); S.custom=ar(d.custom);
+    S.stats={...ob(d.stats), days:ob((d.stats||{}).days)}; S.prefs={...clone(DEFAULT_PREFS), ...ob(d.prefs)};
+    S.trash=ob(d.trash); S.docs=ob(d.docs); S.exams=ob(d.exams);
+    S.internat={...ob(d.internat), prog:ob((d.internat||{}).prog), fiches:ob((d.internat||{}).fiches), tries:ob((d.internat||{}).tries), custom:ar((d.internat||{}).custom)};
+    S.fsync={gist:'', ...ob(d.fsync), up:ob((d.fsync||{}).up)};
+    for(const [k,c] of Object.entries(S.cards)){ if(!c||typeof c!=='object'){ delete S.cards[k]; continue; } // une carte sans ses listes casse la séance
+      if(!Array.isArray(c.choices)) c.choices=[]; if(!Array.isArray(c.answer)) c.answer=[];
+      if(!c.srs||typeof c.srs!=='object') c.srs={state:'new', due:0, ivl:0, ease:2.5, reps:0, lapses:0, step:0, last:0}; }
   }catch{}
   migratePrefs();
 }
@@ -2515,7 +2522,9 @@ function nextSrs(srs, g, fuzz=true, cap=null){
     const grad = ivl => { s.state='review'; s.step=0; reviewIn(ivl); };
     if(g===1){ s.step=0; s.due=t+steps[0]*MIN; }
     else if(g===2){ const cur=steps[Math.min(s.step,steps.length-1)]; const d=(s.step===0&&steps.length>1)?(steps[0]+steps[1])/2:cur; s.due=t+d*MIN; }
-    else if(g===3){ s.step++; if(s.step>=steps.length) grad(s.state==='relearning'?Math.max(1,s.ivl):1); else s.due=t+steps[s.step]*MIN; }
+    // Réussi : la carte sort de l'apprentissage et revient demain, pas dans la même journée. Ta méthode est
+    // J0, J1, J3 : une leçon tout juste finie ne doit pas réapparaître dans « à revoir » dix minutes après.
+    else if(g===3) grad(s.state==='relearning'?Math.max(1,s.ivl):1);
     else grad(s.state==='relearning'?Math.max(1,s.ivl)+1:4);
   }
   s.reps=(s.reps||0)+1; s.last=t; s.lastGrade=g; return s;
@@ -2815,7 +2824,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 162; // à changer avec VERSION dans sw.js
+const APP_VER = 163; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -4279,7 +4288,7 @@ function grade(g){
   } else {
     // Hors séance de révision, une carte à toi qui est neuve ou due compte quand même : c'est le jour J de ta méthode,
     // et le rappel du lendemain se programme tout seul. Une carte déjà planifiée et pas encore due ne bouge pas.
-    const plan = !c.tmp && !s.pre && (c.srs.state==='new' || c.srs.due<=now());
+    const plan = !c.tmp && !s.pre && (g===1 || c.srs.state==='new' || c.srs.due<=now()); // ratée = oubliée : elle redescend, même si elle n'était pas prévue aujourd'hui
     if(plan){ c.srs=nextSrs(c.srs,g,true,capFor(c)); saveCard(c,{fast:true}); }
     else if(em) saveCard(c,{fast:true});
     if(!c.tmp) logReview(g>=3, plan&&wasNew, ms, CH[c.chap]&&CH[c.chap].mod, ch);
@@ -5231,7 +5240,8 @@ function exrFinish(){
   paintSheet();
   if(AI.sample) exrAiGrade();
 }
-function exrUpdate(){ const e=S.exams[EXR.examId]; const {s,t}=exrScore(); EXR.attempt.score=s; EXR.attempt.total=t; if(e.kind==='blanc') EXR.attempt.byChap=exrByChap(); exrWrongKeep(e); e.t=now(); saveExams(); }
+function exrUpdate(){ if(!EXR || !EXR.attempt || !S.exams[EXR.examId]) return; // la copie n'est pas rendue, ou l'épreuve a été quittée
+  const e=S.exams[EXR.examId]; const {s,t}=exrScore(); EXR.attempt.score=s; EXR.attempt.total=t; if(e.kind==='blanc') EXR.attempt.byChap=exrByChap(); exrWrongKeep(e); e.t=now(); saveExams(); }
 function exrWrongKeep(e){ // « Mes erreurs » : les questions fausses de l'examen restent jusqu'à ce que tu les réussisses
   const W=exrWrong(), R=EXR.idx.filter((_,k)=>qState(k)===true), set=new Set(EXR.partial?(e.wrong||[]):[]);
   R.forEach(i=>set.delete(i)); W.forEach(i=>set.add(i)); e.wrong=[...set].filter(i=>e.items[i]).sort((a,b)=>a-b); }
@@ -5243,7 +5253,7 @@ function examResultSheet(){
    <section class="panel stack" style="text-align:center;gap:8px"><p class="eyebrow">${esc(e.title)}</p>
     ${pending&&t?'<p class="small" style="margin:0;color:var(--hard)"><strong>Note provisoire</strong> : elle ne compte que les questions déjà corrigées.</p>':''}
     <p class="score">${t?String(Math.round(s/t*200)/10).replace('.',','):'—'}<small>/20</small></p>
-    <p class="small">${fmtPts(s)} point${s>1?'s':''} sur ${t} question${t>1?'s':''} corrigée${t>1?'s':''}${pending?` · <strong style="color:var(--hard)">${pending} à vérifier</strong>`:''} · ${fmtDur(EXR.attempt.ms)}</p></section>
+    <p class="small">${fmtPts(s)} point${s>=2?'s':''} sur ${t} question${t>1?'s':''} corrigée${t>1?'s':''}${pending?` · <strong style="color:var(--hard)">${pending} à vérifier</strong>`:''} · ${fmtDur(EXR.attempt.ms)}</p></section>
    ${EXR.hard&&t?(()=>{ const g=Math.round(s/t*200)/10, ok=g>=HARD_BAR; return `<section class="panel stack hard-res ${ok?'ok':'ko'}"><p class="eyebrow">Mode corsé · barre à ${HARD_BAR}/20</p><h3 style="margin:0">${ok?"Réussi : l'épreuve te paraîtra facile.":'Pas encore : il manque '+fmtPts(Math.round((HARD_BAR-g)*10)/10)+' point'+(HARD_BAR-g>1?'s':'')+' sur 20.'}</h3><p class="small muted" style="margin:0">QCM faux à −0,5 · rédaction comptée seulement si elle est complète · ${HARD_SEC} s par question. À l'examen, tu auras plus de temps et pas de points en moins.</p></section>`; })():''}
    ${exrChapHTML()}
    ${exrAiPanelHTML()}
@@ -7150,6 +7160,11 @@ document.addEventListener('click', async e=>{
       const own0=lessonQcms(id0), seen0=new Set(own0.map(c=>preKey(c.front))), ids=own0.map(c=>c.id); let tmp0=false;
       antPurge(); for(const q of promoQcms(id0)){ const k=preKey(q.front); if(seen0.has(k)) continue; seen0.add(k);
         const c=newCard({chap:id0, type:'qcm', front:q.front, back:q.back, choices:q.choices, answer:q.answer, redo:REDO_V}); saveCard(c); ids.push(c.id); tmp0=false; } // ces QCM sont ceux de ton cours : ils restent, et reviennent en révision
+      // On ne refait pas ce qui est déjà su : seulement ce que tu n'as jamais vu, et ce que l'appli te redemande
+      // aujourd'hui. « Les refaire quand même » reprend tout.
+      if(d.all!=='1'){ const left=ids.filter(x=>S.cards[x] && qLeft(S.cards[x]));
+        if(!left.length){ toast('Tes QCM de cette leçon sont faits. L\'appli te les ramène au bon moment.', 3600); break; }
+        ids.length=0; ids.push(...left); }
       if(!ids.length) break; const stack=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+d.id, {ids, qnow:true, tmpOk:tmp0}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
     case 'qnow-ai': antMode('qcm'); antOpen(d.id); break;
     case 'qroc-ai': antMode('qroc'); antOpen(d.id); break; // QROC préparées par Claude, rien n'est enregistré
@@ -7179,6 +7194,9 @@ document.addEventListener('click', async e=>{
       antPurge(); for(const q of promoQrocs(id)){ const k=preKey(q.front); if(seen.has(k)) continue; seen.add(k);
         const c=newCard({chap:id, type:'qa', front:q.front, back:q.back, qroc:1, redo:REDO_V}); saveCard(c); ids.push(c.id); tmp=false; } // ces QROC sont celles de ton cours : elles restent, et reviennent en révision
       if(!ids.length){ toast('Pas encore de QROC pour cette leçon.'); break; }
+      if(d.all!=='1'){ const rest=ids.filter(x=>S.cards[x] && qLeft(S.cards[x])); // pareil : seulement ce qu'il te reste
+        if(!rest.length){ toast('Tes QROC de cette leçon sont faites. L\'appli te les ramène au bon moment.', 3600); break; }
+        ids.length=0; ids.push(...rest); }
       const stack=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
       startSession('list', 'c:'+id, {ids, ordered:true, qroc:id, tmpOk:tmp}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
     case 'pre-go': preStart(d.id); break; // l'examen d'abord
@@ -7390,6 +7408,10 @@ document.addEventListener('click', async e=>{
 document.addEventListener('input', e=>{
   const el=e.target; const k=el.dataset&&el.dataset.input; if(!k) return; const d=el.dataset;
   switch(k){
+    // Ta réponse écrite est retenue à la frappe : sinon, toucher « Afficher la réponse » juste après
+    // avoir tapé pouvait la perdre, et la correction élément par élément ne se faisait pas.
+    case 'ans-text': if(SESS&&SESS.cur) SESS.cur.text=el.value; break;
+    case 'cas-text': if(UI.cas) UI.cas.texts[UI.cas.i]=el.value; break; // pareil pour un cas clinique
     case 'progq': UI.progQuery=el.value; clearTimeout(UI.pq); UI.pq=setTimeout(()=>{ const pos=el.selectionStart; rerender(); const n=$('#progSearch'); if(n){ n.focus(); try{ n.setSelectionRange(pos,pos); }catch{} } }, 200); break;
     case 'tri-q': UI.tri.q=el.value; UI.triOpen=null; clearTimeout(UI.tq); UI.tq=setTimeout(()=>{ const l=$('#triList'); if(l) l.innerHTML=triList(); }, 150); break;
     case 'exa-q': UI.exa.q=el.value; UI.exaOpen=null; clearTimeout(UI.eq); UI.eq=setTimeout(()=>{ const l=$('#exaList'); if(l) l.innerHTML=exaList(); }, 150); break;
@@ -9796,7 +9818,7 @@ function casRunSheet(){
     h+=`</section>`;
   });
   if(end){ const {s,t}=casScore();
-    h+=`<section class="panel stack" style="text-align:center;gap:8px"><p class="eyebrow">Résultat</p><p class="score">${String(Math.round(s/t*200)/10).replace('.',',')}<small>/20</small></p><p class="small">${fmtPts(s)} point${s>1?'s':''} sur ${t} étapes · ${fmtDur(now()-u.t0)}</p></section>
+    h+=`<section class="panel stack" style="text-align:center;gap:8px"><p class="eyebrow">Résultat</p><p class="score">${String(Math.round(s/t*200)/10).replace('.',',')}<small>/20</small></p><p class="small">${fmtPts(s)} point${s>=2?'s':''} sur ${t} étapes · ${fmtDur(now()-u.t0)}</p></section>
      <div class="row"><button class="btn btn-primary" style="flex:1" data-act="cas-start" data-id="${x.id}">Refaire ce cas</button><button class="btn" style="flex:1" data-act="cas-other">Un autre cas</button></div>
      ${x.ch.filter(c=>CH[c]).map(c=>`<button class="btn btn-ghost" data-act="chap" data-id="${c}">Revoir la leçon : ${esc(CH[c].title)}</button>`).join('')}`;
   }
@@ -10377,12 +10399,17 @@ function otListHTML(id, L, m, mode, only){ // chaque objectif, puis sa réponse 
          return `<div class="ot-orgs"><button class="btn-link ot-org" data-act="org-open" data-id="${id}" data-o="${i}">${ty.length>1?'Ses organigrammes':(ss.length>1?'Ses organigrammes ':'Son organigramme ')+esc(otTypeName(ty[0]))}</button>${ss.length===1?`<button class="btn-link" data-act="sch-form" data-k="${esc(schKey(id,i,0))}">Changer de forme</button>`:''}</div>`; })();
     return `<li><details class="ot-d${ok?' ok':''}" open><summary><span class="ot-n" aria-hidden="true">${i+1}</span><span class="ot-t">${esc(t)}</span></summary><div class="ot-a">${ans}</div></details></li>`; }).join('')}</ol>`;
 }
+// Ce qu'il te reste à faire sur une carte de leçon : jamais vue, ou l'appli te la redemande aujourd'hui.
+const qLeft = c => !c.srs || c.srs.state==='new' || c.srs.due<=now();
 function mqQrocHTML(id, p, n, st, nq){ // étape 2 en sémiologie : les QROC, à l'écrit
-  const nr=lessonQrocs(id).length, np=promoQrocs(id).filter(q=>!lessonQrocs(id).some(c=>preKey(c.front)===preKey(q.front))).length, tot=nr+np, P=preOf(id);
+  const rOwn=lessonQrocs(id), rNew=promoQrocs(id).filter(q=>!rOwn.some(c=>preKey(c.front)===preKey(q.front)));
+  const nr=rOwn.length, np=rNew.length, tot=nr+np, left=np+rOwn.filter(qLeft).length, P=preOf(id);
   return `<section class="panel stack${UI.mqFocus==='qcm'?' mq-hi':''}" id="mqQ"><h3 style="margin:0">2. Tes QROC</h3>
     <p class="small" style="margin:0">En sémiologie, l'examen pose des QROC. ${p.od?'Maintenant, réponds':'Ensuite, réponds'} par écrit aux questions de cette leçon : l'appli corrige élément par élément${tot?' et note ton score':''}.</p>
     ${P&&P.ko.length?`<button class="btn btn-primary" data-act="pre-retest" data-id="${id}">Refaire ${P.ko.length>1?'mes '+P.ko.length+' questions ratées':'ma question ratée'}</button>`:''}
-    ${tot?`<button class="btn ${P&&P.ko.length?'btn-soft':'btn-primary'}" data-act="qroc-go" data-id="${id}">Faire mes QROC · ${plural(tot,'question')}</button>`:''}
+    ${tot?(left?`<button class="btn ${P&&P.ko.length?'btn-soft':'btn-primary'}" data-act="qroc-go" data-id="${id}">Faire mes QROC · ${plural(left,'question')}</button>`
+     :`<p class="small ok-txt" style="margin:0"><strong>Tes ${tot} QROC sont faites ✓</strong> L'appli te les ramène au bon moment.</p>
+      <button class="btn btn-ghost" data-act="qroc-go" data-id="${id}" data-all="1">Les refaire quand même</button>`):''}
     <p class="small muted" style="margin:0">${nr?'Les QROC de tes objectifs traités et tes cartes question-réponse de la leçon':''}${nr&&np?", et les ":''}${np?(nr?'':'Les ')+np+" du cours de la promo, des années passées (elles ne sont pas enregistrées)":''}${tot?'.':''}</p>
     <p class="small" style="margin:0"><strong>QROC de ta fac</strong> (annales, fascicules)&nbsp;: fais-les, puis touche ton score.</p>
     <div class="chips" role="group" aria-label="Ton score aux QROC">${[0,10,20,30,40,50,60,70,80,90,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
@@ -10412,11 +10439,14 @@ function mqSheet(){
     ${p.od?`<p class="small ok-txt" style="margin:0"><strong>Objectifs appris le ${esc(fmtShort(new Date(p.od)))} ✓</strong></p>`
      :`<button class="btn btn-primary" id="mqOd" data-act="mq-od">J'ai appris mes objectifs</button>`}
    </section>`;
-  const nq=lessonQcms(id).length+promoQcms(id).filter(q=>!lessonQcms(id).some(c=>preKey(c.front)===preKey(q.front))).length;
+  const qOwn=lessonQcms(id), qNew=promoQcms(id).filter(q=>!qOwn.some(c=>preKey(c.front)===preKey(q.front)));
+  const nq=qOwn.length+qNew.length, nqLeft=qNew.length+qOwn.filter(qLeft).length;
   const s2=isQroc(id)?mqQrocHTML(id, p, n, st, nq):`<section class="panel stack${UI.mqFocus==='qcm'?' mq-hi':''}" id="mqQ"><h3 style="margin:0">2. Tes QCM de la fac</h3>
     <p class="small" style="margin:0">${p.od?'Maintenant, fais':'Ensuite, fais'} les QCM de ta fac sur cette leçon&nbsp;: annales, fascicules, QCM de ta promo.</p>
-    ${nq?`<button class="btn btn-soft" data-act="qnow-go" data-id="${id}">Les QCM du cours · ${plural(nq,'question')}</button>
-      <p class="small muted" style="margin:0">Dans l'appli, tout de suite, rien à préparer.</p>`:''}
+    ${nq?(nqLeft?`<button class="btn btn-soft" data-act="qnow-go" data-id="${id}">Les QCM du cours · ${plural(nqLeft,'question')}</button>
+      <p class="small muted" style="margin:0">Dans l'appli, tout de suite, rien à préparer.</p>`
+     :`<p class="small ok-txt" style="margin:0"><strong>Tes ${nq} QCM sont faits ✓</strong> L'appli te les ramène au bon moment.</p>
+      <button class="btn btn-ghost" data-act="qnow-go" data-id="${id}" data-all="1">Les refaire quand même</button>`):''}
     <p class="small" style="margin:0"><strong>${p.qd?'Ton score':'Puis touche ton score'}</strong></p>
     <div class="chips" role="group" aria-label="Ton score aux QCM">${[0,10,20,30,40,50,60,70,80,90,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
     <label class="sc-x">ou mon chiffre exact <input type="number" min="0" max="100" step="1" inputmode="numeric" data-input="mq-qx" value="${p.qd&&p.qs!=null?p.qs:''}" aria-label="Mon score exact en pour cent"> %</label>
@@ -10754,6 +10784,22 @@ function meOffHTML(){
      :`<button class="btn ${n!=null&&n>=tot?'btn-soft':'btn-primary'}" data-act="off-all">${n!=null&&n>=tot?'Tout revérifier':'Garder tous mes cours sur le téléphone'}</button>`}
    <p class="small muted" style="margin:0">Tes cartes, tes notes et ta progression sont déjà sur ton téléphone : elles marchent sans connexion.</p>
    ${stLineHTML()}</div>`;
+}
+const WARM_V='1'; // à monter seulement quand les paquets de QCM du cours changent
+// Les QCM de tes matières arrivent tout seuls, une fois, dès qu'il y a du réseau : sinon une leçon
+// ouverte hors connexion n'en montre aucun. Environ 300 Ko pour un semestre, et c'est gardé ensuite.
+async function offWarm(){
+  if(!PWA || !navigator.onLine || lsGet('xamxam.warm')===WARM_V) return; // une seule fois, pas à chaque mise à jour
+  const mine=new Set(myScopeMods().flatMap(m=>modChaps(m)).map(c=>c.id));
+  const ids=Object.keys(READY).filter(id=>mine.has(id));
+  if(!ids.length){ lsSet('xamxam.warm', WARM_V); return; }
+  let ko=0;
+  for(let i=0;i<ids.length;i+=4){
+    if(!navigator.onLine) return; // pas de réseau : on retentera à la prochaine ouverture
+    await Promise.all(ids.slice(i,i+4).map(id=>fetch('cours/cartes/'+id+'.json').then(r=>{ if(!r.ok) ko++; }).catch(()=>{ ko++; })));
+  }
+  if(ko<ids.length) lsSet('xamxam.warm', WARM_V); // c'est fait : on n'y revient que si les paquets changent
+  if(typeof offSync==='function') offSync();
 }
 async function offAll(){ // on les demande un par un : le service worker les garde au passage
   if(OFF.busy) return; OFF.busy=true; OFF.done=0; const ids=Object.keys(READY); let err=0;
@@ -11837,10 +11883,12 @@ function exrAiItems(){ const items=[], keys=[];
   return {items, keys}; }
 function exrAiApply(out, keys){ EXR.ai=EXR.ai||{}; let n=0; keys.forEach((k,i)=>{ if(out&&out[i]){ EXR.ai[k]=out[i]; n++; } }); if(n) exrUpdate(); return n; }
 async function exrAiGrade(){
-  if(!AI.sample||!EXR||EXR.aiBusy) return; const {items, keys}=exrAiItems(); if(!items.length) return;
+  if(!AI.sample||!EXR||!EXR.attempt||EXR.aiBusy) return; const {items, keys}=exrAiItems(); if(!items.length) return;
+  const mine=EXR, id=EXR.examId; // la correction prend du temps : au retour, vérifie que c'est toujours la même copie
   EXR.aiBusy=true; if(UI.sheetStack[UI.sheetStack.length-1]===examResultSheet) paintSheet(true);
   const out=[]; let ok=true; for(let i=0;i<items.length;i+=20){ const r=await aiGrade(items.slice(i,i+20)); if(!r){ ok=false; break; } out.push(...r); }
-  EXR.aiBusy=false; const n=ok?exrAiApply(out, keys):0;
+  mine.aiBusy=false; if(EXR!==mine || EXR.examId!==id) return; // tu as quitté l'épreuve, ou tu en as ouvert une autre
+  const n=ok?exrAiApply(out, keys):0;
   toast(n?'Claude a corrigé tes réponses rédigées.':'Claude n\'a pas pu corriger. Vérifie toi-même les éléments, ou réessaie.', 4200);
   if(UI.sheetStack[UI.sheetStack.length-1]===examResultSheet) paintSheet(true);
 }
@@ -11890,6 +11938,7 @@ if(PWA){
     });
     document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible'){ swUpdate(); verCheck(true); } });
   }
+  setTimeout(offWarm, 6000); window.addEventListener('online', ()=>setTimeout(offWarm, 2000));
   // L'accueil se rafraîchit tout seul (nouveau jour, cartes qui deviennent à revoir)
   setInterval(()=>{ if(document.visibilityState!=='visible' || SESS || UI.sheetStack.length) return; if(UI.tab==='home') render(); }, 3*MIN);
   try{ if(navigator.storage&&navigator.storage.persist) navigator.storage.persist(); }catch{}
