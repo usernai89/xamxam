@@ -2507,7 +2507,10 @@ const STEPS=[1,10], RSTEPS=[10];
 function examCap(){
   if(!S.prefs.capExam) return Infinity;
   const ex=examDate(); if(!ex.set) return Infinity;
-  const left=daysUntil(ex.date); return left>2 ? left-1 : Infinity;
+  const left=daysUntil(ex.date);
+  // La veille et le jour même, tout doit pouvoir repasser avant l'épreuve : sans ce garde-fou,
+  // une carte revue la veille repartait à plusieurs mois, donc jamais relue avant l'examen.
+  return left>2 ? left-1 : (left>=0 ? 1 : Infinity);
 }
 function nextSrs(srs, g, fuzz=true, cap=null){
   const s={...srs}; const t=now(); if(cap==null) cap=examCap();
@@ -2826,7 +2829,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 165; // à changer avec VERSION dans sw.js
+const APP_VER = 166; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -4202,7 +4205,8 @@ function paintSession(anim){
     : needCheck(c, cur) ? `<p class="small muted" style="margin:0;text-align:center">${cur.aiBusy?'Claude corrige ta réponse…':'Touche les éléments en gris pour dire si tu les avais, puis valide : XamXam classe la carte.'}</p><button class="btn btn-primary btn-lg" data-act="ans-validate">Valider ma correction</button><button class="btn-link" data-act="grade-manual">Choisir moi-même</button>`
     : ansSugg(gradeButtons(c), cur)+swTipHTML(cur);
   const tot=Math.max(s.done+1, s.done+(s.mode==='srs'?r.nw+r.lrn+r.rev:r.n));
-  const where=[s.pre?'Avant de lire · une question par objectif':s.tmp?'Test de la leçon, rien n\'est enregistré':s.qnow?'QCM de la leçon':s.qroc?'QROC de la leçon':s.qrocRe?'QROC ratées':s.errs?'Mes erreurs':({srs:'Révisions du jour', recent:'Cartes de la semaine', cram:'Bachotage', hard:'Cartes difficiles', list:'Révision ciblée'}[s.mode]||'Révision'), s.scope&&s.scope!=='all'?scopeLabel(s.scope):'', 'carte '+(s.done+1)+' sur '+tot].filter(Boolean).join(' · ');
+  const where=[s.pre?'Avant de lire · une question par objectif':s.tmp?'Test de la leçon, rien n\'est enregistré':s.qnow?'QCM de la leçon':s.qroc?'QROC de la leçon':s.qrocRe?'QROC ratées':s.errs?'Mes erreurs':({srs:'Révisions du jour', recent:'Cartes de la semaine', cram:'Bachotage', hard:'Cartes difficiles', list:'Révision ciblée'}[s.mode]||'Révision'), s.scope&&s.scope!=='all'?scopeLabel(s.scope):'', s.minutes?'carte '+(s.done+1):'carte '+(s.done+1)+' sur '+tot].filter(Boolean).join(' · ');
+  // Séance au temps : on a promis dix minutes, pas une pile de 79 cartes. Le compte à rebours suffit.
   const kind=c.type==='qcm'?'QCM':c.type==='cloze'?'Texte à trous':c.img?'Image à identifier':am?'Question à rédiger':'Question';
   $('#sessIn').innerHTML=`<div class="layer-top"><button class="icon-btn" data-act="sess-close" aria-label="Quitter la révision">${I.x}</button><div class="sess-bar"><i style="width:${prog}%"></i></div>${counter}${s.undo?'<button class="icon-btn" data-act="sess-undo" aria-label="Annuler la dernière note" title="Annuler la dernière note" style="font-size:1.25rem">↶</button>':''}</div>
    <p class="sess-where">${esc(where)}</p>
@@ -6377,8 +6381,17 @@ function intPhase(){ const n=intLeft(); if(n==null || n<0) return null; return I
 // Les cartes qui comptent pour le concours : celles des leçons liées à une question du programme.
 const intChapIds = () => Object.keys(L3INT).filter(id=>CH[id] && L3INT[id].length);
 function intCards(){ return Object.values(S.cards).filter(c=>c && isLive(c) && c.chap && isInt(c.chap)); }
-function capFor(c){ // une carte qui compte pour le concours ne doit pas revenir après lui
-  let cap=examCap();
+function capFor(c){ // une carte qui compte pour une épreuve ne doit pas revenir après elle
+  // La date qui compte pour une carte, c'est celle de SA matière : la veille de l'épreuve de
+  // neurologie, les cartes de parasitologie n'ont aucune raison de remonter.
+  let cap=Infinity;
+  if(S.prefs.capExam){
+    const gen=parseDate(S.prefs.examDate); // une date générale, elle, vaut pour toutes les matières
+    const mod=(c && c.chap && CH[c.chap]) ? CH[c.chap].mod : '';
+    const n = gen ? daysUntil(gen) : (mod ? misDays(mod) : null);
+    if(n!=null && n>=0) cap = n>2 ? n-1 : 1;
+    else if(!mod) cap=examCap();
+  }
   if(S.internat.cap!==0 && c && c.chap && isInt(c.chap)){
     const n=intLeft(); if(n!=null && n>2) cap=Math.min(cap, Math.max(7, Math.floor(n/3))); } // la revoir au moins trois fois d'ici là
   return cap;

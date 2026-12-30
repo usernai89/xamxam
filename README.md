@@ -65,6 +65,13 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **La veille d'une épreuve, les rappels ne partent plus au loin** : à deux jours ou moins, le
+  plafond sautait et une carte revue la veille repartait à plusieurs mois — donc jamais relue avant
+  l'examen. Elle revient maintenant le lendemain, c'est-à-dire le jour de l'épreuve.
+- **Le plafond suit la matière** : la veille de l'épreuve de sémiologie, les cartes de parasitologie
+  ne remontent plus. Seule une date générale (Moi · Mes examens) s'applique à toutes les matières.
+- **« 10 minutes, pas plus » ne montre plus la pile** : la séance annonçait « carte 1 sur 79 » juste
+  après la promesse de dix minutes. Elle affiche le compte à rebours et le numéro de la carte, rien d'autre.
 - **Internat : l'écrit et l'oral sont séparés** : dans chaque épreuve, « À l'écrit » puis
   « À l'oral », chacun avec son compte. Les épreuves qui n'ont pas d'oral (anatomie, biologie)
   restent d'un seul tenant, et filtrer sur Écrit ou Oral n'ajoute pas d'en-tête inutile.
