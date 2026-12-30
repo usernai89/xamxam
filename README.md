@@ -65,6 +65,15 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Les QCM faits dans une leçon comptent tout de suite** : le score du premier coup est noté dans
+  la progression sans qu'il y ait à le toucher, les objectifs passent « appris », et la leçon devient
+  « Maîtrisé » à 80 % ou plus. Avant, seules les QROC le faisaient ; après les QCM, il fallait encore
+  aller toucher son score à la main.
+- **La liste des cours faits, donnée chaque semaine par les responsables** : dans Mes leçons,
+  « La liste des cours faits (promo) ». On la colle, l'appli reconnaît les leçons par leur titre
+  (sans tenir compte des accents, de la numérotation ni de l'ordre des mots), les marque
+  « Vu en cours » dans l'ordre de la liste, et dit ce qu'il reste à apprendre. Une leçon déjà
+  apprise ne redescend jamais, et les lignes qui ne sont pas des leçons sont mises à part.
 - **Les QCM du cours arrivent tout seuls** : ils se téléchargent au premier passage avec du réseau,
   une seule fois (environ 860 Ko pour tout le niveau, gardés ensuite d'une version à l'autre). Avant,
   une leçon ouverte sans connexion n'en montrait aucun, et il fallait passer par

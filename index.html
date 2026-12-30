@@ -2824,7 +2824,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 163; // à changer avec VERSION dans sw.js
+const APP_VER = 164; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -4278,7 +4278,7 @@ function grade(g){
   const s=SESS, cur=s.cur, c=S.cards[cur.id]; if(!c) return nextCard();
   const ms=now()-cur.t0; const wasNew=c.srs.state==='new';
   s.undo={id:c.id, srs:clone(c.srs), err:c.err?clone(c.err):null, eI:s.errIds?new Set(s.errIds):null, eF:s.errFix?new Set(s.errFix):null, queue:s.queue.slice(), later:s.later.slice(), done:s.done, ok:s.ok, missed:s.missed.slice(), day:S.stats.days[dayKey()]?clone(S.stats.days[dayKey()]):null, cur:{...cur, picked:new Set(cur.picked)}};
-  s.done++; if(g>=3) s.ok++; if(s.qroc) (s.qa1=s.qa1||new Set()).add(c.id);
+  s.done++; if(g>=3) s.ok++; if(s.qroc||s.qnow) (s.qa1=s.qa1||new Set()).add(c.id); // les questions vues, pour le score du premier coup
   const ch=CH[c.chap]?c.chap:'', em=!c.tmp&&!cur.disc&&errMark(s, c, g); // une carte nouvelle, découverte, n'est pas une erreur
   if(s.mode==='srs'){
     c.srs=nextSrs(c.srs,g,true,capFor(c)); saveCard(c,{fast:true});
@@ -4341,9 +4341,12 @@ function sessionDone(){
   const s=SESS; const mins=Math.max(1,Math.round((now()-s.start)/MIN));
   const pct=s.done?Math.round(s.ok/s.done*100):0;
   const missed=[...new Set(s.missed)].filter(id=>S.cards[id]); UI.lastMissed=missed;
-  const qn=s.qroc&&s.qa1?s.qa1.size:0, qs=qn?Math.round(100*[...s.qa1].filter(id=>!missed.includes(id)).length/qn):0; // QROC : réussies du premier coup
-  if(qn&&CH[s.qroc]){ const p=mqOf(s.qroc); mqSet(s.qroc, {qd:now(), qs, od:p.od||now()}); updateDueDot(); } // tes QROC faites : le score est noté
-  { const lid=s.qroc||(s.qnow&&/^c:/.test(s.scope||'')?s.scope.slice(2):''); if(lid) autoMaster(lid, s.qroc?qs:pct, s.qroc?qn:s.done); } // 80 % ou plus aux QCM ou aux QROC de la leçon : « Maîtrisé »
+  const qn=(s.qroc||s.qnow)&&s.qa1?s.qa1.size:0, qs=qn?Math.round(100*[...s.qa1].filter(id=>!missed.includes(id)).length/qn):0; // réussies du premier coup
+  // Les QCM (ou les QROC) faits dans une leçon entrent dans ta progression tout de suite : le score
+  // est noté sans que tu aies à le toucher, et la leçon avance toute seule.
+  const lid=s.qroc||(s.qnow&&/^c:/.test(s.scope||'')?s.scope.slice(2):'');
+  if(qn && lid && CH[lid] && !s.tmp){ const p=mqOf(lid); mqSet(lid, {qd:now(), qs, od:p.od||now()}); updateDueDot(); }
+  if(lid) autoMaster(lid, qn?qs:pct, qn||s.done, qn?'Score noté\u00a0: '+qs+'\u00a0%. ':''); // 80 % ou plus : « Maîtrisé »
   const c=counts(s.scope); const left=s.mode==='srs'?c.rev+c.lrn+c.nw:0;
   const a=dayStart()+DAY, tomorrow=Object.values(S.cards).filter(x=>isLive(x)&&x.srs.state!=='new'&&x.srs.due>=a&&x.srs.due<a+DAY).length;
   const more=(s.timeUp||s.serie)&&left>0;
@@ -6971,6 +6974,14 @@ document.addEventListener('click', async e=>{
       UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', sc, {ids:[id]}); if(SESS) SESS.one=sc; break; }
     case 'lf-ord': { (UI.lf=UI.lf||{ord:'time',st:'1'}).ord=d.k; paintSheet(true); break; }
     case 'lf-st': (UI.lf||(UI.lf={ord:'time',st:'1'})).st=d.k; paintSheet(true); break;
+    case 'pr-open': UI.pr={txt:'', r:null}; openSheet(prSheet); break; // la liste des cours faits, donnée par la promo
+    case 'pr-paste': { let t=''; try{ t=String(await navigator.clipboard.readText()||''); }catch{}
+      if(!t.trim()){ toast('Rien dans le presse-papiers. Copie la liste, puis reviens.', 3600); break; }
+      UI.pr={txt:t, r:prParse(t)}; haptic(); paintSheet(true); break; }
+    case 'pr-read': { const t=String((UI.pr||{}).txt||''); if(!t.trim()) break; UI.pr.r=prParse(t); haptic(); paintSheet(true); break; }
+    case 'pr-go': { const r=(UI.pr||{}).r; if(!r||!r.found.length) break;
+      const n=prApply(r.found); paintSheet(true); rerender();
+      toast(n?plural(n,'leçon')+' '+(n>1?'marquées':'marquée')+' « Vu en cours ».':'Elles étaient déjà commencées.', 3600); break; }
     case 'exd-mod': { const x=exdRow(MODS[d.mod]); if(x.date && x.days<=RUSH_SOON && x.days>=0){ UI.rushMod=d.mod; openSheet(rushSheet); } else { UI.modId=d.mod; openSheet(modSheet); } break; }
     case 'rush-open': UI.rushMod=d.mod; openSheet(rushSheet); break;
     case 'rush-2': { const sc='m:'+d.mod, c=counts(sc); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; }
@@ -7412,6 +7423,7 @@ document.addEventListener('input', e=>{
     // avoir tapé pouvait la perdre, et la correction élément par élément ne se faisait pas.
     case 'ans-text': if(SESS&&SESS.cur) SESS.cur.text=el.value; break;
     case 'cas-text': if(UI.cas) UI.cas.texts[UI.cas.i]=el.value; break; // pareil pour un cas clinique
+    case 'pr-txt': if(UI.pr){ UI.pr.txt=el.value; const btn=$('#sheetIn [data-act="pr-read"]'); if(btn) btn.disabled=!String(el.value||'').trim(); } break;
     case 'progq': UI.progQuery=el.value; clearTimeout(UI.pq); UI.pq=setTimeout(()=>{ const pos=el.selectionStart; rerender(); const n=$('#progSearch'); if(n){ n.focus(); try{ n.setSelectionRange(pos,pos); }catch{} } }, 200); break;
     case 'tri-q': UI.tri.q=el.value; UI.triOpen=null; clearTimeout(UI.tq); UI.tq=setTimeout(()=>{ const l=$('#triList'); if(l) l.innerHTML=triList(); }, 150); break;
     case 'exa-q': UI.exa.q=el.value; UI.exaOpen=null; clearTimeout(UI.eq); UI.eq=setTimeout(()=>{ const l=$('#exaList'); if(l) l.innerHTML=exaList(); }, 150); break;
@@ -10411,7 +10423,7 @@ function mqQrocHTML(id, p, n, st, nq){ // étape 2 en sémiologie : les QROC, à
      :`<p class="small ok-txt" style="margin:0"><strong>Tes ${tot} QROC sont faites ✓</strong> L'appli te les ramène au bon moment.</p>
       <button class="btn btn-ghost" data-act="qroc-go" data-id="${id}" data-all="1">Les refaire quand même</button>`):''}
     <p class="small muted" style="margin:0">${nr?'Les QROC de tes objectifs traités et tes cartes question-réponse de la leçon':''}${nr&&np?", et les ":''}${np?(nr?'':'Les ')+np+" du cours de la promo, des années passées (elles ne sont pas enregistrées)":''}${tot?'.':''}</p>
-    <p class="small" style="margin:0"><strong>QROC de ta fac</strong> (annales, fascicules)&nbsp;: fais-les, puis touche ton score.</p>
+    <p class="small" style="margin:0"><strong>${p.qd&&p.qs!=null?'Ton score\u00a0: '+p.qs+'\u00a0%'+' · '+esc(fmtShort(new Date(p.qd))):'QROC de ta fac'}</strong>${p.qd&&p.qs!=null?'':' (annales, fascicules)&nbsp;: fais-les, puis touche ton score.'}</p>
     <div class="chips" role="group" aria-label="Ton score aux QROC">${[0,10,20,30,40,50,60,70,80,90,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
     <label class="sc-x">ou mon chiffre exact <input type="number" min="0" max="100" step="1" inputmode="numeric" data-input="mq-qx" value="${p.qd&&p.qs!=null?p.qs:''}" aria-label="Mon score exact en pour cent"> %</label>
     ${p.qd?`<p class="small" style="margin:0"><strong>QROC faites le ${esc(fmtShort(new Date(p.qd)))}${p.qs!=null?' · '+p.qs+'&nbsp;%':''}</strong>${p.qs!=null&&p.qs<60?'. Revois les objectifs où tu as fait des erreurs, puis refais les QROC ratées.':p.qs!=null&&p.qs>=80?'. Bravo !':''}</p>`
@@ -10447,7 +10459,7 @@ function mqSheet(){
       <p class="small muted" style="margin:0">Dans l'appli, tout de suite, rien à préparer.</p>`
      :`<p class="small ok-txt" style="margin:0"><strong>Tes ${nq} QCM sont faits ✓</strong> L'appli te les ramène au bon moment.</p>
       <button class="btn btn-ghost" data-act="qnow-go" data-id="${id}" data-all="1">Les refaire quand même</button>`):''}
-    <p class="small" style="margin:0"><strong>${p.qd?'Ton score':'Puis touche ton score'}</strong></p>
+    <p class="small" style="margin:0"><strong>${p.qd?'Ton score'+(p.qs!=null?'\u00a0: '+p.qs+'\u00a0%':''):'Puis touche ton score'}</strong>${p.qd?' · '+esc(fmtShort(new Date(p.qd))):''}</p>
     <div class="chips" role="group" aria-label="Ton score aux QCM">${[0,10,20,30,40,50,60,70,80,90,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
     <label class="sc-x">ou mon chiffre exact <input type="number" min="0" max="100" step="1" inputmode="numeric" data-input="mq-qx" value="${p.qd&&p.qs!=null?p.qs:''}" aria-label="Mon score exact en pour cent"> %</label>
     ${p.qd?`<p class="small" style="margin:0"><strong>QCM faits le ${esc(fmtShort(new Date(p.qd)))}${p.qs!=null?' · '+p.qs+'&nbsp;%':''}</strong>${p.qs!=null&&p.qs<60?'. Revois les objectifs où tu as fait des erreurs, puis refais les QCM ratés.':p.qs!=null&&p.qs>=80?'. Bravo !':''}</p>`
@@ -11031,6 +11043,45 @@ function catSheet(){
 function lfRows(){ // tout ce qui est au moins « Vu en cours », avec la date du dernier changement
   return Object.keys(S.progress).filter(id=>CH[id] && statusOf(id)>=1)
     .map(id=>({id, ch:CH[id], s:statusOf(id), t:(S.progress[id]||{}).t||0})); }
+// ---------- La liste des cours faits, donnée chaque semaine par les responsables ----------
+// On retrouve chaque leçon par son titre, sans tenir compte des accents, de la numérotation,
+// des mots courts ni de l'ordre des mots. En cas de doute entre deux leçons qui se ressemblent,
+// on ne devine pas : la ligne est laissée de côté.
+const prWords = t => [...new Set(fold(t).replace(/[^a-z0-9]+/g,' ').trim().split(' ').filter(w=>w.length>3))];
+function prLine(line){
+  const lw=prWords(line); if(!lw.length) return null;
+  const sc=[];
+  for(const mo of myScopeMods()) for(const ch of modChaps(mo)){
+    const cw=prWords(ch.title); if(!cw.length) continue;
+    const hit=cw.filter(w=>lw.includes(w)).length;
+    if(hit) sc.push({ch, v:hit/cw.length, n:cw.length});
+  }
+  if(!sc.length) return null;
+  sc.sort((a,b)=>b.v-a.v || b.n-a.n);
+  if(sc[0].v<0.5) return null;
+  if(sc[1] && sc[0].v-sc[1].v<0.15 && sc[0].n===sc[1].n) return null;
+  return sc[0].ch;
+}
+function prParse(text){
+  const seen=new Set(), found=[], miss=[];
+  for(let raw of String(text||'').split(/[\n;]+/)){
+    const line=raw.replace(/^[\s•\-–—*·>]+/,'').replace(/^\d+\s*[.)\-:]\s*/,'').trim();
+    if(line.length<4) continue;
+    const ch=prLine(line);
+    if(ch && !seen.has(ch.id)){ seen.add(ch.id); found.push({ch, line}); }
+    else if(!ch) miss.push(line.slice(0,70));
+  }
+  return {found, miss};
+}
+function prApply(found){
+  let vus=0, t=now()-found.length*1000;
+  for(const {ch} of found){ const pr=S.progress[ch.id]||{};
+    // On ne fait jamais redescendre une leçon : seules celles qui étaient « Pas vu » bougent.
+    if((pr.s||0)===0){ S.progress[ch.id]={...pr, s:1, t:pr.t||(t+=1000)}; vus++; }
+  }
+  if(vus){ saveLocal(); cloudPut('progress'); updateDueDot(); }
+  return vus;
+}
 function lfAll(){ // toutes les leçons de mes matières, y compris celles que je n'ai pas encore ouvertes
   const out=[];
   for(const mo of myScopeMods()) for(const ch of modChaps(mo))
@@ -11050,6 +11101,26 @@ function lfNext(n){ // là où tu en es : les prochaines leçons du programme, d
     out.push(CH[id]); }
   return out; }
 function lfMonth(t){ return capFirst(fmtD(new Date(t), {month:'long', year:'numeric'})); }
+function prSheet(){
+  const u=UI.pr||(UI.pr={txt:'', r:null});
+  const r=u.r;
+  let out=sheetTop('Les cours faits')+`<section class="panel stack">
+   <label class="field">La liste des responsables<textarea data-input="pr-txt" rows="5" placeholder="Colle-la ici…">${esc(u.txt||'')}</textarea></label>
+   <div class="row"><button class="btn btn-soft" style="flex:1" data-act="pr-paste">Coller</button><button class="btn btn-primary" style="flex:1" data-act="pr-read" ${String(u.txt||'').trim()?'':'disabled'}>Voir ce que ça donne</button></div>
+   </section>`;
+  if(r){
+    const neuves=r.found.filter(f=>statusOf(f.ch.id)===0), reste=r.found.filter(f=>statusOf(f.ch.id)<2);
+    out+=`<section class="panel stack"><h3 style="margin:0">${r.found.length?plural(r.found.length,'leçon')+' '+(r.found.length>1?'reconnues':'reconnue'):'Aucune leçon reconnue'}</h3>
+     ${neuves.length?`<button class="btn btn-primary" data-act="pr-go">Marquer ${plural(neuves.length,'leçon')} comme ${neuves.length>1?'vues':'vue'} en cours</button>`
+      :r.found.length?`<p class="small ok-txt" style="margin:0"><strong>Tu es à jour sur la liste ✓</strong></p>`:''}
+     ${reste.length?`<p class="small" style="margin:0"><strong>Il te reste ${plural(reste.length,'leçon')} à apprendre</strong> dans cette liste.</p>`:''}
+     ${r.miss.length?`<details class="small"><summary>${plural(r.miss.length,'ligne')} non ${r.miss.length>1?'reconnues':'reconnue'}</summary><ul style="margin:6px 0 0;padding-left:18px">${r.miss.map(m=>`<li>${esc(m)}</li>`).join('')}</ul></details>`:''}
+     </section>`;
+    if(r.found.length) out+=`<section class="panel stack lf-list">${r.found.map(f=>{ const st=statusOf(f.ch.id);
+      return `<button class="lf-row" data-act="mq-open" data-id="${f.ch.id}"><span class="lf-t">${esc(f.ch.title)}</span><span class="lf-s s${st}">${esc(STATUS[st])}</span></button>`; }).join('')}</section>`;
+  }
+  return out;
+}
 function lfSheet(){
   const u=UI.lf||(UI.lf={ord:'time', st:'1'});
   const all=lfAll(), by=[0,1,2,3].map(k=>all.filter(x=>x.s===k));
@@ -11057,7 +11128,8 @@ function lfSheet(){
   let rows=(u.st==='all')?all.slice():by[+u.st].slice();
   const head=sheetTop('Mes leçons')+`<section class="panel stack">
     <div class="chips" role="group" aria-label="Où j'en suis">${[1,0,2,3].map(k=>`<button class="chip" data-act="lf-st" data-k="${k}" aria-pressed="${u.st===String(k)}">${LAB[k]} · ${by[k].length}</button>`).join('')}<button class="chip" data-act="lf-st" data-k="all" aria-pressed="${u.st==='all'}">Toutes · ${all.length}</button></div>
-    <div class="seg" role="tablist">${[['time','Comme tu les as faites'],['prog','Ordre du programme']].map(([k,l])=>`<button role="tab" aria-selected="${u.ord===k}" data-act="lf-ord" data-k="${k}">${l}</button>`).join('')}</div></section>`;
+    <div class="seg" role="tablist">${[['time','Comme tu les as faites'],['prog','Ordre du programme']].map(([k,l])=>`<button role="tab" aria-selected="${u.ord===k}" data-act="lf-ord" data-k="${k}">${l}</button>`).join('')}</div>
+    <button class="btn btn-ghost" data-act="pr-open">La liste des cours faits (promo)</button></section>`;
   if(!rows.length) return head+`<section class="panel"><p style="margin:0">${u.st==='0'?'Toutes tes leçons sont commencées.':'Rien ici pour l\'instant.'}</p></section>`;
   const row=(x,i)=>`<button class="lf-row" data-act="chap" data-id="${x.id}">
     <span class="lf-i">${i}</span>
