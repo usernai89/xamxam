@@ -229,6 +229,8 @@ details.mod[open]>summary .chev{transform:rotate(90deg)}
 details.mod[open]>summary{border-bottom:2px solid var(--fg)}
 .sub-h{padding:calc(9px*var(--sp)) 16px;display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1px solid var(--line);background:var(--surface2)}
 .sub-h h3{font-family:var(--font-body);font-size:0.875rem;font-weight:700;letter-spacing:0}
+.part-h{padding:calc(11px*var(--sp)) 16px;border-top:2px solid var(--fg);background:var(--bg)}
+.part-h h3{font-family:var(--font-display);font-size:1rem;font-weight:700;letter-spacing:0;margin:0}
 details.mod>summary+.sub-h{border-top:0}
 .chap{display:grid;grid-template-columns:1.9em 1fr auto;align-items:center;gap:10px;width:100%;text-align:left;padding:calc(12px*var(--sp)) 16px;border:0;border-top:1px solid var(--line);background:var(--surface);color:var(--fg)}
 .chap-n{font-size:0.8125rem;color:var(--muted);font-variant-numeric:tabular-nums;display:grid;place-items:center start}
@@ -2824,7 +2826,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 164; // à changer avec VERSION dans sw.js
+const APP_VER = 165; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6332,7 +6334,7 @@ function buildInt(){
   for(const k in INTQ) delete INTQ[k]; for(const k in L3INT) delete L3INT[k];
   for(const ep of INT){ let n=0; ep.all=[];
     for(const [g,items,flag] of ep.groups) for(const [id,t,type,l3,note] of items){ const x={id,t,type,ep:ep.id,g,oral:flag==='oral',extra:flag==='extra',l3:(l3||'').split(' ').filter(Boolean),note:note||'',n:++n}; INTQ[id]=x; ep.all.push(x); }
-    for(const c of (S.internat.custom||[])){ if(c.del||c.ep!==ep.id) continue; const x={id:c.id,t:c.title,type:c.type,ep:ep.id,g:'Mes questions',l3:[],note:'',n:++n,custom:true}; INTQ[c.id]=x; ep.all.push(x); }
+    for(const c of (S.internat.custom||[])){ if(c.del||c.ep!==ep.id) continue; const x={id:c.id,t:c.title,type:c.type,ep:ep.id,g:'Mes questions',oral:!!c.oral,l3:[],note:'',n:++n,custom:true}; INTQ[c.id]=x; ep.all.push(x); }
   }
   // les cours de toutes les années dont l'intitulé reprend celui d'une question y sont reliés automatiquement
   const idx=Object.values(CH).map(c=>[c, wordsOf(c.title)]).filter(([,w])=>w.length);
@@ -6465,10 +6467,15 @@ function viewInt(){
   let total=0;
   for(const ep of INT){
     let inner='', shown=0, lastG=null;
-    for(const x of ep.all){ if(!match(x)) continue;
-      if(x.g!==lastG){ inner+=`<div class="sub-h"><h3>${esc(x.g)}</h3></div>`; lastG=x.g; }
-      const st=intSt(x.id); const meta=[x.oral?'oral':'', INT_SEYE.has(x.id)?'sujet de M. Seye':intReady(x.id)?'leçon rédigée':'plan type', drv('int',x.id).length?'copie modèle':'', intSeen(x)?'vue en cours':(x.an?'dans tes cours ('+x.an+')':'')].filter(Boolean).join(' · ');
-      inner+=`<button class="chap" data-act="int-open" data-id="${x.id}"><span class="chap-n">${pad(x.n)}</span><span class="chap-t">${esc(x.t)}<span class="chap-meta">${meta}</span></span><span class="pill s${st}">${INT_STATUS[st]}</span></button>`; shown++; }
+    // L'écrit et l'oral ne se préparent pas pareil : ils sont séparés, l'écrit d'abord.
+    const parts=[['À l\'écrit', ep.all.filter(x=>!x.oral).filter(match)], ['À l\'oral', ep.all.filter(x=>x.oral).filter(match)]].filter(([,l])=>l.length);
+    for(const [lab, list] of parts){
+    if(parts.length>1){ inner+=`<div class="part-h"><h3>${lab} · ${list.length}</h3></div>`; lastG=null; }
+    for(const x of list){
+      // sous « À l'oral », inutile de répéter « Oral » devant chaque groupe
+      if(x.g!==lastG){ inner+=`<div class="sub-h"><h3>${esc(parts.length>1&&x.oral?x.g.replace(/^Oral\s*[·:-]\s*/i,''):x.g)}</h3></div>`; lastG=x.g; }
+      const st=intSt(x.id); const meta=[x.oral&&parts.length<2?'oral':'', INT_SEYE.has(x.id)?'sujet de M. Seye':intReady(x.id)?'leçon rédigée':'plan type', drv('int',x.id).length?'copie modèle':'', intSeen(x)?'vue en cours':(x.an?'dans tes cours ('+x.an+')':'')].filter(Boolean).join(' · ');
+      inner+=`<button class="chap" data-act="int-open" data-id="${x.id}"><span class="chap-n">${pad(x.n)}</span><span class="chap-t">${esc(x.t)}<span class="chap-meta">${meta}</span></span><span class="pill s${st}">${INT_STATUS[st]}</span></button>`; shown++; } }
     if(!shown && (q||f!=='all')) continue;
     if(!q && f==='all') inner+=`<button class="add-chap" data-act="int-add" data-ep="${ep.id}">+ Ajouter une question</button>`;
     total+=shown;
@@ -6550,6 +6557,7 @@ function intAddSheet(){ const ep=INT.find(e=>e.id===UI.intAddEp);
   return sheetTop('Nouvelle question')+`<p>Ajoute une question de <strong>${esc(ep.name.toLowerCase())}</strong> qui manque au programme.</p>
    <label class="field">Intitulé de la question<input type="text" id="intAddTitle" placeholder="Ex. Appendicite aiguë"></label>
    <label class="field">Famille de plan<select id="intAddType">${Object.entries(PLANS).filter(([,p])=>p.ep===ep.id||(ep.id==='chir'&&p.ep==='med')).map(([k,p])=>`<option value="${k}">${esc(p.n)}</option>`).join('')}</select></label>
+   <div class="seg grid2" role="group" aria-label="Écrit ou oral"><button data-act="int-add-o" data-v="0" aria-pressed="${!UI.intAddOral}">À l'écrit</button><button data-act="int-add-o" data-v="1" aria-pressed="${!!UI.intAddOral}">À l'oral</button></div>
    <button class="btn btn-primary btn-lg" data-act="int-add-go">Ajouter</button>`;
 }
 function buildIntPrompt(id){ const x=INTQ[id], ep=INT.find(e=>e.id===x.ep), p=PLANS[x.type]||{};
@@ -6727,9 +6735,11 @@ document.addEventListener('click', async e=>{
     case 'int-copy': await copyText(buildIntPrompt(UI.intId)); break;
     case 'int-paste': { const L=parseLesson(($('#intPaste')||{}).value||''); if(!L.lecon&&!L.plan){ toast("Je n'ai pas trouvé les repères @@plan et @@lecon. Colle toute la réponse.", 3600); break; }
       const o=S.internat.fiches[UI.intId]=S.internat.fiches[UI.intId]||{}; if(L.plan) o.plan=L.plan; if(L.lecon) o.lecon=L.lecon; if(L.expl) o.expl=L.expl; o.t=now(); saveLocal(); toast('Leçon rangée dans la fiche'); paintSheet(); break; }
-    case 'int-add': UI.intAddEp=d.ep; openSheet(intAddSheet); break;
+    case 'int-add': UI.intAddEp=d.ep; UI.intAddOral=false; openSheet(intAddSheet); break;
+    case 'int-add-o': { const t=($('#intAddTitle')||{}).value||''; UI.intAddOral=d.v==='1'; paintSheet(true);
+      const el=$('#intAddTitle'); if(el) el.value=t; break; } // l'intitulé déjà tapé est gardé
     case 'int-add-go': { const t=(($('#intAddTitle')||{}).value||'').trim(); if(!t){ toast('Écris l\'intitulé de la question.'); break; }
-      const c={id:uid('q'), ep:UI.intAddEp, title:t, type:($('#intAddType')||{}).value||'m-maladie', t:now()}; S.internat.custom.push(c); saveLocal(); buildInt(); UI.open.add('int-'+c.ep); closeSheet(); toast('Question ajoutée'); break; }
+      const c={id:uid('q'), ep:UI.intAddEp, title:t, type:($('#intAddType')||{}).value||'m-maladie', oral:!!UI.intAddOral, t:now()}; S.internat.custom.push(c); saveLocal(); buildInt(); UI.open.add('int-'+c.ep); closeSheet(); toast('Question ajoutée'); break; }
     case 'int-del': armConfirm(a,'Confirmer la suppression',()=>{ const c=S.internat.custom.find(x=>x.id===UI.intId); if(c){ c.del=true; c.t=now(); } saveLocal(); buildInt(); closeSheet(); toast('Question supprimée'); }); break;
     case 'int-train': if(d.id) itrBegin(d.id); else if(ITR) itrResume(); else openSheet(intPickSheet); break;
     case 'int-draw': { let pool=(d.ep==='seen'?Object.values(INTQ).filter(intSeen):INT.find(x=>x.id===d.ep).all).filter(x=>intSt(x.id)<3&&!x.oral&&!x.extra);

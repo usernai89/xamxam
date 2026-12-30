@@ -65,6 +65,10 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Internat : l'écrit et l'oral sont séparés** : dans chaque épreuve, « À l'écrit » puis
+  « À l'oral », chacun avec son compte. Les épreuves qui n'ont pas d'oral (anatomie, biologie)
+  restent d'un seul tenant, et filtrer sur Écrit ou Oral n'ajoute pas d'en-tête inutile.
+  À l'ajout d'une question, on choisit si elle est pour l'écrit ou pour l'oral.
 - **Les QCM faits dans une leçon comptent tout de suite** : le score du premier coup est noté dans
   la progression sans qu'il y ait à le toucher, les objectifs passent « appris », et la leçon devient
   « Maîtrisé » à 80 % ou plus. Avant, seules les QROC le faisaient ; après les QCM, il fallait encore
