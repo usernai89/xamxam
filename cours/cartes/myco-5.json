@@ -1,0 +1,401 @@
+{
+ "chap": "myco-5",
+ "src": "Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 7 : microsporidioses",
+ "obj": [
+  "Pas d'objectifs écrits dans le chapitre : cartes faites sur ses points clés."
+ ],
+ "cards": [
+  [
+   "m",
+   "Les microsporidioses :",
+   [
+    "sont dues à des parasites intracellulaires des cellules muqueuses",
+    "ont un comportement opportuniste chez le sujet immunodéprimé",
+    "provoquent le plus souvent une diarrhée sévère avec amaigrissement important",
+    "font partie des infections opportunistes du SIDA",
+    "touchent surtout le sujet immunocompétent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Diarrhée sévère et amaigrissement chez l'immunodéprimé : le tableau type."
+  ],
+  [
+   "m",
+   "Les microsporidies ont été reclassées :",
+   [
+    "parmi les champignons",
+    "dans les Mucoromycotina",
+    "grâce à la biologie moléculaire et à la compréhension de leur biologie",
+    "parmi les protozoaires, où elles sont définitivement classées"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Longtemps tenues pour des protozoaires, elles sont aujourd'hui des champignons."
+  ],
+  [
+   "m",
+   "Sur le plan taxonomique, les microsporidies :",
+   [
+    "appartiennent au règne des Mycètes",
+    "sont des eucaryotes parasites intracellulaires obligatoires",
+    "comptent plus de 1200 espèces décrites",
+    "ne comptent que huit genres décrits chez l'homme",
+    "comptent moins de dix espèces au total"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Plus de 144 genres et 1200 espèces, mais huit genres seulement chez l'homme."
+  ],
+  [
+   "m",
+   "Parmi les microsporidies pathogènes pour l'homme :",
+   [
+    "les genres Enterocytozoon et Encephalitozoon sont les principaux responsables",
+    "Enterocytozoon bieneusi et Encephalitozoon intestinalis provoquent la plus grande morbidité",
+    "E. bieneusi parasite les entérocytes de l'intestin grêle et les voies biliaires",
+    "E. intestinalis parasite aussi les voies urinaires et aériennes supérieures",
+    "seule E. cuniculi est pathogène pour l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Deux espèces portent l'essentiel de la maladie : bieneusi, la plus fréquente, et intestinalis, la plus disséminante."
+  ],
+  [
+   "m",
+   "La spore des microsporidies :",
+   [
+    "est la forme infectante, de résistance et de dissémination",
+    "permet le diagnostic",
+    "a une paroi épaisse riche en chitine",
+    "contient un tube polaire enroulé en spirale et une vacuole postérieure",
+    "est une forme fragile, détruite dans le milieu extérieur"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La chitine de sa paroi est ce que fixent les colorants du diagnostic."
+  ],
+  [
+   "m",
+   "Les stades parasitaires décrits chez les microsporidies sont :",
+   [
+    "la spore",
+    "le méronte",
+    "le sporonte",
+    "le sporoblaste",
+    "le trophozoïte flagellé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Spore, méronte, sporonte, sporoblaste : la succession du cycle intracellulaire."
+  ],
+  [
+   "m",
+   "Concernant la taille des spores :",
+   [
+    "celle d'E. bieneusi est oviforme et mesure 1,3 sur 0,7 micromètre",
+    "celle d'E. intestinalis est piriforme et mesure 1,7 sur 1 à 1,1 micromètre",
+    "ce sont des parasites de très petite taille",
+    "leur mise en évidence dépend de la sensibilité des moyens employés",
+    "elles mesurent 10 à 15 micromètres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Moins de deux micromètres : c'est pourquoi on les manque si facilement."
+  ],
+  [
+   "m",
+   "Les microsporidies sont des eucaryotes :",
+   [
+    "dépourvus de mitochondries",
+    "qui puisent leur énergie dans les cellules parasitées",
+    "à localisation intracellulaire obligatoire",
+    "qui utilisent les mitochondries de la cellule hôte",
+    "capables de vivre librement dans la lumière intestinale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sans mitochondries propres, elles doivent emprunter celles de l'hôte : d'où le parasitisme intracellulaire obligatoire."
+  ],
+  [
+   "m",
+   "Le développement des microsporidies comporte :",
+   [
+    "une étape de schizogonie, ou mérogonie",
+    "une étape de sporogonie",
+    "une multiplication binaire intracellulaire aboutissant au méronte",
+    "l'évolution des schizontes en sporontes puis en sporoblastes",
+    "une reproduction sexuée obligatoire chez un hôte intermédiaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le cycle est monoxène : il se déroule chez un seul hôte."
+  ],
+  [
+   "m",
+   "L'étape infectieuse du cycle, dite opération missile :",
+   [
+    "consiste en la propulsion du contenu de la spore dans la cellule hôte",
+    "se fait par détente de la vacuole postérieure",
+    "se fait par extrusion du tube polaire dans la cellule hôte",
+    "injecte le contenu sporal à la manière d'une seringue",
+    "se fait par simple phagocytose de la spore"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un harpon microscopique : la spore injecte son sporoplasme directement dans la cellule cible."
+  ],
+  [
+   "m",
+   "Concernant la localisation de la multiplication :",
+   [
+    "chez Enterocytozoon bieneusi, mérogonie et sporogonie ont lieu directement dans le cytoplasme",
+    "chez Encephalitozoon intestinalis, elles ont lieu dans une vacuole parasitophore",
+    "les différentes phases coexistent dans la même cellule hôte",
+    "les spores sont libérées après lyse de la cellule hôte",
+    "les deux espèces se multiplient dans le noyau de la cellule"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cytoplasme nu pour bieneusi, vacuole parasitophore pour intestinalis : un point de distinction classique."
+  ],
+  [
+   "m",
+   "La pathogénie des microsporidioses digestives comporte :",
+   [
+    "une lyse des entérocytes",
+    "une atrophie des villosités",
+    "une destruction de la bordure en brosse avec infiltrat lymphocytaire de la sous-muqueuse",
+    "des troubles hydroélectrolytiques, une stéatorrhée et une malabsorption",
+    "une ulcération colique profonde"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Villosités rasées et bordure en brosse détruite : d'où la diarrhée graisseuse et la malabsorption."
+  ],
+  [
+   "m",
+   "La contamination par les microsporidies :",
+   [
+    "se fait par voie orale, par ingestion des spores",
+    "peut se faire par les mains sales",
+    "peut se faire par les aliments souillés ou l'eau contaminée",
+    "peut être directement interhumaine",
+    "se fait par piqûre d'insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'élimination des spores dans les selles en fait une maladie du péril fécal."
+  ],
+  [
+   "m",
+   "Parmi les facteurs favorisant les microsporidioses :",
+   [
+    "l'immunodépression du SIDA avec des lymphocytes T CD4+ inférieurs à 50/mm³",
+    "l'immunodépression iatrogène d'une greffe de moelle ou d'une transplantation",
+    "la malnutrition et l'hygiène déficiente",
+    "une susceptibilité plus grande des enfants et des voyageurs, même immunocompétents",
+    "un taux de CD4 supérieur à 500/mm³"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En dessous de 50 CD4, le terrain est libre. Chez l'immunocompétent, cela reste possible : la tourista du voyageur."
+  ],
+  [
+   "m",
+   "La microsporidiose est une affection classant le SIDA :",
+   [
+    "au stade C3",
+    "si la durée de la diarrhée est supérieure à un mois",
+    "et sa fréquence a diminué avec la généralisation des antirétroviraux",
+    "quelle que soit la durée de la diarrhée"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Un mois de diarrhée : c'est la durée qui fait le classement."
+  ],
+  [
+   "m",
+   "Chez le sujet VIH+ avec forte immunodépression, la microsporidiose donne :",
+   [
+    "une diarrhée chronique faite de 3 à 12 selles par jour",
+    "des selles aqueuses, non sanglantes et non glaireuses",
+    "des nausées, vomissements, anorexie et déshydratation",
+    "un amaigrissement avec cachexie prononcée",
+    "des selles glairo-sanglantes avec ténesme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une diarrhée hydrique, jamais dysentérique : pas de sang, pas de glaires."
+  ],
+  [
+   "m",
+   "Les signes extra-digestifs des microsporidioses comprennent :",
+   [
+    "une kérato-conjonctivite",
+    "des douleurs des voies biliaires évoquant une cholangite",
+    "une sinusite",
+    "une bronchite",
+    "une méningite purulente"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Œil, voies biliaires, sinus, bronches : la dissémination suit les muqueuses."
+  ],
+  [
+   "m",
+   "Le diagnostic mycologique de la microsporidiose :",
+   [
+    "met en évidence les spores dans les produits pathologiques",
+    "porte le plus souvent sur des selles diarrhéiques",
+    "peut porter sur les urines, le jetage nasal ou le lavage broncho-alvéolaire",
+    "enrichit les prélèvements par la méthode de concentration de Ritchie",
+    "repose en première intention sur la sérologie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La sérologie sert aux enquêtes séro-épidémiologiques, pas au diagnostic."
+  ],
+  [
+   "m",
+   "Concernant les colorations des spores :",
+   [
+    "l'Uvitex 2B colore la chitine en bleu brillant sur fond noir",
+    "l'Uvitex 2B est sensible mais peu spécifique, et sert au dépistage",
+    "la coloration trichromique de Weber utilise le chromotrope 2R",
+    "le Weber montre les spores en rose, avec un aspect de T, sur fond vert",
+    "le diagnostic parasitologique permet de différencier les espèces"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Weber est la technique de référence, plus spécifique, mais sa lecture est longue et difficile. Ni l'une ni l'autre ne donne l'espèce."
+  ],
+  [
+   "m",
+   "Pour identifier l'espèce en cause :",
+   [
+    "l'immunofluorescence directe utilise des anticorps monoclonaux spécifiques d'espèce",
+    "l'IgG2a est utilisée pour Enterocytozoon bieneusi et l'IgG1 pour Encephalitozoon intestinalis",
+    "la PCR avec amorces spécifiques permet l'identification de l'espèce",
+    "la microscopie électronique est la méthode de référence",
+    "la coloration de Weber suffit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pour l'espèce, il faut l'immunofluorescence, la PCR ou la microscopie électronique."
+  ],
+  [
+   "m",
+   "Le diagnostic histologique des microsporidioses :",
+   [
+    "prend de l'importance si l'examen parasitologique des selles est négatif",
+    "se fait sur des biopsies duodénales, jéjunales et iléales obtenues par fibroscopie",
+    "utilise le Giemsa, le bleu de toluidine O, le Gram modifié ou le trichrome",
+    "reconnaît les parasites à leur position supra-nucléaire dans les entérocytes",
+    "montre les parasites dans la lumière intestinale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Intracellulaires et au-dessus du noyau de l'entérocyte : leur place est caractéristique."
+  ],
+  [
+   "m",
+   "Le traitement des microsporidioses fait appel :",
+   [
+    "à l'albendazole",
+    "à la fumagilline",
+    "à la nitazoxanide",
+    "à la prise en charge de l'infection à VIH par les antirétroviraux",
+    "aux corticoïdes à forte dose"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le but est d'interrompre l'élimination des spores et d'améliorer l'état clinique ; sans ARV, la rechute est la règle."
+  ]
+ ]
+}

@@ -1,0 +1,521 @@
+{
+ "chap": "myco-6",
+ "src": "Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 2 : candidoses",
+ "obj": [
+  "Pas d'objectifs écrits dans le chapitre : cartes faites sur ses points clés."
+ ],
+ "cards": [
+  [
+   "m",
+   "Les candidoses :",
+   [
+    "sont liées à la présence pathogène de levures du genre Candida",
+    "ont des aspects symptomatiques polymorphes",
+    "se répartissent en formes superficielles et formes profondes",
+    "les formes superficielles n'engagent en général pas le pronostic vital",
+    "sont toutes de pronostic grave"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Superficielles (cutanéo-unguéales et muqueuses), fréquentes et bénignes ; profondes, surtout septicémiques, plus rares mais graves."
+  ],
+  [
+   "m",
+   "Concernant la place de Candida en pathologie humaine :",
+   [
+    "le genre Candida est responsable de plus de 80 % des infections à levures chez l'homme",
+    "C. albicans est incriminée dans 90 % des cas",
+    "ces levures sont commensales du tube digestif",
+    "elles sont présentes dans le tube digestif chez 10 à 50 % des individus sains",
+    "elles sont toujours pathogènes dès qu'on les isole"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Commensales chez une personne sur deux au plus : c'est la défaillance de l'hôte qui les fait passer à la pathogénicité."
+  ],
+  [
+   "m",
+   "La candidose des muqueuses digestives :",
+   [
+    "est une affection classant le SIDA",
+    "est classante selon le type d'atteinte, c'est-à-dire la localisation",
+    "a vu sa fréquence s'accroître avec l'avènement du VIH",
+    "n'a aucun lien avec l'immunodépression"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "C'est la localisation qui fait le stade : l'œsophage n'a pas la même valeur que la bouche."
+  ],
+  [
+   "m",
+   "Du point de vue taxonomique, le genre Candida :",
+   [
+    "appartient, sous sa forme sexuée, au phylum des Ascomycotina",
+    "appartient, sous sa forme asexuée, à la division des Deuteromycotina",
+    "compte plus d'une centaine d'espèces décrites",
+    "est identifié en pratique médicale à partir des formes asexuées isolées en culture",
+    "appartient aux Basidiomycotina"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Téléomorphe chez les Ascomycotina, anamorphe chez les Deuteromycotina : c'est cette dernière qu'on voit au laboratoire."
+  ],
+  [
+   "m",
+   "Parmi les espèces du genre Candida :",
+   [
+    "C. albicans est incriminée dans 70 à 80 % des candidoses digestives et génitales",
+    "C. glabrata, C. tropicalis et C. krusei sont également retrouvées",
+    "C. dubliniensis est proche de C. albicans",
+    "on assiste à une diminution de la prévalence de C. albicans au profit des espèces non albicans",
+    "C. albicans est la seule espèce pathogène"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les espèces non albicans gagnent du terrain, et elles ne répondent pas toutes aux mêmes antifongiques."
+  ],
+  [
+   "m",
+   "Les éléments fongiques du genre Candida, ou blastospores :",
+   [
+    "mesurent 3 à 6 micromètres de diamètre",
+    "sont ronds à ovalaires",
+    "présentent une paroi mince",
+    "peuvent produire un pseudo-filament ou un filament vrai",
+    "mesurent 30 à 60 micromètres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Leur nom vient du bourgeonnement de type blastique."
+  ],
+  [
+   "m",
+   "Le pseudomycélium de Candida :",
+   [
+    "naît d'une cellule fille très allongée qui reste attachée à la cellule mère",
+    "présente des étranglements au niveau des contacts intercellulaires",
+    "porte des bouquets de blastospores qui lui donnent un aspect buissonnant",
+    "est une fausse filamentation",
+    "est un filament vrai cloisonné"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Aspect buissonnant aux étranglements : la signature de la fausse filamentation."
+  ],
+  [
+   "m",
+   "Le mycélium vrai peut s'observer avec :",
+   [
+    "C. albicans",
+    "C. dubliniensis",
+    "C. tropicalis",
+    "toutes les espèces de Candida"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Trois espèces seulement associent blastospores et vrai mycélium."
+  ],
+  [
+   "m",
+   "Dans la pathogénie des candidoses, on distingue deux stades :",
+   [
+    "la multiplication-colonisation, où la levure se multiplie plus qu'à l'habitude",
+    "l'infection proprement dite, où la levure prend sa forme filamenteuse",
+    "l'adhérence aux cellules puis l'envahissement tissulaire au stade d'infection",
+    "une phase de dissémination hématogène obligatoire"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "La commensalité est un équilibre ; c'est la filamentation qui fait basculer vers la maladie."
+  ],
+  [
+   "m",
+   "L'habitat des levures du genre Candida :",
+   [
+    "elles sont ubiquitaires et isolées de l'environnement",
+    "on les retrouve dans l'air, le sol, les fruits et les produits laitiers",
+    "elles vivent à l'état commensal sur les muqueuses digestives et génito-urinaires",
+    "elles sont aussi commensales du revêtement cutané",
+    "elles ne se rencontrent que chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Partout dehors, partout sur nous : d'où la fréquence des formes endogènes."
+  ],
+  [
+   "m",
+   "Parmi les facteurs favorisants endogènes physiologiques des candidoses :",
+   [
+    "l'âge, avec un muguet fréquent chez le nouveau-né et surtout le prématuré",
+    "la vieillesse, surtout chez le porteur de prothèse dentaire",
+    "la grossesse, par baisse du pH vaginal et modification de l'épithélium",
+    "la période prémenstruelle",
+    "la corticothérapie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La corticothérapie est un facteur exogène, médicamenteux."
+  ],
+  [
+   "m",
+   "Parmi les facteurs favorisants endogènes pathologiques :",
+   [
+    "l'immunodépression acquise au cours des leucémies, lymphomes et du VIH",
+    "le diabète, par une concentration salivaire élevée en glucose",
+    "le diabète fortement déséquilibré, qui diminue l'élimination des levures par les polynucléaires neutrophiles",
+    "les hyperparathyroïdies et les hypothyroïdismes, et la malnutrition",
+    "le port de bottes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le port de bottes est un facteur professionnel, donc exogène."
+  ],
+  [
+   "m",
+   "Parmi les facteurs favorisants exogènes médicamenteux :",
+   [
+    "la corticothérapie locale ou généralisée",
+    "l'antibiothérapie, qui détruit la flore protectrice à lactobacillus",
+    "les immunosuppresseurs et la radiothérapie",
+    "la contraception orale fortement dosée en œstrogène",
+    "la grossesse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'antibiotique inhibe la flore entérique à Gram négatif et la flore lactique : la place est libre pour Candida."
+  ],
+  [
+   "m",
+   "Parmi les facteurs professionnels favorisant les candidoses :",
+   [
+    "les contacts répétés avec l'eau, chez les ménagères et les poissonniers",
+    "les contacts avec le sucre, chez les pâtissiers",
+    "la manucure intempestive",
+    "la manipulation de produits caustiques",
+    "le travail de nuit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Eau, sucre, traumatismes de l'ongle : les trois portes d'entrée professionnelles."
+  ],
+  [
+   "m",
+   "La candidose buccale peut se manifester par :",
+   [
+    "un muguet, enduit blanchâtre de la langue, des gencives et de la face interne des joues",
+    "une candidose atrophique, avec langue rouge luisante et dépapillée, souvent douloureuse",
+    "une forme pseudo-tumorale, avec des lésions bourgeonnantes de la face interne des joues",
+    "une perlèche, fissuration bilatérale des commissures labiales à fond croûteux",
+    "une dysphagie douloureuse isolée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La dysphagie douloureuse signe l'atteinte œsophagienne, pas buccale."
+  ],
+  [
+   "m",
+   "La candidose œsophagienne se caractérise par :",
+   [
+    "une dysphagie douloureuse",
+    "un pyrosis",
+    "une sensation de brûlure au passage des aliments",
+    "un prurit anal féroce"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Le prurit anal féroce, avec brûlure au passage des selles, c'est l'anite candidosique."
+  ],
+  [
+   "m",
+   "La candidose génitale de la femme :",
+   [
+    "est évoquée chez une femme en période d'activité génitale",
+    "donne un prurit vulvaire intense, qui est le signe le plus constant",
+    "donne des leucorrhées épaisses et grumeleuses, d'aspect de lait caillé",
+    "se caractérise par des pertes sans odeur nauséabonde",
+    "donne des leucorrhées malodorantes et mousseuses"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Prurit intense et lait caillé sans odeur : l'odeur nauséabonde oriente plutôt vers une autre cause."
+  ],
+  [
+   "m",
+   "La candidose génitale de l'homme :",
+   [
+    "est beaucoup plus rare que chez la femme",
+    "se traduit par une balanite",
+    "associe un érythème prurigineux du gland, de discrètes érosions et des pustules",
+    "peut envahir le sillon balano-préputial dans les formes aiguës",
+    "est la localisation la plus fréquente des candidoses"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Rare, mais à reconnaître : érythème prurigineux du gland avec pustules."
+  ],
+  [
+   "m",
+   "L'intertrigo candidosique :",
+   [
+    "a pour siège de prédilection les plis",
+    "débute au fond du pli et s'étend de part et d'autre",
+    "ne présente pas de limites nettes ni de bords surélevés",
+    "peut s'accompagner de lésions papulo-vésiculo-squameuses isolées en périphérie",
+    "présente des bords surélevés nets, comme l'intertrigo dermatophytique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Fond du pli d'abord, bords flous ensuite : c'est ce qui le sépare de l'intertrigo dermatophytique."
+  ],
+  [
+   "m",
+   "L'onychomycose candidosique :",
+   [
+    "atteint préférentiellement les mains",
+    "survient surtout chez la femme présentant des facteurs de risque locaux",
+    "débute par un périonyxis, tuméfaction érythémateuse parfois douloureuse",
+    "atteint l'ongle par le bord proximal avant de gagner le bord libre",
+    "débute toujours par le bord libre de l'ongle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Périonyxis puis atteinte proximale : l'inverse du dermatophyte, qui attaque par le bord libre."
+  ],
+  [
+   "m",
+   "La candidose systémique :",
+   [
+    "est évoquée chez un patient à risque",
+    "se manifeste par une fièvre irrégulière résistante aux antibiotiques",
+    "s'accompagne d'une altération de l'état général",
+    "impose un prélèvement de sang dans des conditions rigoureuses d'asepsie",
+    "donne des modifications biologiques non spécifiques caractéristiques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les candidoses ne provoquent pas de modifications biologiques non spécifiques : la fièvre qui résiste aux antibiotiques est le signal."
+  ],
+  [
+   "m",
+   "La démarche du diagnostic mycologique d'une candidose comporte :",
+   [
+    "le prélèvement",
+    "l'examen direct",
+    "l'isolement par ensemencement et culture sur milieux appropriés",
+    "l'identification du champignon isolé, avec éventuellement un antifongigramme",
+    "une sérologie systématique de première intention"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Quatre étapes dans cet ordre. La sérologie n'est utile que dans les localisations profondes."
+  ],
+  [
+   "m",
+   "Concernant les prélèvements :",
+   [
+    "ils doivent être réalisés avant tout traitement antifongique",
+    "le matériel doit être stérile",
+    "les prélèvements oro-pharyngés sont effectués avant un repas",
+    "à défaut d'examen immédiat, ils se conservent 24 à 48 heures à + 4 °C",
+    "ils peuvent attendre plusieurs jours à température ambiante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La dessiccation et la flore bactérienne saprophyte sont les deux ennemis du prélèvement."
+  ],
+  [
+   "m",
+   "La culture des levures du genre Candida :",
+   [
+    "se fait surtout sur milieu de Sabouraud additionné de chloramphénicol",
+    "peut comporter de la cycloheximide, qui empêche la pousse de nombreuses moisissures",
+    "voit sa cycloheximide inhiber aussi C. glabrata, C. parapsilosis et C. tropicalis",
+    "incube les prélèvements superficiels à 27 °C et les profonds à 37 °C",
+    "exige toujours deux semaines d'incubation"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "24 à 48 heures suffisent le plus souvent à isoler la majorité des levures pathogènes."
+  ],
+  [
+   "m",
+   "Pour identifier C. albicans :",
+   [
+    "le test de blastèse montre des tubes germinatifs dans le sérum à 37 °C en 2 à 4 heures",
+    "le test de chlamydosporulation se fait sur milieu RAT ou PCB",
+    "les chlamydospores sont de grosses spores arrondies à paroi épaisse",
+    "l'immunochromatographie sur membrane est le seul test qui la distingue de C. dubliniensis",
+    "le test de blastèse est spécifique de C. albicans seule"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le test de blastèse est aussi positif avec C. dubliniensis et C. africana : il ne les sépare pas."
+  ],
+  [
+   "m",
+   "Pour interpréter un prélèvement de peau ou de muqueuse, habituellement non stérile :",
+   [
+    "la présence de pseudofilaments à l'examen direct est associée au caractère pathogène",
+    "l'abondance des levures en culture est à prendre en compte",
+    "le caractère commensal de certaines levures impose la prudence",
+    "l'isolement d'une levure suffit à affirmer la candidose"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Sur un site non stérile, c'est la filamentation et l'abondance qui font la différence entre portage et maladie."
+  ],
+  [
+   "m",
+   "Concernant les antifongiques utilisés dans les candidoses :",
+   [
+    "le fluconazole est actif sur toutes les levures du genre Candida sauf C. krusei et C. glabrata",
+    "le fluconazole est contre-indiqué chez la femme enceinte",
+    "le voriconazole est efficace aussi sur C. glabrata et C. krusei",
+    "le kétoconazole a pour inconvénient majeur sa toxicité hépatique",
+    "le fluconazole est actif sur toutes les espèces sans exception"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sur C. glabrata, l'activité du fluconazole est dose-dépendante : d'où l'intérêt de connaître l'espèce."
+  ],
+  [
+   "m",
+   "Concernant l'amphotéricine B :",
+   [
+    "la dose maximale journalière de la forme conventionnelle est de 1 mg/kg/j",
+    "les formulations lipidiques s'administrent de 3 à 5 mg/kg/j",
+    "les formulations lipidiques ont une moindre toxicité rénale",
+    "elles permettent une meilleure tolérance lors des perfusions",
+    "la forme conventionnelle s'administre jusqu'à 5 mg/kg/j"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les formes lipidiques coûtent plus cher mais permettent de monter la dose sans abîmer le rein."
+  ],
+  [
+   "m",
+   "Dans la prise en charge d'une candidose, il convient :",
+   [
+    "de rechercher les facteurs favorisants et de les maîtriser",
+    "de traiter d'abord localement les candidoses oropharyngées peu avancées",
+    "d'appliquer le traitement local en dehors des repas, 3 à 4 fois par jour",
+    "d'utiliser la nystatine, l'amphotéricine B orale ou un azolé en gel buccal",
+    "de commencer d'emblée par un traitement intraveineux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sans maîtrise des facteurs favorisants, la candidose revient : c'est la règle de tout traitement antifongique."
+  ]
+ ]
+}

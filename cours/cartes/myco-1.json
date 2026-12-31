@@ -1,0 +1,394 @@
+{
+ "chap": "myco-1",
+ "src": "Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 1 : généralités sur la mycologie",
+ "obj": [
+  "Pas d'objectifs écrits dans le chapitre : cartes faites sur ses points clés."
+ ],
+ "cards": [
+  [
+   "m",
+   "Le champignon, encore appelé mycète, est :",
+   [
+    "un organisme eucaryote",
+    "hétérotrophe",
+    "dépourvu de chlorophylle",
+    "uni- ou pluricellulaire",
+    "un procaryote"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Eucaryote, hétérotrophe, sans chlorophylle, uni- ou pluricellulaire : il se nourrit par absorption."
+  ],
+  [
+   "m",
+   "Concernant les espèces fongiques :",
+   [
+    "il y aurait plus de 1 200 000 espèces dans le monde",
+    "environ 400 espèces sont impliquées en pathologie humaine",
+    "plus d'une cinquantaine sont isolées couramment en pratique médicale",
+    "les champignons sont cosmopolites",
+    "toutes les espèces connues sont pathogènes pour l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Plus d'un million d'espèces, 400 en pathologie humaine, une cinquantaine en pratique courante."
+  ],
+  [
+   "m",
+   "Sur le plan physiologique, les champignons :",
+   [
+    "sont immobiles et osmotrophes",
+    "se nourrissent par absorption",
+    "stockent le sucre sous forme de glycogène",
+    "ont une paroi contenant de la chitine",
+    "stockent le sucre sous forme d'amidon, comme les végétaux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chitine dans la paroi et glycogène en réserve : deux traits qui les séparent des végétaux, lesquels ont cellulose et amidon."
+  ],
+  [
+   "m",
+   "La classification de Whittaker (1969) distingue cinq règnes, dont :",
+   [
+    "les Monomères (bactéries)",
+    "les Protistes",
+    "les Champignons ou Fungi",
+    "les Animaux",
+    "les Archaebactéries"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Monomères, Protistes, Végétaux, Champignons, Animaux. Les Archaebactéries viennent de Woese, pas de Whittaker."
+  ],
+  [
+   "m",
+   "L'arbre généalogique proposé par Woese en 1977 :",
+   [
+    "comporte trois branches",
+    "distingue Archaebactéries, Eubactéries et Eucaryotes",
+    "repose sur la comparaison des gènes de l'ARN ribosomal",
+    "a été rendu possible par la phylogénie moléculaire",
+    "place les champignons parmi les végétaux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Trois branches, établies à partir de l'ARNr 16S ou 18S : la biologie moléculaire arrive en 1976, l'arbre en 1977."
+  ],
+  [
+   "m",
+   "Au XVIIIe siècle, Carl von Linné classait les champignons parmi les végétaux en raison :",
+   [
+    "de leur morphologie",
+    "de leur comportement immobile",
+    "de leur nutrition, qui semblait se faire à travers des racines",
+    "de la présence de chlorophylle",
+    "de leur paroi de chitine"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Trois apparences trompeuses. Ni chlorophylle ni amidon : c'est justement ce qui les sépare des végétaux."
+  ],
+  [
+   "m",
+   "Le thalle, ou mycélium :",
+   [
+    "est un système de filaments ou hyphes plus ou moins ramifiés",
+    "est souvent cloisonné",
+    "ne comporte pas d'organisation en tissus ou en organes distincts",
+    "se distingue en thalle végétatif et thalle reproducteur",
+    "est toujours unicellulaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un tapis de filaments, sans tissus ni organes, doué d'une forte capacité d'absorption des nutriments."
+  ],
+  [
+   "m",
+   "Les spores des champignons représentent des éléments :",
+   [
+    "de résistance",
+    "de multiplication",
+    "de dissémination dans l'environnement",
+    "de nutrition"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Résister, se multiplier, se disperser : les trois rôles de la spore."
+  ],
+  [
+   "m",
+   "Les hyphes cloisonnés par des septa réguliers se rencontrent chez :",
+   [
+    "les Ascomycètes",
+    "les Basidiomycètes",
+    "les Deutéromycètes",
+    "les Zygomycètes"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Ascomycètes, Basidiomycètes et Deutéromycètes sont les septomycètes. Les Zygomycètes ont un thalle coenocytique, ou siphonné, peu septé."
+  ],
+  [
+   "m",
+   "Le pseudomycélium :",
+   [
+    "est fait de levures qui s'allongent puis bourgeonnent en restant collées",
+    "s'observe dans le genre Candida",
+    "est une fausse filamentation",
+    "est un thalle filamenteux vrai, cloisonné par des septa"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Des levures accrochées bout à bout qui imitent un filament : fausse filamentation, typique de Candida."
+  ],
+  [
+   "m",
+   "La reproduction sexuée des champignons, ou stade téléomorphe, comporte :",
+   [
+    "une plasmogamie, fusion des cellules",
+    "une caryogamie, fusion des noyaux",
+    "une méiose",
+    "une mitose",
+    "la conservation totale du matériel génétique parental"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Plasmogamie, caryogamie, méiose puis mitose. C'est la voie asexuée qui conserve tout le matériel génétique."
+  ],
+  [
+   "m",
+   "La reproduction asexuée, ou stade anamorphe :",
+   [
+    "se fait par simple mitose",
+    "conserve la totalité du matériel génétique",
+    "donne des endospores issues de sporange chez les Zygomycètes",
+    "donne des conidies issues de conidiophores chez les Entomophthorales",
+    "permet le brassage des gènes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Mitose simple, donc clone parfait. Le brassage des gènes est le propre de la voie sexuée."
+  ],
+  [
+   "m",
+   "Le règne des Fungi comporte cinq phyla, parmi lesquels :",
+   [
+    "Chytridiomycota",
+    "Zygomycota",
+    "Ascomycota",
+    "Basidiomycota",
+    "Protista"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le cinquième est Glomeromycota. Les Protistes forment un règne à part, pas un phylum fongique."
+  ],
+  [
+   "m",
+   "Concernant les phyla fongiques :",
+   [
+    "chez les Ascomycota, les spores sont produites à l'intérieur de sacs appelés asques",
+    "chez les Basidiomycota, les spores se développent à l'extrémité de cellules spécialisées, les basides",
+    "les Chytridiomycota sont des espèces aquatiques dont les spores portent un flagelle",
+    "les Glomeromycota étaient autrefois classés dans les Zygomycota",
+    "les Zygomycota ont des spores flagellées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Seuls les Chytridiomycota, aquatiques, ont des spores flagellées ; on les tient pour les ancêtres de tous les autres champignons."
+  ],
+  [
+   "m",
+   "Les mycoses :",
+   [
+    "sont dues à des champignons microscopiques, les micromycètes",
+    "comportent des allergies fongiques respiratoires et cutanées",
+    "comportent les mycotoxicoses, par ingestion d'aliments envahis",
+    "incluent les intoxications par les champignons macroscopiques"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Les intoxications par les macromycètes relèvent de la toxicologie, pas de la mycologie médicale."
+  ],
+  [
+   "m",
+   "Concernant la dénomination des mycoses :",
+   [
+    "une phaeohyphomycose est due à un champignon filamenteux pigmenté",
+    "une hyalohyphomycose est due à un champignon filamenteux hyalin",
+    "une dermatomycose est une mycose de la peau",
+    "une mycose disséminée implique au moins deux organes profonds et/ou la peau",
+    "le suffixe le plus utilisé est « ite »"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le nom vient le plus souvent de l'agent causal, suivi du suffixe « ose »."
+  ],
+  [
+   "m",
+   "Les levures :",
+   [
+    "sont des champignons unicellulaires",
+    "mesurent généralement moins de 10 micromètres",
+    "ont une contamination interhumaine prépondérante",
+    "peuvent donner un pseudomycélium par bourgeonnements successifs",
+    "ont une aérocontamination prépondérante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Unicellulaires et petites, elles passent surtout d'une personne à l'autre. L'aérocontamination est le fait des filamenteux."
+  ],
+  [
+   "m",
+   "Les champignons filamenteux :",
+   [
+    "sont pluricellulaires",
+    "ont une aérocontamination prépondérante",
+    "comprennent les dermatophytes, kératinophiles",
+    "comprennent les moisissures du sol, au comportement opportuniste",
+    "sont représentés par le genre Candida"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dermatophytes adaptés à la peau et aux phanères, moisissures du sol comme Aspergillus. Candida est une levure."
+  ],
+  [
+   "m",
+   "Les champignons dimorphiques :",
+   [
+    "se présentent sous forme filamenteuse dans l'environnement",
+    "se présentent sous forme de levures dans les tissus parasités",
+    "produisent des spores dans l'environnement",
+    "gardent la même forme quel que soit le milieu"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Filament dehors, levure dedans : d'où leur nom."
+  ],
+  [
+   "m",
+   "La contamination par les champignons peut être :",
+   [
+    "aérienne",
+    "traumatique",
+    "à partir de notre propre flore, pour les saprophytes ou commensaux",
+    "directe ou indirecte à partir d'un individu parasité",
+    "exclusivement interhumaine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Quelques champignons sont parasites obligatoires de l'homme : ils ne font pas partie de la flore normale et donnent des signes cliniques."
+  ],
+  [
+   "m",
+   "Le caractère opportuniste des champignons :",
+   [
+    "se manifeste chez les immunodéprimés",
+    "concerne des espèces de la flore normale de la peau et des muqueuses",
+    "s'observe au cours du VIH/SIDA",
+    "s'observe sous immunosuppression iatrogène",
+    "ne concerne jamais les moisissures du sol"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Aspergillus, moisissure du sol, est justement l'opportuniste type."
+  ],
+  [
+   "m",
+   "Sur le plan génétique et nutritionnel, chez les champignons :",
+   [
+    "le triplet UGA code pour le tryptophane",
+    "ils n'ont pas de chlorophylle",
+    "ils ont besoin d'une source de carbone organique",
+    "les saprophytes la tirent de matières organiques en décomposition",
+    "ils fabriquent leur carbone par photosynthèse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sans chlorophylle, pas de photosynthèse : saprophytes sur la matière morte, parasites sur le vivant."
+  ]
+ ]
+}

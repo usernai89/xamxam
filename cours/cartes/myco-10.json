@@ -1,0 +1,413 @@
+{
+ "chap": "myco-10",
+ "src": "Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 11 : blastomycose",
+ "obj": [
+  "Pas d'objectifs écrits dans le chapitre : cartes faites sur ses points clés."
+ ],
+ "cards": [
+  [
+   "m",
+   "La blastomycose, ou maladie de Gilchrist :",
+   [
+    "est une mycose chronique granulomateuse",
+    "est due à un champignon dimorphique, Blastomyces dermatitidis",
+    "est souvent subclinique",
+    "affecte initialement les poumons",
+    "est due à une levure capsulée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Porte d'entrée pulmonaire, puis dissémination possible vers la peau, les os et les voies génito-urinaires."
+  ],
+  [
+   "m",
+   "L'appellation « blastomycose nord-américaine » a été abandonnée :",
+   [
+    "parce que des cas ont été décrits en Amérique du Sud",
+    "parce que des cas ont été décrits en Afrique",
+    "alors que la maladie était aussi appelée maladie de Chicago",
+    "parce que la maladie a disparu d'Amérique du Nord"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Elle reste surtout nord-américaine, mais plus exclusivement : d'où l'abandon du qualificatif."
+  ],
+  [
+   "m",
+   "La blastomycose est asymptomatique :",
+   [
+    "dans près de 60 % des cas",
+    "ce qui explique la fréquence des découvertes fortuites",
+    "alors que l'atteinte pulmonaire est quasi constante",
+    "dans moins de 5 % des cas"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Six cas sur dix passent inaperçus, et l'atteinte pulmonaire est pourtant presque toujours là."
+  ],
+  [
+   "m",
+   "Concernant les localisations extra-pulmonaires de la blastomycose :",
+   [
+    "25 à 40 % des personnes infectées développent une infection extra-pulmonaire",
+    "les atteintes osseuses et génito-urinaires surviennent dans 20 % des cas",
+    "le système nerveux est atteint dans 5 à 10 % des formes disséminées",
+    "les formes disséminées sont mortelles dans 90 % des cas",
+    "aucune localisation extra-pulmonaire n'a été décrite"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les formes disséminées sont rares mais très meurtrières."
+  ],
+  [
+   "m",
+   "Concernant l'immunodépression et la blastomycose :",
+   [
+    "les sujets immunodéprimés ne sont pas plus à risque de contracter la maladie",
+    "chez eux, les formes disséminées sont plus fréquentes et plus graves",
+    "au cours du SIDA, il n'y a pas d'augmentation de l'incidence de la maladie",
+    "une bonne immunité cellulaire limite la progression de la maladie",
+    "la blastomycose est une infection opportuniste classante du SIDA"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un cas particulier à retenir : l'immunodépression ne fait pas attraper la maladie, elle la rend grave."
+  ],
+  [
+   "m",
+   "Blastomyces dermatitidis :",
+   [
+    "appartient au phylum des Ascomycotina",
+    "a pour forme téléomorphe Ajellomyces dermatitidis",
+    "est un champignon dimorphique",
+    "est un mycète pathogène primaire saprophyte du sol",
+    "est un Basidiomycète"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "B. dermatitidis est la forme asexuée, Ajellomyces dermatitidis la forme sexuée hétérothallique."
+  ],
+  [
+   "m",
+   "La forme parasitaire levure de Blastomyces dermatitidis :",
+   [
+    "est une cellule arrondie ou allongée de 8 à 15 micromètres",
+    "présente une paroi épaisse",
+    "a un bourgeonnement le plus souvent unique à base d'implantation large",
+    "forme un « 8 » caractéristique",
+    "est entourée d'une capsule épaisse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Grande levure à paroi épaisse et bourgeon unique à large base : le fameux « 8 »."
+  ],
+  [
+   "m",
+   "La forme saprophyte filamenteuse de B. dermatitidis :",
+   [
+    "est faite de filaments mycéliens septés et fins",
+    "produit des microconidies ovoïdes ou piriformes de 2 à 10 micromètres",
+    "a des microconidies qui constituent la forme infectante pour l'homme",
+    "ne produit aucune macroconidie",
+    "produit de grandes macroconidies échinulées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ce sont ces microconidies, inhalées, qui contaminent : aucune macroconidie n'est produite."
+  ],
+  [
+   "m",
+   "Concernant la biologie de B. dermatitidis :",
+   [
+    "il survit de façon optimale dans les sols humides et acides",
+    "ces sols ont une teneur élevée en azote et en substances organiques",
+    "sa croissance est stimulée par des chutes de pluie récentes et une température du sol élevée",
+    "sa température optimale de pousse est de 37 °C",
+    "il préfère les sols secs et alcalins"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sol humide, acide, riche en azote : la niche du champignon, et donc le lieu de la contamination."
+  ],
+  [
+   "m",
+   "La transformation du filament en levure chez B. dermatitidis :",
+   [
+    "est due à la température plus chaude à l'intérieur de l'hôte",
+    "se fait grâce à une phosphorylation oxydative thermo-dépendante",
+    "peut être obtenue au laboratoire si la culture est maintenue à 37 °C",
+    "a été reconnue comme dimorphisme température-dépendant dès 1907",
+    "dépend du pH et non de la température"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Filament dans la nature, levure dans l'hôte : c'est la température qui commande."
+  ],
+  [
+   "m",
+   "Dans la défense du poumon contre B. dermatitidis :",
+   [
+    "les macrophages alvéolaires peuvent inhiber la transformation des conidies en levures",
+    "les polynucléaires neutrophiles sont actifs contre les conidies",
+    "la double paroi épaisse de la levure rend sa phagocytose difficile",
+    "les polynucléaires sont inefficaces contre les formes levures",
+    "les levures sont plus faciles à détruire que les conidies"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Tant que le champignon est conidie, l'immunité le contient ; devenu levure, il échappe aux polynucléaires."
+  ],
+  [
+   "m",
+   "Au cours de la blastomycose, la réaction inflammatoire :",
+   [
+    "est pyo-granulomateuse sur tous les sites infectés",
+    "est précédée d'une réponse suppurative initiale",
+    "explique la fréquence des abcès",
+    "peut être suivie d'une réactivation endogène ultérieure, traitée ou non",
+    "est une nécrose caséeuse comme dans la tuberculose"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Granulome sans caséum : c'est ce qui la sépare histologiquement de la tuberculose."
+  ],
+  [
+   "m",
+   "La contamination par B. dermatitidis :",
+   [
+    "se fait surtout par inhalation de la forme mycélienne saprophyte",
+    "est favorisée par l'exposition au sol humide et aux zones boisées",
+    "peut se faire accessoirement par inoculation transcutanée après blessure",
+    "peut survenir après morsure de chien contaminée",
+    "se transmet directement d'homme à homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il n'y a pas de contamination directe interhumaine, même si une contamination intra-utérine a été évoquée."
+  ],
+  [
+   "m",
+   "Parmi les facteurs favorisant la blastomycose :",
+   [
+    "le séjour en zone d'endémie et la promenade en zones boisées",
+    "les activités professionnelles de construction, d'excavation ou de jardinage",
+    "les activités récréatives comme la chasse, le camping et le scoutisme",
+    "une plus grande fréquence entre 20 et 40 ans, la maladie étant rare chez l'enfant",
+    "le contact étroit avec un malade"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Tout ce qui remue la terre humide des zones boisées : le risque est environnemental, pas contagieux."
+  ],
+  [
+   "m",
+   "Les hôtes de B. dermatitidis :",
+   [
+    "sont les humains et les canidés, dont le chien",
+    "peuvent être d'autres animaux comme le chat, le cheval ou le lion",
+    "partagent souvent les mêmes expositions environnementales que leur maître",
+    "excluent tout animal domestique"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "L'exposition partagée explique que le chien et son maître tombent malades ensemble."
+  ],
+  [
+   "m",
+   "La blastomycose pulmonaire peut se présenter comme :",
+   [
+    "une pneumopathie d'allure bactérienne rebelle aux antibiotiques",
+    "une pneumopathie chronique pseudo-tuberculeuse avec foyer parfois excavé",
+    "une pneumopathie sévère avec insuffisance respiratoire aiguë",
+    "des lésions nodulaires, cavitaires ou miliaires à l'imagerie",
+    "un tableau toujours bruyant et typique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle est évoquée dans le diagnostic différentiel de la tuberculose, des cancers du poumon et de l'histoplasmose."
+  ],
+  [
+   "m",
+   "Les lésions cutanées de la blastomycose :",
+   [
+    "sont des dermatites verruqueuses ou ulcérées d'extension centrifuge",
+    "ont un bord périphérique actif, surélevé, verruqueux ou papilliforme",
+    "ont une zone centrale cicatricielle scléro-atrophique",
+    "siègent sur les parties découvertes : visage, mains, poignets, chevilles",
+    "sont des vésicules groupées en bouquet"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Au nez et à la bouche, elles deviennent ulcéro-bourgeonnantes."
+  ],
+  [
+   "m",
+   "Les autres localisations de la blastomycose comprennent :",
+   [
+    "des ostéites avec images ostéolytiques, surtout sur les os plats",
+    "des lésions articulaires pouvant fistuliser",
+    "des atteintes génito-urinaires : orchite, prostatite, épididymite",
+    "des atteintes neuroméningées dans les formes disséminées",
+    "une atteinte cardiaque constante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Vertèbres et os du crâne sont les sièges osseux préférentiels."
+  ],
+  [
+   "m",
+   "Le diagnostic immunologique de la blastomycose :",
+   [
+    "est peu contributif pour le diagnostic",
+    "sert surtout aux enquêtes de dépistage de porteurs asymptomatiques",
+    "utilise l'antigène A, qui croise avec l'histoplasmose",
+    "est peu utile dans les primo-infections aiguës, les anticorps apparaissant vers deux mois",
+    "est l'examen de première intention"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les souches africaines ne possèdent souvent plus l'antigène A : un antigène K leur serait propre."
+  ],
+  [
+   "m",
+   "À l'histologie d'une blastomycose :",
+   [
+    "les formes aiguës montrent une réaction granulomateuse riche en polynucléaires, sans caséum",
+    "les levures ont une paroi épaisse et un cytoplasme centralement rétracté",
+    "dans les formes chroniques, les levures sont contenues dans des cellules géantes de Langhans",
+    "la peau montre une hyperplasie pseudo-épithéliomateuse de l'épiderme",
+    "on retrouve une nécrose caséeuse typique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans la peau, les levures se logent dans des micro-abcès riches en polynucléaires."
+  ],
+  [
+   "m",
+   "Le diagnostic différentiel microscopique de B. dermatitidis se pose avec :",
+   [
+    "Cryptococcus neoformans, levure ronde entourée d'une large capsule",
+    "Cryptococcus neoformans, dont la base de bourgeonnement est étroite",
+    "Histoplasma capsulatum var. duboisii, grande levure ovale à base de bourgeonnement étroite",
+    "un bacille acido-alcoolo-résistant"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "La base de bourgeonnement fait la différence : large chez Blastomyces, étroite chez les deux autres."
+  ],
+  [
+   "m",
+   "Le traitement de la blastomycose :",
+   [
+    "utilise l'itraconazole dans les formes légères ou modérées",
+    "garde le fluconazole comme alternative chez les patients intolérants à l'itraconazole",
+    "préfère l'amphotéricine B dans les formes sévères mettant en jeu le pronostic vital",
+    "peut comporter un geste chirurgical de drainage ou d'évacuation de pus",
+    "se limite à une surveillance simple dans toutes les formes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Itraconazole 200 mg trois fois par jour trois jours, puis une fois par jour de 6 à 12 mois dans les formes modérées."
+  ],
+  [
+   "m",
+   "La manipulation de B. dermatitidis au laboratoire :",
+   [
+    "est dangereuse, car l'inhalation de conidies en aérosols peut contaminer",
+    "concerne les cultures sous forme mycélienne",
+    "concerne aussi le sol contenant des conidies infectieuses",
+    "est sans risque dès lors que la culture est à 37 °C"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Toutes les cultures de ce champignon sont dangereuses : c'est la forme filamenteuse qui contamine."
+  ]
+ ]
+}

@@ -1,0 +1,361 @@
+{
+ "chap": "myco-12",
+ "src": "Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 12 : chromomycose",
+ "obj": [
+  "Pas d'objectifs écrits dans le chapitre : cartes faites sur ses points clés."
+ ],
+ "cards": [
+  [
+   "m",
+   "La chromomycose, ou chromoblastomycose :",
+   [
+    "est une mycose cutanée et sous-cutanée chronique",
+    "est due à des micromycètes filamenteux noirs, dits dématiés",
+    "a pour formes parasitaires caractéristiques des cellules fumagoïdes",
+    "se développe lentement",
+    "est une mycose profonde à point de départ pulmonaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Champignon noir, inoculé dans la peau, qui prend dans les tissus la forme de cellules fumagoïdes."
+  ],
+  [
+   "m",
+   "La contamination par les agents de la chromomycose :",
+   [
+    "se fait par voie transcutanée",
+    "survient lors de la piqûre d'un végétal, épine ou écharde",
+    "peut être secondaire à la souillure tellurique d'une plaie",
+    "se fait par inhalation de spores"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Toujours une effraction de la peau par un végétal ou de la terre : jamais par voie respiratoire."
+  ],
+  [
+   "m",
+   "Sur le plan épidémiologique, la chromomycose :",
+   [
+    "est cosmopolite mais surtout rencontrée en zones tropicales et subtropicales",
+    "a pour premier foyer mondial Madagascar, avec 1 cas pour 8500 habitants",
+    "touche en majorité des personnes ayant une activité en zone rurale et forestière",
+    "est rare en Afrique du Nord",
+    "est une maladie exclusivement européenne"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Madagascar devant le Gabon, où la prévalence est estimée à 1 pour 12 500 habitants."
+  ],
+  [
+   "m",
+   "Les agents de la chromomycose :",
+   [
+    "appartiennent au règne des Fungi et à la division des Deuteromycotina",
+    "sont des hyphomycètes de couleur foncée, de l'ordre des Dematiaceae",
+    "n'ont pas de forme de reproduction sexuée connue",
+    "comptent au moins cinq espèces réparties en quatre genres",
+    "sont des Basidiomycètes à forme sexuée bien connue"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Fonsecaea pedrosoi, F. compacta, Phialophora verrucosa, Cladophialophora carrionii et Rhinocladiella aquaspersa."
+  ],
+  [
+   "m",
+   "Les cellules fumagoïdes :",
+   [
+    "sont des éléments arrondis de 4 à 12 micromètres de diamètre",
+    "sont de couleur brune et pluriseptées",
+    "sont isolées ou groupées en amas",
+    "sont caractéristiques de la chromomycose",
+    "sont uniquement filamenteuses"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On les appelle aussi cellules sclérotiques ou muriformes. Dans les phaeohyphomycoses, les formes parasitaires sont au contraire filamenteuses."
+  ],
+  [
+   "m",
+   "En culture, les agents de la chromomycose :",
+   [
+    "donnent des colonies duveteuses",
+    "donnent des colonies de couleur noire ou foncée",
+    "ont une croissance lente",
+    "doivent leur couleur au dépôt de mélanine dans leur paroi",
+    "poussent en 48 heures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le délai est de 20 à 45 jours, voire plus : il faut prévenir le laboratoire de ne pas jeter la boîte."
+  ],
+  [
+   "m",
+   "L'habitat des agents de la chromomycose :",
+   [
+    "ce sont des saprophytes du sol et des végétaux",
+    "on les trouve dans le bois, les épineux et les cactus",
+    "près de 90 % des isolats de champignons dématiés proviennent de matériel végétal",
+    "ce sont des commensaux de la peau humaine"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Le végétal est à la fois leur maison et le véhicule de l'inoculation."
+  ],
+  [
+   "m",
+   "Parmi les facteurs favorisant la chromomycose :",
+   [
+    "une hygrométrie avec plus de 1500 mm de précipitations par an favorise F. pedrosoi",
+    "les conditions semi-arides, moins de 600 mm par an, favorisent C. carrionii",
+    "l'activité professionnelle en milieu rural ou forestier",
+    "une prédominance masculine, jusqu'à 89 % à Madagascar",
+    "un climat froid et sec"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Au Gabon, la prédominance masculine tombe à 53 %, car les femmes participent autant aux travaux agricoles."
+  ],
+  [
+   "m",
+   "Concernant la prédisposition à la chromomycose :",
+   [
+    "l'haplotype HLA-A29 joue un rôle prédisposant",
+    "la végétation locale est hôte et vecteur des agents",
+    "un arbuste appelé Angivibe semble lié à l'infection à F. pedrosoi",
+    "les plantes épineuses des Didiéracées et Euphorbiacées interviennent dans la transmission de C. carrionii",
+    "aucun facteur génétique n'a été identifié"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un terrain génétique, un climat et une plante : les trois conditions de la maladie."
+  ],
+  [
+   "m",
+   "Les lésions de chromomycose :",
+   [
+    "siègent essentiellement sur les parties découvertes",
+    "atteignent le membre inférieur dans près de 88 % des cas",
+    "débutent par une papule discrète évoluant vers un nodule au site d'inoculation",
+    "s'étendent par contiguïté, le grattage y contribuant",
+    "siègent surtout sur le tronc"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le traumatisme initial passe souvent inaperçu : c'est le nodule qui amène à consulter."
+  ],
+  [
+   "m",
+   "Parmi les formes cliniques les plus fréquentes de la chromomycose :",
+   [
+    "des placards extensifs hyperplasiques « en chou-fleur », framboisiformes, d'aspect pseudo-tumoral",
+    "des lésions nodulaires lisses ou verruqueuses, parfois d'allure tumorale",
+    "des lésions souvent délimitées par un liseré hyperchromique",
+    "des nodules nombreux à surface hypochromique, recouverte de squames ou de croûtes",
+    "des vésicules en bouquet"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le chou-fleur et les formes nodulaires sont les deux aspects les plus rapportés."
+  ],
+  [
+   "m",
+   "Parmi les formes cliniques moins typiques de la chromomycose :",
+   [
+    "les placards dyschromiques à centre cicatriciel et bords surélevés papillomateux",
+    "les placards érythémateux et squameux, d'aspect psoriasiforme",
+    "les formes dites psoriasis-like",
+    "une atteinte muqueuse constante"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Le polymorphisme est tel qu'on évoque un psoriasis : c'est l'examen mycologique qui tranche."
+  ],
+  [
+   "m",
+   "Les complications de la chromomycose comprennent :",
+   [
+    "les surinfections bactériennes",
+    "la dissémination lymphatique avec adénopathies et parfois éléphantiasis",
+    "la dissémination hématogène, avec localisations cutanées à distance et viscérales",
+    "la transformation maligne de type carcinome, rare",
+    "la guérison spontanée constante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sept cas de transformation maligne ont été observés à Madagascar, un cas sur 64 au Gabon."
+  ],
+  [
+   "m",
+   "Pour le diagnostic mycologique de la chromomycose :",
+   [
+    "on prélève des squames, des croûtes ou des biopsies",
+    "les lésions sont désinfectées à l'alcool puis grattées au bistouri stérile",
+    "l'examen direct se fait dans une goutte de potasse à 30 %",
+    "la potasse ramollit et éclaircit le prélèvement",
+    "on réalise une hémoculture"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La potasse rend visibles les cellules fumagoïdes, que l'on cherche aux grossissements 10 puis 40."
+  ],
+  [
+   "m",
+   "La culture des agents de la chromomycose :",
+   [
+    "se fait sur milieu de Sabouraud additionné de chloramphénicol",
+    "s'incube à 26-28 °C, voire 30 °C",
+    "demande de 20 à 45 jours, voire davantage",
+    "donne des colonies dont la macroscopie ne permet pas de différencier les espèces",
+    "permet d'identifier l'espèce dès l'aspect des colonies"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est le mode de conidiogenèse, au microscope, qui donne l'espèce : phialides, acrotheca ou hormodendrum."
+  ],
+  [
+   "m",
+   "Le diagnostic différentiel de la chromomycose se pose avec :",
+   [
+    "les mycétomes",
+    "la blastomycose et la sporotrichose",
+    "la lèpre lépromateuse et la tuberculose cutanée",
+    "la leishmaniose cutanée et la maladie de Kaposi",
+    "une mycose superficielle banale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Toutes les lésions cutanées chroniques et bourgeonnantes du tropique se ressemblent : la cellule fumagoïde tranche."
+  ],
+  [
+   "m",
+   "Concernant le traitement de la chromomycose :",
+   [
+    "il n'est pas standardisé",
+    "la 5-fluorocytosine a longtemps été le traitement de référence",
+    "la terbinafine est aujourd'hui le traitement de référence dans de nombreux pays",
+    "la terbinafine a une activité fongicide in vivo et in vitro, contrairement aux imidazolés",
+    "une cure courte de quinze jours suffit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Quels que soient les médicaments, plusieurs mois de traitement sont nécessaires pour guérir les lésions."
+  ],
+  [
+   "m",
+   "Devant une lésion de chromomycose unique et récente, de moins d'un an :",
+   [
+    "le traitement repose sur l'exérèse chirurgicale complète",
+    "les moyens physiques sont possibles : laser au CO2, thermothérapie, cryothérapie",
+    "un traitement médicamenteux est associé, pour les cellules persistant dans le derme profond",
+    "la terbinafine à 250 ou 500 mg par jour a montré une bonne efficacité",
+    "aucun traitement médicamenteux n'est nécessaire après exérèse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'exérèse seule laisse des cellules fongiques dans le derme profond : d'où l'antifongique associé."
+  ],
+  [
+   "m",
+   "Devant des lésions de chromomycose étendues, multiples et anciennes :",
+   [
+    "une antibiothérapie préalable est instaurée en cas de surinfection bactérienne",
+    "la terbinafine est donnée d'emblée à double dose, 500 mg, voire 1000 mg",
+    "le traitement dure au minimum six mois",
+    "l'association d'au moins deux médicaments est préconisée, surtout terbinafine et itraconazole",
+    "le posaconazole est le traitement de première intention"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le posaconazole vient en deuxième intention, après échec ou intolérance du traitement initial."
+  ],
+  [
+   "m",
+   "Le coût et la durée du traitement de la chromomycose :",
+   [
+    "les molécules antifongiques utilisées sont chères",
+    "la durée de la thérapie est souvent longue",
+    "cela conduit souvent à l'arrêt du traitement avant guérison complète",
+    "cela n'a aucune conséquence sur l'observance"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "C'est la première cause d'échec : le traitement s'arrête avant que les lésions soient guéries."
+  ]
+ ]
+}

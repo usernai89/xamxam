@@ -1,0 +1,409 @@
+{
+ "chap": "myco-11",
+ "src": "Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 16 : zygomycoses",
+ "obj": [
+  "Pas d'objectifs écrits dans le chapitre : cartes faites sur ses points clés."
+ ],
+ "cards": [
+  [
+   "m",
+   "Les zygomycoses :",
+   [
+    "sont dues à des micromycètes de la classe des zygomycètes",
+    "se caractérisent par un mycélium coenocytique fait de filaments irréguliers et non cloisonnés",
+    "ont des spores asexuées formées à l'intérieur de sacs appelés sporocystes",
+    "sont dues à des levures capsulées"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Filaments larges et sans cloisons : c'est ce qu'on voit à l'examen direct et qui fait le diagnostic d'urgence."
+  ],
+  [
+   "m",
+   "Parmi les trois ordres de zygomycètes :",
+   [
+    "les Mucorales ont un intérêt en pathologie humaine",
+    "les Entomophthorales ont un intérêt en pathologie humaine",
+    "les Mortierellales sont très rarement impliqués en pathologie humaine",
+    "la reproduction sexuée donne des spores appelées zygospores",
+    "les trois ordres ont la même importance en clinique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Deux ordres seulement comptent en pratique : Mucorales et Entomophthorales."
+  ],
+  [
+   "m",
+   "Les mucormycoses :",
+   [
+    "sont des affections aiguës et secondaires",
+    "sont graves, de pronostic souvent péjoratif",
+    "vont de l'infection sinusienne à l'infection disséminée",
+    "ont une sévérité directement liée au statut immunitaire du patient",
+    "sont des affections chroniques du sujet immunocompétent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'angiotropisme des agents explique leur potentiel de dissémination."
+  ],
+  [
+   "m",
+   "Les entomophthoromycoses :",
+   [
+    "sont des affections chroniques",
+    "sont primaires et superficielles, sinusiennes ou sous-cutanées",
+    "intéressent les patients immunocompétents",
+    "touchent les sujets vivant en zone tropicale et subtropicale",
+    "surviennent chez l'immunodéprimé grave"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'inverse des mucormycoses : chroniques, primaires, et chez un sujet dont l'immunité est normale."
+  ],
+  [
+   "m",
+   "Concernant la production des spores asexuées :",
+   [
+    "chez les Mucorales, elles sont produites à l'intérieur d'un sporocyste, ou sporange",
+    "chez les Entomophthorales, elles sont produites à l'extrémité des filaments",
+    "chez les Entomophthorales, elles sont projetées à distance et portent le nom de ballistospores",
+    "les deux ordres produisent leurs spores de la même façon"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Sac fermé d'un côté, projection de l'autre : deux modes qui séparent les deux ordres."
+  ],
+  [
+   "m",
+   "L'ordre des Mucorales comprend les genres :",
+   [
+    "Mucor",
+    "Rhizopus",
+    "Lichtheimia, anciennement Absidia",
+    "Rhizomucor",
+    "Conidiobolus"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Conidiobolus et Basidiobolus sont les principaux genres des Entomophthorales."
+  ],
+  [
+   "m",
+   "Au microscope, le thalle des zygomycètes :",
+   [
+    "est coenocytique",
+    "est constitué de filaments peu ou pas cloisonnés",
+    "a un diamètre large, de 5 à 20 micromètres, et irrégulier",
+    "adhère au substrat par des rhizoïdes évoquant des racines",
+    "est fait de filaments fins et régulièrement septés"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Large, irrégulier, sans cloisons : tout l'opposé d'Aspergillus, dont les filaments sont fins et septés."
+  ],
+  [
+   "m",
+   "L'habitat des Mucorales :",
+   [
+    "ce sont des saprophytes du sol",
+    "ils se développent sur les matières organiques en décomposition",
+    "on les trouve sur le pain, les fruits et les graines de céréales",
+    "on les trouve dans les excréments d'animaux",
+    "on les trouve surtout dans l'eau"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ils sont rarement retrouvés dans l'eau : leur domaine est la matière organique en décomposition."
+  ],
+  [
+   "m",
+   "La contamination par les Mucorales :",
+   [
+    "se fait essentiellement par voie aérienne, sinus et arbre aérien",
+    "peut se faire par voie cutanée, notamment chez les brûlés étendus",
+    "peut se faire par voie digestive, avec des formes sévères chez le prématuré",
+    "est favorisée par l'altération de l'appareil muco-ciliaire",
+    "se fait par piqûre d'insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez le sujet sain, l'appareil muco-ciliaire débarrasse l'arbre pulmonaire des spores inhalées."
+  ],
+  [
+   "m",
+   "Parmi les facteurs favorisant les mucormycoses, par ordre d'importance décroissante :",
+   [
+    "le diabète acidocétosique",
+    "l'insuffisance rénale avancée avec acidose",
+    "les hémopathies malignes avec aplasie",
+    "les greffes de moelle ou d'organes, et la corticothérapie prolongée",
+    "un terrain strictement normal"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le diabète acidocétosique vient en tête : l'hyperglycémie et l'acidocétose favorisent la germination et la progression tissulaire."
+  ],
+  [
+   "m",
+   "Figurent aussi parmi les facteurs favorisant les mucormycoses :",
+   [
+    "le traitement par la déféroxamine, agent chélateur du fer",
+    "la malnutrition protidocalorique, ou kwashiorkor",
+    "les brûlures étendues",
+    "les traumatismes avec délabrement cutané",
+    "la grossesse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le fer libéré par la déféroxamine nourrit le champignon : d'où ce facteur de risque particulier."
+  ],
+  [
+   "m",
+   "La forme rhino-orbito-cérébrale des mucormycoses :",
+   [
+    "survient préférentiellement sur un terrain de diabète déséquilibré",
+    "commence par le palais ou le sinus paranasal",
+    "atteint progressivement l'orbite puis le cerveau si le diagnostic est tardif",
+    "peut se compliquer de thrombose du sinus caverneux ou de l'artère carotide interne",
+    "survient surtout chez le sujet jeune sain"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Fièvre, obstruction nasale, douleur orbitaire, perte soudaine de la vision, proptosis : chaque jour compte."
+  ],
+  [
+   "m",
+   "La forme pulmonaire des mucormycoses :",
+   [
+    "est plus fréquente chez les patients neutropéniques",
+    "associe toux, fièvre, hémoptysies et douleurs thoraciques",
+    "pose un diagnostic différentiel difficile avec Aspergillus ou Fusarium",
+    "est la forme la plus bénigne"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Deux champignons filamenteux donnent le même tableau : seul le prélèvement tranche."
+  ],
+  [
+   "m",
+   "La mucormycose disséminée :",
+   [
+    "est définie lorsque deux organes non contigus sont atteints",
+    "fait souvent suite à une mucormycose pulmonaire",
+    "a des localisations cérébrales, spléniques, rénales, cardiaques, hépatiques et digestives",
+    "est de bon pronostic"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Le point de départ est presque toujours le poumon."
+  ],
+  [
+   "m",
+   "La forme cutanée des mucormycoses :",
+   [
+    "est observée notamment chez le patient présentant des brûlures étendues",
+    "donne des pustules et des nodules",
+    "donne des ulcérations nécrotiques",
+    "peut donner des cellulites nécrosantes",
+    "donne des vésicules en bouquet"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Lichtheimia (Absidia) corymbifera est fréquemment en cause dans les atteintes rhinofaciales et cutanées."
+  ],
+  [
+   "m",
+   "La rhinoentomophthoromycose, ou conidiobolomycose :",
+   [
+    "se présente comme un granulome endonasal au niveau du cornet inférieur",
+    "entraîne une gêne respiratoire, un nez bouché et parfois une épistaxis",
+    "débute par une tuméfaction de la partie médiane de la face",
+    "touche de préférence l'adulte de sexe masculin",
+    "touche surtout le nourrisson"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Au stade avancé, nez, joues et lèvres sont infiltrés et déformés, donnant un aspect en tête d'hippopotame."
+  ],
+  [
+   "m",
+   "La basidiobolomycose, ou entomophthoromycose sous-cutanée :",
+   [
+    "touche de préférence les enfants de 2 à 15 ans, de sexe masculin",
+    "débute par une paniculite du tronc et de la racine des membres",
+    "se présente d'abord comme un nodule sous-cutané d'allure phlegmoneuse",
+    "évolue vers un placard ferme, cartonné, ligneux, à bords nets",
+    "touche surtout la femme âgée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les fesses, les cuisses et le périnée sont d'autres localisations fréquentes chez le jeune enfant."
+  ],
+  [
+   "m",
+   "Concernant la tumeur de la basidiobolomycose :",
+   [
+    "elle est mobile sur les plans profonds",
+    "elle adhère à la peau, qui est hyperpigmentée mais rarement ulcérée",
+    "l'atteinte ganglionnaire loco-régionale est possible mais inconstante",
+    "l'évolution est lente et se fait par poussées",
+    "elle est fixée aux plans profonds et toujours ulcérée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La guérison spontanée est possible, mais des formes viscérales profondes existent après dissémination."
+  ],
+  [
+   "m",
+   "Le diagnostic différentiel des entomophthoromycoses :",
+   [
+    "la rhinoentomophthoromycose ne doit pas être confondue avec le rhinosclérome",
+    "le rhinosclérome a pour agent Klebsiella rhinoscleromatis",
+    "la basidiobolomycose doit faire discuter une cellulite, surtout au niveau des fesses",
+    "aucun diagnostic différentiel ne se pose"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Un granulome nasal chronique en zone tropicale : champignon ou Klebsiella, il faut trancher au laboratoire."
+  ],
+  [
+   "m",
+   "Le diagnostic moléculaire des zygomycètes :",
+   [
+    "peut aider le diagnostic microscopique",
+    "utilise des cibles ribosomales 18S, 28S et l'Internal Transcribed Spacer",
+    "retient les ITS comme cibles les plus fiables pour l'identification de genre",
+    "remplace l'examen direct en urgence"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "L'examen direct reste la clé : c'est lui qui donne le diagnostic assez tôt pour traiter."
+  ],
+  [
+   "m",
+   "Le traitement des mucormycoses :",
+   [
+    "repose sur l'amphotéricine B par voie intraveineuse",
+    "doit être le plus précoce possible pour réduire la mortalité",
+    "peut utiliser le posaconazole par voie orale en relais de l'amphotéricine B",
+    "s'accompagne de traitements visant à renforcer le système immunitaire",
+    "repose sur le voriconazole en première intention"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le voriconazole et les échinocandines sont inefficaces et participeraient même à la sélection de ces champignons. La mortalité double si le traitement tarde de six jours."
+  ],
+  [
+   "m",
+   "Le traitement des entomophthoromycoses :",
+   [
+    "repose sur l'iodure de potassium à la dose de 40 mg/kg/jour",
+    "peut faire appel à l'itraconazole",
+    "se heurte au coût élevé des antifongiques en zone d'endémie",
+    "voit souvent l'abandon du traitement et des récidives",
+    "est de courte durée et peu coûteux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Comme pour la chromomycose, c'est l'interruption du traitement qui fait les récidives."
+  ],
+  [
+   "m",
+   "Concernant les associations d'antifongiques dans les zygomycoses :",
+   [
+    "elles ne sont pas recommandées dans les mucormycoses",
+    "faute de données démontrant une meilleure efficacité que la monothérapie",
+    "l'efficacité du traitement est jugée sur la disparition des signes cliniques et la négativation des examens mycologiques",
+    "elles sont la règle en première intention"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Monothérapie par amphotéricine B, le plus tôt possible : c'est ce qui change le pronostic."
+  ]
+ ]
+}

@@ -1,3 +1,16 @@
+## v174 — les six leçons de mycologie qui étaient vides
+
+Le manuel de la Société Africaine de Parasitologie, tome 2, est le livre que les professeurs titulaires de la discipline ont écrit pour les facultés du CAMES — le laboratoire de Dakar a relu plusieurs de ses chapitres. Six de ses chapitres correspondent exactement aux six leçons de mycologie qui n'avaient encore aucune carte :
+
+- Mycoses : généralités — 22 QCM
+- Candidose — 29 QCM
+- Microsporidiose — 22 QCM
+- Blastomycose — 23 QCM
+- Phycomycoses (zygomycoses) — 23 QCM
+- Chromomycoses — 20 QCM
+
+139 QCM en tout, avec la correction expliquée à chaque fois, et la source écrite sur chaque paquet. Les huit autres leçons de mycologie gardent les cartes faites à partir des cours.
+
 ## v173 — une copie ailleurs que dans le même tiroir
 
 Le filet de v170 gardait la copie de secours au même endroit que la sauvegarde. Quand un téléphone manque de place, c'est justement ce tiroir-là (le localStorage) qu'il vide en premier — la copie partait avec le reste.
