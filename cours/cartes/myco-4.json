@@ -1,1 +1,907 @@
-{"chap": "myco-4", "src": "Cryptococcose (Pr K. Sylla)", "obj": ["Définir la cryptococcose et décrire la morphologie de Cryptococcus neoformans", "Citer au moins 4 caractères biologiques des cryptocoques", "Énumérer les circonstances cliniques évoquant une cryptococcose neuro-méningée", "Décrire les étapes du diagnostic de la cryptococcose neuro-méningée", "Citer au moins 3 molécules avec leurs indications et décrire les mesures préventives"], "cards": [["m", "La cryptococcose :", ["est une mycose profonde", "se transmet surtout par voie respiratoire", "est due à une levure encapsulée, Cryptococcus neoformans", "est une infection opportuniste majeure du sida", "est due à un champignon filamenteux"], [0, 1, 2, 3], "Levure encapsulée, porte d'entrée respiratoire, opportuniste.", "Définis la cryptococcose."], ["m", "Le pronostic de la cryptococcose neuro-méningée :", ["mortelle à 100 % sans traitement", "environ 20 % de mortalité sous traitement", "c'est une des principales causes de décès chez les personnes vivant avec le VIH", "elle guérit spontanément dans la moitié des cas", "elle est bénigne chez l'immunodéprimé"], [0, 1, 2], "Sans traitement : 100 % de mortalité.", "Quel est le pronostic de la cryptococcose neuro-méningée ?"], ["m", "Cryptococcus neoformans :", ["levure ronde de 4 à 8 µm", "non filamenteuse", "entourée d'une épaisse capsule polysaccharidique", "la capsule est visible à l'encre de Chine en halo clair", "est un champignon dimorphique filamenteux à 25 °C"], [0, 1, 2, 3], "Halo clair à l'encre de Chine : l'image clé.", "Décris Cryptococcus neoformans."], ["m", "Caractères biologiques des cryptocoques :", ["uréase positive", "nitrate réductase positive", "assimilation de l'inositol", "culture à 37 °C possible", "sensibilité à l'actidione"], [0, 2, 3, 4], "Uréase +, inositol +, nitrate NÉGATIF, pas de fermentation des sucres, sensible à l'actidione, pousse à 37 °C.", "Cite 4 caractères biologiques des cryptocoques."], ["m", "Le principal facteur de virulence de Cryptococcus neoformans :", ["sa capsule polysaccharidique", "le glucuronoxylomannane", "elle inhibe la réponse cellulaire et la phagocytose", "tropisme pour le système nerveux central", "une exotoxine neurotrope"], [0, 1, 2, 3], "La capsule : échappement immunitaire et neurotropisme.", "Quel est le principal facteur de virulence de Cryptococcus neoformans ?"], ["m", "Dans la nature, Cryptococcus neoformans vit :", ["dans le sol", "dans la poussière", "surtout dans les fientes d'oiseaux, notamment de pigeons", "C. gattii dans les eucalyptus", "uniquement chez l'homme malade"], [0, 1, 2, 3], "Fientes de pigeons pour C. neoformans, eucalyptus pour C. gattii.", "Où vit Cryptococcus neoformans dans la nature ?"], ["m", "Terrains favorisant la cryptococcose :", ["VIH avec CD4 < 50/mm³", "hémopathies (Hodgkin, lymphomes)", "corticothérapie prolongée et immunosuppresseurs", "éleveurs de pigeons", "VIH avec CD4 > 500/mm³"], [0, 1, 2, 3], "CD4 < 50/mm³ : le seuil à retenir.", "Quels terrains favorisent la cryptococcose ?"], ["m", "La cryptococcose neuro-méningée du sujet VIH :", ["début insidieux", "céphalées fronto-temporales rebelles", "fièvre intermittente et vomissements", "troubles de l'humeur et atteinte des nerfs crâniens", "début brutal avec syndrome méningé franc"], [0, 1, 2, 3], "Insidieuse et trompeuse : la raideur manque souvent.", "Décris la cryptococcose neuro-méningée chez le sujet VIH."], ["m", "Le LCR dans la cryptococcose :", ["est clair", "est hypertendu", "est lymphocytaire", "montre une hypoglycorachie", "montre une hyperglycorachie"], [0, 1, 2, 3], "Clair, hypertendu, lymphocytaire, hypoglycorachie et hyperprotéinorachie.", "Quelles sont les caractéristiques du LCR dans la cryptococcose ?"], ["m", "Le diagnostic mycologique de la cryptococcose neuro-méningée :", ["examen du LCR à l'état frais", "encre de Chine sur le culot de centrifugation", "mise en évidence de levures capsulées", "culture sur Sabouraud sans actidione", "culture sur Sabouraud avec actidione"], [0, 1, 2, 3], "Sans actidione : le cryptocoque y est sensible.", "Décris le diagnostic mycologique de la cryptococcose neuro-méningée."], ["m", "La recherche de l'antigène cryptococcique :", ["détecte l'antigène capsulaire", "se fait dans le LCR ou le sérum", "par latex ou test rapide", "sensibilité et spécificité d'environ 95 %", "n'a d'intérêt que pour le suivi"], [0, 1, 2, 3], "Un excellent test de diagnostic, et utile au dépistage.", "Quel est l'intérêt de la recherche de l'antigène cryptococcique ?"], ["m", "Le traitement de la cryptococcose neuro-méningée :", ["attaque : amphotéricine B + 5-fluorocytosine pendant 14 jours", "ou fluconazole à forte dose, 400-800 mg/j", "entretien : fluconazole 400 mg/j puis 200 mg/j", "ponctions lombaires évacuatrices si hypertension", "une cure unique d'amphotéricine B suffit"], [0, 1, 2, 3], "Attaque puis entretien prolongé.", "Quel est le traitement de la cryptococcose neuro-méningée ?"], ["m", "La prévention de la cryptococcose :", ["traitement antirétroviral précoce", "prophylaxie par fluconazole 200 mg/j chez l'immunodéprimé", "prophylaxie secondaire après un premier épisode", "port de masque lors du nettoyage des pigeonniers", "vaccination des sujets VIH"], [0, 1, 2, 3], "Pas de vaccin : ARV précoces et fluconazole.", "Comment prévient-on la cryptococcose ?"]]}
+{
+ "chap": "myco-4",
+ "src": "Cryptococcose (Pr K. Sylla) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 3 : cryptococcose",
+ "obj": [
+  "Définir la cryptococcose et décrire la morphologie de Cryptococcus neoformans",
+  "Citer au moins 4 caractères biologiques des cryptocoques",
+  "Énumérer les circonstances cliniques évoquant une cryptococcose neuro-méningée",
+  "Décrire les étapes du diagnostic de la cryptococcose neuro-méningée",
+  "Citer au moins 3 molécules avec leurs indications et décrire les mesures préventives"
+ ],
+ "cards": [
+  [
+   "m",
+   "La cryptococcose :",
+   [
+    "est une mycose profonde",
+    "se transmet surtout par voie respiratoire",
+    "est due à une levure encapsulée, Cryptococcus neoformans",
+    "est une infection opportuniste majeure du sida",
+    "est due à un champignon filamenteux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Levure encapsulée, porte d'entrée respiratoire, opportuniste.",
+   "Définis la cryptococcose."
+  ],
+  [
+   "m",
+   "Le pronostic de la cryptococcose neuro-méningée :",
+   [
+    "mortelle à 100 % sans traitement",
+    "environ 20 % de mortalité sous traitement",
+    "c'est une des principales causes de décès chez les personnes vivant avec le VIH",
+    "elle guérit spontanément dans la moitié des cas",
+    "elle est bénigne chez l'immunodéprimé"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Sans traitement : 100 % de mortalité.",
+   "Quel est le pronostic de la cryptococcose neuro-méningée ?"
+  ],
+  [
+   "m",
+   "Cryptococcus neoformans :",
+   [
+    "levure ronde de 4 à 8 µm",
+    "non filamenteuse",
+    "entourée d'une épaisse capsule polysaccharidique",
+    "la capsule est visible à l'encre de Chine en halo clair",
+    "est un champignon dimorphique filamenteux à 25 °C"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Halo clair à l'encre de Chine : l'image clé.",
+   "Décris Cryptococcus neoformans."
+  ],
+  [
+   "m",
+   "Caractères biologiques des cryptocoques :",
+   [
+    "uréase positive",
+    "nitrate réductase positive",
+    "assimilation de l'inositol",
+    "culture à 37 °C possible",
+    "sensibilité à l'actidione"
+   ],
+   [
+    0,
+    2,
+    3,
+    4
+   ],
+   "Uréase +, inositol +, nitrate NÉGATIF, pas de fermentation des sucres, sensible à l'actidione, pousse à 37 °C.",
+   "Cite 4 caractères biologiques des cryptocoques."
+  ],
+  [
+   "m",
+   "Le principal facteur de virulence de Cryptococcus neoformans :",
+   [
+    "sa capsule polysaccharidique",
+    "le glucuronoxylomannane",
+    "elle inhibe la réponse cellulaire et la phagocytose",
+    "tropisme pour le système nerveux central",
+    "une exotoxine neurotrope"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La capsule : échappement immunitaire et neurotropisme.",
+   "Quel est le principal facteur de virulence de Cryptococcus neoformans ?"
+  ],
+  [
+   "m",
+   "Dans la nature, Cryptococcus neoformans vit :",
+   [
+    "dans le sol",
+    "dans la poussière",
+    "surtout dans les fientes d'oiseaux, notamment de pigeons",
+    "C. gattii dans les eucalyptus",
+    "uniquement chez l'homme malade"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Fientes de pigeons pour C. neoformans, eucalyptus pour C. gattii.",
+   "Où vit Cryptococcus neoformans dans la nature ?"
+  ],
+  [
+   "m",
+   "Terrains favorisant la cryptococcose :",
+   [
+    "VIH avec CD4 < 50/mm³",
+    "hémopathies (Hodgkin, lymphomes)",
+    "corticothérapie prolongée et immunosuppresseurs",
+    "éleveurs de pigeons",
+    "VIH avec CD4 > 500/mm³"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "CD4 < 50/mm³ : le seuil à retenir.",
+   "Quels terrains favorisent la cryptococcose ?"
+  ],
+  [
+   "m",
+   "La cryptococcose neuro-méningée du sujet VIH :",
+   [
+    "début insidieux",
+    "céphalées fronto-temporales rebelles",
+    "fièvre intermittente et vomissements",
+    "troubles de l'humeur et atteinte des nerfs crâniens",
+    "début brutal avec syndrome méningé franc"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Insidieuse et trompeuse : la raideur manque souvent.",
+   "Décris la cryptococcose neuro-méningée chez le sujet VIH."
+  ],
+  [
+   "m",
+   "Le LCR dans la cryptococcose :",
+   [
+    "est clair",
+    "est hypertendu",
+    "est lymphocytaire",
+    "montre une hypoglycorachie",
+    "montre une hyperglycorachie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Clair, hypertendu, lymphocytaire, hypoglycorachie et hyperprotéinorachie.",
+   "Quelles sont les caractéristiques du LCR dans la cryptococcose ?"
+  ],
+  [
+   "m",
+   "Le diagnostic mycologique de la cryptococcose neuro-méningée :",
+   [
+    "examen du LCR à l'état frais",
+    "encre de Chine sur le culot de centrifugation",
+    "mise en évidence de levures capsulées",
+    "culture sur Sabouraud sans actidione",
+    "culture sur Sabouraud avec actidione"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sans actidione : le cryptocoque y est sensible.",
+   "Décris le diagnostic mycologique de la cryptococcose neuro-méningée."
+  ],
+  [
+   "m",
+   "La recherche de l'antigène cryptococcique :",
+   [
+    "détecte l'antigène capsulaire",
+    "se fait dans le LCR ou le sérum",
+    "par latex ou test rapide",
+    "sensibilité et spécificité d'environ 95 %",
+    "n'a d'intérêt que pour le suivi"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un excellent test de diagnostic, et utile au dépistage.",
+   "Quel est l'intérêt de la recherche de l'antigène cryptococcique ?"
+  ],
+  [
+   "m",
+   "Le traitement de la cryptococcose neuro-méningée :",
+   [
+    "attaque : amphotéricine B + 5-fluorocytosine pendant 14 jours",
+    "ou fluconazole à forte dose, 400-800 mg/j",
+    "entretien : fluconazole 400 mg/j puis 200 mg/j",
+    "ponctions lombaires évacuatrices si hypertension",
+    "une cure unique d'amphotéricine B suffit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Attaque puis entretien prolongé.",
+   "Quel est le traitement de la cryptococcose neuro-méningée ?"
+  ],
+  [
+   "m",
+   "La prévention de la cryptococcose :",
+   [
+    "traitement antirétroviral précoce",
+    "prophylaxie par fluconazole 200 mg/j chez l'immunodéprimé",
+    "prophylaxie secondaire après un premier épisode",
+    "port de masque lors du nettoyage des pigeonniers",
+    "vaccination des sujets VIH"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pas de vaccin : ARV précoces et fluconazole.",
+   "Comment prévient-on la cryptococcose ?"
+  ],
+  [
+   "m",
+   "La définition de la cryptococcose selon le manuel :",
+   [
+    "c'est une mycose cosmopolite, à évolution subaiguë ou chronique",
+    "elle est due à un champignon levuriforme encapsulé, Cryptococcus neoformans",
+    "son comportement opportuniste est très marqué",
+    "elle est favorisée par l'immunodépression à médiation cellulaire",
+    "elle touche surtout l'immunocompétent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La manifestation la plus fréquente et la plus grave est l'atteinte du système nerveux central, réalisant une méningo-encéphalite."
+  ],
+  [
+   "m",
+   "Les terrains favorisant la cryptococcose, selon le manuel :",
+   [
+    "l'infection par le VIH, un lymphome, une maladie systémique",
+    "une corticothérapie au long cours ou un traitement immunosuppresseur",
+    "la sarcoïdose, le diabète insulinodépendant",
+    "l'insuffisance rénale chronique, la cirrhose hépatique, la tuberculose",
+    "aucun terrain particulier"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Trouver la levure dans un prélèvement impose de chercher d'autres localisations et de traiter vite."
+  ],
+  [
+   "m",
+   "L'exposition à Cryptococcus neoformans :",
+   [
+    "on estime à 80 % la prévalence de l'exposition au champignon",
+    "des sujets portent des anticorps anti-C. neoformans sans faire de cryptococcose",
+    "la maladie est pourtant relativement rare",
+    "elle survient le plus souvent sur un déficit profond de l'immunité cellulaire",
+    "l'exposition est rare"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Presque tout le monde rencontre le cryptocoque ; seul l'immunodéprimé en fait la maladie."
+  ],
+  [
+   "m",
+   "L'épidémiologie de la cryptococcose avant et après le VIH :",
+   [
+    "jusque dans les années 1980, l'incidence était faible dans les pays développés",
+    "on comptait 200 à 300 cas aux États-Unis et 25 cas par an en France",
+    "l'infection par le VIH a totalement modifié l'épidémiologie de cette infection",
+    "le VIH en est actuellement le principal facteur favorisant",
+    "le VIH n'a rien changé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Jusqu'à l'arrivée des antirétroviraux hautement actifs en 1996, elle survenait chez 1 à 10 % des patients infectés par le VIH."
+  ],
+  [
+   "m",
+   "La cryptococcose en Afrique :",
+   [
+    "Kadjo et coll. ont trouvé une prévalence de 0,6 % en Côte d'Ivoire de 2006 à 2009 en milieu hospitalier",
+    "Bamba et coll. l'estimaient à 1,8 % au CHU de Bobo-Dioulasso de 2002 à 2010",
+    "la prévalence y est tombée de 3,1 % en 2002 à 0,2 % en 2010",
+    "cette baisse est corrélée à l'augmentation du nombre de patients sous antirétroviraux",
+    "la prévalence augmente"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans certains pays d'Afrique subsaharienne, la cryptococcose complique encore l'évolution chez près d'un tiers des patients infectés par le VIH."
+  ],
+  [
+   "m",
+   "La cryptococcose comme cause de méningite :",
+   [
+    "c'est actuellement la première cause de méningite aiguë de l'adulte dans de nombreux pays africains",
+    "c'est une affection classant le sida",
+    "elle amène à rechercher une co-infection par le VIH chez tout sujet atteint",
+    "chez les patients non infectés par le VIH, le nombre de cas reste stable au cours du temps",
+    "c'est une cause exceptionnelle de méningite"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez le non-VIH, l'incidence annuelle aux États-Unis est de 0,8 pour 100 000, comparable à celle de la méningite à méningocoques."
+  ],
+  [
+   "m",
+   "La cryptococcose extrapulmonaire :",
+   [
+    "c'est une infection définissant le stade sida",
+    "elle est souvent révélatrice de l'infection par le VIH",
+    "elle survient à un stade avancé de l'immunodépression",
+    "la médiane des lymphocytes CD4 y est inférieure à 50 par mm3",
+    "elle survient à un stade précoce"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En Thaïlande, les facteurs de risque étaient le sexe masculin, un âge inférieur à 33 ans, la sévérité de l'immunodépression et un sous-type particulier du VIH."
+  ],
+  [
+   "m",
+   "La mortalité de la cryptococcose :",
+   [
+    "la méningo-encéphalite disséminée a une mortalité aiguë de 100 % sans prise en charge adaptée",
+    "elle reste de l'ordre de 20 % malgré les antifongiques, y compris sans facteur de risque sous-jacent",
+    "la létalité est de 20 à 30 % dans les pays développés",
+    "elle est de l'ordre de 50 à 80 % dans les pays sous-développés",
+    "la maladie est bénigne"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le traitement est une urgence : c'est le délai de mise en route qui fait le pronostic."
+  ],
+  [
+   "m",
+   "La morphologie des cryptocoques :",
+   [
+    "ce sont des levures rondes, sphériques ou ovoïdes, de 3 à 7 µm de diamètre en moyenne",
+    "elles ont une paroi épaisse et peuvent atteindre 15 à 20 µm selon les milieux",
+    "leur cytoplasme est granuleux, avec des vacuoles lipidiques",
+    "dans les conditions habituelles, on n'observe ni mycélium ni pseudomycélium",
+    "elles forment un mycélium abondant"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La capsule mucilagineuse qui les entoure est leur caractère le plus reconnaissable."
+  ],
+  [
+   "m",
+   "La multiplication des cryptocoques :",
+   [
+    "la levure se multiplie par bourgeonnement, généralement unique mais parfois multipolaire",
+    "les bourgeons sont reliés à la levure mère par un col étroit",
+    "ils peuvent former exceptionnellement des pseudofilaments",
+    "la reproduction asexuée se fait par bourgeonnement multilatéral",
+    "elle se multiplie par scissiparité"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les formes parfaites, issues de la reproduction sexuée, sont Filobasidiella neoformans (sérotypes A et D) et F. bacillispora (sérotypes B et C)."
+  ],
+  [
+   "m",
+   "La composition de la capsule de Cryptococcus neoformans :",
+   [
+    "elle est de nature polyosidique",
+    "le glucuronoxylomannane représente 88 % du matériel osidique total",
+    "le galactoxylomannane en représente environ 12 %",
+    "le glucuronoxylomannane détermine la spécificité antigénique, donc les 5 sérotypes",
+    "elle est de nature lipidique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La capsule protège du milieu environnant et de la phagocytose : c'est le facteur majeur de virulence de la levure."
+  ],
+  [
+   "m",
+   "Les variétés et sérotypes de Cryptococcus neoformans :",
+   [
+    "C. neoformans var. neoformans correspond au sérotype D",
+    "C. neoformans var. grubii correspond au sérotype A",
+    "C. neoformans var. gattii correspond aux sérotypes B et C",
+    "il existe un hybride des sérotypes A et D",
+    "il n'existe qu'un seul sérotype"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le sérotype A, génotypes VNI et VNII, est l'espèce la plus impliquée dans la maladie."
+  ],
+  [
+   "m",
+   "Le jabot du pigeon et Cryptococcus neoformans :",
+   [
+    "le champignon a longtemps été considéré comme exclusivement exosaprophyte",
+    "les études ont prouvé une existence endosaprophytique dans le jabot du pigeon",
+    "son développement s'arrête à 39 °C, il ne peut donc pas se multiplier dans un tractus à 41-43 °C",
+    "le pH du jabot, entre 6,3 et 6,8, lui est favorable, et sa température est plus basse que la température corporelle",
+    "le pigeon ne joue aucun rôle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le jabot serait le principal biotope du champignon, et la dissémination se ferait à partir des fientes."
+  ],
+  [
+   "m",
+   "La résistance de Cryptococcus neoformans dans le milieu extérieur :",
+   [
+    "sa température de développement est de 27 à 37 °C",
+    "il peut résister dans le sable pendant 16 mois",
+    "il peut résister dans la terre humide et ombragée pendant 2 ans",
+    "il peut survivre 10 ans dans des conditions favorables",
+    "il meurt en quelques heures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un champignon qui tient des années dans le sol : l'exposition est donc permanente en zone d'endémie."
+  ],
+  [
+   "m",
+   "La répartition des sérotypes de Cryptococcus :",
+   [
+    "les sérotypes A et D sont prévalents et isolés des cas humains, du sol et des fientes d'oiseaux",
+    "le sérotype A est le plus commun",
+    "les sérotypes B et C ne sont isolés qu'à partir de cas humains, en zones tropicale et subtropicale",
+    "les sérotypes B et C ne sont jamais isolés du sol ni des pigeons",
+    "tous les sérotypes viennent du pigeon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C. neoformans var. neoformans a été isolé de cavités d'arbres en décomposition, sans lien avec une espèce d'arbre particulière."
+  ],
+  [
+   "m",
+   "La niche écologique de Cryptococcus gattii :",
+   [
+    "elle est constituée par les forêts d'Eucalyptus camaldulensis et d'Eucalyptus tereticornis",
+    "l'isolement de la variété gattii à partir de ces arbres a été réalisé en Australie",
+    "la distribution de ces arbres correspond à celle des cas de cryptococcose à C. gattii",
+    "le bois d'Eucalyptus camaldulensis est dix fois plus riche en lignine et polyphénols que les autres eucalyptus",
+    "sa niche est le jabot du pigeon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La dégradation de ces produits exige une phénoloxydase : C. neoformans serait un agent important de dégradation du bois."
+  ],
+  [
+   "m",
+   "Les particularités du sérotype D :",
+   [
+    "il infecte plus volontiers les sujets caucasiens que ceux originaires d'Afrique ou des Antilles",
+    "il n'atteint les sujets africains que dans 5 % des cas",
+    "il est prévalent dans les cryptococcoses cutanées primitives",
+    "la grande majorité des patients atteints de sida sont infectés par la variété grubii",
+    "il est le plus fréquent en Afrique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Au contraire du sérotype A, le sérotype D reste rare chez le sujet d'origine africaine."
+  ],
+  [
+   "m",
+   "Le terrain selon la variété de cryptocoque :",
+   [
+    "C. neoformans var. grubii, sérotype A, atteint surtout l'immunodéprimé",
+    "C. neoformans var. neoformans, sérotype D, atteint surtout l'immunodéprimé",
+    "C. gattii, sérotypes B et C, atteint surtout l'immunocompétent",
+    "C. gattii se rencontre en zones tropicale et subtropicale",
+    "toutes les variétés atteignent l'immunodéprimé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est le seul cryptocoque qui frappe volontiers un sujet sans déficit immunitaire : il faut y penser devant une méningite du sujet sain."
+  ],
+  [
+   "m",
+   "Les signes pulmonaires de la cryptococcose :",
+   [
+    "la primo-infection pulmonaire est souvent asymptomatique et de découverte fortuite",
+    "on peut observer une dyspnée, une toux avec expectoration minime, parfois hémoptoïque",
+    "on peut observer des douleurs thoraciques et de la fièvre",
+    "elle peut se révéler par un syndrome de détresse respiratoire",
+    "la primo-infection est toujours bruyante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La porte d'entrée est pulmonaire, mais c'est la localisation neurologique qui fait le tableau."
+  ],
+  [
+   "m",
+   "Les signes neurologiques de la cryptococcose :",
+   [
+    "des céphalées frontales, temporales ou rétro-orbitaires, résistantes aux antalgiques",
+    "des nausées, une irritabilité, des vertiges, une obnubilation voire un coma",
+    "des troubles du comportement et du caractère, fréquents",
+    "une fièvre souvent présente, mais rarement supérieure à 39 °C",
+    "une fièvre toujours très élevée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un syndrome méningé franc avec raideur de nuque et des troubles visuels peuvent compléter le tableau."
+  ],
+  [
+   "m",
+   "Les lésions cutanées de la cryptococcose :",
+   [
+    "des papules, des pustules ombiliquées",
+    "des masses sous-cutanées ou des ulcérations à bords irréguliers",
+    "elles prédominent à la face et au cuir chevelu, ou sont disséminées sur tout le corps",
+    "elles peuvent ressembler à des lésions de Molluscum contagiosum",
+    "il n'y a jamais de lésion cutanée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les manifestations étant non spécifiques, parfois minimes ou intermittentes, il faut savoir évoquer le diagnostic : les examens le confirment facilement."
+  ],
+  [
+   "m",
+   "La biochimie du liquide céphalorachidien dans la cryptococcose :",
+   [
+    "l'hyperprotéinorachie est liée à la rupture de la barrière hémato-méningée",
+    "la valeur normale de la protéinorachie est de 0,2 à 0,4 g/l",
+    "l'hypoglycorachie vient de la consommation de glucose par les cellules inflammatoires et la levure",
+    "elle peut aussi venir d'une altération des systèmes de transport à travers la barrière",
+    "le liquide est trouble et purulent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La cryptococcose neuro-méningée fait partie intégrante des méningites lymphocytaires à liquide clair."
+  ],
+  [
+   "m",
+   "Les prélèvements dans la cryptococcose :",
+   [
+    "on recherche les cryptocoques dans les prélèvements pulmonaires : lavage broncho-alvéolaire, expectorations, ponctions pleurales, biopsies",
+    "dans les lésions cutanées : pus d'abcès ou de drainage, biopsies",
+    "dans les prélèvements ganglionnaires, médullaires et osseux",
+    "principalement dans le liquide de ponction lombaire, le sang total ou le sérum",
+    "seul le sang est prélevé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Trouver la levure quelque part impose de chercher partout ailleurs."
+  ],
+  [
+   "m",
+   "L'examen direct à l'encre de Chine :",
+   [
+    "il se fait sur le culot de centrifugation du liquide céphalorachidien, du lavage broncho-alvéolaire ou des urines",
+    "l'encre de Chine est diluée au tiers ou au cinquième",
+    "elle colore le fond de la préparation en noir",
+    "la capsule apparaît alors comme une auréole blanche, très nette et régulière autour de la levure",
+    "l'encre de Chine colore la capsule en noir"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'encre ne pénètre pas la capsule : c'est cette réserve claire autour de la levure qui fait le diagnostic en quelques minutes."
+  ],
+  [
+   "m",
+   "La culture de Cryptococcus neoformans :",
+   [
+    "la mise en culture est indispensable pour identifier l'espèce",
+    "on ensemence sur milieu de Sabouraud chloramphénicol à partir du culot de centrifugation",
+    "la culture est incubée à 30 °C et à 37 °C",
+    "la pousse est obtenue en 3 à 5 jours, avec des colonies blanches crémeuses et muqueuses",
+    "la pousse demande un mois"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les colonies prennent vite un aspect brillant et coulant, se colorant en ocre plus ou moins foncé avec le temps."
+  ],
+  [
+   "m",
+   "L'identification du genre Cryptococcus :",
+   [
+    "le diagnostic de genre repose sur la non-fermentation des sucres",
+    "il repose aussi sur la recherche de l'uréase",
+    "on utilise un milieu liquide tamponné contenant de l'urée et du rouge de phénol",
+    "après 3 heures à 37 °C, le virage au rose témoigne de la production d'uréase",
+    "toutes les souches produisent l'uréase"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Toutes les souches ne produisent pas cette enzyme : un test négatif n'élimine pas le genre."
+  ],
+  [
+   "m",
+   "La recherche de la phénoloxydase :",
+   [
+    "le diagnostic d'espèce repose sur l'assimilation des sucres et la production de phénoloxydase",
+    "la recherche se fait sur milieu de Staib ou sur milieu de Pal",
+    "en 2 à 3 jours entre 27 et 37 °C, la levure se colore en brun foncé à noir",
+    "il existe des souches non productrices de phénoloxydase",
+    "le test est toujours positif"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le diagnostic d'espèce s'appuie aussi sur l'absence de réduction des nitrites, la réduction du tétrazolium et la sensibilité à l'actidione."
+  ],
+  [
+   "m",
+   "La détection de l'antigène capsulaire cryptococcique :",
+   [
+    "elle se fait par agglutination de particules de latex sensibilisées avec des anticorps spécifiques",
+    "la recherche peut être faite dans le sérum, le liquide céphalorachidien, le lavage broncho-alvéolaire et les urines",
+    "une technique ELISA est aussi utilisée, plus sensible que l'examen direct",
+    "l'emploi d'une enzyme protéolytique, la pronase, améliore la spécificité et la sensibilité à près de 95 %",
+    "la recherche n'est possible que dans le sang"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Des tests immunochromatographiques, comme le Lateral Flow Assay, ont été développés ces dernières années."
+  ],
+  [
+   "m",
+   "Les faux positifs de l'antigène cryptococcique :",
+   [
+    "le facteur rhumatoïde",
+    "la contamination de la pipette avec l'eau de condensation de l'agar",
+    "une perfusion de macromolécules de type hydroxyéthylamidon",
+    "une infection par Trichosporon, dont les antigènes ont une réactivité croisée",
+    "il n'existe pas de faux positif"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les faux négatifs tiennent à l'absence de pronase ou au rare phénomène de prozone, qui demande de diluer l'échantillon."
+  ],
+  [
+   "m",
+   "La recherche des anticorps anti-cryptococciques :",
+   [
+    "elle ne fait pas partie du diagnostic de la cryptococcose",
+    "les anticorps sont présents à des taux très faibles",
+    "ils sont indécelables par l'immunofluorescence ou l'immunoélectrophorèse classiques",
+    "leur présence serait de bon pronostic",
+    "c'est l'examen de référence"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Certaines réactions immuno-enzymatiques paraissent plus sensibles, mais restent réservées aux laboratoires spécialisés."
+  ],
+  [
+   "m",
+   "L'histologie de la cryptococcose :",
+   [
+    "les colorants habituels ne colorent pas la capsule, qui apparaît comme un halo clair autour de la levure",
+    "la méthode de Gomori-Grocott colore les levures en noir, sans visualiser la capsule",
+    "le bleu alcian colore la capsule en bleu, le mucicarmin en rouge",
+    "C. neoformans est la seule levure mucicarmin positive et bleu alcian positive",
+    "la capsule se colore avec tous les colorants"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le cryptocoque se colore en rose pâle à l'hématéine-éosine, et le PAS colore la capsule en rouge."
+  ],
+  [
+   "m",
+   "Le sérotypage et la biologie moléculaire dans la cryptococcose :",
+   [
+    "le sérotypage des souches est réalisé dans un but épidémiologique",
+    "la PCR multiplex amplifie les gènes CAP64 et LAC1, qui codent la protéine de la capsule et la mélanine",
+    "elle permet de différencier les 5 sérotypes A, B, C, D et AD",
+    "en Côte d'Ivoire, les isolats cliniques étaient de sérotype A dans 88 % des cas",
+    "le sérotypage sert au choix du traitement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Plusieurs travaux africains confirment la prédominance du sérotype A, décrit comme le plus prévalent."
+  ],
+  [
+   "m",
+   "Les antifongiques utilisés dans la cryptococcose :",
+   [
+    "l'amphotéricine B désoxycholate est un fongicide de la famille des polyènes",
+    "la 5-fluorocytosine a un spectre limité, par forte résistance innée",
+    "son association à l'amphotéricine B est synergique",
+    "fluconazole, itraconazole et kétoconazole sont des azolés utilisés",
+    "la 5-fluorocytosine s'utilise seule"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La synergie des deux justifie les stratégies combinant leur usage simultané dans la cryptococcose neuro-méningée."
+  ],
+  [
+   "m",
+   "La phase d'induction du traitement de la cryptococcose neuro-méningée (OMS 2018) :",
+   [
+    "elle dure 2 semaines",
+    "elle associe amphotéricine B désoxycholate 1 mg/kg par jour et 5-fluorocytosine 100 mg/kg par jour en 4 prises, pendant une semaine",
+    "elle est suivie de fluconazole 1200 mg par jour pendant une semaine chez l'adulte",
+    "des schémas alternatifs sont recommandés selon la disponibilité des médicaments",
+    "elle dure 8 semaines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ce protocole découle des résultats de l'essai ACTA, qui ont conduit l'OMS à modifier son protocole de 2010."
+  ],
+  [
+   "m",
+   "Les phases de consolidation et de maintenance :",
+   [
+    "la consolidation dure 8 semaines, par fluconazole 800 mg par jour chez l'adulte",
+    "la maintenance, ou prophylaxie secondaire, se fait par fluconazole 200 mg par jour chez l'adulte",
+    "elle est conseillée après la négativation de la culture du liquide céphalorachidien",
+    "elle est maintenue jusqu'à une restauration immunitaire stable, avec des CD4 d'au moins 200 par mm3 à deux contrôles séparés de 6 mois",
+    "la consolidation dure 2 semaines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le patient doit être sous antirétroviraux depuis au moins un an avant d'arrêter l'entretien."
+  ],
+  [
+   "m",
+   "La prévention de la cryptococcose, selon le manuel :",
+   [
+    "la prévention primaire concerne les personnes vivant avec le VIH dont les CD4 sont inférieurs à 200 par microlitre",
+    "un traitement antirétroviral devrait y être institué systématiquement",
+    "la prévention secondaire est le traitement prophylactique des rechutes",
+    "elle repose sur le fluconazole à 200-400 mg par jour chez le sidéen, jusqu'à restauration durable de l'immunité",
+    "aucune prévention n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Mettre toutes les personnes vivant avec le VIH sous antirétroviraux réduira l'incidence de la maladie."
+  ]
+ ]
+}

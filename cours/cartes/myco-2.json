@@ -1,1 +1,903 @@
-{"chap": "myco-2", "src": "Les mycétomes", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "Les mycétomes sont :", ["des tumeurs inflammatoires sous-cutanées polyfistulisées", "d'évolution très lente", "contenant des grains faits de filaments agglomérés", "siégeant surtout au pied", "d'évolution aiguë en quelques jours"], [0, 1, 2, 3], "Tuméfaction + fistules + grains : la triade du mycétome, surtout au pied.", "Définis les mycétomes."], ["m", "Les 2 grands types de mycétomes :", ["mycétomes fongiques : grains de filaments de champignons", "mycétomes actinomycosiques : filaments d'actinomycètes aérobies", "la distinction conditionne le traitement", "les deux répondent au même traitement", "les actinomycosiques sont dus à des parasites"], [0, 1, 2], "Fongique ou actinomycosique : la distinction commande tout le traitement.", "Quels sont les 2 grands types de mycétomes ?"], ["m", "Agents de mycétomes actinomycosiques et couleur des grains :", ["Actinomadura pelletieri : grains rouges", "Actinomadura madurae : grains blancs ou rosés", "Streptomyces somaliensis : grains jaunes", "Nocardia : grains blancs", "Madurella mycetomatis : grains rouges"], [0, 1, 2, 3], "Madurella mycetomatis est un champignon à grains noirs.", "Cite des agents de mycétomes actinomycosiques et la couleur de leurs grains."], ["m", "Agents de mycétomes fongiques :", ["Madurella mycetomatis, le plus fréquent", "Madurella grisea", "Leptosphaeria senegalensis, sur la côte ouest-africaine", "Pyrenochaeta romeroi", "Streptomyces somaliensis"], [0, 1, 2, 3], "Les grains noirs sont fongiques ; Streptomyces est un actinomycète.", "Cite des agents de mycétomes fongiques."], ["m", "La contamination par les agents de mycétome :", ["se fait par inoculation transcutanée", "par piqûre d'épine (acacia)", "par blessure par un outil ou excoriation", "les agents sont des saprophytes du sol", "se fait par inhalation"], [0, 1, 2, 3], "Inoculation transcutanée par un saprophyte du sol.", "Comment se contamine-t-on par les agents des mycétomes ?"], ["m", "Facteurs favorisant les mycétomes :", ["climat à saisons sèche et humide alternées", "marche pieds nus", "profession de cultivateur", "homme jeune de 20 à 30 ans", "femme âgée en milieu urbain"], [0, 1, 2, 3], "Cultivateur jeune, pieds nus, en zone de savane.", "Quels facteurs favorisent les mycétomes ?"], ["m", "Le mycétome fongique du pied :", ["débute par une papule ou un nodule indolore", "s'étend lentement sur des années", "donne une tuméfaction bosselée des deux faces du pied", "est criblé de fistules d'où sortent les grains", "est d'emblée très douloureux"], [0, 1, 2, 3], "Indolore et lent : le malade consulte tard.", "Décris le mycétome fongique du pied."], ["m", "La principale complication des mycétomes :", ["l'atteinte osseuse", "avec douleurs et impotence", "aspect radiologique de géodes en « fromage de gruyère »", "surinfections et extension", "l'atteinte neurologique centrale"], [0, 1, 2, 3], "L'os signe la gravité : géodes en gruyère.", "Quelle est la principale complication des mycétomes ?"], ["m", "Le mycétome actinomycosique, comparé au fongique :", ["est plus inflammatoire", "est plus extensif et douloureux", "a de nombreuses fistules en « pomme d'arrosoir »", "répond mieux au traitement médical", "est de meilleur pronostic chirurgical"], [0, 1, 2, 3], "Plus agressif, mais il répond aux antibiotiques.", "En quoi le mycétome actinomycosique diffère-t-il du mycétome fongique ?"], ["m", "Le diagnostic mycologique d'un mycétome :", ["recueil des grains et du pus", "lavage puis description (taille, couleur, consistance)", "écrasement au microscope", "grains fongiques : filaments larges d'environ 5 µm, avec vésicules", "grains fongiques : filaments très fins de 1 µm"], [0, 1, 2, 3], "Les filaments fins (≈ 1 µm) sont ceux des actinomycètes.", "Comment fait-on le diagnostic mycologique d'un mycétome ?"], ["m", "La culture des grains de mycétome :", ["grains fongiques : Sabouraud + chloramphénicol", "grains fongiques : 30-37 °C, 5 à 8 jours", "grains actinomycosiques : Sabouraud sans antibiotique dans une partie des tubes", "les actinomycètes sont inhibés par les antibiotiques du milieu", "les grains fongiques poussent en 24 heures"], [0, 1, 2, 3], "Toujours ensemencer des tubes sans antibiotique pour les actinomycètes.", "Sur quels milieux cultive-t-on les grains de mycétome ?"], ["m", "Le traitement des mycétomes actinomycosiques :", ["est d'abord médical et prolongé, environ 12 mois", "cotrimoxazole", "dapsone", "sulfadoxine-pyriméthamine", "la chirurgie est le traitement de première intention"], [0, 1, 2, 3], "Médical d'abord ; la chirurgie est le dernier recours.", "Quel est le traitement des mycétomes actinomycosiques ?"], ["m", "Le traitement des mycétomes fongiques :", ["la chirurgie est le traitement de choix", "l'exérèse doit être complète", "elle est souvent mutilante", "les antifongiques (kétoconazole, itraconazole) ont une action limitée", "les antifongiques suffisent le plus souvent"], [0, 1, 2, 3], "Chirurgie d'exérèse : les antifongiques ne font qu'aider.", "Quel est le traitement des mycétomes fongiques ?"], ["m", "La prévention des mycétomes :", ["le port de chaussures en zone d'endémie", "la désinfection des plaies par épines", "la désinfection des plaies par outils", "la vaccination", "la chimioprophylaxie annuelle"], [0, 1, 2], "Chaussures et désinfection des plaies : il n'y a pas de vaccin.", "Comment prévenir les mycétomes ?"]]}
+{
+ "chap": "myco-2",
+ "src": "Les mycétomes · Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 8 : mycétomes",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les mycétomes sont :",
+   [
+    "des tumeurs inflammatoires sous-cutanées polyfistulisées",
+    "d'évolution très lente",
+    "contenant des grains faits de filaments agglomérés",
+    "siégeant surtout au pied",
+    "d'évolution aiguë en quelques jours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Tuméfaction + fistules + grains : la triade du mycétome, surtout au pied.",
+   "Définis les mycétomes."
+  ],
+  [
+   "m",
+   "Les 2 grands types de mycétomes :",
+   [
+    "mycétomes fongiques : grains de filaments de champignons",
+    "mycétomes actinomycosiques : filaments d'actinomycètes aérobies",
+    "la distinction conditionne le traitement",
+    "les deux répondent au même traitement",
+    "les actinomycosiques sont dus à des parasites"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Fongique ou actinomycosique : la distinction commande tout le traitement.",
+   "Quels sont les 2 grands types de mycétomes ?"
+  ],
+  [
+   "m",
+   "Agents de mycétomes actinomycosiques et couleur des grains :",
+   [
+    "Actinomadura pelletieri : grains rouges",
+    "Actinomadura madurae : grains blancs ou rosés",
+    "Streptomyces somaliensis : grains jaunes",
+    "Nocardia : grains blancs",
+    "Madurella mycetomatis : grains rouges"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Madurella mycetomatis est un champignon à grains noirs.",
+   "Cite des agents de mycétomes actinomycosiques et la couleur de leurs grains."
+  ],
+  [
+   "m",
+   "Agents de mycétomes fongiques :",
+   [
+    "Madurella mycetomatis, le plus fréquent",
+    "Madurella grisea",
+    "Leptosphaeria senegalensis, sur la côte ouest-africaine",
+    "Pyrenochaeta romeroi",
+    "Streptomyces somaliensis"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les grains noirs sont fongiques ; Streptomyces est un actinomycète.",
+   "Cite des agents de mycétomes fongiques."
+  ],
+  [
+   "m",
+   "La contamination par les agents de mycétome :",
+   [
+    "se fait par inoculation transcutanée",
+    "par piqûre d'épine (acacia)",
+    "par blessure par un outil ou excoriation",
+    "les agents sont des saprophytes du sol",
+    "se fait par inhalation"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Inoculation transcutanée par un saprophyte du sol.",
+   "Comment se contamine-t-on par les agents des mycétomes ?"
+  ],
+  [
+   "m",
+   "Facteurs favorisant les mycétomes :",
+   [
+    "climat à saisons sèche et humide alternées",
+    "marche pieds nus",
+    "profession de cultivateur",
+    "homme jeune de 20 à 30 ans",
+    "femme âgée en milieu urbain"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cultivateur jeune, pieds nus, en zone de savane.",
+   "Quels facteurs favorisent les mycétomes ?"
+  ],
+  [
+   "m",
+   "Le mycétome fongique du pied :",
+   [
+    "débute par une papule ou un nodule indolore",
+    "s'étend lentement sur des années",
+    "donne une tuméfaction bosselée des deux faces du pied",
+    "est criblé de fistules d'où sortent les grains",
+    "est d'emblée très douloureux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Indolore et lent : le malade consulte tard.",
+   "Décris le mycétome fongique du pied."
+  ],
+  [
+   "m",
+   "La principale complication des mycétomes :",
+   [
+    "l'atteinte osseuse",
+    "avec douleurs et impotence",
+    "aspect radiologique de géodes en « fromage de gruyère »",
+    "surinfections et extension",
+    "l'atteinte neurologique centrale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'os signe la gravité : géodes en gruyère.",
+   "Quelle est la principale complication des mycétomes ?"
+  ],
+  [
+   "m",
+   "Le mycétome actinomycosique, comparé au fongique :",
+   [
+    "est plus inflammatoire",
+    "est plus extensif et douloureux",
+    "a de nombreuses fistules en « pomme d'arrosoir »",
+    "répond mieux au traitement médical",
+    "est de meilleur pronostic chirurgical"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Plus agressif, mais il répond aux antibiotiques.",
+   "En quoi le mycétome actinomycosique diffère-t-il du mycétome fongique ?"
+  ],
+  [
+   "m",
+   "Le diagnostic mycologique d'un mycétome :",
+   [
+    "recueil des grains et du pus",
+    "lavage puis description (taille, couleur, consistance)",
+    "écrasement au microscope",
+    "grains fongiques : filaments larges d'environ 5 µm, avec vésicules",
+    "grains fongiques : filaments très fins de 1 µm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les filaments fins (≈ 1 µm) sont ceux des actinomycètes.",
+   "Comment fait-on le diagnostic mycologique d'un mycétome ?"
+  ],
+  [
+   "m",
+   "La culture des grains de mycétome :",
+   [
+    "grains fongiques : Sabouraud + chloramphénicol",
+    "grains fongiques : 30-37 °C, 5 à 8 jours",
+    "grains actinomycosiques : Sabouraud sans antibiotique dans une partie des tubes",
+    "les actinomycètes sont inhibés par les antibiotiques du milieu",
+    "les grains fongiques poussent en 24 heures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Toujours ensemencer des tubes sans antibiotique pour les actinomycètes.",
+   "Sur quels milieux cultive-t-on les grains de mycétome ?"
+  ],
+  [
+   "m",
+   "Le traitement des mycétomes actinomycosiques :",
+   [
+    "est d'abord médical et prolongé, environ 12 mois",
+    "cotrimoxazole",
+    "dapsone",
+    "sulfadoxine-pyriméthamine",
+    "la chirurgie est le traitement de première intention"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Médical d'abord ; la chirurgie est le dernier recours.",
+   "Quel est le traitement des mycétomes actinomycosiques ?"
+  ],
+  [
+   "m",
+   "Le traitement des mycétomes fongiques :",
+   [
+    "la chirurgie est le traitement de choix",
+    "l'exérèse doit être complète",
+    "elle est souvent mutilante",
+    "les antifongiques (kétoconazole, itraconazole) ont une action limitée",
+    "les antifongiques suffisent le plus souvent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chirurgie d'exérèse : les antifongiques ne font qu'aider.",
+   "Quel est le traitement des mycétomes fongiques ?"
+  ],
+  [
+   "m",
+   "La prévention des mycétomes :",
+   [
+    "le port de chaussures en zone d'endémie",
+    "la désinfection des plaies par épines",
+    "la désinfection des plaies par outils",
+    "la vaccination",
+    "la chimioprophylaxie annuelle"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Chaussures et désinfection des plaies : il n'y a pas de vaccin.",
+   "Comment prévenir les mycétomes ?"
+  ],
+  [
+   "m",
+   "La définition de Barquisimento des mycétomes :",
+   [
+    "c'est tout processus pathologique au cours duquel des agents d'origine exogène produisent des grains parasitaires",
+    "ces agents sont fongiques ou actinomycosiques",
+    "elle a l'avantage d'inclure les formes pseudokystiques non fistulisées",
+    "le terme exogène exclut l'actinomycose vraie, où Actinomyces israelii est d'origine endogène",
+    "elle exclut les formes non fistulisées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les définitions purement cliniques, avec pseudotumeur polyfistulisée, laissent de côté les formes kystiques fermées."
+  ],
+  [
+   "m",
+   "Les grains du mycétome :",
+   [
+    "ils font partie de la définition de la maladie",
+    "ils sont constitués de filaments enchevêtrés, de morphologie complexe",
+    "ils résultent d'une interaction hôte-parasite",
+    "une partie est éliminée par les fistules, une autre détruite par la réaction tissulaire",
+    "ce sont de simples débris cellulaires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une troisième partie migre et ensemence les tissus voisins ou distants, par voie lymphatique."
+  ],
+  [
+   "m",
+   "L'histoire des mycétomes :",
+   [
+    "Gill décrit la tumeur à Madura, en Inde, en 1842",
+    "Collebrook lui donne en 1846 le nom de pied de Madura, encore utilisé aujourd'hui",
+    "Van Dyke Carter crée le terme de mycétome en 1860 et démontre une étiologie fongique",
+    "Le Dantec décrit le premier cas africain au Sénégal en 1894",
+    "la maladie a été décrite au XXe siècle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le Dantec soupçonnait déjà l'importance du climat dans la répartition de la maladie."
+  ],
+  [
+   "m",
+   "Les mycétomes comme maladie tropicale négligée :",
+   [
+    "on ne dispose pas de données précises sur leur incidence et leur prévalence",
+    "une enquête de 2013 a indiqué un total de 8763 cas",
+    "l'OMS les a reconnus comme maladie tropicale négligée en 2016",
+    "ils ont des conséquences médicales, sanitaires et socio-économiques lourdes",
+    "leur prévalence est bien connue"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Distinguer actinomycétomes et eumycétomes est capital, car leurs traitements sont radicalement différents."
+  ],
+  [
+   "m",
+   "Les agents de mycétomes au Sénégal :",
+   [
+    "une étude de 2011 a montré que les agents étaient fongiques dans 70,3 % des cas",
+    "Madurella mycetomatis et Actinomadura pelletieri étaient les principaux agents identifiés",
+    "les mycétomes à grains noirs ont été retrouvés plutôt dans le Nord du pays",
+    "les grains rouges étaient localisés au centre du pays",
+    "les agents sont surtout actinomycosiques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "M. mycetomatis, A. pelletieri et A. madurae totalisent 89 cas sur 109, soit 81,6 %."
+  ],
+  [
+   "m",
+   "Les pseudomycétomes à dermatophytes :",
+   [
+    "certains auteurs préfèrent ce terme, car l'agent n'est pas d'origine exogène",
+    "ils n'ont été observés que chez le sujet noir, en Afrique ou aux Caraïbes",
+    "ils réalisent des tumeurs limitées du cuir chevelu, rarement fistulisées",
+    "l'évolution est très lente et il n'y a pas d'envahissement osseux",
+    "ils sont d'origine exogène"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les espèces isolées sont diverses : Microsporum canis, M. langeronii, Trichophyton soudanense, T. schoenleinii."
+  ],
+  [
+   "m",
+   "Les grains noirs des mycétomes fongiques :",
+   [
+    "Madurella mycetomatis donne des grains de 0,5 à 5 mm, mous à durs",
+    "Madurella grisea donne des grains de 0,3 à 1 mm, mous à fermes",
+    "Falciformispora senegalensis donne des grains de 0,5 à 1 mm",
+    "les grains noirs orientent vers une étiologie fongique",
+    "les grains noirs sont actinomycosiques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Leptosphaeria senegalensis et L. tompkinsii ont été renommés Falciformispora senegalensis et F. tompkinsii."
+  ],
+  [
+   "m",
+   "Les grains des agents actinomycosiques :",
+   [
+    "Actinomadura pelletieri donne des grains rouges de 0,3 à 0,5 mm",
+    "Actinomadura madurae donne des grains blancs de 0,5 à 10 mm, mous",
+    "Streptomyces somaliensis donne des grains jaunes de 0,5 à 2 mm, très durs",
+    "Nocardia brasiliensis donne des grains microscopiques de 50 à 150 µm",
+    "tous leurs grains sont noirs"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les grains de Nocardia, microscopiques, ne se voient pas à l'œil nu : il faut le microscope."
+  ],
+  [
+   "m",
+   "Les aspects macroscopiques des lésions de mycétome :",
+   [
+    "des zones granulomateuses à centre purulent, entourées d'une coque fibreuse épaisse",
+    "des fistules font communiquer les zones nécrosées avec la surface",
+    "les grains siègent dans la partie dermo-hypodermique des fistules",
+    "l'hypoderme est remanié par la nécrose et la fibrose, d'où l'aspect pseudotumoral",
+    "les lésions sont superficielles et sèches"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les lésions vasculaires les plus fréquentes sont une hypertrophie de la tunique moyenne et une fibrose de l'intima."
+  ],
+  [
+   "m",
+   "L'atteinte osseuse dans le mycétome :",
+   [
+    "les collections s'étendent de proche en proche jusqu'à l'aponévrose",
+    "il peut y avoir envahissement du muscle, érosion des tendons et sclérose des nerfs",
+    "les os sont attaqués de l'extérieur, à l'inverse des ostéomyélites bactériennes",
+    "une activité ostéoclastique donne des géodes dont la taille est proportionnelle à celle du grain",
+    "les os sont attaqués de l'intérieur"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La construction osseuse se faisant simultanément est ostéoblastique : destruction et construction coexistent."
+  ],
+  [
+   "m",
+   "La lésion microscopique élémentaire du mycétome :",
+   [
+    "c'est un granulome",
+    "une gangue de polynucléaires neutrophiles entoure le grain",
+    "elle est entourée d'un anneau d'histiocytes souvent disposés en palissades",
+    "la partie la plus externe est constituée d'une fibrose épaisse",
+    "c'est une nécrose caséeuse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les réactions à cellules géantes s'observent surtout quand les grains comportent un ciment matriciel."
+  ],
+  [
+   "m",
+   "Les trois types de réaction tissulaire autour des grains de M. mycetomatis :",
+   [
+    "le type I : adhérence de neutrophiles au grain, fragmentation et destruction des filaments",
+    "le type II : élimination des fragments et des neutrophiles morts par les macrophages et les cellules géantes",
+    "le type III : granulome épithélioïde avec cellules géantes de type Langerhans",
+    "les trois types coexistent à des degrés divers dans une même lésion",
+    "un seul type existe par lésion"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cela explique les améliorations partielles spontanées, mais on ne connaît pas de guérison totale spontanée."
+  ],
+  [
+   "m",
+   "L'habitat des agents de mycétome :",
+   [
+    "la plupart ont été isolés du sol ou de plantes des zones d'endémie",
+    "Ségretain et Mariat ont montré au Sénégal que F. senegalensis et F. tompkinsii se trouvent sur des épines sèches d'acacia",
+    "ces épines étaient souillées de boue lors des crues annuelles du fleuve Sénégal",
+    "M. mycetomatis était associé aux termitières",
+    "ils vivent chez l'animal"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ces champignons n'étaient pas isolés d'épines vertes et jeunes : c'est l'épine sèche qui inocule."
+  ],
+  [
+   "m",
+   "Les circonstances d'inoculation des mycétomes :",
+   [
+    "les agents sont introduits par des traumatismes avec des épines, échardes ou fragments végétaux",
+    "les épineux constituent la flore majoritaire des régions d'endémie",
+    "cela explique la fréquence des atteintes du pied chez ceux qui marchent pieds nus ou en sandalettes",
+    "le coupage et le ramassage du bois de chauffe sont des facteurs de risque des mycétomes de la main",
+    "la contamination est aérienne"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Au Mexique, où les localisations thoraciques font un quart des cas, on invoque le portage de fagots sur le dos."
+  ],
+  [
+   "m",
+   "La bande des mycétomes :",
+   [
+    "la zone d'endémie se trouve dans les régions tropicales de l'hémisphère nord, de part et d'autre du 15e parallèle",
+    "les principaux foyers sont l'Inde, la péninsule arabique, l'Afrique sahélienne et le Mexique",
+    "les zones endémiques ont une pluviométrie annuelle généralement inférieure à 1000 mm",
+    "elles ont une courte saison des pluies, une longue saison sèche et une flore dominée par les épineux",
+    "la maladie est cosmopolite et uniforme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'Afrique sahélienne concernée : Sénégal, Mauritanie, Mali, Niger, Burkina Faso, Tchad, Soudan, Djibouti."
+  ],
+  [
+   "m",
+   "La répartition des agents selon la pluviométrie en Afrique :",
+   [
+    "Streptomyces somaliensis s'observe dans les régions désertiques",
+    "Madurella mycetomatis s'observe préférentiellement entre les isohyètes 250 et 500 mm",
+    "Actinomadura pelletieri s'observe dans les régions les plus humides de la zone endémique",
+    "Scedosporium apiospermum a été isolé dans des zones plus humides, Côte d'Ivoire ou RDC",
+    "tous les agents ont la même répartition"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Connaître la pluviométrie de la région, c'est déjà deviner l'agent en cause."
+  ],
+  [
+   "m",
+   "La prédominance masculine des mycétomes :",
+   [
+    "elle est marquée : 79,7 % d'hommes au Mexique, 82,5 % au Sénégal",
+    "une différence dans le mode de vie ne semble pas en cause",
+    "dans les pays d'endémie, les femmes participent aux travaux agricoles et sont autant exposées",
+    "un facteur hormonal est le plus souvent invoqué",
+    "les deux sexes sont également atteints"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Avant la puberté, il y a autant de garçons que de filles affectés : voilà l'argument pour le facteur hormonal."
+  ],
+  [
+   "m",
+   "Les circonstances du diagnostic de mycétome :",
+   [
+    "après une incubation de quelques mois à plusieurs années apparaît un petit nodule",
+    "la lésion initiale passe souvent inaperçue, le sujet se blessant sans y prêter attention",
+    "la première consultation est souvent retardée de plusieurs années",
+    "les patients sont des ruraux adultes",
+    "le début est bruyant et immédiat"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le pied est atteint dans 70 à 80 % des cas, réalisant dans les formes avancées le classique pied de Madura."
+  ],
+  [
+   "m",
+   "Le signe pathognomonique du mycétome :",
+   [
+    "une tuméfaction polyfistulisée est très évocatrice de la maladie",
+    "elle devient pathognomonique si l'on constate l'émission de pus contenant des grains visibles à l'œil nu",
+    "parfois les grains ne se voient qu'au microscope, du fait de leur petite taille",
+    "parfois les fistules ne sont pas productives au moment de l'examen",
+    "aucun signe n'est évocateur"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les formes non fistulisées, à type de nodule, ne sont diagnostiquées que par l'examen anatomopathologique."
+  ],
+  [
+   "m",
+   "Les complications des mycétomes :",
+   [
+    "la principale est l'atteinte osseuse, à l'origine de douleurs, surtout au pied et à la main",
+    "dans les cas évolués, l'atteinte du pied peut entraîner une impotence fonctionnelle",
+    "on peut avoir des métastases ganglionnaires",
+    "les localisations à la tête et au cou donnent des envahissements et des compressions",
+    "il n'y a pas de complication"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les surinfections bactériennes complètent la liste. Les actinomycétomes sont plus inflammatoires et d'évolution plus rapide."
+  ],
+  [
+   "m",
+   "Les prélèvements dans le mycétome :",
+   [
+    "certaines espèces émettent fréquemment de nombreux grains par les fistules, comme M. mycetomatis et A. pelletieri",
+    "avec A. madurae, les grains sont rares et les fistules longtemps sèches",
+    "les grains sont recueillis au vaccinostyle ou au scalpel",
+    "il faut en recueillir un maximum, pour augmenter les chances d'obtenir une culture positive",
+    "un seul grain suffit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les grains sont faits de filaments morts en majorité : beaucoup ne pousseront pas, d'où la nécessité d'en recueillir beaucoup."
+  ],
+  [
+   "m",
+   "La technique de prélèvement des lésions polyfistulisées :",
+   [
+    "si la fistule est ouverte, un simple écouvillonnage prélève les grains, souvent avec du pus ou du sang",
+    "le prélèvement est mis dans un tube d'eau physiologique stérile",
+    "si la fistule est fermée, on l'ouvre d'abord au vaccinostyle ou à la lame de bistouri",
+    "quand l'émission de grains n'est pas abondante, il faut exercer des pressions au bord des fistules",
+    "le prélèvement se fait à l'aiguille fine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La biopsie est partagée : une pièce en eau physiologique pour la mycologie, une autre fixée au formol pour l'anatomopathologie."
+  ],
+  [
+   "m",
+   "Le prélèvement des mycétomes du cuir chevelu :",
+   [
+    "en plus des grains, il faut prélever le cuir chevelu à la recherche d'une teigne sous-jacente",
+    "il faut faire un examen à la lumière de Wood",
+    "il faut gratter le cuir chevelu pour recueillir squames et débris de cheveux",
+    "il faut faire un écouvillonnage",
+    "seuls les grains sont prélevés"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une teigne associée est parfois notée dans ces formes particulières."
+  ],
+  [
+   "m",
+   "Les milieux de culture dans le mycétome :",
+   [
+    "les grains sont déposés un par un, à 2 cm de distance, dans des milieux en tube",
+    "sur Sabouraud-antibiotiques sans actidione s'ils sont fongiques",
+    "sur Sabouraud sans antibiotiques ou milieu de Löwenstein s'ils sont actinomycosiques",
+    "devant un grain blanc ou jaune, où l'on hésite entre champignon et bactérie, les deux types de milieu sont ensemencés",
+    "un seul milieu suffit toujours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les tubes sont mis à 27-30 °C et à 37 °C, certains agents poussant mieux à l'une ou l'autre température."
+  ],
+  [
+   "m",
+   "Les délais de culture dans le mycétome :",
+   [
+    "les grains noirs des espèces fongiques les plus communes ont une pousse lente",
+    "leurs cultures ne débutent qu'au bout de deux semaines en moyenne",
+    "les cultures sont généralement plus rapides pour les espèces fongiques à grains blancs",
+    "des repiquages sur milieux pauvres, malt ou pomme de terre-carotte, sont souvent nécessaires pour obtenir les fructifications",
+    "les cultures poussent en 48 heures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le diagnostic d'espèce d'un mycétome fongique est long et difficile, et demande l'avis d'un laboratoire spécialisé."
+  ],
+  [
+   "m",
+   "Le diagnostic en zone d'endémie :",
+   [
+    "les possibilités diagnostiques y sont limitées et le diagnostic d'espèce est rarement fait",
+    "on se base alors sur la couleur des grains et leur aspect à l'examen direct",
+    "cela permet de distinguer actinomycètes et champignons en l'absence d'anatomopathologie",
+    "pour les actinomycètes, on étudie les caractères biochimiques pour différencier les espèces",
+    "le diagnostic d'espèce est toujours fait"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les filaments des Nocardia sont partiellement acido-résistants : c'est un caractère de reconnaissance."
+  ],
+  [
+   "m",
+   "Le diagnostic moléculaire des mycétomes :",
+   [
+    "il s'appuie sur l'amplification de l'ADN codant pour les régions ITS des gènes des ARN ribosomaux",
+    "il a surtout été appliqué aux agents à grains noirs",
+    "il a permis de différencier M. mycetomatis de M. grisea",
+    "il a notablement modifié la taxonomie des champignons responsables",
+    "il n'existe pas de diagnostic moléculaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est la biologie moléculaire qui a repositionné M. mycetomatis dans l'ordre des ascomycètes."
+  ],
+  [
+   "m",
+   "L'intérêt de la sérologie dans les mycétomes :",
+   [
+    "elle permettrait le diagnostic des formes cliniques sans émission de grains",
+    "elle pourrait préciser l'espèce causale quand les cultures sont négatives",
+    "elle sert à la surveillance après traitement, la guérison étant difficile à affirmer",
+    "la disparition des anticorps est un bon critère de guérison, leur remontée plaide pour une reprise",
+    "elle n'a aucun intérêt"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le risque de récidive après traitement dépasse 50 % des cas dans les mycétomes fongiques."
+  ],
+  [
+   "m",
+   "La radiographie dans le mycétome :",
+   [
+    "elle doit être systématique devant tout mycétome",
+    "il n'y a pas de parallélisme entre l'aspect clinique et les lésions sous-jacentes",
+    "les actinomycètes sont plus ostéophiles que les agents fongiques",
+    "les lacunes sont proportionnelles à la taille du grain",
+    "elle est inutile"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La fonte osseuse frappe préférentiellement la base des métatarsiens et les os courts du tarse ; les fractures pathologiques sont exceptionnelles."
+  ],
+  [
+   "m",
+   "L'échographie dans le mycétome :",
+   [
+    "elle est particulièrement adaptée aux pays de la zone endémique",
+    "elle montre de multiples cavités aux parois épaisses sans renforcement acoustique",
+    "elle permet de distinguer les actinomycétomes des mycétomes fongiques",
+    "les grains fongiques noirs donnent de nombreux échos pointus, brillants, hyperréflectifs",
+    "elle ne distingue pas les deux types"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est en cas de tuméfaction non fistulisée qu'elle est la plus performante, et elle fait un bilan précis d'extension."
+  ],
+  [
+   "m",
+   "La tomodensitométrie et l'IRM dans le mycétome :",
+   [
+    "la tomodensitométrie est la méthode de choix pour détecter les lésions débutantes du pied",
+    "elle est intéressante pour l'exploration des parties molles",
+    "l'IRM l'est également",
+    "toutes deux permettent un bilan précis de l'extension",
+    "elles n'ont pas d'indication"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En dehors du pied et de la main, les atteintes osseuses sont exceptionnelles."
+  ],
+  [
+   "m",
+   "Les buts du traitement du mycétome :",
+   [
+    "éliminer les agents infectieux responsables",
+    "réparer les dégâts tissulaires et prévenir la reprise du processus",
+    "garder le potentiel fonctionnel du patient tout en pratiquant une exérèse large",
+    "prendre en charge la douleur",
+    "le traitement est seulement palliatif"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Exérèse large pour éviter la reprise, mais fonction préservée : c'est tout l'équilibre du geste."
+  ],
+  [
+   "m",
+   "Le traitement médical des eumycétomes :",
+   [
+    "les meilleurs résultats ont été obtenus avec le kétoconazole dans les mycétomes à M. mycetomatis",
+    "sur 50 patients traités à 400 mg par jour, 72 % ont guéri ou se sont nettement améliorés",
+    "l'itraconazole à 400 mg par jour pendant 7 à 12 mois donne aussi guérisons et rémissions",
+    "les imidazolés semblent moins efficaces dans les mycétomes à grains blancs, en particulier à P. boydii",
+    "les antifongiques sont toujours efficaces"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'amélioration se juge sur la fermeture des fistules et la diminution de la tuméfaction. Terbinafine et voriconazole sont en cours d'évaluation."
+  ],
+  [
+   "m",
+   "La place de la chirurgie dans les mycétomes fongiques :",
+   [
+    "elle garde une grande place, du fait du résultat très inconstant des antifongiques",
+    "leur coût prohibitif pour un traitement prolongé les rend peu accessibles aux populations rurales",
+    "le but est une exérèse complète des lésions : c'est une véritable chirurgie carcinologique",
+    "laisser quelques grains en place entraîne inéluctablement une reprise du processus",
+    "la chirurgie n'a pas de place"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les mycétomes vus précocement ou les formes kystiques peuvent bénéficier d'une biopsie-exérèse, mais ne font que 30 % des cas."
+  ],
+  [
+   "m",
+   "Les gestes chirurgicaux selon la localisation :",
+   [
+    "l'amputation est limitée lorsque l'atteinte se limite à l'orteil",
+    "pour l'avant-pied, des interventions conservatrices permettent de garder un appui, comme l'amputation ostéoplastique de l'arrière-pied de Bèzes",
+    "les amputations de jambe ou de cuisse sont rarement indiquées, l'atteinte étant surtout superficielle",
+    "à la main, l'important est de conserver la pince pouce-index",
+    "l'amputation est toujours la seule option"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un traitement de 2 mois par kétoconazole avant l'intervention fait diminuer de façon significative le risque de récidive."
+  ]
+ ]
+}

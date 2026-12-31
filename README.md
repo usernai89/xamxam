@@ -1,3 +1,12 @@
+## v179 — mycétomes et cryptococcose du manuel SoAP (tome 2)
+
+Début de la mycologie du tome 2, ajoutée aux cartes qui venaient déjà de tes cours.
+
+- **Mycétomes** (ch. 8) : 35 QCM de plus, soit 49 — la définition de Barquisimento, les grains noirs, blancs, rouges et jaunes et leur agent, la bande des mycétomes de part et d'autre du 15e parallèle, l'os attaqué de l'extérieur, l'échographie qui distingue actinomycétome et eumycétome, et la chirurgie carcinologique.
+- **Cryptococcose** (ch. 3) : 36 QCM de plus, soit 49 — le jabot du pigeon, la capsule au glucuronoxylomannane, l'encre de Chine et son auréole blanche, *C. gattii* qui frappe l'immunocompétent, la seule levure mucicarmin et bleu alcian positive, et le protocole OMS 2018 en trois phases.
+
+129 paquets, 2979 cartes.
+
 ## v178 — la parasitologie du tome 1 est terminée
 
 Les six derniers chapitres, et la parasitologie du manuel SoAP est bouclée : les 24 leçons du semestre ont toutes leurs QCM, 957 en tout.
