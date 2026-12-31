@@ -1,3 +1,14 @@
+## v173 — une copie ailleurs que dans le même tiroir
+
+Le filet de v170 gardait la copie de secours au même endroit que la sauvegarde. Quand un téléphone manque de place, c'est justement ce tiroir-là (le localStorage) qu'il vide en premier — la copie partait avec le reste.
+
+Maintenant, la même copie est aussi rangée dans l'autre réserve du navigateur, qui tient bien plus longtemps. Si tout a disparu au démarrage, XamXam va l'y chercher et propose, en un bouton : « XamXam a retrouvé une copie de tes données du 31 déc. : 18 cartes. Touche ici pour les remettre. »
+
+Deux pièges évités au passage, trouvés en testant une purge complète :
+
+- au premier démarrage après la purge, l'appli écrivait une sauvegarde vide et **écrasait** la bonne copie. Désormais, une appli vide ne recopie rien.
+- pendant la restauration, l'appli réécrivait son état par-dessus la copie qu'elle venait de poser, en quittant la page pour se recharger. Plus rien n'écrit tant que la restauration n'est pas terminée.
+
 ## v172 — les QCM de botanique expliqués
 
 Les 52 QCM du TD de botanique ne disaient plus seulement « réponse du corrigé officiel » : chacun explique maintenant pourquoi, et pourquoi les autres propositions sont fausses. Les terpènes par leur nombre de carbones, les alcaloïdes et leurs caractères, les désinences de la nomenclature (aceae, oideae, ales), les découpes du limbe (pennatifide 2/4, pennatipartite 3/4, pennatiséquée 4/4), les fruits secs et charnus, les plans floraux, les plantes à drogues et les associations molécule-plante.

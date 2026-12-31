@@ -2136,8 +2136,8 @@ function lsSet(k,v){ try{ localStorage.setItem(k,v); return true; }catch{ return
 let toastTimer, toastUndo=null; // « Annuler » dans le message du bas
 function appUrl(){ try{ return new URL('./', location.href).href; }catch{ return location.href; } }
 async function copyLink(t){ try{ await navigator.clipboard.writeText(t); toast('Lien copié : '+t, 3600); }catch{ window.prompt('Copie ce lien :', t); } }
-function toast(msg, ms=2600, undo){ const t=$('#toast'); t.textContent=msg; toastUndo=typeof undo==='function'?undo:null; t.classList.toggle('has-act', !!toastUndo);
-  if(toastUndo){ const b=document.createElement('button'); b.type='button'; b.className='toast-undo'; b.dataset.act='toast-undo'; b.textContent='Annuler'; t.appendChild(b); ms=Math.max(ms,5000); }
+function toast(msg, ms=2600, undo, lab){ const t=$('#toast'); t.textContent=msg; toastUndo=typeof undo==='function'?undo:null; t.classList.toggle('has-act', !!toastUndo);
+  if(toastUndo){ const b=document.createElement('button'); b.type='button'; b.className='toast-undo'; b.dataset.act='toast-undo'; b.textContent=lab||'Annuler'; t.appendChild(b); ms=Math.max(ms,5000); }
   t.hidden=false; clearTimeout(toastTimer); toastTimer=setTimeout(()=>{ t.hidden=true; toastUndo=null; }, ms); }
 async function copyText(text, fallbackEl){
   try{ await navigator.clipboard.writeText(text); toast('Copié'); }
@@ -2323,8 +2323,44 @@ function bakSave(){ // une copie toutes les demi-heures : au pire tu perds une d
   try{
     if(now()-(+(lsGet('xamxam.bakT')||0)) < 30*MIN) return;
     const cur=lsGet(LS_KEY); if(!cur || cur.length<40) return; // rien d'utile à copier
+    if(sVide()) return; // appli vide : surtout ne pas écraser une copie qui, elle, a tes données
     if(lsSet(LS_BAK, cur)) lsSet('xamxam.bakT', String(now()));
     else { try{ localStorage.removeItem(LS_BAK); localStorage.removeItem('xamxam.bakT'); }catch{} } // plus de place : le filet saute avant les révisions
+    idbSave(cur); // et une copie ailleurs que dans le même tiroir : elle survit à un nettoyage du navigateur
+  }catch{}
+}
+// Deuxième filet : la même copie, rangée dans l'autre réserve du navigateur. Quand le téléphone manque de
+// place, c'est le petit tiroir (localStorage) qu'il vide en premier : cette réserve-là tient plus longtemps.
+const IDB_N='xamxam', IDB_S='sav';
+function idbOpen(){ return new Promise(r=>{ try{ if(!indexedDB) return r(null);
+  const q=indexedDB.open(IDB_N, 1);
+  q.onupgradeneeded=()=>{ try{ q.result.createObjectStore(IDB_S); }catch{} };
+  q.onsuccess=()=>r(q.result); q.onerror=()=>r(null); q.onblocked=()=>r(null);
+}catch{ r(null); } }); }
+async function idbSave(raw){ try{ const db=await idbOpen(); if(!db) return false;
+  return await new Promise(r=>{ try{ const t=db.transaction(IDB_S,'readwrite');
+    t.objectStore(IDB_S).put({t:now(), raw:String(raw)}, 'v1');
+    t.oncomplete=()=>r(true); t.onerror=()=>r(false); t.onabort=()=>r(false);
+  }catch{ r(false); } }); }catch{ return false; } }
+async function idbLoad(){ try{ const db=await idbOpen(); if(!db) return null;
+  return await new Promise(r=>{ try{ const q=db.transaction(IDB_S,'readonly').objectStore(IDB_S).get('v1');
+    q.onsuccess=()=>r(q.result||null); q.onerror=()=>r(null);
+  }catch{ r(null); } }); }catch{ return null; } }
+function sVide(){ // l'appli n'a vraiment rien : ni carte, ni note, ni leçon commencée
+  try{ return !Object.keys(S.cards||{}).length && !Object.keys(S.notes||{}).length && !Object.keys(S.progress||{}).length; }catch{ return false; }
+}
+async function idbRescue(){ // au démarrage, si tout a disparu, on va voir dans l'autre réserve avant de repartir de zéro
+  try{
+    if(!sVide() || lsGet(LS_BAD)) return;                       // il reste quelque chose : on ne touche à rien
+    const bk=lsGet(LS_BAK);                                      // une copie de secours locale qui a des données ? loadLocal s'en charge
+    if(bk){ try{ const o=JSON.parse(bk); if(Object.keys(o.cards||{}).length || Object.keys(o.progress||{}).length) return; }catch{} }
+    const d=await idbLoad(); if(!d || !d.raw || d.raw.length<40) return;
+    let o=null; try{ o=JSON.parse(d.raw); }catch{ return; }
+    if(!o || (!Object.keys(o.cards||{}).length && !Object.keys(o.progress||{}).length)) return; // copie vide : rien à retrouver
+    const q=Object.keys(o.cards||{}).length, j=d.t?fmtShort(new Date(d.t)):'';
+    toast('XamXam a retrouvé une copie de tes données'+(j?' du '+j:'')+'\u00a0: '+plural(q,'carte')+'. Touche ici pour les remettre.', 14000, ()=>{
+      try{ NOSAVE=true; if(lsSet(LS_KEY, d.raw)) location.reload(); else { NOSAVE=false; toast("Pas assez de place pour les remettre : libère de l'espace sur ton téléphone, puis réessaie.", 7000); } }catch{ NOSAVE=false; }
+    }, 'Remettre');
   }catch{}
 }
 // Passage au style « Cahier » : une seule fois (les anciens thèmes restent dans Moi → Apparence).
@@ -2334,7 +2370,9 @@ function migratePrefs(){ const p=S.prefs; if(!p.level && (Object.keys(S.progress
   delete p.exo; for(const c of Object.values(S.cards||{})) if(c&&c.eng){ delete S.cards[c.id]; S.trash[c.id]=now(); } } // exercices de calcul et anglais médical retirés : leurs données partent aussi
 let localTimer, FULL_SAID=false; // on ne prévient qu'une fois par session que la mémoire est pleine
 function saveLocal(){ clearTimeout(localTimer); localTimer=setTimeout(writeLocal, 250); }
+let NOSAVE=false; // le temps de remettre une copie : plus rien ne doit réécrire par-dessus
 function writeLocal(){
+  if(NOSAVE) return; // une restauration est en cours : on ne recouvre pas la copie qu'on vient de poser
   const d={cards:Object.values(S.cards).some(c=>c&&c.tmp)?Object.fromEntries(Object.entries(S.cards).filter(([,c])=>!(c&&c.tmp))):S.cards, progress:S.progress, notes:S.notes, custom:S.custom, stats:S.stats, prefs:S.prefs, trash:S.trash, docs:S.docs, exams:S.exams, internat:S.internat, fsync:S.fsync};
   if(!lsSet(LS_KEY, JSON.stringify(d))){ // plus de place : on allège par étapes, les cartes et la progression passent avant tout
     const light={...d, cards:Object.fromEntries(Object.entries(d.cards).map(([k,c])=>[k, c.img?{...c, img:'', imgCloud:true}:c]))}; // 1. les images des cartes restent dans la sauvegarde en ligne
@@ -2857,7 +2895,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 172; // à changer avec VERSION dans sw.js
+const APP_VER = 173; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -12090,6 +12128,7 @@ if(PWA){
   // Aller-retour avec Claude : à ton retour, sa réponse copiée s'ajoute toute seule (si tu as autorisé XamXam à lire ta copie)
   try{ const w=JSON.parse(lsGet('xamxam.aiw')||'null'); if(w && AIF[w.k] && now()-w.t<3*HOUR) UI.aiw=w; }catch{}
   aiPerm(); window.addEventListener('focus', ()=>setTimeout(()=>aiAuto(0), 300)); // sans le 0, le minuteur passait son propre numéro : les réessais ne partaient jamais
+  setTimeout(idbRescue, 2200); // tout a disparu ? on va voir dans l'autre réserve du navigateur avant de repartir de zéro
   document.addEventListener('toggle', e=>{ const x=e.target; if(x && x.classList && x.classList.contains('ai-man')) UI.aiMan=x.open?x.dataset.key:(UI.aiMan===x.dataset.key?null:UI.aiMan); }, true); // « coller à la main » reste ouvert
   document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible'){ aiPerm(); setTimeout(()=>aiAuto(0), 500); } });
   if(UI.aiw) setTimeout(()=>aiAuto(0), 1500);
