@@ -1,1 +1,158 @@
-{"chap":"hemsemio-3","src":"Sémiologie des splénomégalies (Pr F. S. Ndiaye)","obj":["Les données de l'examen clinique d'une splénomégalie","Citer les causes infectieuses","Citer les causes hématologiques et vasculaires"],"cards":[["q","Définis la splénomégalie.","Toute augmentation de volume de la rate qui la rend **palpable**, ou une rate de plus de **14 cm de grand axe** à l'échographie ou au scanner."],["q","Comment palpe-t-on la rate ?","Patient en décubitus dorsal ou latéral droit, en fin d'inspiration, en remontant depuis la fosse iliaque gauche vers l'hypochondre gauche."],["q","Quels caractères distinguent une splénomégalie d'une autre masse ?","Masse de l'hypochondre gauche, superficielle, **mobile avec la respiration**, à bord antéro-interne **crénelé** dirigé en bas et en dedans, **sans contact lombaire**."],["q","Donne la classification de Hackett.","Type 1 : sous le gril costal ; 2 : n'atteint pas la ligne ombilicale ; 3 : atteint l'ombilic ; 4 : dépasse l'ombilic sans atteindre la fosse iliaque ; 5 : plonge dans la fosse iliaque."],["q","Avec quelles masses faut-il ne pas confondre une splénomégalie ?","Gros rein gauche (contact lombaire, ballottement), tumeur de l'angle colique gauche, tumeur mésentérique, de la queue du pancréas, gastrique ou du lobe gauche du foie."],["q","Cite les causes bactériennes de splénomégalie.","Septicémies, endocardite infectieuse, tuberculose hématopoïétique, brucellose, fièvre typhoïde."],["q","Quels arguments évoquent une brucellose ?","Contact avec des animaux ou lait non bouilli, fièvre ondulante, douleurs diffuses, sueurs à odeur de paille mouillée ; hémocultures et sérodiagnostic de Wright."],["q","Cite les causes parasitaires de splénomégalie.","Paludisme (goutte épaisse), bilharziose intestinale (S. mansoni : diarrhée, hépatosplénomégalie, éosinophilie, œufs à la biopsie rectale), leishmaniose viscérale, toxoplasmose."],["q","Cite les causes virales de splénomégalie.","VIH, mononucléose infectieuse, cytomégalovirus."],["q","Cite des causes inflammatoires de splénomégalie.","Syndrome de Felty (polyarthrite rhumatoïde + splénomégalie + neutropénie), maladie de Still, lupus, sarcoïdose."],["q","Cite des causes de splénomégalie de surcharge.","Amylose, hémochromatose, maladie de Gaucher, maladie de Niemann-Pick."],["q","Cite les causes hématologiques de splénomégalie.","Anémies hémolytiques (drépanocytose, thalassémies, Minkowski-Chauffard, déficits en G6PD ou pyruvate kinase) et hémopathies malignes (leucémies aiguës, lymphomes, syndromes myéloprolifératifs : leucémie myéloïde chronique, Vaquez, splénomégalie myéloïde, thrombocytémie)."],["q","Cite les causes vasculaires de splénomégalie.","L'hypertension portale : sus-hépatique (Budd-Chiari, insuffisance cardiaque), hépatique (cirrhose), sous-hépatique (thrombose portale ou splénique)."],["c","Dans nos régions, la splénomégalie est surtout due à la {{cirrhose}} (hypertension portale).",""]]}
+{
+ "chap": "hemsemio-3",
+ "src": "Sémiologie des splénomégalies (Pr F. S. Ndiaye) · QCM du TD d'examen spléno-ganglionnaire et digestif (document de la promo) — réponses établies d'après le cours contenu dans le document",
+ "obj": [
+  "Les données de l'examen clinique d'une splénomégalie",
+  "Citer les causes infectieuses",
+  "Citer les causes hématologiques et vasculaires"
+ ],
+ "cards": [
+  [
+   "q",
+   "Définis la splénomégalie.",
+   "Toute augmentation de volume de la rate qui la rend **palpable**, ou une rate de plus de **14 cm de grand axe** à l'échographie ou au scanner."
+  ],
+  [
+   "q",
+   "Comment palpe-t-on la rate ?",
+   "Patient en décubitus dorsal ou latéral droit, en fin d'inspiration, en remontant depuis la fosse iliaque gauche vers l'hypochondre gauche."
+  ],
+  [
+   "q",
+   "Quels caractères distinguent une splénomégalie d'une autre masse ?",
+   "Masse de l'hypochondre gauche, superficielle, **mobile avec la respiration**, à bord antéro-interne **crénelé** dirigé en bas et en dedans, **sans contact lombaire**."
+  ],
+  [
+   "q",
+   "Donne la classification de Hackett.",
+   "Type 1 : sous le gril costal ; 2 : n'atteint pas la ligne ombilicale ; 3 : atteint l'ombilic ; 4 : dépasse l'ombilic sans atteindre la fosse iliaque ; 5 : plonge dans la fosse iliaque."
+  ],
+  [
+   "q",
+   "Avec quelles masses faut-il ne pas confondre une splénomégalie ?",
+   "Gros rein gauche (contact lombaire, ballottement), tumeur de l'angle colique gauche, tumeur mésentérique, de la queue du pancréas, gastrique ou du lobe gauche du foie."
+  ],
+  [
+   "q",
+   "Cite les causes bactériennes de splénomégalie.",
+   "Septicémies, endocardite infectieuse, tuberculose hématopoïétique, brucellose, fièvre typhoïde."
+  ],
+  [
+   "q",
+   "Quels arguments évoquent une brucellose ?",
+   "Contact avec des animaux ou lait non bouilli, fièvre ondulante, douleurs diffuses, sueurs à odeur de paille mouillée ; hémocultures et sérodiagnostic de Wright."
+  ],
+  [
+   "q",
+   "Cite les causes parasitaires de splénomégalie.",
+   "Paludisme (goutte épaisse), bilharziose intestinale (S. mansoni : diarrhée, hépatosplénomégalie, éosinophilie, œufs à la biopsie rectale), leishmaniose viscérale, toxoplasmose."
+  ],
+  [
+   "q",
+   "Cite les causes virales de splénomégalie.",
+   "VIH, mononucléose infectieuse, cytomégalovirus."
+  ],
+  [
+   "q",
+   "Cite des causes inflammatoires de splénomégalie.",
+   "Syndrome de Felty (polyarthrite rhumatoïde + splénomégalie + neutropénie), maladie de Still, lupus, sarcoïdose."
+  ],
+  [
+   "q",
+   "Cite des causes de splénomégalie de surcharge.",
+   "Amylose, hémochromatose, maladie de Gaucher, maladie de Niemann-Pick."
+  ],
+  [
+   "q",
+   "Cite les causes hématologiques de splénomégalie.",
+   "Anémies hémolytiques (drépanocytose, thalassémies, Minkowski-Chauffard, déficits en G6PD ou pyruvate kinase) et hémopathies malignes (leucémies aiguës, lymphomes, syndromes myéloprolifératifs : leucémie myéloïde chronique, Vaquez, splénomégalie myéloïde, thrombocytémie)."
+  ],
+  [
+   "q",
+   "Cite les causes vasculaires de splénomégalie.",
+   "L'hypertension portale : sus-hépatique (Budd-Chiari, insuffisance cardiaque), hépatique (cirrhose), sous-hépatique (thrombose portale ou splénique)."
+  ],
+  [
+   "c",
+   "Dans nos régions, la splénomégalie est surtout due à la {{cirrhose}} (hypertension portale).",
+   ""
+  ],
+  [
+   "m",
+   "Un homme de 24 ans consulte pour asthénie et fièvre prolongée. À l'examen, vous palpez une masse de l'hypochondre gauche, mobile avec la respiration, dont le bord antérieur est crénelé. Quel est le diagnostic le PLUS probable ?",
+   [
+    "Tumeur colique",
+    "Splénomégalie",
+    "Tumeur pancréatique",
+    "Rein gauche tumoral",
+    "Kyste mésentérique"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : le TD retient trois caractères qui signent la rate — masse de l'hypochondre gauche, mobile avec la respiration, bord antérieur crénelé. A, C, D, E. Faux : aucune de ces masses n'a de bord crénelé ; le rein gauche donne en plus un contact lombaire, que la rate n'a jamais."
+  ],
+  [
+   "m",
+   "Une masse de l'hypochondre gauche présente un contact lombaire. Quelle origine évoquez-vous en priorité ?",
+   [
+    "Splénique",
+    "Rénale",
+    "Gastrique",
+    "Hépatique",
+    "Pancréatique"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : le contact lombaire sépare le rein de la rate. Tableau du TD — rate : bord crénelé, mobile avec la respiration, pas de contact lombaire, pôle supérieur non palpable ; rein : bord lisse, peu mobile, contact lombaire, peut être balloté."
+  ],
+  [
+   "m",
+   "La splénomégalie est définie par :",
+   [
+    "Une rate palpable à l'examen clinique",
+    "Une rate > 13 cm de grand axe en imagerie",
+    "Une douleur de l'hypochondre gauche",
+    "Une matité à la percussion",
+    "Une rate non palpable"
+   ],
+   [
+    0,
+    1
+   ],
+   "A. Vrai : définition clinique — augmentation de volume de la rate, qui devient palpable à l'examen physique. B. Vrai : définition radiologique — rate de plus de 13 cm de grand axe, la limite la plus consensuelle. C. Faux : la splénalgie est un symptôme possible, pas la définition. D. Faux : la matité de l'hypochondre gauche est un signe de l'examen, pas la définition. E. Faux : c'est la rate normale."
+  ],
+  [
+   "m",
+   "Une rate normale est :",
+   [
+    "Toujours palpable",
+    "Parfois palpable chez l'adulte",
+    "Non palpable",
+    "Visible à l'inspection"
+   ],
+   [
+    2
+   ],
+   "C. Vrai : une rate normale n'est pas palpable. Dès qu'elle se palpe, elle est augmentée de volume. D. Faux : seule une volumineuse splénomégalie devient visible, à jour frisant, sous la forme d'une voussure de l'hypochondre gauche."
+  ],
+  [
+   "m",
+   "Concernant la splénomégalie :",
+   [
+    "Elle est mobile avec la respiration",
+    "Son bord antérieur est souvent crénelé",
+    "Elle donne un contact lombaire",
+    "Son pôle supérieur est palpable",
+    "Elle est mate à la percussion"
+   ],
+   [
+    0,
+    1,
+    4
+   ],
+   "A, B, E. Vrai : au terme de l'examen clinique, la splénomégalie est une tuméfaction de l'hypochondre gauche, superficielle, à bord antérieur souvent crénelé, mobile avec les mouvements respiratoires, dirigée en bas et en dedans, et mate à la percussion. C. Faux : pas de contact lombaire — c'est le rein. D. Faux : son pôle supérieur n'est pas palpable."
+  ]
+ ]
+}

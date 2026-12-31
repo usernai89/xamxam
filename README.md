@@ -1,3 +1,14 @@
+## v171 — les QCM de deux TD de plus
+
+Les deux derniers fascicules de QCM du Drive sont dans l'appli, 75 questions :
+
+- **TD d'examen locomoteur** (65 questions) : Schöber, Lasègue, Léri, sonnette, les quatre manœuvres des sacro-iliaques, Patrick, Gaenslen, Mennell, Fortin, le salut coxal et le signe de la clé, choc rotulien, rabot, Zohlen, tiroir, grinding test, Jobe, Patte, Yocum, Neer, Gerber, signe du clairon. Rangées dans « Interrogatoire et examen physique en rhumatologie », et celles qui portent sur l'arthrose et le liquide articulaire dans « Arthrites, arthroses et arthropathies nerveuses ».
+- **TD d'examen spléno-ganglionnaire et digestif** (10 questions) : rate contre rein gauche, définition de la splénomégalie, adénopathie pathologique, ganglion de Troisier, règles de la palpation abdominale, flèche hépatique. Rangées dans « Splénomégalie », « Sémiologie des adénopathies » et « Hépatomégalie ».
+
+Les réponses du TD digestif viennent du cours contenu dans le document lui-même. Celles du TD locomoteur ont été établies d'après les deux cours d'interrogatoire et examen physique du Drive : ce n'est pas un corrigé officiel, et chaque correction dit pourquoi les autres propositions sont fausses. Une question dont toutes les propositions se valaient a été écartée.
+
+Aussi : une proposition répétée deux fois dans le TD de botanique (E163 en C et en D) a été retirée, et un énoncé de néphrologie recollé.
+
 ## v170 — rien ne se perd, et l'appli fait le reste toute seule
 
 - **Ta sauvegarde ne peut plus disparaître.** Une copie de secours est gardée à côté, rafraîchie toutes les demi-heures. Si la sauvegarde du jour s'abîme — une écriture coupée suffit — l'appli repart de la copie au lieu de démarrer vide, et l'abîmée est mise de côté, jamais écrasée. Avant, le premier geste après l'incident effaçait le semestre.

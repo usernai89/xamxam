@@ -1,1 +1,940 @@
-{"chap":"rhumato-2","src":"Interrogatoire et examen physique en rhumatologie","obj":["Décrire la douleur en rhumatologie et les principes de l'examen physique","Décrire l'indice de Schöber et le signe de Lasègue","Définir le syndrome rachidien et citer 3 manœuvres des sacro-iliaques","Décrire la technique du boîtier lors de la palpation des IPP","Décrire le signe de la clé et définir le clinostatisme, avec leur valeur sémiologique","Décrire la recherche du choc rotulien et le squeeze test"],"cards":[["q","Comment classe-t-on une douleur rhumatologique selon sa durée ?","Aiguë : < 1 mois ; subaiguë : 2 à 3 mois ; chronique : > 3 mois."],["q","Quel est le caractère le plus important d'une douleur rhumatologique ?","Son **horaire** sur le nycthémère (nuit et réveil, ou fin de journée)."],["q","Oppose la douleur inflammatoire et la douleur mécanique.","**Inflammatoire** : spontanée, **nocturne** (2e moitié de nuit) et maximale au réveil, non calmée par le repos, **dérouillage matinal > 30 min**. **Mécanique** : à l'effort, maximale **en fin de journée**, ne réveille pas, calmée par le repos, dérouillage absent ou < 15 min."],["q","Définis le blocage et le dérobement.","**Blocage** : raideur brutale avec limitation nette de l'amplitude. **Dérobement** : sensation d'instabilité à la marche (surtout au genou)."],["q","Quelles sont les conditions de l'examen physique en rhumatologie ?","Sujet dévêtu, détendu, coopérant ; examen **bilatéral et comparatif**, avec mensurations ; local, régional et général ; en 3 temps : **inspection, palpation, mobilisation** (passive, active, contrariée)."],["q","Décris l'indice de Schöber.","Sujet debout, on marque l'épineuse de L5 (point A) et un point B 10 cm au-dessus ; en antéflexion maximale genoux tendus, la distance doit dépasser **10 + 4 cm** ; il mesure la flexion du rachis lombaire."],["q","Quels repères permettent de localiser une épineuse ?","C7 (la plus saillante), épine de l'omoplate T3, pointe de l'omoplate T8, côtes flottantes T11-T12, ligne des crêtes iliaques **L4**."],["q","Définis le syndrome rachidien.","Une douleur rachidienne spontanée et/ou à la pression des épineuses associée à une **raideur rachidienne**, avec ou sans contracture des muscles paravertébraux."],["q","Décris le signe de Lasègue et sa valeur.","Patient en décubitus dorsal, la flexion douce de la hanche **jambe tendue** déclenche une douleur radiculaire du membre inférieur (angle mesuré) : **conflit disco-radiculaire** (sciatique L5 ou S1)."],["q","Qu'est-ce que le signe de la sonnette et le signe de Léri ?","**Sonnette** : la pression para-épineuse déclenche la douleur radiculaire (sciatique). **Léri** : en décubitus ventral genou fléchi à 90°, l'élévation de la cuisse reproduit la douleur antérieure de cuisse (cruralgie L3-L4)."],["q","Cite 3 manœuvres des sacro-iliaques.","Le test d'**écartement** (appui sur les épines iliaques antéro-supérieures en décubitus dorsal), le test de **rapprochement** (appui sur l'aile iliaque en décubitus latéral), l'**appui sur le sacrum** (procubitus), le **test de Patrick** (talon sur le genou opposé, appui sur le genou)."],["q","Décris la technique du boîtier.","Le pouce et l'index d'une main pincent latéralement l'IPP (ou l'IPD) pendant que le pouce de l'autre main palpe le dos de l'articulation à la recherche d'un **flot articulaire** (épanchement)."],["q","Quelles nodosités arthrosiques trouve-t-on aux doigts ?","Les nodosités de **Bouchard** aux IPP et d'**Heberden** aux IPD : tuméfactions **dures**."],["q","Décris le signe de la clé et sa valeur.","Décubitus dorsal, l'examinateur empaume le membre inférieur et imprime des **rotations interne et externe** (roulé de hanche) ; positif s'il reproduit la douleur : **atteinte articulaire de la hanche**."],["q","Qu'est-ce que le salut coxal ?","Une douleur inguinale lors de la flexion de hanche à 30° jambe tendue contre résistance : atteinte articulaire de la hanche."],["q","Définis le clinostatisme et sa valeur.","L'**impossibilité de décoller le talon du lit** jambe tendue, sans déficit neurologique : **atteinte osseuse** (fracture du col fémoral, ostéolyse du cotyle)."],["q","Décris la recherche du choc rotulien.","On empaume les culs-de-sac supérieur et inférieur du genou pour chasser le liquide sous la rotule, puis l'index appuie sur la rotule qui vient **percuter la trochlée** : choc perçu en cas d'épanchement."],["q","Qu'est-ce que le signe du rabot ?","Un crissement lors de la mobilisation transversale de la rotule : **atteinte fémoro-patellaire**."],["q","Décris le squeeze test et sa valeur.","La **pression transversale** des métatarsophalangiennes (ou des métacarpophalangiennes) de la 1re à la 5e ; la douleur traduit leur atteinte, notamment dans la **polyarthrite rhumatoïde**."],["q","Quelles tendinopathies du coude recherche-t-on en mobilisation contrariée ?","Douleur épicondylienne latérale à l'extension contrariée du poignet : **tennis elbow** ; douleur épitrochléenne à la flexion contrariée : **golf elbow**."]]}
+{
+ "chap": "rhumato-2",
+ "src": "Interrogatoire et examen physique en rhumatologie · QCM du TD d'examen locomoteur (document de la promo) — réponses établies d'après les cours, pas un corrigé officiel",
+ "obj": [
+  "Décrire la douleur en rhumatologie et les principes de l'examen physique",
+  "Décrire l'indice de Schöber et le signe de Lasègue",
+  "Définir le syndrome rachidien et citer 3 manœuvres des sacro-iliaques",
+  "Décrire la technique du boîtier lors de la palpation des IPP",
+  "Décrire le signe de la clé et définir le clinostatisme, avec leur valeur sémiologique",
+  "Décrire la recherche du choc rotulien et le squeeze test"
+ ],
+ "cards": [
+  [
+   "q",
+   "Comment classe-t-on une douleur rhumatologique selon sa durée ?",
+   "Aiguë : < 1 mois ; subaiguë : 2 à 3 mois ; chronique : > 3 mois."
+  ],
+  [
+   "q",
+   "Quel est le caractère le plus important d'une douleur rhumatologique ?",
+   "Son **horaire** sur le nycthémère (nuit et réveil, ou fin de journée)."
+  ],
+  [
+   "q",
+   "Oppose la douleur inflammatoire et la douleur mécanique.",
+   "**Inflammatoire** : spontanée, **nocturne** (2e moitié de nuit) et maximale au réveil, non calmée par le repos, **dérouillage matinal > 30 min**. **Mécanique** : à l'effort, maximale **en fin de journée**, ne réveille pas, calmée par le repos, dérouillage absent ou < 15 min."
+  ],
+  [
+   "q",
+   "Définis le blocage et le dérobement.",
+   "**Blocage** : raideur brutale avec limitation nette de l'amplitude. **Dérobement** : sensation d'instabilité à la marche (surtout au genou)."
+  ],
+  [
+   "q",
+   "Quelles sont les conditions de l'examen physique en rhumatologie ?",
+   "Sujet dévêtu, détendu, coopérant ; examen **bilatéral et comparatif**, avec mensurations ; local, régional et général ; en 3 temps : **inspection, palpation, mobilisation** (passive, active, contrariée)."
+  ],
+  [
+   "q",
+   "Décris l'indice de Schöber.",
+   "Sujet debout, on marque l'épineuse de L5 (point A) et un point B 10 cm au-dessus ; en antéflexion maximale genoux tendus, la distance doit dépasser **10 + 4 cm** ; il mesure la flexion du rachis lombaire."
+  ],
+  [
+   "q",
+   "Quels repères permettent de localiser une épineuse ?",
+   "C7 (la plus saillante), épine de l'omoplate T3, pointe de l'omoplate T8, côtes flottantes T11-T12, ligne des crêtes iliaques **L4**."
+  ],
+  [
+   "q",
+   "Définis le syndrome rachidien.",
+   "Une douleur rachidienne spontanée et/ou à la pression des épineuses associée à une **raideur rachidienne**, avec ou sans contracture des muscles paravertébraux."
+  ],
+  [
+   "q",
+   "Décris le signe de Lasègue et sa valeur.",
+   "Patient en décubitus dorsal, la flexion douce de la hanche **jambe tendue** déclenche une douleur radiculaire du membre inférieur (angle mesuré) : **conflit disco-radiculaire** (sciatique L5 ou S1)."
+  ],
+  [
+   "q",
+   "Qu'est-ce que le signe de la sonnette et le signe de Léri ?",
+   "**Sonnette** : la pression para-épineuse déclenche la douleur radiculaire (sciatique). **Léri** : en décubitus ventral genou fléchi à 90°, l'élévation de la cuisse reproduit la douleur antérieure de cuisse (cruralgie L3-L4)."
+  ],
+  [
+   "q",
+   "Cite 3 manœuvres des sacro-iliaques.",
+   "Le test d'**écartement** (appui sur les épines iliaques antéro-supérieures en décubitus dorsal), le test de **rapprochement** (appui sur l'aile iliaque en décubitus latéral), l'**appui sur le sacrum** (procubitus), le **test de Patrick** (talon sur le genou opposé, appui sur le genou)."
+  ],
+  [
+   "q",
+   "Décris la technique du boîtier.",
+   "Le pouce et l'index d'une main pincent latéralement l'IPP (ou l'IPD) pendant que le pouce de l'autre main palpe le dos de l'articulation à la recherche d'un **flot articulaire** (épanchement)."
+  ],
+  [
+   "q",
+   "Quelles nodosités arthrosiques trouve-t-on aux doigts ?",
+   "Les nodosités de **Bouchard** aux IPP et d'**Heberden** aux IPD : tuméfactions **dures**."
+  ],
+  [
+   "q",
+   "Décris le signe de la clé et sa valeur.",
+   "Décubitus dorsal, l'examinateur empaume le membre inférieur et imprime des **rotations interne et externe** (roulé de hanche) ; positif s'il reproduit la douleur : **atteinte articulaire de la hanche**."
+  ],
+  [
+   "q",
+   "Qu'est-ce que le salut coxal ?",
+   "Une douleur inguinale lors de la flexion de hanche à 30° jambe tendue contre résistance : atteinte articulaire de la hanche."
+  ],
+  [
+   "q",
+   "Définis le clinostatisme et sa valeur.",
+   "L'**impossibilité de décoller le talon du lit** jambe tendue, sans déficit neurologique : **atteinte osseuse** (fracture du col fémoral, ostéolyse du cotyle)."
+  ],
+  [
+   "q",
+   "Décris la recherche du choc rotulien.",
+   "On empaume les culs-de-sac supérieur et inférieur du genou pour chasser le liquide sous la rotule, puis l'index appuie sur la rotule qui vient **percuter la trochlée** : choc perçu en cas d'épanchement."
+  ],
+  [
+   "q",
+   "Qu'est-ce que le signe du rabot ?",
+   "Un crissement lors de la mobilisation transversale de la rotule : **atteinte fémoro-patellaire**."
+  ],
+  [
+   "q",
+   "Décris le squeeze test et sa valeur.",
+   "La **pression transversale** des métatarsophalangiennes (ou des métacarpophalangiennes) de la 1re à la 5e ; la douleur traduit leur atteinte, notamment dans la **polyarthrite rhumatoïde**."
+  ],
+  [
+   "q",
+   "Quelles tendinopathies du coude recherche-t-on en mobilisation contrariée ?",
+   "Douleur épicondylienne latérale à l'extension contrariée du poignet : **tennis elbow** ; douleur épitrochléenne à la flexion contrariée : **golf elbow**."
+  ],
+  [
+   "m",
+   "Lors de l'examen physique en rhumatologie, quels sont les trois temps systématiques à respecter ?",
+   [
+    "Percussion, Auscultation, Palpation",
+    "Inspection, Radiographie, Mobilisation",
+    "Inspection, Palpation, Mobilisation",
+    "Interrogatoire, Radio, Traitement"
+   ],
+   [
+    2
+   ],
+   "C. Vrai : l'examen physique en rhumatologie comporte trois temps, toujours dans cet ordre — inspection, palpation, mobilisation. Il est mené chez un sujet dévêtu, détendu et coopérant, bilatéral et comparatif."
+  ],
+  [
+   "m",
+   "Lors de l'interrogatoire, comment se définit une douleur de type « inflammatoire » ?",
+   [
+    "Elle apparaît brutalement lors d'un effort de soulèvement.",
+    "Elle est intermittente et ne survient que lors de la marche prolongée.",
+    "Elle est calmée par le repos et le décubitus, s'aggravant le soir.",
+    "Elle est exacerbée en deuxième partie de nuit avec un dérouillage matinal >30 mn."
+   ],
+   [
+    3
+   ],
+   "D. Vrai : la douleur inflammatoire est maximale en deuxième moitié de nuit et le matin au réveil, avec un dérouillage matinal prolongé de plus de 30 minutes, et elle n'est pas calmée par le repos. C décrit l'inverse : la douleur mécanique apparaît à l'effort, est calmée par le repos, maximale en fin de journée, et son dérouillage est absent ou bref (moins de 15 minutes)."
+  ],
+  [
+   "m",
+   "Sur l'échelle de cotation de la force musculaire, que signifie le score de 3 ?",
+   [
+    "Contraction visible sans mouvement articulaire.",
+    "Force normale contre une résistance maximale.",
+    "Mouvement possible uniquement si la pesanteur est éliminée.",
+    "Mouvement normal possible contre la pesanteur uniquement."
+   ],
+   [
+    3
+   ],
+   "D. Vrai : sur la cotation de 0 à 5, le score 3 correspond au mouvement complet contre la pesanteur, mais sans résistance. A, c'est 1 (contraction visible sans mouvement) ; C, c'est 2 (mouvement seulement si la pesanteur est éliminée) ; B, c'est 5 (force normale)."
+  ],
+  [
+   "m",
+   "Quel test est positif si une pression transverse sur les articulations métatarso-phalangiennes déclenche une douleur ?",
+   [
+    "Test de Lachman",
+    "Signe de Homans",
+    "Test de McMurray",
+    "Squeeze-test"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : le squeeze-test est la pression transverse des métatarso-phalangiennes (ou des métacarpo-phalangiennes) : l'examinateur appuie de part et d'autre des MTP du 1er au 5e orteil. La douleur provoquée traduit leur souffrance, notamment au cours des rhumatismes inflammatoires comme la polyarthrite rhumatoïde."
+  ],
+  [
+   "m",
+   "Quelle est la définition clinique du syndrome rachidien ?",
+   [
+    "Une douleur irradiant uniquement dans les bras",
+    "La présence de quatre courbures physiologiques de profil",
+    "Une déviation latérale du rachis sans rotation des vertèbres",
+    "Douleur rachidienne associée à une raideur et parfois une contracture paravertébrale"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : le syndrome rachidien associe une douleur rachidienne spontanée ou provoquée par la pression des épineuses, et une raideur rachidienne, avec ou sans contracture des muscles paravertébraux. C décrit une attitude scoliotique, B l'anatomie normale."
+  ],
+  [
+   "m",
+   "Quelle est la technique correcte pour mesurer l'indice de Schöber lors de l'examen du rachis lombaire ?",
+   [
+    "Mesurer la distance entre le tragus et l'acromion en flexion latérale.",
+    "Mesurer la distance entre l'extrémité des doigts et le sol en gardant les genoux tendus.",
+    "Calculer la différence d'ampliation thoracique entre l'inspiration et l'expiration.",
+    "Placer en position debout un repère sur L5 et un autre 10 cm plus haut, puis mesurer l'écart en flexion maximale."
+   ],
+   [
+    3
+   ],
+   "D. Vrai : indice de Schöber — sujet debout, on repère l'épineuse de L5 (ou L4), point A, puis un point B à 10 cm au-dessus. En antéflexion maximale, genoux en extension, on mesure la distance entre les deux points. B décrit la distance doigt-sol, A la mobilité cervicale, C l'ampliation thoracique."
+  ],
+  [
+   "m",
+   "Comment réalise-t-on la manœuvre de Léri (ou signe du « Lasègue inversé ») ?",
+   [
+    "Abduction forcée de l'épaule avec extension du coude.",
+    "Élévation du membre inférieur tendu chez un patient en décubitus dorsal.",
+    "Flexion du genou à 90° suivie d'une extension de la cuisse chez un patient en décubitus ventral.",
+    "Flexion passive de la tête sur le thorax chez un patient allongé."
+   ],
+   [
+    2
+   ],
+   "C. Vrai : signe de Léri — sujet en décubitus ventral, genou fléchi à 90°, l'examinateur soulève la cuisse ; le test reproduit la douleur radiculaire à la face antérieure de la cuisse. B décrit le Lasègue."
+  ],
+  [
+   "m",
+   "Que traduit un signe de Léri positif lors de l'examen du rachis ?",
+   [
+    "Une cruralgie (L3 ou L4)",
+    "Une sciatique S1",
+    "Une atteinte de l'articulation de l'épaule",
+    "Une entorse de la cheville"
+   ],
+   [
+    0
+   ],
+   "A. Vrai : le signe de Léri traduit un conflit disco-radiculaire haut, c'est-à-dire une cruralgie L3 ou L4. Le Lasègue et le signe de la sonnette, eux, signent une sciatique L5 ou S1."
+  ],
+  [
+   "m",
+   "Quelle est la valeur normale de l'ampliation thoracique chez une femme ?",
+   [
+    "Exactement 7 cm",
+    "Supérieure à 5 cm",
+    "Supérieure à 10 cm",
+    "Supérieure à 2 cm"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : l'ampliation thoracique normale est supérieure à 5 cm. Elle se mesure au ruban-mètre à hauteur de l'appendice xiphoïde — sous les seins chez la femme — comme différence entre inspiration et expiration maximales."
+  ],
+  [
+   "m",
+   "Le « signe de la sonnette » est un élément clé de l'examen clinique. Que signifie-t-il ?",
+   [
+    "L'apparition d'une douleur cervicale lors de la flexion forcée de la hanche.",
+    "Une contracture réflexe des muscles paravertébraux lors de la mobilisation.",
+    "Le déclenchement d'une douleur radiculaire lors de la pression para-épineuse.",
+    "Une douleur provoquée par la percussion directe de l'épineuse."
+   ],
+   [
+    2
+   ],
+   "C. Vrai : le signe de la sonnette est le déclenchement d'une douleur radiculaire le long du membre inférieur lors de la pression de l'espace para-épineux homolatéral. Sa valeur sémiologique est celle d'un conflit disco-radiculaire."
+  ],
+  [
+   "m",
+   "Comment définit-on une manœuvre de Lasègue positive lors de l'examen du rachis lombaire ?",
+   [
+    "Disparition de la douleur radiculaire lors de la traction axiale.",
+    "Reproduction de la douleur radiculaire lors de l'élévation du membre inférieur tendu.",
+    "Apparition d'une douleur uniquement lombaire lors de la flexion de la hanche.",
+    "Douleur provoquée par la pression de l'espace para-épineux.​"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : le Lasègue est positif quand la flexion douce de la hanche, jambe tendue, chez un sujet en décubitus dorsal, reproduit la douleur radiculaire du membre inférieur. L'angulation atteinte doit être mesurée. C est un faux Lasègue : une douleur purement lombaire ne compte pas."
+  ],
+  [
+   "m",
+   "Lors de la palpation, quel repère anatomique correspond classiquement au sommet des crêtes iliaques ?",
+   [
+    "L'espace intervertébral L4-L5",
+    "L'apophyse épineuse de L2",
+    "La pointe de l'omoplate",
+    "Le sacrum au niveau de S1"
+   ],
+   [
+    0
+   ],
+   "A. Vrai : la ligne horizontale passant par le sommet des crêtes iliaques repère L4, donc l'espace L4-L5. Les autres repères du cours : C7 est la vertèbre la plus saillante, l'épine de l'omoplate T3, sa pointe T8, les côtes flottantes T11-T12."
+  ],
+  [
+   "m",
+   "Quelle est la signification clinique du signe de Lhermitte ?",
+   [
+    "Une rupture du tendon du sus-épineux.",
+    "Une irritation des fibres de la dure-mère ou de la moelle cervicale.",
+    "Une compression du nerf médian au canal carpien.",
+    "Une inflammation des articulations sacro-iliaques.​"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : le signe de Lhermitte est une sensation de décharge électrique le long du rachis à la flexion de la nuque. Il traduit une irritation des fibres de la moelle cervicale ou de la dure-mère (myélopathie cervicarthrosique, sclérose en plaques)."
+  ],
+  [
+   "m",
+   "Comment définit-on une douleur rachidienne « chronique » ?",
+   [
+    "Une douleur durant depuis moins de 15 jours.",
+    "Une douleur persistant au-delà de 3 mois.",
+    "Une douleur survenue après 60 ans.",
+    "Une douleur qui ne cède pas sous antalgiques de palier 1."
+   ],
+   [
+    1
+   ],
+   "B. Vrai : une douleur est aiguë en deçà d'un mois, subaiguë de 2 à 3 mois, chronique au-delà de 3 mois. Le délai d'évolution est l'un des caractères à préciser systématiquement à l'interrogatoire."
+  ],
+  [
+   "m",
+   "Quel territoire sensitif est associé à la racine L5 ?",
+   [
+    "Face externe de la jambe et dos du pied jusqu'au gros orteil.",
+    "Bord externe du pied et petit orteil.",
+    "Région périnéale en selle.",
+    "Face antérieure de la cuisse."
+   ],
+   [
+    0
+   ],
+   "A. Vrai : le territoire L5 descend par la face externe de la jambe et le dos du pied jusqu'au gros orteil. B est le territoire S1 (bord externe du pied, petit orteil), D celui de L3-L4, C l'anesthésie en selle du syndrome de la queue de cheval."
+  ],
+  [
+   "m",
+   "Le test d'étirement du membre supérieur (Upper Limb Tension Test) reproduit une douleur radiculaire. Quelle pathologie cela suggère-t-il ?",
+   [
+    "Une épicondylite latérale.",
+    "Un syndrome du défilé thoraco-brachial.",
+    "Une capsulite rétractile de l'épaule.",
+    "Une névralgie cervico-brachiale (NCB)."
+   ],
+   [
+    3
+   ],
+   "D. Vrai : le test d'étirement du membre supérieur reproduit la douleur d'une névralgie cervico-brachiale, c'est-à-dire d'un conflit disco-radiculaire cervical (C5, C6, C7 ou C8)."
+  ],
+  [
+   "m",
+   "Lors de la mesure de l'indice de Schöber, quelle valeur d'allongement est considérée comme normale ?",
+   [
+    "Moins de 2 cm",
+    "Exactement 10 cm",
+    "Entre 1 et 3 cm",
+    "Supérieure à 4 cm"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : en antéflexion maximale, la distance entre les deux repères doit dépasser 10 + 4 cm, soit un allongement supérieur à 4 cm. En deçà, la flexion du rachis lombaire est limitée."
+  ],
+  [
+   "m",
+   "À quel niveau s'arrête physiologiquement la moelle épinière dans le canal rachidien ?",
+   [
+    "Au niveau de la charnière dorsolombaire (D12 )",
+    "À la base du crâne",
+    "Au niveau du sacrum (S2 )",
+    "Au niveau de la deuxième vertèbre lombaire (L2 )"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : la moelle épinière s'arrête au niveau de L2 ; en dessous, le canal ne contient plus que la queue de cheval. C'est ce qui explique que les atteintes sous-jacentes donnent un syndrome de la queue de cheval et non une atteinte médullaire."
+  ],
+  [
+   "m",
+   "Dans le diagnostic d'une radiculalgie, que traduit une douleur apparaissant lors de la marche et imposant l'arrêt ?",
+   [
+    "Une claudication radiculaire.",
+    "Une sciatique hyperalgique.",
+    "Une rupture de l'anulus fibrosus.",
+    "Une insuffisance veineuse chronique."
+   ],
+   [
+    0
+   ],
+   "A. Vrai : une douleur radiculaire qui apparaît à la marche et impose l'arrêt après un périmètre fixe est une claudication radiculaire, évocatrice d'un canal lombaire étroit. Elle cède à l'arrêt et en antéflexion."
+  ],
+  [
+   "m",
+   "Quelle manœuvre évalue spécifiquement les articulations sacro-iliaques en demandant au patient de poser son talon sur le genou opposé ?",
+   [
+    "La manœuvre de Léri",
+    "Le test de Lasègue",
+    "Le signe de Lhermitte",
+    "Le test de Patrick (ou FABERE)"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : test de Patrick (FABERE) — sujet en décubitus dorsal, la jambe est posée passivement en flexion, talon sur le genou controlatéral ; l'examinateur appuie sur le genou homolatéral en maintenant l'EIAS controlatérale. Il est positif s'il reproduit la douleur sacro-iliaque."
+  ],
+  [
+   "m",
+   "Lors du test de Patrick (ou FABER), quels sont les trois mouvements combinés de la hanche ?",
+   [
+    "Extension, Abduction, Rotation Externe",
+    "Flexion, Abduction, Rotation Interne",
+    "Flexion, Adduction, Rotation Interne",
+    "Flexion, Abduction, Rotation Externe"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : FABER est l'acronyme de Flexion, ABduction, External Rotation — flexion, abduction et rotation externe de la hanche, la position obtenue en posant le talon sur le genou opposé."
+  ],
+  [
+   "m",
+   "Quelle manœuvre consiste à placer une hanche en flexion maximale et l'autre en extension pour évaluer les sacro-iliaques ?",
+   [
+    "Signe du rabot",
+    "Manœuvre de Jobe",
+    "Test de Schöber",
+    "Test de Gaenslen"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : le test de Gaenslen place une hanche en flexion maximale et l'autre en extension, ce qui met les sacro-iliaques en contrainte et reproduit la douleur."
+  ],
+  [
+   "m",
+   "Lors du test de rapprochement, où l'examinateur exerce-t-il sa pression ?",
+   [
+    "Sur les épineuses lombaires",
+    "Directement sur le pubis",
+    "Sur les deux genoux simultanément",
+    "Sur l'aile iliaque, le patient étant en décubitus latéral"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : test de rapprochement — sujet en décubitus latéral, l'appui sur l'aile iliaque reproduit la douleur. À distinguer du test d'écartement, qui se fait en décubitus dorsal avec un appui sur les deux EIAS."
+  ],
+  [
+   "m",
+   "Dans le cadre de l'examen d'une douleur fessière, comment se réalise le signe de Mennell pour tester l'articulation sacro-iliaque ?",
+   [
+    "Le patient est assis, le thérapeute appuie fermement sur les épaules.",
+    "Le patient est sur le dos, une hanche en flexion maximale et l'autre pendante en extension.",
+    "Le patient est sur le ventre, le thérapeute fixe le sacrum et réalise une extension de la hanche.",
+    "Le patient est sur le dos, le thérapeute croise les bras pour appuyer sur les épines iliaques."
+   ],
+   [
+    2
+   ],
+   "C. Vrai : signe de Mennell — sujet en procubitus, l'examinateur fixe le sacrum d'une main et réalise de l'autre une extension passive de la hanche, ce qui mobilise la sacro-iliaque. B décrit le test de Gaenslen, D le test d'écartement."
+  ],
+  [
+   "m",
+   "Quelle est la valeur sémiologique d'une douleur des sacro-iliaques (fessalgie ou pygalgie) « à bascule » (alternant d'un côté à l'autre) ?",
+   [
+    "Elle traduit systématiquement une arthrose de hanche débutante",
+    "Elle indique une hernie discale bilatérale",
+    "Elle oriente fortement vers une spondyloarthrite",
+    "Elle est le signe d'une fracture du col du fémur"
+   ],
+   [
+    2
+   ],
+   "C. Vrai : une fessalgie (ou pygalgie) à bascule, qui alterne d'un côté à l'autre, est très évocatrice d'une spondyloarthrite. L'atteinte des sacro-iliaques peut être unilatérale, bilatérale ou à bascule."
+  ],
+  [
+   "m",
+   "Le test d'écartement des sacro-iliaques se réalise de quelle manière ?",
+   [
+    "Compression des ailes iliaques en décubitus latéral.",
+    "Appui direct sur le sacrum en procubitus.",
+    "Appui sur les épines iliaques antéro-supérieures (EIAS) en décubitus dorsal.",
+    "Flexion forcée des deux hanches sur l'abdomen."
+   ],
+   [
+    2
+   ],
+   "C. Vrai : test d'écartement — sujet en décubitus dorsal, l'examinateur appuie sur les deux épines iliaques antéro-supérieures et reproduit la douleur. A est le test de rapprochement, B le test d'appui sur le sacrum."
+  ],
+  [
+   "m",
+   "Le test de Gaenslen est considéré comme positif si la douleur est reproduite lors de quelle action spécifique ?",
+   [
+    "Une flexion forcée du rachis lombaire (indice de Schöber)",
+    "La flexion maximale d'une hanche combinée à l'extension de l'autre",
+    "Le soulèvement de la cuisse sujet en décubitus ventral (signe de Léri)",
+    "Une pression transversale sur les métatarso-phalangiennes"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : le test de Gaenslen est positif quand la flexion maximale d'une hanche combinée à l'extension de l'autre reproduit la douleur des sacro-iliaques."
+  ],
+  [
+   "m",
+   "Quelle est la valeur sémiologique du test de Fortin ?",
+   [
+    "Il permet de quantifier la raideur multidirectionnelle du rachis",
+    "Il identifie une douleur à la palpation à 2 cm en inféro-médial de l'épine iliaque",
+    "Il objective une amyotrophie fessière importante",
+    "Il confirme l'existence d'une hernie discale de type L5-S1 postéro-supérieure"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : le test de Fortin repère la douleur à la palpation d'un point situé à environ 2 cm en dedans et en dessous de l'épine iliaque postéro-supérieure, qui est la projection cutanée de la sacro-iliaque."
+  ],
+  [
+   "m",
+   "Quelle manœuvre consiste à opposer une résistance à la flexion de la hanche jambe tendue pour rechercher une douleur inguinale ?",
+   [
+    "Le signe de Trendelenburg",
+    "Le signe de la clé",
+    "Le test de Spurling",
+    "La manœuvre du salut coxal"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : la manœuvre du salut coxal recherche une douleur inguinale chez un sujet en décubitus dorsal qui fléchit la hanche à 30-45°, jambe tendue, contre la résistance de l'examinateur. Le signe de la clé, lui, s'obtient par le roulé de la hanche en rotations interne et externe."
+  ],
+  [
+   "m",
+   "Une douleur de hanche peut se manifester cliniquement par une irradiation au :",
+   [
+    "Coude",
+    "Genou",
+    "Thorax",
+    "Sommet du crâne"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : une coxopathie irradie classiquement vers le genou, parfois jusqu'à lui seul — un genou douloureux impose donc toujours d'examiner la hanche. La douleur de hanche siège surtout au pli inguinal."
+  ],
+  [
+   "m",
+   "Comment recherche-t-on le choc rotulien au genou ?",
+   [
+    "En demandant au patient de contracter fortement le quadriceps",
+    "En refoulant le liquide vers la rotule et en appuyant sur celle-ci pour percuter la trochlée.",
+    "En frappant la rotule avec un marteau à réflexes",
+    "En mesurant le périmètre du genou au ruban-mètre"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : on empaume les deux culs-de-sac du genou pour refouler le liquide sous la rotule, puis l'index imprime une pression sur la face antérieure de la rotule, qui percute la trochlée : le choc est perceptible en cas d'épanchement."
+  ],
+  [
+   "m",
+   "Lors de la recherche d'un choc rotulien, quel est l'objectif principal de la manœuvre consistant à empaumer le cul-de-sac quadricipital ?",
+   [
+    "Évaluer la force de contraction du muscle quadriceps.",
+    "Provoquer une douleur de type fémoro-patellaire.",
+    "Refouler le liquide synovial derrière la rotule.",
+    "Vérifier la stabilité des ligaments latéraux."
+   ],
+   [
+    2
+   ],
+   "C. Vrai : empaumer le cul-de-sac quadricipital sert à refouler le liquide synovial derrière la rotule ; sans ce temps, la rotule ne vient pas percuter la trochlée et le choc rotulien peut être faussement absent."
+  ],
+  [
+   "m",
+   "Comment définit-on cliniquement un « flessum » du genou ?",
+   [
+    "Une déviation latérale du tibia par rapport au fémur.",
+    "Une exagération de l'extension au-delà de 0°.",
+    "Une limitation de la flexion maximale en dessous de 145°.",
+    "Une impossibilité d'extension complète du genou."
+   ],
+   [
+    3
+   ],
+   "D. Vrai : le flessum est une limitation de l'extension — le genou ne peut pas être tendu complètement. L'extension normale est de 0°. C décrit une limitation de la flexion, dont la valeur normale est de 145° (ou une distance talon-fesse de moins de 5 cm)."
+  ],
+  [
+   "m",
+   "Sur une photographie de face des membres inférieurs, à quoi reconnaît-on un « genu valgum » ?",
+   [
+    "Les genoux se touchent tandis que les chevilles sont écartées.",
+    "Le genou présente une saillie osseuse antérieure importante.",
+    "La rotule est orientée vers l'intérieur de manière excessive.",
+    "Les chevilles se touchent tandis que les genoux sont écartés."
+   ],
+   [
+    0
+   ],
+   "A. Vrai : dans le genu valgum, les genoux se touchent et les chevilles restent écartées — les membres dessinent un X. D décrit le genu varum, « en parenthèses »."
+  ],
+  [
+   "m",
+   "Le « signe du rabot » est recherché lors de l'examen de :",
+   [
+    "L'articulation fémoro-tibiale.",
+    "L'articulation fémoro-patellaire.",
+    "L'articulation sacro-iliaque.",
+    "La patte d'oie."
+   ],
+   [
+    1
+   ],
+   "B. Vrai : le signe du rabot explore l'articulation fémoro-patellaire : c'est un crissement perçu lors de la mobilisation transversale de la rotule sur la trochlée."
+  ],
+  [
+   "m",
+   "Quel signe clinique est caractérisé par un crissement perceptible lors de la mobilisation de la rotule contre le fémur ?",
+   [
+    "Le signe du tiroir.",
+    "Le test de Mc Murray.",
+    "Le signe du rabot.",
+    "Le signe de Gowers."
+   ],
+   [
+    2
+   ],
+   "C. Vrai : ce crissement perçu à la mobilisation de la rotule contre le fémur est le signe du rabot, en faveur d'une atteinte fémoro-patellaire."
+  ],
+  [
+   "m",
+   "Le test de Zohlen est positif lorsqu'une douleur est déclenchée lors de quelle action ?",
+   [
+    "La flexion forcée du genou en décubitus ventral.",
+    "La pression de la rotule alors que le patient contracte son quadriceps.",
+    "La rotation interne du tibia lors de la marche.",
+    "L'extension complète de la jambe contre résistance."
+   ],
+   [
+    1
+   ],
+   "B. Vrai : le test de Zohlen consiste à appuyer sur la rotule pendant que le patient contracte son quadriceps ; la douleur déclenchée signe une souffrance fémoro-patellaire."
+  ],
+  [
+   "m",
+   "Quelle est la valeur normale de l'extension du genou ?",
+   [
+    "0°.",
+    "145°.",
+    "−10°.",
+    "90°."
+   ],
+   [
+    0
+   ],
+   "A. Vrai : l'extension normale du genou est de 0°. 145° est la valeur normale de la flexion. Une extension négative traduirait un recurvatum, une extension impossible un flessum."
+  ],
+  [
+   "m",
+   "Où se situe précisément la douleur lors d'une tendinopathie de la 'patte d'oie' ?",
+   [
+    "À la face interne, partie supérieure du tibia.",
+    "À la face antérieure, sur la rotule.",
+    "Sur le bord externe du fémur.",
+    "Dans le creux poplité, à l'arrière du genou."
+   ],
+   [
+    0
+   ],
+   "A. Vrai : la patte d'oie est l'insertion commune du couturier, du droit interne et du demi-tendineux, à la face interne de l'extrémité supérieure du tibia ; c'est là que siège la douleur de la tendinopathie."
+  ],
+  [
+   "m",
+   "Quel signe clinique témoigne d'une lésion du ligament croisé lors d'une flexion à 90° ?",
+   [
+    "Le choc rotulien.",
+    "Le signe du tiroir.",
+    "La manœuvre de Mc Murray.",
+    "Le signe du rabot."
+   ],
+   [
+    1
+   ],
+   "B. Vrai : genou fléchi à 90°, le signe du tiroir recherche un déplacement antérieur ou postérieur anormal du tibia sous le fémur, qui signe une rupture du ligament croisé."
+  ],
+  [
+   "m",
+   "Comment appelle-t-on l'impossibilité pour un patient allongé de décoller le membre inférieur tendu du lit ?",
+   [
+    "Le syndrome clinostatique.",
+    "Le salut coxal.",
+    "Le signe de la sonnette.",
+    "Le signe du tiroir."
+   ],
+   [
+    0
+   ],
+   "A. Vrai : le clinostatisme, ou syndrome clinostatique, est l'impossibilité de décoller le talon du plan du lit, jambe tendue, en dehors de tout déficit neurologique. Il témoigne d'une atteinte du cotyle ou du petit trochanter."
+  ],
+  [
+   "m",
+   "Pour suspecter une rupture du ligament croisé antérieur, quel test de laxité antéro- postérieure est le plus approprié ?",
+   [
+    "Le test de la patte d'oie.",
+    "Le choc rotulien.",
+    "Le signe du tiroir antérieur.",
+    "Le test de Patrick (FABER)."
+   ],
+   [
+    2
+   ],
+   "C. Vrai : parmi ces propositions, c'est le signe du tiroir antérieur qui explore la laxité antéro-postérieure et donc le ligament croisé antérieur. Le choc rotulien signe un épanchement, le test de Patrick les sacro-iliaques."
+  ],
+  [
+   "m",
+   "L'examen clinique d'un patient suspect de lésion méniscale comprend le « grinding test ». En quoi consiste-t-il ?",
+   [
+    "Une mise en tension latérale du genou en extension complète.",
+    "Une compression verticale du talon avec rotations, patient sur le ventre.",
+    "Une percussion directe de l'interligne fémoro-tibial avec un marteau à réflexes.",
+    "Une flexion passive maximale pour toucher le talon contre la fesse."
+   ],
+   [
+    1
+   ],
+   "B. Vrai : le grinding test (test d'Apley) se fait patient sur le ventre, genou fléchi à 90° : l'examinateur appuie verticalement sur le talon tout en imprimant des rotations, ce qui comprime les ménisques et réveille la douleur en cas de lésion méniscale."
+  ],
+  [
+   "m",
+   "Dans quel cas utilise-t-on un goniomètre lors de l'examen du genou ?",
+   [
+    "Pour quantifier la force du quadriceps.",
+    "Pour mesurer les angles de flexion et d'extension.",
+    "Pour mesurer le diamètre de la cuisse.",
+    "Pour tester la sensibilité cutanée."
+   ],
+   [
+    1
+   ],
+   "B. Vrai : le goniomètre sert à mesurer les amplitudes articulaires, ici les angles de flexion et d'extension. La mesure est surtout comparative avec le côté opposé."
+  ],
+  [
+   "m",
+   "Quelle manœuvre spécifique teste le muscle supra-épineux à l'épaule ?",
+   [
+    "Palm-up test",
+    "Manœuvre de Jobe",
+    "Signe du clairon",
+    "Test de Gerber"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : la manœuvre de Jobe teste le supra-épineux. Le Palm-up test explore le long biceps, le Press belly test le sub-scapulaire, la rotation externe contrariée l'infra-épineux."
+  ],
+  [
+   "m",
+   "Le « signe du clairon » positif à l'épaule traduit une atteinte de quel muscle ?",
+   [
+    "Muscle trapèze",
+    "Muscle grand pectoral",
+    "Muscle deltoïde",
+    "Muscle infra-épineux"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : le signe du clairon — le patient doit relever le coude pour porter la main à la bouche, faute de rotation externe active — traduit une atteinte de l'infra-épineux, principal rotateur externe."
+  ],
+  [
+   "m",
+   "Comment interprète-t-on cliniquement une limitation de la mobilité active alors que la mobilité passive est conservée ?",
+   [
+    "Une capsulite rétractile",
+    "Une omarthrose",
+    "Une arthrite aiguë",
+    "Une étiologie tendineuse (rupture)"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : une mobilité passive conservée alors que la mobilité active est limitée oriente vers une cause tendineuse, typiquement une rupture de la coiffe. Dans la capsulite rétractile, les deux mobilités sont limitées."
+  ],
+  [
+   "m",
+   "Quel muscle de la coiffe des rotateurs est spécifiquement exploré par le « Belly Press test » ?",
+   [
+    "Le supra-épineux",
+    "Le long biceps",
+    "Le sub-scapulaire",
+    "Le petit rond"
+   ],
+   [
+    2
+   ],
+   "C. Vrai : le Belly press test (Press belly test) explore le sub-scapulaire, rotateur interne de l'épaule."
+  ],
+  [
+   "m",
+   "La manœuvre de Yocum consiste à demander au patient de poser sa main sur l'épaule opposée et de lever le coude contre résistance. Quel est son objectif ?",
+   [
+    "Rechercher un conflit sous-acromial",
+    "Vérifier la stabilité postérieure",
+    "Tester la force du deltoïde",
+    "Mesurer l'amplitude de la rotation interne"
+   ],
+   [
+    0
+   ],
+   "A. Vrai : la manœuvre de Yocum — main sur l'épaule opposée, le patient lève le coude contre résistance — recherche un conflit sous-acromial."
+  ],
+  [
+   "m",
+   "Quel signe clinique lors de la palpation permet de confirmer une synovite ou un épanchement articulaire ?",
+   [
+    "La présence de craquements lors du mouvement",
+    "Le comblement des creux anatomiques",
+    "Une amyotrophie rapide",
+    "Une rougeur cutanée systématique"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : à la palpation, c'est le comblement des creux anatomiques qui confirme une synovite ou un épanchement articulaire. La palpation apprécie aussi la chaleur locale et recherche un point douloureux exquis."
+  ],
+  [
+   "m",
+   "Le test de Patte explore les rotateurs externes. Quelle est la consigne donnée au patient ?",
+   [
+    "Pousser vers l'extérieur contre la main de l'examinateur, bras en abduction à 90°",
+    "Écarter les bras le long du corps",
+    "Tourner les paumes vers le haut bras tendus",
+    "Tirer le coude vers l'arrière"
+   ],
+   [
+    0
+   ],
+   "A. Vrai : le test de Patte explore les rotateurs externes — bras en abduction à 90°, coude fléchi, le patient pousse vers l'extérieur contre la main de l'examinateur."
+  ],
+  [
+   "m",
+   "Dans le « Lift-off test » de Gerber, que doit faire le patient si son muscle sub-scapulaire est sain ?",
+   [
+    "Toucher son épaule opposée",
+    "Décoller le dos de sa main de sa région lombaire",
+    "Maintenir son bras en l'air contre pesanteur",
+    "Serrer la main de l'examinateur"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : dans le Lift-off test de Gerber, main posée au dos sur la région lombaire, un sub-scapulaire sain permet de décoller le dos de la main. L'impossibilité de la décoller signe son atteinte."
+  ],
+  [
+   "m",
+   "Un patient présentant une douleur de l'épaule sans limitation des mobilités (active ou passive) oriente vers :",
+   [
+    "Une omarthrose évoluée",
+    "Une pathologie tendineuse non rompue (tendinopathie ou conflit)",
+    "Une capsulite rétractile",
+    "Une rupture massive de la coiffe"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : une épaule douloureuse dont les mobilités active et passive sont conservées oriente vers une pathologie tendineuse non rompue — tendinopathie ou conflit. Une rupture massive limiterait l'actif, une capsulite l'actif et le passif."
+  ],
+  [
+   "m",
+   "Lors de la mesure de l'abduction de l'épaule, quel outil est utilisé pour quantifier l'angle ?",
+   [
+    "Un stéthoscope",
+    "Un marteau réflexe",
+    "Un goniomètre",
+    "Un centisouple (mètre ruban)"
+   ],
+   [
+    2
+   ],
+   "C. Vrai : l'amplitude articulaire se quantifie au goniomètre. Pour mémoire, à l'épaule : antéflexion 180°, abduction 180°, rotation interne 90°, rotation externe 80°."
+  ],
+  [
+   "m",
+   "Le test de Neer est considéré comme positif si :",
+   [
+    "Une douleur est déclenchée lors de l'élévation passive maximale du bras",
+    "Le patient ne peut pas maintenir son bras à l'horizontale",
+    "Le bras retombe brusquement quand on lâche la résistance",
+    "Une sensation de déboîtement apparaît"
+   ],
+   [
+    0
+   ],
+   "A. Vrai : le test de Neer est positif quand l'élévation passive maximale du bras, omoplate bloquée, déclenche la douleur : c'est un test de conflit sous-acromial."
+  ],
+  [
+   "m",
+   "Combien de tendons composent classiquement la nappe tendineuse de la coiffe des rotateurs selon les supports pédagogiques ?",
+   [
+    "8 tendons",
+    "5 tendons",
+    "3 tendons",
+    "2 tendons"
+   ],
+   [
+    1
+   ],
+   "B. Vrai : la coiffe des rotateurs est décrite comme une nappe de cinq tendons — supra-épineux, infra-épineux, petit rond, sub-scapulaire, auxquels s'ajoute le long biceps qui traverse l'articulation."
+  ],
+  [
+   "m",
+   "Une amyotrophie de la fosse infra-épineuse, visible à l'inspection postérieure, suggère une lésion de quel tendon ?",
+   [
+    "Le tendon de l'infra-épineux",
+    "Le tendon du grand pectoral",
+    "Le tendon du sub-scapulaire",
+    "Le tendon du supra-épineux"
+   ],
+   [
+    0
+   ],
+   "A. Vrai : une amyotrophie de la fosse infra-épineuse, visible dès l'inspection postérieure, suggère une lésion du tendon de l'infra-épineux. Le cours signale aussi l'amyotrophie deltoïdienne et celle de la fosse sus-épineuse."
+  ],
+  [
+   "m",
+   "Quelle manœuvre est utilisée pour explorer spécifiquement l'articulation sterno- claviculaire ?",
+   [
+    "L'auscultation du creux axillaire",
+    "La mesure de la rotation externe",
+    "Le test de Jobe",
+    "La palpation directe à la recherche d'une tuméfaction ou douleur"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : la sterno-claviculaire est superficielle — une synovite y est facilement perceptible dès l'inspection, et la palpation directe recherche la tuméfaction ou le point douloureux exquis."
+  ],
+  [
+   "m",
+   "Quel est le diagnostic le plus probable devant une épaule bloquée en actif ET en passif chez un patient diabétique ?",
+   [
+    "Un conflit sous-acromial simple",
+    "Une instabilité antérieure",
+    "Une rupture du long biceps",
+    "Une capsulite rétractile"
+   ],
+   [
+    3
+   ],
+   "D. Vrai : une épaule bloquée en actif ET en passif, surtout chez un patient diabétique, est une capsulite rétractile. Le diabète en est un terrain classique."
+  ]
+ ]
+}
