@@ -1,3 +1,10 @@
+## v181 — histoplasmoses et sporotrichose du manuel SoAP (tome 2)
+
+- **Histoplasmoses** (ch. 10) : 31 QCM de plus, soit 42 — les deux variétés, la maladie de Darling à petites levures intramacrophagiques contre la forme africaine à grandes levures dans les plasmodes, le faux aspect de capsule, l'uréase qui sépare les deux variétés, la macrospore échinulée, et l'histoplasmose vertébrale qui imite le mal de Pott.
+- **Sporotrichose** (ch. 13) : 31 QCM de plus, soit 40 — le syndrome du jardinier, le chancre sporotrichosique, le thermodimorphisme Sabouraud à 27 °C contre gélose au sang à 37 °C, les macroconidies en manchon, le corps en cigare, le corps astéroïde de Splendore-Hoeppli, et l'iodure de potassium encore traitement de choix en zone d'endémie.
+
+129 paquets, 3114 cartes.
+
 ## v180 — aspergilloses et pneumocystose du manuel SoAP (tome 2)
 
 - **Aspergillose pulmonaire** (ch. 9) : 38 QCM de plus, soit 50 — la tête aspergillaire unisériée ou bisériée, le filament septé à ramification dichotomique à angle aigu, la truffe et le signe du grelot, la maladie de Hinson-Pepys, le poumon de fermier, le galactomannane, et les caractères en culture d'*A. fumigatus* et d'*A. niger*.

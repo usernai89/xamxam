@@ -1,1 +1,738 @@
-{"chap": "myco-3", "src": "Sporotrichose", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "La sporotrichose :", ["est le plus souvent sous-cutanée", "est habituellement bénigne", "est rarement généralisée", "est due à Sporothrix schenckii", "est due à Cryptococcus neoformans"], [0, 1, 2, 3], "Sporothrix schenckii : mycose d'inoculation, bénigne.", "Définis la sporotrichose."], ["m", "Sporothrix schenckii est dimorphique car :", ["il est filamenteux à 25 °C", "filamenteux dans la nature et sur Sabouraud", "il est levure à 37 °C", "levure dans les tissus et sur gélose au sang", "il est levure à 25 °C et filamenteux à 37 °C"], [0, 1, 2, 3], "Filament au froid, levure à 37 °C : la règle des dimorphiques.", "Pourquoi dit-on que Sporothrix schenckii est dimorphique ?"], ["m", "La contamination par la sporotrichose :", ["par traumatisme par du bois ou des végétaux contaminés", "plus rarement par griffure d'animal", "d'où des localisations aux mains", "et aux membres supérieurs", "par inhalation massive de spores"], [0, 1, 2, 3], "Inoculation par une écharde : main et membre supérieur.", "Comment se contamine-t-on par la sporotrichose ?"], ["m", "Sujets exposés à la sporotrichose :", ["agriculteurs", "jardiniers et fleuristes", "charpentiers", "mineurs (épidémie de 3 000 mineurs en Afrique du Sud)", "personnel de laboratoire d'hématologie"], [0, 1, 2, 3], "Métiers au contact du bois et des végétaux.", "Quels sont les sujets exposés à la sporotrichose ?"], ["m", "La forme cutanée de la sporotrichose :", ["nodule ou papule indolore au point d'inoculation", "siège surtout à la main et aux doigts", "se nécrose ou s'ulcère", "est suivie de nodules en chapelet le long des lymphatiques", "débute par une adénopathie fébrile"], [0, 1, 2, 3], "Chancre d'inoculation puis chapelet lymphangitique.", "Décris la forme cutanée de la sporotrichose."], ["m", "Les autres formes de sporotrichose :", ["muqueuses", "ostéo-articulaires", "oculaires et pulmonaires", "généralisées, surtout chez l'immunodéprimé", "sont toujours bénignes"], [0, 1, 2, 3], "Les formes généralisées peuvent être mortelles.", "Cite les autres formes de sporotrichose."], ["m", "L'examen direct dans la sporotrichose :", ["montre des levures allongées en forme de cigare", "de 3-5 × 2-3 µm", "bourgeonnantes", "elles sont rarement visibles", "montre toujours de nombreuses levures"], [0, 1, 2, 3], "Levures en cigare, rares ; l'histologie peut montrer des corps astéroïdes.", "Que montre l'examen direct dans la sporotrichose ?"], ["m", "La meilleure méthode de diagnostic de la sporotrichose :", ["la culture", "sur Sabouraud : colonies filamenteuses", "avec conidies en bouquets et en manchon autour des filaments", "sur gélose au sang à 37 °C : forme levure", "l'examen direct, très sensible"], [0, 1, 2, 3], "La culture fait le diagnostic ; l'examen direct est peu sensible.", "Quelle est la meilleure méthode de diagnostic de la sporotrichose ?"], ["m", "Le traitement de la sporotrichose :", ["itraconazole 200 mg/j", "poursuivi 2 à 4 semaines après la guérison des lésions, soit 3 à 6 mois", "l'iodure de potassium était utilisé historiquement", "l'amphotéricine B pour les formes graves", "une cure courte de 7 jours suffit"], [0, 1, 2, 3], "Itraconazole prolongé, amphotéricine B si grave.", "Quel est le traitement de la sporotrichose ?"]]}
+{
+ "chap": "myco-3",
+ "src": "Sporotrichose · Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 13 : sporotrichose",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "La sporotrichose :",
+   [
+    "est le plus souvent sous-cutanée",
+    "est habituellement bénigne",
+    "est rarement généralisée",
+    "est due à Sporothrix schenckii",
+    "est due à Cryptococcus neoformans"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sporothrix schenckii : mycose d'inoculation, bénigne.",
+   "Définis la sporotrichose."
+  ],
+  [
+   "m",
+   "Sporothrix schenckii est dimorphique car :",
+   [
+    "il est filamenteux à 25 °C",
+    "filamenteux dans la nature et sur Sabouraud",
+    "il est levure à 37 °C",
+    "levure dans les tissus et sur gélose au sang",
+    "il est levure à 25 °C et filamenteux à 37 °C"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Filament au froid, levure à 37 °C : la règle des dimorphiques.",
+   "Pourquoi dit-on que Sporothrix schenckii est dimorphique ?"
+  ],
+  [
+   "m",
+   "La contamination par la sporotrichose :",
+   [
+    "par traumatisme par du bois ou des végétaux contaminés",
+    "plus rarement par griffure d'animal",
+    "d'où des localisations aux mains",
+    "et aux membres supérieurs",
+    "par inhalation massive de spores"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Inoculation par une écharde : main et membre supérieur.",
+   "Comment se contamine-t-on par la sporotrichose ?"
+  ],
+  [
+   "m",
+   "Sujets exposés à la sporotrichose :",
+   [
+    "agriculteurs",
+    "jardiniers et fleuristes",
+    "charpentiers",
+    "mineurs (épidémie de 3 000 mineurs en Afrique du Sud)",
+    "personnel de laboratoire d'hématologie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Métiers au contact du bois et des végétaux.",
+   "Quels sont les sujets exposés à la sporotrichose ?"
+  ],
+  [
+   "m",
+   "La forme cutanée de la sporotrichose :",
+   [
+    "nodule ou papule indolore au point d'inoculation",
+    "siège surtout à la main et aux doigts",
+    "se nécrose ou s'ulcère",
+    "est suivie de nodules en chapelet le long des lymphatiques",
+    "débute par une adénopathie fébrile"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chancre d'inoculation puis chapelet lymphangitique.",
+   "Décris la forme cutanée de la sporotrichose."
+  ],
+  [
+   "m",
+   "Les autres formes de sporotrichose :",
+   [
+    "muqueuses",
+    "ostéo-articulaires",
+    "oculaires et pulmonaires",
+    "généralisées, surtout chez l'immunodéprimé",
+    "sont toujours bénignes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les formes généralisées peuvent être mortelles.",
+   "Cite les autres formes de sporotrichose."
+  ],
+  [
+   "m",
+   "L'examen direct dans la sporotrichose :",
+   [
+    "montre des levures allongées en forme de cigare",
+    "de 3-5 × 2-3 µm",
+    "bourgeonnantes",
+    "elles sont rarement visibles",
+    "montre toujours de nombreuses levures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Levures en cigare, rares ; l'histologie peut montrer des corps astéroïdes.",
+   "Que montre l'examen direct dans la sporotrichose ?"
+  ],
+  [
+   "m",
+   "La meilleure méthode de diagnostic de la sporotrichose :",
+   [
+    "la culture",
+    "sur Sabouraud : colonies filamenteuses",
+    "avec conidies en bouquets et en manchon autour des filaments",
+    "sur gélose au sang à 37 °C : forme levure",
+    "l'examen direct, très sensible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La culture fait le diagnostic ; l'examen direct est peu sensible.",
+   "Quelle est la meilleure méthode de diagnostic de la sporotrichose ?"
+  ],
+  [
+   "m",
+   "Le traitement de la sporotrichose :",
+   [
+    "itraconazole 200 mg/j",
+    "poursuivi 2 à 4 semaines après la guérison des lésions, soit 3 à 6 mois",
+    "l'iodure de potassium était utilisé historiquement",
+    "l'amphotéricine B pour les formes graves",
+    "une cure courte de 7 jours suffit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Itraconazole prolongé, amphotéricine B si grave.",
+   "Quel est le traitement de la sporotrichose ?"
+  ],
+  [
+   "m",
+   "Les noms de la sporotrichose :",
+   [
+    "on l'appelle syndrome du jardinier",
+    "on l'appelle maladie des éleveurs de roses",
+    "on l'appelle Christmas tree disease",
+    "c'est une mycose chronique ou subaiguë, cosmopolite, sévissant sur un mode endémo-épidémique ou sporadique",
+    "on l'appelle maladie de Darling"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Tous ces noms disent la même chose : c'est une mycose d'inoculation par les végétaux."
+  ],
+  [
+   "m",
+   "Le complexe d'espèces Sporothrix schenckii :",
+   [
+    "S. schenckii est actuellement connu comme un complexe d'espèces",
+    "ces espèces diffèrent par leurs modes de transmission et leurs prédilections d'hôte",
+    "elles diffèrent par leur virulence et leur sensibilité aux antifongiques",
+    "au moins six espèces ont été individualisées grâce à la biologie moléculaire",
+    "il n'existe qu'une seule espèce"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les six espèces : S. brasiliensis, S. luriei, S. globosa, S. schenckii sensu stricto, S. mexicana et S. pallida."
+  ],
+  [
+   "m",
+   "L'intérêt de la sporotrichose en santé publique :",
+   [
+    "c'est une pathologie méconnue en Afrique subsaharienne",
+    "aucune donnée n'existe pour la région ouest-africaine",
+    "des cas ont été notés en Afrique du Sud, au Zimbabwe, en Asie, au Brésil, en Amérique centrale et au Mexique",
+    "c'est une atteinte relativement rare",
+    "elle est bien documentée en Afrique de l'Ouest"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "À Madagascar, onze cas ont été rapportés de 2001 à 2003, après une maladie décrite de 1909 à 1923 puis oubliée."
+  ],
+  [
+   "m",
+   "Les épidémies de sporotrichose :",
+   [
+    "au début des années 1940, une épidémie a touché 3000 mineurs d'or en Afrique du Sud",
+    "une deuxième épidémie lympho-cutanée dans une mine d'or sud-africaine en 2011 a touché 87 mineurs",
+    "en 1988, une épidémie a atteint 15 États des États-Unis chez 84 forestiers et jardiniers",
+    "au Brésil, une épidémie à Rio de Janeiro entre 1998 et 2001 a donné 178 cas, dont 5 % de vétérinaires",
+    "aucune épidémie n'a été décrite"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les conditions de température et d'humidité expliquent ces épidémies, comme celle des mines du Transvaal."
+  ],
+  [
+   "m",
+   "L'histoire de la sporotrichose :",
+   [
+    "en 1898, Schenck décrit le premier cas au Johns Hopkins Hospital de Baltimore",
+    "Hektoen et Perkins donnèrent le nom de Sporothrix schenckii à l'agent isolé",
+    "en 1984, Fukushiro signale plus de 2500 cas recensés depuis 1945 au Japon",
+    "le premier cas de sporotrichose associée au sida a été signalé en 1986",
+    "la maladie a été décrite au XXIe siècle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une nouvelle espèce, Sporothrix luriei, aurait été isolée en Italie en 1903."
+  ],
+  [
+   "m",
+   "Taxonomie de Sporothrix schenckii :",
+   [
+    "phylum des Ascomycota",
+    "classe des Sordariomycetes",
+    "ordre des Ophiostomatales",
+    "famille des Ophiostomataceae",
+    "phylum des Zygomycota"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un ordre de champignons associés au bois : d'où l'habitat et le mode de contamination."
+  ],
+  [
+   "m",
+   "La pathogénie de la sporotrichose :",
+   [
+    "la contamination résulte généralement d'un traumatisme par du bois ou des végétaux infestés",
+    "plus rarement d'une griffure",
+    "l'incubation est variable, de quelques jours à 3 semaines, pouvant atteindre 3 mois",
+    "elle se traduit par un nodule ulcéro-bourgeonnant, le chancre sporotrichosique",
+    "l'incubation est de quelques heures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Son évolution ulcérée ou végétante peut simuler une pyodermite ou un granulome pyogénique."
+  ],
+  [
+   "m",
+   "L'habitat de Sporothrix schenckii :",
+   [
+    "ce sont des saprophytes ubiquitaires de l'environnement",
+    "ils survivent dans le sol, les eaux de surface et la végétation en décomposition",
+    "on les trouve dans le bois, le foin, les graines et divers épineux, sous forme mycélienne",
+    "on les retrouve chez le chat, le chameau, le cheval, les rongeurs, les poissons et les perroquets",
+    "ils ne vivent que chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez l'homme et l'animal, le champignon prend la forme levure, dite corps en cigare."
+  ],
+  [
+   "m",
+   "La sporotrichose féline :",
+   [
+    "c'est la zoonose la plus fréquente dans le monde",
+    "la contamination survient par contact direct avec les lésions ulcéreuses",
+    "elle survient par griffures ou morsures de chat",
+    "des cas humains par contact avec des chiens malades ou morsure de rongeur ont été rapportés",
+    "le chat ne transmet pas la maladie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les personnes qui manipulent des chats ou chiens malades sont à risque : vétérinaires, soigneurs, propriétaires."
+  ],
+  [
+   "m",
+   "L'inoculation transcutanée dans la sporotrichose :",
+   [
+    "elle peut résulter d'une piqûre par une écharde, une épine ou une ronce",
+    "elle peut résulter d'une piqûre d'insecte ou d'un outil de jardinage",
+    "elle peut résulter de la manipulation de copeaux de bois ou de balles de foin",
+    "la contamination interhumaine est rare",
+    "la contamination est surtout interhumaine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La possibilité d'une contamination par voie aérienne doit aussi être envisagée, et explique les formes pulmonaires."
+  ],
+  [
+   "m",
+   "Les professions exposées à la sporotrichose :",
+   [
+    "la charpenterie, le jardinage, l'agriculture",
+    "l'horticulture, la fleuristerie, l'apiculture",
+    "la chasse, la pêche, l'élevage d'animaux",
+    "la pratique vétérinaire",
+    "aucune profession n'est exposée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La culture de roses est la pratique emblématique, d'où le nom de maladie des éleveurs de roses."
+  ],
+  [
+   "m",
+   "La répartition géographique de la sporotrichose :",
+   [
+    "elle est principalement observée dans les régions tropicales et subtropicales humides",
+    "Brésil, Colombie, Costa Rica, delta du Mississippi, Venezuela, Guatemala et Mexique sont concernés",
+    "l'Asie du Sud-Est, particulièrement l'Indonésie, l'Afrique du Sud et l'Australie le sont aussi",
+    "en Europe, on a observé une augmentation des cas en Italie",
+    "elle est limitée aux zones froides"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La prévalence est supérieure en Asie, au Brésil, en Amérique centrale, au Mexique, en Afrique du Sud et au Zimbabwe."
+  ],
+  [
+   "m",
+   "La forme lympho-cutanée de la sporotrichose :",
+   [
+    "c'est la plus fréquente, observée dans plus de 75 % des cas",
+    "elle débute par une papule indurée de 2 à 4 cm de diamètre",
+    "celle-ci apparaît entre 7 et 30 jours après l'inoculation",
+    "l'induration progressive mène à un nodule, puis à une ulcération appelée gomme ou chancre sporotrichosique",
+    "c'est une forme rare"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les nodules s'échelonnent ensuite le long du trajet lymphatique : c'est le chapelet sporotrichosique."
+  ],
+  [
+   "m",
+   "La forme cutanée fixée de la sporotrichose :",
+   [
+    "aucune dissémination lymphatique ne se produit",
+    "les lésions demeurent localisées au site d'inoculation initiale",
+    "des lésions papulaires, des plaques, des lésions nodulaires, verruqueuses ou ulcérées peuvent apparaître",
+    "elles siègent sur la face, le cou, le tronc ou les jambes",
+    "elle dissémine par voie lymphatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La chronicité est fréquente, faute de résolution spontanée ; un érythème noueux est possible."
+  ],
+  [
+   "m",
+   "Les formes ostéo-articulaires de la sporotrichose :",
+   [
+    "elles peuvent donner une monoarthrite avec œdème, effusion synoviale et atteinte fonctionnelle",
+    "la main, le poignet, le coude, la cheville et le genou sont les sièges les plus fréquents",
+    "sans traitement, l'infection évolue vers l'ostéomyélite",
+    "cette forme touche presque exclusivement les patients ayant un déficit profond de l'immunité cellulaire",
+    "elles touchent l'immunocompétent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La biopsie de la synoviale est bien supérieure à la ponction articulaire pour le diagnostic."
+  ],
+  [
+   "m",
+   "Les formes muqueuses et pulmonaires de la sporotrichose :",
+   [
+    "les formes muqueuses donnent des nodules dans le nez, la bouche, le pharynx, le larynx et la trachée",
+    "elles peuvent être confondues avec une stomatite, une glossite, une laryngite ou une rhinite d'autre cause",
+    "la forme pulmonaire suit l'inhalation ou la dissémination hématogène du champignon",
+    "cette localisation est souvent cavitaire et réalise une pseudo-tuberculose",
+    "il n'existe pas de forme pulmonaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La forme pulmonaire est rare et répond mal au traitement ; elle touche surtout les hommes de 30 à 60 ans avec tabac, alcool ou VIH."
+  ],
+  [
+   "m",
+   "Les prélèvements dans la sporotrichose :",
+   [
+    "après asepsie antibactérienne soigneuse, on prélève le pus des lésions, les squames ou les croûtes",
+    "le prélèvement se fait par grattage au bistouri ou à la curette",
+    "en cas d'atteinte profonde, on recueille les exsudats, ou on fait des biopsies d'organes",
+    "on peut faire des aspirations bronchiques, une ponction lombaire, et rarement mettre le sang en culture",
+    "un seul prélèvement est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le site dépend de la symptomatologie : il faut prélever là où la maladie se manifeste."
+  ],
+  [
+   "m",
+   "L'examen direct dans la sporotrichose, selon le manuel :",
+   [
+    "il se réalise entre lame et lamelle en dilacérant finement le prélèvement",
+    "les frottis sont colorés au Gram après fixation",
+    "la forme parasitaire est souvent difficile à observer, car peu abondante",
+    "il s'agit d'éléments levuriformes appelés corps en cigare",
+    "le champignon est très abondant"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un examen direct négatif ne suffit pas : c'est la culture qui fera le diagnostic."
+  ],
+  [
+   "m",
+   "Le thermodimorphisme de Sporothrix schenckii :",
+   [
+    "la culture se fait sur Sabouraud à 25-27 °C, où l'on obtient des filaments mycéliens",
+    "elle se fait aussi sur gélose au sang à 37 °C en atmosphère humide, où l'on obtient des levures",
+    "cette transformation réversible dépend de la température et de la composition du milieu",
+    "elle est caractéristique du complexe Sporothrix schenckii, champignon thermodimorphique",
+    "le champignon ne change pas de forme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le tube est préférable à la boîte de Pétri, avec un bouchon à vis hermétique, pour le confinement et contre la déshydratation."
+  ],
+  [
+   "m",
+   "L'aspect macroscopique des cultures de Sporothrix :",
+   [
+    "les colonies se développent rapidement, en 3 à 7 jours à température ambiante",
+    "le délai est parfois retardé et impose de garder les tubes 4 semaines",
+    "sur Sabouraud, les colonies sont crémeuses, plates, à surface ondulée",
+    "leur teinte va du blanc crème au brun chocolat, puis devient progressivement noire",
+    "les colonies restent blanches"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elles se recouvrent de replis en rayons avec le temps. Sur gélose au sang à 37 °C, ce sont de petites colonies crémeuses, humides et blanchâtres."
+  ],
+  [
+   "m",
+   "L'aspect microscopique de la forme filamenteuse de Sporothrix :",
+   [
+    "on retrouve des hyphes septés, fins, d'aspect gracile et hyalin",
+    "des filaments branchés perpendiculairement portent de petites conidies ovoïdes ou allongées, claires",
+    "puis apparaissent des macroconidies en goutte ou triangulaires en toupie, de coloration brune",
+    "ces macroconidies sont placées en manchon autour des filaments",
+    "les filaments sont épais et non septés"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le manchon de macroconidies brunes autour du filament est l'image caractéristique en culture."
+  ],
+  [
+   "m",
+   "La forme levure de Sporothrix en culture :",
+   [
+    "sur gélose au sang à 37 °C, on observe des levures ovales en cigare",
+    "elles mesurent 2,5 à 3 sur 3,5 à 6,5 µm",
+    "certaines possèdent des tubes germinatifs rappelant leur origine filamenteuse",
+    "le passage d'une forme à l'autre dépend de la température",
+    "les levures sont sphériques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le corps en cigare est le nom donné à cette levure allongée, dans les tissus comme en culture."
+  ],
+  [
+   "m",
+   "Le diagnostic immunologique de la sporotrichose :",
+   [
+    "les techniques immunologiques sont peu contributives au diagnostic",
+    "ni l'agglutination, ni la précipitation, ni la fixation du complément, ni l'immunodiffusion n'aident réellement",
+    "l'intradermoréaction à la sporotrichine peut être positive en zone d'endémie chez des sujets sans aucun signe clinique",
+    "elle est positive chez moins de 90 % des cas confirmés et considérée peu utile",
+    "la sérologie fait le diagnostic"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les techniques classiques sont à réserver aux formes profondes, et à interpréter selon le contexte clinique et épidémiologique."
+  ],
+  [
+   "m",
+   "Le diagnostic moléculaire de la sporotrichose :",
+   [
+    "le génotypage repose sur des biomarqueurs génétiques : RAPD, AFLP, PCR-RFLP, ou MALDI-TOF",
+    "la méthode de référence repose sur les séquences d'ADN codant la calmoduline, la bêta-tubuline et le facteur d'allongement de la traduction",
+    "les espaceurs internes transcrits du ribosome sont aussi recommandés comme marqueurs",
+    "les méthodes fondées sur la PCR ont une sensibilité et une spécificité plus élevées que le phénotypage",
+    "le phénotypage suffit à identifier les espèces"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ces techniques ne sont pas utilisées en routine, mais c'est la taxonomie moléculaire qui a révélé le complexe d'espèces."
+  ],
+  [
+   "m",
+   "L'histologie de la sporotrichose :",
+   [
+    "l'analyse histologique est souvent le mode de découverte précoce, alors que le diagnostic n'a pas été évoqué cliniquement",
+    "les biopsies sont colorées au PAS ou à l'hémalun-éosine-safran",
+    "on observe une réaction granulomateuse épithélioïde, gigantocellulaire et suppurée au centre",
+    "les levures, bien colorées au PAS ou au Gomori-Grocott, sont à rechercher dans la zone suppurée",
+    "l'histologie ne montre rien"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les levures apparaissent rondes en coupe transversale, ou en navette en coupe longitudinale, avec un bourgeonnement polaire à base large."
+  ],
+  [
+   "m",
+   "Le corps astéroïde dans la sporotrichose :",
+   [
+    "c'est le signe indirect, appelé aussi phénomène de Splendore-Hoeppli",
+    "c'est un nodule extracellulaire centré autour d'un élément fongique",
+    "il mesure 10 à 30 µm de diamètre",
+    "il a une forme stellaire, avec des rayons de matériel éosinophile",
+    "c'est un élément parasitaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il traduit la réaction de l'hôte dans les formes chroniques, non le champignon lui-même."
+  ],
+  [
+   "m",
+   "Le traitement des formes cutanéo-lymphatiques de la sporotrichose :",
+   [
+    "l'itraconazole est le traitement de choix, à 100 à 200 mg par jour pendant 3 à 6 mois",
+    "chez l'enfant, la dose est de 5 mg/kg par jour sans dépasser 200 mg",
+    "les doses sont plus fortes, 200 à 400 mg par jour, dans les formes ostéo-articulaires et les disséminations au cours du VIH",
+    "la durée y est très longue, au minimum 6 mois, allant jusqu'à un an et demi",
+    "aucun traitement n'est efficace"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le but est de stériliser le foyer infectieux et d'éviter la dissémination en cas d'immunodépression sévère."
+  ],
+  [
+   "m",
+   "La solution saturée d'iodure de potassium dans la sporotrichose :",
+   [
+    "elle est utilisée en alternative si l'itraconazole n'est pas disponible",
+    "elle s'administre par voie orale, dans du lait, pendant au moins 3 mois",
+    "la posologie est de 5 à 50 gouttes trois fois par jour chez l'adulte, 1 à 10 gouttes chez l'enfant",
+    "malgré ses effets digestifs et thyroïdiens, elle reste le traitement de choix dans la plupart des zones endémiques",
+    "elle est contre-indiquée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le produit a un goût amer et peut donner une intolérance digestive, un iodisme et une allergie."
+  ],
+  [
+   "m",
+   "Les autres antifongiques de la sporotrichose :",
+   [
+    "le fluconazole, à 200 à 800 mg par jour, ne dépasse pas 75 % de guérison et est réservé en cas d'intolérance",
+    "la griséofulvine a été utilisée avec succès",
+    "le kétoconazole, à 200 à 600 mg par jour, est moins utilisé du fait de ses effets secondaires et d'une efficacité moindre",
+    "la terbinafine, à 500 mg par jour pendant 3 à 6 mois, a une action fongicide rapide",
+    "un seul antifongique existe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La cryothérapie et la thermothérapie par rayonnement infrarouge sont efficaces dans les lésions limitées."
+  ],
+  [
+   "m",
+   "Le traitement des formes graves de sporotrichose :",
+   [
+    "dans la forme pulmonaire, l'amphotéricine B intraveineuse est relayée par l'itraconazole, parfois avec résection",
+    "dans l'ostéo-arthrite, l'itraconazole est donné à 200 mg deux fois par jour pendant 12 mois",
+    "dans la forme cérébro-méningée, l'amphotéricine B est donnée en première intention, puis relayée par itraconazole ou fluconazole",
+    "l'amphotéricine B et la 5-fluorocytosine sont réservées aux formes systémiques",
+    "toutes les formes se traitent par voie locale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Certains isolats sont résistants à l'amphotéricine B : d'où l'intérêt d'identifier l'espèce du complexe."
+  ],
+  [
+   "m",
+   "La prévention de la sporotrichose :",
+   [
+    "il n'existe aucun vaccin",
+    "on réduit le risque par le port de gants, de bottes et de manches longues",
+    "cela vaut lors de la manipulation des rosiers, des balles de foin, des plants de pin et de tout matériel pouvant couper ou perforer la peau",
+    "il est conseillé d'éviter tout contact de la peau avec la mousse de sphaigne",
+    "un vaccin existe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les patients atteints de sida ont besoin d'un traitement d'entretien à vie par itraconazole contre les formes méningées et disséminées."
+  ]
+ ]
+}

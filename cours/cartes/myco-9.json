@@ -1,1 +1,780 @@
-{"chap": "myco-9", "src": "Histoplasmoses (Pr K. Sylla)", "obj": ["Définir les histoplasmoses et décrire la morphologie des levures et filaments", "Citer 5 facteurs individuels favorisant les histoplasmoses", "Énumérer les circonstances cliniques d'une histoplasmose à H. capsulatum var. capsulatum et var. duboisii", "Décrire les étapes du diagnostic mycologique", "Citer 2 molécules avec leurs indications et 4 mesures de prévention"], "cards": [["m", "Les histoplasmoses :", ["sont des mycoses superficielles et profondes", "sont dues à Histoplasma capsulatum, champignon dimorphique", "var. capsulatum : histoplasmose américaine", "var. duboisii : histoplasmose africaine", "sont dues à une levure encapsulée"], [0, 1, 2, 3], "Un seul champignon dimorphique, deux variétés, deux maladies.", "Définis les histoplasmoses."], ["m", "Les levures des deux variétés d'Histoplasma capsulatum :", ["var. capsulatum : petites levures de 2-4 µm", "var. capsulatum : intramacrophagiques", "var. duboisii : grandes levures de 10-15 µm", "var. duboisii : levures en citron", "var. duboisii : petites levures de 2-4 µm"], [0, 1, 2, 3], "Petites et intramacrophagiques (américaine) ; grandes en citron (africaine).", "Oppose les levures des deux variétés d'Histoplasma capsulatum."], ["m", "Dans la nature, Histoplasma capsulatum :", ["est sous forme filamenteuse", "vit dans les sols humides", "riches en excréments d'oiseaux et de chauves-souris", "grottes, pigeonniers, poulaillers", "vit sous forme levure dans le sol"], [0, 1, 2, 3], "Filament dans le sol, levure dans les tissus.", "Où vit Histoplasma capsulatum dans la nature ?"], ["m", "La contamination par Histoplasma capsulatum var. capsulatum :", ["se fait par inhalation de spores", "il n'y a pas de transmission interhumaine", "risque de contamination au laboratoire à partir des cultures", "impose des précautions au laboratoire", "se fait par contact interhumain"], [0, 1, 2, 3], "Inhalation ; danger pour le personnel de laboratoire.", "Comment se contamine-t-on par Histoplasma capsulatum var. capsulatum ?"], ["m", "Facteurs individuels favorisant les histoplasmoses :", ["atteinte surtout du nourrisson, avant 2 ans", "sexe masculin, du fait de la profession", "fréquentation de grottes, tunnels et pigeonniers", "élevage de volailles", "immunodépression"], [1, 2, 3, 4], "C'est l'âge actif (20-50 ans) qui est touché, par la profession : grottes, pigeonniers, volailles. Et toute immunodépression.", "Cite 5 facteurs individuels favorisant les histoplasmoses."], ["m", "Les formes de l'histoplasmose américaine :", ["primo-infection pulmonaire avec syndrome pseudo-grippal", "adénopathies médiastinales", "forme pulmonaire chronique simulant une tuberculose, avec cavités", "formes disséminées de l'immunodéprimé", "atteinte osseuse lytique isolée, typique"], [0, 1, 2, 3], "L'atteinte osseuse lytique évoque plutôt l'histoplasmose africaine.", "Décris les formes de l'histoplasmose américaine."], ["m", "L'histoplasmose africaine :", ["a un tropisme cutané (papules, nodules, abcès froids)", "atteint les ganglions", "atteint les os avec des lésions lytiques", "peut simuler un mal de Pott", "donne surtout une pneumopathie cavitaire"], [0, 1, 2, 3], "Peau, ganglions, os : la triade africaine (var. duboisii).", "Décris l'histoplasmose africaine."], ["m", "Le diagnostic mycologique des histoplasmoses :", ["prélèvements : LBA, biopsies cutanées ou muqueuses, moelle, sang", "examen direct et frottis au Giemsa", "levures intramacrophagiques", "culture sur Sabouraud", "diagnostic uniquement sérologique"], [0, 1, 2, 3], "Giemsa (levures intramacrophagiques) et culture.", "Décris le diagnostic mycologique des histoplasmoses."], ["m", "Tests immunologiques dans l'histoplasmose :", ["recherche d'anticorps", "mise en évidence des bandes H et M", "recherche d'antigène circulant dans le sang", "recherche d'antigène dans les urines", "l'antigénémie est inutile dans les formes disséminées"], [0, 1, 2, 3], "L'antigène circulant est très utile dans les formes disséminées.", "Quels sont les tests immunologiques utiles dans l'histoplasmose ?"], ["m", "Le traitement des histoplasmoses :", ["itraconazole pour les formes pulmonaires non compliquées", "itraconazole en traitement d'entretien et prophylaxie", "amphotéricine B pour les formes compliquées", "amphotéricine B pour les formes disséminées", "cotrimoxazole en première intention"], [0, 1, 2, 3], "Itraconazole pour les formes simples, amphotéricine B pour les graves.", "Cite 2 molécules du traitement des histoplasmoses et leurs indications."], ["m", "La prévention des histoplasmoses :", ["éviter les grottes et biotopes de chauves-souris", "se protéger par un masque lors des activités exposées", "sensibiliser les professions à risque", "prophylaxie chez l'immunodéprimé exposé", "vaccination des voyageurs"], [0, 1, 2, 3], "Pas de vaccin : éviction, masque, information.", "Cite 4 mesures de prévention des histoplasmoses."]]}
+{
+ "chap": "myco-9",
+ "src": "Histoplasmoses (Pr K. Sylla) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 10 : histoplasmoses",
+ "obj": [
+  "Définir les histoplasmoses et décrire la morphologie des levures et filaments",
+  "Citer 5 facteurs individuels favorisant les histoplasmoses",
+  "Énumérer les circonstances cliniques d'une histoplasmose à H. capsulatum var. capsulatum et var. duboisii",
+  "Décrire les étapes du diagnostic mycologique",
+  "Citer 2 molécules avec leurs indications et 4 mesures de prévention"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les histoplasmoses :",
+   [
+    "sont des mycoses superficielles et profondes",
+    "sont dues à Histoplasma capsulatum, champignon dimorphique",
+    "var. capsulatum : histoplasmose américaine",
+    "var. duboisii : histoplasmose africaine",
+    "sont dues à une levure encapsulée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un seul champignon dimorphique, deux variétés, deux maladies.",
+   "Définis les histoplasmoses."
+  ],
+  [
+   "m",
+   "Les levures des deux variétés d'Histoplasma capsulatum :",
+   [
+    "var. capsulatum : petites levures de 2-4 µm",
+    "var. capsulatum : intramacrophagiques",
+    "var. duboisii : grandes levures de 10-15 µm",
+    "var. duboisii : levures en citron",
+    "var. duboisii : petites levures de 2-4 µm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Petites et intramacrophagiques (américaine) ; grandes en citron (africaine).",
+   "Oppose les levures des deux variétés d'Histoplasma capsulatum."
+  ],
+  [
+   "m",
+   "Dans la nature, Histoplasma capsulatum :",
+   [
+    "est sous forme filamenteuse",
+    "vit dans les sols humides",
+    "riches en excréments d'oiseaux et de chauves-souris",
+    "grottes, pigeonniers, poulaillers",
+    "vit sous forme levure dans le sol"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Filament dans le sol, levure dans les tissus.",
+   "Où vit Histoplasma capsulatum dans la nature ?"
+  ],
+  [
+   "m",
+   "La contamination par Histoplasma capsulatum var. capsulatum :",
+   [
+    "se fait par inhalation de spores",
+    "il n'y a pas de transmission interhumaine",
+    "risque de contamination au laboratoire à partir des cultures",
+    "impose des précautions au laboratoire",
+    "se fait par contact interhumain"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Inhalation ; danger pour le personnel de laboratoire.",
+   "Comment se contamine-t-on par Histoplasma capsulatum var. capsulatum ?"
+  ],
+  [
+   "m",
+   "Facteurs individuels favorisant les histoplasmoses :",
+   [
+    "atteinte surtout du nourrisson, avant 2 ans",
+    "sexe masculin, du fait de la profession",
+    "fréquentation de grottes, tunnels et pigeonniers",
+    "élevage de volailles",
+    "immunodépression"
+   ],
+   [
+    1,
+    2,
+    3,
+    4
+   ],
+   "C'est l'âge actif (20-50 ans) qui est touché, par la profession : grottes, pigeonniers, volailles. Et toute immunodépression.",
+   "Cite 5 facteurs individuels favorisant les histoplasmoses."
+  ],
+  [
+   "m",
+   "Les formes de l'histoplasmose américaine :",
+   [
+    "primo-infection pulmonaire avec syndrome pseudo-grippal",
+    "adénopathies médiastinales",
+    "forme pulmonaire chronique simulant une tuberculose, avec cavités",
+    "formes disséminées de l'immunodéprimé",
+    "atteinte osseuse lytique isolée, typique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'atteinte osseuse lytique évoque plutôt l'histoplasmose africaine.",
+   "Décris les formes de l'histoplasmose américaine."
+  ],
+  [
+   "m",
+   "L'histoplasmose africaine :",
+   [
+    "a un tropisme cutané (papules, nodules, abcès froids)",
+    "atteint les ganglions",
+    "atteint les os avec des lésions lytiques",
+    "peut simuler un mal de Pott",
+    "donne surtout une pneumopathie cavitaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Peau, ganglions, os : la triade africaine (var. duboisii).",
+   "Décris l'histoplasmose africaine."
+  ],
+  [
+   "m",
+   "Le diagnostic mycologique des histoplasmoses :",
+   [
+    "prélèvements : LBA, biopsies cutanées ou muqueuses, moelle, sang",
+    "examen direct et frottis au Giemsa",
+    "levures intramacrophagiques",
+    "culture sur Sabouraud",
+    "diagnostic uniquement sérologique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Giemsa (levures intramacrophagiques) et culture.",
+   "Décris le diagnostic mycologique des histoplasmoses."
+  ],
+  [
+   "m",
+   "Tests immunologiques dans l'histoplasmose :",
+   [
+    "recherche d'anticorps",
+    "mise en évidence des bandes H et M",
+    "recherche d'antigène circulant dans le sang",
+    "recherche d'antigène dans les urines",
+    "l'antigénémie est inutile dans les formes disséminées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'antigène circulant est très utile dans les formes disséminées.",
+   "Quels sont les tests immunologiques utiles dans l'histoplasmose ?"
+  ],
+  [
+   "m",
+   "Le traitement des histoplasmoses :",
+   [
+    "itraconazole pour les formes pulmonaires non compliquées",
+    "itraconazole en traitement d'entretien et prophylaxie",
+    "amphotéricine B pour les formes compliquées",
+    "amphotéricine B pour les formes disséminées",
+    "cotrimoxazole en première intention"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Itraconazole pour les formes simples, amphotéricine B pour les graves.",
+   "Cite 2 molécules du traitement des histoplasmoses et leurs indications."
+  ],
+  [
+   "m",
+   "La prévention des histoplasmoses :",
+   [
+    "éviter les grottes et biotopes de chauves-souris",
+    "se protéger par un masque lors des activités exposées",
+    "sensibiliser les professions à risque",
+    "prophylaxie chez l'immunodéprimé exposé",
+    "vaccination des voyageurs"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pas de vaccin : éviction, masque, information.",
+   "Cite 4 mesures de prévention des histoplasmoses."
+  ],
+  [
+   "m",
+   "Les deux variétés d'Histoplasma capsulatum :",
+   [
+    "H. capsulatum var. capsulatum est l'agent de l'histoplasmose classique, dite américaine ou à petites formes",
+    "on l'appelle aussi maladie de Darling",
+    "H. capsulatum var. duboisii est l'agent de l'histoplasmose africaine, dite à grandes formes",
+    "ce sont des champignons dimorphiques",
+    "les deux variétés donnent la même maladie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Deux variétés d'une même espèce, mais deux maladies distinctes par l'épidémiologie, la clinique et la taille des levures."
+  ],
+  [
+   "m",
+   "L'intérêt épidémiologique des histoplasmoses :",
+   [
+    "la forme américaine est endémique en Amérique du Nord, où l'on parle de mycose de la vallée du Mississippi",
+    "elle existe aussi en Amérique du Sud et en Asie, avec des cas sporadiques en Europe et en Afrique",
+    "un cas récent a été rapporté au Sénégal chez un patient autochtone",
+    "la forme africaine se limite au continent africain",
+    "les deux formes ont la même répartition"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'histoplasmose africaine est retrouvée exclusivement en Afrique noire : Sénégal, Niger, Nigeria, Afrique centrale."
+  ],
+  [
+   "m",
+   "L'histoplasmose américaine et le sida :",
+   [
+    "elle est considérée comme une affection opportuniste et classante du sida",
+    "elle a connu un regain d'intérêt avec la pandémie, avec une augmentation des cas dans les années 80 aux États-Unis",
+    "en 1987, le CDC d'Atlanta l'a incluse comme nouveau critère dans la classification du sida",
+    "dans les années 90, plus de 20 % des patients sidéens ont présenté une histoplasmose",
+    "elle n'a aucun lien avec le VIH"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'histoplasmose africaine, elle, semble moins influencée par le VIH."
+  ],
+  [
+   "m",
+   "Taxonomie d'Histoplasma capsulatum :",
+   [
+    "phylum des Ascomycotina",
+    "classe des Ascomycètes",
+    "ordre des Onygenales",
+    "famille des Onygenaceae",
+    "phylum des Basidiomycota"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le même ordre que les dermatophytes : les Onygenales regroupent des champignons kératinophiles et dimorphiques."
+  ],
+  [
+   "m",
+   "Le dimorphisme d'Histoplasma capsulatum :",
+   [
+    "il se présente sous forme de levure chez l'homme",
+    "il se présente sous forme de filament mycélien à l'état saprophyte ou en culture",
+    "les levures sont souvent intracellulaires, dans les cellules du système des phagocytes mononucléés",
+    "elles deviennent extracellulaires après éclatement de la cellule hôte",
+    "il est levure dans la nature et filament chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Levure chez l'hôte, filament dehors : c'est la définition même d'un champignon dimorphique."
+  ],
+  [
+   "m",
+   "La biologie d'Histoplasma capsulatum :",
+   [
+    "les terres humides, entre -18 et 37 °C, permettent sa croissance",
+    "le champignon survit plus de 10 ans dans la terre",
+    "les spores et les levures sont inactivées par une longue exposition au-dessus de 40 °C",
+    "la croissance est inhibée à un pH inférieur à 5 et supérieur à 10",
+    "il ne survit que quelques jours dans le sol"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les conditions sèches facilitent aussi l'inactivation des spores : d'où l'intérêt d'arroser le sol avant de travailler en zone à risque."
+  ],
+  [
+   "m",
+   "La pathogénie des histoplasmoses :",
+   [
+    "les spores inhalées sont phagocytées par les macrophages",
+    "à l'intérieur des macrophages, elles se transforment en levures et se multiplient",
+    "l'éclatement du macrophage libère les levures",
+    "celles-ci se disséminent par voie sanguine ou lymphatique et colonisent poumon, foie, rate et peau",
+    "les spores restent dans l'alvéole"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le macrophage, censé le détruire, devient son véhicule : c'est ce qui explique la dissémination."
+  ],
+  [
+   "m",
+   "L'habitat d'Histoplasma capsulatum :",
+   [
+    "la variété capsulatum est présente dans les sols enrichis en matières azotées",
+    "notamment les sols riches en fientes d'oiseaux ou de volailles, ou en guano de chauves-souris",
+    "pigeonniers, poulaillers, grottes, galeries et tunnels sont les lieux classiques",
+    "pour la variété duboisii, le biotope originel est mal connu",
+    "le biotope des deux variétés est bien connu"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les levures se retrouvent aussi chez le chien, le chat, les bovins et le cheval pour la variété capsulatum, et chez certains primates comme le babouin pour duboisii."
+  ],
+  [
+   "m",
+   "Les modes de contamination par Histoplasma :",
+   [
+    "pour la variété capsulatum, la contamination se fait par inhalation des spores aéroportées",
+    "pour la variété duboisii, elle est présumée d'origine aérienne",
+    "on incrimine aussi pour duboisii une origine transcutanée, au décours d'une blessure avec contamination tellurique",
+    "il n'y a pas de contamination interhumaine, l'homme n'hébergeant que la forme levure",
+    "la contamination est interhumaine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La voie digestive est également suspectée pour la variété duboisii."
+  ],
+  [
+   "m",
+   "Les facteurs favorisant les histoplasmoses :",
+   [
+    "la profession : éleveurs de pigeons et de volailles, ouvriers des tunnels et puits, personnels de laboratoire, spéléologues",
+    "l'état immunitaire : infection à VIH avec un taux de lymphocytes T CD4 abaissé",
+    "les terrains prédisposants : cancer, éthylisme, diabète",
+    "l'âge : la maladie touche surtout les adultes jeunes, entre 20 et 30 ans",
+    "aucune profession n'est exposée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'histoplasmose africaine prédomine chez le sujet noir, l'histoplasmose à H. capsulatum chez le sujet blanc. Le séjour en zone d'endémie et un sol riche en matières organiques sont les facteurs généraux."
+  ],
+  [
+   "m",
+   "L'histoplasmose américaine, formes cliniques :",
+   [
+    "elle est asymptomatique dans 95 % des cas",
+    "on individualise une forme pulmonaire aiguë, une forme chronique et une forme disséminée",
+    "la forme pulmonaire aiguë débute après une incubation d'une à trois semaines, sur un mode pseudo-grippal",
+    "elle associe malaise, fièvre modérée et vagues douleurs",
+    "elle est toujours symptomatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle peut rester latente ou, exceptionnellement, donner dyspnée, hémoptysies et douleurs thoraciques en cas d'infestation massive."
+  ],
+  [
+   "m",
+   "La radiographie dans l'histoplasmose pulmonaire aiguë :",
+   [
+    "elle révèle le complexe ganglio-pulmonaire",
+    "on observe des adénopathies hilaires uni- ou bilatérales",
+    "on observe des infiltrats parenchymateux",
+    "on peut voir des opacités miliaires ou nodulaires plus ou moins disséminées",
+    "la radiographie est normale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le complexe ganglio-pulmonaire rappelle celui de la primo-infection tuberculeuse."
+  ],
+  [
+   "m",
+   "La forme pulmonaire chronique de l'histoplasmose américaine :",
+   [
+    "elle se traduit par des cavités uniques ou multiples",
+    "ou par des infiltrats pseudotumoraux, appelés histoplasmomes, plus ou moins calcifiés",
+    "on peut observer des transformations granulomateuses ou fibreuses du médiastin et des atteintes du péricarde",
+    "l'évolution se fait lentement vers l'insuffisance respiratoire et le cœur pulmonaire chronique",
+    "elle guérit spontanément"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un histoplasmome calcifié peut être pris pour une tumeur ou une séquelle de tuberculose."
+  ],
+  [
+   "m",
+   "La forme disséminée de l'histoplasmose américaine :",
+   [
+    "elle résulte de la dispersion du champignon à tout le système réticulo-endothélial par les macrophages infestés",
+    "elle s'observe en cas d'insuffisance de l'immunité à médiation cellulaire : enfant, diabète, hémopathies malignes, corticothérapie et surtout VIH",
+    "chez le patient séropositif, elle survient plus volontiers quand les CD4 sont inférieurs à 150 par microlitre",
+    "elle peut suivre immédiatement une contamination ou résulter de la réactivation d'une infestation ancienne",
+    "elle ne touche que l'immunocompétent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La fièvre est élevée, l'état général profondément atteint : adénopathies, splénomégalie, plus rarement hépatomégalie et atteinte médullaire. Sans traitement, elle est constamment mortelle."
+  ],
+  [
+   "m",
+   "Les lésions cutanées de l'histoplasmose africaine :",
+   [
+    "des papules lenticulaires, des nodules dermo-épidermiques ou hypodermiques",
+    "des abcès froids parfois fistulisés, des ulcérations",
+    "elles siègent surtout au niveau du tronc et de la tête",
+    "elles traînent des semaines, des mois, voire des années",
+    "elle n'atteint pas la peau"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez le sujet séropositif, des lésions ombiliquées proches d'un molluscum contagiosum peuvent s'observer."
+  ],
+  [
+   "m",
+   "Les localisations osseuses de l'histoplasmose africaine :",
+   [
+    "elles simulent la tuberculose",
+    "l'histoplasmose vertébrale ressemble au mal de Pott",
+    "elle peut provoquer des compressions médullaires",
+    "les atteintes des poignets, coudes, genoux, sternum ou côtes dessinent radiologiquement des géodes mal limitées",
+    "le squelette est épargné"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les localisations ganglionnaires, isolées ou satellites, ressemblent à des adénites tuberculeuses : l'histoplasmose africaine est la grande simulatrice de la tuberculose."
+  ],
+  [
+   "m",
+   "Les formes disséminées de l'histoplasmose africaine :",
+   [
+    "elles sont rares, mais d'une extrême gravité",
+    "l'atteinte hépatosplénique est constamment mortelle",
+    "les lésions gastro-intestinales, péritonéales et urogénitales sont rares",
+    "à la différence de l'histoplasmose classique, l'atteinte pulmonaire est exceptionnelle",
+    "l'atteinte pulmonaire est au premier plan"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "De véritables formes septicémiques ont été décrites."
+  ],
+  [
+   "m",
+   "Les prélèvements dans les histoplasmoses :",
+   [
+    "dans la forme américaine, on prélève crachats, expectorations, lavage broncho-alvéolaire, pus d'abcès ou sang",
+    "on peut aussi faire une biopsie d'organe profond : poumon, foie",
+    "dans la forme africaine, on prélève des croûtes et du pus d'abcès cutanés",
+    "plus rarement, on procède à une biopsie d'organe ou à une ponction de moelle",
+    "un seul type de prélèvement convient"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ces prélèvements doivent être transportés immédiatement au laboratoire."
+  ],
+  [
+   "m",
+   "Histoplasma capsulatum var. capsulatum à l'examen direct :",
+   [
+    "il se présente sous forme de petites levures de 1 à 3 µm de diamètre",
+    "elles sont toujours intracellulaires, localisées dans les macrophages",
+    "leur paroi est épaisse, entourée d'un halo clair non colorable par le Giemsa, donnant l'aspect d'une capsule",
+    "ces levures bourgeonnent, ce qui les distingue des leishmanies et des toxoplasmes",
+    "elles sont extracellulaires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est ce faux aspect de capsule qui a valu au champignon son nom de capsulatum."
+  ],
+  [
+   "m",
+   "Histoplasma capsulatum var. duboisii à l'examen direct :",
+   [
+    "il se présente sous forme de grosses levures de 10 à 12 µm de diamètre",
+    "elles ont un double contour",
+    "elles sont localisées dans des cellules géantes multinucléées appelées plasmodes",
+    "ce sont des levures bourgeonnantes, à base de bourgeonnement étroite",
+    "elles mesurent 1 à 3 µm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Grande levure à double contour dans un plasmode : c'est l'image de l'histoplasmose africaine."
+  ],
+  [
+   "m",
+   "La culture des histoplasmes :",
+   [
+    "elle doit être effectuée sous poste de sécurité microbiologique",
+    "sur gélose de Sabouraud chloramphénicol, l'incubation se fait entre 25 et 30 °C pendant 8 à 15 jours",
+    "on observe des colonies blanchâtres, cotonneuses ou duveteuses, qui brunissent avec l'âge",
+    "sur Sabouraud enrichi, l'incubation à 37 °C pendant 5 à 30 jours donne des colonies brun-rouges, membraneuses et cérébriformes",
+    "la culture se fait à l'air libre"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le milieu enrichi contient sang, cœur, cerveau et cystéine, et donne la forme levure, semblable aux formes parasitaires."
+  ],
+  [
+   "m",
+   "Les macrospores échinulées des histoplasmes :",
+   [
+    "à l'examen microscopique au bleu coton, les filaments portent de petites spores de 2 à 3 µm",
+    "ils portent aussi de grosses chlamydospores rondes, parfois piriformes, de 10 à 25 µm",
+    "ces grosses spores ont une paroi épaisse, lisse ou échinulée",
+    "la présence de macrospores échinulées est caractéristique des deux histoplasmes",
+    "les filaments ne portent pas de spores"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La macrospore échinulée, hérissée de petites pointes, est l'image qui signe le genre Histoplasma en culture."
+  ],
+  [
+   "m",
+   "L'identification des variétés d'Histoplasma par l'uréase :",
+   [
+    "l'identification repose sur les critères morphologiques à l'examen direct et en culture",
+    "elle repose aussi sur l'activité uréase",
+    "H. capsulatum var. capsulatum a une activité uréase vive après 48 heures",
+    "H. capsulatum var. duboisii a une activité uréase très faible après 48 heures",
+    "les deux variétés ont la même activité uréase"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Uréase vive contre uréase faible : c'est le test biochimique qui sépare les deux variétés."
+  ],
+  [
+   "m",
+   "L'inoculation à l'animal dans les histoplasmoses :",
+   [
+    "l'animal de choix est le hamster doré",
+    "la souris et le cobaye peuvent être utilisés, mais sont moins sensibles",
+    "l'inoculation se fait par voie intrapéritonéale",
+    "les animaux meurent au bout de 8 à 45 jours, et l'autopsie montre des levures dans le foie et la rate",
+    "l'inoculation est impossible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une méthode de laboratoire spécialisé, pas de diagnostic courant."
+  ],
+  [
+   "m",
+   "L'histologie des histoplasmoses :",
+   [
+    "la variété capsulatum donne des formes tuberculoïdes, avec un infiltrat lympho-histiocytaire ou granuleux riche en macrophages",
+    "on y retrouve rarement des levures, que le Gomori-Grocott ou le PAS mettent en évidence",
+    "la variété duboisii donne des formes granuleuses",
+    "on y trouve de grandes levures dans de volumineuses cellules géantes, au sein d'un granulome à cellules épithélioïdes et histiomonocytaires",
+    "l'histologie est identique pour les deux variétés"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les colorations au PAS et à l'argent révèlent parfaitement la membrane des grandes levures."
+  ],
+  [
+   "m",
+   "L'intradermoréaction à l'histoplasmine :",
+   [
+    "elle devient positive quelques semaines après l'infection, sous forme d'une papule",
+    "elle persiste plusieurs années après la guérison de la maladie bénigne",
+    "elle se négative dans la maladie généralisée",
+    "elle réapparaît après un traitement efficace",
+    "une intradermoréaction négative élimine le diagnostic"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une intradermoréaction négative n'exclut pas une histoplasmose : elle est justement négative dans les formes graves."
+  ],
+  [
+   "m",
+   "Les réactions sérologiques dans les histoplasmoses :",
+   [
+    "elles décèlent des anticorps spécifiques, utiles pour les enquêtes épidémiologiques et dans les formes chroniques",
+    "l'immunodépression sous-jacente rend leur interprétation difficile dans les formes disséminées",
+    "on doit leur préférer la recherche d'antigènes circulants",
+    "la réaction de fixation du complément se positive à un taux supérieur au 1/32e",
+    "elles sont fiables dans les formes disséminées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'immunofluorescence indirecte utilise un étalement de levures sur lame ; sa réaction est faible ou nulle dans l'histoplasmose africaine et dans les formes disséminées."
+  ],
+  [
+   "m",
+   "La détection d'antigènes circulants et la PCR dans les histoplasmoses :",
+   [
+    "la détection d'antigènes circulants se fait par ELISA ou Western Blot",
+    "elle est positive même chez le sujet immunodéprimé",
+    "elle est réalisable à partir de tous les liquides biologiques",
+    "la PCR nichée est sensible et spécifique pour détecter le matériel génomique",
+    "la détection d'antigènes est négative chez l'immunodéprimé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est justement l'avantage de l'antigène sur l'anticorps : il ne dépend pas de la réponse immunitaire du patient."
+  ],
+  [
+   "m",
+   "Le traitement de l'histoplasmose américaine :",
+   [
+    "le traitement de choix reste l'amphotéricine B par voie intraveineuse, de préférence sous forme lipidique",
+    "l'itraconazole est l'azolé le plus efficace",
+    "dans la primo-infection de l'immunocompétent, habituellement bénigne et spontanément résolutive, on se dispense de tout traitement",
+    "les patients infestés par une dose massive de spores et très symptomatiques reçoivent de l'itraconazole 200 à 400 mg par jour pendant 6 à 12 semaines",
+    "toute primo-infection doit être traitée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le but du traitement est de stériliser le foyer infectieux et d'éviter les rechutes."
+  ],
+  [
+   "m",
+   "Le traitement des formes sévères et de la forme africaine :",
+   [
+    "dans les formes sévères ou disséminées de l'immunodéprimé, l'amphotéricine B est indispensable, à 0,7 à 1 mg/kg par jour",
+    "le relais est pris par l'itraconazole 400 mg par jour dès l'amélioration clinique",
+    "une prophylaxie secondaire à 200 mg par jour est nécessaire si le patient a encore moins de 200 CD4 par microlitre",
+    "dans la forme africaine, on donne l'amphotéricine B 3 semaines, puis un azolé pendant 1 an",
+    "les deux formes se traitent de la même manière"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans la forme africaine, il faut souvent répéter les cures et y associer l'exérèse des lésions ganglionnaires ou ostéo-articulaires."
+  ],
+  [
+   "m",
+   "Le suivi et la prévention des histoplasmoses :",
+   [
+    "la surveillance régulière par examens mycologiques est maintenue jusqu'à la négativation",
+    "les rechutes sont fréquentes, imposant une prophylaxie à vie chez les sujets à risque",
+    "il faut désinfecter les sols contaminés avec le formaldéhyde et éviter caves et grottes",
+    "il faut éviter de remuer les excréments d'oiseaux et de chauves-souris, et arroser le sol pour ne pas soulever la poussière",
+    "aucune prévention n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En zone à risque, le travailleur doit porter des habits de protection et un masque recouvrant le nez et la bouche."
+  ]
+ ]
+}
