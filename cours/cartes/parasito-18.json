@@ -1,1 +1,833 @@
-{"chap": "parasito-18", "src": "Cestodes adultes et taeniasis", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "Les cestodes :", ["sont des vers plats segmentés en anneaux", "hermaphrodites", "fixés par un scolex", "de quelques millimètres à plusieurs mètres", "sont des vers ronds"], [0, 1, 2, 3], "Plats, segmentés, hermaphrodites.", "Définis les cestodes."], ["m", "Les cestodoses intestinales de l'homme :", ["le taeniasis à Taenia saginata, ténia du bœuf, inerme", "le taeniasis à Taenia solium, ténia du porc, armé", "l'hyménolépiose à Hymenolepis nana", "la bothriocéphalose à Diphyllobothrium latum", "l'hydatidose"], [0, 1, 2, 3], "L'hydatidose est une larve, pas un adulte intestinal.", "Cite les cestodoses intestinales de l'homme."], ["m", "Taenia saginata :", ["mesure 4 à 8 m", "scolex sans crochets, dit inerme, à 4 ventouses", "1 000 à 2 000 anneaux", "anneaux mûrs à pores génitaux irrégulièrement alternés, éliminés activement", "scolex armé de crochets"], [0, 1, 2, 3], "Inerme, long, anneaux qui sortent seuls.", "Décris Taenia saginata."], ["m", "Taenia solium :", ["mesure 2 à 4 m", "scolex armé de 2 couronnes de crochets", "800 à 1 000 anneaux", "pores génitaux régulièrement alternés, anneaux éliminés passivement dans les selles", "il est inerme"], [0, 1, 2, 3], "Armé, plus court, anneaux passifs.", "Décris Taenia solium."], ["m", "L'œuf de Taenia :", ["arrondi", "coque épaisse brune à striation radiaire", "il contient un embryon hexacanthe à 6 crochets", "il est identique pour T. saginata et T. solium", "il est operculé"], [0, 1, 2, 3], "Identique pour les deux : l'œuf ne tranche pas.", "Décris l'œuf de Taenia."], ["m", "Le cycle de Taenia saginata :", ["le bovin est l'hôte intermédiaire", "il ingère les œufs", "l'embryon gagne ses muscles et forme un cysticerque (Cysticercus bovis)", "l'homme se contamine en mangeant du bœuf mal cuit", "l'homme est l'hôte intermédiaire"], [0, 1, 2, 3], "Bœuf : cysticerque ; homme : ver adulte.", "Décris le cycle de Taenia saginata."], ["m", "La différence majeure entre T. solium et T. saginata :", ["T. solium a pour hôte intermédiaire le porc", "l'homme peut aussi héberger ses larves", "en ingérant ses œufs : c'est la cysticercose", "la cysticercose peut être cérébrale et grave", "T. saginata donne aussi une cysticercose humaine"], [0, 1, 2, 3], "Seul T. solium donne la cysticercose humaine.", "Quelle est la différence majeure de cycle entre T. solium et T. saginata ?"], ["m", "Hymenolepis nana :", ["est le plus petit cestode de l'homme, quelques centimètres", "à transmission directe", "par les mains sales, sans hôte intermédiaire", "d'où sa fréquence chez l'enfant et en collectivité", "mesure plusieurs mètres"], [0, 1, 2, 3], "Petit, direct, fréquent chez l'enfant.", "Décris Hymenolepis nana."], ["m", "Le cycle du bothriocéphale :", ["c'est un cycle aquatique", "œuf operculé, puis coracidium cilié dans l'eau", "larve dans un cyclope", "puis dans un poisson d'eau douce, mangé cru ou mal cuit par l'homme", "il se transmet par les mains sales"], [0, 1, 2, 3], "Eau douce : cyclope puis poisson.", "Décris le cycle du bothriocéphale."], ["m", "La complication hématologique du bothriocéphale :", ["une anémie macrocytaire", "mégaloblastique, dite pseudo-biermérienne", "par consommation de la vitamine B12 par le ver", "elle impose une supplémentation en B12", "une anémie ferriprive"], [0, 1, 2, 3], "Le ver mange la B12 : anémie mégaloblastique.", "Quelle complication hématologique cause le bothriocéphale ?"], ["m", "La clinique des taeniasis :", ["souvent asymptomatique", "découverte par des anneaux dans le linge ou les selles", "sinon troubles digestifs : boulimie ou anorexie", "douleurs abdominales, nausées, troubles du transit", "toujours bruyante"], [0, 1, 2, 3], "Les anneaux font le diagnostic.", "Décris la clinique des taeniasis."], ["m", "Le diagnostic d'un taeniasis :", ["l'examen des anneaux", "après coloration au carmin : ramifications utérines et pores génitaux", "cela permet de préciser l'espèce", "la recherche des œufs dans les selles ou par scotch-test anal", "l'hémoculture"], [0, 1, 2, 3], "L'anneau donne l'espèce.", "Comment fait-on le diagnostic d'un taeniasis ?"], ["m", "Le traitement des taeniasis :", ["le praziquantel, 10 mg/kg en prise unique", "15 à 20 mg/kg pour Hymenolepis", "ou le niclosamide, 2 g chez l'adulte", "vitamine B12 en cas de bothriocéphalose", "le métronidazole"], [0, 1, 2, 3], "Praziquantel ou niclosamide.", "Quel est le traitement des taeniasis ?"], ["m", "La prévention des taeniasis :", ["éviter la viande mal cuite", "éviter le poisson d'eau douce mal cuit", "le contrôle vétérinaire des carcasses, à la recherche des cysticerques", "le dépistage et le traitement des porteurs, et la lutte contre le péril fécal", "la vaccination"], [0, 1, 2, 3], "Cuisson, contrôle vétérinaire, hygiène fécale.", "Comment prévient-on les taeniasis ?"]]}
+{
+ "chap": "parasito-18",
+ "src": "Cestodes adultes et taeniasis · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 20 : cestodoses adultes",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les cestodes :",
+   [
+    "sont des vers plats segmentés en anneaux",
+    "hermaphrodites",
+    "fixés par un scolex",
+    "de quelques millimètres à plusieurs mètres",
+    "sont des vers ronds"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Plats, segmentés, hermaphrodites.",
+   "Définis les cestodes."
+  ],
+  [
+   "m",
+   "Les cestodoses intestinales de l'homme :",
+   [
+    "le taeniasis à Taenia saginata, ténia du bœuf, inerme",
+    "le taeniasis à Taenia solium, ténia du porc, armé",
+    "l'hyménolépiose à Hymenolepis nana",
+    "la bothriocéphalose à Diphyllobothrium latum",
+    "l'hydatidose"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'hydatidose est une larve, pas un adulte intestinal.",
+   "Cite les cestodoses intestinales de l'homme."
+  ],
+  [
+   "m",
+   "Taenia saginata :",
+   [
+    "mesure 4 à 8 m",
+    "scolex sans crochets, dit inerme, à 4 ventouses",
+    "1 000 à 2 000 anneaux",
+    "anneaux mûrs à pores génitaux irrégulièrement alternés, éliminés activement",
+    "scolex armé de crochets"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Inerme, long, anneaux qui sortent seuls.",
+   "Décris Taenia saginata."
+  ],
+  [
+   "m",
+   "Taenia solium :",
+   [
+    "mesure 2 à 4 m",
+    "scolex armé de 2 couronnes de crochets",
+    "800 à 1 000 anneaux",
+    "pores génitaux régulièrement alternés, anneaux éliminés passivement dans les selles",
+    "il est inerme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Armé, plus court, anneaux passifs.",
+   "Décris Taenia solium."
+  ],
+  [
+   "m",
+   "L'œuf de Taenia :",
+   [
+    "arrondi",
+    "coque épaisse brune à striation radiaire",
+    "il contient un embryon hexacanthe à 6 crochets",
+    "il est identique pour T. saginata et T. solium",
+    "il est operculé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Identique pour les deux : l'œuf ne tranche pas.",
+   "Décris l'œuf de Taenia."
+  ],
+  [
+   "m",
+   "Le cycle de Taenia saginata :",
+   [
+    "le bovin est l'hôte intermédiaire",
+    "il ingère les œufs",
+    "l'embryon gagne ses muscles et forme un cysticerque (Cysticercus bovis)",
+    "l'homme se contamine en mangeant du bœuf mal cuit",
+    "l'homme est l'hôte intermédiaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Bœuf : cysticerque ; homme : ver adulte.",
+   "Décris le cycle de Taenia saginata."
+  ],
+  [
+   "m",
+   "La différence majeure entre T. solium et T. saginata :",
+   [
+    "T. solium a pour hôte intermédiaire le porc",
+    "l'homme peut aussi héberger ses larves",
+    "en ingérant ses œufs : c'est la cysticercose",
+    "la cysticercose peut être cérébrale et grave",
+    "T. saginata donne aussi une cysticercose humaine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Seul T. solium donne la cysticercose humaine.",
+   "Quelle est la différence majeure de cycle entre T. solium et T. saginata ?"
+  ],
+  [
+   "m",
+   "Hymenolepis nana :",
+   [
+    "est le plus petit cestode de l'homme, quelques centimètres",
+    "à transmission directe",
+    "par les mains sales, sans hôte intermédiaire",
+    "d'où sa fréquence chez l'enfant et en collectivité",
+    "mesure plusieurs mètres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Petit, direct, fréquent chez l'enfant.",
+   "Décris Hymenolepis nana."
+  ],
+  [
+   "m",
+   "Le cycle du bothriocéphale :",
+   [
+    "c'est un cycle aquatique",
+    "œuf operculé, puis coracidium cilié dans l'eau",
+    "larve dans un cyclope",
+    "puis dans un poisson d'eau douce, mangé cru ou mal cuit par l'homme",
+    "il se transmet par les mains sales"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Eau douce : cyclope puis poisson.",
+   "Décris le cycle du bothriocéphale."
+  ],
+  [
+   "m",
+   "La complication hématologique du bothriocéphale :",
+   [
+    "une anémie macrocytaire",
+    "mégaloblastique, dite pseudo-biermérienne",
+    "par consommation de la vitamine B12 par le ver",
+    "elle impose une supplémentation en B12",
+    "une anémie ferriprive"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le ver mange la B12 : anémie mégaloblastique.",
+   "Quelle complication hématologique cause le bothriocéphale ?"
+  ],
+  [
+   "m",
+   "La clinique des taeniasis :",
+   [
+    "souvent asymptomatique",
+    "découverte par des anneaux dans le linge ou les selles",
+    "sinon troubles digestifs : boulimie ou anorexie",
+    "douleurs abdominales, nausées, troubles du transit",
+    "toujours bruyante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les anneaux font le diagnostic.",
+   "Décris la clinique des taeniasis."
+  ],
+  [
+   "m",
+   "Le diagnostic d'un taeniasis :",
+   [
+    "l'examen des anneaux",
+    "après coloration au carmin : ramifications utérines et pores génitaux",
+    "cela permet de préciser l'espèce",
+    "la recherche des œufs dans les selles ou par scotch-test anal",
+    "l'hémoculture"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'anneau donne l'espèce.",
+   "Comment fait-on le diagnostic d'un taeniasis ?"
+  ],
+  [
+   "m",
+   "Le traitement des taeniasis :",
+   [
+    "le praziquantel, 10 mg/kg en prise unique",
+    "15 à 20 mg/kg pour Hymenolepis",
+    "ou le niclosamide, 2 g chez l'adulte",
+    "vitamine B12 en cas de bothriocéphalose",
+    "le métronidazole"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Praziquantel ou niclosamide.",
+   "Quel est le traitement des taeniasis ?"
+  ],
+  [
+   "m",
+   "La prévention des taeniasis :",
+   [
+    "éviter la viande mal cuite",
+    "éviter le poisson d'eau douce mal cuit",
+    "le contrôle vétérinaire des carcasses, à la recherche des cysticerques",
+    "le dépistage et le traitement des porteurs, et la lutte contre le péril fécal",
+    "la vaccination"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cuisson, contrôle vétérinaire, hygiène fécale.",
+   "Comment prévient-on les taeniasis ?"
+  ],
+  [
+   "m",
+   "Les taeniasis, définition :",
+   [
+    "ce sont des affections parasitaires bénignes et cosmopolites",
+    "elles sont dues à la présence d'adultes de cestodes dans le tube digestif de l'homme",
+    "elles sont liées aux habitudes alimentaires : viandes ou poissons crus ou mal cuits",
+    "trois espèces de ténias entraînent le taeniasis chez l'homme : T. solium, T. saginata et T. asiatica",
+    "elles sont dues à des nématodes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Taenia asiatica a été identifiée en 1980 à Taïwan, dans le foie et les viscères des porcs."
+  ],
+  [
+   "m",
+   "La gravité de Taenia solium :",
+   [
+    "seul T. solium entraîne de graves problèmes de santé",
+    "c'est à cause de la dissémination de ses larves, les Cysticercus cellulosae, dans les tissus de l'homme",
+    "l'homme en devient alors un hôte intermédiaire",
+    "T. solium est à l'origine de 30 % des cas d'épilepsie dans de nombreuses zones d'endémie",
+    "les deux espèces sont aussi graves l'une que l'autre"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Environ 11 millions de personnes sont infectées par T. solium dans le monde."
+  ],
+  [
+   "m",
+   "Classification des ténias :",
+   [
+    "embranchement des Plathelminthes",
+    "classe des Cestodes",
+    "ordre des Cyclophyllides",
+    "famille des Taeniidae",
+    "embranchement des Némathelminthes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Plathelminthes : ce sont des vers plats, à la différence des ascaris et des ankylostomes."
+  ],
+  [
+   "m",
+   "La morphologie générale des ténias :",
+   [
+    "ce sont des vers plats, blancs brillants, de grande taille",
+    "ils sont rubanés et segmentés en anneaux ou proglottis",
+    "à la suite du scolex, le cou donne naissance aux anneaux",
+    "l'ensemble des proglottis forme le corps du ténia, ou strobile",
+    "ils sont cylindriques et non segmentés"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les proglottis proches du cou sont plus larges que longs ; à maturité ils deviennent rectangulaires, en nouille plate."
+  ],
+  [
+   "m",
+   "Le scolex de Taenia saginata :",
+   [
+    "il est piriforme, déprimé au sommet",
+    "son diamètre est de 1,5 à 2 mm",
+    "il possède 4 ventouses elliptiques de 0,7 à 0,8 mm",
+    "il ne possède ni rostre ni crochet, d'où son nom de ténia inerme",
+    "il est armé de crochets"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Inerme : c'est le ténia du bœuf, long de 10 à 12 m à maturité."
+  ],
+  [
+   "m",
+   "Le scolex de Taenia solium :",
+   [
+    "il est sphérique, d'un diamètre de 1 mm",
+    "il possède 4 ventouses arrondies",
+    "il porte un rostre court muni d'une double couronne de crochets, d'où son nom de ténia armé",
+    "les crochets sont au nombre de 22 à 32, avec alternance de gros et de petits crochets",
+    "il est dépourvu de crochets"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Armé : c'est le ténia du porc, long de 6 à 8 m, donc moins long que T. saginata."
+  ],
+  [
+   "m",
+   "Les proglottis et l'utérus, distinction entre les deux ténias :",
+   [
+    "les pores génitaux sont irrégulièrement alternés chez T. saginata et régulièrement alternés chez T. solium",
+    "l'utérus de T. saginata porte plus de 15 ramifications dichotomiques de chaque côté de l'axe central",
+    "celui de T. solium n'en porte que 7 à 13, et elles sont dendritiques",
+    "le système reproducteur comporte 2 lobes ovariens et 300 à 1200 glandes testiculaires",
+    "les deux utérus sont identiques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Compter les ramifications utérines du proglottis est le moyen classique de distinguer les deux espèces."
+  ],
+  [
+   "m",
+   "L'émission des anneaux, distinction entre les deux ténias :",
+   [
+    "les anneaux de T. saginata sont émis isolément, activement, en forçant le sphincter anal, en dehors des selles",
+    "ceux de T. solium sont émis passivement, en chaînes de 10 anneaux environ, dans les selles",
+    "ce mode d'élimination détermine la technique de diagnostic à utiliser",
+    "l'adulte de T. saginata vit fixé à la muqueuse duodénale, celui de T. solium dans l'intestin grêle",
+    "les deux s'émettent de la même façon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "T. saginata sort tout seul dans les sous-vêtements, T. solium part avec les selles : d'où scotch-test pour l'un, examen des selles pour l'autre."
+  ],
+  [
+   "m",
+   "Les hôtes des taeniasis :",
+   [
+    "l'homme est le seul hôte définitif de T. saginata et de T. solium",
+    "les hôtes intermédiaires de T. saginata sont les bovidés",
+    "ceux de T. solium sont les suidés, c'est-à-dire les porcs",
+    "l'homme peut accidentellement devenir hôte intermédiaire pour T. solium",
+    "le porc est hôte intermédiaire des deux espèces"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Quand l'homme devient hôte intermédiaire de T. solium, c'est la cysticercose : sous-cutanée, musculaire, neurologique ou oculaire."
+  ],
+  [
+   "m",
+   "Les modes de contamination du taeniasis :",
+   [
+    "par ingestion de viande crue ou mal cuite de bœuf ou de porc contenant des larves cysticerques",
+    "la contamination peut être exogène, par ingestion des embryophores",
+    "elle peut être endogène, par auto-infestation : régurgitation et digestion des anneaux dans l'estomac",
+    "les embryons hexacanthes libérés passent dans la circulation et s'enkystent dans les organes",
+    "la contamination est transcutanée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'auto-infestation endogène est le mécanisme redoutable de la cysticercose : le porteur de ténia se contamine lui-même."
+  ],
+  [
+   "m",
+   "Le cycle des ténias chez l'hôte intermédiaire :",
+   [
+    "les embryophores sont ingérés par les bovidés ou les suidés",
+    "l'embryon hexacanthe, à six crochets, est libéré dans l'estomac et perfore le tube digestif",
+    "arrivé dans les muscles, il s'y fixe, se vésiculise et bourgeonne",
+    "la larve cysticerque, forme infestante, devient mature au bout de 3 à 4 mois",
+    "le parasite reste dans l'intestin de l'animal"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le protoscolex, scolex du futur ténia, se différencie à l'intérieur de la vésicule et reste invaginé."
+  ],
+  [
+   "m",
+   "Le cycle des ténias chez l'homme :",
+   [
+    "dans l'estomac, le scolex s'évagine",
+    "il migre dans l'intestin où il se fixe à la muqueuse",
+    "il devient adulte au bout de 2 à 3 mois et commence à éliminer ses anneaux",
+    "non traité, un ténia peut vivre et produire des proglottis pendant des décennies",
+    "le ténia meurt au bout de quelques semaines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Six à huit semaines après l'ingestion, les premiers symptômes digestifs peuvent apparaître."
+  ],
+  [
+   "m",
+   "La clinique du taeniasis :",
+   [
+    "le plus souvent latent, il n'est reconnu que par la découverte fortuite d'anneaux dans les sous-vêtements ou la literie",
+    "les signes digestifs sont variés : boulimie ou anorexie, nausées, alternance de diarrhée et de constipation",
+    "les douleurs sont souvent épigastriques ou pseudo-appendiculaires",
+    "un prurit anal peut se produire lors du passage d'un anneau de T. saginata",
+    "il est toujours bruyant"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'hyperéosinophilie et l'anémie macrocytaire mégaloblastique sont des signes d'orientation."
+  ],
+  [
+   "m",
+   "Le diagnostic parasitologique du taeniasis :",
+   [
+    "il repose sur l'identification des anneaux et la recherche des œufs dans les selles ou sur la marge anale",
+    "les anneaux de T. saginata sont aplatis, rectangulaires, blanchâtres, opaques, et restent mobiles",
+    "ceux de T. solium, mis en évidence dans les selles, sont dépourvus de mobilité",
+    "les embryophores sont rarement vus à l'examen des selles, car toujours enfermés dans les anneaux à leur émission",
+    "les œufs abondent dans les selles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En pratique, les embryophores de T. saginata et de T. solium sont très difficiles à différencier."
+  ],
+  [
+   "m",
+   "Le test de Graham dans le taeniasis :",
+   [
+    "il consiste à appliquer un ruban adhésif transparent sur la marge anale",
+    "il faut d'abord déplisser les plis radiés, puis coller le ruban sur une lame de verre",
+    "il doit être pratiqué le matin avant toute toilette",
+    "il met en évidence les embryophores de T. saginata, rarement ceux de T. solium",
+    "il se pratique après la toilette"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est la technique adaptée à T. saginata, dont les anneaux sortent activement par le sphincter anal."
+  ],
+  [
+   "m",
+   "Le CoAg-ELISA dans le taeniasis :",
+   [
+    "il permet la détection d'antigènes de ténia spécifiques dans les selles",
+    "il présente une meilleure sensibilité pour T. solium",
+    "c'est actuellement le test le plus fiable pour le diagnostic du taeniasis",
+    "dans les enquêtes, il détecte environ 2,5 fois plus de cas que la microscopie",
+    "il recherche des anticorps dans le sang"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il est réalisé à l'aide de sérums de lapin hyperimmuns élevés contre des antigènes somatiques du ver adulte."
+  ],
+  [
+   "m",
+   "Le traitement du taeniasis :",
+   [
+    "le but est de tuer ou de déloger le ténia de l'intestin",
+    "le praziquantel s'utilise à 5 à 10 mg/kg en prise unique",
+    "le niclosamide s'utilise à 2 g en prise unique chez l'adulte, après un repas léger, suivi deux heures plus tard d'un laxatif",
+    "l'albendazole peut aussi être utilisé, à 15 mg/kg par jour pendant 8 jours",
+    "aucun traitement n'existe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pour le niclosamide : 1 g chez l'enfant de 2 à 6 ans, 500 mg avant 2 ans."
+  ],
+  [
+   "m",
+   "La diphyllobothriose, définition :",
+   [
+    "anciennement appelée bothriocéphalose, c'est une maladie parasitaire zoonotique",
+    "elle est due à un ver plat du genre Diphyllobothrium",
+    "elle est transmise par l'ingestion de poissons crus ou insuffisamment cuits",
+    "Diphyllobothrium latum est l'espèce la plus répandue et la plus fréquente",
+    "elle est transmise par la viande de porc"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Linné la nomme Taenia lata en 1758 ; le parasite devient Diphyllobothrium latum au XIXe siècle."
+  ],
+  [
+   "m",
+   "L'intérêt de la diphyllobothriose :",
+   [
+    "la moitié des infestations est asymptomatique",
+    "elle se caractérise essentiellement par une anémie de type Biermer",
+    "celle-ci est due à la spoliation de l'organisme en vitamine B12",
+    "c'est aussi un indicateur de la pollution fécale des lacs",
+    "elle donne une anémie ferriprive"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le ver consomme la vitamine B12 à la place de son hôte : d'où l'anémie mégaloblastique."
+  ],
+  [
+   "m",
+   "Classification de Diphyllobothrium latum :",
+   [
+    "embranchement des Plathelminthes",
+    "classe des Cestodes",
+    "ordre des Pseudophyllidae",
+    "famille des Diphyllobothridae",
+    "ordre des Cyclophyllides"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les Taenia sont des Cyclophyllides, Diphyllobothrium un Pseudophyllide : deux ordres différents."
+  ],
+  [
+   "m",
+   "Le cycle de Diphyllobothrium latum :",
+   [
+    "les œufs éliminés en milieu aquatique s'embryonnent en 18 à 20 jours et donnent une larve ciliée nageuse, le coracidium",
+    "ingéré par un cyclops, premier hôte intermédiaire, le coracidium devient une larve procercoïde en 15 jours",
+    "ingéré par un petit poisson d'eau douce, deuxième hôte intermédiaire, elle devient larve plérocercoïde",
+    "la larve plérocercoïde est la forme infestante pour l'hôte définitif",
+    "le cycle ne comporte qu'un seul hôte intermédiaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Deux hôtes intermédiaires : un crustacé puis un poisson. C'est un cycle hétéroxène complexe."
+  ],
+  [
+   "m",
+   "Les hôtes paraténiques dans la diphyllobothriose :",
+   [
+    "ce sont les gros poissons prédateurs : truite, perche, brochet",
+    "ils accumulent les parasites des petits poissons infestés qu'ils mangent",
+    "ils appartiennent à la chaîne trophique des hôtes définitifs",
+    "ils assurent la dissémination du parasite et en constituent le réservoir",
+    "ils sont indispensables au cycle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On les appelle aussi hôtes d'attente ou hôtes de réencapsulation : le parasite y stagne sans évoluer."
+  ],
+  [
+   "m",
+   "Le ver adulte de Diphyllobothrium latum :",
+   [
+    "il se fixe à la muqueuse intestinale au moyen de deux crochets bilatéraux, les bothridies",
+    "il peut atteindre plus de 10 mètres, voire jusqu'à 30 m, avec plus de 3000 proglottis",
+    "il évacue jusqu'à 1 000 000 d'œufs par jour et par ver",
+    "il peut vivre jusqu'à 20 ans",
+    "il mesure quelques centimètres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les œufs apparaissent dans les selles 5 à 6 semaines après le début de l'infection."
+  ],
+  [
+   "m",
+   "Le diagnostic de la diphyllobothriose :",
+   [
+    "il repose sur l'observation des œufs au microscope ou des proglottis à l'œil nu dans les selles",
+    "les anneaux sont plus larges que longs, avec un pore génital médian et un utérus en forme de rosette",
+    "les œufs sont bruns, ovalaires et operculés à l'extrémité la plus effilée, de 70 sur 60 µm",
+    "il n'existe pas de diagnostic sérologique pour la diphyllobothriose",
+    "la sérologie fait le diagnostic"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le parasite est très prolifique : le nombre d'œufs par champ est très élevé, leur découverte est facile."
+  ],
+  [
+   "m",
+   "La prophylaxie de la diphyllobothriose :",
+   [
+    "éviter la consommation de poissons crus, mal cuits ou fumés",
+    "bien cuire les poissons",
+    "congeler le poisson destiné à être consommé cru pendant au moins une semaine",
+    "les larves survivent à la mort du poisson mais sont détruites au-dessus de 50 °C",
+    "la congélation est inefficace"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le traitement repose sur le praziquantel à 15 mg/kg ou le niclosamide à 2 g en dose unique."
+  ],
+  [
+   "m",
+   "L'hyménolépiose, définition et espèces :",
+   [
+    "c'est une verminose intestinale tenace due à des cestodes du genre Hymenolepis",
+    "Hymenolepis nana est un parasite strict de l'homme, responsable du taeniasis infantile des régions chaudes",
+    "Hymenolepis diminuta est un parasite cosmopolite des rongeurs",
+    "sa larve cysticercoïde évolue chez différents arthropodes, dont le ver de farine",
+    "elle n'atteint que l'adulte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La prévalence d'H. nana varie entre 5 et 25 %, et peut atteindre 50 % dans les communautés pauvres."
+  ],
+  [
+   "m",
+   "Hymenolepis nana, morphologie :",
+   [
+    "c'est le plus petit des ténias spécifiques de l'homme",
+    "il mesure de 1 à 10 cm, habituellement 2 à 3 cm dans les infestations massives",
+    "son scolex porte quatre ventouses et une couronne de 20 à 30 crochets sur un rostre rétractile",
+    "ses anneaux, au nombre de 100 à 200, ont leurs pores génitaux tous du même côté",
+    "il mesure plusieurs mètres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les adultes vivent dans l'intestin grêle, souvent en très grand nombre."
+  ],
+  [
+   "m",
+   "L'œuf d'Hymenolepis nana :",
+   [
+    "il est hyalin, de 50 sur 40 µm",
+    "il est limité par une enveloppe externe ovoïde",
+    "il contient un petit embryon hexacanthe entouré de son embryophore en citron",
+    "les pôles de l'embryophore portent des filaments flexueux, la chalaze",
+    "il est dépourvu d'embryon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La chalaze, ces filaments polaires, est le caractère qui identifie l'œuf d'Hymenolepis."
+  ],
+  [
+   "m",
+   "Le cycle d'Hymenolepis nana :",
+   [
+    "le cycle est à la fois monoxène et dixène",
+    "en cycle direct, l'hôte se contamine en ingérant les œufs mûrs avec les mains sales ou les aliments souillés",
+    "les œufs éclosent dans le duodénum, la larve cysticercoïde mûrit dans les villosités jéjunales en 3 jours",
+    "elle migre dans l'iléon, devient adulte et pond au bout de 2 semaines",
+    "un hôte intermédiaire est toujours nécessaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pour H. nana, l'homme est à la fois hôte intermédiaire et hôte définitif : d'où la transmission directe de personne à personne."
+  ],
+  [
+   "m",
+   "La clinique de l'hyménolépiose :",
+   [
+    "chez l'adulte, elle est généralement asymptomatique",
+    "une symptomatologie notable n'apparaît que dans les infestations massives, de 500 à plus de 1000 vers",
+    "elle est dominée par les troubles nerveux : crises choréiques, convulsions, crises épileptiformes",
+    "chez l'enfant, elle donne des troubles de l'absorption avec retard staturo-pondéral, douleurs abdominales, diarrhée",
+    "elle est toujours grave"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est le parasite humain le plus commun, très fréquent autour de la Méditerranée et dans les régions chaudes."
+  ],
+  [
+   "m",
+   "Les facteurs favorisant l'hyménolépiose :",
+   [
+    "le manque d'eau potable et l'absence d'assainissement",
+    "l'âge : les enfants d'âge préscolaire et scolaire sont les plus exposés",
+    "les mauvaises habitudes d'hygiène des mains avant les repas et au sortir des toilettes",
+    "l'utilisation d'engrais humains non traités dans l'agriculture",
+    "un bon niveau d'assainissement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les prélèvements de selles doivent se faire deux à trois jours consécutifs pour confirmer le diagnostic."
+  ]
+ ]
+}

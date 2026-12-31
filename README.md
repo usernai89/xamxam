@@ -1,3 +1,11 @@
+## v177 — les vers plats du manuel SoAP (tome 1)
+
+- **Cestodes adultes et taeniasis** (ch. 20) : 31 QCM de plus, soit 45 en tout — T. saginata inerme contre T. solium armé, les ramifications utérines, le test de Graham, la diphyllobothriose et son anémie de Biermer, l'hyménolépiose de l'enfant.
+- **Cestodoses larvaires** (ch. 21) : 26 QCM de plus, soit 44 — la cysticercose et la neurocysticercose, le cycle chien-mouton de l'hydatidose, le kyste hydatique et sa chirurgie.
+- **Distomatoses** (ch. 19) : 22 QCM de plus, soit 36 — les douves hépato-biliaires, intestinales et pulmonaires, le miracidium et la métacercaire, la paragonimose prise pour une tuberculose.
+
+128 paquets, 2774 cartes.
+
 ## v176 — les filarioses du manuel SoAP (tome 1)
 
 Les quatre chapitres de filarioses du manuel, ajoutés aux cartes qui venaient déjà du TD :

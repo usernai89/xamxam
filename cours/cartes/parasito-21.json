@@ -1,1 +1,819 @@
-{"chap": "parasito-21", "src": "Cestodoses larvaires : cysticercose et hydatidose (Dr I. A. Manga)", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "La cysticercose :", ["est une cestodose larvaire", "due au développement chez l'homme de la larve de Taenia solium", "Cysticercus cellulosae", "elle est redoutable par ses localisations nerveuses", "est due à la larve de Taenia saginata"], [0, 1, 2, 3], "La larve de T. solium chez l'homme.", "Définis la cysticercose."], ["m", "La contamination par la cysticercose :", ["par l'ingestion d'œufs (embryophores) de T. solium", "par les mains sales", "par des légumes ou de l'eau souillés", "par auto-infestation chez un porteur de ténia adulte", "en mangeant du porc mal cuit"], [0, 1, 2, 3], "Ce sont les œufs, pas la viande.", "Comment l'homme se contamine-t-il par la cysticercose ?"], ["m", "La larve cysticerque :", ["une vésicule d'environ 8 mm", "remplie de liquide clair", "contenant un scolex invaginé", "ce scolex porte 4 ventouses et des crochets", "elle mesure 1 m"], [0, 1, 2, 3], "Une vésicule à scolex invaginé.", "Décris la larve cysticerque."], ["m", "La neurocysticercose :", ["représente plus de 80 % des cysticercoses", "révélée en moyenne 7 ans après l'infestation", "hypertension intracrânienne et déficits", "crises convulsives, première cause d'épilepsie acquise en zone d'endémie", "est exceptionnelle"], [0, 1, 2, 3], "Épilepsie tardive en zone d'endémie.", "Décris la neurocysticercose."], ["m", "Les autres localisations de la cysticercose :", ["sous-cutanée, avec des nodules palpables", "oculaire : troubles visuels, exophtalmie", "musculaire, souvent muette", "cardiaque, grave", "osseuse exclusivement"], [0, 1, 2, 3], "Peau, œil, muscle, cœur.", "Cite les autres localisations de la cysticercose."], ["m", "Le diagnostic de la cysticercose :", ["l'imagerie : scanner, IRM", "l'hyperéosinophilie", "la sérologie : Western blot, ELISA", "la PCR et l'histologie d'un nodule", "l'examen des selles"], [0, 1, 2, 3], "Imagerie et sérologie.", "Comment fait-on le diagnostic de la cysticercose ?"], ["m", "Le traitement de la cysticercose :", ["albendazole, 15 mg/kg/j", "ou praziquantel, 50 mg/kg/j", "avec corticothérapie", "et surveillance neurologique ; chirurgie dans certaines formes", "aucun traitement n'existe"], [0, 1, 2, 3], "Antiparasitaire + corticoïdes, sous surveillance.", "Quel est le traitement de la cysticercose ?"], ["m", "La prévention de la cysticercose :", ["le traitement des porteurs de T. solium", "la lutte contre le péril fécal", "le contrôle des élevages porcins", "l'inspection des viandes", "la vaccination des enfants"], [0, 1, 2, 3], "Tarir le porteur et le péril fécal.", "Comment prévient-on la cysticercose ?"], ["m", "L'hydatidose :", ["est une zoonose", "due au développement chez l'homme de la larve d'Echinococcus granulosus", "ténia du chien", "l'homme s'infeste en ingérant les œufs, par contact avec le chien", "est due à un trématode"], [0, 1, 2, 3], "La larve du ténia du chien.", "Définis l'hydatidose."], ["m", "Le cycle d'Echinococcus granulosus :", ["l'adulte, de 3 à 6 mm, vit dans l'intestin du chien, hôte définitif", "le mouton est l'hôte intermédiaire", "il ingère les œufs et développe des kystes", "le chien se contamine en mangeant les viscères du mouton", "l'homme est l'hôte définitif"], [0, 1, 2, 3], "Chien-mouton ; l'homme est une impasse.", "Décris le cycle d'Echinococcus granulosus."], ["m", "Le kyste hydatique :", ["une vésicule pouvant atteindre la taille d'une orange", "membrane externe cuticulaire", "membrane interne proligère", "contenant du liquide clair et du sable hydatique (scolex)", "il est plein et solide"], [0, 1, 2, 3], "Deux membranes et du sable hydatique.", "Décris le kyste hydatique."], ["m", "La localisation des kystes hydatiques :", ["le foie, dans 60 à 70 % des cas", "le poumon, dans environ 15 %", "plus rarement le cerveau et le rein", "plus rarement la rate et l'os", "l'intestin surtout"], [0, 1, 2, 3], "Foie d'abord, poumon ensuite.", "Où se localisent les kystes hydatiques chez l'homme ?"], ["m", "Le kyste hydatique du foie :", ["une hépatomégalie lisse", "indolore et isolée", "complication : ouverture dans les voies biliaires avec coliques et ictère", "complication : rupture et choc anaphylactique", "une hépatite fébrile"], [0, 1, 2, 3], "Longtemps muet, puis les complications.", "Décris le kyste hydatique du foie."], ["m", "Le kyste hydatique du poumon :", ["souvent latent", "image ronde à la radiographie", "sinon toux et dyspnée", "rupture dans les bronches avec vomique en eau de roche", "donne une hémoptysie massive constante"], [0, 1, 2, 3], "La vomique en eau de roche.", "Décris le kyste hydatique du poumon."], ["m", "On ne ponctionne pas un kyste suspect d'hydatidose :", ["par risque de rupture", "avec choc anaphylactique", "et dissémination : échinococcose secondaire", "la ponction n'est faite que sous protection, en milieu spécialisé", "la ponction est le geste diagnostique de choix"], [0, 1, 2, 3], "Ponctionner, c'est disséminer.", "Pourquoi ne faut-il pas ponctionner un kyste suspect d'hydatidose ?"], ["m", "Le diagnostic de l'hydatidose :", ["l'imagerie : échographie, scanner", "le contexte : chiens, élevage", "l'éosinophilie", "la sérologie : ELISA, IFI, immunoélectrophorèse", "la coproscopie"], [0, 1, 2, 3], "Image, contexte, sérologie.", "Comment fait-on le diagnostic de l'hydatidose ?"], ["m", "Le traitement de l'hydatidose :", ["la chirurgie sans rompre le kyste", "après l'avoir stérilisé, par du sérum salé hypertonique", "associée à une cure prolongée d'albendazole", "parfois une technique percutanée en milieu spécialisé", "le praziquantel seul"], [0, 1, 2, 3], "Chirurgie prudente + albendazole.", "Quel est le traitement de l'hydatidose ?"], ["m", "La prévention de l'hydatidose :", ["déparasiter les chiens par praziquantel", "leur interdire l'accès aux abattoirs", "saisir les viscères parasités", "éviter la promiscuité avec les chiens et se laver les mains", "la vaccination humaine"], [0, 1, 2, 3], "Agir sur le chien et les abattoirs.", "Comment prévient-on l'hydatidose ?"]]}
+{
+ "chap": "parasito-21",
+ "src": "Cestodoses larvaires : cysticercose et hydatidose (Dr I. A. Manga) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 21 : cestodoses larvaires",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "La cysticercose :",
+   [
+    "est une cestodose larvaire",
+    "due au développement chez l'homme de la larve de Taenia solium",
+    "Cysticercus cellulosae",
+    "elle est redoutable par ses localisations nerveuses",
+    "est due à la larve de Taenia saginata"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La larve de T. solium chez l'homme.",
+   "Définis la cysticercose."
+  ],
+  [
+   "m",
+   "La contamination par la cysticercose :",
+   [
+    "par l'ingestion d'œufs (embryophores) de T. solium",
+    "par les mains sales",
+    "par des légumes ou de l'eau souillés",
+    "par auto-infestation chez un porteur de ténia adulte",
+    "en mangeant du porc mal cuit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ce sont les œufs, pas la viande.",
+   "Comment l'homme se contamine-t-il par la cysticercose ?"
+  ],
+  [
+   "m",
+   "La larve cysticerque :",
+   [
+    "une vésicule d'environ 8 mm",
+    "remplie de liquide clair",
+    "contenant un scolex invaginé",
+    "ce scolex porte 4 ventouses et des crochets",
+    "elle mesure 1 m"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une vésicule à scolex invaginé.",
+   "Décris la larve cysticerque."
+  ],
+  [
+   "m",
+   "La neurocysticercose :",
+   [
+    "représente plus de 80 % des cysticercoses",
+    "révélée en moyenne 7 ans après l'infestation",
+    "hypertension intracrânienne et déficits",
+    "crises convulsives, première cause d'épilepsie acquise en zone d'endémie",
+    "est exceptionnelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Épilepsie tardive en zone d'endémie.",
+   "Décris la neurocysticercose."
+  ],
+  [
+   "m",
+   "Les autres localisations de la cysticercose :",
+   [
+    "sous-cutanée, avec des nodules palpables",
+    "oculaire : troubles visuels, exophtalmie",
+    "musculaire, souvent muette",
+    "cardiaque, grave",
+    "osseuse exclusivement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Peau, œil, muscle, cœur.",
+   "Cite les autres localisations de la cysticercose."
+  ],
+  [
+   "m",
+   "Le diagnostic de la cysticercose :",
+   [
+    "l'imagerie : scanner, IRM",
+    "l'hyperéosinophilie",
+    "la sérologie : Western blot, ELISA",
+    "la PCR et l'histologie d'un nodule",
+    "l'examen des selles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Imagerie et sérologie.",
+   "Comment fait-on le diagnostic de la cysticercose ?"
+  ],
+  [
+   "m",
+   "Le traitement de la cysticercose :",
+   [
+    "albendazole, 15 mg/kg/j",
+    "ou praziquantel, 50 mg/kg/j",
+    "avec corticothérapie",
+    "et surveillance neurologique ; chirurgie dans certaines formes",
+    "aucun traitement n'existe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Antiparasitaire + corticoïdes, sous surveillance.",
+   "Quel est le traitement de la cysticercose ?"
+  ],
+  [
+   "m",
+   "La prévention de la cysticercose :",
+   [
+    "le traitement des porteurs de T. solium",
+    "la lutte contre le péril fécal",
+    "le contrôle des élevages porcins",
+    "l'inspection des viandes",
+    "la vaccination des enfants"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Tarir le porteur et le péril fécal.",
+   "Comment prévient-on la cysticercose ?"
+  ],
+  [
+   "m",
+   "L'hydatidose :",
+   [
+    "est une zoonose",
+    "due au développement chez l'homme de la larve d'Echinococcus granulosus",
+    "ténia du chien",
+    "l'homme s'infeste en ingérant les œufs, par contact avec le chien",
+    "est due à un trématode"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La larve du ténia du chien.",
+   "Définis l'hydatidose."
+  ],
+  [
+   "m",
+   "Le cycle d'Echinococcus granulosus :",
+   [
+    "l'adulte, de 3 à 6 mm, vit dans l'intestin du chien, hôte définitif",
+    "le mouton est l'hôte intermédiaire",
+    "il ingère les œufs et développe des kystes",
+    "le chien se contamine en mangeant les viscères du mouton",
+    "l'homme est l'hôte définitif"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chien-mouton ; l'homme est une impasse.",
+   "Décris le cycle d'Echinococcus granulosus."
+  ],
+  [
+   "m",
+   "Le kyste hydatique :",
+   [
+    "une vésicule pouvant atteindre la taille d'une orange",
+    "membrane externe cuticulaire",
+    "membrane interne proligère",
+    "contenant du liquide clair et du sable hydatique (scolex)",
+    "il est plein et solide"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Deux membranes et du sable hydatique.",
+   "Décris le kyste hydatique."
+  ],
+  [
+   "m",
+   "La localisation des kystes hydatiques :",
+   [
+    "le foie, dans 60 à 70 % des cas",
+    "le poumon, dans environ 15 %",
+    "plus rarement le cerveau et le rein",
+    "plus rarement la rate et l'os",
+    "l'intestin surtout"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Foie d'abord, poumon ensuite.",
+   "Où se localisent les kystes hydatiques chez l'homme ?"
+  ],
+  [
+   "m",
+   "Le kyste hydatique du foie :",
+   [
+    "une hépatomégalie lisse",
+    "indolore et isolée",
+    "complication : ouverture dans les voies biliaires avec coliques et ictère",
+    "complication : rupture et choc anaphylactique",
+    "une hépatite fébrile"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Longtemps muet, puis les complications.",
+   "Décris le kyste hydatique du foie."
+  ],
+  [
+   "m",
+   "Le kyste hydatique du poumon :",
+   [
+    "souvent latent",
+    "image ronde à la radiographie",
+    "sinon toux et dyspnée",
+    "rupture dans les bronches avec vomique en eau de roche",
+    "donne une hémoptysie massive constante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La vomique en eau de roche.",
+   "Décris le kyste hydatique du poumon."
+  ],
+  [
+   "m",
+   "On ne ponctionne pas un kyste suspect d'hydatidose :",
+   [
+    "par risque de rupture",
+    "avec choc anaphylactique",
+    "et dissémination : échinococcose secondaire",
+    "la ponction n'est faite que sous protection, en milieu spécialisé",
+    "la ponction est le geste diagnostique de choix"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ponctionner, c'est disséminer.",
+   "Pourquoi ne faut-il pas ponctionner un kyste suspect d'hydatidose ?"
+  ],
+  [
+   "m",
+   "Le diagnostic de l'hydatidose :",
+   [
+    "l'imagerie : échographie, scanner",
+    "le contexte : chiens, élevage",
+    "l'éosinophilie",
+    "la sérologie : ELISA, IFI, immunoélectrophorèse",
+    "la coproscopie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Image, contexte, sérologie.",
+   "Comment fait-on le diagnostic de l'hydatidose ?"
+  ],
+  [
+   "m",
+   "Le traitement de l'hydatidose :",
+   [
+    "la chirurgie sans rompre le kyste",
+    "après l'avoir stérilisé, par du sérum salé hypertonique",
+    "associée à une cure prolongée d'albendazole",
+    "parfois une technique percutanée en milieu spécialisé",
+    "le praziquantel seul"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chirurgie prudente + albendazole.",
+   "Quel est le traitement de l'hydatidose ?"
+  ],
+  [
+   "m",
+   "La prévention de l'hydatidose :",
+   [
+    "déparasiter les chiens par praziquantel",
+    "leur interdire l'accès aux abattoirs",
+    "saisir les viscères parasités",
+    "éviter la promiscuité avec les chiens et se laver les mains",
+    "la vaccination humaine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Agir sur le chien et les abattoirs.",
+   "Comment prévient-on l'hydatidose ?"
+  ],
+  [
+   "m",
+   "Les cestodoses larvaires, généralités :",
+   [
+    "ce sont des affections dues à la présence dans l'organisme de larves de cestode",
+    "l'homme y devient un hôte intermédiaire accidentel",
+    "elles comprennent la cysticercose, l'hydatidose, l'échinococcose alvéolaire et la cénurose",
+    "ce sont des affections graves",
+    "l'homme en est l'hôte définitif"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'homme accueille la larve sans profit pour le parasite : c'est une impasse parasitaire."
+  ],
+  [
+   "m",
+   "La cysticercose, définition :",
+   [
+    "c'est une parasitose due au développement chez l'homme de la forme larvaire de Taenia solium",
+    "cette larve s'appelle Cysticercus cellulosae",
+    "l'homme est pour T. solium à la fois hôte définitif et éventuel hôte intermédiaire",
+    "les larves ne peuvent terminer leur évolution et finissent par mourir après s'être calcifiées",
+    "elle est due à Taenia saginata"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "T. saginata ne donne jamais de cysticercose humaine : c'est le privilège funeste de T. solium."
+  ],
+  [
+   "m",
+   "L'intérêt de la cysticercose :",
+   [
+    "c'est une affection fréquente en milieu tropical, en particulier dans les pays à faible revenu",
+    "elle est grave dans sa forme neuroméningée et dans sa localisation oculaire",
+    "selon l'OMS, elle est à l'origine de 30 % environ des cas d'épilepsie dans les pays où elle est endémique",
+    "elle est classée par l'OMS parmi les maladies tropicales négligées",
+    "elle est toujours bénigne"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un vaccin porcin a été homologué fin 2016 : couper le cycle chez le porc protège l'homme."
+  ],
+  [
+   "m",
+   "La morphologie de Cysticercus cellulosae :",
+   [
+    "c'est une larve à paroi vésiculaire de 100 à 200 µm d'épaisseur",
+    "cette paroi est constituée de 4 couches",
+    "le scolex invaginé comporte 4 ventouses circulaires et un rostre à double couronne de crochets",
+    "la cavité est remplie de liquide vésiculaire, aux propriétés antigéniques et allergéniques",
+    "c'est un ver plat segmenté"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La couche externe porte des microvillosités qui augmentent la surface et favorisent l'osmose : c'est ainsi que la larve se nourrit."
+  ],
+  [
+   "m",
+   "Les localisations de la cysticercose :",
+   [
+    "quatre localisations sont fréquentes : la peau, les muscles, les yeux et le système nerveux",
+    "dans l'œil : muscles oculaires, chambre antérieure, rétine",
+    "dans le système nerveux : parenchyme cérébral et cérébelleux, cavités ventriculaires, espaces sous-arachnoïdiens, moelle épinière",
+    "des localisations exceptionnelles existent : cœur, poumons, os, thyroïde, appareil urinaire ou génital",
+    "elle ne touche que l'intestin"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La localisation détermine toute la gravité : un cysticerque dans un muscle ne se voit pas, dans le cerveau il fait une épilepsie."
+  ],
+  [
+   "m",
+   "La biologie de la larve cysticerque :",
+   [
+    "elle se nourrit par osmose",
+    "elle sécrète des substances toxiques responsables de la réaction inflammatoire et œdémateuse autour d'elle",
+    "la stimulation antigénique est plus importante en cas de lésion de la paroi vésiculaire ou de lyse de la larve",
+    "elle produit des allergènes spécifiques induisant une hyperéosinophilie tissulaire et sanguine",
+    "elle est inerte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est la mort de la larve, autant que sa présence, qui déclenche la réaction inflammatoire."
+  ],
+  [
+   "m",
+   "Les hôtes intermédiaires de Taenia solium :",
+   [
+    "les porcs domestiques",
+    "le gibier : phacochères, sangliers",
+    "les localisations habituelles chez eux sont la langue, les muscles striés, le tissu sous-cutané, l'œil et l'encéphale",
+    "le caractère coprophage des porcs explique leur infestation massive",
+    "le bœuf est l'hôte intermédiaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le chien et le mouton ont été décrits comme hôtes intermédiaires accessoires."
+  ],
+  [
+   "m",
+   "Les modes de contamination de la cysticercose :",
+   [
+    "par ingestion d'embryophores de T. solium contenus dans l'eau, les aliments, ou venus de mains souillées",
+    "par auto-infestation, si le sujet héberge un T. solium adulte",
+    "dans ce cas, des anneaux remontent du grêle dans l'estomac et leur lyse libère les embryons",
+    "les mouvements antipéristaltiques font remonter les derniers anneaux contenant des œufs matures",
+    "la contamination se fait par la viande de porc"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Manger du porc mal cuit donne le taeniasis ; avaler les œufs donne la cysticercose. Deux maladies, deux portes d'entrée."
+  ],
+  [
+   "m",
+   "Le cycle de la cysticercose chez l'homme :",
+   [
+    "les embryons hexacanthes traversent activement la muqueuse et gagnent les vaisseaux lymphatiques puis la circulation porte",
+    "grâce à leur petite taille et leur capacité à s'étirer, ils traversent le filtre hépatique puis le filtre pulmonaire",
+    "parvenus au cœur gauche, ils sont disséminés dans tout l'organisme par la grande circulation",
+    "en se bloquant dans un capillaire, ils s'immobilisent et se transforment en larves cysticerques",
+    "les embryons restent dans l'intestin"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Franchir le foie puis le poumon : c'est ce qui permet à la larve d'atteindre le cerveau et l'œil."
+  ],
+  [
+   "m",
+   "Les formes cliniques de la cysticercose :",
+   [
+    "la cysticercose musculaire est généralement asymptomatique",
+    "la forme sous-cutanée se traduit par de petits nodules dont la biopsie révèle la nature",
+    "les localisations orbitaires entraînent exophtalmie et strabisme",
+    "la cysticercose cérébrale kystique provoque surtout des crises d'épilepsie, des déficits sensitivomoteurs et une hypertension intracrânienne",
+    "toutes les formes sont bruyantes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La forme racémeuse, grave, se complique d'hydrocéphalie par envahissement des citernes de la base."
+  ],
+  [
+   "m",
+   "L'imagerie et la biologie dans la cysticercose :",
+   [
+    "la radiographie et le scanner mettent en évidence les larves calcifiées",
+    "elles apparaissent comme des opacités ovalaires de la taille d'un grain de riz, ou en cocarde",
+    "l'hyperéosinophilie s'installe 5 à 10 semaines après l'infestation et reste modérée, entre 10 et 20 %",
+    "dans les formes cérébrales, le LCR montre une hyperprotéinorachie, une hypoglucorachie et une pléiocytose de 50 à 500 éléments par µl",
+    "l'imagerie est normale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'éosinophilie revient à la normale au bout de 3 à 5 ans. La pléiocytose comprend des lymphocytes et quelques éosinophiles."
+  ],
+  [
+   "m",
+   "La sérologie de la cysticercose :",
+   [
+    "l'ELISA utilise un antigène soluble de C. cellulosae et peut être pratiqué sur sérum, LCR ou humeur aqueuse",
+    "il existe des réactions croisées avec la bilharziose et l'anguillulose",
+    "l'ELISA donne souvent des résultats négatifs quand les larves sont calcifiées ou envahies de tissu fibreux",
+    "le Western blot est plus sensible et plus spécifique que l'ELISA",
+    "la sérologie est toujours positive"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'EITB a une sensibilité de 98 % en cas de lésions multiples, mais elle tombe à 70 % pour une lésion unique."
+  ],
+  [
+   "m",
+   "L'hydatidose, définition :",
+   [
+    "appelée aussi échinococcose hydatique ou kyste hydatique, c'est une zoonose",
+    "elle est due au développement chez l'homme de la larve hydatique d'Echinococcus granulosus",
+    "sa transmission se fait par l'ingestion des embryophores éliminés par le chien parasité",
+    "le ver adulte est le plus petit cestode et vit dans le tube digestif du chien et de certains canidés",
+    "elle est transmise par le porc"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le chien est l'hôte définitif : c'est lui qui sème les œufs. L'homme n'est qu'un hôte intermédiaire accidentel."
+  ],
+  [
+   "m",
+   "L'épidémiologie de l'hydatidose :",
+   [
+    "c'est une affection fréquente dans les zones pastorales",
+    "sa distribution couvre l'Afrique du Nord, l'Europe de l'Est et du Sud, l'Amérique du Sud et du Centre, la Chine",
+    "l'incidence peut dépasser 50 cas pour 100 000 personnes-années, pour une prévalence de 5 à 10 %",
+    "elle est considérée comme une maladie ré-émergente, reconnue par l'OMS comme maladie tropicale négligée",
+    "elle est en voie de disparition"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une stratégie préventive repose sur le vaccin EG95 chez les hôtes intermédiaires domestiques, efficace à 62 %."
+  ],
+  [
+   "m",
+   "Le ver adulte d'Echinococcus granulosus :",
+   [
+    "c'est le plus petit des ténias, 3 à 8 mm, mais il possède la plus grosse larve",
+    "son scolex porte 4 ventouses arrondies et un rostre armé d'une double couronne de crochets",
+    "son corps compte 3 à 4 anneaux",
+    "seul le dernier anneau est gravide et contient plusieurs centaines d'embryophores",
+    "il mesure plusieurs mètres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'avant-dernier anneau, plus long que la moitié du corps, porte un appareil hermaphrodite avec un ovaire et 20 à 70 testicules."
+  ],
+  [
+   "m",
+   "La larve hydatide :",
+   [
+    "à son complet développement, elle est creuse, remplie de liquide, de vésicules et de protoscolex",
+    "elle peut avoir la taille d'une orange",
+    "sa membrane externe cuticulaire, de 0,5 à 1 mm, a la consistance et la couleur d'un blanc d'œuf cuit",
+    "elle est formée de strates concentriques emboîtées les unes sur les autres",
+    "elle est pleine et solide"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La membrane interne germinative, ou proligère, de 10 à 25 µm, est celle qui bourgeonne les protoscolex."
+  ],
+  [
+   "m",
+   "Le cycle naturel d'Echinococcus granulosus :",
+   [
+    "les embryophores sont rejetés dans le milieu extérieur avec les déjections du chien parasité",
+    "le mouton se contamine en broutant l'herbe souillée",
+    "l'embryon hexacanthe gagne son foie, où il se transforme en larve hydatide",
+    "le chien s'infeste en dévorant les viscères hydatifères du mouton",
+    "le cycle passe par un insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans l'intestin du chien, le scolex se désinvagine et donne un adulte en 6 à 8 semaines. C'est le cycle chien-mouton."
+  ],
+  [
+   "m",
+   "Le cycle de l'hydatidose chez l'homme :",
+   [
+    "la coque de l'embryophore est dissoute dans l'estomac et l'embryon hexacanthe est libéré",
+    "grâce à ses crochets, il traverse la paroi du grêle et gagne le foie par le système porte",
+    "le foie est atteint dans 50 à 60 % des cas, le poumon dans 30 à 40 %",
+    "d'autres organes (cerveau, cœur, reins, rate) sont atteints dans 5 à 10 % des cas",
+    "le cerveau est le premier atteint"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La larve se vésiculise dès le 7e jour et devient mature en 12 à 18 mois."
+  ],
+  [
+   "m",
+   "Les facteurs favorisant l'hydatidose :",
+   [
+    "les régions d'élevage, où les grands troupeaux de moutons sont gardés par des chiens",
+    "l'élevage extensif, qui favorise le contact chien-mouton",
+    "l'élimination de carcasses dans la nature et l'abattage non contrôlé",
+    "l'absence de traitement antihelminthique des chiens",
+    "un élevage strictement contrôlé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les professions exposées sont celles des éleveurs, bergers et chasseurs, en contact étroit avec les chiens."
+  ],
+  [
+   "m",
+   "La résistance d'Echinococcus granulosus dans le milieu extérieur :",
+   [
+    "c'est un parasite très résistant",
+    "les embryophores peuvent résister 18 mois à 2 ans",
+    "ils supportent des températures allant de +25 °C à -25 °C",
+    "cette résistance explique la contamination indirecte par l'eau et les aliments",
+    "les œufs meurent rapidement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Deux ans de survie dans la nature, du gel à la chaleur : laver les crudités reste la seule barrière."
+  ],
+  [
+   "m",
+   "La clinique de l'hydatidose hépatique :",
+   [
+    "la découverte peut être fortuite, à l'échographie abdominale ou à la radiographie",
+    "on peut observer une hépatomégalie plus ou moins douloureuse",
+    "ou une tumeur arrondie bombant sous le gril costal, bien limitée",
+    "la compression des voies biliaires peut donner un ictère rétentionnel, une colique hépatique, voire une angiocholite en cas de fissuration",
+    "le foie n'est jamais atteint"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le foie est le premier filtre que rencontre l'embryon : c'est pourquoi il est atteint dans plus de la moitié des cas."
+  ],
+  [
+   "m",
+   "La clinique de l'hydatidose pulmonaire :",
+   [
+    "elle peut se révéler par une hémoptysie",
+    "ou par une dyspnée",
+    "ou par un abcès du poumon",
+    "la vomique est faite d'un liquide plus ou moins clair contenant des crochets et des scolex",
+    "le poumon n'est jamais atteint"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Trouver des crochets dans la vomique, c'est le diagnostic : le kyste s'est rompu dans une bronche."
+  ],
+  [
+   "m",
+   "La biologie non spécifique dans l'hydatidose :",
+   [
+    "l'hyperéosinophilie est élevée à la phase de croissance parasitaire, ou en cas de rupture ou de fissure",
+    "il peut exister des signes de rétention biliaire avec augmentation de la bilirubine",
+    "les transaminases ne sont pas perturbées, faute d'atteinte des cellules hépatiques",
+    "une hyperleucocytose à polynucléaires neutrophiles traduit une surinfection bactérienne",
+    "les transaminases sont toujours élevées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le kyste comprime le foie, il ne le détruit pas : d'où une cholestase sans cytolyse."
+  ],
+  [
+   "m",
+   "Le traitement de l'hydatidose, chirurgie et médicaments :",
+   [
+    "l'idéal chirurgical est d'enlever la masse sans l'ouvrir",
+    "on peut stériliser le kyste au préalable par injection de NaCl à 3 % ou de formol dilué",
+    "l'albendazole s'utilise à 15 mg/kg par jour, un mois avant et trois mois après la chirurgie",
+    "le praziquantel s'utilise à 30 à 50 mg/kg par jour en cure prolongée de 3 mois",
+    "la ponction simple suffit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ouvrir le kyste, c'est risquer la dissémination et le choc anaphylactique : d'où la stérilisation préalable."
+  ],
+  [
+   "m",
+   "Le suivi de l'hydatidose opérée :",
+   [
+    "la surveillance sérologique montre d'abord une ascension du taux des anticorps",
+    "puis leur disparition en 12 à 24 mois si la cure a été complète",
+    "la persistance d'un taux élevé ou une remontée des anticorps sont en faveur d'une intervention incomplète",
+    "ou d'une dissémination post-opératoire, ou de kystes passés inaperçus au premier bilan",
+    "la sérologie se négative immédiatement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La présence de calcifications ne traduit pas toujours la mort du kyste : un kyste reconnu doit être opéré."
+  ],
+  [
+   "m",
+   "La prévention de l'hydatidose, mesures individuelles et collectives :",
+   [
+    "réduire la promiscuité avec les chiens",
+    "se laver les mains après tout contact avec un chien",
+    "laver les aliments, surtout en présence de chiens dans l'environnement",
+    "déparasiter les chiens et supprimer les chiens errants",
+    "aucune prévention n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le but est de rompre la chaîne épidémiologique et d'éviter la contamination de l'homme sain."
+  ]
+ ]
+}

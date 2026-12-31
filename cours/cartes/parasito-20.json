@@ -1,1 +1,671 @@
-{"chap": "parasito-20", "src": "Distomatoses (Dr I. A. Manga)", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "Les distomatoses :", ["sont des anthropozoonoses", "dues à des trématodes hermaphrodites, douves ou distomes", "l'homme est un hôte accidentel", "il s'infeste en mangeant des végétaux ou des animaux aquatiques", "sont dues à des cestodes"], [0, 1, 2, 3], "Les douves : trématodes hermaphrodites.", "Définis les distomatoses."], ["m", "Les distomatoses selon la localisation des adultes :", ["hépatiques : Fasciola hepatica et gigantica", "hépatiques : Dicrocoelium, Clonorchis, Opisthorchis", "intestinale : Fasciolopsis buski", "pulmonaire : Paragonimus", "sanguine : Schistosoma"], [0, 1, 2, 3], "Foie, intestin, poumon.", "Classe les distomatoses selon la localisation des douves adultes."], ["m", "Fasciola hepatica :", ["c'est la grande douve du foie", "ver plat foliacé de 2 à 3 cm", "à cône céphalique", "avec une ventouse buccale et une ventouse ventrale", "c'est un ver rond"], [0, 1, 2, 3], "Grande douve foliacée.", "Décris Fasciola hepatica."], ["m", "L'œuf de Fasciola hepatica :", ["il est grand, environ 140 × 80 µm", "ovoïde", "brun clair", "avec un opercule à un pôle", "il mesure 10 µm"], [0, 1, 2, 3], "Grand et operculé.", "Décris l'œuf de Fasciola hepatica."], ["m", "L'hôte intermédiaire de Fasciola hepatica :", ["un mollusque d'eau douce", "la limnée", "Limnaea truncatula", "elle vit dans les prairies humides et les cressonnières", "le cyclope"], [0, 1, 2, 3], "La limnée.", "Quel est l'hôte intermédiaire de Fasciola hepatica ?"], ["m", "La contamination par Fasciola hepatica :", ["en mangeant des plantes aquatiques crues", "cresson sauvage", "mâche, pissenlit", "elles portent des métacercaires enkystées, résistantes", "en mangeant du poisson cru"], [0, 1, 2, 3], "Le cresson sauvage avant tout.", "Comment l'homme se contamine-t-il par Fasciola hepatica ?"], ["m", "Le cycle de Fasciola hepatica :", ["œufs dans l'eau", "miracidium qui pénètre la limnée", "sporocyste, rédies, puis cercaires", "les cercaires s'enkystent en métacercaires sur les plantes", "le cycle est direct"], [0, 1, 2, 3], "Limnée puis plantes aquatiques.", "Décris le cycle de Fasciola hepatica."], ["m", "La phase d'invasion de la fasciolose :", ["c'est une hépatite toxi-infectieuse", "fièvre prolongée", "hépatomégalie douloureuse, troubles digestifs, altération de l'état général", "manifestations allergiques et hyperéosinophilie majeure", "elle est muette"], [0, 1, 2, 3], "Hépatite fébrile avec grande éosinophilie.", "Décris la phase d'invasion de la fasciolose."], ["m", "La phase d'état de la fasciolose :", ["les douves sont dans les voies biliaires", "troubles digestifs", "coliques hépatiques et ictère", "angiocholite ou cholécystite", "atteinte pulmonaire"], [0, 1, 2, 3], "Obstruction biliaire.", "Décris la phase d'état de la fasciolose."], ["m", "Le diagnostic de la fasciolose selon la phase :", ["invasion : pas d'œufs dans les selles", "invasion : éosinophilie et sérologie (ELISA, IFI, arc 2)", "état : œufs dans les selles ou le liquide de tubage", "l'éosinophilie baisse à la phase d'état", "les œufs sont présents dès l'invasion"], [0, 1, 2, 3], "Sérologie d'abord, œufs ensuite.", "Comment fait-on le diagnostic de la fasciolose selon la phase ?"], ["m", "Le traitement de la fasciolose :", ["le triclabendazole", "10 mg/kg en une ou deux prises", "très efficace et bien toléré", "chirurgie en cas d'obstruction biliaire", "le praziquantel en première intention"], [0, 1, 2, 3], "Triclabendazole.", "Quel est le traitement de la fasciolose ?"], ["m", "Le cycle de Dicrocoelium dendriticum :", ["c'est la petite douve du foie", "son cycle est terrestre", "1er hôte intermédiaire : un escargot", "2e hôte intermédiaire : une fourmi ; hôte habituel : le mouton", "son cycle est aquatique"], [0, 1, 2, 3], "Escargot puis fourmi : cycle sec.", "Décris le cycle de Dicrocoelium dendriticum."], ["m", "La contamination par Clonorchis et Opisthorchis :", ["en mangeant du poisson d'eau douce", "comme la carpe", "cru ou mal cuit", "il contient des métacercaires ; traitement par praziquantel", "en mangeant du cresson"], [0, 1, 2, 3], "Poisson d'eau douce cru.", "Comment se contamine-t-on par Clonorchis et Opisthorchis ?"], ["m", "La paragonimose :", ["est due à la douve pulmonaire, Paragonimus", "transmise par des crabes ou écrevisses d'eau douce mal cuits", "toux et hémoptysies", "crachats rouillés : elle simule une tuberculose", "est transmise par le cresson"], [0, 1, 2, 3], "Crabes d'eau douce ; piège avec la tuberculose.", "Décris la paragonimose."]]}
+{
+ "chap": "parasito-20",
+ "src": "Distomatoses (Dr I. A. Manga) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 19 : distomatoses",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les distomatoses :",
+   [
+    "sont des anthropozoonoses",
+    "dues à des trématodes hermaphrodites, douves ou distomes",
+    "l'homme est un hôte accidentel",
+    "il s'infeste en mangeant des végétaux ou des animaux aquatiques",
+    "sont dues à des cestodes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les douves : trématodes hermaphrodites.",
+   "Définis les distomatoses."
+  ],
+  [
+   "m",
+   "Les distomatoses selon la localisation des adultes :",
+   [
+    "hépatiques : Fasciola hepatica et gigantica",
+    "hépatiques : Dicrocoelium, Clonorchis, Opisthorchis",
+    "intestinale : Fasciolopsis buski",
+    "pulmonaire : Paragonimus",
+    "sanguine : Schistosoma"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Foie, intestin, poumon.",
+   "Classe les distomatoses selon la localisation des douves adultes."
+  ],
+  [
+   "m",
+   "Fasciola hepatica :",
+   [
+    "c'est la grande douve du foie",
+    "ver plat foliacé de 2 à 3 cm",
+    "à cône céphalique",
+    "avec une ventouse buccale et une ventouse ventrale",
+    "c'est un ver rond"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Grande douve foliacée.",
+   "Décris Fasciola hepatica."
+  ],
+  [
+   "m",
+   "L'œuf de Fasciola hepatica :",
+   [
+    "il est grand, environ 140 × 80 µm",
+    "ovoïde",
+    "brun clair",
+    "avec un opercule à un pôle",
+    "il mesure 10 µm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Grand et operculé.",
+   "Décris l'œuf de Fasciola hepatica."
+  ],
+  [
+   "m",
+   "L'hôte intermédiaire de Fasciola hepatica :",
+   [
+    "un mollusque d'eau douce",
+    "la limnée",
+    "Limnaea truncatula",
+    "elle vit dans les prairies humides et les cressonnières",
+    "le cyclope"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La limnée.",
+   "Quel est l'hôte intermédiaire de Fasciola hepatica ?"
+  ],
+  [
+   "m",
+   "La contamination par Fasciola hepatica :",
+   [
+    "en mangeant des plantes aquatiques crues",
+    "cresson sauvage",
+    "mâche, pissenlit",
+    "elles portent des métacercaires enkystées, résistantes",
+    "en mangeant du poisson cru"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le cresson sauvage avant tout.",
+   "Comment l'homme se contamine-t-il par Fasciola hepatica ?"
+  ],
+  [
+   "m",
+   "Le cycle de Fasciola hepatica :",
+   [
+    "œufs dans l'eau",
+    "miracidium qui pénètre la limnée",
+    "sporocyste, rédies, puis cercaires",
+    "les cercaires s'enkystent en métacercaires sur les plantes",
+    "le cycle est direct"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Limnée puis plantes aquatiques.",
+   "Décris le cycle de Fasciola hepatica."
+  ],
+  [
+   "m",
+   "La phase d'invasion de la fasciolose :",
+   [
+    "c'est une hépatite toxi-infectieuse",
+    "fièvre prolongée",
+    "hépatomégalie douloureuse, troubles digestifs, altération de l'état général",
+    "manifestations allergiques et hyperéosinophilie majeure",
+    "elle est muette"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Hépatite fébrile avec grande éosinophilie.",
+   "Décris la phase d'invasion de la fasciolose."
+  ],
+  [
+   "m",
+   "La phase d'état de la fasciolose :",
+   [
+    "les douves sont dans les voies biliaires",
+    "troubles digestifs",
+    "coliques hépatiques et ictère",
+    "angiocholite ou cholécystite",
+    "atteinte pulmonaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Obstruction biliaire.",
+   "Décris la phase d'état de la fasciolose."
+  ],
+  [
+   "m",
+   "Le diagnostic de la fasciolose selon la phase :",
+   [
+    "invasion : pas d'œufs dans les selles",
+    "invasion : éosinophilie et sérologie (ELISA, IFI, arc 2)",
+    "état : œufs dans les selles ou le liquide de tubage",
+    "l'éosinophilie baisse à la phase d'état",
+    "les œufs sont présents dès l'invasion"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sérologie d'abord, œufs ensuite.",
+   "Comment fait-on le diagnostic de la fasciolose selon la phase ?"
+  ],
+  [
+   "m",
+   "Le traitement de la fasciolose :",
+   [
+    "le triclabendazole",
+    "10 mg/kg en une ou deux prises",
+    "très efficace et bien toléré",
+    "chirurgie en cas d'obstruction biliaire",
+    "le praziquantel en première intention"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Triclabendazole.",
+   "Quel est le traitement de la fasciolose ?"
+  ],
+  [
+   "m",
+   "Le cycle de Dicrocoelium dendriticum :",
+   [
+    "c'est la petite douve du foie",
+    "son cycle est terrestre",
+    "1er hôte intermédiaire : un escargot",
+    "2e hôte intermédiaire : une fourmi ; hôte habituel : le mouton",
+    "son cycle est aquatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Escargot puis fourmi : cycle sec.",
+   "Décris le cycle de Dicrocoelium dendriticum."
+  ],
+  [
+   "m",
+   "La contamination par Clonorchis et Opisthorchis :",
+   [
+    "en mangeant du poisson d'eau douce",
+    "comme la carpe",
+    "cru ou mal cuit",
+    "il contient des métacercaires ; traitement par praziquantel",
+    "en mangeant du cresson"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Poisson d'eau douce cru.",
+   "Comment se contamine-t-on par Clonorchis et Opisthorchis ?"
+  ],
+  [
+   "m",
+   "La paragonimose :",
+   [
+    "est due à la douve pulmonaire, Paragonimus",
+    "transmise par des crabes ou écrevisses d'eau douce mal cuits",
+    "toux et hémoptysies",
+    "crachats rouillés : elle simule une tuberculose",
+    "est transmise par le cresson"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Crabes d'eau douce ; piège avec la tuberculose.",
+   "Décris la paragonimose."
+  ],
+  [
+   "m",
+   "Les distomatoses, définition :",
+   [
+    "ce sont des anthropozoonoses",
+    "elles sont dues à la présence dans l'organisme de trématodes hermaphrodites",
+    "ces trématodes sont les douves, ou distomes",
+    "elles font partie des helminthoses transmises par les aliments",
+    "elles sont dues à des nématodes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'homme n'est qu'un hôte accidentel : la maladie est celle de la faune domestique ou sauvage."
+  ],
+  [
+   "m",
+   "Taxinomie des douves :",
+   [
+    "phylum des Plathelminthes",
+    "classe des Trematoda",
+    "sous-classe des Digenea",
+    "digènes veut dire qu'elles ont deux modes de reproduction au cours de leur cycle",
+    "classe des Cestodes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Reproduction sexuée chez l'hôte définitif, multiplication asexuée aux stades larvaires chez le mollusque."
+  ],
+  [
+   "m",
+   "La morphologie des douves adultes :",
+   [
+    "ce sont des vers plats, non segmentés, au corps foliacé, en forme de feuille",
+    "leur taille va de 1 mm pour Heterophyes heterophyes à 8 cm pour Fasciola gigantica",
+    "elles sont munies de deux ventouses leur permettant de se fixer",
+    "la bouche s'ouvre au centre de la ventouse antérieure, ou ventouse orale",
+    "elles sont segmentées en anneaux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La ventouse ventrale porte le nom d'acetabulum. L'orifice central sert à la fois de bouche et d'anus."
+  ],
+  [
+   "m",
+   "Les œufs de douves :",
+   [
+    "ils sont globalement ovoïdes",
+    "ils mesurent de 20 à 200 µm de grand diamètre",
+    "ce sont des éléments operculés",
+    "ils sont non embryonnés à la ponte, sauf ceux de Dicrocoelium dendriticum",
+    "ils sont tous embryonnés à la ponte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'opercule est le caractère qui signe un œuf de trématode à l'examen des selles."
+  ],
+  [
+   "m",
+   "Le classement des distomatoses selon l'habitat des adultes :",
+   [
+    "hépato-biliaires : Fasciola hepatica, Fasciola gigantica, Dicrocoelium dendriticum, Clonorchis sinensis, Opisthorchis",
+    "intestinales : Fasciolopsis buski, Metagonimus yokogawai, Heterophyes heterophyes",
+    "pulmonaires : Paragonimus westermani, P. kellicoti, P. africanus",
+    "les douves vivent entre 3 et 5 ans chez l'homme",
+    "toutes les douves vivent dans le foie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La respiration des trématodes digénétiques du tube digestif est essentiellement anaérobie."
+  ],
+  [
+   "m",
+   "Les hôtes des distomatoses :",
+   [
+    "l'homme est l'hôte définitif, mais accidentel",
+    "le réservoir est constitué des bovins, ovins, caprins, chiens, chats, porcs et autres mammifères sauvages",
+    "chaque espèce de douve possède deux hôtes intermédiaires",
+    "le premier est un mollusque gastéropode, le second une plante, un poisson, un crustacé ou une fourmi",
+    "il n'y a qu'un seul hôte intermédiaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le second hôte intermédiaire est aussi appelé hôte d'enkystement, car la métacercaire s'y enkyste."
+  ],
+  [
+   "m",
+   "La contamination et la sortie dans les distomatoses :",
+   [
+    "l'homme se contamine par ingestion d'un végétal ou d'un animal cru ou mal cuit contenant des métacercaires vivantes",
+    "les œufs sont éliminés dans les selles pour les distomatoses intestinales et hépatobiliaires",
+    "ils sont éliminés dans les expectorations pour les distomatoses pulmonaires",
+    "les œufs de distomes pulmonaires peuvent être retrouvés dans les selles après déglutition des crachats",
+    "la contamination est transcutanée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chercher les œufs là où ils sortent : selles pour les unes, crachats pour les autres."
+  ],
+  [
+   "m",
+   "Le cycle des douves chez le mollusque :",
+   [
+    "en milieu aquatique, l'œuf s'embryonne en 3 semaines et libère une larve ciliée, le miracidium",
+    "le miracidium ne vit que quelques heures : s'il ne trouve pas son mollusque spécifique, il meurt",
+    "il pénètre par effraction et se multiplie par polyembryonnie, donnant des milliers de sporocystes",
+    "chaque sporocyste bourgeonne en rédies, qui donnent des cercaires à queue simple non fourchue",
+    "le parasite ne se multiplie pas chez le mollusque"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Queue simple pour la cercaire de douve, queue fourchue pour celle de schistosome : le détail qui les sépare."
+  ],
+  [
+   "m",
+   "La métacercaire, forme infestante des douves :",
+   [
+    "la cercaire quitte le mollusque et nage à la recherche de son second hôte intermédiaire",
+    "au contact de celui-ci, elle s'y fixe s'il s'agit d'un végétal, ou y pénètre s'il s'agit d'un animal",
+    "elle perd sa queue, s'entoure d'une paroi épaisse et s'enkyste en métacercaire",
+    "après ingestion, les sucs digestifs lysent la coque et libèrent la douvule",
+    "la cercaire est la forme infestante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez Dicrocoelium dendriticum, la cercaire engluée de mucus est avalée par la fourmi et s'enkyste dans son ganglion sous-œsophagien."
+  ],
+  [
+   "m",
+   "La fasciolose, clinique :",
+   [
+    "l'incubation est silencieuse, d'environ 15 jours",
+    "à la phase d'invasion, les douvules créent des lésions dans le parenchyme hépatique",
+    "on note douleurs de l'hypochondre droit, hépatomégalie, asthénie, troubles digestifs, prurit, fébricule vespérale",
+    "à la phase d'état, ou phase d'angiocholite chronique, les douves adultes obstruent les canaux biliaires dilatés",
+    "elle est toujours asymptomatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "À la phase d'état : crises d'urticaire, migraines, coliques hépatiques, poussées d'ictère rétentionnel. L'évolution se fait vers la cirrhose."
+  ],
+  [
+   "m",
+   "La biologie et le diagnostic de la fasciolose :",
+   [
+    "l'hyperéosinophilie est élevée à la phase d'invasion et modérée à la phase d'état",
+    "on observe un syndrome inflammatoire et une cytolyse hépatique",
+    "l'œuf est de grande taille, 120 à 140 µm, brun clair, non embryonné et operculé",
+    "la technique de concentration de Ritchie trouve toute sa place, du fait du pauciparasitisme fréquent",
+    "les œufs sont très abondants dans les selles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Souvent les œufs vus dans les selles sont en transit, après consommation de foie mal cuit, et non le signe d'une vraie infestation."
+  ],
+  [
+   "m",
+   "La sérologie et le traitement de la fasciolose :",
+   [
+    "la sérologie est très utile pour le dépistage à la phase d'invasion et pour le suivi du traitement",
+    "les techniques utilisables sont l'IFI, l'HAI et l'ELISA",
+    "le triclabendazole s'utilise à 10 mg/kg en prise unique au cours d'un repas",
+    "le praziquantel, à 75 mg/kg par jour pendant 5 jours, est moins efficace que le triclabendazole",
+    "le praziquantel est le traitement de référence"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'échographie et le scanner montrent des zones hypodenses irrégulières dans le parenchyme hépatique."
+  ],
+  [
+   "m",
+   "La clonorchiose et l'opisthorchiose :",
+   [
+    "les infestations modérées, jusqu'à 500 vers, restent asymptomatiques",
+    "la symptomatologie est d'autant plus grave que l'infestation est massive",
+    "on note alors douleurs abdominales, troubles du transit, coliques hépatiques, accès d'angiocholite",
+    "les œufs sont de petite taille, 25 à 30 µm, operculés et embryonnés",
+    "les œufs sont de grande taille"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les œufs sont souvent extrêmement abondants, ce qui rend l'examen des selles aisé. Traitement : praziquantel 75 mg/kg/j pendant 2 jours."
+  ],
+  [
+   "m",
+   "La dicrocœliose :",
+   [
+    "elle est fréquente chez le mouton et le bœuf, mais très rare chez l'homme",
+    "c'est à cause de son mode de contamination : l'ingestion de fourmis",
+    "c'est la seule distomatose à cycle non aquatique, entièrement terrestre",
+    "son premier hôte intermédiaire est un mollusque du genre Zebrina, le second une fourmi",
+    "son cycle est aquatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Des œufs en transit sont fréquemment découverts dans les selles après consommation de foie de mouton parasité."
+  ],
+  [
+   "m",
+   "Les distomatoses intestinales :",
+   [
+    "les pauci-infestations et les infestations modérées restent asymptomatiques",
+    "les signes apparaissent en cas d'infestation par plusieurs centaines de douves",
+    "on note des diarrhées de 5 à 10 exonérations par jour, liquides, jaunâtres et fétides",
+    "la distomatose à Heterophyes heterophyes se complique d'une myocardite grave, parfois responsable de mort subite",
+    "elles sont toujours symptomatiques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les œufs de Fasciolopsis buski ressemblent à ceux de F. hepatica ; ceux de H. heterophyes et M. yokogawai à ceux de C. sinensis."
+  ],
+  [
+   "m",
+   "Les distomatoses pulmonaires, ou paragonimoses :",
+   [
+    "elles sont dues à des douves parasites des bronches du genre Paragonimus",
+    "le parasite a deux hôtes intermédiaires : un mollusque et un crustacé",
+    "la contamination de l'homme se fait par ingestion du crustacé hébergeant la métacercaire enkystée",
+    "les crustacés en cause sont les crabes, crevettes et écrevisses d'eau douce",
+    "la contamination se fait par le poisson"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Paragonimus africanus et P. uterobilateralis sévissent en Afrique noire."
+  ],
+  [
+   "m",
+   "La phase de début de la paragonimose :",
+   [
+    "une toux souvent matinale, fréquente, rarement quinteuse et non productive",
+    "des douleurs thoraciques, rebelles aux thérapeutiques symptomatiques",
+    "une fébricule",
+    "un syndrome de broncho-pneumopathie inaugure la maladie dans la moitié des cas",
+    "elle débute par une hémoptysie massive"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Plus rarement, c'est un syndrome pleurésique ou bronchique qui inaugure la maladie."
+  ],
+  [
+   "m",
+   "La phase d'état de la paragonimose :",
+   [
+    "elle correspond à la fissuration et à l'abcédation des lésions kystiques",
+    "la toux devient incessante, quinteuse, fatigante",
+    "elle ramène des crachats rouilles, malodorants, souvent striés de sang",
+    "cette expectoration hémoptoïque est le maître-symptôme qui amène le patient à consulter",
+    "l'expectoration est claire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle est périodique, et peut manquer quand le malade avale ses crachats. Les douleurs thoraciques ou abdominales se voient dans 30 % des cas."
+  ],
+  [
+   "m",
+   "Les localisations extra-pulmonaires de la paragonimose :",
+   [
+    "elles sont rares",
+    "les plus graves sont cérébrales",
+    "elles se traduisent par une épilepsie, une pseudotumeur, une hydrocéphalie, une arachnoïdite",
+    "des localisations péritonéales et péricardiques ont été décrites",
+    "elles sont fréquentes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une épilepsie en zone d'endémie fait discuter la neurocysticercose et la paragonimose cérébrale."
+  ],
+  [
+   "m",
+   "La biologie et le diagnostic de la paragonimose :",
+   [
+    "l'hyperéosinophilie est élevée à la phase de début et modérée à la phase d'état",
+    "on note une hyperleucocytose de 8 000 à 25 000 éléments par mm³",
+    "la maladie étant souvent confondue avec la tuberculose, la bacilloscopie revient négative",
+    "les œufs sont de grande taille, bruns rougeâtres, de 80 à 100 µm, operculés",
+    "la bacilloscopie est positive"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Toux chronique, crachats sanglants, amaigrissement : c'est le tableau de la tuberculose. Chercher les œufs évite des mois de traitement inutile."
+  ],
+  [
+   "m",
+   "Le prélèvement dans la paragonimose :",
+   [
+    "il s'agit d'expectorations recueillies dans des pots à crachat",
+    "un prélèvement de selles peut être réalisé, les œufs étant souvent avalés avec les expectorations",
+    "les œufs s'observent à l'examen direct au faible grossissement",
+    "quand les crachats ne sont pas assez fluides, une technique diphasique à l'éther liquéfie le mucus et libère les œufs dans le culot",
+    "seules les selles sont utiles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les expectorations rouillées contiennent des hématies : c'est leur aspect qui oriente d'emblée."
+  ],
+  [
+   "m",
+   "La prophylaxie des distomatoses :",
+   [
+    "lutter contre le péril fécal",
+    "éviter la consommation de végétaux aquatiques non ou mal lavés en zone d'endémie",
+    "éviter la consommation de poissons crus ou mal cuits",
+    "lutter contre les mollusques hôtes intermédiaires par l'assainissement du milieu et l'assèchement des bas-fonds",
+    "aucune prophylaxie n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ces mesures se heurtent souvent à des coutumes alimentaires qui les rendent difficilement applicables."
+  ]
+ ]
+}
