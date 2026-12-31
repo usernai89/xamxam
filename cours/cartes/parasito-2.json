@@ -1,1 +1,947 @@
-{"chap": "parasito-2", "src": "Leishmanioses (Pr K. Sylla)", "obj": ["Définir les leishmanioses", "Décrire la morphologie de la forme amastigote", "Décrire le cycle biologique des leishmanies", "Énumérer 2 circonstances cliniques évoquant une leishmaniose cutanée et une leishmaniose viscérale", "Décrire les étapes du diagnostic parasitologique et citer deux techniques immunologiques", "Citer 3 médicaments avec leurs indications et 4 mesures préventives"], "cards": [["m", "Les leishmanioses :", ["sont des anthropozoonoses", "dues à un protozoaire flagellé du genre Leishmania", "transmises par la piqûre d'un insecte hématophage", "cet insecte est le phlébotome", "sont transmises par un moustique du genre Anopheles"], [0, 1, 2, 3], "Leishmania, transmise par le phlébotome.", "Définis les leishmanioses."], ["m", "Les 3 formes cliniques et leurs espèces :", ["cutanée : L. major, L. tropica, L. aethiopica, L. mexicana", "cutanéo-muqueuse : L. braziliensis, L. guyanensis", "viscérale : L. donovani, L. infantum", "la forme viscérale est la plus grave", "cutanée : L. donovani exclusivement"], [0, 1, 2, 3], "Cutanée, cutanéo-muqueuse, viscérale.", "Cite les 3 formes cliniques et leurs espèces."], ["m", "Au Sénégal :", ["la leishmaniose cutanée est endémique", "aucun cas humain de leishmaniose viscérale n'a été retrouvé", "L. infantum est présente chez le chien", "la surveillance du réservoir canin est donc utile", "la leishmaniose viscérale y est fréquente"], [0, 1, 2, 3], "Cutanée endémique, viscérale canine sans cas humain retrouvé.", "Quelle est la situation des leishmanioses au Sénégal ?"], ["m", "La forme amastigote :", ["est la forme intracellulaire chez l'homme", "elle siège dans les macrophages", "ovalaire, de 2-6 × 1-2 µm, immobile", "noyau arrondi refoulé à la périphérie, avec un kinétoplaste", "est la forme du phlébotome"], [0, 1, 2, 3], "Amastigote : chez l'homme, dans le macrophage.", "Décris la forme amastigote des leishmanies."], ["m", "La forme promastigote :", ["est la forme du phlébotome et des cultures", "allongée, de 10 à 25 µm", "mobile grâce à un flagelle antérieur libre", "noyau médian et kinétoplaste antérieur", "est intracellulaire chez l'homme"], [0, 1, 2, 3], "Promastigote : mobile, chez le vecteur.", "Décris la forme promastigote."], ["m", "Le phlébotome :", ["est un petit diptère de 2 à 4 mm", "bossu et velu, à ailes lancéolées dressées au repos", "vol silencieux et activité crépusculaire", "seule la femelle est hématophage", "mesure 1 cm et pique le jour"], [0, 1, 2, 3], "Petit, silencieux, crépusculaire ; la femelle pique.", "Décris le phlébotome."], ["m", "Le cycle des leishmanies :", ["est un cycle dixène", "le phlébotome inocule des promastigotes métacycliques", "ils pénètrent dans les macrophages et deviennent amastigotes", "ils s'y multiplient et font éclater la cellule", "est un cycle monoxène"], [0, 1, 2, 3], "Deux hôtes : le phlébotome et le mammifère.", "Décris le cycle des leishmanies."], ["m", "Les modes de contamination des leishmanioses :", ["surtout la piqûre du phlébotome", "l'échange de seringues", "la transfusion sanguine", "la transmission mère-enfant", "l'ingestion d'eau souillée"], [0, 1, 2, 3], "La piqûre d'abord ; le sang plus rarement.", "Cite les modes de contamination des leishmanioses."], ["m", "Les réservoirs des leishmanies :", ["anthroponotique : l'homme, pour L. tropica et L. donovani", "zoonotique : les rongeurs, pour L. major", "zoonotique : chiens et canidés, pour L. infantum", "zoonotique : les ongulés", "le réservoir est toujours le phlébotome"], [0, 1, 2, 3], "Le phlébotome est le vecteur, pas le réservoir.", "Cite les réservoirs des leishmanies."], ["m", "Le bouton d'Orient :", ["est la leishmaniose cutanée localisée", "papule au point de piqûre, puis nodule infiltré", "puis ulcération recouverte d'une croûte", "ulcère à fond granuleux, indolore, guérissant en laissant une cicatrice", "est une forme viscérale"], [0, 1, 2, 3], "Indolore, chronique, cicatriciel.", "Décris le bouton d'Orient."], ["m", "Formes cutanéo-muqueuse et cutanée diffuse :", ["cutanéo-muqueuse : lésions granulomateuses de la cloison nasale", "cutanéo-muqueuse : perforation puis affaissement du nez", "cutanée diffuse : nodules multiples non ulcérés", "cutanée diffuse : survient sur terrain d'immunodépression cellulaire", "cutanéo-muqueuse : lésions du tube digestif"], [0, 1, 2, 3], "Muqueuses ORL pour l'une, peau entière pour l'autre.", "Décris la leishmaniose cutanéo-muqueuse et la forme cutanée diffuse."], ["m", "La leishmaniose viscérale :", ["fièvre irrégulière, dite « folle »", "pâleur et amaigrissement", "splénomégalie très importante et constante", "hépatomégalie et adénopathies", "absence de fièvre"], [0, 1, 2, 3], "Le kala-azar : fièvre, pâleur, grosse rate.", "Décris la leishmaniose viscérale."], ["m", "Anomalies biologiques de la leishmaniose viscérale :", ["pancytopénie", "anémie arégénérative parfois profonde, thrombopénie, leucopénie", "hypergammaglobulinémie polyclonale", "hypoalbuminémie et syndrome inflammatoire", "hyperéosinophilie majeure"], [0, 1, 2, 3], "Pancytopénie + hypergammaglobulinémie.", "Quelles anomalies biologiques non spécifiques observe-t-on dans la leishmaniose viscérale ?"], ["m", "Les prélèvements du diagnostic parasitologique :", ["forme cutanée : raclage de la bordure inflammatoire", "forme cutanée : ponction ou biopsie", "forme viscérale : moelle osseuse (sternum, crête iliaque)", "forme viscérale : ponction de rate, de ganglion ou de foie", "forme viscérale : selles"], [0, 1, 2, 3], "Au bord de la lésion, ou dans les organes profonds.", "Quels prélèvements pour le diagnostic parasitologique des leishmanioses ?"], ["m", "Les étapes du diagnostic parasitologique :", ["examen direct après coloration au MGG", "il montre les amastigotes intramacrophagiques", "culture sur milieu NNN à 26-28 °C pendant 2 à 3 semaines", "la culture donne des promastigotes", "la culture se fait à 37 °C en 24 heures"], [0, 1, 2, 3], "MGG puis culture sur NNN.", "Décris les étapes du diagnostic parasitologique."], ["m", "Le diagnostic immunologique des leishmanioses :", ["l'ELISA", "le test rapide immunochromatographique à l'antigène rK39", "l'immunofluorescence indirecte", "le Western blot et l'agglutination directe", "l'examen direct des selles"], [0, 1, 2, 3], "rK39 : le test rapide de la forme viscérale.", "Cite deux techniques de diagnostic immunologique des leishmanioses."], ["m", "Les médicaments des leishmanioses :", ["l'antimoniate de méglumine (Glucantime)", "en péri-lésionnel dans la forme cutanée localisée", "l'amphotéricine B liposomale, de référence dans la forme viscérale", "la miltéfosine et la paromomycine", "les bêtalactamines"], [0, 1, 2, 3], "Antimoniés, amphotéricine B liposomale, miltéfosine.", "Cite 3 médicaments des leishmanioses et leurs indications."], ["m", "Les effets indésirables des antimoniés :", ["la stibio-intolérance : fièvre, frissons, myalgies, diarrhée", "les troubles cardiaques", "les réactions allergiques", "ils sont contre-indiqués en cas d'atteinte cardiaque, hépatique ou rénale", "ils sont dénués d'effets indésirables"], [0, 1, 2, 3], "Stibio-intolérance et toxicité cardiaque.", "Quels sont les effets indésirables des antimoniés ?"], ["m", "La prévention des leishmanioses :", ["la lutte antivectorielle par insecticides domiciliaires", "la lutte contre le réservoir : dépistage et traitement des chiens", "les colliers insecticides pour les chiens", "la protection individuelle : moustiquaires à mailles fines, répulsifs", "la vaccination de masse"], [0, 1, 2, 3], "Vecteur, réservoir, protection individuelle.", "Cite 4 mesures préventives contre les leishmanioses."]]}
+{
+ "chap": "parasito-2",
+ "src": "Leishmanioses (Pr K. Sylla) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 8 : leishmanioses",
+ "obj": [
+  "Définir les leishmanioses",
+  "Décrire la morphologie de la forme amastigote",
+  "Décrire le cycle biologique des leishmanies",
+  "Énumérer 2 circonstances cliniques évoquant une leishmaniose cutanée et une leishmaniose viscérale",
+  "Décrire les étapes du diagnostic parasitologique et citer deux techniques immunologiques",
+  "Citer 3 médicaments avec leurs indications et 4 mesures préventives"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les leishmanioses :",
+   [
+    "sont des anthropozoonoses",
+    "dues à un protozoaire flagellé du genre Leishmania",
+    "transmises par la piqûre d'un insecte hématophage",
+    "cet insecte est le phlébotome",
+    "sont transmises par un moustique du genre Anopheles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Leishmania, transmise par le phlébotome.",
+   "Définis les leishmanioses."
+  ],
+  [
+   "m",
+   "Les 3 formes cliniques et leurs espèces :",
+   [
+    "cutanée : L. major, L. tropica, L. aethiopica, L. mexicana",
+    "cutanéo-muqueuse : L. braziliensis, L. guyanensis",
+    "viscérale : L. donovani, L. infantum",
+    "la forme viscérale est la plus grave",
+    "cutanée : L. donovani exclusivement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cutanée, cutanéo-muqueuse, viscérale.",
+   "Cite les 3 formes cliniques et leurs espèces."
+  ],
+  [
+   "m",
+   "Au Sénégal :",
+   [
+    "la leishmaniose cutanée est endémique",
+    "aucun cas humain de leishmaniose viscérale n'a été retrouvé",
+    "L. infantum est présente chez le chien",
+    "la surveillance du réservoir canin est donc utile",
+    "la leishmaniose viscérale y est fréquente"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cutanée endémique, viscérale canine sans cas humain retrouvé.",
+   "Quelle est la situation des leishmanioses au Sénégal ?"
+  ],
+  [
+   "m",
+   "La forme amastigote :",
+   [
+    "est la forme intracellulaire chez l'homme",
+    "elle siège dans les macrophages",
+    "ovalaire, de 2-6 × 1-2 µm, immobile",
+    "noyau arrondi refoulé à la périphérie, avec un kinétoplaste",
+    "est la forme du phlébotome"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Amastigote : chez l'homme, dans le macrophage.",
+   "Décris la forme amastigote des leishmanies."
+  ],
+  [
+   "m",
+   "La forme promastigote :",
+   [
+    "est la forme du phlébotome et des cultures",
+    "allongée, de 10 à 25 µm",
+    "mobile grâce à un flagelle antérieur libre",
+    "noyau médian et kinétoplaste antérieur",
+    "est intracellulaire chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Promastigote : mobile, chez le vecteur.",
+   "Décris la forme promastigote."
+  ],
+  [
+   "m",
+   "Le phlébotome :",
+   [
+    "est un petit diptère de 2 à 4 mm",
+    "bossu et velu, à ailes lancéolées dressées au repos",
+    "vol silencieux et activité crépusculaire",
+    "seule la femelle est hématophage",
+    "mesure 1 cm et pique le jour"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Petit, silencieux, crépusculaire ; la femelle pique.",
+   "Décris le phlébotome."
+  ],
+  [
+   "m",
+   "Le cycle des leishmanies :",
+   [
+    "est un cycle dixène",
+    "le phlébotome inocule des promastigotes métacycliques",
+    "ils pénètrent dans les macrophages et deviennent amastigotes",
+    "ils s'y multiplient et font éclater la cellule",
+    "est un cycle monoxène"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Deux hôtes : le phlébotome et le mammifère.",
+   "Décris le cycle des leishmanies."
+  ],
+  [
+   "m",
+   "Les modes de contamination des leishmanioses :",
+   [
+    "surtout la piqûre du phlébotome",
+    "l'échange de seringues",
+    "la transfusion sanguine",
+    "la transmission mère-enfant",
+    "l'ingestion d'eau souillée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La piqûre d'abord ; le sang plus rarement.",
+   "Cite les modes de contamination des leishmanioses."
+  ],
+  [
+   "m",
+   "Les réservoirs des leishmanies :",
+   [
+    "anthroponotique : l'homme, pour L. tropica et L. donovani",
+    "zoonotique : les rongeurs, pour L. major",
+    "zoonotique : chiens et canidés, pour L. infantum",
+    "zoonotique : les ongulés",
+    "le réservoir est toujours le phlébotome"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le phlébotome est le vecteur, pas le réservoir.",
+   "Cite les réservoirs des leishmanies."
+  ],
+  [
+   "m",
+   "Le bouton d'Orient :",
+   [
+    "est la leishmaniose cutanée localisée",
+    "papule au point de piqûre, puis nodule infiltré",
+    "puis ulcération recouverte d'une croûte",
+    "ulcère à fond granuleux, indolore, guérissant en laissant une cicatrice",
+    "est une forme viscérale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Indolore, chronique, cicatriciel.",
+   "Décris le bouton d'Orient."
+  ],
+  [
+   "m",
+   "Formes cutanéo-muqueuse et cutanée diffuse :",
+   [
+    "cutanéo-muqueuse : lésions granulomateuses de la cloison nasale",
+    "cutanéo-muqueuse : perforation puis affaissement du nez",
+    "cutanée diffuse : nodules multiples non ulcérés",
+    "cutanée diffuse : survient sur terrain d'immunodépression cellulaire",
+    "cutanéo-muqueuse : lésions du tube digestif"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Muqueuses ORL pour l'une, peau entière pour l'autre.",
+   "Décris la leishmaniose cutanéo-muqueuse et la forme cutanée diffuse."
+  ],
+  [
+   "m",
+   "La leishmaniose viscérale :",
+   [
+    "fièvre irrégulière, dite « folle »",
+    "pâleur et amaigrissement",
+    "splénomégalie très importante et constante",
+    "hépatomégalie et adénopathies",
+    "absence de fièvre"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le kala-azar : fièvre, pâleur, grosse rate.",
+   "Décris la leishmaniose viscérale."
+  ],
+  [
+   "m",
+   "Anomalies biologiques de la leishmaniose viscérale :",
+   [
+    "pancytopénie",
+    "anémie arégénérative parfois profonde, thrombopénie, leucopénie",
+    "hypergammaglobulinémie polyclonale",
+    "hypoalbuminémie et syndrome inflammatoire",
+    "hyperéosinophilie majeure"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pancytopénie + hypergammaglobulinémie.",
+   "Quelles anomalies biologiques non spécifiques observe-t-on dans la leishmaniose viscérale ?"
+  ],
+  [
+   "m",
+   "Les prélèvements du diagnostic parasitologique :",
+   [
+    "forme cutanée : raclage de la bordure inflammatoire",
+    "forme cutanée : ponction ou biopsie",
+    "forme viscérale : moelle osseuse (sternum, crête iliaque)",
+    "forme viscérale : ponction de rate, de ganglion ou de foie",
+    "forme viscérale : selles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Au bord de la lésion, ou dans les organes profonds.",
+   "Quels prélèvements pour le diagnostic parasitologique des leishmanioses ?"
+  ],
+  [
+   "m",
+   "Les étapes du diagnostic parasitologique :",
+   [
+    "examen direct après coloration au MGG",
+    "il montre les amastigotes intramacrophagiques",
+    "culture sur milieu NNN à 26-28 °C pendant 2 à 3 semaines",
+    "la culture donne des promastigotes",
+    "la culture se fait à 37 °C en 24 heures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "MGG puis culture sur NNN.",
+   "Décris les étapes du diagnostic parasitologique."
+  ],
+  [
+   "m",
+   "Le diagnostic immunologique des leishmanioses :",
+   [
+    "l'ELISA",
+    "le test rapide immunochromatographique à l'antigène rK39",
+    "l'immunofluorescence indirecte",
+    "le Western blot et l'agglutination directe",
+    "l'examen direct des selles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "rK39 : le test rapide de la forme viscérale.",
+   "Cite deux techniques de diagnostic immunologique des leishmanioses."
+  ],
+  [
+   "m",
+   "Les médicaments des leishmanioses :",
+   [
+    "l'antimoniate de méglumine (Glucantime)",
+    "en péri-lésionnel dans la forme cutanée localisée",
+    "l'amphotéricine B liposomale, de référence dans la forme viscérale",
+    "la miltéfosine et la paromomycine",
+    "les bêtalactamines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Antimoniés, amphotéricine B liposomale, miltéfosine.",
+   "Cite 3 médicaments des leishmanioses et leurs indications."
+  ],
+  [
+   "m",
+   "Les effets indésirables des antimoniés :",
+   [
+    "la stibio-intolérance : fièvre, frissons, myalgies, diarrhée",
+    "les troubles cardiaques",
+    "les réactions allergiques",
+    "ils sont contre-indiqués en cas d'atteinte cardiaque, hépatique ou rénale",
+    "ils sont dénués d'effets indésirables"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Stibio-intolérance et toxicité cardiaque.",
+   "Quels sont les effets indésirables des antimoniés ?"
+  ],
+  [
+   "m",
+   "La prévention des leishmanioses :",
+   [
+    "la lutte antivectorielle par insecticides domiciliaires",
+    "la lutte contre le réservoir : dépistage et traitement des chiens",
+    "les colliers insecticides pour les chiens",
+    "la protection individuelle : moustiquaires à mailles fines, répulsifs",
+    "la vaccination de masse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Vecteur, réservoir, protection individuelle.",
+   "Cite 4 mesures préventives contre les leishmanioses."
+  ],
+  [
+   "m",
+   "Les leishmanioses, définition :",
+   [
+    "sont des zooanthroponoses",
+    "donnent des manifestations cutanées, muqueuses, cutanéo-muqueuses et viscérales",
+    "sont dues à des protozoaires flagellés du genre Leishmania",
+    "sont transmises par la piqûre d'un moucheron hématophage du genre Phlebotomus",
+    "sont transmises par la mouche tsé-tsé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La mouche tsé-tsé, ou glossine, transmet les trypanosomoses."
+  ],
+  [
+   "m",
+   "Les deux grandes entités cliniques des leishmanioses :",
+   [
+    "les leishmanioses viscérales, dues principalement à L. infantum et L. donovani",
+    "les leishmanioses cutanées, encore appelées bouton d'Orient",
+    "celles-ci sont aussi appelées clou de Biskra ou bouton d'Alep",
+    "la leishmaniose cutanéo-muqueuse appartient au groupe des formes cutanées",
+    "il n'existe qu'une seule entité clinique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Plus d'une vingtaine d'espèces affectant l'homme ont été décrites."
+  ],
+  [
+   "m",
+   "Épidémiologie des leishmanioses :",
+   [
+    "elles sont endémiques dans 98 pays",
+    "l'incidence de la leishmaniose viscérale est estimée à 0,2 à 0,4 million de cas par an",
+    "l'incidence de la leishmaniose cutanée est estimée à 0,7 à 1,2 million de cas par an",
+    "on estime entre 20 000 et 40 000 le nombre de décès par an",
+    "la forme viscérale est plus fréquente que la forme cutanée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La forme cutanée est la plus répandue ; la forme viscérale, la plus grave."
+  ],
+  [
+   "m",
+   "Intérêt médical et pronostique des leishmanioses :",
+   [
+    "ce sont des affections opportunistes du VIH-SIDA",
+    "les leishmanies et le VIH ont la même cible cellulaire",
+    "sans traitement approprié, la létalité de la leishmaniose viscérale atteint près de 100 %",
+    "c'est le deuxième parasite par la létalité dans le monde, après le paludisme",
+    "elles guérissent toujours spontanément"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La leishmaniose cutanée peut aussi être une porte d'entrée du tétanos par surinfection."
+  ],
+  [
+   "m",
+   "Taxinomie des leishmanies :",
+   [
+    "phylum des Sarcomastigophora",
+    "classe des Zoomastigophora",
+    "ordre des Kinetoplastida",
+    "famille des Trypanosomatidae",
+    "phylum des Apicomplexa"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Même famille que les trypanosomes : les Trypanosomatidae, caractérisées par leur kinétoplaste."
+  ],
+  [
+   "m",
+   "Classification des espèces de Leishmania :",
+   [
+    "L. major, L. tropica et L. aethiopica appartiennent à l'ancien monde et donnent des formes cutanées",
+    "L. braziliensis et L. peruviana appartiennent au nouveau monde et donnent des formes cutanéo-muqueuses",
+    "L. infantum et L. donovani donnent des formes viscérales dans l'ancien monde",
+    "L. chagasi donne une forme viscérale dans le nouveau monde",
+    "L. donovani appartient au nouveau monde"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L. infantum a la particularité de donner aussi bien des formes cutanées que viscérales."
+  ],
+  [
+   "m",
+   "La forme amastigote de Leishmania :",
+   [
+    "est la forme intracellulaire, rencontrée chez l'hôte humain ou animal",
+    "est immobile et de forme ovoïde",
+    "mesure 2 à 6 µm de diamètre",
+    "possède un noyau arrondi et un kinétoplaste en bâtonnet",
+    "est très mobile grâce à un flagelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est la forme promastigote, extracellulaire, qui est mobile grâce à son flagelle."
+  ],
+  [
+   "m",
+   "La forme promastigote de Leishmania :",
+   [
+    "est extracellulaire, rencontrée chez le vecteur ou en culture in vitro",
+    "est allongée et mesure 10 à 25 µm",
+    "est très mobile grâce à un flagelle qui s'échappe à l'extrémité antérieure",
+    "son kinétoplaste est situé à la base du flagelle",
+    "est intracellulaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En culture, les promastigotes s'étalent en rosettes caractéristiques."
+  ],
+  [
+   "m",
+   "L'habitat de Leishmania :",
+   [
+    "chez l'hôte humain, les leishmanies sont localisées dans les cellules du système des phagocytes mononucléés",
+    "elles siègent dans une vacuole parasitophore, le phagolysosome",
+    "elles s'y multiplient par division binaire",
+    "chez la femelle du phlébotome, le parasite est sous forme promastigote libre",
+    "elles sont extracellulaires chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le parasite vit dans la cellule même chargée de le détruire : c'est la clé de sa survie."
+  ],
+  [
+   "m",
+   "Les zymodèmes de Leishmania :",
+   [
+    "regroupent les souches ayant le même profil enzymatique de migration électrophorétique",
+    "la zymotaxonomie utilise entre 6 et 25 enzymes et distingue 44 zymodèmes",
+    "ils sont désignés par le logo MON suivi d'un chiffre",
+    "MON-1 est le zymodème le plus fréquent pour L. infantum",
+    "tous les zymodèmes ont la même pathogénicité"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les différents zymodèmes présentent une pathogénicité différente ; au Mali, L. major appartient au zymodème MON-26."
+  ],
+  [
+   "m",
+   "La culture des leishmanies :",
+   [
+    "se fait sur milieu NNN, de Nicolle, Novy et McNeal",
+    "ce milieu associe gélose, sang frais de lapin et antibiotique",
+    "l'incubation se fait à 26 °C pendant plusieurs jours",
+    "les milieux de Schneider et RPMI peuvent aussi être utilisés",
+    "la culture se fait à 37 °C"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le frottis de culture, coloré au MGG, montre des promastigotes allongés en rosettes."
+  ],
+  [
+   "m",
+   "Les phlébotomes :",
+   [
+    "sont appelés mouches des sables, sand flies en anglais",
+    "appartiennent à la famille des Psychodidae",
+    "appartiennent au genre Phlebotomus dans l'ancien monde et Lutzomyia dans le nouveau monde",
+    "environ 30 espèces peuvent transmettre la leishmaniose",
+    "appartiennent à la famille des Culicidae"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les Culicidae sont les moustiques : anophèles, Culex, Aedes."
+  ],
+  [
+   "m",
+   "Morphologie et biologie du phlébotome :",
+   [
+    "seule la femelle est hématophage et transmet les leishmanies par la salive",
+    "il est de couleur jaune paille et mesure 2 à 3 mm de long",
+    "il a un aspect bossu, des ailes velues croisées en V au repos, un vol silencieux et saccadé",
+    "sa piqûre est douloureuse, survient vers le crépuscule et ne laisse pas de traces",
+    "il mesure 1 à 1,5 cm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ses gîtes sont ombragés, obscurs et humides : murs de chaumière, fissures, terriers abandonnés, grottes."
+  ],
+  [
+   "m",
+   "Les réservoirs des leishmanioses :",
+   [
+    "pour la forme viscérale, les carnivores, le chien en tête, ainsi que l'homme et les rongeurs",
+    "pour la forme cutanée, les rongeurs, marsupiaux, édentés et primates, dont l'homme",
+    "les mammifères domestiques et sauvages sont des réservoirs",
+    "l'homme est le seul réservoir"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Le chien est le réservoir principal de la leishmaniose viscérale méditerranéenne."
+  ],
+  [
+   "m",
+   "La transmission des leishmanioses :",
+   [
+    "la forme infestante est le promastigote métacyclique",
+    "la femelle du phlébotome prend son repas de sang par telmophagie",
+    "les promastigotes sont régurgités au moment de la piqûre, par suite d'un blocage œsophagien",
+    "la transfusion, le passage transplacentaire et la morsure par un chien infecté sont des modes très rares",
+    "la transmission est exclusivement transfusionnelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le blocage de l'œsophage force le phlébotome à régurgiter : c'est ce qui inocule le parasite."
+  ],
+  [
+   "m",
+   "Le cycle de Leishmania chez le vecteur :",
+   [
+    "la femelle absorbe des phagocytes mononucléés parasités contenant des amastigotes",
+    "les amastigotes se transforment en promastigotes dans le tube digestif de l'insecte",
+    "les promastigotes se multiplient par scissiparité dans l'intestin",
+    "ils migrent vers la trompe et subissent une maturation en 8 à 20 jours",
+    "la maturation dure 2 à 3 jours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les promastigotes bloquent ensuite l'œsophage du phlébotome et provoquent la régurgitation."
+  ],
+  [
+   "m",
+   "Le cycle de Leishmania chez l'hôte vertébré :",
+   [
+    "les promastigotes pénètrent par le point de piqûre",
+    "ils sont rapidement phagocytés par les macrophages et les monocytes",
+    "ils s'y transforment en amastigotes en quelques minutes",
+    "les amastigotes se multiplient jusqu'à faire éclater la cellule hôte",
+    "ils restent extracellulaires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les parasites disséminent alors dans le sang et la lymphe, et sont phagocytés par d'autres cellules."
+  ],
+  [
+   "m",
+   "Les trois types de foyers de leishmaniose :",
+   [
+    "les foyers primaires, où les phlébotomes sont zoophiles et les hôtes des animaux sauvages",
+    "les foyers secondaires, où les phlébotomes sont zoo-anthropophiles et le cycle implique des animaux domestiques comme le chien",
+    "les foyers tertiaires, où les phlébotomes sont anthropophiles et l'homme est l'hôte définitif",
+    "dans les foyers primaires et secondaires, l'homme s'infecte par accident",
+    "l'homme est l'hôte principal des trois foyers"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Du foyer sauvage au foyer humain : trois degrés d'adaptation du vecteur à l'homme."
+  ],
+  [
+   "m",
+   "La physiopathologie de la leishmaniose cutanée :",
+   [
+    "la salive du phlébotome produit une vasodilatation et une immunodépression locale",
+    "le parasite induit un recrutement massif de leucocytes et un granulome inflammatoire centré sur les macrophages",
+    "apparaissent des papules, des nodules puis une nécrose avec ulcération",
+    "la guérison se fait par remplacement des centres nécrotiques par des cellules géantes de Langhans et des cellules épithélioïdes",
+    "il n'y a aucune réaction immunitaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une hypersensibilité retardée à médiation cellulaire se développe contre les antigènes circulants."
+  ],
+  [
+   "m",
+   "La physiopathologie de la leishmaniose viscérale :",
+   [
+    "il existe une infiltration et une hyperplasie du foie, de la rate, de la moelle osseuse et des ganglions",
+    "par des cellules du système des phagocytes mononucléés",
+    "il se forme des granulomes lymphomonocytaires et des manchons périvasculaires histiocytaires",
+    "l'hématopoïèse est déprimée, avec granulopénie et anémie",
+    "l'immunité à médiation cellulaire est renforcée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle est au contraire supprimée, ce qui favorise la prolifération du parasite et les complications."
+  ],
+  [
+   "m",
+   "L'interaction immunologique au cours des leishmanioses :",
+   [
+    "les lymphocytes T helper de type 1 sécrètent de l'IL-2 et de l'interféron gamma, qui activent les macrophages",
+    "les lymphocytes T helper de type 2 sécrètent de l'IL-10 et du TGF-bêta, qui inhibent les macrophages",
+    "dans la leishmaniose viscérale, les taux d'anticorps sont élevés et la réponse cellulaire nulle",
+    "dans la leishmaniose cutanée, la réponse cellulaire s'installe lentement",
+    "la réponse Th2 est protectrice"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La réponse Th2 exacerbe au contraire la maladie."
+  ],
+  [
+   "m",
+   "La leishmaniose cutanée à Leishmania tropica, forme urbaine ou anthroponotique :",
+   [
+    "donne une lésion sèche, indolore, unique ou multiple",
+    "siège sur les zones découvertes : face, membres",
+    "débute par une papule rouge qui évolue vers une ulcération croûteuse sur un nodule inflammatoire",
+    "laisse une cicatrice inesthétique après plusieurs mois à un an d'évolution",
+    "donne une lésion humide et profonde"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La forme humide est celle de L. major, rurale ou zoonotique."
+  ],
+  [
+   "m",
+   "La leishmaniose cutanée à Leishmania major, forme rurale ou zoonotique :",
+   [
+    "donne une lésion humide et indolore",
+    "donne une ulcération profonde qui laisse une cicatrice importante et inesthétique",
+    "évolue plus rapidement et de façon plus inflammatoire",
+    "guérit après 6 à 8 mois",
+    "ne guérit jamais"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La leishmaniose cutanée diffuse, elle, ne guérit jamais spontanément et simule une lèpre lépromateuse."
+  ],
+  [
+   "m",
+   "La leishmaniose cutanéo-muqueuse, ou espundia :",
+   [
+    "est due à Leishmania braziliensis",
+    "entraîne une destruction étendue et défigurante des muqueuses",
+    "celles-ci concernent le nez, la bouche et la gorge",
+    "est une forme bénigne et spontanément résolutive"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Les mutilations cutanéo-muqueuses sont souvent graves et très inesthétiques."
+  ],
+  [
+   "m",
+   "La leishmaniose viscérale de l'enfant, ou kala-azar :",
+   [
+    "associe une triade : fièvre folle d'allure irrégulière, hépato-splénomégalie et pâleur cutanéo-muqueuse",
+    "s'accompagne d'un mauvais état général, d'une perte de poids et d'une émaciation",
+    "comporte des adénopathies et une anémie",
+    "l'incubation en est silencieuse",
+    "débute brutalement par une fièvre en plateau"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Kala-azar veut dire fièvre noire : chez l'adulte, on observe une pigmentation de la peau en macules noirâtres."
+  ],
+  [
+   "m",
+   "Les modifications séro-hématologiques de la leishmaniose viscérale :",
+   [
+    "une pancytopénie avec anémie, leucopénie et thrombopénie",
+    "une vitesse de sédimentation accélérée, de 80 à 100 mm à la première heure",
+    "une augmentation des globulines et une chute de l'albumine, avec inversion du rapport albumine sur globuline",
+    "une granulopénie portant surtout sur les polynucléaires neutrophiles",
+    "une hyperalbuminémie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le rapport albumine/globuline passe au-dessous de 1 : c'est l'inversion caractéristique."
+  ],
+  [
+   "m",
+   "Les prélèvements du diagnostic parasitologique des leishmanioses :",
+   [
+    "dans la forme cutanée, un grattage au vaccinostyle ou à la curette, de préférence à la bordure inflammatoire",
+    "dans la forme cutanée, une ponction-aspiration ou une biopsie au punch",
+    "dans la forme viscérale, une ponction de moelle osseuse au sternum ou à la crête iliaque",
+    "dans la forme viscérale, une ponction ganglionnaire en cas d'adénopathies",
+    "dans la forme cutanée, un prélèvement au centre de la lésion uniquement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est en bordure, là où le granulome est actif, qu'on trouve les parasites."
+  ],
+  [
+   "m",
+   "Le diagnostic parasitologique de certitude des leishmanioses :",
+   [
+    "repose sur la mise en évidence microscopique du parasite dans les phagocytes mononucléés",
+    "le frottis coloré au MGG ou au Giemsa montre les formes amastigotes endocellulaires",
+    "la leucocytoconcentration améliore la sensibilité dans la forme viscérale",
+    "la culture met en évidence les formes promastigotes",
+    "le frottis montre des formes promastigotes chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez l'homme, le parasite est amastigote ; en culture et chez le vecteur, promastigote."
+  ],
+  [
+   "m",
+   "Le diagnostic immunologique des leishmanioses, techniques :",
+   [
+    "est surtout utilisé pour la leishmaniose viscérale",
+    "le Western blot recherche les anticorps circulants par immunotransfert",
+    "l'ELISA RK39 détecte les anticorps par immunochromatographie",
+    "le Katex détecte un antigène circulant dans les urines",
+    "il est surtout utile dans la forme cutanée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans la forme cutanée, c'est la mise en évidence du parasite qui compte : la réponse humorale y est faible."
+  ],
+  [
+   "m",
+   "Le diagnostic différentiel des leishmanioses :",
+   [
+    "la forme cutanée doit être différenciée de l'ulcère à Mycobacterium ulcerans",
+    "elle doit être différenciée des carcinomes cutanés et des pyodermites",
+    "elle doit être différenciée de la sporotrichose, de l'histoplasmose et de la cryptococcose",
+    "la forme viscérale doit être distinguée des hémopathies et du paludisme",
+    "aucun diagnostic différentiel ne se pose"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Devant une grosse rate fébrile en zone tropicale, le paludisme vient d'abord à l'esprit : il faut penser au kala-azar."
+  ],
+  [
+   "m",
+   "Le traitement des leishmanioses :",
+   [
+    "les sels pentavalents de l'antimoine sont utilisés, comme l'antimoniate de méglumine",
+    "le stibogluconate de sodium en fait partie",
+    "l'amphotéricine B, notamment liposomale, est utilisée dans la forme viscérale",
+    "la miltéfosine, par voie orale et mieux tolérée, constitue un progrès majeur",
+    "tous les traitements sont bien tolérés et ambulatoires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les médicaments sont souvent toxiques, parentéraux, et exigent une hospitalisation."
+  ],
+  [
+   "m",
+   "Les effets secondaires de l'antimoine :",
+   [
+    "la stibio-intolérance de type anaphylactique survient au début du traitement",
+    "elle associe frissons, fièvre, arthromyalgies, éruption cutanée et toux coqueluchoïde",
+    "la stibio-intoxication par surdosage survient en fin de cure",
+    "elle comporte des troubles de la conduction cardiaque, une cytolyse hépatique et une insuffisance rénale aiguë",
+    "l'antimoine est dénué de toxicité"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'insuffisance rénale aiguë est l'accident le plus redoutable de la stibio-intoxication."
+  ]
+ ]
+}

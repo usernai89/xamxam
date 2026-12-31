@@ -1,1 +1,850 @@
-{"chap": "parasito-6", "src": "La toxoplasmose (Pr M. Ndiaye)", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "La toxoplasmose :", ["est une anthropozoonose", "due à une coccidie, Toxoplasma gondii", "forme acquise", "formes congénitale et oculaire, ou de l'immunodéprimé", "est due à un helminthe"], [0, 1, 2, 3], "Toxoplasma gondii : acquise, congénitale, de l'immunodéprimé.", "Définis la toxoplasmose."], ["m", "Les 3 formes évolutives de Toxoplasma gondii :", ["le tachyzoïte : forme végétative en arc, intracellulaire obligatoire", "le kyste tissulaire, de 50 à 100 µm, plein de bradyzoïtes", "le kyste siège dans les muscles et le cerveau", "l'oocyste, émis dans les fèces du chat", "le trophozoïte flagellé"], [0, 1, 2, 3], "Tachyzoïte, kyste, oocyste.", "Cite les 3 formes évolutives de Toxoplasma gondii."], ["m", "L'hôte définitif de Toxoplasma gondii :", ["le chat et les félidés", "le cycle sexué s'y fait dans l'intestin", "il émet des oocystes dans ses fèces", "l'homme n'est qu'un hôte intermédiaire", "l'homme est l'hôte définitif"], [0, 1, 2, 3], "Le chat : seul lieu du cycle sexué.", "Quel est l'hôte définitif de Toxoplasma gondii ?"], ["m", "Les modes de contamination de la toxoplasmose :", ["l'ingestion de kystes dans une viande insuffisamment cuite, mode principal", "l'ingestion d'oocystes sur des crudités souillées", "la transmission transplacentaire", "la transplantation d'organe et la transfusion", "la piqûre d'un insecte"], [0, 1, 2, 3], "Viande mal cuite surtout, puis crudités et placenta.", "Cite les modes de contamination de la toxoplasmose."], ["m", "La séroprévalence de la toxoplasmose au Sénégal :", ["environ 30 à 35 %", "elle est plus élevée en zone humide", "elle est plus élevée en ville", "la majorité des femmes en âge de procréer n'est donc pas immunisée", "elle dépasse 90 %"], [0, 1, 2, 3], "Un tiers environ : surveillance des femmes enceintes.", "Quelle est la séroprévalence de la toxoplasmose au Sénégal ?"], ["m", "La toxoplasmose acquise de l'immunocompétent :", ["inapparente le plus souvent, avec une sérologie positive", "forme aiguë bénigne dans 15 à 20 % des cas", "adénopathies cervicales non suppurées", "fièvre, asthénie prolongée, parfois syndrome mononucléosique", "toujours grave"], [0, 1, 2, 3], "Souvent muette ; sinon adénopathies et asthénie.", "Décris la toxoplasmose acquise du sujet immunocompétent."], ["m", "Le risque de toxoplasmose congénitale selon le terme :", ["plus la contamination maternelle est tardive, plus la transmission est fréquente", "15 % au 1er trimestre", "30 % au 2e trimestre", "60 % au 3e trimestre, mais avec des formes bénignes", "la gravité augmente avec le terme"], [0, 1, 2, 3], "Transmission tardive fréquente mais bénigne ; précoce rare mais grave.", "Comment varie le risque de toxoplasmose congénitale selon le trimestre ?"], ["m", "La triade de la toxoplasmose congénitale grave :", ["hydrocéphalie", "calcifications intracrâniennes", "choriorétinite", "elle suit une contamination du 1er ou du début du 2e trimestre", "ictère, anémie et purpura"], [0, 1, 2, 3], "Hydrocéphalie, calcifications, choriorétinite.", "Quelle est la triade de la toxoplasmose congénitale grave ?"], ["m", "Formes bénigne et latente de toxoplasmose congénitale :", ["bénigne : formes atténuées oculaires à la naissance", "bénigne : formes neurologiques atténuées", "latente : manifestations tardives", "latente : épilepsie, retard psychomoteur, choriorétinite tardive", "latente : décès néonatal constant"], [0, 1, 2, 3], "D'où la surveillance prolongée de l'enfant.", "Décris les formes bénigne et latente de toxoplasmose congénitale."], ["m", "La toxoplasmose de l'immunodéprimé :", ["la toxoplasmose cérébrale, la plus fréquente", "au cours du VIH avec des CD4 inférieurs à 200/mm³", "la toxoplasmose oculaire", "baisse visuelle et mouches volantes", "elle est toujours asymptomatique"], [0, 1, 2, 3], "Abcès cérébraux et choriorétinite.", "Quelles sont les formes de la toxoplasmose de l'immunodéprimé ?"], ["m", "Les prélèvements du diagnostic direct de la toxoplasmose :", ["immunodéprimé : moelle, lavage broncho-alvéolaire, LCR", "congénitale : liquide amniotique dès la 18e semaine", "congénitale : sang fœtal, sang du cordon", "on y recherche le parasite ou son ADN par PCR", "les selles"], [0, 1, 2, 3], "Selon la forme : liquides et tissus profonds.", "Quels prélèvements pour le diagnostic direct de la toxoplasmose ?"], ["m", "La cinétique des anticorps de la toxoplasmose :", ["IgM : dès les premiers jours, pic à 2-3 semaines", "IgM : disparition en 3 à 6 mois, elles ne traversent pas le placenta", "IgG : dès la 2e semaine", "IgG : elles persistent et traversent le placenta", "IgG : elles disparaissent en 3 mois"], [0, 1, 2, 3], "IgM récentes, IgG durables : d'où leur valeur chez le nouveau-né.", "Décris la cinétique des anticorps de la toxoplasmose."], ["m", "L'interprétation de la sérologie toxoplasmique :", ["moins de 8 UI/mL : sérologie négative, sujet non immunisé", "une ascension du titre sur 2 sérums à 3 semaines évoque une infection évolutive", "les 2 sérums doivent être testés dans le même laboratoire", "l'avidité des IgG aide à dater l'infection", "un titre stable signe une infection récente"], [0, 1, 2, 3], "Deux sérums, même laboratoire, et l'avidité pour dater.", "Comment interpréter la sérologie de la toxoplasmose ?"], ["m", "Les médicaments de la toxoplasmose :", ["la spiramycine dans la forme acquise bénigne", "la spiramycine chez la femme enceinte jusqu'à l'accouchement", "l'association pyriméthamine + sulfadiazine", "avec de l'acide folinique, en cas d'atteinte fœtale ou chez l'immunodéprimé", "les bêtalactamines"], [0, 1, 2, 3], "Spiramycine, ou pyriméthamine-sulfadiazine + acide folinique.", "Quels médicaments traitent la toxoplasmose ?"], ["m", "La prévention chez la femme enceinte non immunisée :", ["sérologie mensuelle", "viande bien cuite (au-delà de 65 °C) ou préalablement congelée", "lavage des crudités et des mains, ustensiles propres", "gants pour jardiner et éviter de changer la litière du chat", "aucune précaution nécessaire"], [0, 1, 2, 3], "Surveillance sérologique et hygiène alimentaire.", "Comment prévenir la toxoplasmose chez la femme enceinte non immunisée ?"]]}
+{
+ "chap": "parasito-6",
+ "src": "La toxoplasmose (Pr M. Ndiaye) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 9 : toxoplasmose",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "La toxoplasmose :",
+   [
+    "est une anthropozoonose",
+    "due à une coccidie, Toxoplasma gondii",
+    "forme acquise",
+    "formes congénitale et oculaire, ou de l'immunodéprimé",
+    "est due à un helminthe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Toxoplasma gondii : acquise, congénitale, de l'immunodéprimé.",
+   "Définis la toxoplasmose."
+  ],
+  [
+   "m",
+   "Les 3 formes évolutives de Toxoplasma gondii :",
+   [
+    "le tachyzoïte : forme végétative en arc, intracellulaire obligatoire",
+    "le kyste tissulaire, de 50 à 100 µm, plein de bradyzoïtes",
+    "le kyste siège dans les muscles et le cerveau",
+    "l'oocyste, émis dans les fèces du chat",
+    "le trophozoïte flagellé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Tachyzoïte, kyste, oocyste.",
+   "Cite les 3 formes évolutives de Toxoplasma gondii."
+  ],
+  [
+   "m",
+   "L'hôte définitif de Toxoplasma gondii :",
+   [
+    "le chat et les félidés",
+    "le cycle sexué s'y fait dans l'intestin",
+    "il émet des oocystes dans ses fèces",
+    "l'homme n'est qu'un hôte intermédiaire",
+    "l'homme est l'hôte définitif"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le chat : seul lieu du cycle sexué.",
+   "Quel est l'hôte définitif de Toxoplasma gondii ?"
+  ],
+  [
+   "m",
+   "Les modes de contamination de la toxoplasmose :",
+   [
+    "l'ingestion de kystes dans une viande insuffisamment cuite, mode principal",
+    "l'ingestion d'oocystes sur des crudités souillées",
+    "la transmission transplacentaire",
+    "la transplantation d'organe et la transfusion",
+    "la piqûre d'un insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Viande mal cuite surtout, puis crudités et placenta.",
+   "Cite les modes de contamination de la toxoplasmose."
+  ],
+  [
+   "m",
+   "La séroprévalence de la toxoplasmose au Sénégal :",
+   [
+    "environ 30 à 35 %",
+    "elle est plus élevée en zone humide",
+    "elle est plus élevée en ville",
+    "la majorité des femmes en âge de procréer n'est donc pas immunisée",
+    "elle dépasse 90 %"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un tiers environ : surveillance des femmes enceintes.",
+   "Quelle est la séroprévalence de la toxoplasmose au Sénégal ?"
+  ],
+  [
+   "m",
+   "La toxoplasmose acquise de l'immunocompétent :",
+   [
+    "inapparente le plus souvent, avec une sérologie positive",
+    "forme aiguë bénigne dans 15 à 20 % des cas",
+    "adénopathies cervicales non suppurées",
+    "fièvre, asthénie prolongée, parfois syndrome mononucléosique",
+    "toujours grave"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Souvent muette ; sinon adénopathies et asthénie.",
+   "Décris la toxoplasmose acquise du sujet immunocompétent."
+  ],
+  [
+   "m",
+   "Le risque de toxoplasmose congénitale selon le terme :",
+   [
+    "plus la contamination maternelle est tardive, plus la transmission est fréquente",
+    "15 % au 1er trimestre",
+    "30 % au 2e trimestre",
+    "60 % au 3e trimestre, mais avec des formes bénignes",
+    "la gravité augmente avec le terme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Transmission tardive fréquente mais bénigne ; précoce rare mais grave.",
+   "Comment varie le risque de toxoplasmose congénitale selon le trimestre ?"
+  ],
+  [
+   "m",
+   "La triade de la toxoplasmose congénitale grave :",
+   [
+    "hydrocéphalie",
+    "calcifications intracrâniennes",
+    "choriorétinite",
+    "elle suit une contamination du 1er ou du début du 2e trimestre",
+    "ictère, anémie et purpura"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Hydrocéphalie, calcifications, choriorétinite.",
+   "Quelle est la triade de la toxoplasmose congénitale grave ?"
+  ],
+  [
+   "m",
+   "Formes bénigne et latente de toxoplasmose congénitale :",
+   [
+    "bénigne : formes atténuées oculaires à la naissance",
+    "bénigne : formes neurologiques atténuées",
+    "latente : manifestations tardives",
+    "latente : épilepsie, retard psychomoteur, choriorétinite tardive",
+    "latente : décès néonatal constant"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "D'où la surveillance prolongée de l'enfant.",
+   "Décris les formes bénigne et latente de toxoplasmose congénitale."
+  ],
+  [
+   "m",
+   "La toxoplasmose de l'immunodéprimé :",
+   [
+    "la toxoplasmose cérébrale, la plus fréquente",
+    "au cours du VIH avec des CD4 inférieurs à 200/mm³",
+    "la toxoplasmose oculaire",
+    "baisse visuelle et mouches volantes",
+    "elle est toujours asymptomatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Abcès cérébraux et choriorétinite.",
+   "Quelles sont les formes de la toxoplasmose de l'immunodéprimé ?"
+  ],
+  [
+   "m",
+   "Les prélèvements du diagnostic direct de la toxoplasmose :",
+   [
+    "immunodéprimé : moelle, lavage broncho-alvéolaire, LCR",
+    "congénitale : liquide amniotique dès la 18e semaine",
+    "congénitale : sang fœtal, sang du cordon",
+    "on y recherche le parasite ou son ADN par PCR",
+    "les selles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Selon la forme : liquides et tissus profonds.",
+   "Quels prélèvements pour le diagnostic direct de la toxoplasmose ?"
+  ],
+  [
+   "m",
+   "La cinétique des anticorps de la toxoplasmose :",
+   [
+    "IgM : dès les premiers jours, pic à 2-3 semaines",
+    "IgM : disparition en 3 à 6 mois, elles ne traversent pas le placenta",
+    "IgG : dès la 2e semaine",
+    "IgG : elles persistent et traversent le placenta",
+    "IgG : elles disparaissent en 3 mois"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "IgM récentes, IgG durables : d'où leur valeur chez le nouveau-né.",
+   "Décris la cinétique des anticorps de la toxoplasmose."
+  ],
+  [
+   "m",
+   "L'interprétation de la sérologie toxoplasmique :",
+   [
+    "moins de 8 UI/mL : sérologie négative, sujet non immunisé",
+    "une ascension du titre sur 2 sérums à 3 semaines évoque une infection évolutive",
+    "les 2 sérums doivent être testés dans le même laboratoire",
+    "l'avidité des IgG aide à dater l'infection",
+    "un titre stable signe une infection récente"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Deux sérums, même laboratoire, et l'avidité pour dater.",
+   "Comment interpréter la sérologie de la toxoplasmose ?"
+  ],
+  [
+   "m",
+   "Les médicaments de la toxoplasmose :",
+   [
+    "la spiramycine dans la forme acquise bénigne",
+    "la spiramycine chez la femme enceinte jusqu'à l'accouchement",
+    "l'association pyriméthamine + sulfadiazine",
+    "avec de l'acide folinique, en cas d'atteinte fœtale ou chez l'immunodéprimé",
+    "les bêtalactamines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Spiramycine, ou pyriméthamine-sulfadiazine + acide folinique.",
+   "Quels médicaments traitent la toxoplasmose ?"
+  ],
+  [
+   "m",
+   "La prévention chez la femme enceinte non immunisée :",
+   [
+    "sérologie mensuelle",
+    "viande bien cuite (au-delà de 65 °C) ou préalablement congelée",
+    "lavage des crudités et des mains, ustensiles propres",
+    "gants pour jardiner et éviter de changer la litière du chat",
+    "aucune précaution nécessaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Surveillance sérologique et hygiène alimentaire.",
+   "Comment prévenir la toxoplasmose chez la femme enceinte non immunisée ?"
+  ],
+  [
+   "m",
+   "La multiplication sexuée du toxoplasme, étapes chez le chat :",
+   [
+    "est une anthropozoonose",
+    "est due à Toxoplasma gondii, protozoaire du phylum des Apicomplexa",
+    "Toxoplasma gondii est une coccidie intracellulaire obligatoire et opportuniste",
+    "le chat et les autres félidés en sont les hôtes définitifs",
+    "l'homme en est l'hôte définitif"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "De nombreux mammifères, dont l'homme, et les oiseaux servent d'hôtes intermédiaires."
+  ],
+  [
+   "m",
+   "Épidémiologie de la toxoplasmose :",
+   [
+    "environ un tiers de la population mondiale est contaminée",
+    "la prévalence varie de 20 à 80 % selon les pays",
+    "elle dépend du niveau d'hygiène et du degré de cuisson des viandes",
+    "la prévalence augmente avec l'âge",
+    "la prévalence diminue avec l'âge"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'incidence annuelle de la toxoplasmose congénitale est estimée à 190 100 cas dans le monde."
+  ],
+  [
+   "m",
+   "L'intérêt clinique de la toxoplasmose :",
+   [
+    "elle est habituellement bénigne chez le sujet immunocompétent",
+    "elle est grave chez la femme enceinte non immunisée",
+    "elle est grave chez le sujet immunodéprimé",
+    "chez le sidéen, elle se traduit généralement par une toxoplasmose cérébrale",
+    "elle est grave chez tous les sujets"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Tout dépend du terrain : c'est le maître mot de cette parasitose."
+  ],
+  [
+   "m",
+   "Historique de la toxoplasmose :",
+   [
+    "le parasite a été décrit en 1908 par Nicolle et Manceaux, à l'Institut Pasteur de Tunis",
+    "il a été isolé chez un rongeur sauvage, Ctenodactylus gundi",
+    "Toxoplasma vient du grec toxon, l'arc, et plasma, la forme",
+    "le premier cas humain a été rapporté par Janku en 1923, chez un enfant atteint de microphtalmie et de choriorétinite",
+    "il a été décrit en 1970"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sabin et Feldman mettent au point le Dye test en 1948 ; le rôle du chat est prouvé en 1970."
+  ],
+  [
+   "m",
+   "Taxonomie de Toxoplasma gondii :",
+   [
+    "phylum des Apicomplexa",
+    "sous-classe des Coccidiasina",
+    "famille des Sarcocystidae",
+    "le genre Toxoplasma ne renferme qu'une seule espèce",
+    "le genre renferme plusieurs espèces pathogènes pour l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une seule espèce, T. gondii, et un seul parasite à connaître : c'est une consolation."
+  ],
+  [
+   "m",
+   "Les trois formes évolutives de Toxoplasma gondii :",
+   [
+    "le tachyzoïte",
+    "le bradyzoïte",
+    "le sporozoïte",
+    "le trophozoïte amiboïde"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Tachys veut dire rapide et brady lent : la vitesse de multiplication donne leur nom aux deux premières."
+  ],
+  [
+   "m",
+   "Le tachyzoïte de Toxoplasma gondii :",
+   [
+    "est la forme de multiplication rapide intracellulaire",
+    "a la forme d'une goutte d'eau arquée, ou d'un croissant",
+    "mesure 5 à 8 µm de long sur 3 à 4 µm de large",
+    "possède à son pôle antérieur un complexe apical adapté à la pénétration cellulaire",
+    "est la forme de résistance du parasite"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le complexe apical comprend conoïde, rhoptries, micronèmes, granules denses, apicoplaste et anneaux polaires."
+  ],
+  [
+   "m",
+   "La fragilité du tachyzoïte :",
+   [
+    "il ne résiste pas dans le milieu extérieur",
+    "il est sensible à la digestion pepsique et trypsique",
+    "il ne résiste ni à l'eau de Javel ni à l'acide chlorhydrique gastrique",
+    "son ingestion n'est donc pas contaminante",
+    "il est très résistant dans le milieu extérieur"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Son rôle épidémiologique est donc mineur, sauf pour la transmission transplacentaire et le lait de chèvre cru."
+  ],
+  [
+   "m",
+   "Le bradyzoïte, ou cystozoïte :",
+   [
+    "se multiplie lentement au sein de kystes intracellulaires",
+    "est plus fin que le tachyzoïte et mesure environ 7 sur 1,5 µm",
+    "son noyau est plus postérieur que celui du tachyzoïte",
+    "il ne se multiplie que dans une cellule nerveuse ou musculaire de l'hôte intermédiaire",
+    "il se multiplie rapidement dans toutes les cellules"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il contient des granules d'amylopectine, absents ou rares chez le tachyzoïte."
+  ],
+  [
+   "m",
+   "Les kystes toxoplasmiques :",
+   [
+    "mesurent de 15 à 100 µm de diamètre",
+    "contiennent de deux à plusieurs centaines, voire un millier de bradyzoïtes",
+    "leur paroi dérive de celle de la vacuole parasitophore, lisse et fine",
+    "ils restent intracytoplasmiques",
+    "ils sont extracellulaires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un kyste de 100 µm contient 2000 à 3000 bradyzoïtes : c'est la forme de résistance et de dissémination."
+  ],
+  [
+   "m",
+   "La résistance des bradyzoïtes :",
+   [
+    "ils survivent à la mort de l'hôte plusieurs semaines entre 1 et 4 °C",
+    "ils survivent à la congélation une semaine entre -1 et -8 °C",
+    "ils sont totalement détruits à partir de 67 °C au cœur de la viande",
+    "ils sont inactivés à -12 °C pendant 3 jours, ou 5 heures à -18 °C",
+    "ils sont détruits par la simple réfrigération"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les kystes et les bradyzoïtes sont en pratique inaccessibles aux traitements antitoxoplasmiques actuels."
+  ],
+  [
+   "m",
+   "L'oocyste de Toxoplasma gondii :",
+   [
+    "résulte de la reproduction sexuée chez le chat et les autres félidés",
+    "l'oocyste non sporulé est sphérique, de 10 à 14 µm de diamètre",
+    "l'oocyste sporulé contient 2 sporocystes en forme d'ellipse",
+    "chaque sporocyste renferme 4 sporozoïtes",
+    "chaque oocyste sporulé contient 4 sporozoïtes en tout"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Deux sporocystes à quatre sporozoïtes : l'oocyste sporulé en contient huit."
+  ],
+  [
+   "m",
+   "La résistance de l'oocyste sporulé :",
+   [
+    "sa paroi est hautement imperméable",
+    "il résiste aux désinfectants habituels, dont l'eau de Javel",
+    "il peut rester vivant plusieurs mois dans le sol",
+    "il est détruit par la chaleur, à 60 °C pendant 1 minute",
+    "la congélation à -20 °C suffit à l'inactiver complètement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La congélation même à -20 °C est insuffisante pour inactiver complètement les oocystes."
+  ],
+  [
+   "m",
+   "La sporulation des oocystes :",
+   [
+    "est exogène, hors de l'hôte, en milieu extérieur",
+    "exige une humidité relative d'au moins 30 %, avec un optimum vers 90 %",
+    "exige une température de 10 à 30 °C, avec un optimum entre 15 et 25 °C",
+    "s'achève en 1 à 5 jours dans les conditions optimales",
+    "se déroule dans l'intestin du chat"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les oocystes émis dans les crottes ne sont pas directement infestants : il leur faut sporuler au-dehors."
+  ],
+  [
+   "m",
+   "L'endodyogénie :",
+   [
+    "est un mode de multiplication asexuée du toxoplasme",
+    "le noyau-père se divise et chaque lobe se loge dans une ébauche de cellule fille",
+    "elle ne laisse pas de corps résiduel",
+    "deux tachyzoïtes-fils se forment ainsi dans le parasite parent",
+    "elle se déroule uniquement chez le chat"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La schizogonie, elle, ne se déroule qu'au cours du cycle coccidien, dans les entérocytes du chat."
+  ],
+  [
+   "m",
+   "La multiplication sexuée du toxoplasme :",
+   [
+    "se déroule chez l'hôte définitif, le chat",
+    "le microgamonte libère généralement 10 à 21 microgamètes",
+    "les microgamètes possèdent deux flagelles libres et un perforatorium",
+    "un macrogamonte ne forme qu'un seul macrogamète",
+    "elle se déroule chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La fusion des deux noyaux haploïdes donne un zygote diploïde, enkysté dans la cellule hôte : l'oocyste immature."
+  ],
+  [
+   "m",
+   "La sporogonie du toxoplasme :",
+   [
+    "aboutit à la formation de 8 sporozoïtes haploïdes à partir d'un zygote diploïde",
+    "elle comporte une division réductionnelle suivie de deux divisions équationnelles",
+    "le parasite est haploïde presque tout au long de son cycle",
+    "seul le zygote contenu dans l'oocyste non sporulé est diploïde, le cycle est dit haplobiontique",
+    "le parasite est diploïde pendant tout son cycle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une méiose puis une mitose : voilà les huit sporozoïtes."
+  ],
+  [
+   "m",
+   "Les génotypes de Toxoplasma gondii :",
+   [
+    "trois lignées clonales majeures sont décrites : types I, II et III",
+    "le type I est très virulent",
+    "le type II est responsable d'une toxoplasmose chronique",
+    "plus de 80 % des souches isolées en pathologie humaine appartiennent au type II",
+    "le type II est le plus virulent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En Afrique circulent aussi des recombinants désignés Africa 1 et Africa 2."
+  ],
+  [
+   "m",
+   "Le cycle lytique de Toxoplasma gondii comporte :",
+   [
+    "l'attachement",
+    "l'invasion et la formation de la vacuole parasitophore",
+    "la multiplication",
+    "la lyse de la cellule hôte",
+    "l'enkystement obligatoire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La symptomatologie découle de la destruction tissulaire qui accompagne cette multiplication."
+  ],
+  [
+   "m",
+   "Le rôle du chat dans la toxoplasmose :",
+   [
+    "seuls les félidés peuvent être excréteurs d'oocystes",
+    "lors d'une primo-infection, le chat rejette des oocystes pendant 10 à 15 jours",
+    "il élimine alors des millions d'oocystes qu'il disperse dans l'environnement",
+    "un chat peut produire plusieurs millions d'oocystes après l'ingestion d'un seul kyste tissulaire",
+    "le chat excrète des oocystes toute sa vie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Après la période patente, il n'est plus disséminateur, sauf réactivation d'une toxoplasmose chronique."
+  ],
+  [
+   "m",
+   "La transmission transplacentaire de la toxoplasmose :",
+   [
+    "se fait par les tachyzoïtes, par la voie d'une parasitémie maternelle",
+    "survient presque exclusivement lors d'une primo-infection de la mère pendant la grossesse",
+    "le risque de transmission croît avec l'âge gestationnel",
+    "il est de 6 % à 13 semaines, 40 % à 26 semaines et 72 % à 36 semaines",
+    "le risque de transmission diminue avec l'âge gestationnel"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le risque de transmission augmente avec le terme, mais la gravité de l'atteinte fœtale, elle, diminue."
+  ],
+  [
+   "m",
+   "Le cycle asexué chez l'hôte intermédiaire après ingestion d'oocystes :",
+   [
+    "les sporozoïtes entrent dans les entérocytes dans les quatre heures",
+    "ils se transforment en tachyzoïtes dans les six à douze heures suivantes",
+    "les tachyzoïtes se divisent par endodyogénies successives dans une vacuole parasitophore",
+    "des parasites sont retrouvés dans le cerveau six jours plus tard et les bradyzoïtes se forment dès sept jours",
+    "le cycle dure plusieurs mois"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La phase de parasitémie déclenche la réponse immunitaire ; les parasites qui y échappent s'enkystent."
+  ],
+  [
+   "m",
+   "La localisation des kystes selon l'hôte intermédiaire :",
+   [
+    "chez les rongeurs, souris et rats, les kystes sont plutôt présents dans le cerveau",
+    "chez les ruminants, bétail, ovins et chèvres, ils sont préférentiellement musculaires",
+    "les kystes se forment après une phase de parasitémie",
+    "il n'y a pas de voie de sortie pour les kystes chez l'hôte intermédiaire",
+    "les kystes sont éliminés dans les selles de l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les kystes restent dans les tissus : c'est la viande mal cuite qui transmet, pas les selles humaines."
+  ],
+  [
+   "m",
+   "Les prélèvements du diagnostic parasitologique de la toxoplasmose :",
+   [
+    "chez l'immunodéprimé : sang, moelle osseuse, LCR, liquide de lavage broncho-alvéolaire",
+    "chez l'immunodéprimé : biopsies, surtout cérébrale, et chambre antérieure de l'œil",
+    "dans la toxoplasmose congénitale : sang du cordon, liquide amniotique, placenta",
+    "la mise en évidence du parasite est la preuve formelle du diagnostic",
+    "les selles sont le prélèvement de choix chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'homme n'élimine pas de parasite dans ses selles : seul le chat le fait."
+  ],
+  [
+   "m",
+   "Les techniques du diagnostic parasitologique de la toxoplasmose :",
+   [
+    "la recherche directe utilise le frottis coloré au Giemsa et des anticorps monoclonaux fluorescents",
+    "la recherche indirecte fait appel à l'inoculation à la souris, par voie intrapéritonéale ou intracérébrale",
+    "par voie intrapéritonéale, l'infection généralisée est fatale en 3 à 6 semaines",
+    "la culture est pratiquement abandonnée par manque de sensibilité",
+    "la recherche directe a une forte rentabilité"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La rentabilité de la recherche directe est faible : il faut souvent en passer par la sérologie ou la PCR."
+  ],
+  [
+   "m",
+   "Les antigènes utilisés dans le sérodiagnostic de la toxoplasmose :",
+   [
+    "les antigènes globaux, toxoplasmes vivants de la réaction de Sabin et Feldman",
+    "les antigènes membranaires, pour les réactions d'agglutination et d'immunofluorescence",
+    "les antigènes cytoplasmiques, pour la fixation du complément, l'hémagglutination et l'ELISA",
+    "les antigènes métaboliques ne sont pas utilisés pour le sérodiagnostic",
+    "les antigènes métaboliques sont les plus utilisés"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La réaction de Sabin et Feldman détecte l'ensemble des anticorps, avec une prédominance d'IgG."
+  ],
+  [
+   "m",
+   "La cinétique des immunoglobulines dans la toxoplasmose :",
+   [
+    "les IgA, IgM et IgE sont les premières sécrétées, environ une semaine après l'infection",
+    "leur détection indique une toxoplasmose débutante",
+    "les IgA ne sont plus détectables au bout de six mois, les IgM au bout d'un an",
+    "les IgE ne sont jamais détectées au cours de la phase chronique",
+    "les IgG apparaissent avant les IgM"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les IgG sont les seules à persister durablement : elles signent le contact ancien et l'immunité."
+  ],
+  [
+   "m",
+   "Les IgG anti-toxoplasmiques :",
+   [
+    "celles qui ciblent les antigènes de surface apparaissent une à deux semaines après l'infection",
+    "elles atteignent leur taux maximum vers deux mois",
+    "ce taux peut persister six mois avant de décroître lentement",
+    "celles qui ciblent les protéines sécrétées apparaissent après trois à quatre semaines",
+    "elles disparaissent en quelques semaines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est la cinétique comparée des isotypes qui permet de dater la contamination."
+  ],
+  [
+   "m",
+   "L'ISAGA, Immuno-Sorbent Agglutination Assay :",
+   [
+    "utilise comme antigène le toxoplasme entier",
+    "repose sur une immunocapture par un anticorps monoclonal anti-IgM humaines",
+    "son résultat est exprimé en indice de 0 à 12, avec un seuil de spécificité à 9 chez l'adulte",
+    "sa cinétique débute très précocement, dès le 3e ou 4e jour",
+    "elle ne détecte que les IgG"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'immunocapture élimine les interférences classiques de la détermination des IgM : c'est la technique de choix."
+  ],
+  [
+   "m",
+   "L'immunofluorescence indirecte IgM, ou test de Remington :",
+   [
+    "sa cinétique débute la première semaine et atteint son maximum à 1 à 1,5 mois",
+    "les IgM disparaissent au 3e ou 4e mois",
+    "des IgM résiduelles peuvent persister à taux faibles pendant plusieurs mois",
+    "elle expose à des faux positifs liés au facteur rhumatoïde et aux anticorps antinucléaires",
+    "elle ne donne jamais de faux positif"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les faux négatifs, eux, sont liés à un excès d'IgG."
+  ],
+  [
+   "m",
+   "La PCR dans le diagnostic de la toxoplasmose :",
+   [
+    "les principales régions cibles sont la séquence répétée B1, le gène 18S et la séquence REP529",
+    "elle s'applique au diagnostic anténatal sur le liquide amniotique",
+    "elle s'applique au sang chez le patient immunodéprimé",
+    "elle n'a pas d'indication chez le patient immunocompétent, sauf rares exceptions",
+    "elle est l'examen de première intention chez l'immunocompétent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez l'immunocompétent, c'est la sérologie qui fait le diagnostic."
+  ]
+ ]
+}

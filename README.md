@@ -1,3 +1,18 @@
+## v175 — la parasitologie du manuel SoAP (tome 1)
+
+Les QCM du manuel de la Société Africaine de Parasitologie, tome 1 (Maladies parasitaires endémiques en Afrique), sont entrés dans l'appli, chapitre par chapitre, ajoutés aux cartes qui venaient déjà du TD :
+
+- **Paludisme** (ch. 10) : 48 QCM de plus, soit 89 en tout — la leçon la plus fournie de l'appli.
+- **Généralités sur la parasitologie** (ch. 1) : 33 QCM — classification RECOFGERI, types d'association, hôtes, cycles, spécificité, actions du parasite.
+- **Amœbose** (ch. 2) : 27 QCM. **Giardiose** (ch. 5) : 26. **Trypanosomoses humaines africaines** (ch. 7) : 28. **Leishmanioses** (ch. 8) : 32.
+- **Toxoplasmose** (ch. 9) : 31 QCM. **Schistosomoses** (ch. 18) : 26.
+- **Nématodoses intestinales** (ch. 13) : ascaridiose 10, ankylostomose 18, anguillulose 18.
+- **Oxyurose** et **trichocéphalose** : ces deux leçons n'avaient aucune carte. Elles en ont maintenant 11 et 12.
+
+Chaque paquet porte sa source : le chapitre exact du manuel. 126 → 128 paquets, 2271 → 2591 cartes.
+
+Un détail de confort : quand un énoncé du livre reprenait mot pour mot un titre déjà posé par le TD, il a été reformulé — une séance ne pose jamais deux fois la même question en apparence.
+
 ## v174 — les six leçons de mycologie qui étaient vides
 
 Le manuel de la Société Africaine de Parasitologie, tome 2, est le livre que les professeurs titulaires de la discipline ont écrit pour les facultés du CAMES — le laboratoire de Dakar a relu plusieurs de ses chapitres. Six de ses chapitres correspondent exactement aux six leçons de mycologie qui n'avaient encore aucune carte :

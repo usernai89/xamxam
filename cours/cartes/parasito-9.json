@@ -1,0 +1,228 @@
+{
+ "chap": "parasito-9",
+ "src": "Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 13 : nématodoses intestinales",
+ "obj": [
+  "Définir la trichocéphalose et décrire son agent",
+  "Connaître son cycle biologique",
+  "Poser un diagnostic clinique et biologique",
+  "Planifier le traitement et la prévention"
+ ],
+ "cards": [
+  [
+   "m",
+   "La trichocéphalose :",
+   [
+    "est due à Trichuris trichiura",
+    "c'est la seule espèce du genre spécifique de l'homme",
+    "selon l'OMS, 500 à 800 millions de sujets sont atteints dans le monde",
+    "elle est plus fréquente chez les enfants, sans distinction de sexe",
+    "elle est due à un ver plat"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les enfants constituent le groupe cible des campagnes de traitement de masse."
+  ],
+  [
+   "m",
+   "Classification de Trichuris trichiura :",
+   [
+    "phylum des Nematoda",
+    "classe des Adenophorea",
+    "ordre des Trichocephalida",
+    "famille des Trichuridae",
+    "classe des Secernentea"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ascaris et l'oxyure, eux, appartiennent à la classe des Secernentea."
+  ],
+  [
+   "m",
+   "Le ver adulte de Trichuris trichiura :",
+   [
+    "est blanc rosé ou rougeâtre à l'état frais",
+    "son corps est divisé en deux parties",
+    "sa partie céphalique est filiforme, comme un brin de cheveu, et occupe les trois quarts du ver",
+    "sa partie postérieure est beaucoup plus large et contient l'appareil reproducteur",
+    "son corps est uniformément cylindrique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cette forme en fouet, fine en avant et large en arrière, lui vaut son nom de trichocéphale."
+  ],
+  [
+   "m",
+   "Les dimensions du trichocéphale :",
+   [
+    "le mâle mesure 30 à 35 mm",
+    "sa partie postérieure est enroulée en spirale",
+    "la femelle mesure 35 à 55 mm",
+    "sa partie postérieure est légèrement arquée",
+    "le mâle est plus long que la femelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La partie antérieure contient un œsophage court puis une longue portion glandulaire faite de stichosomes."
+  ],
+  [
+   "m",
+   "L'œuf de Trichuris trichiura :",
+   [
+    "mesure 50 µm de long sur 10 à 15 µm de large",
+    "est ovalaire, avec une épaisse coque brune",
+    "présente deux bouchons muqueux saillants et clairs aux deux pôles",
+    "prend ainsi un aspect en petit citron",
+    "est embryonné dès la ponte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il ne contient qu'une seule cellule centrale à l'émission : il doit s'embryonner dans le milieu extérieur."
+  ],
+  [
+   "m",
+   "L'habitat et la longévité du trichocéphale :",
+   [
+    "c'est un parasite du côlon, siégeant préférentiellement au cæcum",
+    "il se fixe à la muqueuse colique par sa partie filiforme, qu'il implante entièrement mais superficiellement",
+    "c'est un ver hématophage",
+    "la spoliation sanguine est de 5 microlitres de sang par parasite et par jour",
+    "il vit quelques semaines seulement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les trichocéphales vivent 5 à 10 ans ou davantage : d'où l'accumulation des vers chez les sujets réceptifs."
+  ],
+  [
+   "m",
+   "Le cycle de Trichuris trichiura :",
+   [
+    "les œufs doivent obligatoirement séjourner dans le milieu extérieur pour s'embryonner",
+    "une fois embryonnés, ils peuvent résister plusieurs années en attendant un hôte",
+    "la larve sort de l'œuf dans le duodénum et pénètre dans les villosités, où elle reste quiescente 2 à 8 jours",
+    "elle regagne ensuite la lumière intestinale et le cæcum, où elle devient adulte",
+    "le cycle comporte un passage pulmonaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La femelle commence à pondre un mois environ après l'infestation. Pas de cycle de Loos ici : rien ne passe par le poumon."
+  ],
+  [
+   "m",
+   "La physiopathologie de la trichocéphalose :",
+   [
+    "une action mécanique, par irritation des terminaisons nerveuses de la sous-muqueuse",
+    "celle-ci accélère le péristaltisme et peut donner un prolapsus rectal",
+    "une action inflammatoire, avec hyperéosinophilie",
+    "une action spoliatrice, responsable d'une anémie en cas d'infestation massive",
+    "aucune action pathogène"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Mécanique, inflammatoire, spoliatrice : les trois mécanismes à citer."
+  ],
+  [
+   "m",
+   "La trichocéphalose infection et la trichocéphalose maladie :",
+   [
+    "la trichocéphalose infection est la forme la plus commune",
+    "elle est asymptomatique et due à la présence de 1 à 10 vers dans le côlon",
+    "la trichocéphalose maladie est peu fréquente, surtout chez le jeune enfant",
+    "sa forme grave comporte la typhlite, inflammation importante du cæcum",
+    "la forme maladie est la plus fréquente"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Tout dépend de la charge parasitaire : quelques vers ne se voient pas, des dizaines rendent malade."
+  ],
+  [
+   "m",
+   "La forme modérée de la trichocéphalose maladie :",
+   [
+    "associe une altération de l'état général",
+    "un syndrome dysentérique, des nausées et des flatulences",
+    "des troubles du comportement : nervosité, agressivité",
+    "un syndrome anémique par anémie ferriprive, et chez l'enfant un retard staturo-pondéral",
+    "elle est toujours asymptomatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle est due à la présence de dizaines de vers."
+  ],
+  [
+   "m",
+   "Les tableaux de la forme grave de la trichocéphalose :",
+   [
+    "l'entérite trichocéphalienne, avec une diarrhée de 15 à 20 selles par jour",
+    "la recto-sigmoïdocolite, dysenterie avec ténesme et évacuations afécales de mucus mêlé de sang frais",
+    "le prolapsus rectal, fréquent chez l'enfant de moins de 2 ans",
+    "l'appendicite trichocéphalienne, simulant une crise d'appendicite",
+    "un syndrome de Löffler"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le syndrome de Löffler appartient aux helminthiases à migration pulmonaire : ascaridiose, ankylostomose, anguillulose."
+  ],
+  [
+   "m",
+   "Le diagnostic de la trichocéphalose :",
+   [
+    "la NFS montre une hyperéosinophilie modérée et une anémie normochrome",
+    "les œufs sont mis en évidence dans les selles, par examen direct ou après concentration",
+    "les techniques de Ritchie, Willis, Kato-Katz et Bailenger peuvent être utilisées",
+    "les vers adultes peuvent être retrouvés sur un prolapsus rectal",
+    "le diagnostic repose sur le scotch-test"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le scotch-test est la technique de l'oxyurose."
+  ]
+ ]
+}

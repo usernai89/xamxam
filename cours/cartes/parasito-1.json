@@ -1,1 +1,840 @@
-{"chap": "parasito-1", "src": "Classification des parasites (Dr I. A. Manga)", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "La classification des protozoaires repose :", ["sur leurs moyens de locomotion", "flagelles : les flagellés", "pseudopodes : les rhizopodes", "cils : les ciliés", "sur leur taille"], [0, 1, 2, 3], "Flagelles, pseudopodes, cils, ou rien (sporozoaires).", "Sur quoi repose la classification des protozoaires ?"], ["m", "Les flagellés selon leur localisation :", ["intestinaux : Giardia intestinalis, Trichomonas intestinalis", "uro-génital : Trichomonas vaginalis", "buccal : Trichomonas tenax", "sanguicoles et tissulaires : trypanosomes, leishmanies", "Plasmodium est un flagellé"], [0, 1, 2, 3], "Plasmodium est un sporozoaire.", "Cite les flagellés selon leur localisation."], ["m", "Les rhizopodes (amibes) parasites :", ["Entamoeba", "Endolimax", "Pseudolimax", "amibes libres occasionnelles : Naegleria, Acanthamoeba", "Balantidium"], [0, 1, 2, 3], "Balantidium est le seul cilié.", "Cite les rhizopodes (amibes) parasites."], ["m", "Le seul cilié parasite de l'homme :", ["Balantidium coli", "il parasite habituellement le porc", "il est transmis par ingestion de kystes", "c'est un protozoaire", "Giardia intestinalis"], [0, 1, 2, 3], "Balantidium coli, unique cilié pathogène.", "Quel est le seul cilié parasite de l'homme ?"], ["m", "Les sporozoaires (coccidies) :", ["du sang : Plasmodium", "tissulaire : Toxoplasma", "digestive : Cystoisospora (ex-Isospora)", "digestive : Cryptosporidium", "du sang : Toxoplasma"], [0, 1, 2, 3], "Sang, tissus, tube digestif.", "Classe les sporozoaires (coccidies)."], ["m", "Les helminthes se divisent en :", ["némathelminthes : les vers ronds (nématodes)", "plathelminthes : les vers plats", "trématodes : plats non segmentés", "cestodes : plats segmentés", "protozoaires et métazoaires"], [0, 1, 2, 3], "Ronds d'un côté, plats (segmentés ou non) de l'autre.", "Comment se divisent les helminthes ?"], ["m", "Les nématodes à adultes intestinaux :", ["les ankylostomes : Ancylostoma duodenale, Necator americanus", "Ascaris lumbricoides", "l'oxyure : Enterobius vermicularis", "l'anguillule : Strongyloides stercoralis", "Onchocerca volvulus"], [0, 1, 2, 3], "Onchocerca est une filaire tissulaire.", "Cite les nématodes à adultes intestinaux."], ["m", "Les filaires selon la localisation des adultes :", ["tissulaires : Onchocerca volvulus, Loa loa", "tissulaires : Dracunculus medinensis, Mansonella streptocerca", "lymphatiques : Wuchereria bancrofti", "lymphatiques : Brugia malayi", "lymphatique : Loa loa"], [0, 1, 2, 3], "Tissulaires ou lymphatiques.", "Cite les filaires selon la localisation des adultes."], ["m", "Le nématode à larves tissulaires musculaires :", ["la trichine", "Trichinella spiralis", "ses larves s'enkystent dans le muscle strié", "la contamination est alimentaire (viande de porc)", "Ascaris lumbricoides"], [0, 1, 2, 3], "Trichinella spiralis : larves musculaires.", "Quel nématode a des larves tissulaires musculaires ?"], ["m", "Les cestodes à adultes intestinaux chez l'homme :", ["Taenia solium", "Taenia saginata", "Hymenolepis nana", "le bothriocéphale : Diphyllobothrium latum", "Echinococcus granulosus"], [0, 1, 2, 3], "Echinococcus : l'homme n'héberge que la larve.", "Cite les cestodes à adultes intestinaux chez l'homme."], ["m", "Les cestodes dont l'homme héberge les larves :", ["Echinococcus granulosus, agent de l'hydatidose", "Echinococcus multilocularis", "Multiceps", "Taenia solium, agent de la cysticercose", "Taenia saginata"], [0, 1, 2, 3], "T. saginata ne donne pas de cysticercose humaine.", "Cite les cestodes dont l'homme héberge les larves."], ["m", "Les douves selon leur localisation :", ["hépatobiliaires : Fasciola hepatica et gigantica, Dicrocoelium, Clonorchis", "intestinales : Fasciolopsis buski, Heterophyes", "pulmonaire : Paragonimus", "ce sont des trématodes", "ce sont des cestodes"], [0, 1, 2, 3], "Les douves sont des trématodes.", "Cite les douves selon leur localisation."], ["m", "Les schistosomes et leur bilharziose :", ["intestinale : S. mansoni, S. intercalatum, S. guineensis", "uro-génitale : S. haematobium", "hépato-pulmonaire d'Asie : S. japonicum", "hépato-pulmonaire d'Asie : S. mekongi", "uro-génitale : S. mansoni"], [0, 1, 2, 3], "S. haematobium : l'appareil urinaire.", "Classe les schistosomes selon la bilharziose qu'ils donnent."]]}
+{
+ "chap": "parasito-1",
+ "src": "Classification des parasites (Dr I. A. Manga) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 1 : généralités sur la parasitologie",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "La classification des protozoaires repose :",
+   [
+    "sur leurs moyens de locomotion",
+    "flagelles : les flagellés",
+    "pseudopodes : les rhizopodes",
+    "cils : les ciliés",
+    "sur leur taille"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Flagelles, pseudopodes, cils, ou rien (sporozoaires).",
+   "Sur quoi repose la classification des protozoaires ?"
+  ],
+  [
+   "m",
+   "Les flagellés selon leur localisation :",
+   [
+    "intestinaux : Giardia intestinalis, Trichomonas intestinalis",
+    "uro-génital : Trichomonas vaginalis",
+    "buccal : Trichomonas tenax",
+    "sanguicoles et tissulaires : trypanosomes, leishmanies",
+    "Plasmodium est un flagellé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Plasmodium est un sporozoaire.",
+   "Cite les flagellés selon leur localisation."
+  ],
+  [
+   "m",
+   "Les rhizopodes (amibes) parasites :",
+   [
+    "Entamoeba",
+    "Endolimax",
+    "Pseudolimax",
+    "amibes libres occasionnelles : Naegleria, Acanthamoeba",
+    "Balantidium"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Balantidium est le seul cilié.",
+   "Cite les rhizopodes (amibes) parasites."
+  ],
+  [
+   "m",
+   "Le seul cilié parasite de l'homme :",
+   [
+    "Balantidium coli",
+    "il parasite habituellement le porc",
+    "il est transmis par ingestion de kystes",
+    "c'est un protozoaire",
+    "Giardia intestinalis"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Balantidium coli, unique cilié pathogène.",
+   "Quel est le seul cilié parasite de l'homme ?"
+  ],
+  [
+   "m",
+   "Les sporozoaires (coccidies) :",
+   [
+    "du sang : Plasmodium",
+    "tissulaire : Toxoplasma",
+    "digestive : Cystoisospora (ex-Isospora)",
+    "digestive : Cryptosporidium",
+    "du sang : Toxoplasma"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sang, tissus, tube digestif.",
+   "Classe les sporozoaires (coccidies)."
+  ],
+  [
+   "m",
+   "Les helminthes se divisent en :",
+   [
+    "némathelminthes : les vers ronds (nématodes)",
+    "plathelminthes : les vers plats",
+    "trématodes : plats non segmentés",
+    "cestodes : plats segmentés",
+    "protozoaires et métazoaires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ronds d'un côté, plats (segmentés ou non) de l'autre.",
+   "Comment se divisent les helminthes ?"
+  ],
+  [
+   "m",
+   "Les nématodes à adultes intestinaux :",
+   [
+    "les ankylostomes : Ancylostoma duodenale, Necator americanus",
+    "Ascaris lumbricoides",
+    "l'oxyure : Enterobius vermicularis",
+    "l'anguillule : Strongyloides stercoralis",
+    "Onchocerca volvulus"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Onchocerca est une filaire tissulaire.",
+   "Cite les nématodes à adultes intestinaux."
+  ],
+  [
+   "m",
+   "Les filaires selon la localisation des adultes :",
+   [
+    "tissulaires : Onchocerca volvulus, Loa loa",
+    "tissulaires : Dracunculus medinensis, Mansonella streptocerca",
+    "lymphatiques : Wuchereria bancrofti",
+    "lymphatiques : Brugia malayi",
+    "lymphatique : Loa loa"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Tissulaires ou lymphatiques.",
+   "Cite les filaires selon la localisation des adultes."
+  ],
+  [
+   "m",
+   "Le nématode à larves tissulaires musculaires :",
+   [
+    "la trichine",
+    "Trichinella spiralis",
+    "ses larves s'enkystent dans le muscle strié",
+    "la contamination est alimentaire (viande de porc)",
+    "Ascaris lumbricoides"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Trichinella spiralis : larves musculaires.",
+   "Quel nématode a des larves tissulaires musculaires ?"
+  ],
+  [
+   "m",
+   "Les cestodes à adultes intestinaux chez l'homme :",
+   [
+    "Taenia solium",
+    "Taenia saginata",
+    "Hymenolepis nana",
+    "le bothriocéphale : Diphyllobothrium latum",
+    "Echinococcus granulosus"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Echinococcus : l'homme n'héberge que la larve.",
+   "Cite les cestodes à adultes intestinaux chez l'homme."
+  ],
+  [
+   "m",
+   "Les cestodes dont l'homme héberge les larves :",
+   [
+    "Echinococcus granulosus, agent de l'hydatidose",
+    "Echinococcus multilocularis",
+    "Multiceps",
+    "Taenia solium, agent de la cysticercose",
+    "Taenia saginata"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "T. saginata ne donne pas de cysticercose humaine.",
+   "Cite les cestodes dont l'homme héberge les larves."
+  ],
+  [
+   "m",
+   "Les douves selon leur localisation :",
+   [
+    "hépatobiliaires : Fasciola hepatica et gigantica, Dicrocoelium, Clonorchis",
+    "intestinales : Fasciolopsis buski, Heterophyes",
+    "pulmonaire : Paragonimus",
+    "ce sont des trématodes",
+    "ce sont des cestodes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les douves sont des trématodes.",
+   "Cite les douves selon leur localisation."
+  ],
+  [
+   "m",
+   "Les schistosomes et leur bilharziose :",
+   [
+    "intestinale : S. mansoni, S. intercalatum, S. guineensis",
+    "uro-génitale : S. haematobium",
+    "hépato-pulmonaire d'Asie : S. japonicum",
+    "hépato-pulmonaire d'Asie : S. mekongi",
+    "uro-génitale : S. mansoni"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "S. haematobium : l'appareil urinaire.",
+   "Classe les schistosomes selon la bilharziose qu'ils donnent."
+  ],
+  [
+   "m",
+   "Le parasitisme :",
+   [
+    "est une association entre deux êtres vivants radicalement différents",
+    "est une association hétérospécifique",
+    "fait de l'hôte le milieu et la nourriture du parasite",
+    "établit entre l'hôte et le parasite un équilibre dynamique",
+    "est une association entre deux individus de la même espèce"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le parasite doit ménager son hôte pour survivre : l'équilibre rompu en faveur du parasite, c'est la maladie."
+  ],
+  [
+   "m",
+   "Le parasitisme obligatoire se décline en :",
+   [
+    "parasitisme permanent, où le parasite reste chez son hôte toute son existence",
+    "parasitisme temporaire, qui regroupe la plupart des animaux hématophages",
+    "parasitisme périodique, où le parasite vit sur son hôte à un stade de son existence",
+    "parasitisme facultatif"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Le moustique femelle et la punaise sont des parasites temporaires ; l'ankylostome, un parasite périodique au stade adulte."
+  ],
+  [
+   "m",
+   "Concernant les associations entre êtres vivants :",
+   [
+    "la symbiose est permanente, obligatoire et à bénéfices réciproques",
+    "le mutualisme est à bénéfice réciproque mais non obligatoire",
+    "dans le commensalisme, le commensal n'utilise ni les tissus ni les métabolites de l'hôte",
+    "la phorésie utilise l'hôte comme moyen de transport",
+    "la symbiose est facultative"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Obligatoire ou non, à bénéfice partagé ou unilatéral : ce sont les deux questions qui séparent ces associations."
+  ],
+  [
+   "m",
+   "Le saprophytisme :",
+   [
+    "concerne un être vivant qui se nourrit des déchets d'un autre",
+    "n'entraîne pas de nuisance à cet autre",
+    "peut se transformer en parasitisme si le saprophyte se nourrit de tissus nobles",
+    "peut se transformer en parasitisme si le saprophyte se multiplie énormément",
+    "est toujours irréversible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Candida albicans en est l'exemple : saprophyte, puis parasite dès qu'il prolifère."
+  ],
+  [
+   "m",
+   "Le principe général de classification RECOFGERI désigne :",
+   [
+    "Règne, Embranchement ou Phylum, Classe, Ordre",
+    "Famille, Genre, Espèce",
+    "Race ou souche, puis Individu",
+    "un ordre qui va du plus large au plus précis",
+    "la classification des seuls protozoaires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les espèces se groupent en genres, les genres en familles, et ainsi de suite jusqu'au règne."
+  ],
+  [
+   "m",
+   "Concernant les suffixes de la classification :",
+   [
+    "le nom des familles se termine généralement par -idae",
+    "celui des sous-familles par -inae",
+    "celui des ordres par -ida",
+    "celui des classes par -ea",
+    "celui des genres par -us"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les sous-ordres se terminent par -ina et les sous-classes par -ia."
+  ],
+  [
+   "m",
+   "Les deux critères principaux qui caractérisent l'espèce :",
+   [
+    "tous les êtres d'une même espèce se ressemblent étroitement par leur structure et leur physiologie",
+    "l'union entre deux êtres d'une même espèce donne des produits indéfiniment fertiles",
+    "le croisement de deux espèces différentes aboutit à des hybrides stériles",
+    "les individus vivent dans le même milieu"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "C'est le critère d'interfécondité : âne et cheval donnent le mulet, hybride stérile, donc deux espèces."
+  ],
+  [
+   "m",
+   "La nomenclature binominale, depuis Linné en 1758 :",
+   [
+    "désigne chaque espèce par deux noms latins",
+    "fait commencer le nom du genre par une majuscule et celui de l'espèce par une minuscule",
+    "écrit les deux noms en italique ou les souligne",
+    "n'emploie jamais d'accent sur les noms latins",
+    "place l'espèce avant le genre"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les deux noms sont suivis de l'auteur qui a décrit l'espèce et de la date : Anopheles gambiae Giles, 1902."
+  ],
+  [
+   "m",
+   "Les protozoaires sont classés selon leur mode de locomotion :",
+   [
+    "les flagellés se déplacent grâce à des flagelles",
+    "les rhizopodes se déplacent grâce à des pseudopodes",
+    "les ciliés se déplacent grâce à des cils vibratiles",
+    "les sporozoaires n'ont pas d'appareil locomoteur au stade adulte",
+    "les sporozoaires se déplacent par reptation"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les sporozoaires, encore appelés coccidies, appartiennent au phylum des Apicomplexa."
+  ],
+  [
+   "m",
+   "Parmi les flagellés :",
+   [
+    "Giardia lamblia est un flagellé intestinal",
+    "Trichomonas vaginalis est un flagellé uro-génital",
+    "Trichomonas tenax est un flagellé buccal",
+    "les trypanosomes et les leishmanies sont des flagellés sanguicoles",
+    "Balantidium coli est un flagellé intestinal"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Balantidium coli est le seul cilié parasite de l'homme."
+  ],
+  [
+   "m",
+   "Parmi les rhizopodes, ou amibes :",
+   [
+    "Entamoeba histolytica et Entamoeba dispar sont des amibes parasites",
+    "Endolimax nana et Iodamoeba bütschlii en sont également",
+    "Naegleria fowleri et Acanthamoeba sont des amibes parasites occasionnelles",
+    "Plasmodium est un rhizopode"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Plasmodium est un sporozoaire : aucun appareil locomoteur au stade adulte."
+  ],
+  [
+   "m",
+   "Parmi les sporozoaires ou coccidies :",
+   [
+    "Plasmodium et Babesia sont des coccidies du sang, ou hémococcidies",
+    "Toxoplasma gondii est une coccidie tissulaire",
+    "Cystoisospora belli et Cryptosporidium sont des coccidies digestives",
+    "les microsporidies figurent parmi les coccidies digestives",
+    "Leishmania est une coccidie du sang"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Leishmania est un flagellé sanguicole, pas une coccidie."
+  ],
+  [
+   "m",
+   "Les helminthes comprennent :",
+   [
+    "les némathelminthes, ou vers ronds",
+    "les plathelminthes, ou vers plats",
+    "les trématodes, vers plats non segmentés",
+    "les cestodes, vers plats segmentés",
+    "les protozoaires intestinaux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Segmenté ou non : c'est ce qui sépare le cestode du trématode."
+  ],
+  [
+   "m",
+   "Parmi les nématodes à adultes intestinaux :",
+   [
+    "Ancylostoma duodenale et Necator americanus",
+    "Ascaris lumbricoides",
+    "Enterobius vermicularis, l'oxyure",
+    "Trichuris trichiura, le trichocéphale",
+    "Onchocerca volvulus"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Onchocerca volvulus est une filaire tissulaire, comme Loa loa et Dracunculus medinensis."
+  ],
+  [
+   "m",
+   "Concernant les filaires :",
+   [
+    "Wuchereria bancrofti et Brugia malayi sont des filaires lymphatiques",
+    "Mansonella perstans et Mansonella ozzardi sont des filaires péritonéales",
+    "Onchocerca volvulus et Loa loa sont des filaires tissulaires",
+    "Dracunculus medinensis est une filaire tissulaire",
+    "Ascaris lumbricoides est une filaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Lymphatique, péritonéale, tissulaire : la localisation de l'adulte classe la filaire."
+  ],
+  [
+   "m",
+   "Parmi les schistosomes :",
+   [
+    "Schistosoma mansoni est responsable de la schistosomose intestinale",
+    "Schistosoma haematobium est responsable de la schistosomose uro-génitale",
+    "Schistosoma intercalatum et S. guineensis donnent une forme intestinale",
+    "Schistosoma japonicum et S. mekongi donnent une forme hépato-pulmonaire",
+    "Schistosoma haematobium donne une forme intestinale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Intestinale, uro-génitale, hépato-pulmonaire : trois tableaux pour un même genre."
+  ],
+  [
+   "m",
+   "Associations vecteur-maladie exactes :",
+   [
+    "Anopheles : paludisme",
+    "Simulium damnosum : onchocercose",
+    "Phlebotomus : leishmaniose",
+    "Chrysops : loase",
+    "Glossina : paludisme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Glossina, la mouche tsé-tsé, transmet les trypanosomoses africaines, ou maladie du sommeil."
+  ],
+  [
+   "m",
+   "Autres associations vecteur-maladie exactes :",
+   [
+    "Glossina : trypanosomoses africaines",
+    "Triatoma et Rhodnius : maladie de Chagas",
+    "Aedes : fièvre jaune, dengue et chikungunya",
+    "Tunga penetrans : tungose",
+    "Culex : onchocercose"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Culex transmet la bancroftose, due à Wuchereria bancrofti."
+  ],
+  [
+   "m",
+   "Parmi les mollusques hôtes intermédiaires :",
+   [
+    "Bulinus héberge Schistosoma haematobium",
+    "Biomphalaria héberge Schistosoma mansoni",
+    "Oncomelania héberge Schistosoma japonicum",
+    "Lymnaea truncatula héberge Fasciola hepatica",
+    "tous appartiennent à la classe des bivalves"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ce sont des gastéropodes, c'est-à-dire des escargots : leur étude est la malacologie."
+  ],
+  [
+   "m",
+   "Selon leur localisation chez l'hôte, on distingue :",
+   [
+    "les ectoparasites, localisés aux téguments",
+    "les mésoparasites, parasites des cavités",
+    "les endoparasites, qui vivent à l'intérieur de l'hôte",
+    "les amibes et les ténias intestinaux, qui sont des mésoparasites",
+    "le sarcopte de la gale, qui est un endoparasite"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le sarcopte reste dans la peau : c'est un ectoparasite, responsable par sa seule présence de la maladie."
+  ],
+  [
+   "m",
+   "L'hôte définitif :",
+   [
+    "est celui dans lequel le parasite est à l'état adulte",
+    "est celui dans lequel le parasite se reproduit sexuellement",
+    "est un hôte obligatoire",
+    "est le lieu de formation des stades de dispersion : œufs, kystes ou spores",
+    "est toujours l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans le paludisme, l'homme est l'hôte intermédiaire et l'anophèle femelle l'hôte définitif : c'est l'exception classique."
+  ],
+  [
+   "m",
+   "L'hôte intermédiaire :",
+   [
+    "abrite les stades larvaires du parasite",
+    "abrite des stades qui ne se multiplient pas ou se multiplient par voie asexuée",
+    "est un hôte obligatoire",
+    "est dit actif, ou hôte vecteur, quand il vient à la rencontre de l'homme",
+    "n'est jamais nécessaire au cycle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les hôtes intermédiaires passifs se recrutent parmi les crustacés et les mollusques : cyclops, crabes, bulins, planorbes."
+  ],
+  [
+   "m",
+   "L'homme est à la fois hôte intermédiaire et hôte définitif pour :",
+   [
+    "Taenia solium",
+    "Hymenolepis nana",
+    "la trichine, qui donne chez lui les adultes et les larves",
+    "Plasmodium falciparum"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Pour Plasmodium, l'homme n'est qu'hôte intermédiaire."
+  ],
+  [
+   "m",
+   "Concernant les autres types d'hôtes :",
+   [
+    "l'hôte réservoir constitue une source extérieure d'infestation",
+    "l'hôte réservoir n'est pas obligatoire",
+    "dans l'hôte d'attente, le stade larvaire pénètre mais ne se développe pas",
+    "l'hôte d'attente assure l'accumulation et la transmission du parasite",
+    "l'hôte d'attente est le lieu de la reproduction sexuée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'hôte d'attente est écologiquement nécessaire, sans que le parasite y évolue."
+  ],
+  [
+   "m",
+   "Les cycles évolutifs :",
+   [
+    "le cycle direct se déroule chez un seul hôte, le parasite est dit monoxène",
+    "le cycle indirect fait intervenir plusieurs hôtes, le parasite est dit hétéroxène",
+    "le cycle direct peut comporter un passage dans le milieu extérieur",
+    "le cycle part de l'adulte d'une génération pour engendrer l'adulte de la suivante",
+    "monoxène et hétéroxène sont synonymes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un hôte ou plusieurs : c'est toute la différence entre monoxène et hétéroxène."
+  ],
+  [
+   "m",
+   "Les voies de pénétration des parasites dont les formes infestantes sont libres dans la nature :",
+   [
+    "la voie buccale, pour l'ascaris et l'oxyure",
+    "la voie transcutanée, pour l'ankylostome et la bilharzie",
+    "la voie pulmonaire, pour Aspergillus et Candida",
+    "le contact direct, pour les dermatophytes",
+    "la piqûre d'un vecteur"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La piqûre concerne les parasites dont la forme infestante se trouve chez un hôte vecteur."
+  ],
+  [
+   "m",
+   "Quand la forme infestante se trouve chez un hôte, la transmission peut se faire :",
+   [
+    "par piqûre, pour Plasmodium, les filaires sanguicoles et les leishmanies",
+    "par voie buccale, pour la filaire de Médine",
+    "par les déjections du vecteur, pour Trypanosoma cruzi",
+    "par rapports sexuels, pour Trichomonas vaginalis",
+    "uniquement par piqûre"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La voie transplacentaire existe aussi, pour le toxoplasme et Plasmodium, ainsi que la voie iatrogène."
+  ],
+  [
+   "m",
+   "Les voies de sortie des parasites comprennent :",
+   [
+    "la défécation, pour les parasites intestinaux",
+    "l'émission des urines, pour les œufs de S. haematobium et Trichomonas vaginalis",
+    "les sécrétions broncho-pulmonaires, pour Paragonimus",
+    "la piqûre des vecteurs hématophages, pour les gamétocytes et les microfilaires",
+    "la sudation"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La voie de sortie commande la façon dont le parasite retrouve son hôte suivant."
+  ],
+  [
+   "m",
+   "La spécificité parasitaire :",
+   [
+    "la spécificité sténoxène est stricte : le parasite ne vit que dans une seule espèce d'hôte",
+    "Schistosoma haematobium, qui parasite naturellement l'homme, en est un exemple",
+    "la spécificité euryxène est large, comme pour les douves et les ténias",
+    "la spécificité d'organe est illustrée par Plasmodium, qui ne vit que dans les hématies",
+    "tous les parasites sont euryxènes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Spécificité d'hôte et spécificité d'organe sont deux notions différentes."
+  ],
+  [
+   "m",
+   "L'action spoliatrice et l'action toxique des parasites :",
+   [
+    "l'anémie due aux ankylostomes illustre l'action spoliatrice",
+    "des toxines sont libérées au moment de la piqûre des hôtes vecteurs",
+    "des toxines sont produites par les larves au moment de leur pénétration transcutanée",
+    "les amibes sécrètent des toxines nécrosantes et les bothriocéphales des toxines hémolytiques",
+    "l'action spoliatrice est toujours sans conséquence"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'ankylostome suce le sang : c'est la spoliation qui fait l'anémie."
+  ],
+  [
+   "m",
+   "L'action mécanique des parasites est illustrée par :",
+   [
+    "l'obstruction de l'intestin par des paquets d'ascaris",
+    "l'oblitération des lymphatiques par les filaires de Bancroft, entraînant un éléphantiasis",
+    "l'embolie des capillaires viscéraux par les schizontes de P. falciparum, entraînant l'accès pernicieux",
+    "la diarrhée due à l'irritation du côlon par les amibes"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "L'irritation du côlon par les amibes relève de l'action irritative et inflammatoire."
+  ],
+  [
+   "m",
+   "Concernant le pouvoir pathogène :",
+   [
+    "le pouvoir pathogène est l'aptitude d'un parasite à créer la maladie",
+    "la virulence est la capacité d'exacerber la pathogénie",
+    "l'action du parasite dépend de facteurs liés à l'hôte comme l'âge et l'état physiologique",
+    "elle dépend aussi de facteurs liés au parasite comme sa taille, son nombre et sa virulence",
+    "pouvoir pathogène et virulence sont synonymes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un parasite peu virulent chez un adulte sain peut être redoutable chez un enfant dénutri."
+  ],
+  [
+   "m",
+   "Parmi les champignons d'intérêt médical cités en parasitologie :",
+   [
+    "Candida, Cryptococcus et Malassezia sont des levures",
+    "Aspergillus est une moisissure",
+    "les dermatophytes regroupent Trichophyton, Microsporum et Epidermophyton",
+    "Histoplasma et Blastomyces dermatitidis sont dimorphiques",
+    "Pneumocystis jirovecii est une levure classique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pneumocystis jirovecii est un champignon inclassé : il ne rentre dans aucune de ces trois cases."
+  ]
+ ]
+}

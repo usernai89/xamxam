@@ -1,1 +1,669 @@
-{"chap": "parasito-23", "src": "Giardiose (Pr K. Sylla)", "obj": ["Définir la giardiose et décrire la morphologie du trophozoïte de Giardia intestinalis", "Décrire le cycle biologique de Giardia intestinalis", "Énumérer 5 signes cliniques de la giardiose", "Décrire les étapes du diagnostic parasitologique", "Citer 4 médicaments et 5 mesures de prévention collective"], "cards": [["m", "La giardiose :", ["est due à un protozoaire flagellé", "Giardia intestinalis, ou G. lamblia", "il siège dans l'intestin grêle, au duodénum", "c'est une parasitose cosmopolite, fréquente chez l'enfant", "est due à une amibe"], [0, 1, 2, 3], "Giardia : le flagellé du duodénum.", "Définis la giardiose."], ["m", "Le trophozoïte de Giardia intestinalis :", ["piriforme, en cerf-volant de face", "en dos de cuillère de profil", "à symétrie bilatérale", "2 noyaux lui donnant un aspect de visage", "il est sphérique à 4 noyaux"], [0, 1, 2, 3], "Le petit visage caractéristique.", "Décris le trophozoïte de Giardia intestinalis."], ["m", "Le kyste de Giardia intestinalis :", ["ovalaire", "de 10 à 15 µm", "à paroi épaisse", "4 noyaux groupés à un pôle et des corps médians", "il a 2 noyaux"], [0, 1, 2, 3], "Ovalaire à 4 noyaux.", "Décris le kyste de Giardia intestinalis."], ["m", "Le cycle de Giardia intestinalis :", ["c'est un cycle direct monoxène", "ingestion de kystes : 10 à 100 suffisent", "dékystement puis multiplication des trophozoïtes par division binaire", "enkystement et rejet dans les selles", "il nécessite un hôte intermédiaire"], [0, 1, 2, 3], "Dose infectante très faible.", "Décris le cycle de Giardia intestinalis."], ["m", "Le mécanisme de la malabsorption dans la giardiose :", ["la fixation massive des trophozoïtes sur les entérocytes", "elle provoque une atrophie villositaire", "elle altère la bordure en brosse", "d'où la stéatorrhée et le retentissement nutritionnel", "une destruction de la muqueuse par invasion profonde"], [0, 1, 2, 3], "Un tapis de parasites, pas une invasion.", "Quel est le mécanisme de la malabsorption dans la giardiose ?"], ["m", "Les terrains favorisant la giardiose :", ["l'enfant", "la malnutrition", "l'hypochlorhydrie gastrique", "surtout le déficit en IgA sécrétoires", "le sujet âgé exclusivement"], [0, 1, 2, 3], "Déficit en IgA : giardiose chronique.", "Quels terrains favorisent la giardiose ?"], ["m", "Les signes cliniques de la giardiose :", ["diarrhée pâteuse et glaireuse avec stéatorrhée", "douleurs abdominales", "ballonnements post-prandiaux", "nausées et anorexie", "selles sanglantes avec ténesme"], [0, 1, 2, 3], "Une diarrhée graisseuse, jamais sanglante.", "Énumère 5 signes cliniques de la giardiose."], ["m", "Le diagnostic parasitologique de la giardiose :", ["selles fraîches, ou liquide de tubage duodénal", "examen macroscopique", "examen direct à l'état frais : trophozoïtes mobiles", "concentration pour les kystes, prélèvements répétés", "hémoculture"], [0, 1, 2, 3], "Émission intermittente : répéter les examens.", "Décris les étapes du diagnostic parasitologique de la giardiose."], ["m", "Les médicaments de la giardiose :", ["le métronidazole, 1 à 1,5 g/j pendant 5 à 10 jours chez l'adulte", "le tinidazole", "le secnidazole, 2 g en prise unique chez l'adulte", "l'albendazole est une alternative", "la quinine"], [0, 1, 2, 3], "Les nitro-imidazolés.", "Cite 4 médicaments de la giardiose."], ["m", "La prévention collective de la giardiose :", ["la construction de latrines", "l'approvisionnement en eau potable", "l'interdiction des engrais humains", "la lutte contre les mouches et le dépistage des porteurs", "la vaccination"], [0, 1, 2, 3], "Péril fécal et eau potable.", "Cite 5 mesures de prévention collective de la giardiose."]]}
+{
+ "chap": "parasito-23",
+ "src": "Giardiose (Pr K. Sylla) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 5 : giardiose",
+ "obj": [
+  "Définir la giardiose et décrire la morphologie du trophozoïte de Giardia intestinalis",
+  "Décrire le cycle biologique de Giardia intestinalis",
+  "Énumérer 5 signes cliniques de la giardiose",
+  "Décrire les étapes du diagnostic parasitologique",
+  "Citer 4 médicaments et 5 mesures de prévention collective"
+ ],
+ "cards": [
+  [
+   "m",
+   "La giardiose :",
+   [
+    "est due à un protozoaire flagellé",
+    "Giardia intestinalis, ou G. lamblia",
+    "il siège dans l'intestin grêle, au duodénum",
+    "c'est une parasitose cosmopolite, fréquente chez l'enfant",
+    "est due à une amibe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Giardia : le flagellé du duodénum.",
+   "Définis la giardiose."
+  ],
+  [
+   "m",
+   "Le trophozoïte de Giardia intestinalis :",
+   [
+    "piriforme, en cerf-volant de face",
+    "en dos de cuillère de profil",
+    "à symétrie bilatérale",
+    "2 noyaux lui donnant un aspect de visage",
+    "il est sphérique à 4 noyaux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le petit visage caractéristique.",
+   "Décris le trophozoïte de Giardia intestinalis."
+  ],
+  [
+   "m",
+   "Le kyste de Giardia intestinalis :",
+   [
+    "ovalaire",
+    "de 10 à 15 µm",
+    "à paroi épaisse",
+    "4 noyaux groupés à un pôle et des corps médians",
+    "il a 2 noyaux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ovalaire à 4 noyaux.",
+   "Décris le kyste de Giardia intestinalis."
+  ],
+  [
+   "m",
+   "Le cycle de Giardia intestinalis :",
+   [
+    "c'est un cycle direct monoxène",
+    "ingestion de kystes : 10 à 100 suffisent",
+    "dékystement puis multiplication des trophozoïtes par division binaire",
+    "enkystement et rejet dans les selles",
+    "il nécessite un hôte intermédiaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dose infectante très faible.",
+   "Décris le cycle de Giardia intestinalis."
+  ],
+  [
+   "m",
+   "Le mécanisme de la malabsorption dans la giardiose :",
+   [
+    "la fixation massive des trophozoïtes sur les entérocytes",
+    "elle provoque une atrophie villositaire",
+    "elle altère la bordure en brosse",
+    "d'où la stéatorrhée et le retentissement nutritionnel",
+    "une destruction de la muqueuse par invasion profonde"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un tapis de parasites, pas une invasion.",
+   "Quel est le mécanisme de la malabsorption dans la giardiose ?"
+  ],
+  [
+   "m",
+   "Les terrains favorisant la giardiose :",
+   [
+    "l'enfant",
+    "la malnutrition",
+    "l'hypochlorhydrie gastrique",
+    "surtout le déficit en IgA sécrétoires",
+    "le sujet âgé exclusivement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Déficit en IgA : giardiose chronique.",
+   "Quels terrains favorisent la giardiose ?"
+  ],
+  [
+   "m",
+   "Les signes cliniques de la giardiose :",
+   [
+    "diarrhée pâteuse et glaireuse avec stéatorrhée",
+    "douleurs abdominales",
+    "ballonnements post-prandiaux",
+    "nausées et anorexie",
+    "selles sanglantes avec ténesme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une diarrhée graisseuse, jamais sanglante.",
+   "Énumère 5 signes cliniques de la giardiose."
+  ],
+  [
+   "m",
+   "Le diagnostic parasitologique de la giardiose :",
+   [
+    "selles fraîches, ou liquide de tubage duodénal",
+    "examen macroscopique",
+    "examen direct à l'état frais : trophozoïtes mobiles",
+    "concentration pour les kystes, prélèvements répétés",
+    "hémoculture"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Émission intermittente : répéter les examens.",
+   "Décris les étapes du diagnostic parasitologique de la giardiose."
+  ],
+  [
+   "m",
+   "Les médicaments de la giardiose :",
+   [
+    "le métronidazole, 1 à 1,5 g/j pendant 5 à 10 jours chez l'adulte",
+    "le tinidazole",
+    "le secnidazole, 2 g en prise unique chez l'adulte",
+    "l'albendazole est une alternative",
+    "la quinine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les nitro-imidazolés.",
+   "Cite 4 médicaments de la giardiose."
+  ],
+  [
+   "m",
+   "La prévention collective de la giardiose :",
+   [
+    "la construction de latrines",
+    "l'approvisionnement en eau potable",
+    "l'interdiction des engrais humains",
+    "la lutte contre les mouches et le dépistage des porteurs",
+    "la vaccination"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Péril fécal et eau potable.",
+   "Cite 5 mesures de prévention collective de la giardiose."
+  ],
+  [
+   "m",
+   "La giardiose, définition :",
+   [
+    "est une parasitose intestinale due au protozoaire flagellé Giardia intestinalis",
+    "ce parasite est encore nommé Giardia duodenalis ou Giardia lamblia",
+    "elle est caractérisée par une diarrhée",
+    "celle-ci peut induire un syndrome de malabsorption intestinale",
+    "est due à une amibe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Anciennement appelée lambliase ou giardiase, elle reste la protozoose intestinale la plus fréquente."
+  ],
+  [
+   "m",
+   "Concernant l'intérêt de la giardiose :",
+   [
+    "c'est une maladie cosmopolite liée au péril fécal",
+    "c'est la protozoose intestinale la plus fréquente, sur tous les continents",
+    "elle atteint particulièrement les enfants, chez qui elle provoque des troubles digestifs sévères",
+    "il existe un portage asymptomatique",
+    "elle ne touche que les pays tropicaux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle est plus liée au mode de vie qu'à la région habitée : en climat tempéré, elle donne des épidémies de crèches."
+  ],
+  [
+   "m",
+   "Taxonomie de Giardia intestinalis :",
+   [
+    "phylum des Sarcomastigophora",
+    "sous-phylum des Mastigophora",
+    "ordre des Diplomonadida",
+    "famille des Hexamitidae",
+    "classe des Rhizopodea"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les Rhizopodea sont les amibes, qui se déplacent par pseudopodes ; Giardia est un flagellé."
+  ],
+  [
+   "m",
+   "Le trophozoïte de Giardia intestinalis, aspect général :",
+   [
+    "est un organisme piriforme à extrémité antérieure élargie et postérieure effilée",
+    "mesure 10 à 20 µm de long sur 6 à 10 µm de large",
+    "a de face un aspect de cerf-volant, avec une structure symétrique",
+    "a de profil un aspect de croissant ou de cuillère",
+    "est immobile"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La forme végétative est mobile et se présente alternativement de face et de profil."
+  ],
+  [
+   "m",
+   "Concernant la structure du trophozoïte de Giardia :",
+   [
+    "une dépression réniforme à la partie antérieure contient deux noyaux à volumineux caryosome",
+    "entre ces deux noyaux se trouvent deux groupes de 4 blépharoplastes",
+    "de ces blépharoplastes partent 4 paires de flagelles",
+    "un axostyle partage la cellule en deux parties symétriques, avec deux corps parabasaux en virgule",
+    "il possède un seul flagelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une paire de flagelles antérieurs, deux paires latérales et une paire postérieure : quatre paires en tout."
+  ],
+  [
+   "m",
+   "Le kyste de Giardia intestinalis, aspect et rôle :",
+   [
+    "est de forme ovoïde, parfois arrondie, et mesure 10 à 13 µm sur 8 à 9 µm",
+    "est limité par une paroi lisse, épaisse, à double contour et réfringente",
+    "possède 2 noyaux à l'émission des selles, puis 4 après 24 à 48 heures dans la nature",
+    "constitue la forme de résistance et de dissémination du parasite",
+    "possède d'emblée 8 noyaux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il montre aussi un amas flagellaire dessinant un S dans l'axe longitudinal et deux corps parabasaux en virgule."
+  ],
+  [
+   "m",
+   "L'habitat de Giardia intestinalis :",
+   [
+    "la forme végétative siège dans l'intestin grêle, au duodénum et au jéjunum",
+    "elle se fixe à la bordure en brosse par la dépression réniforme, qui sert de ventouse",
+    "elle n'est observée que dans les selles diarrhéiques",
+    "le kyste se retrouve dans les selles moulées, pâteuses et diarrhéiques",
+    "la forme végétative siège dans le côlon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle n'est retrouvée dans le côlon que rarement ; elle peut aussi être vue dans la bile lors d'un tubage duodénal."
+  ],
+  [
+   "m",
+   "La biologie de Giardia intestinalis :",
+   [
+    "il se nourrit du contenu intestinal par pinocytose",
+    "il utilise le glucose et l'arginine comme source d'énergie",
+    "les vitamines B et les sels biliaires sont nécessaires à sa survie",
+    "il se reproduit par division binaire longitudinale",
+    "il se nourrit d'hématies"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le parasite hématophage, c'est l'amibe histolytica, pas Giardia."
+  ],
+  [
+   "m",
+   "La pathogénie de la giardiose :",
+   [
+    "elle est le fait des formes végétatives et dépend de la charge parasitaire",
+    "l'ingestion de 10 à 100 kystes provoque des signes cliniques mineurs",
+    "au-delà de 100 kystes, la symptomatologie est constante",
+    "un malade peut excréter jusqu'à un million de kystes par jour",
+    "un seul kyste suffit à donner une maladie constante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'excrétion se poursuit pendant et parfois après l'épisode diarrhéique."
+  ],
+  [
+   "m",
+   "Les mécanismes lésionnels de la giardiose :",
+   [
+    "les formes végétatives se fixent sur les entérocytes des villosités de l'intestin grêle",
+    "elles entraînent une atrophie villositaire et une destruction de la bordure en brosse",
+    "elles captent les acides biliaires, favorisant la malabsorption des graisses et des vitamines liposolubles",
+    "il existe un déséquilibre de l'écosystème intestinal avec prolifération microbienne anormale",
+    "elles provoquent une ulcération en coup d'ongle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'ulcération en coup d'ongle appartient à l'amibiase colique."
+  ],
+  [
+   "m",
+   "L'infection à Giardia intestinalis est favorisée par :",
+   [
+    "un déficit en IgA sériques et sécrétoires",
+    "l'hypochlorhydrie gastrique",
+    "la malnutrition et l'immunodépression",
+    "l'alimentation au lait artificiel plutôt qu'au lait maternel",
+    "un taux élevé d'IgA sécrétoires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'IgA sécrétoire est la défense de la muqueuse : son déficit ouvre la porte au parasite."
+  ],
+  [
+   "m",
+   "Les réservoirs de Giardia intestinalis :",
+   [
+    "l'homme est l'hôte définitif",
+    "le réservoir est constitué par l'homme infesté, mais aussi par des animaux domestiques et sauvages",
+    "il existe un réservoir tellurique qui héberge les kystes",
+    "il existe un réservoir hydrique, constitué par l'eau contaminée",
+    "les mouches ne jouent aucun rôle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les mouches participent à la dispersion des kystes. Les animaux hébergent en général des génotypes non infestants pour l'homme."
+  ],
+  [
+   "m",
+   "La contamination par la giardiose :",
+   [
+    "se fait par voie orale, par ingestion des kystes, forme infestante",
+    "est directe par contact avec les mains sales",
+    "est indirecte par consommation d'eau ou d'aliments frais souillés",
+    "est possible par certaines pratiques sexuelles oro-anales",
+    "se fait par voie transcutanée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est avant tout une maladie du péril fécal."
+  ],
+  [
+   "m",
+   "L'élimination de Giardia dans les selles :",
+   [
+    "se fait sous forme végétative et surtout kystique",
+    "est inconstante, avec des périodes négatives",
+    "chaque phase négative dure 7 à 15 jours",
+    "justifie de répéter l'examen direct 3 à 4 fois à quelques jours d'intervalle",
+    "est continue et régulière"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ces phases de coprologie muette font manquer le diagnostic sur un examen unique."
+  ],
+  [
+   "m",
+   "Le cycle biologique de Giardia intestinalis :",
+   [
+    "le parasite est monoxène et son cycle est direct",
+    "l'homme s'infeste par ingestion des kystes à 4 noyaux",
+    "la paroi du kyste est lysée dès la sortie de l'estomac, libérant 2 trophozoïtes",
+    "les trophozoïtes se fixent au duodénum et se multiplient par scissiparité",
+    "l'homme s'infeste par ingestion des formes végétatives"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La forme végétative est fragile : avalée, elle ne survit pas au passage gastrique."
+  ],
+  [
+   "m",
+   "Concernant l'enkystement de Giardia :",
+   [
+    "il a lieu dans l'intestin distal et dans le côlon",
+    "il survient par intervalle de 6 à 12 jours, quand les trophozoïtes arrêtent leur multiplication",
+    "les kystes acquièrent leur pouvoir infestant après un séjour de 24 heures dans le milieu extérieur",
+    "en cas d'accélération du transit, les trophozoïtes peuvent se retrouver dans les selles diarrhéiques",
+    "les kystes sont infestants dès leur émission"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il leur faut un jour dehors pour devenir dangereux : d'où l'importance de l'hygiène des aliments et de l'eau."
+  ],
+  [
+   "m",
+   "La résistance du kyste de Giardia :",
+   [
+    "dans l'eau, il survit 11 semaines à 4 °C et 2 mois à 8 °C",
+    "dans l'eau à 37 °C, il ne survit que 4 jours",
+    "dans le sol humide à 25 °C, il résiste 2 à 4 semaines",
+    "il résiste à la chloration de l'eau aux concentrations usuelles de désinfection",
+    "il est détruit par la chloration usuelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est pourquoi une eau chlorée réglementaire peut encore transmettre la giardiose."
+  ],
+  [
+   "m",
+   "Les signes cliniques évocateurs de giardiose :",
+   [
+    "une diarrhée aiguë avec douleurs abdominales, surtout épigastriques à type de duodénite",
+    "des ballonnements, des troubles dyspeptiques et une anorexie",
+    "des selles initialement aqueuses et profuses, 5 à 10 fois par jour, puis pâteuses, graisseuses, jaunâtres et putrides",
+    "une diarrhée chronique pouvant alterner avec des périodes de constipation",
+    "des selles glairo-sanglantes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les selles glairo-sanglantes évoquent l'amibiase : dans la giardiose, les selles sont dépourvues de glaires, de sang et de mucus."
+  ],
+  [
+   "m",
+   "La giardiose de l'enfant :",
+   [
+    "donne des selles abondantes, pâteuses et décolorées",
+    "s'accompagne de nausées, d'anorexie et d'une soif intense",
+    "donne des douleurs abdominales intermittentes de la région péri-ombilicale",
+    "en évolution chronique, entraîne un retard staturo-pondéral, de l'irritabilité et une asthénie",
+    "épargne toujours la croissance"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le retard de croissance est la conséquence la plus redoutable chez l'enfant."
+  ],
+  [
+   "m",
+   "Le syndrome de malabsorption de la giardiose se manifeste par :",
+   [
+    "une stéatorrhée",
+    "une hypoprotidémie",
+    "une malabsorption de la vitamine A et des vitamines B",
+    "une malabsorption du D-xylose et de l'acide folique",
+    "une hypercalcémie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En cas de déficit immunitaire, la malabsorption peut être sévère, avec altérations histologiques de la muqueuse."
+  ],
+  [
+   "m",
+   "Les prélèvements pour le diagnostic de giardiose :",
+   [
+    "les selles émises spontanément, à répéter 3 fois à quelques jours d'intervalle",
+    "les selles après purgation saline",
+    "le liquide d'aspiration duodénale, par tubage ou par Entérotest",
+    "ce dernier est indiqué quand les examens coprologiques restent négatifs malgré une forte présomption",
+    "un seul examen de selles suffit toujours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les phases négatives de 7 à 15 jours imposent la répétition."
+  ],
+  [
+   "m",
+   "Les techniques du diagnostic parasitologique de la giardiose :",
+   [
+    "l'examen microscopique direct à l'état frais",
+    "la coloration au Lugol, au MIF, au Trichrome ou à l'hématoxyline ferrique",
+    "la concentration par techniques diphasiques, comme Ritchie simplifiée ou Bailenger",
+    "la flottation au sulfate de zinc",
+    "la goutte épaisse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La goutte épaisse est une technique du diagnostic des hématozoaires, pas des selles."
+  ],
+  [
+   "m",
+   "Les résultats de l'examen des selles dans la giardiose :",
+   [
+    "les selles sont fétides et dépourvues de glaires, de sang et de mucus",
+    "les formes végétatives s'observent dans les selles liquides",
+    "les formes kystiques s'observent dans les selles pâteuses et moulées",
+    "il faut faire le diagnostic différentiel avec d'autres flagellés intestinaux",
+    "les selles sont glairo-sanglantes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Trichomonas intestinalis, Chilomastix mesnili, Enteromonas hominis et Dientamoeba fragilis peuvent coexister avec Giardia."
+  ],
+  [
+   "m",
+   "Le diagnostic immunologique de la giardiose :",
+   [
+    "la détection des coproantigènes peut se faire par immunofluorescence directe sur selles concentrées",
+    "l'immunochromatographie s'applique sur selles fraîches ou formolées non concentrées",
+    "l'ELISA sert au dépistage des échantillons fécaux",
+    "la détection des anticorps sériques est de peu d'intérêt car le test reste positif après guérison",
+    "la sérologie permet d'affirmer une guérison"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La mise en évidence des IgM par ELISA, elle, signe une infection aiguë."
+  ],
+  [
+   "m",
+   "Le traitement de la giardiose :",
+   [
+    "toute giardiose diagnostiquée biologiquement doit être traitée, même sans signe clinique",
+    "le métronidazole s'administre à 1,5 g par jour en 3 prises chez l'adulte pendant 5 à 10 jours",
+    "le tinidazole et le secnidazole s'administrent en prise unique de 2 g chez l'adulte",
+    "l'albendazole s'administre à 400 mg par jour pendant 5 jours",
+    "seuls les patients symptomatiques doivent être traités"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Traiter même l'asymptomatique, c'est aussi prévenir la contamination de l'entourage."
+  ],
+  [
+   "m",
+   "Le suivi post-thérapeutique de la giardiose :",
+   [
+    "consiste en un examen parasitologique des selles 10 jours après le traitement",
+    "un résultat négatif permet d'évoquer la guérison",
+    "un résultat positif signe une réinfestation ou un échec thérapeutique",
+    "aucun contrôle n'est nécessaire"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Le contrôle est la seule façon de distinguer la guérison de la rechute."
+  ]
+ ]
+}

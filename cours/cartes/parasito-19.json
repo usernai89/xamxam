@@ -1,1 +1,819 @@
-{"chap": "parasito-19", "src": "Les bilharzioses", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "Les bilharzioses :", ["sont dues à des vers plats, des trématodes", "les schistosomes", "ils sont à sexes séparés", "hématophages, vivant dans le système veineux", "sont dues à des cestodes"], [0, 1, 2, 3], "Les seuls trématodes à sexes séparés.", "Définis les bilharzioses."], ["m", "Chaque schistosome et sa forme clinique :", ["S. haematobium : bilharziose uro-génitale", "S. mansoni : bilharziose intestinale et hépatosplénique", "S. intercalatum : bilharziose intestinale", "S. japonicum : forme asiatique hépato-pulmonaire", "S. haematobium : bilharziose intestinale"], [0, 1, 2, 3], "haematobium : urines ; mansoni : intestin.", "Associe chaque schistosome à sa forme clinique."], ["m", "Le couple de schistosomes :", ["le mâle mesure 10 à 15 mm", "il replie ses bords pour former le canal gynécophore", "la femelle s'y loge", "elle est plus longue et plus fine que le mâle", "les deux sexes vivent séparés"], [0, 1, 2, 3], "Le mâle porte la femelle dans sa gouttière.", "Décris le couple de schistosomes."], ["m", "Les œufs de S. haematobium et S. mansoni :", ["S. haematobium : éperon terminal", "S. haematobium : retrouvé dans les urines", "S. mansoni : éperon latéral", "S. mansoni : retrouvé dans les selles", "les deux ont un éperon latéral"], [0, 1, 2, 3], "L'éperon et le prélèvement font le diagnostic.", "Différencie les œufs de S. haematobium et S. mansoni."], ["m", "Où vivent et pondent les schistosomes :", ["ils mûrissent dans la veine porte", "les femelles pondent dans les plexus des organes creux", "plexus péri-vésicaux pour S. haematobium", "plexus mésentériques pour S. mansoni", "ils pondent dans le foie"], [0, 1, 2, 3], "Chacun son plexus.", "Où vivent et pondent les schistosomes ?"], ["m", "Les mollusques hôtes intermédiaires :", ["le bulin (Bulinus) pour S. haematobium", "la planorbe (Biomphalaria) pour S. mansoni", "ils vivent en eau douce", "leur présence conditionne la transmission", "le cyclope"], [0, 1, 2, 3], "Bulin et planorbe.", "Quels sont les mollusques hôtes intermédiaires des bilharzioses ?"], ["m", "Le cycle des schistosomes :", ["les œufs éclosent dans l'eau douce en miracidium", "le miracidium pénètre le mollusque", "il y donne des furcocercaires en un mois environ", "les furcocercaires pénètrent la peau de l'homme au contact de l'eau", "la contamination est alimentaire"], [0, 1, 2, 3], "Par la peau, au contact de l'eau douce.", "Décris le cycle des schistosomes."], ["m", "Le granulome bilharzien :", ["est une réaction centrée sur un œuf bloqué dans les tissus", "fait d'éosinophiles, d'histiocytes, de cellules épithélioïdes et géantes", "il évolue vers la fibrose", "c'est lui qui explique les lésions d'organe", "il est dû au ver adulte"], [0, 1, 2, 3], "Ce sont les œufs, pas les vers, qui lèsent.", "Qu'est-ce que le granulome bilharzien ?"], ["m", "Les facteurs favorisant les bilharzioses :", ["les barrages et l'irrigation", "les eaux stagnantes à végétation", "la durée et la fréquence des baignades", "les professions et activités au contact de l'eau", "l'altitude"], [0, 1, 2, 3], "Les aménagements hydro-agricoles en tête.", "Quels facteurs favorisent les bilharzioses ?"], ["m", "Les phases initiales communes des bilharzioses :", ["la dermatite cercarienne", "prurit transitoire au point de pénétration", "puis la phase d'invasion toxémique", "fièvre, sueurs, céphalées, urticaire, hyperéosinophilie", "une hématurie d'emblée"], [0, 1, 2, 3], "Prurit du bain, puis fièvre d'invasion.", "Décris les phases initiales communes des bilharzioses."], ["m", "La bilharziose intestinale à la phase d'état :", ["environ 3 mois après le bain infestant", "diarrhée parfois glaireuse et sanglante", "douleurs coliques", "puis atteinte hépatosplénique avec hypertension portale", "une hématurie terminale"], [0, 1, 2, 3], "Diarrhée puis foie et rate.", "Décris la bilharziose intestinale à la phase d'état."], ["m", "L'atteinte vésicale de la bilharziose uro-génitale :", ["dysurie et pollakiurie précoces", "douleurs sus-pubiennes", "hématurie terminale quasi constante", "mais capricieuse, souvent révélatrice chez l'enfant", "une diarrhée sanglante"], [0, 1, 2, 3], "L'hématurie terminale de l'enfant.", "Décris l'atteinte vésicale de la bilharziose uro-génitale."], ["m", "Les complications de la bilharziose uro-génitale :", ["atteintes urétérales : sténose, lithiase", "hydronéphrose", "néphrite, jusqu'à l'insuffisance rénale", "atteintes génitales et risque de cancer de la vessie", "la cirrhose"], [0, 1, 2, 3], "De l'uretère au rein, et le cancer vésical.", "Quelles sont les complications de la bilharziose uro-génitale ?"], ["m", "Le recueil des urines pour rechercher S. haematobium :", ["les urines de fin de miction", "de préférence après un effort : marche, sautillements", "vers midi", "examen du culot de centrifugation", "les urines du réveil, au repos"], [0, 1, 2, 3], "Fin de miction, après effort, à midi.", "Comment recueillir les urines pour rechercher S. haematobium ?"], ["m", "La recherche de S. mansoni dans les selles :", ["l'examen direct", "puis la concentration par Kato-Katz", "le Kato-Katz est qualitatif et semi-quantitatif, en œufs par gramme", "ou la méthode de Ritchie", "l'examen des urines"], [0, 1, 2, 3], "Kato-Katz : nombre d'œufs par gramme.", "Comment rechercher S. mansoni dans les selles ?"], ["m", "Les tests immunologiques des bilharzioses :", ["l'immunofluorescence indirecte", "l'ELISA", "ils servent au diagnostic précoce, en phase d'invasion", "la détection d'antigènes circulants", "la goutte épaisse"], [0, 1, 2, 3], "Utiles avant que les œufs n'apparaissent.", "Quels tests immunologiques sont utiles dans les bilharzioses ?"], ["m", "Le traitement des bilharzioses :", ["le praziquantel", "40 mg/kg", "en prise unique", "il est actif sur toutes les espèces", "l'ivermectine"], [0, 1, 2, 3], "Praziquantel 40 mg/kg, une seule prise.", "Quel est le traitement des bilharzioses ?"], ["m", "La prévention des bilharzioses :", ["l'éducation sanitaire", "l'eau potable et l'assainissement", "éviter les baignades en eau contaminée", "la lutte contre les mollusques", "la vaccination"], [0, 1, 2, 3], "Eau, comportements, mollusques.", "Comment prévient-on les bilharzioses ?"]]}
+{
+ "chap": "parasito-19",
+ "src": "Les bilharzioses · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 18 : schistosomoses",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les bilharzioses :",
+   [
+    "sont dues à des vers plats, des trématodes",
+    "les schistosomes",
+    "ils sont à sexes séparés",
+    "hématophages, vivant dans le système veineux",
+    "sont dues à des cestodes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les seuls trématodes à sexes séparés.",
+   "Définis les bilharzioses."
+  ],
+  [
+   "m",
+   "Chaque schistosome et sa forme clinique :",
+   [
+    "S. haematobium : bilharziose uro-génitale",
+    "S. mansoni : bilharziose intestinale et hépatosplénique",
+    "S. intercalatum : bilharziose intestinale",
+    "S. japonicum : forme asiatique hépato-pulmonaire",
+    "S. haematobium : bilharziose intestinale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "haematobium : urines ; mansoni : intestin.",
+   "Associe chaque schistosome à sa forme clinique."
+  ],
+  [
+   "m",
+   "Le couple de schistosomes :",
+   [
+    "le mâle mesure 10 à 15 mm",
+    "il replie ses bords pour former le canal gynécophore",
+    "la femelle s'y loge",
+    "elle est plus longue et plus fine que le mâle",
+    "les deux sexes vivent séparés"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le mâle porte la femelle dans sa gouttière.",
+   "Décris le couple de schistosomes."
+  ],
+  [
+   "m",
+   "Les œufs de S. haematobium et S. mansoni :",
+   [
+    "S. haematobium : éperon terminal",
+    "S. haematobium : retrouvé dans les urines",
+    "S. mansoni : éperon latéral",
+    "S. mansoni : retrouvé dans les selles",
+    "les deux ont un éperon latéral"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'éperon et le prélèvement font le diagnostic.",
+   "Différencie les œufs de S. haematobium et S. mansoni."
+  ],
+  [
+   "m",
+   "Où vivent et pondent les schistosomes :",
+   [
+    "ils mûrissent dans la veine porte",
+    "les femelles pondent dans les plexus des organes creux",
+    "plexus péri-vésicaux pour S. haematobium",
+    "plexus mésentériques pour S. mansoni",
+    "ils pondent dans le foie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chacun son plexus.",
+   "Où vivent et pondent les schistosomes ?"
+  ],
+  [
+   "m",
+   "Les mollusques hôtes intermédiaires :",
+   [
+    "le bulin (Bulinus) pour S. haematobium",
+    "la planorbe (Biomphalaria) pour S. mansoni",
+    "ils vivent en eau douce",
+    "leur présence conditionne la transmission",
+    "le cyclope"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Bulin et planorbe.",
+   "Quels sont les mollusques hôtes intermédiaires des bilharzioses ?"
+  ],
+  [
+   "m",
+   "Le cycle des schistosomes :",
+   [
+    "les œufs éclosent dans l'eau douce en miracidium",
+    "le miracidium pénètre le mollusque",
+    "il y donne des furcocercaires en un mois environ",
+    "les furcocercaires pénètrent la peau de l'homme au contact de l'eau",
+    "la contamination est alimentaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Par la peau, au contact de l'eau douce.",
+   "Décris le cycle des schistosomes."
+  ],
+  [
+   "m",
+   "Le granulome bilharzien :",
+   [
+    "est une réaction centrée sur un œuf bloqué dans les tissus",
+    "fait d'éosinophiles, d'histiocytes, de cellules épithélioïdes et géantes",
+    "il évolue vers la fibrose",
+    "c'est lui qui explique les lésions d'organe",
+    "il est dû au ver adulte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ce sont les œufs, pas les vers, qui lèsent.",
+   "Qu'est-ce que le granulome bilharzien ?"
+  ],
+  [
+   "m",
+   "Les facteurs favorisant les bilharzioses :",
+   [
+    "les barrages et l'irrigation",
+    "les eaux stagnantes à végétation",
+    "la durée et la fréquence des baignades",
+    "les professions et activités au contact de l'eau",
+    "l'altitude"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les aménagements hydro-agricoles en tête.",
+   "Quels facteurs favorisent les bilharzioses ?"
+  ],
+  [
+   "m",
+   "Les phases initiales communes des bilharzioses :",
+   [
+    "la dermatite cercarienne",
+    "prurit transitoire au point de pénétration",
+    "puis la phase d'invasion toxémique",
+    "fièvre, sueurs, céphalées, urticaire, hyperéosinophilie",
+    "une hématurie d'emblée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Prurit du bain, puis fièvre d'invasion.",
+   "Décris les phases initiales communes des bilharzioses."
+  ],
+  [
+   "m",
+   "La bilharziose intestinale à la phase d'état :",
+   [
+    "environ 3 mois après le bain infestant",
+    "diarrhée parfois glaireuse et sanglante",
+    "douleurs coliques",
+    "puis atteinte hépatosplénique avec hypertension portale",
+    "une hématurie terminale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Diarrhée puis foie et rate.",
+   "Décris la bilharziose intestinale à la phase d'état."
+  ],
+  [
+   "m",
+   "L'atteinte vésicale de la bilharziose uro-génitale :",
+   [
+    "dysurie et pollakiurie précoces",
+    "douleurs sus-pubiennes",
+    "hématurie terminale quasi constante",
+    "mais capricieuse, souvent révélatrice chez l'enfant",
+    "une diarrhée sanglante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'hématurie terminale de l'enfant.",
+   "Décris l'atteinte vésicale de la bilharziose uro-génitale."
+  ],
+  [
+   "m",
+   "Les complications de la bilharziose uro-génitale :",
+   [
+    "atteintes urétérales : sténose, lithiase",
+    "hydronéphrose",
+    "néphrite, jusqu'à l'insuffisance rénale",
+    "atteintes génitales et risque de cancer de la vessie",
+    "la cirrhose"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "De l'uretère au rein, et le cancer vésical.",
+   "Quelles sont les complications de la bilharziose uro-génitale ?"
+  ],
+  [
+   "m",
+   "Le recueil des urines pour rechercher S. haematobium :",
+   [
+    "les urines de fin de miction",
+    "de préférence après un effort : marche, sautillements",
+    "vers midi",
+    "examen du culot de centrifugation",
+    "les urines du réveil, au repos"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Fin de miction, après effort, à midi.",
+   "Comment recueillir les urines pour rechercher S. haematobium ?"
+  ],
+  [
+   "m",
+   "La recherche de S. mansoni dans les selles :",
+   [
+    "l'examen direct",
+    "puis la concentration par Kato-Katz",
+    "le Kato-Katz est qualitatif et semi-quantitatif, en œufs par gramme",
+    "ou la méthode de Ritchie",
+    "l'examen des urines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Kato-Katz : nombre d'œufs par gramme.",
+   "Comment rechercher S. mansoni dans les selles ?"
+  ],
+  [
+   "m",
+   "Les tests immunologiques des bilharzioses :",
+   [
+    "l'immunofluorescence indirecte",
+    "l'ELISA",
+    "ils servent au diagnostic précoce, en phase d'invasion",
+    "la détection d'antigènes circulants",
+    "la goutte épaisse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Utiles avant que les œufs n'apparaissent.",
+   "Quels tests immunologiques sont utiles dans les bilharzioses ?"
+  ],
+  [
+   "m",
+   "Le traitement des bilharzioses :",
+   [
+    "le praziquantel",
+    "40 mg/kg",
+    "en prise unique",
+    "il est actif sur toutes les espèces",
+    "l'ivermectine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Praziquantel 40 mg/kg, une seule prise.",
+   "Quel est le traitement des bilharzioses ?"
+  ],
+  [
+   "m",
+   "La prévention des bilharzioses :",
+   [
+    "l'éducation sanitaire",
+    "l'eau potable et l'assainissement",
+    "éviter les baignades en eau contaminée",
+    "la lutte contre les mollusques",
+    "la vaccination"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Eau, comportements, mollusques.",
+   "Comment prévient-on les bilharzioses ?"
+  ],
+  [
+   "m",
+   "Les schistosomoses :",
+   [
+    "sont des verminoses dues à des trématodes du genre Schistosoma",
+    "ce sont des vers plats distomiens",
+    "elles constituent la troisième endémie en milieu tropical, après le paludisme et le VIH-SIDA",
+    "elles sont classées parmi les maladies tropicales négligées",
+    "sont dues à des protozoaires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elles concernent 72 pays dans le monde, dont 42 pays africains, et environ 800 millions de personnes exposées."
+  ],
+  [
+   "m",
+   "Les espèces de schistosomes qui infectent l'homme :",
+   [
+    "Schistosoma haematobium et Schistosoma mansoni",
+    "Schistosoma japonicum et Schistosoma mekongi",
+    "Schistosoma intercalatum et Schistosoma guineensis",
+    "elles sont au nombre de six",
+    "elles sont au nombre de deux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "S. haematobium donne en outre des hybrides naturels avec S. intercalatum et S. guineensis."
+  ],
+  [
+   "m",
+   "Historique des schistosomoses :",
+   [
+    "Theodor Bilharz met en évidence les vers adultes de S. haematobium en 1852 en Égypte",
+    "Manson confirme en 1892 l'existence des œufs de S. mansoni à éperon latéral",
+    "Sambon prouve en 1907 la dualité des espèces S. haematobium et S. mansoni",
+    "Katsurada découvre S. japonicum au Japon en 1904",
+    "Bilharz a découvert S. mansoni"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ces deux espèces furent longtemps considérées comme un même parasite."
+  ],
+  [
+   "m",
+   "Taxonomie des schistosomes :",
+   [
+    "le nom vient du grec schistos, la fente, et soma, le corps",
+    "il décrit le canal gynécophore du mâle, où se loge la femelle",
+    "ce sont des trématodes, vers possédant deux ventouses, l'une orale et l'autre ventrale",
+    "ils appartiennent à la famille des Schistosomatidae, caractérisée par des sexes séparés",
+    "les sexes y sont réunis sur un même individu, comme chez les autres trématodes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les schistosomes sont les seuls trématodes à sexes séparés : c'est leur grande particularité."
+  ],
+  [
+   "m",
+   "Les schistosomes adultes :",
+   [
+    "sont de petits vers blanchâtres",
+    "le mâle mesure 12 à 20 mm de long, avec un corps aplati dont les bords se replient ventralement",
+    "la femelle est filiforme et plus longue que le mâle, de 15 à 29 mm",
+    "ils sont dépourvus de pharynx et leur tube digestif se termine en cul-de-sac",
+    "le mâle est plus long que la femelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les bords repliés du mâle délimitent le canal gynécophore où se loge la femelle."
+  ],
+  [
+   "m",
+   "L'œuf de Schistosoma mansoni :",
+   [
+    "mesure 130 à 170 µm sur 60 à 70 µm",
+    "sa coque est lisse, de couleur jaune clair",
+    "il porte un éperon latéral en épine de rose, d'environ 15 µm",
+    "il contient un embryon cilié, le miracidium",
+    "il porte un éperon terminal"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Éperon latéral pour S. mansoni, éperon terminal pour S. haematobium : c'est le signe qui les sépare."
+  ],
+  [
+   "m",
+   "L'œuf de Schistosoma haematobium :",
+   [
+    "mesure 120 à 150 µm sur 55 à 60 µm",
+    "sa coque est lisse et grisâtre",
+    "il présente un pôle arrondi et l'autre conique portant un éperon terminal fin",
+    "il est légèrement plus petit que celui de S. mansoni",
+    "il porte un éperon latéral"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il s'élimine dans les urines, alors que celui de S. mansoni s'élimine dans les selles."
+  ],
+  [
+   "m",
+   "Les œufs de Schistosoma intercalatum et de S. guineensis :",
+   [
+    "sont plus grands que ceux de S. haematobium et de S. mansoni",
+    "sont fusiformes, en navette, avec un éperon à base large",
+    "présentent sous leur éperon deux dépressions symétriques appelées épaulements",
+    "leur morphologie est intermédiaire, d'où le nom intercalatum",
+    "sont sphériques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les œufs de S. japonicum et S. mekongi, eux, sont sphéroïdes avec un petit éperon latéral à bout arrondi."
+  ],
+  [
+   "m",
+   "Le miracidium :",
+   [
+    "est une larve ovalaire mesurant environ 170 µm de long sur 70 µm de large",
+    "possède une papille apicale conoïde, le ténébratorium",
+    "celle-ci est un organe sensoriel et de pénétration dans le mollusque",
+    "il ne se nourrit pas, son intestin primitif étant non fonctionnel",
+    "il se nourrit activement dans l'eau"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Son corps est couvert de quatre rangées de plaques épidermiques portant les cils vibratiles."
+  ],
+  [
+   "m",
+   "La cercaire :",
+   [
+    "a un corps piriforme d'environ 1 mm, donc visible à l'œil nu",
+    "possède une queue à deux fourches, ou furca, d'où le nom de furcocercaire",
+    "possède une ventouse orale à épines et une ventouse ventrale, l'acétabulum",
+    "possède six paires de glandes céphaliques, dont deux devant et quatre derrière l'acétabulum",
+    "est invisible à l'œil nu"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les glandes de pénétration pré- et post-acétabulaires sécrètent les enzymes qui ouvrent la peau."
+  ],
+  [
+   "m",
+   "Le sporocyste :",
+   [
+    "résulte de la transformation du miracidium dans le mollusque",
+    "le sporocyste-mère est un sac rempli de cellules germinatives",
+    "les sporocystes-fils migrent dans l'hépatopancréas du mollusque",
+    "à l'intérieur de chaque sporocyste-fils se différencient les cercaires",
+    "le sporocyste se forme chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un seul œuf produit ainsi un très grand nombre de cercaires : c'est la polyembryonie."
+  ],
+  [
+   "m",
+   "L'habitat des schistosomes adultes :",
+   [
+    "ce sont des parasites sanguicoles des territoires veineux du système porte",
+    "le stade schistosomule est atteint une vingtaine de jours après la pénétration cercarienne",
+    "les jeunes adultes vivent dans les veinules portes intrahépatiques, où se font la maturation sexuelle et l'accouplement",
+    "les couples migrent ensuite à contre-courant vers les organes cibles de ponte",
+    "ils vivent dans la lumière intestinale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ce sont des vers du sang : ils ne touchent jamais la lumière de l'intestin."
+  ],
+  [
+   "m",
+   "La localisation finale des couples de schistosomes :",
+   [
+    "S. mansoni gagne les veinules de la mésentérique inférieure jusqu'aux parois du côlon descendant",
+    "S. intercalatum et S. guineensis vont jusqu'au plexus périrectal",
+    "S. haematobium gagne les plexus veineux vésicaux et uro-génitaux",
+    "S. japonicum et S. mekongi empruntent surtout la veine mésentérique supérieure",
+    "toutes les espèces se fixent au même endroit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La localisation du couple commande le tableau clinique : vessie, côlon ou rectum."
+  ],
+  [
+   "m",
+   "L'émergence des cercaires :",
+   [
+    "elle produit en moyenne 200 larves par jour et par mollusque",
+    "elle a lieu aux heures les plus ensoleillées, entre 10 h et 15 h",
+    "la motilité cercarienne est stimulée par les variations d'intensité lumineuse, c'est le phototactisme",
+    "elle est stimulée par les vibrations de l'eau, c'est le thigmotactisme",
+    "elle a lieu la nuit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La présence de l'homme dans l'eau attire aussi les cercaires, par chimiotactisme."
+  ],
+  [
+   "m",
+   "La pénétration de la cercaire :",
+   [
+    "les cercaires sont attirées par les acides gras et acides aminés de la peau, par chimiotactisme positif",
+    "l'adhésion est assurée par les deux ventouses",
+    "la pénétration est facilitée par les sécrétions enzymatiques des glandes de pénétration",
+    "la cercaire perd sa queue et devient schistosomule in situ",
+    "la pénétration dure plusieurs heures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La pénétration ne dure que quelques minutes."
+  ],
+  [
+   "m",
+   "La migration des schistosomules :",
+   [
+    "commence immédiatement après la mutation de la cercaire",
+    "c'est une migration passive dans le courant sanguin ou lymphatique",
+    "les jeunes schistosomes atteignent le cœur et les poumons une semaine environ après la pénétration",
+    "ils s'immobilisent ensuite une vingtaine de jours dans les plexus veineux intrahépatiques",
+    "la migration est active dès le début"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La phase stationnaire intrahépatique correspond à la maturation sexuelle."
+  ],
+  [
+   "m",
+   "La nutrition des schistosomes :",
+   [
+    "le miracidium et la cercaire ne s'alimentent pas",
+    "ils meurent au bout de deux jours s'ils ne rencontrent pas leur hôte",
+    "les schistosomes adultes sont hématophages",
+    "l'hémoglobine de l'hôte est leur principale ressource protéique",
+    "les formes larvaires libres se nourrissent de plancton"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le temps leur est compté : deux jours pour trouver un hôte, sinon leurs réserves s'épuisent."
+  ],
+  [
+   "m",
+   "La reproduction des schistosomes :",
+   [
+    "elle est sexuée chez l'hôte définitif et asexuée chez le mollusque",
+    "l'accouplement est indispensable pour que la femelle devienne mature",
+    "les femelles pondent en moyenne 250 œufs par jour, soit un œuf toutes les 5 minutes",
+    "les espèces asiatiques en pondent dix fois plus",
+    "la femelle mûrit sans le mâle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En l'absence de mâle, les femelles restent immatures : l'accouplement est la condition de la ponte."
+  ],
+  [
+   "m",
+   "La reproduction asexuée chez le mollusque :",
+   [
+    "le miracidium perd ses plaques épidermiques ciliées à la pénétration",
+    "son corps devient un sac allongé rempli de cellules germinatives : le sporocyste-mère",
+    "les cellules germinales se différencient en sporocystes-fils en 8 à 10 jours",
+    "un seul œuf produit un nombre élevé de cercaires : c'est la polyembryonie",
+    "chaque miracidium ne donne qu'une seule cercaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est cette multiplication larvaire qui fait la puissance de la transmission."
+  ],
+  [
+   "m",
+   "Les mollusques hôtes intermédiaires des schistosomes :",
+   [
+    "ce sont des mollusques pulmonés des genres Bulinus et Biomphalaria",
+    "les bulins transmettent les schistosomes à œufs à éperon polaire, dont S. haematobium",
+    "les planorbes, ou Biomphalaria, transmettent exclusivement Schistosoma mansoni",
+    "Biomphalaria pfeifferi se rencontre dans tous les pays d'Afrique de l'Ouest et Centrale",
+    "les bulins transmettent S. mansoni"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Bulin pour l'éperon terminal, planorbe pour l'éperon latéral : deux escargots, deux bilharzioses."
+  ],
+  [
+   "m",
+   "La compatibilité hôte-parasite chez les schistosomes :",
+   [
+    "elle se détermine par le degré de concordance génétique entre schistosomes et mollusques",
+    "elle est d'autant plus forte que les taux de pénétration et d'infestation sont élevés",
+    "en cas d'incompatibilité, le mollusque mobilise ses amœbocytes et hémocytes",
+    "ceux-ci tuent le schistosome en 48 heures environ",
+    "tout mollusque peut héberger toute espèce de schistosome"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est un facteur épidémiologique majeur du niveau de transmission dans une localité."
+  ],
+  [
+   "m",
+   "Les quatre phases de la pathogénie des schistosomoses :",
+   [
+    "la phase de pénétration des cercaires, d'environ 30 minutes",
+    "la phase de migration des schistosomules, dite phase toxémique, d'environ un mois",
+    "la phase de ponte des œufs, ou phase d'état, avec granulomes et lésions des muqueuses",
+    "la phase de fibrose tissulaire, ou de chronicité",
+    "une phase de guérison spontanée obligatoire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chaque phase a son tableau clinique propre : dermatite, Katayama, hématurie, fibrose."
+  ],
+  [
+   "m",
+   "La dermatite cercarienne :",
+   [
+    "est une lésion érythémateuse inconstante de primo-infection",
+    "est appelée dermatite des nageurs, ou swimmer's itch",
+    "se développe pendant les 30 minutes que met la larve à traverser la peau",
+    "s'observe plus fréquemment lors des réinfestations que lors de la primo-infection",
+    "ne s'observe que chez les sujets neufs"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle est due aux effets mécaniques des épines, aux enzymes lytiques et à la réaction immunitaire de l'hôte."
+  ],
+  [
+   "m",
+   "Le syndrome de Katayama :",
+   [
+    "correspond à la phase de migration des schistosomules",
+    "s'accompagne de réactions d'immunité humorale et cellulaire contre les antigènes parasitaires",
+    "associe manifestations allergiques, inflammatoires et fièvre",
+    "la cytotoxicité y est renforcée par les macrophages et les polynucléaires éosinophiles",
+    "correspond à la phase de fibrose"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est la phase toxémique : le malade fait une fièvre avec urticaire et une grosse éosinophilie."
+  ],
+  [
+   "m",
+   "Les espèces de schistosomes parasites de l'homme, liste :",
+   [
+    "est la lésion primitive de la maladie",
+    "est de type inflammatoire lymphoplasmocytaire, autour de l'œuf embolisé dans le capillaire",
+    "est constitué d'éosinophiles, d'histiocytes, de cellules épithélioïdes et géantes, puis de fibroblastes",
+    "évolue progressivement vers la fibrose",
+    "se développe autour du ver adulte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est l'œuf, et non le ver, qui fait la maladie : il s'embolise et déclenche la réaction granulomateuse."
+  ],
+  [
+   "m",
+   "Le traitement des schistosomoses :",
+   [
+    "le praziquantel est le seul produit efficace sur toutes les espèces parasites de l'homme",
+    "il n'induit que des effets secondaires mineurs et inconstants",
+    "il se révèle moins actif sur S. mansoni que sur S. haematobium",
+    "le métrifonate n'est efficace que sur S. haematobium",
+    "le praziquantel n'agit que sur S. haematobium"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'oxamniquine est limitée à S. mansoni ; le niridazole a été abandonné pour ses effets secondaires."
+  ]
+ ]
+}

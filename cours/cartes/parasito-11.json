@@ -1,1 +1,565 @@
-{"chap": "parasito-11", "src": "Ankylostomoses (Pr K. Sylla)", "obj": ["Définir les ankylostomoses et décrire la morphologie des agents", "Décrire le cycle évolutif des ankylostomes", "Énumérer deux circonstances cliniques des ankylostomoses", "Décrire les étapes du diagnostic parasitologique", "Citer deux molécules utilisées dans le traitement et deux moyens de prévention"], "cards": [["m", "Les ankylostomoses :", ["sont des helminthiases", "dues à des nématodes hématophages de l'intestin grêle", "Ancylostoma duodenale", "Necator americanus", "sont dues à des protozoaires"], [0, 1, 2, 3], "Deux nématodes hématophages du grêle.", "Définis les ankylostomoses."], ["m", "La gravité des ankylostomoses tient :", ["au caractère hématophage des vers adultes", "une forte charge parasitaire entraîne une anémie", "cette anémie est ferriprive", "elle peut être grave, surtout chez l'enfant et la femme", "à l'obstruction intestinale"], [0, 1, 2, 3], "Ils sucent le sang : anémie ferriprive.", "Pourquoi les ankylostomoses sont-elles graves ?"], ["m", "Distinguer A. duodenale de N. americanus :", ["par la capsule buccale", "A. duodenale : 2 paires de crochets", "N. americanus : des lames tranchantes", "les œufs des deux espèces sont semblables", "par la taille des œufs"], [0, 1, 2, 3], "La bouche les sépare, pas les œufs.", "Comment distinguer A. duodenale de N. americanus ?"], ["m", "L'œuf d'ankylostome :", ["ovalaire", "coque mince, lisse et transparente", "il contient des blastomères", "il mesure 60-70 × 40 µm", "il a une coque externe mamelonnée"], [0, 1, 2, 3], "Coque mince et blastomères.", "Décris l'œuf d'ankylostome."], ["m", "La contamination par les ankylostomes :", ["par la pénétration transcutanée des larves L3", "lors de la marche pieds nus sur un sol boueux", "aussi par ingestion de larves", "d'où l'intérêt du port de chaussures", "par piqûre d'insecte"], [0, 1, 2, 3], "Par la peau des pieds nus.", "Comment se contamine-t-on par les ankylostomes ?"], ["m", "Le cycle des ankylostomes :", ["œufs émis dans les selles", "éclosion dans un sol chaud et humide : larve L1 rhabditoïde", "puis L2, puis L3 strongyloïde enkystée, infestante", "après pénétration : migration cœur-poumon puis maturation dans le grêle", "le cycle se fait entièrement dans l'intestin"], [0, 1, 2, 3], "Du sol à l'intestin, par le poumon.", "Décris le cycle des ankylostomes."], ["m", "Les circonstances cliniques évocatrices d'ankylostomose :", ["la phase d'invasion : dermatite papulo-prurigineuse, la gourme des mineurs", "puis toux et dysphonie : le catarrhe des gourmes", "la phase d'état : duodénite douloureuse", "une anémie ferriprive inexpliquée", "un prurit anal nocturne"], [0, 1, 2, 3], "Dermatite, toux, puis anémie.", "Cite deux circonstances cliniques évocatrices d'ankylostomose."], ["m", "Les anomalies biologiques de l'ankylostomose :", ["une hyperéosinophilie importante", "avec un pic vers le 3e mois", "une anémie microcytaire hypochrome ferriprive", "une hypoalbuminémie", "une hyperleucocytose à neutrophiles"], [0, 1, 2, 3], "Éosinophilie puis anémie ferriprive.", "Quelles anomalies biologiques non spécifiques accompagnent l'ankylostomose ?"], ["m", "Le diagnostic parasitologique de l'ankylostomose :", ["selles fraîches, 3 prélèvements", "examen macroscopique puis examen direct", "concentration par Ritchie ou Bailenger", "numération des œufs par la technique de Kato", "hémoculture"], [0, 1, 2, 3], "Coproscopie répétée, concentrée, et numération.", "Décris les étapes du diagnostic parasitologique de l'ankylostomose."], ["m", "Larves d'ankylostome et d'anguillule dans les selles :", ["les larves d'anguillule sont plus fines", "elles ont une extrémité postérieure tronquée", "elles se voient directement dans les selles fraîches", "les larves d'ankylostome n'apparaissent qu'après plusieurs jours dans des selles anciennes", "elles sont impossibles à distinguer"], [0, 1, 2, 3], "Anguillule : larves d'emblée dans les selles fraîches.", "Comment différencier les larves d'ankylostome et d'anguillule dans les selles ?"], ["m", "Le traitement des ankylostomoses :", ["l'albendazole 400 mg en prise unique", "répétée 3 jours pour une efficacité de 100 %", "ou le mébendazole", "avec une supplémentation en fer", "le métronidazole"], [0, 1, 2, 3], "Benzimidazolé + fer.", "Quel est le traitement des ankylostomoses ?"], ["m", "La prévention des ankylostomoses :", ["le port de chaussures sur sol boueux", "la lutte contre le péril fécal : latrines", "pas d'engrais humains dans les cultures", "au niveau collectif, le traitement de masse des populations exposées", "la vaccination"], [0, 1, 2, 3], "Chaussures et latrines.", "Cite deux moyens de prévention des ankylostomoses."]]}
+{
+ "chap": "parasito-11",
+ "src": "Ankylostomoses (Pr K. Sylla) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 13 : nématodoses intestinales",
+ "obj": [
+  "Définir les ankylostomoses et décrire la morphologie des agents",
+  "Décrire le cycle évolutif des ankylostomes",
+  "Énumérer deux circonstances cliniques des ankylostomoses",
+  "Décrire les étapes du diagnostic parasitologique",
+  "Citer deux molécules utilisées dans le traitement et deux moyens de prévention"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les ankylostomoses :",
+   [
+    "sont des helminthiases",
+    "dues à des nématodes hématophages de l'intestin grêle",
+    "Ancylostoma duodenale",
+    "Necator americanus",
+    "sont dues à des protozoaires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Deux nématodes hématophages du grêle.",
+   "Définis les ankylostomoses."
+  ],
+  [
+   "m",
+   "La gravité des ankylostomoses tient :",
+   [
+    "au caractère hématophage des vers adultes",
+    "une forte charge parasitaire entraîne une anémie",
+    "cette anémie est ferriprive",
+    "elle peut être grave, surtout chez l'enfant et la femme",
+    "à l'obstruction intestinale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ils sucent le sang : anémie ferriprive.",
+   "Pourquoi les ankylostomoses sont-elles graves ?"
+  ],
+  [
+   "m",
+   "Distinguer A. duodenale de N. americanus :",
+   [
+    "par la capsule buccale",
+    "A. duodenale : 2 paires de crochets",
+    "N. americanus : des lames tranchantes",
+    "les œufs des deux espèces sont semblables",
+    "par la taille des œufs"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La bouche les sépare, pas les œufs.",
+   "Comment distinguer A. duodenale de N. americanus ?"
+  ],
+  [
+   "m",
+   "L'œuf d'ankylostome :",
+   [
+    "ovalaire",
+    "coque mince, lisse et transparente",
+    "il contient des blastomères",
+    "il mesure 60-70 × 40 µm",
+    "il a une coque externe mamelonnée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Coque mince et blastomères.",
+   "Décris l'œuf d'ankylostome."
+  ],
+  [
+   "m",
+   "La contamination par les ankylostomes :",
+   [
+    "par la pénétration transcutanée des larves L3",
+    "lors de la marche pieds nus sur un sol boueux",
+    "aussi par ingestion de larves",
+    "d'où l'intérêt du port de chaussures",
+    "par piqûre d'insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Par la peau des pieds nus.",
+   "Comment se contamine-t-on par les ankylostomes ?"
+  ],
+  [
+   "m",
+   "Le cycle des ankylostomes :",
+   [
+    "œufs émis dans les selles",
+    "éclosion dans un sol chaud et humide : larve L1 rhabditoïde",
+    "puis L2, puis L3 strongyloïde enkystée, infestante",
+    "après pénétration : migration cœur-poumon puis maturation dans le grêle",
+    "le cycle se fait entièrement dans l'intestin"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Du sol à l'intestin, par le poumon.",
+   "Décris le cycle des ankylostomes."
+  ],
+  [
+   "m",
+   "Les circonstances cliniques évocatrices d'ankylostomose :",
+   [
+    "la phase d'invasion : dermatite papulo-prurigineuse, la gourme des mineurs",
+    "puis toux et dysphonie : le catarrhe des gourmes",
+    "la phase d'état : duodénite douloureuse",
+    "une anémie ferriprive inexpliquée",
+    "un prurit anal nocturne"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dermatite, toux, puis anémie.",
+   "Cite deux circonstances cliniques évocatrices d'ankylostomose."
+  ],
+  [
+   "m",
+   "Les anomalies biologiques de l'ankylostomose :",
+   [
+    "une hyperéosinophilie importante",
+    "avec un pic vers le 3e mois",
+    "une anémie microcytaire hypochrome ferriprive",
+    "une hypoalbuminémie",
+    "une hyperleucocytose à neutrophiles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Éosinophilie puis anémie ferriprive.",
+   "Quelles anomalies biologiques non spécifiques accompagnent l'ankylostomose ?"
+  ],
+  [
+   "m",
+   "Le diagnostic parasitologique de l'ankylostomose :",
+   [
+    "selles fraîches, 3 prélèvements",
+    "examen macroscopique puis examen direct",
+    "concentration par Ritchie ou Bailenger",
+    "numération des œufs par la technique de Kato",
+    "hémoculture"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Coproscopie répétée, concentrée, et numération.",
+   "Décris les étapes du diagnostic parasitologique de l'ankylostomose."
+  ],
+  [
+   "m",
+   "Larves d'ankylostome et d'anguillule dans les selles :",
+   [
+    "les larves d'anguillule sont plus fines",
+    "elles ont une extrémité postérieure tronquée",
+    "elles se voient directement dans les selles fraîches",
+    "les larves d'ankylostome n'apparaissent qu'après plusieurs jours dans des selles anciennes",
+    "elles sont impossibles à distinguer"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Anguillule : larves d'emblée dans les selles fraîches.",
+   "Comment différencier les larves d'ankylostome et d'anguillule dans les selles ?"
+  ],
+  [
+   "m",
+   "Le traitement des ankylostomoses :",
+   [
+    "l'albendazole 400 mg en prise unique",
+    "répétée 3 jours pour une efficacité de 100 %",
+    "ou le mébendazole",
+    "avec une supplémentation en fer",
+    "le métronidazole"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Benzimidazolé + fer.",
+   "Quel est le traitement des ankylostomoses ?"
+  ],
+  [
+   "m",
+   "La prévention des ankylostomoses :",
+   [
+    "le port de chaussures sur sol boueux",
+    "la lutte contre le péril fécal : latrines",
+    "pas d'engrais humains dans les cultures",
+    "au niveau collectif, le traitement de masse des populations exposées",
+    "la vaccination"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chaussures et latrines.",
+   "Cite deux moyens de prévention des ankylostomoses."
+  ],
+  [
+   "m",
+   "L'ankylostomose :",
+   [
+    "est due à deux nématodes hématophages strictement humains",
+    "ce sont Ancylostoma duodenale et Necator americanus",
+    "ils siègent dans l'intestin grêle de l'homme",
+    "c'est la 4e infection parasitaire dans le monde, après le paludisme, la bilharziose et l'ascaridiose",
+    "est due à un protozoaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle fait partie des géohelminthiases, classées parmi les maladies tropicales négligées de l'OMS."
+  ],
+  [
+   "m",
+   "Classification des ankylostomes :",
+   [
+    "phylum des Nematoda",
+    "classe des Secernentea",
+    "ordre des Strongylida",
+    "famille des Ancylostomidae",
+    "phylum des Plathelminthes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ancylostoma duodenale appartient à la sous-famille des Ancylostominae, Necator americanus à celle des Bunostominae."
+  ],
+  [
+   "m",
+   "Le ver adulte d'ankylostome :",
+   [
+    "ce sont de petits vers cylindriques, blanchâtres ou rouge-brun",
+    "la femelle mesure 10 à 18 mm, le mâle 8 à 11 mm",
+    "son œsophage est de type strongyloïde, à un seul renflement",
+    "deux paires de glandes sécrètent un liquide hémolytique et anticoagulant",
+    "il mesure plusieurs centimètres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ce liquide anticoagulant explique que la morsure continue de saigner après le départ du ver."
+  ],
+  [
+   "m",
+   "La capsule buccale des ankylostomes :",
+   [
+    "Ancylostoma duodenale possède deux paires de crochets",
+    "Necator americanus possède deux lames tranchantes ventrales et deux dorsales",
+    "elle sert à s'accrocher aux villosités du duodénum et du jéjunum",
+    "c'est un critère de distinction entre les deux espèces",
+    "les deux espèces ont la même capsule buccale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Crochets pour Ancylostoma, lames tranchantes pour Necator : le détail qui les sépare."
+  ],
+  [
+   "m",
+   "Les œufs d'ankylostome :",
+   [
+    "mesurent environ 60 µm de long sur 40 µm de large",
+    "sont clairs, à coque mince, lisse et transparente",
+    "ils sont segmentés en petites cellules appelées blastomères",
+    "celui d'Ancylostoma duodenale en contient 4, celui de Necator americanus 8",
+    "ils sont embryonnés à la ponte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les ankylostomes sont ovipares et les œufs ne sont pas embryonnés à la ponte."
+  ],
+  [
+   "m",
+   "L'habitat et la nutrition des ankylostomes :",
+   [
+    "Ancylostoma duodenale vit dans le duodénum, Necator americanus dans le jéjunum",
+    "ils s'accrochent par leur capsule buccale aux villosités",
+    "l'œsophage se contracte plus de 100 fois par minute et joue un rôle de pompe aspirante",
+    "ils se nourrissent essentiellement de débris épithéliaux et assimilent peu le sang",
+    "ils assimilent tout le sang qu'ils aspirent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le sang est rejeté par l'anus 2 à 3 minutes plus tard : seule une petite quantité est assimilée."
+  ],
+  [
+   "m",
+   "La spoliation sanguine des ankylostomes :",
+   [
+    "Ancylostoma assimile 0,05 à 0,2 ml de sang par jour et par ver",
+    "Necator en assimile 0,01 à 0,02 ml",
+    "les vers se déplacent plusieurs fois par jour, laissant des zones érodées saignantes",
+    "les pertes journalières sont 4 à 5 fois plus importantes que la quantité de sang ingérée",
+    "c'est le sang ingéré par le ver qui fait l'anémie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est la fuite hémorragique post-prandiale, et non l'ingestion, qui est la vraie responsable de l'anémie."
+  ],
+  [
+   "m",
+   "La longévité des ankylostomes :",
+   [
+    "Ancylostoma duodenale vit en moyenne 4 à 5 ans",
+    "Necator americanus vit 10 à 15 ans",
+    "l'anémie apparaît, dans les infestations massives, après 3 semaines à 1 mois de parasitisme",
+    "les zones muqueuses lysées régénèrent en quelques jours",
+    "ils ne vivent que quelques semaines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une infestation de Necator peut donc saigner pendant plus de dix ans si elle n'est pas traitée."
+  ],
+  [
+   "m",
+   "Le cycle des ankylostomes dans le milieu extérieur :",
+   [
+    "les œufs s'embryonnent si la température est entre 25 et 30 °C, avec une bonne humidité et un sol ombragé",
+    "ils donnent en 24 heures des larves rhabditoïdes L1, à deux renflements œsophagiens",
+    "celles-ci muent en 24 h en larves strongyloïdes L2, à renflement unique",
+    "5 à 10 jours plus tard apparaît la larve strongyloïde enkystée, forme infestante",
+    "la forme infestante est l'œuf embryonné"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les larves survivent 2 à 6 mois dans le sol et plus de 18 mois dans l'eau sans se nourrir."
+  ],
+  [
+   "m",
+   "La pénétration et la migration des larves d'ankylostome :",
+   [
+    "la larve strongyloïde enkystée traverse les téguments par voie transcutanée",
+    "la pénétration se fait généralement au niveau des espaces interdigitaux plantaires",
+    "elle est véhiculée vers le cœur droit, les poumons puis les bronchioles",
+    "après une dernière mue dans l'intestin, elle devient adulte",
+    "la contamination se fait par ingestion"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est le cycle de Loos : la peau, le poumon, puis l'intestin. Marcher pieds nus suffit à s'infester."
+  ],
+  [
+   "m",
+   "La phase de migration larvaire de l'ankylostomose :",
+   [
+    "elle est habituellement discrète",
+    "elle donne des manifestations cutanées à la pénétration : prurit, érythème maculo-papuleux",
+    "elle donne un catarrhe des gourmes par irritation des voies aéro-digestives",
+    "celui-ci associe toux, dysphagie et sialorrhée",
+    "elle est toujours bruyante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le catarrhe des gourmes est le nom traditionnel du passage pulmonaire de l'ankylostome."
+  ],
+  [
+   "m",
+   "La phase d'état de l'ankylostomose :",
+   [
+    "elle comporte une duodénite : épigastralgies post-prandiales, nausées, vomissements, anorexie",
+    "la diarrhée faite de selles liquides, parfois glaireuses, n'est jamais sanglante",
+    "le syndrome anémique s'installe progressivement",
+    "il associe pâleur des muqueuses, souffle cardiaque, dyspnée d'effort et cardiomégalie",
+    "la diarrhée est typiquement sanglante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Des selles sanglantes feraient évoquer l'amibiase ou la trichocéphalose, non l'ankylostomose."
+  ],
+  [
+   "m",
+   "Les modifications biologiques de l'ankylostomose :",
+   [
+    "une anémie ferriprive, parfois discrète",
+    "une hyperéosinophilie sanguine à 30-40 %, surtout à la phase de migration larvaire",
+    "une hypoprotidémie portant surtout sur l'albumine",
+    "l'anémie est le reflet de la spoliation sanguine",
+    "une polyglobulie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Anémie ferriprive et hyperéosinophilie : les deux signes clés du bilan."
+  ],
+  [
+   "m",
+   "La longévité des ankylostomes et le délai de l'anémie :",
+   [
+    "les œufs apparaissent dans les selles 40 jours après le début de l'infestation",
+    "les femelles d'Ancylostoma pondent 15 000 à 20 000 œufs par jour",
+    "celles de Necator en pondent 5 000 à 10 000",
+    "les œufs sont très sensibles à la dessiccation",
+    "les œufs apparaissent dès le lendemain de l'infestation"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le délai de 40 jours explique les examens négatifs faits trop tôt après un séjour."
+  ],
+  [
+   "m",
+   "La coproculture parasitaire dans l'ankylostomose :",
+   [
+    "elle se fait sur charbon végétal, en tube à essai ou en boîte de Petri",
+    "elle donne des larves rhabditoïdes L1 en 24 heures",
+    "puis des larves strongyloïdes enkystées L3 quelques jours après",
+    "elle permet le diagnostic d'espèce avec certitude",
+    "elle ne sert à rien"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle permet de distinguer les larves de N. americanus, d'A. duodenale et de Strongyloides stercoralis."
+  ],
+  [
+   "m",
+   "La technique de Kato-Katz dans l'ankylostomose :",
+   [
+    "elle permet la numération parasitaire",
+    "l'infestation est déclarée légère en dessous de 2000 œufs par gramme de selles",
+    "elle fait partie des techniques utilisées en cas de parasitémie faible",
+    "les techniques de Willis et de Bailenger peuvent aussi être utilisées",
+    "elle ne permet aucune quantification"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Compter les œufs, c'est mesurer la charge parasitaire, donc le risque d'anémie."
+  ],
+  [
+   "m",
+   "La sérologie dans l'ankylostomose :",
+   [
+    "des anticorps des classes IgG, IgM, IgA et IgE apparaissent au cours de l'infection",
+    "ils peuvent être détectés par immunofluorescence indirecte, ELISA ou immunoblot",
+    "l'absence de standardisation de l'antigène en limite l'usage",
+    "les nombreuses réactions croisées avec les autres helminthes la limitent également",
+    "c'est l'examen de référence"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'examen de référence reste la mise en évidence des œufs dans les selles."
+  ],
+  [
+   "m",
+   "Le traitement de l'ankylostomose :",
+   [
+    "il a pour objectif de détruire les parasites et de corriger l'anémie",
+    "le pamoate de pyrantel s'administre à 10 mg/kg pendant 2 jours successifs",
+    "la dose peut être augmentée en cas de charge parasitaire élevée",
+    "la correction de l'anémie fait partie intégrante du traitement",
+    "il suffit de corriger l'anémie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Traiter l'anémie sans tuer les vers, c'est remplir un seau percé."
+  ]
+ ]
+}

@@ -1,1 +1,565 @@
-{"chap": "parasito-12", "src": "Anguillulose (Pr K. Sylla)", "obj": ["Définir l'anguillulose et décrire la morphologie de Strongyloides stercoralis", "Décrire le cycle biologique de Strongyloides stercoralis", "Énumérer 2 circonstances cliniques évoquant une anguillulose", "Décrire les étapes du diagnostic parasitologique", "Citer 2 molécules avec leurs indications, 3 mesures de prévention collective et 3 individuelles"], "cards": [["m", "L'anguillulose :", ["est une helminthose", "due à un nématode, Strongyloides stercoralis", "c'est la maladie du mineur ou du briquetier", "elle évolue sur un mode chronique par auto-infestation", "est due à un protozoaire"], [0, 1, 2, 3], "Strongyloides stercoralis, l'anguillule.", "Définis l'anguillulose."], ["m", "La femelle parthénogénétique de Strongyloides stercoralis :", ["petit ver cylindrique de 2 à 3 mm", "enchâssée dans la muqueuse duodéno-jéjunale", "elle se reproduit sans mâle", "elle pond des œufs qui éclosent sur place en larves rhabditoïdes", "mesure 20 cm"], [0, 1, 2, 3], "Parthénogénétique : pas besoin de mâle.", "Décris la femelle parthénogénétique de Strongyloides stercoralis."], ["m", "La contamination par l'anguillule :", ["par pénétration transcutanée des larves L3 strongyloïdes", "lors de la marche pieds nus sur sol humide", "par auto-infestation endogène", "par auto-infestation exogène, à la marge anale", "par piqûre d'insecte"], [0, 1, 2, 3], "Peau, puis auto-infestation.", "Comment se contamine-t-on par l'anguillule ?"], ["m", "Les 3 cycles de Strongyloides stercoralis :", ["le cycle externe long, sexué, avec adultes libres stercoraires", "il demande chaleur au-delà de 25 °C et humidité", "le cycle externe court, asexué", "le cycle interne d'auto-infestation", "un cycle passant par un hôte intermédiaire"], [0, 1, 2, 3], "Long, court, et auto-infestation.", "Cite les 3 cycles de Strongyloides stercoralis."], ["m", "La conséquence du cycle d'auto-infestation :", ["la pérennisation de l'anguillulose pendant toute la vie", "même hors de la zone d'endémie", "le risque d'anguillulose maligne", "en cas d'immunodépression", "la guérison spontanée en quelques semaines"], [0, 1, 2, 3], "Une parasitose qui dure des décennies.", "Quelle est la conséquence du cycle d'auto-infestation ?"], ["m", "Les circonstances cliniques évocatrices d'anguillulose :", ["la larva currens", "éruption serpigineuse prurigineuse à progression rapide", "des troubles digestifs : épigastralgies", "une alternance diarrhée-constipation", "un prurit anal nocturne isolé"], [0, 1, 2, 3], "Larva currens et troubles digestifs.", "Cite 2 circonstances cliniques évocatrices d'anguillulose."], ["m", "L'anguillulose maligne :", ["est une dissémination massive des larves", "chez l'immunodéprimé : corticothérapie, HTLV-1, VIH", "aggravation digestive", "septicémies à bacilles Gram négatif, atteinte pulmonaire et neurologique", "survient chez l'immunocompétent"], [0, 1, 2, 3], "Dissémination larvaire : pronostic grave.", "Qu'est-ce que l'anguillulose maligne ?"], ["m", "L'anomalie biologique évocatrice d'anguillulose :", ["une hyperéosinophilie très élevée", "évoluant en dents de scie", "du fait des cycles d'auto-infestation", "elle doit faire chercher le parasite dans les selles", "une anémie microcytaire isolée"], [0, 1, 2, 3], "L'éosinophilie en dents de scie.", "Quelle anomalie biologique évoque une anguillulose ?"], ["m", "Le diagnostic parasitologique de l'anguillulose :", ["selles émises au laboratoire", "3 prélèvements à 5 jours d'intervalle", "examen direct à l'état frais, à la recherche des larves mobiles", "méthode de Baermann, par migration des larves", "recherche des œufs dans les urines"], [0, 1, 2, 3], "Larves, pas œufs ; Baermann et prélèvements répétés.", "Décris les étapes du diagnostic parasitologique de l'anguillulose."], ["m", "Le traitement de l'anguillulose :", ["l'ivermectine 200 µg/kg en prise unique", "renouvelée, c'est le traitement de choix", "des cures répétées dans les formes compliquées", "l'albendazole est une alternative", "le métronidazole"], [0, 1, 2, 3], "Ivermectine, répétée.", "Quel est le traitement de l'anguillulose ?"], ["m", "Traiter une anguillulose avant une corticothérapie :", ["la corticothérapie favorise l'anguillulose maligne", "on déparasite par ivermectine avant de commencer", "surtout chez un sujet venant d'une zone d'endémie", "c'est une précaution systématique", "la corticothérapie guérit l'anguillulose"], [0, 1, 2, 3], "Hors cours mais déductible : déparasiter avant les corticoïdes.", "Pourquoi traiter une anguillulose avant une corticothérapie ?"], ["m", "La prévention de l'anguillulose :", ["collectives : latrines et eau potable", "collectives : dépistage, traitement de masse, sensibilisation", "individuelles : port de chaussures", "individuelles : hygiène des mains et des aliments", "la vaccination"], [0, 1, 2, 3], "Péril fécal et protection des pieds.", "Cite 3 mesures de prévention collective et 3 individuelles de l'anguillulose."]]}
+{
+ "chap": "parasito-12",
+ "src": "Anguillulose (Pr K. Sylla) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 13 : nématodoses intestinales",
+ "obj": [
+  "Définir l'anguillulose et décrire la morphologie de Strongyloides stercoralis",
+  "Décrire le cycle biologique de Strongyloides stercoralis",
+  "Énumérer 2 circonstances cliniques évoquant une anguillulose",
+  "Décrire les étapes du diagnostic parasitologique",
+  "Citer 2 molécules avec leurs indications, 3 mesures de prévention collective et 3 individuelles"
+ ],
+ "cards": [
+  [
+   "m",
+   "L'anguillulose :",
+   [
+    "est une helminthose",
+    "due à un nématode, Strongyloides stercoralis",
+    "c'est la maladie du mineur ou du briquetier",
+    "elle évolue sur un mode chronique par auto-infestation",
+    "est due à un protozoaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Strongyloides stercoralis, l'anguillule.",
+   "Définis l'anguillulose."
+  ],
+  [
+   "m",
+   "La femelle parthénogénétique de Strongyloides stercoralis :",
+   [
+    "petit ver cylindrique de 2 à 3 mm",
+    "enchâssée dans la muqueuse duodéno-jéjunale",
+    "elle se reproduit sans mâle",
+    "elle pond des œufs qui éclosent sur place en larves rhabditoïdes",
+    "mesure 20 cm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Parthénogénétique : pas besoin de mâle.",
+   "Décris la femelle parthénogénétique de Strongyloides stercoralis."
+  ],
+  [
+   "m",
+   "La contamination par l'anguillule :",
+   [
+    "par pénétration transcutanée des larves L3 strongyloïdes",
+    "lors de la marche pieds nus sur sol humide",
+    "par auto-infestation endogène",
+    "par auto-infestation exogène, à la marge anale",
+    "par piqûre d'insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Peau, puis auto-infestation.",
+   "Comment se contamine-t-on par l'anguillule ?"
+  ],
+  [
+   "m",
+   "Les 3 cycles de Strongyloides stercoralis :",
+   [
+    "le cycle externe long, sexué, avec adultes libres stercoraires",
+    "il demande chaleur au-delà de 25 °C et humidité",
+    "le cycle externe court, asexué",
+    "le cycle interne d'auto-infestation",
+    "un cycle passant par un hôte intermédiaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Long, court, et auto-infestation.",
+   "Cite les 3 cycles de Strongyloides stercoralis."
+  ],
+  [
+   "m",
+   "La conséquence du cycle d'auto-infestation :",
+   [
+    "la pérennisation de l'anguillulose pendant toute la vie",
+    "même hors de la zone d'endémie",
+    "le risque d'anguillulose maligne",
+    "en cas d'immunodépression",
+    "la guérison spontanée en quelques semaines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une parasitose qui dure des décennies.",
+   "Quelle est la conséquence du cycle d'auto-infestation ?"
+  ],
+  [
+   "m",
+   "Les circonstances cliniques évocatrices d'anguillulose :",
+   [
+    "la larva currens",
+    "éruption serpigineuse prurigineuse à progression rapide",
+    "des troubles digestifs : épigastralgies",
+    "une alternance diarrhée-constipation",
+    "un prurit anal nocturne isolé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Larva currens et troubles digestifs.",
+   "Cite 2 circonstances cliniques évocatrices d'anguillulose."
+  ],
+  [
+   "m",
+   "L'anguillulose maligne :",
+   [
+    "est une dissémination massive des larves",
+    "chez l'immunodéprimé : corticothérapie, HTLV-1, VIH",
+    "aggravation digestive",
+    "septicémies à bacilles Gram négatif, atteinte pulmonaire et neurologique",
+    "survient chez l'immunocompétent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dissémination larvaire : pronostic grave.",
+   "Qu'est-ce que l'anguillulose maligne ?"
+  ],
+  [
+   "m",
+   "L'anomalie biologique évocatrice d'anguillulose :",
+   [
+    "une hyperéosinophilie très élevée",
+    "évoluant en dents de scie",
+    "du fait des cycles d'auto-infestation",
+    "elle doit faire chercher le parasite dans les selles",
+    "une anémie microcytaire isolée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'éosinophilie en dents de scie.",
+   "Quelle anomalie biologique évoque une anguillulose ?"
+  ],
+  [
+   "m",
+   "Le diagnostic parasitologique de l'anguillulose :",
+   [
+    "selles émises au laboratoire",
+    "3 prélèvements à 5 jours d'intervalle",
+    "examen direct à l'état frais, à la recherche des larves mobiles",
+    "méthode de Baermann, par migration des larves",
+    "recherche des œufs dans les urines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Larves, pas œufs ; Baermann et prélèvements répétés.",
+   "Décris les étapes du diagnostic parasitologique de l'anguillulose."
+  ],
+  [
+   "m",
+   "Le traitement de l'anguillulose :",
+   [
+    "l'ivermectine 200 µg/kg en prise unique",
+    "renouvelée, c'est le traitement de choix",
+    "des cures répétées dans les formes compliquées",
+    "l'albendazole est une alternative",
+    "le métronidazole"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ivermectine, répétée.",
+   "Quel est le traitement de l'anguillulose ?"
+  ],
+  [
+   "m",
+   "Traiter une anguillulose avant une corticothérapie :",
+   [
+    "la corticothérapie favorise l'anguillulose maligne",
+    "on déparasite par ivermectine avant de commencer",
+    "surtout chez un sujet venant d'une zone d'endémie",
+    "c'est une précaution systématique",
+    "la corticothérapie guérit l'anguillulose"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Hors cours mais déductible : déparasiter avant les corticoïdes.",
+   "Pourquoi traiter une anguillulose avant une corticothérapie ?"
+  ],
+  [
+   "m",
+   "La prévention de l'anguillulose :",
+   [
+    "collectives : latrines et eau potable",
+    "collectives : dépistage, traitement de masse, sensibilisation",
+    "individuelles : port de chaussures",
+    "individuelles : hygiène des mains et des aliments",
+    "la vaccination"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Péril fécal et protection des pieds.",
+   "Cite 3 mesures de prévention collective et 3 individuelles de l'anguillulose."
+  ],
+  [
+   "m",
+   "L'anguillulose, définition et agents :",
+   [
+    "est due au ver rond Strongyloides stercoralis",
+    "plus rarement à Strongyloides fuelleborni, parasite du singe",
+    "c'est une géohelminthiase du groupe des maladies tropicales négligées",
+    "l'OMS estime à 30 à 100 millions le nombre de personnes infectées dans le monde",
+    "est due à un protozoaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle sévit surtout dans les régions tropicales et subtropicales, mais existe aussi en climat tempéré."
+  ],
+  [
+   "m",
+   "L'intérêt de l'anguillulose :",
+   [
+    "elle est souvent bénigne",
+    "elle peut évoluer vers une forme sévère, fulminante et mortelle",
+    "cette forme résulte d'une dissémination larvaire dans de nombreux viscères",
+    "elle survient à la faveur d'une immunodépression, notamment une infection par le VIH",
+    "elle est toujours bénigne"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La forme maligne s'observe surtout chez les patients sous corticothérapie au long cours."
+  ],
+  [
+   "m",
+   "Taxonomie de Strongyloides stercoralis :",
+   [
+    "phylum des Nematoda",
+    "classe des Secernentea",
+    "ordre des Rhabditida",
+    "famille des Strongyloididae",
+    "phylum des Plathelminthes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est un nématode, comme l'ascaris et l'ankylostome."
+  ],
+  [
+   "m",
+   "L'anguillulose, pourquoi elle compte :",
+   [
+    "est un petit ver cylindrique, mince et transparent",
+    "mesure 2,5 mm de long sur 30 µm de diamètre",
+    "son œsophage est de type strongyloïde, à un seul renflement",
+    "sa partie postérieure est courte et pointue",
+    "mesure plusieurs centimètres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Parthénogénétique veut dire qu'elle pond sans mâle : c'est une particularité du parasite chez l'homme."
+  ],
+  [
+   "m",
+   "Les larves de Strongyloides stercoralis :",
+   [
+    "la larve rhabditoïde mesure 300 µm de long, avec un œsophage à deux renflements",
+    "son extrémité postérieure est effilée et conique",
+    "la larve strongyloïde est filiforme et mesure 500 µm de long",
+    "son extrémité postérieure est étroite et terminée par deux pointes",
+    "les deux larves ont le même œsophage"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Deux renflements pour la rhabditoïde, un seul pour la strongyloïde : c'est ce qui les distingue au microscope."
+  ],
+  [
+   "m",
+   "L'œuf de Strongyloides stercoralis :",
+   [
+    "n'est habituellement pas retrouvé dans les selles",
+    "l'éclosion ayant lieu très rapidement dans l'intestin",
+    "il mesure 50 à 55 µm de diamètre",
+    "ce sont les larves, et non les œufs, que l'on cherche dans les selles",
+    "on le retrouve facilement dans les selles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est la grande différence avec l'ankylostome, dont on cherche les œufs."
+  ],
+  [
+   "m",
+   "L'habitat de Strongyloides stercoralis :",
+   [
+    "les femelles parthénogénétiques vivent dans le duodénum, ancrées dans la muqueuse",
+    "elles ne sont pas hématophages",
+    "en cas d'infestation massive, elles peuvent déborder jusqu'à l'iléon",
+    "elles peuvent coloniser le foie, les reins, les poumons et le cœur",
+    "elles sont hématophages"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Contrairement à l'ankylostome, l'anguillule ne suce pas le sang : sa pathogénie est inflammatoire et mécanique."
+  ],
+  [
+   "m",
+   "Les réservoirs de l'anguillulose :",
+   [
+    "l'homme malade est le principal réservoir",
+    "le chien, le chat et le singe sont des réservoirs secondaires",
+    "il n'existe pas d'immunité naturelle",
+    "les immunodéprimés sont plus sensibles",
+    "l'homme n'est pas réservoir"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pour Strongyloides fuelleborni, ce sont les primates qui constituent le réservoir."
+  ],
+  [
+   "m",
+   "Les modes de contamination de l'anguillulose :",
+   [
+    "la voie transcutanée, lors de la marche pieds nus dans la boue contaminée",
+    "les larves strongyloïdes infestantes pénètrent par la peau",
+    "l'auto-infestation",
+    "la voie orale, beaucoup plus rare, par ingestion d'eau ou de crudités",
+    "la piqûre d'un insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La marche pieds nus est le mode principal, comme pour l'ankylostomose."
+  ],
+  [
+   "m",
+   "Le cycle de l'anguillulose chez l'homme :",
+   [
+    "les larves strongyloïdes L3 pénètrent par voie transcutanée",
+    "elles migrent par les vaisseaux jusqu'au cœur droit puis aux poumons",
+    "elles remontent l'arbre bronchique et sont dégluties au carrefour aéro-digestif",
+    "elles gagnent le duodénum et se transforment en femelles parthénogénétiques",
+    "le cycle se déroule entièrement dans l'intestin"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La ponte commence un mois environ après l'infestation ; les œufs éclosent vite et donnent des larves rhabditoïdes L1."
+  ],
+  [
+   "m",
+   "Le cycle extérieur indirect, ou cycle sexué long, de l'anguillulose :",
+   [
+    "les larves rhabditoïdes sont émises avec les selles",
+    "si les conditions sont optimales, elles deviennent des adultes libres mâles et femelles, dits stercoraires",
+    "ceux-ci s'accouplent et la femelle pond dans le sol",
+    "les œufs éclosent et libèrent des larves rhabditoïdes L2, qui deviennent des larves strongyloïdes L3",
+    "ce cycle ne comporte pas de stade adulte libre"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il lui faut une température supérieure à 25 °C, une bonne humidité et un sol riche en matières organiques."
+  ],
+  [
+   "m",
+   "Le cycle extérieur direct, ou cycle asexué court, de l'anguillulose :",
+   [
+    "survient quand les conditions du milieu extérieur ne sont pas favorables",
+    "les larves rhabditoïdes se transforment directement en larves strongyloïdes infestantes L3",
+    "cela se fait par deux mues, en 48 heures environ",
+    "le stade adulte stercoraire est éliminé",
+    "il nécessite un accouplement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le parasite s'adapte : milieu favorable, il se reproduit ; milieu hostile, il va au plus court."
+  ],
+  [
+   "m",
+   "Le cycle interne, ou cycle d'auto-réinfestation endogène :",
+   [
+    "les larves rhabditoïdes ne sortent pas dans le milieu extérieur",
+    "elles se transforment directement dans l'intestin en larves strongyloïdes infestantes",
+    "ce cycle explique la longévité de la maladie",
+    "il explique qu'un voyageur puisse faire une anguillulose 15 à 20 ans après son retour",
+    "ce cycle n'existe pas"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est l'auto-infestation endogène, démontrée par Faust en 1936 : l'infestation s'entretient toute seule."
+  ],
+  [
+   "m",
+   "La clinique de l'anguillulose :",
+   [
+    "la phase d'infestation donne un prurit et une éruption papulo-érythémateuse",
+    "la phase de migration larvaire donne toux, dyspnée et parfois expectorations",
+    "la phase d'état est dominée par la diarrhée et des crises abdominales douloureuses de 2 à 3 jours",
+    "les signes cutanés comportent la larva currens, dermite linéaire rampante et serpigineuse",
+    "il n'y a jamais de signe cutané"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La larva currens, qui progresse rapidement sous la peau, est très évocatrice de l'anguillulose."
+  ],
+  [
+   "m",
+   "L'hyperéosinophilie de l'anguillulose :",
+   [
+    "elle peut atteindre 70 %",
+    "elle évolue en dents de scie",
+    "chaque cycle endogène entraîne un rebond",
+    "cette évolution est évocatrice du diagnostic",
+    "elle est absente"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'éosinophilie en dents de scie est la traduction biologique du cycle d'auto-infestation."
+  ],
+  [
+   "m",
+   "La méthode de Baermann :",
+   [
+    "est la technique d'extraction de référence dans l'anguillulose",
+    "elle est basée sur le thermotropisme et l'hydrotropisme des larves",
+    "attirées par l'eau tiède, les larves mobiles se concentrent dans un petit volume d'eau",
+    "elle permet l'extraction des larves rhabditoïdes vivantes à partir des selles",
+    "elle met en évidence les œufs"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle ne détecte que des larves vivantes : les selles doivent être fraîches."
+  ],
+  [
+   "m",
+   "Les prélèvements et le diagnostic de l'anguillulose :",
+   [
+    "l'examen parasitologique des selles est l'étape indispensable",
+    "les larves peuvent être cherchées dans le liquide d'aspiration duodénale",
+    "chez l'immunodéprimé, dans le liquide de lavage broncho-alvéolaire",
+    "la coproculture sur boîte de Petri à 37 °C est une autre technique d'extraction",
+    "le diagnostic repose sur la sérologie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le sérodiagnostic est d'interprétation difficile : nombreuses réactions croisées avec les autres verminoses."
+  ],
+  [
+   "m",
+   "Taxonomie de Strongyloides stercoralis, rappel :",
+   [
+    "il repose sur l'ivermectine, nouvelle référence antiparasitaire",
+    "l'albendazole, dérivé benzimidazolé, peut aussi être utilisé",
+    "le but est d'éliminer le parasite de l'organisme",
+    "l'ivermectine est commercialisée sous les noms de Mectizan et Stromectol",
+    "aucun traitement n'est efficace"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il faut traiter avant toute corticothérapie chez un sujet venant de zone d'endémie : sinon, c'est l'anguillulose maligne."
+  ]
+ ]
+}

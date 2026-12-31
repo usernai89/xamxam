@@ -1,0 +1,210 @@
+{
+ "chap": "parasito-8",
+ "src": "Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 13 : nématodoses intestinales",
+ "obj": [
+  "Définir l'oxyurose et décrire son agent",
+  "Connaître son cycle biologique",
+  "Poser un diagnostic clinique et biologique",
+  "Planifier le traitement et la prévention"
+ ],
+ "cards": [
+  [
+   "m",
+   "L'oxyurose :",
+   [
+    "est encore appelée entérobiose",
+    "est due à Enterobius vermicularis",
+    "c'est une helminthiase intestinale due à un nématode",
+    "c'est une maladie cosmopolite touchant surtout les enfants",
+    "est due à un protozoaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Son diagnostic nécessite une technique coprologique spéciale, le scotch-test."
+  ],
+  [
+   "m",
+   "Le ver adulte d'Enterobius vermicularis :",
+   [
+    "est un ver rond blanc, visible à l'œil nu",
+    "le mâle mesure 2 à 5 mm, avec une extrémité postérieure recourbée ventralement",
+    "la femelle mesure 9 à 13 mm, avec une extrémité postérieure rectiligne, effilée et pointue",
+    "son œsophage est musculeux avec un bulbe postérieur caractéristique",
+    "il mesure plusieurs centimètres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le bulbe œsophagien postérieur est le signe morphologique du genre."
+  ],
+  [
+   "m",
+   "L'œuf d'Enterobius vermicularis :",
+   [
+    "est ovalaire et asymétrique, avec une face convexe et une face plane",
+    "mesure 50 à 60 µm sur 30 µm de large",
+    "sa coque est épaisse, lisse, transparente et réfringente",
+    "sa face externe albumineuse lui permet d'adhérer à la peau ou à la muqueuse",
+    "est parfaitement sphérique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'embryon est d'abord gyriniforme, puis devient vermiforme quand l'œuf est infestant."
+  ],
+  [
+   "m",
+   "L'habitat de l'oxyure :",
+   [
+    "les adultes jeunes vivent d'abord dans l'iléon",
+    "ils migrent ensuite vers le gros intestin, le cæcum et l'appendice",
+    "les femelles gravides gagnent le rectum et restent près de l'orifice anal",
+    "la femelle peut vivre 4 à 8 semaines, le mâle meurt souvent après la fécondation",
+    "le ver vit dans l'estomac"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le parasite se nourrit de débris alimentaires et n'est qu'exceptionnellement hématophage."
+  ],
+  [
+   "m",
+   "Les modes de contamination par l'oxyure :",
+   [
+    "l'hétéro-infestation directe, par les mains sales",
+    "l'hétéro-infestation indirecte, par les objets souillés, l'eau, les aliments ou les mouches",
+    "l'auto-infestation : le grattage anal colle les œufs aux ongles, portés ensuite à la bouche",
+    "l'inhalation d'œufs véhiculés par la poussière, du fait de leur légèreté",
+    "la piqûre d'un insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La rétro-infestation existe aussi : les larves éclosent à la marge anale et remontent vers le cæcum."
+  ],
+  [
+   "m",
+   "La rétro-infestation dans l'oxyurose :",
+   [
+    "est une auto-infestation par voie rétrograde",
+    "les larves éclosent au niveau de la marge anale",
+    "elles migrent activement vers le cæcum",
+    "elle explique la ténacité et les rechutes fréquentes malgré un traitement efficace",
+    "elle n'existe pas"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est pourquoi il faut renouveler la cure 15 à 21 jours plus tard."
+  ],
+  [
+   "m",
+   "Le cycle d'Enterobius vermicularis :",
+   [
+    "les œufs éclosent dans l'estomac et libèrent des larves rhabditoïdes",
+    "après trois mues, les larves deviennent adultes en 15 à 40 jours",
+    "l'accouplement a lieu dans la région cæco-appendiculaire",
+    "la femelle gravide gagne le rectum durant la nuit et franchit activement le sphincter anal",
+    "la ponte a lieu dans l'intestin grêle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle pond environ 10 000 œufs en 20 minutes à l'air libre, puis meurt le plus souvent."
+  ],
+  [
+   "m",
+   "La maturation de l'œuf d'oxyure :",
+   [
+    "les œufs pondus contiennent un embryon gyriniforme",
+    "ils deviennent matures en 6 heures à 37 °C en présence d'oxygène",
+    "ils contiennent alors un embryon vermiforme et sont infestants",
+    "la durée moyenne du cycle est de 15 à 45 jours",
+    "les œufs mettent plusieurs semaines à devenir infestants"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Six heures seulement : c'est ce qui explique les recontaminations familiales si rapides."
+  ],
+  [
+   "m",
+   "La clinique de l'oxyurose :",
+   [
+    "le prurit anal est le symptôme typique, surtout important la nuit",
+    "on observe une inflammation de la marge anale piquetée de petits points rouges, les morsures des femelles",
+    "elle peut donner des troubles du comportement : irritabilité, agitation nocturne",
+    "chez la fillette, une localisation génitale donne une vulvo-vaginite avec prurit et leucorrhées",
+    "elle est toujours bruyante dès la première infestation"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle passe le plus souvent inaperçue lors de la première infestation."
+  ],
+  [
+   "m",
+   "Le diagnostic de l'oxyurose par le scotch-test :",
+   [
+    "il met en évidence les œufs au niveau de la marge anale",
+    "c'est la technique de la cellophane adhésive de Graham",
+    "il se fait le matin, avant toute toilette et toute défécation",
+    "la bande est déposée sur une lame et examinée au microscope",
+    "il se pratique le soir après la toilette"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'examen des selles peut aussi montrer des vers adultes blancs et mobiles."
+  ],
+  [
+   "m",
+   "Le traitement de l'oxyurose :",
+   [
+    "le pamoate de pyrantel, l'albendazole, le flubendazole ou le mébendazole sont utilisés",
+    "l'albendazole s'administre à 400 mg en prise unique chez l'adulte",
+    "il est impératif de renouveler la cure 15 à 21 jours plus tard",
+    "ce renouvellement prévient la réinfestation par voie rétrograde et l'auto-infestation",
+    "une cure unique suffit toujours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il faut aussi traiter l'entourage et laver la literie : sans cela, la famille se recontamine."
+  ]
+ ]
+}

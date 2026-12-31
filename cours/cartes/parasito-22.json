@@ -1,1 +1,774 @@
-{"chap": "parasito-22", "src": "Amibiase (entamœbose) (Pr K. Sylla)", "obj": ["Définir l'entamœbose et décrire les aspects morphologiques d'Entamoeba histolytica", "Décrire le cycle biologique d'Entamoeba histolytica", "Citer au moins 3 circonstances cliniques évoquant une entamœbose", "Décrire les étapes du diagnostic parasitologique", "Citer 4 molécules avec leurs indications et les mesures préventives"], "cards": [["m", "L'amibiase (entamœbose) :", ["est l'état d'un organisme qui héberge Entamoeba histolytica", "avec ou sans manifestations cliniques", "c'est la 3e parasitose mortelle dans le monde", "elle sévit surtout en zone tropicale, liée au péril fécal", "elle est toujours symptomatique"], [0, 1, 2, 3], "Porteur sain ou malade : c'est la même définition.", "Définis l'amibiase (entamœbose)."], ["m", "La forme végétative pathogène (histolytica) :", ["mesure 20 à 40 µm", "elle est hématophage : hématies phagocytées dans l'endoplasme", "noyau à chromatine périphérique fine et caryosome central", "elle est très mobile, par pseudopodes", "elle ne contient jamais d'hématies"], [0, 1, 2, 3], "Hématophage et très mobile.", "Décris la forme végétative pathogène (histolytica) d'Entamoeba histolytica."], ["m", "La forme non pathogène (minuta ou dispar) :", ["est plus petite, 12 à 25 µm", "elle ne contient pas d'hématies", "elle se nourrit de bactéries et de débris", "elle est peu mobile et commensale de la surface de la muqueuse", "elle est hématophage"], [0, 1, 2, 3], "Commensale, non hématophage.", "Décris la forme non pathogène (minuta ou dispar) d'Entamoeba histolytica."], ["m", "Le kyste d'Entamoeba histolytica :", ["sphérique, de 10 à 15 µm", "à coque épaisse", "4 noyaux à maturité", "un chromidium en bâtonnet ; c'est la forme de résistance et de contamination", "il a 8 noyaux"], [0, 1, 2, 3], "4 noyaux : la forme qui contamine.", "Décris le kyste d'Entamoeba histolytica."], ["m", "La contamination par l'amibe :", ["par voie oro-fécale", "ingestion de kystes par les mains sales", "par l'eau ou les aliments souillés, les mouches jouant un rôle", "aussi par voie sexuelle oro-anale", "par piqûre d'insecte"], [0, 1, 2, 3], "Péril fécal.", "Comment se contamine-t-on par l'amibe ?"], ["m", "Le cycle non pathogène d'Entamoeba histolytica :", ["ingestion de kystes", "libération dans l'intestin d'une amibe à 4 noyaux", "elle donne 8 amœbules", "formes minuta saprophytes qui s'enkystent et sont rejetées", "il donne d'emblée des formes hématophages"], [0, 1, 2, 3], "Le porteur sain : cycle minuta-kyste.", "Décris le cycle non pathogène d'Entamoeba histolytica."], ["m", "Le cycle pathogène d'Entamoeba histolytica :", ["sous l'effet de facteurs favorisants", "flore perturbée, immunodépression", "la forme minuta devient histolytica hématophage", "elle envahit la paroi colique et peut gagner le foie", "la forme kystique devient pathogène"], [0, 1, 2, 3], "Minuta → histolytica : le passage à la maladie.", "Décris le cycle pathogène d'Entamoeba histolytica."], ["m", "L'amibiase intestinale aiguë :", ["c'est un syndrome dysentérique", "5 à 15 selles afécales, glaireuses et sanglantes", "les crachats dysentériques", "épreintes et ténesme, sans fièvre ni altération de l'état général", "une diarrhée fébrile avec altération de l'état général"], [0, 1, 2, 3], "Dysenterie sans fièvre : évocateur.", "Décris l'amibiase intestinale aiguë."], ["m", "L'amibiase hépatique :", ["la triade de Fontan : hépatomégalie douloureuse et fébrile", "sans splénomégalie", "sans ascite ni ictère", "coupole diaphragmatique surélevée à la radiographie", "avec splénomégalie et ictère constants"], [0, 1, 2, 3], "Triade de Fontan : douleur, fièvre, gros foie.", "Décris l'amibiase hépatique."], ["m", "L'amibiase pleuro-pulmonaire :", ["un syndrome pleuro-pulmonaire de la base droite", "avec toux", "parfois une vomique chocolat", "souvent par contiguïté d'un abcès hépatique", "elle touche surtout le sommet gauche"], [0, 1, 2, 3], "Base droite, par contiguïté du foie.", "Décris l'amibiase pleuro-pulmonaire."], ["m", "Le diagnostic de l'amibiase intestinale :", ["sur des selles fraîches émises au laboratoire", "examen direct à l'état frais", "il montre les formes hématophages mobiles", "techniques de concentration et recherche d'antigènes ou PCR", "sur la sérologie seule"], [0, 1, 2, 3], "Selles fraîches, tout de suite.", "Comment fait-on le diagnostic de l'amibiase intestinale ?"], ["m", "Le diagnostic de l'amibiase hépatique :", ["l'échographie", "la sérologie : ELISA, IFI", "positives dans 95 % des formes tissulaires", "un syndrome inflammatoire avec hyperleucocytose", "l'examen des selles, toujours positif"], [0, 1, 2, 3], "Image + sérologie ; les selles sont souvent négatives.", "Comment fait-on le diagnostic de l'amibiase hépatique ?"], ["m", "Les médicaments de l'amibiase :", ["amœbicides tissulaires : métronidazole, 1,5 à 2 g/j pendant 7 à 10 jours", "tinidazole, secnidazole, ornidazole", "ils traitent les formes invasives", "amœbicides de contact ensuite, pour éradiquer les formes intraluminales", "la quinine"], [0, 1, 2, 3], "Tissulaire puis de contact.", "Cite les médicaments de l'amibiase et leurs indications."], ["m", "Le suivi après traitement d'une amibiase :", ["un suivi clinique", "un examen parasitologique des selles 3 à 4 semaines après", "une ponction évacuatrice écho-guidée d'un gros abcès si besoin", "la surveillance de la régression des images", "aucun suivi n'est nécessaire"], [0, 1, 2, 3], "Contrôle des selles à distance.", "Quel est le suivi après traitement d'une amibiase ?"], ["m", "La prévention de l'amibiase :", ["collectives : latrines et eau potable", "collectives : interdiction des engrais humains, lutte contre les mouches", "collectives : dépistage des porteurs de kystes", "individuelles : lavage des mains, des fruits et légumes", "la vaccination"], [0, 1, 2, 3], "Péril fécal, encore et toujours.", "Cite les mesures préventives contre l'amibiase."]]}
+{
+ "chap": "parasito-22",
+ "src": "Amibiase (entamœbose) (Pr K. Sylla) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 2 : amœbose",
+ "obj": [
+  "Définir l'entamœbose et décrire les aspects morphologiques d'Entamoeba histolytica",
+  "Décrire le cycle biologique d'Entamoeba histolytica",
+  "Citer au moins 3 circonstances cliniques évoquant une entamœbose",
+  "Décrire les étapes du diagnostic parasitologique",
+  "Citer 4 molécules avec leurs indications et les mesures préventives"
+ ],
+ "cards": [
+  [
+   "m",
+   "L'amibiase (entamœbose) :",
+   [
+    "est l'état d'un organisme qui héberge Entamoeba histolytica",
+    "avec ou sans manifestations cliniques",
+    "c'est la 3e parasitose mortelle dans le monde",
+    "elle sévit surtout en zone tropicale, liée au péril fécal",
+    "elle est toujours symptomatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Porteur sain ou malade : c'est la même définition.",
+   "Définis l'amibiase (entamœbose)."
+  ],
+  [
+   "m",
+   "La forme végétative pathogène (histolytica) :",
+   [
+    "mesure 20 à 40 µm",
+    "elle est hématophage : hématies phagocytées dans l'endoplasme",
+    "noyau à chromatine périphérique fine et caryosome central",
+    "elle est très mobile, par pseudopodes",
+    "elle ne contient jamais d'hématies"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Hématophage et très mobile.",
+   "Décris la forme végétative pathogène (histolytica) d'Entamoeba histolytica."
+  ],
+  [
+   "m",
+   "La forme non pathogène (minuta ou dispar) :",
+   [
+    "est plus petite, 12 à 25 µm",
+    "elle ne contient pas d'hématies",
+    "elle se nourrit de bactéries et de débris",
+    "elle est peu mobile et commensale de la surface de la muqueuse",
+    "elle est hématophage"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Commensale, non hématophage.",
+   "Décris la forme non pathogène (minuta ou dispar) d'Entamoeba histolytica."
+  ],
+  [
+   "m",
+   "Le kyste d'Entamoeba histolytica :",
+   [
+    "sphérique, de 10 à 15 µm",
+    "à coque épaisse",
+    "4 noyaux à maturité",
+    "un chromidium en bâtonnet ; c'est la forme de résistance et de contamination",
+    "il a 8 noyaux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "4 noyaux : la forme qui contamine.",
+   "Décris le kyste d'Entamoeba histolytica."
+  ],
+  [
+   "m",
+   "La contamination par l'amibe :",
+   [
+    "par voie oro-fécale",
+    "ingestion de kystes par les mains sales",
+    "par l'eau ou les aliments souillés, les mouches jouant un rôle",
+    "aussi par voie sexuelle oro-anale",
+    "par piqûre d'insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Péril fécal.",
+   "Comment se contamine-t-on par l'amibe ?"
+  ],
+  [
+   "m",
+   "Le cycle non pathogène d'Entamoeba histolytica :",
+   [
+    "ingestion de kystes",
+    "libération dans l'intestin d'une amibe à 4 noyaux",
+    "elle donne 8 amœbules",
+    "formes minuta saprophytes qui s'enkystent et sont rejetées",
+    "il donne d'emblée des formes hématophages"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le porteur sain : cycle minuta-kyste.",
+   "Décris le cycle non pathogène d'Entamoeba histolytica."
+  ],
+  [
+   "m",
+   "Le cycle pathogène d'Entamoeba histolytica :",
+   [
+    "sous l'effet de facteurs favorisants",
+    "flore perturbée, immunodépression",
+    "la forme minuta devient histolytica hématophage",
+    "elle envahit la paroi colique et peut gagner le foie",
+    "la forme kystique devient pathogène"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Minuta → histolytica : le passage à la maladie.",
+   "Décris le cycle pathogène d'Entamoeba histolytica."
+  ],
+  [
+   "m",
+   "L'amibiase intestinale aiguë :",
+   [
+    "c'est un syndrome dysentérique",
+    "5 à 15 selles afécales, glaireuses et sanglantes",
+    "les crachats dysentériques",
+    "épreintes et ténesme, sans fièvre ni altération de l'état général",
+    "une diarrhée fébrile avec altération de l'état général"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dysenterie sans fièvre : évocateur.",
+   "Décris l'amibiase intestinale aiguë."
+  ],
+  [
+   "m",
+   "L'amibiase hépatique :",
+   [
+    "la triade de Fontan : hépatomégalie douloureuse et fébrile",
+    "sans splénomégalie",
+    "sans ascite ni ictère",
+    "coupole diaphragmatique surélevée à la radiographie",
+    "avec splénomégalie et ictère constants"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Triade de Fontan : douleur, fièvre, gros foie.",
+   "Décris l'amibiase hépatique."
+  ],
+  [
+   "m",
+   "L'amibiase pleuro-pulmonaire :",
+   [
+    "un syndrome pleuro-pulmonaire de la base droite",
+    "avec toux",
+    "parfois une vomique chocolat",
+    "souvent par contiguïté d'un abcès hépatique",
+    "elle touche surtout le sommet gauche"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Base droite, par contiguïté du foie.",
+   "Décris l'amibiase pleuro-pulmonaire."
+  ],
+  [
+   "m",
+   "Le diagnostic de l'amibiase intestinale :",
+   [
+    "sur des selles fraîches émises au laboratoire",
+    "examen direct à l'état frais",
+    "il montre les formes hématophages mobiles",
+    "techniques de concentration et recherche d'antigènes ou PCR",
+    "sur la sérologie seule"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Selles fraîches, tout de suite.",
+   "Comment fait-on le diagnostic de l'amibiase intestinale ?"
+  ],
+  [
+   "m",
+   "Le diagnostic de l'amibiase hépatique :",
+   [
+    "l'échographie",
+    "la sérologie : ELISA, IFI",
+    "positives dans 95 % des formes tissulaires",
+    "un syndrome inflammatoire avec hyperleucocytose",
+    "l'examen des selles, toujours positif"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Image + sérologie ; les selles sont souvent négatives.",
+   "Comment fait-on le diagnostic de l'amibiase hépatique ?"
+  ],
+  [
+   "m",
+   "Les médicaments de l'amibiase :",
+   [
+    "amœbicides tissulaires : métronidazole, 1,5 à 2 g/j pendant 7 à 10 jours",
+    "tinidazole, secnidazole, ornidazole",
+    "ils traitent les formes invasives",
+    "amœbicides de contact ensuite, pour éradiquer les formes intraluminales",
+    "la quinine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Tissulaire puis de contact.",
+   "Cite les médicaments de l'amibiase et leurs indications."
+  ],
+  [
+   "m",
+   "Le suivi après traitement d'une amibiase :",
+   [
+    "un suivi clinique",
+    "un examen parasitologique des selles 3 à 4 semaines après",
+    "une ponction évacuatrice écho-guidée d'un gros abcès si besoin",
+    "la surveillance de la régression des images",
+    "aucun suivi n'est nécessaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Contrôle des selles à distance.",
+   "Quel est le suivi après traitement d'une amibiase ?"
+  ],
+  [
+   "m",
+   "La prévention de l'amibiase :",
+   [
+    "collectives : latrines et eau potable",
+    "collectives : interdiction des engrais humains, lutte contre les mouches",
+    "collectives : dépistage des porteurs de kystes",
+    "individuelles : lavage des mains, des fruits et légumes",
+    "la vaccination"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Péril fécal, encore et toujours.",
+   "Cite les mesures préventives contre l'amibiase."
+  ],
+  [
+   "m",
+   "L'amœbose, ou amibiase :",
+   [
+    "est une protozoose due à Entamoeba histolytica",
+    "Entamoeba histolytica est la seule amibe reconnue pathogène pour l'homme",
+    "elle est localisée dans le côlon et secondairement dans d'autres organes",
+    "le foie est l'organe secondairement atteint le plus fréquent",
+    "elle est due à une bactérie du côlon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'organisme peut héberger E. histolytica avec ou sans manifestation clinique : on parle alors d'amibiase-maladie ou d'amibiase-infestation."
+  ],
+  [
+   "m",
+   "Concernant l'épidémiologie de l'amœbose :",
+   [
+    "500 millions de personnes sont porteuses de kystes du complexe histolytica/dispar",
+    "on dénombre 50 millions de cas d'entamœbose",
+    "c'est la deuxième cause de mortalité parmi les affections parasitaires, après le paludisme",
+    "40 000 à 100 000 décès lui sont imputés chaque année",
+    "c'est la première cause de mortalité parasitaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Maladie cosmopolite liée au péril fécal, elle est plus répandue là où l'hygiène est faible."
+  ],
+  [
+   "m",
+   "L'amœbose extra-intestinale :",
+   [
+    "peut engager le pronostic vital",
+    "est hépatique dans 90 % des cas",
+    "peut être cérébrale, cutanée ou cardiaque, plus rarement",
+    "est plus fréquente que la forme intestinale"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "La forme intestinale reste de loin la plus fréquente."
+  ],
+  [
+   "m",
+   "Taxonomie des amibes du tube digestif de l'homme :",
+   [
+    "phylum des Sarcomastigophora",
+    "classe des Rhizopodea",
+    "ordre des Amoebida",
+    "famille des Entamoebidae",
+    "phylum des Apicomplexa"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les Apicomplexa sont les sporozoaires : Plasmodium, Toxoplasma."
+  ],
+  [
+   "m",
+   "Entamoeba histolytica et Entamoeba dispar :",
+   [
+    "sont reconnues comme deux espèces distinctes depuis 1997",
+    "ne peuvent être différenciées à l'examen microscopique des selles",
+    "ont été séparées sur des critères biochimiques, immunologiques et génétiques",
+    "le profil des isoenzymes a permis de définir 23 zymodèmes, dont 9 toujours associés à une entamœbose clinique",
+    "se distinguent aisément au microscope optique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La lectine d'E. histolytica, une adhésine, est immunogène, contrairement à celle d'E. dispar."
+  ],
+  [
+   "m",
+   "Le trophozoïte hématophage d'Entamoeba histolytica :",
+   [
+    "mesure 20 à 40 µm",
+    "a un noyau sphérique de 4 à 7 µm, à chromatine fine et régulière avec un petit caryosome central",
+    "a un endoplasme granuleux contenant des hématies phagocytées et un ectoplasme hyalin",
+    "émet de longs pseudopodes et se déplace en limace",
+    "mesure 12 à 25 µm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cette description est pathognomonique de la forme pathogène, responsable de la dysenterie amibienne."
+  ],
+  [
+   "m",
+   "La forme non pathogène d'Entamoeba histolytica, ou forme minuta :",
+   [
+    "mesure 12 à 25 µm",
+    "ne contient pas d'hématies dans son cytoplasme",
+    "se déplace en émettant un pseudopode fin et grêle, toujours dans la même direction",
+    "a un caryosome légèrement excentré",
+    "contient des hématies phagocytées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle vit en commensal dans la lumière colique et se nourrit de débris alimentaires ou de bactéries."
+  ],
+  [
+   "m",
+   "Le kyste mûr d'Entamoeba histolytica :",
+   [
+    "est la forme de résistance et de dissémination du parasite",
+    "mesure 13 µm de diamètre",
+    "contient 4 noyaux",
+    "contient des cristalloïdes, corps sidérophiles réfringents en forme de bâtonnet",
+    "contient 8 noyaux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il est indifférenciable du kyste d'E. dispar : toute la difficulté du diagnostic microscopique tient là."
+  ],
+  [
+   "m",
+   "La contamination par l'amœbose :",
+   [
+    "se fait par ingestion du kyste, forme infestante",
+    "peut être directe, d'homme à homme, par les mains sales",
+    "peut être indirecte, par des aliments crus ou de l'eau souillés",
+    "peut se faire par les pratiques sexuelles anales",
+    "se fait par piqûre d'insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les mouches jouent un rôle mécanique de transport passif du kyste."
+  ],
+  [
+   "m",
+   "Le cycle d'Entamoeba histolytica :",
+   [
+    "est un cycle direct chez l'homme",
+    "fait de l'amibe un parasite monoxène",
+    "fait de l'homme l'hôte définitif et le réservoir du parasite",
+    "il existe aussi un réservoir tellurique pour le kyste",
+    "nécessite un hôte intermédiaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les kystes survivent 8 à 15 jours dans le sol humide et 5 à 15 jours dans les fosses septiques."
+  ],
+  [
+   "m",
+   "Le cycle non pathogène de l'amibe :",
+   [
+    "débute par l'ingestion d'un kyste mûr à 4 noyaux",
+    "le désenkystement libère les noyaux, qui se divisent et donnent 8 amœbules",
+    "les formes végétatives se reproduisent par division binaire, ou scissiparité",
+    "l'enkystement se fait sous l'influence du pH et de la déshydratation du bol alimentaire",
+    "tous les kystes éliminés dans les selles sont infestants"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Seuls les kystes mûrs éliminés dans les selles jouent un rôle dans la transmission."
+  ],
+  [
+   "m",
+   "Le cycle pathogène d'Entamoeba histolytica, étapes de l'invasion :",
+   [
+    "le trophozoïte franchit par effraction la muqueuse colique",
+    "il se multiplie dans la sous-muqueuse et détermine des abcès en bouton de chemise",
+    "il peut passer dans la circulation mésentérique et gagner le foie par voie porte",
+    "il peut atteindre le poumon par contiguïté ou par voie sanguine",
+    "il reste toujours dans la lumière intestinale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'abcès en bouton de chemise comporte deux cavités communiquant par un passage étroit."
+  ],
+  [
+   "m",
+   "Les facteurs favorisant le passage à la forme pathogène :",
+   [
+    "des facteurs locaux comme les épices, l'alcool et la purgation",
+    "la modification de la flore bactérienne intestinale et la présence d'autres parasites",
+    "des facteurs généraux comme le stress, le refroidissement, le surmenage et la corticothérapie",
+    "la pathogénicité de la souche d'Entamoeba histolytica",
+    "l'âge du patient uniquement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est probablement une combinaison de plusieurs de ces facteurs qui fait basculer vers la pathogénicité."
+  ],
+  [
+   "m",
+   "Les protéines de virulence d'Entamoeba histolytica :",
+   [
+    "une lectine, qui intervient dans l'adhérence de l'amibe aux entérocytes",
+    "un peptide, qui perfore la membrane cellulaire et détruit les cellules hôtes",
+    "des protéases sécrétées, qui dégradent les tissus de l'hôte",
+    "une neurotoxine"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Adhérer, perforer, digérer : les trois temps de l'invasion amibienne."
+  ],
+  [
+   "m",
+   "Les lésions de l'amibiase colique :",
+   [
+    "une hypersécrétion des cellules à mucus, qui explique les selles glaireuses",
+    "des ulcérations de la muqueuse colique dites en coup d'ongle",
+    "des micro-abcès en bouton de chemise",
+    "une irritation des plexus de Meissner et d'Auerbach, avec accélération du péristaltisme",
+    "des polypes bénins"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ces mécanismes sont à l'origine du syndrome dysentérique."
+  ],
+  [
+   "m",
+   "Le syndrome dysentérique amibien comporte :",
+   [
+    "une diarrhée de 5 à 15 exonérations par jour",
+    "des selles afécales faites de glaires mucopurulentes et de sang, dites crachats dysentériques",
+    "des épreintes, douleur violente suivant le trajet du côlon et se terminant par une envie impérieuse",
+    "un ténesme, contracture douloureuse du sphincter anal avec faux besoins",
+    "une fièvre élevée constante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'amibiase intestinale est classiquement apyrétique : la fièvre doit faire chercher une localisation extra-intestinale."
+  ],
+  [
+   "m",
+   "La colite chronique post-amibienne :",
+   [
+    "est dite déshabitée car les parasites ne sont plus là mais ont laissé leur trace",
+    "le côlon perd de sa motricité",
+    "elle associe une alternance de diarrhée et de constipation, une asthénie et un amaigrissement",
+    "le malade ne supporte pas les repas épicés",
+    "elle témoigne d'une infestation amibienne active"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle est due à des cicatrices scléro-inflammatoires et neuro-végétatives de la paroi colique."
+  ],
+  [
+   "m",
+   "L'amœbome :",
+   [
+    "est une pseudotumeur parasitaire du côlon",
+    "simule cliniquement un cancer du sigmoïde",
+    "est une tumeur inflammatoire due à des amibes pathogènes",
+    "est une tumeur maligne"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "C'est un piège diagnostique classique : la pseudotumeur fond sous traitement amoebicide."
+  ],
+  [
+   "m",
+   "L'hépatite amibienne diffuse pré-suppurative :",
+   [
+    "débute brutalement par une douleur de l'hypochondre droit, dite en bretelle",
+    "comporte une hépatomégalie douloureuse exacerbée par l'inspiration profonde",
+    "réveille la douleur à la palpation et à la percussion, c'est le signe de l'ébranlement",
+    "donne une fièvre modérément élevée, entre 38 et 39 °C",
+    "est toujours apyrétique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le signe de l'ébranlement se cherche en frappant de petits coups du dos de la main à la base thoracique droite."
+  ],
+  [
+   "m",
+   "L'abcès amibien du foie :",
+   [
+    "s'accompagne d'une grave altération de l'état général et d'une température à grandes oscillations",
+    "donne à la ponction échoguidée un pus de couleur chocolat",
+    "ce pus est généralement dépourvu d'amibes",
+    "les volumineux abcès ont un pronostic généralement sombre",
+    "le pus est riche en amibes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les amibes, hématophages, restent dans la paroi de l'abcès : c'est là qu'il faut racler pour les trouver."
+  ],
+  [
+   "m",
+   "L'amibiase pleuro-pulmonaire, origine et siège :",
+   [
+    "est presque toujours secondaire à une atteinte hépatique",
+    "siège presque toujours à la base droite",
+    "s'évacue parfois par une vomique de couleur chocolat",
+    "est le plus souvent primitive"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Le trajet est hépatique d'abord, puis la contiguïté explique la base droite."
+  ],
+  [
+   "m",
+   "Les modifications séro-hématologiques de l'abcès amibien du foie :",
+   [
+    "une hyperleucocytose à polynucléaires neutrophiles",
+    "une vitesse de sédimentation accélérée",
+    "celle-ci peut dépasser 100 mm à la première heure",
+    "une hyperéosinophilie majeure"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "L'amibe est un protozoaire : l'hyperéosinophilie est l'apanage des helminthiases."
+  ],
+  [
+   "m",
+   "Le diagnostic parasitologique de l'amœbose intestinale :",
+   [
+    "porte sur des crachats rectaux ou des selles glairo-sanglantes fraîchement émises",
+    "fait appel à l'examen microscopique direct entre lame et lamelle",
+    "fait appel à la coloration au MIF, merthiolate-iode-formol, et aux techniques de concentration",
+    "doit être répété 3 fois sur plusieurs jours pour augmenter la sensibilité",
+    "peut se faire sur des selles vieilles de plusieurs heures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La forme végétative est fragile et sensible à la dessiccation : elle ne s'identifie que dans les selles fraîchement émises."
+  ],
+  [
+   "m",
+   "Au diagnostic parasitologique de l'amœbose :",
+   [
+    "la culture peut se faire sur milieux diphasiques de Dobell et Laidlaw",
+    "la ponction à l'aiguille sèche est utilisée en cas d'amibiase hépatique",
+    "l'aspect pathognomonique est l'amibe mobile se déplaçant comme une limace et contenant des hématies",
+    "la recherche de coproantigènes par ELISA différencie E. histolytica d'E. dispar",
+    "la recherche de coproantigènes permet de poser le diagnostic de stade"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'ELISA sur selles dit quelle espèce, pas à quel stade en est la maladie."
+  ],
+  [
+   "m",
+   "La recherche d'anticorps spécifiques d'Entamoeba histolytica :",
+   [
+    "est utile pour le diagnostic des formes invasives extra-intestinales",
+    "met en évidence les IgG sériques spécifiques",
+    "a une sensibilité et une spécificité proches de 100 %",
+    "est particulièrement utile pour le diagnostic de l'abcès amibien du foie",
+    "est utile pour le diagnostic de l'amibiase intestinale simple"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans la forme intestinale, c'est la mise en évidence du parasite qui fait le diagnostic."
+  ],
+  [
+   "m",
+   "Les amoebicides :",
+   [
+    "les amoebicides tissulaires sont les 5-nitro-imidazolés, dont le chef de file est le métronidazole",
+    "ils agissent sur les formes intra-tissulaires du parasite",
+    "les amoebicides de contact agissent sur les formes intraluminales de la lumière colique",
+    "les amoebicides de contact ne diffusent pas dans les tissus",
+    "le métronidazole élimine les kystes du côlon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est pourquoi la cure d'un accès aigu associe les deux : le métronidazole d'abord, puis un amoebicide de contact pour les kystes."
+  ],
+  [
+   "m",
+   "Le traitement de l'entamœbose intestinale aiguë :",
+   [
+    "métronidazole pendant 7 à 10 jours, ou tinidazole pendant 5 jours",
+    "puis un amoebicide de contact, le tiliquinol-tilbroquinol",
+    "chez l'adulte, 600 mg deux fois par jour pendant 10 jours",
+    "le drainage de l'abcès ou la chirurgie peuvent être nécessaires dans les localisations extra-coliques volumineuses",
+    "le traitement se limite à un amoebicide de contact"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le but est de stériliser le foyer infectieux et d'éviter les complications."
+  ]
+ ]
+}

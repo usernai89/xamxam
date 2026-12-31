@@ -1,1 +1,796 @@
-{"chap": "parasito-10", "src": "Trypanosomes et trypanosomiases (Pr D. Ndiaye)", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "Les trypanosomiases humaines :", ["sont des protozooses", "dues à des flagellés extracellulaires du genre Trypanosoma", "transmises par des arthropodes hématophages", "la maladie du sommeil en Afrique, la maladie de Chagas en Amérique", "sont dues à des helminthes"], [0, 1, 2, 3], "Trypanosoma : Afrique et Amérique.", "Définis les trypanosomiases humaines."], ["m", "Le vecteur de la trypanosomiase humaine africaine :", ["la glossine, ou mouche tsé-tsé", "elle mesure 6 à 13 mm", "mâle et femelle sont hématophages", "groupes palpalis et morsitans", "seule la femelle pique"], [0, 1, 2, 3], "Chez la glossine, les deux sexes piquent.", "Quel est le vecteur de la trypanosomiase humaine africaine ?"], ["m", "La forme trypomastigote :", ["est la forme sanguine mobile", "fusiforme, de 12 à 42 µm", "noyau central, kinétoplaste postérieur", "le flagelle borde une membrane ondulante", "est une forme intracellulaire"], [0, 1, 2, 3], "Extracellulaire et mobile dans le sang.", "Décris la forme trypomastigote."], ["m", "Le cycle de T. brucei chez l'homme :", ["la glossine inocule des trypomastigotes métacycliques", "multiplication locale : le chancre d'inoculation, en 1 à 2 semaines", "puis diffusion lymphatique et sanguine", "enfin passage dans le système nerveux central", "il débute dans le foie"], [0, 1, 2, 3], "Chancre, sang, puis cerveau.", "Décris le cycle de T. brucei chez l'homme."], ["m", "Le cycle des trypanosomes chez la glossine :", ["les formes courtes ingérées se transforment dans l'intestin", "elles s'y multiplient", "elles gagnent les glandes salivaires", "elles y deviennent métacycliques, infestantes", "le cycle dure quelques heures"], [0, 1, 2, 3], "Intestin puis glandes salivaires.", "Décris le cycle des trypanosomes chez la glossine."], ["m", "La répartition de T. gambiense et T. rhodesiense :", ["T. gambiense : Afrique de l'Ouest et centrale, golfe de Guinée", "T. rhodesiense : Afrique de l'Est", "T. rhodesiense a un réservoir animal important", "la répartition oriente la forme clinique attendue", "T. gambiense : Afrique de l'Est"], [0, 1, 2, 3], "Ouest : gambiense ; Est : rhodesiense.", "Quelle est la répartition de T. gambiense et T. rhodesiense ?"], ["m", "La phase lymphatico-sanguine de la maladie du sommeil :", ["elle suit le trypanome, chancre en furoncle qui ne mûrit pas", "fièvre anarchique rebelle aux antibiotiques", "céphalées et asthénie", "adénopathies cervicales postérieures (signe de Winterbottom), prurit", "elle comporte d'emblée des troubles du sommeil"], [0, 1, 2, 3], "Fièvre, ganglions du cou, prurit.", "Décris la phase lymphatico-sanguine de la maladie du sommeil."], ["m", "La phase méningo-encéphalitique :", ["troubles sensitifs : hyperesthésie profonde", "troubles psychiques : délire", "troubles du sommeil : somnolence diurne, insomnie nocturne", "troubles moteurs et cachexie terminale", "elle est réversible sans traitement"], [0, 1, 2, 3], "Le sommeil inversé, puis la cachexie.", "Décris la phase méningo-encéphalitique de la maladie du sommeil."], ["m", "L'évolution selon l'espèce :", ["T. gambiense : évolution lente, sur des mois ou des années", "T. rhodesiense : évolution rapide", "T. rhodesiense : mortelle en 3 à 6 mois", "l'urgence thérapeutique est donc plus grande à l'Est", "T. gambiense : mortelle en quelques semaines"], [0, 1, 2, 3], "Lente à l'Ouest, foudroyante à l'Est.", "Oppose l'évolution des formes à T. gambiense et T. rhodesiense."], ["m", "Les éléments biologiques d'orientation :", ["une plasmocytose avec cellules de Mott", "une élévation considérable des IgM sériques, de 4 à 20 fois", "une hyperprotidémie", "un syndrome inflammatoire", "une hyperéosinophilie majeure"], [0, 1, 2, 3], "Les IgM très élevées sont évocatrices.", "Quels éléments biologiques orientent vers une trypanosomiase ?"], ["m", "Le diagnostic direct de la trypanosomiase :", ["recherche des trypanosomes dans le sang", "dans le suc ganglionnaire", "dans le LCR", "techniques : état frais, frottis coloré, centrifugation en tube capillaire", "coproculture"], [0, 1, 2, 3], "Sang, ganglion, LCR.", "Comment fait-on le diagnostic direct de la trypanosomiase ?"], ["m", "Le test sérologique de dépistage sur le terrain :", ["le CATT, test d'agglutination sur carte", "il se pratique en masse sur le terrain", "l'immunofluorescence indirecte est aussi utilisée", "un test positif impose la recherche du parasite", "la goutte épaisse"], [0, 1, 2, 3], "CATT : le dépistage de masse.", "Quel est le test sérologique de dépistage de la maladie du sommeil sur le terrain ?"], ["m", "L'affirmation de la phase nerveuse :", ["par l'examen du LCR", "cellules de Mott", "hyperprotéinorachie avec IgM", "et surtout présence de trypanosomes dans le LCR", "par le scanner cérébral seul"], [0, 1, 2, 3], "La ponction lombaire décide du traitement.", "Comment affirme-t-on la phase nerveuse ?"], ["m", "Les médicaments de la trypanosomiase africaine :", ["phase lymphatico-sanguine : pentamidine pour T. gambiense", "phase lymphatico-sanguine : suramine pour T. rhodesiense", "phase nerveuse : mélarsoprol, un arsenical", "phase nerveuse : éflornithine", "la quinine"], [0, 1, 2, 3], "Le stade commande le médicament.", "Cite les médicaments de la trypanosomiase africaine et leurs indications."], ["m", "La prévention de la maladie du sommeil :", ["la lutte contre les glossines", "pièges et écrans imprégnés d'insecticides", "le dépistage des malades par des équipes mobiles", "leur traitement, qui tarit le réservoir humain", "la vaccination"], [0, 1, 2, 3], "Vecteur et réservoir humain.", "Comment prévient-on la maladie du sommeil ?"]]}
+{
+ "chap": "parasito-10",
+ "src": "Trypanosomes et trypanosomiases (Pr D. Ndiaye) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 7 : trypanosomoses humaines africaines",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les trypanosomiases humaines :",
+   [
+    "sont des protozooses",
+    "dues à des flagellés extracellulaires du genre Trypanosoma",
+    "transmises par des arthropodes hématophages",
+    "la maladie du sommeil en Afrique, la maladie de Chagas en Amérique",
+    "sont dues à des helminthes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Trypanosoma : Afrique et Amérique.",
+   "Définis les trypanosomiases humaines."
+  ],
+  [
+   "m",
+   "Le vecteur de la trypanosomiase humaine africaine :",
+   [
+    "la glossine, ou mouche tsé-tsé",
+    "elle mesure 6 à 13 mm",
+    "mâle et femelle sont hématophages",
+    "groupes palpalis et morsitans",
+    "seule la femelle pique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez la glossine, les deux sexes piquent.",
+   "Quel est le vecteur de la trypanosomiase humaine africaine ?"
+  ],
+  [
+   "m",
+   "La forme trypomastigote :",
+   [
+    "est la forme sanguine mobile",
+    "fusiforme, de 12 à 42 µm",
+    "noyau central, kinétoplaste postérieur",
+    "le flagelle borde une membrane ondulante",
+    "est une forme intracellulaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Extracellulaire et mobile dans le sang.",
+   "Décris la forme trypomastigote."
+  ],
+  [
+   "m",
+   "Le cycle de T. brucei chez l'homme :",
+   [
+    "la glossine inocule des trypomastigotes métacycliques",
+    "multiplication locale : le chancre d'inoculation, en 1 à 2 semaines",
+    "puis diffusion lymphatique et sanguine",
+    "enfin passage dans le système nerveux central",
+    "il débute dans le foie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chancre, sang, puis cerveau.",
+   "Décris le cycle de T. brucei chez l'homme."
+  ],
+  [
+   "m",
+   "Le cycle des trypanosomes chez la glossine :",
+   [
+    "les formes courtes ingérées se transforment dans l'intestin",
+    "elles s'y multiplient",
+    "elles gagnent les glandes salivaires",
+    "elles y deviennent métacycliques, infestantes",
+    "le cycle dure quelques heures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Intestin puis glandes salivaires.",
+   "Décris le cycle des trypanosomes chez la glossine."
+  ],
+  [
+   "m",
+   "La répartition de T. gambiense et T. rhodesiense :",
+   [
+    "T. gambiense : Afrique de l'Ouest et centrale, golfe de Guinée",
+    "T. rhodesiense : Afrique de l'Est",
+    "T. rhodesiense a un réservoir animal important",
+    "la répartition oriente la forme clinique attendue",
+    "T. gambiense : Afrique de l'Est"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ouest : gambiense ; Est : rhodesiense.",
+   "Quelle est la répartition de T. gambiense et T. rhodesiense ?"
+  ],
+  [
+   "m",
+   "La phase lymphatico-sanguine de la maladie du sommeil :",
+   [
+    "elle suit le trypanome, chancre en furoncle qui ne mûrit pas",
+    "fièvre anarchique rebelle aux antibiotiques",
+    "céphalées et asthénie",
+    "adénopathies cervicales postérieures (signe de Winterbottom), prurit",
+    "elle comporte d'emblée des troubles du sommeil"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Fièvre, ganglions du cou, prurit.",
+   "Décris la phase lymphatico-sanguine de la maladie du sommeil."
+  ],
+  [
+   "m",
+   "La phase méningo-encéphalitique :",
+   [
+    "troubles sensitifs : hyperesthésie profonde",
+    "troubles psychiques : délire",
+    "troubles du sommeil : somnolence diurne, insomnie nocturne",
+    "troubles moteurs et cachexie terminale",
+    "elle est réversible sans traitement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le sommeil inversé, puis la cachexie.",
+   "Décris la phase méningo-encéphalitique de la maladie du sommeil."
+  ],
+  [
+   "m",
+   "L'évolution selon l'espèce :",
+   [
+    "T. gambiense : évolution lente, sur des mois ou des années",
+    "T. rhodesiense : évolution rapide",
+    "T. rhodesiense : mortelle en 3 à 6 mois",
+    "l'urgence thérapeutique est donc plus grande à l'Est",
+    "T. gambiense : mortelle en quelques semaines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Lente à l'Ouest, foudroyante à l'Est.",
+   "Oppose l'évolution des formes à T. gambiense et T. rhodesiense."
+  ],
+  [
+   "m",
+   "Les éléments biologiques d'orientation :",
+   [
+    "une plasmocytose avec cellules de Mott",
+    "une élévation considérable des IgM sériques, de 4 à 20 fois",
+    "une hyperprotidémie",
+    "un syndrome inflammatoire",
+    "une hyperéosinophilie majeure"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les IgM très élevées sont évocatrices.",
+   "Quels éléments biologiques orientent vers une trypanosomiase ?"
+  ],
+  [
+   "m",
+   "Le diagnostic direct de la trypanosomiase :",
+   [
+    "recherche des trypanosomes dans le sang",
+    "dans le suc ganglionnaire",
+    "dans le LCR",
+    "techniques : état frais, frottis coloré, centrifugation en tube capillaire",
+    "coproculture"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sang, ganglion, LCR.",
+   "Comment fait-on le diagnostic direct de la trypanosomiase ?"
+  ],
+  [
+   "m",
+   "Le test sérologique de dépistage sur le terrain :",
+   [
+    "le CATT, test d'agglutination sur carte",
+    "il se pratique en masse sur le terrain",
+    "l'immunofluorescence indirecte est aussi utilisée",
+    "un test positif impose la recherche du parasite",
+    "la goutte épaisse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "CATT : le dépistage de masse.",
+   "Quel est le test sérologique de dépistage de la maladie du sommeil sur le terrain ?"
+  ],
+  [
+   "m",
+   "L'affirmation de la phase nerveuse :",
+   [
+    "par l'examen du LCR",
+    "cellules de Mott",
+    "hyperprotéinorachie avec IgM",
+    "et surtout présence de trypanosomes dans le LCR",
+    "par le scanner cérébral seul"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La ponction lombaire décide du traitement.",
+   "Comment affirme-t-on la phase nerveuse ?"
+  ],
+  [
+   "m",
+   "Les médicaments de la trypanosomiase africaine :",
+   [
+    "phase lymphatico-sanguine : pentamidine pour T. gambiense",
+    "phase lymphatico-sanguine : suramine pour T. rhodesiense",
+    "phase nerveuse : mélarsoprol, un arsenical",
+    "phase nerveuse : éflornithine",
+    "la quinine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le stade commande le médicament.",
+   "Cite les médicaments de la trypanosomiase africaine et leurs indications."
+  ],
+  [
+   "m",
+   "La prévention de la maladie du sommeil :",
+   [
+    "la lutte contre les glossines",
+    "pièges et écrans imprégnés d'insecticides",
+    "le dépistage des malades par des équipes mobiles",
+    "leur traitement, qui tarit le réservoir humain",
+    "la vaccination"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Vecteur et réservoir humain.",
+   "Comment prévient-on la maladie du sommeil ?"
+  ],
+  [
+   "m",
+   "Les trypanosomoses humaines africaines :",
+   [
+    "sont dues à des protozoaires flagellés du genre Trypanosoma",
+    "sont transmises par un insecte hématophage du genre Glossina",
+    "la glossine est encore appelée mouche tsé-tsé",
+    "elles sont présentes exclusivement en Afrique subsaharienne",
+    "sont dues à une bactérie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On les appelle aussi la maladie du sommeil."
+  ],
+  [
+   "m",
+   "Les deux formes de trypanosomose humaine africaine :",
+   [
+    "Trypanosoma brucei gambiense se rencontre en Afrique de l'Ouest et du Centre",
+    "cette forme représente plus de 97 % des cas notifiés et provoque une infection chronique",
+    "Trypanosoma brucei rhodesiense se rencontre en Afrique orientale et australe",
+    "cette forme représente moins de 3 % des cas et provoque une infection aiguë",
+    "T. b. rhodesiense donne une forme chronique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ouest et Centre, chronique ; Est et Sud, aiguë : c'est la clé de ces deux formes."
+  ],
+  [
+   "m",
+   "Classification des trypanosomes :",
+   [
+    "phylum des Sarcomastigophora",
+    "sous-phylum des Mastigophora",
+    "ordre des Kinetoplastida",
+    "famille des Trypanosomatidae",
+    "phylum des Apicomplexa"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les deux sous-espèces pathogènes pour l'homme sont T. brucei gambiense et T. brucei rhodesiense."
+  ],
+  [
+   "m",
+   "La forme trypomastigote du trypanosome :",
+   [
+    "se retrouve chez l'homme et chez la glossine",
+    "est allongée et fusiforme, de 10 à 40 µm de long sur 3 à 5 µm de large",
+    "a un noyau arrondi en position centrale, avec kinétoplaste et blépharoplaste à la partie postérieure",
+    "le flagelle s'accole au corps et forme la membrane ondulante",
+    "mesure 1 à 2 µm de large seulement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La forme épimastigote, plus petite, a son blépharoplaste en avant du noyau et ne se trouve que chez le vecteur."
+  ],
+  [
+   "m",
+   "L'habitat et la biologie du trypanosome :",
+   [
+    "chez les vertébrés, la forme trypomastigote vit dans le sang, le suc ganglionnaire, la moelle osseuse et le LCR",
+    "cette forme est toujours extracellulaire, très mobile",
+    "la forme épimastigote vit dans le tube digestif du vecteur",
+    "les trypanosomes se multiplient par division binaire longitudinale",
+    "la forme trypomastigote est intracellulaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Extracellulaire et mobile : c'est pourquoi on la voit bousculer les hématies à l'état frais."
+  ],
+  [
+   "m",
+   "Les antigènes variants de surface du trypanosome :",
+   [
+    "sont des glycoprotéines de 50 kilodaltons",
+    "induisent une production intense d'anticorps de type IgM",
+    "leur spécificité varie avec la variation de la protéine de surface",
+    "ils induisent une production excessive et prolongée de cytokines comme le TNF-alpha et l'IL-1",
+    "ils sont invariables"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cette variation antigénique permet au parasite d'échapper sans cesse à la réponse immunitaire."
+  ],
+  [
+   "m",
+   "Les réservoirs des trypanosomoses humaines africaines :",
+   [
+    "pour T. b. gambiense, l'homme est le seul réservoir naturel connu",
+    "pour T. b. rhodesiense, le réservoir est surtout animal",
+    "il s'agit alors d'une zoonose",
+    "les antilopes, girafes et phacochères sont des réservoirs de T. b. rhodesiense",
+    "l'homme est le seul réservoir des deux formes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les bovins, ovins, caprins et chiens sont aussi des réservoirs de T. b. rhodesiense."
+  ],
+  [
+   "m",
+   "Les glossines :",
+   [
+    "sont des insectes diptères de la famille des Glossinidae",
+    "sont exophiles, à activité diurne",
+    "sont attirées par les objets mobiles et les teintes sombres",
+    "sont hématophages dans les deux sexes et vivipares",
+    "seules les femelles sont hématophages"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Contrairement à l'anophèle, le mâle de la glossine pique lui aussi."
+  ],
+  [
+   "m",
+   "Les groupes de glossines vectrices :",
+   [
+    "en Afrique de l'Ouest, le groupe Palpalis transmet T. b. gambiense",
+    "ces espèces sont hygrophiles et vivent dans les galeries forestières",
+    "en Afrique de l'Est, le groupe Morsitans transmet T. b. rhodesiense",
+    "ces espèces vivent en zone de savane, où le gibier est abondant",
+    "le groupe Morsitans transmet T. b. gambiense"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les glossines mesurent 1 à 1,5 cm, avec des ailes repliées comme les lames d'une paire de ciseaux et une trompe dans l'axe du corps."
+  ],
+  [
+   "m",
+   "Les modes de transmission des trypanosomoses humaines africaines :",
+   [
+    "la transmission est essentiellement vectorielle, par piqûre de glossine",
+    "la transmission par transfusion sanguine est possible",
+    "la transmission transplacentaire est possible",
+    "la transmission au cours de l'allaitement a été notée",
+    "la transmission est exclusivement vectorielle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La piqûre reste de très loin le mode principal."
+  ],
+  [
+   "m",
+   "Le cycle du trypanosome chez l'homme :",
+   [
+    "le trypanosome est un parasite dixène",
+    "la glossine injecte les trypanosomes avec sa salive lors du repas de sang",
+    "les formes trypomastigotes se multiplient au point d'inoculation et forment le chancre d'inoculation",
+    "cette première phase dure 1 à 2 semaines",
+    "le cycle n'implique qu'un seul hôte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un hôte vertébré et un hôte invertébré : le cycle est dixène."
+  ],
+  [
+   "m",
+   "La crise trypanolytique :",
+   [
+    "survient quelques jours après l'envahissement du sang et des ganglions",
+    "est due à l'action des anticorps circulants",
+    "correspond à une lyse de la population de trypanosomes avec chute importante de leur nombre",
+    "est suivie de phases successives de multiplication et de lyse",
+    "signe la guérison"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cette alternance explique la parasitémie fluctuante, et donc la nécessité de répéter les examens."
+  ],
+  [
+   "m",
+   "Le cycle du trypanosome chez la glossine :",
+   [
+    "seules les formes trypomastigotes trapues ingérées poursuivent leur différenciation",
+    "elles deviennent des formes procycliques réplicatives dans l'intestin moyen",
+    "elles donnent au proventricule des formes épimastigotes, qui migrent vers les glandes salivaires",
+    "elles s'y transforment en formes trypomastigotes métacycliques infestantes",
+    "le cycle dure 2 à 3 jours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La durée du cycle est de 18 à 25 jours ; une fois infectée, la glossine le reste toute sa vie, soit 2 à 3 mois."
+  ],
+  [
+   "m",
+   "Le chancre d'inoculation, ou trypanome :",
+   [
+    "fait suite à une piqûre infestante",
+    "se présente comme une réaction inflammatoire locale d'aspect furonculoïde",
+    "s'accompagne souvent d'une adénopathie satellite",
+    "passe souvent inaperçu",
+    "est toujours remarqué par le malade"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il passe le plus souvent inaperçu, surtout dans la forme à T. b. gambiense."
+  ],
+  [
+   "m",
+   "La phase lymphatico-sanguine de la trypanosomose :",
+   [
+    "débute quelques semaines après la contamination",
+    "donne un syndrome grippal avec céphalées à prédominance vespérale et pulsatiles",
+    "donne une fièvre irrégulière anarchique, par poussées",
+    "s'accompagne de polyadénopathies cervicales, petites, mobiles et indolores",
+    "est toujours bruyante et facilement reconnue"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le début est le plus souvent insidieux. Les adénopathies du triangle cervical postérieur sont un signe majeur."
+  ],
+  [
+   "m",
+   "Les autres signes de la phase lymphatico-sanguine :",
+   [
+    "des trypanides, placards érythémateux présents dans 10 à 20 % des cas",
+    "ceux-ci siègent au tronc et à la racine des membres",
+    "une hépatomégalie, une splénomégalie, un ictère",
+    "des troubles cardio-vasculaires : palpitations, tachycardie, syncopes",
+    "une paralysie des membres inférieurs"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les trypanides sont surtout visibles sur une peau claire."
+  ],
+  [
+   "m",
+   "La phase méningo-encéphalitique de la trypanosomose :",
+   [
+    "correspond à la traversée de la barrière méningée par le parasite",
+    "comporte une hyperesthésie musculaire et osseuse, le signe de Kérandel",
+    "comporte des troubles psychiques : irritabilité, dépression, apathie",
+    "comporte une inversion du nycthémère : le malade dort le jour et veille la nuit",
+    "ne modifie jamais le liquide céphalo-rachidien"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est l'inversion du nycthémère qui a donné son nom à la maladie du sommeil."
+  ],
+  [
+   "m",
+   "Au cours de la phase nerveuse de la trypanosomose :",
+   [
+    "les convulsions traduisent l'évolution vers l'encéphalite démyélinisante et sont de mauvais pronostic",
+    "les troubles de la conscience vont de l'obnubilation au coma",
+    "il existe des troubles neuroendocriniens : aménorrhée, troubles de la libido, insuffisance thyroïdienne",
+    "l'électroencéphalogramme est anormal et le LCR clair et hypertendu",
+    "le pronostic reste toujours bon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sans traitement, l'évolution se fait vers la cachexie sommeilleuse, le coma et la mort en 2 ans environ."
+  ],
+  [
+   "m",
+   "La forme à Trypanosoma brucei rhodesiense :",
+   [
+    "évolue plus rapidement que la forme à T. b. gambiense",
+    "les symptômes de début sont plus accusés : fièvre, céphalées, anémie",
+    "elle comporte des troubles myocardiques avec troubles du rythme",
+    "l'évolution se fait en 3 à 6 mois, la mort survenant sans que le malade soit sommeilleux",
+    "elle évolue sur plusieurs années"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est une forme aiguë : le malade meurt avant d'être sommeilleux."
+  ],
+  [
+   "m",
+   "Les modifications biologiques non spécifiques de la trypanosomose :",
+   [
+    "une anémie inflammatoire et une hyperleucocytose à prédominance lymphocytaire",
+    "une plasmocytose avec présence de cellules de Mott",
+    "une hyperprotidémie avec hypergammaglobulinémie M, les IgM sériques étant 4 à 20 fois la normale",
+    "une vitesse de sédimentation très accélérée, supérieure à 100 mm à la première heure",
+    "une hyperéosinophilie majeure"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les cellules de Mott sont des plasmocytes bourrés d'immunoglobulines : elles sont évocatrices."
+  ],
+  [
+   "m",
+   "Le liquide céphalo-rachidien au cours de la trypanosomose :",
+   [
+    "est clair",
+    "montre une hypercellularité, avec des lymphocytes au-dessus de 4 par mm³",
+    "montre une protéinorachie supérieure à 0,30 g/l",
+    "la présence d'IgM y est pathognomonique",
+    "est toujours trouble et purulent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La présence d'IgM dans le LCR est la signature de la phase nerveuse."
+  ],
+  [
+   "m",
+   "Les prélèvements du diagnostic parasitologique de la trypanosomose :",
+   [
+    "une scarification du chancre, pour recueillir du suc cutané",
+    "une ponction ganglionnaire après malaxage digital, à la phase lymphatico-sanguine",
+    "une prise de sang, à la pulpe du doigt ou par voie veineuse",
+    "une ponction lombaire, pendant la phase nerveuse",
+    "un prélèvement de selles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On prélève selon le stade : le chancre, puis le ganglion et le sang, puis le LCR."
+  ],
+  [
+   "m",
+   "Les techniques du diagnostic parasitologique de la trypanosomose :",
+   [
+    "l'examen direct à l'état frais du sang, du suc ganglionnaire ou du LCR",
+    "la goutte épaisse et le frottis colorés au May-Grünwald Giemsa",
+    "l'examen du culot de centrifugation d'un tube capillaire hépariné, à l'interface globules rouges-plasma",
+    "la mini-colonne échangeuse d'anions, où à pH 8 les cellules sanguines sont chargées négativement et les trypanosomes neutres",
+    "un seul examen suffit, la parasitémie étant stable"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La parasitémie est fluctuante : il faut répéter les examens."
+  ],
+  [
+   "m",
+   "Concernant la culture et l'inoculation dans la trypanosomose :",
+   [
+    "la culture se fait sur milieu de Novy, Mac Neal et Nicolle, gélose salée additionnée de sang de lapin",
+    "les milieux diphasiques de Tobie et Von Brandt ou de Weinman peuvent être utilisés",
+    "l'inoculation à l'animal se fait par voie intrapéritonéale chez le cobaye, la souris blanche ou le rat de Gambie",
+    "la culture n'est jamais possible"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "La culture donne des formes promastigotes ; l'inoculation à l'animal, des formes trypomastigotes."
+  ],
+  [
+   "m",
+   "Le CATT, Card Agglutination Trypanosomiasis Test :",
+   [
+    "permet une agglutination sur carte",
+    "utilise des antigènes constitués de parasites figurés fixés et colorés au bleu de Coomassie",
+    "donne de gros agglutinats bleus après deux minutes de contact",
+    "est un test de dépistage utilisable sur le terrain, sur sang total, sérum ou plasma",
+    "nécessite un laboratoire spécialisé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est l'outil de dépistage de masse des équipes mobiles."
+  ],
+  [
+   "m",
+   "Le test de trypanolyse :",
+   [
+    "est un test de routine de l'OMS",
+    "identifie parmi les sujets séropositifs ceux potentiellement porteurs de T. b. gambiense",
+    "repose sur la reconnaissance des épitopes des glycoprotéines variables de surface de trypanosomes vivants",
+    "conduit à une lyse par le complément à médiation anticorps",
+    "peut se faire dans tout laboratoire de brousse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il exige de l'azote liquide et des animaux de laboratoire pour entretenir des clones de trypanosomes."
+  ],
+  [
+   "m",
+   "Le traitement des trypanosomoses humaines africaines :",
+   [
+    "l'iséthionate de pentamidine s'utilise à la phase d'incubation et à la phase lymphatico-sanguine",
+    "le mélarsoprol expose à une encéphalopathie arsenicale",
+    "l'éflornithine peut être associée au nifurtimox, association connue sous le nom de NECT",
+    "le fexinidazole s'administre par voie orale, avec une dose de charge 4 jours puis une dose d'entretien 6 jours",
+    "le traitement est simple et sans toxicité"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le traitement est long, toxique et réservé à des équipes spécialisées."
+  ],
+  [
+   "m",
+   "Le fexinidazole :",
+   [
+    "est inscrit sur la liste OMS des médicaments essentiels",
+    "se présente en comprimés dosés à 600 mg",
+    "chez l'adulte de 35 kg et plus : 1800 mg par jour pendant 4 jours puis 1200 mg par jour pendant 6 jours",
+    "le traitement dure 10 jours au total",
+    "s'administre par voie intraveineuse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est un traitement entièrement oral, grande avancée pour les zones reculées ; l'acoziborole, en développement, vise la dose unique."
+  ]
+ ]
+}
