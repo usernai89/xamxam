@@ -1,3 +1,16 @@
+## v178 — la parasitologie du tome 1 est terminée
+
+Les six derniers chapitres, et la parasitologie du manuel SoAP est bouclée : les 24 leçons du semestre ont toutes leurs QCM, 957 en tout.
+
+- **Trichomonose et balantidiose** (ch. 6 et 3) : 32 QCM de plus, soit 46 — la membrane ondulante sur la moitié du corps, les glandes de Skène et de Bartholin qui échappent au traitement, le gonocoque phagocyté, et *Balantidium coli*, le seul cilié pathogène, dont le kyste manque dans les selles diarrhéiques.
+- **Gale** (ch. 26) : paquet créé, 29 QCM — la leçon n'avait aucune carte. Le sillon et la vésicule perlée, la gale du nourrisson à la plante des pieds, la gale croûteuse de l'immunodéprimé, les nodules post-scabieux qui ne sont pas un échec.
+- **Coccidioses intestinales** (ch. 4) : 24 QCM de plus, soit 39 — cystoisosporose, cryptosporidiose, cyclosporose et sarcocystose.
+- **Trichinose** (ch. 13) : 21 QCM de plus, soit 32 — la seule helminthiase à fièvre élevée et continue, la maladie des grosses têtes, la biopsie musculaire.
+- **Oxyurose** (ch. 13) : 14 QCM de plus, soit 25 — la rétro-infestation qui explique les rechutes, le scotch-test, la cure à renouveler 15 à 21 jours plus tard.
+- **Trichocéphalose** (ch. 13) : 14 QCM de plus, soit 26 — l'œuf en petit citron, l'infection contre la maladie, le prolapsus rectal du petit enfant.
+
+129 paquets, 2908 cartes.
+
 ## v177 — les vers plats du manuel SoAP (tome 1)
 
 - **Cestodes adultes et taeniasis** (ch. 20) : 31 QCM de plus, soit 45 en tout — T. saginata inerme contre T. solium armé, les ramifications utérines, le test de Graham, la diphyllobothriose et son anémie de Biermer, l'hyménolépiose de l'enfant.

@@ -1,0 +1,535 @@
+{
+ "chap": "parasito-24",
+ "src": "Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 26 : scabiose ou gale",
+ "obj": [
+  "Définir la gale et décrire son agent",
+  "Connaître son cycle et ses modes de transmission",
+  "Reconnaître les formes cliniques et leurs complications",
+  "Poser le diagnostic parasitologique",
+  "Planifier le traitement et la prévention"
+ ],
+ "cards": [
+  [
+   "m",
+   "La gale sarcoptique, définition :",
+   [
+    "c'est une dermatose cosmopolite prurigineuse",
+    "elle est due à un acarien appelé Sarcoptes scabiei",
+    "l'espèce regroupe des acariens parasites de plusieurs mammifères",
+    "la variété adaptée à l'homme est Sarcoptes scabiei var. hominis",
+    "elle est due à un insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On l'appelle aussi scabiose. Elle est connue depuis plus de 2500 ans et affecte plus de 130 millions de personnes dans le monde."
+  ],
+  [
+   "m",
+   "L'intérêt de la gale :",
+   [
+    "c'est une maladie très contagieuse",
+    "elle est souvent rencontrée dans les communautés dont l'hygiène est précaire",
+    "des épidémies peuvent être observées dans les groupes d'enfants, notamment à l'école",
+    "elle atteint les personnes de tout âge, quelle que soit la condition socio-économique",
+    "elle ne touche que les sujets pauvres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La réaction de l'organisme contre les sarcoptes et leurs déjections explique la plupart des signes cliniques."
+  ],
+  [
+   "m",
+   "Taxonomie de Sarcoptes scabiei :",
+   [
+    "phylum des Arthropoda",
+    "classe des Arachnida",
+    "ordre des Acarina",
+    "famille des Sarcoptidae",
+    "classe des Insecta"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est un acarien, donc un arachnide : huit pattes, pas six. Le sous-ordre est celui des Astigmata."
+  ],
+  [
+   "m",
+   "La morphologie de Sarcoptes scabiei :",
+   [
+    "son corps est ovalaire, à tégument plissé, de couleur brune à grisâtre",
+    "sa cuticule porte des striations transversales semblables à des empreintes digitales",
+    "l'adulte possède quatre paires de pattes courtes et trapues",
+    "la femelle mature mesure 300 à 500 µm, le mâle environ 275 µm",
+    "il possède trois paires de pattes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Certaines pattes portent des ventouses, les ambulacres ; les autres se terminent par des soies longues et fines."
+  ],
+  [
+   "m",
+   "La biologie de Sarcoptes scabiei :",
+   [
+    "le sarcopte, notamment la femelle, est cytophage",
+    "il se nourrit de lymphe et des kératinocytes les plus superficiels, dont il aspire le cytoplasme",
+    "ne possédant pas de trachées, il respire par diffusion de l'oxygène à travers la cuticule",
+    "la femelle peut se déplacer à la surface de la peau jusqu'à 2,5 cm par minute",
+    "il est hématophage"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La femelle vit un à deux mois ; le mâle meurt peu après la fécondation."
+  ],
+  [
+   "m",
+   "La survie de Sarcoptes scabiei hors de son hôte :",
+   [
+    "il peut vivre un à quatre jours en dehors de son hôte",
+    "ce temps dépend de la température et de l'humidité relative",
+    "il est tué très rapidement au-dessus de 55 °C",
+    "en dessous de 20 °C, il perd sa mobilité et meurt en 12 à 24 heures",
+    "il survit plusieurs mois hors de l'hôte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est cette survie brève qui rend la désinfection du linge efficace : un sac fermé quelques jours suffit."
+  ],
+  [
+   "m",
+   "L'habitat de Sarcoptes scabiei :",
+   [
+    "il vit à la surface de la peau, surtout les larves et les nymphes",
+    "les femelles vivent dans les sillons qu'elles creusent",
+    "ces sillons sont creusés entre la couche de Malpighi et la couche cornée",
+    "elles y pondent leurs œufs",
+    "il vit dans le derme profond"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Rester dans l'épiderme superficiel : c'est pourquoi un traitement local bien appliqué suffit dans la gale commune."
+  ],
+  [
+   "m",
+   "La pathogénie du prurit dans la gale :",
+   [
+    "le prurit est essentiellement dû à une réaction immunologique envers le sarcopte et ses déchets",
+    "en pénétrant dans la peau, le sarcopte libère des substances au contact des kératinocytes et des cellules de Langerhans",
+    "cela induit une réaction inflammatoire et immune aboutissant à des lésions papuleuses et érythémateuses",
+    "ce fait est corrélé à une élévation des IgE sériques",
+    "le prurit est dû au creusement mécanique du sillon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est pourquoi le prurit peut persister plusieurs jours après la mort des acariens."
+  ],
+  [
+   "m",
+   "La charge parasitaire selon la forme de gale :",
+   [
+    "dans la gale commune, on compte en général 5 à 15 sarcoptes femelles logés simultanément dans les sillons",
+    "dans la gale profuse ou hyperkératosique, ce chiffre peut atteindre des centaines voire des milliers",
+    "la forme ordinaire est associée à une réponse immunologique protectrice",
+    "la forme croûteuse est associée à une réponse pathologique",
+    "la charge est la même dans les deux formes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une hyperkératose peut se développer sur un terrain immunodéprimé."
+  ],
+  [
+   "m",
+   "La transmission de la gale :",
+   [
+    "elle se fait essentiellement par contact cutané humain direct",
+    "elle s'effectue dans le cadre familial, conjugal ou de vie en collectivité",
+    "elle nécessite le plus souvent des contacts intimes et prolongés",
+    "la transmission indirecte est possible par la literie, les vêtements, les objets de toilette",
+    "elle se transmet par l'eau"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il peut aussi s'agir d'une infection nosocomiale ou sexuellement transmissible."
+  ],
+  [
+   "m",
+   "Le cycle de Sarcoptes scabiei hominis :",
+   [
+    "il comprend quatre stades et dure environ 10 à 15 jours, de l'œuf à l'adulte",
+    "après l'accouplement, le mâle meurt et la femelle creuse un sillon dans l'épiderme",
+    "elle creuse à la vitesse moyenne de 2 à 3 mm par jour, sans possibilité de retour",
+    "elle laisse derrière elle des excréments et des œufs",
+    "le cycle dure plusieurs mois"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les œufs sont pondus sur le plancher du sillon à partir du 4e jour suivant l'accouplement, à raison de 1 à 3 par jour."
+  ],
+  [
+   "m",
+   "Les œufs et les larves de Sarcoptes scabiei :",
+   [
+    "les œufs sont ovales et mesurent 150 µm de long sur 100 µm de large",
+    "ils éclosent au bout de 3 à 4 jours",
+    "les larves hexapodes quittent le sillon pour gagner la surface de la peau",
+    "elles y cherchent un pli cutané ou un follicule pileux, puis muent en nymphes puis en adultes",
+    "les larves restent dans le sillon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La ponte s'effectue pendant toute la durée de vie de la femelle, soit 1 à 2 mois."
+  ],
+  [
+   "m",
+   "La gale commune de l'adulte :",
+   [
+    "la période d'incubation est de 8 à 15 jours, réduite à quelques jours en cas de réinfection",
+    "le maître symptôme est le prurit, généralisé, tenace, à recrudescence nocturne",
+    "il épargne habituellement le visage, le dos, la paume des mains et la plante des pieds",
+    "on le retrouve souvent dans l'entourage du patient",
+    "le prurit prédomine le matin"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un prurit nocturne dans toute une famille : la gale est le premier diagnostic à évoquer."
+  ],
+  [
+   "m",
+   "La topographie de l'éruption dans la gale commune :",
+   [
+    "les espaces interdigitaux",
+    "la face antérieure des poignets, les coudes",
+    "l'ombilic, les fesses, la face interne des cuisses",
+    "les organes génitaux externes, avec le chancre scabieux, et les mamelons",
+    "le visage et le cuir chevelu"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez l'adulte, le visage est épargné : c'est un élément du diagnostic."
+  ],
+  [
+   "m",
+   "Le sillon scabieux et la vésicule perlée :",
+   [
+    "le sillon est une petite traînée en zigzag de 1 à 2 cm",
+    "il est difficile à voir chez les gens aux mains propres",
+    "la partie antérieure du sillon est marquée par la vésicule perlée",
+    "c'est une bulle minuscule, de la taille d'une tête d'épingle, due à une réaction œdémateuse locale autour de la femelle",
+    "le sillon est toujours bien visible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La vésicule perlée marque l'endroit où se trouve la femelle : c'est là qu'il faut gratter pour le prélèvement."
+  ],
+  [
+   "m",
+   "La gale du nourrisson :",
+   [
+    "elle épargne habituellement les doigts",
+    "sa localisation caractéristique est la plante des pieds dans les premières semaines",
+    "les paumes, les régions axillaires, l'ombilic, les fesses, les bras, la poitrine et les cuisses sont aussi atteints",
+    "le nourrisson est agité, pleure constamment et dort peu",
+    "elle touche surtout les espaces interdigitaux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La surinfection des lésions n'est pas rare chez le nourrisson."
+  ],
+  [
+   "m",
+   "La gale hyperkératosique ou croûteuse :",
+   [
+    "elle était anciennement appelée gale norvégienne",
+    "elle atteint les sujets dont les défenses immunitaires sont amoindries",
+    "elle est peu prurigineuse",
+    "les lésions squamo-croûteuses peuvent se généraliser à tout le corps, y compris le visage, le dos, les mains et la plante des pieds",
+    "elle est très prurigineuse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "N'importe quelle lésion grouille de sarcoptes : c'est ce qui en fait une forme extrêmement contagieuse."
+  ],
+  [
+   "m",
+   "Les autres formes cliniques de la gale :",
+   [
+    "la gale profuse se rencontre chez l'immunodéprimé ou sous corticothérapie locale ou générale",
+    "ses lésions diffuses ressemblent à celles du sujet âgé, sans l'hyperkératose",
+    "la gale des gens propres, ou gale invisible, est trompeuse car pauci-lésionnelle",
+    "il faut y penser devant tout prurit diffus persistant",
+    "toutes les formes sont riches en lésions"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans la gale invisible, le diagnostic repose sur l'anamnèse et la recherche attentive de lésions spécifiques."
+  ],
+  [
+   "m",
+   "Les formes compliquées de la gale :",
+   [
+    "la surinfection avec impétiginisation des lésions : tout impétigo de l'adulte doit faire rechercher une gale",
+    "l'eczématisation, secondaire à la gale ou à son traitement",
+    "les nodules post-scabieux, lésions papulo-nodulaires rouges ou cuivrées persistant plusieurs semaines après un traitement efficace",
+    "ces nodules ne contiennent pas de sarcopte et sont d'origine immuno-allergique",
+    "les nodules post-scabieux signent un échec du traitement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les nodules post-scabieux ne sont pas un échec : ils sont la trace immunologique d'une infestation guérie."
+  ],
+  [
+   "m",
+   "Le prélèvement dans la gale :",
+   [
+    "il peut être orienté grâce à un dermatoscope",
+    "le test à l'encre de Chine met en évidence les sillons : après essuyage, le sillon apparaît plus marqué que la peau adjacente",
+    "il faut gratter profondément les lésions susceptibles de contenir les parasites, vésicule perlée et squames, au vaccinostyle",
+    "les prélèvements peuvent être éclaircis dans une goutte de potasse ou de lactophénol",
+    "aucun prélèvement n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La technique du scotch-test existe aussi, mais n'est pas effectuée en routine."
+  ],
+  [
+   "m",
+   "Les sites de recherche des sillons :",
+   [
+    "les espaces interdigitaux et les poignets",
+    "les papules péri-ombilicales",
+    "les papules mamelonnaires chez la femme adulte",
+    "les lésions du gland chez l'homme et les régions palmoplantaires chez le petit enfant",
+    "le cuir chevelu"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La topographie du prélèvement suit celle de l'éruption, et change avec l'âge."
+  ],
+  [
+   "m",
+   "L'examen microscopique dans la gale :",
+   [
+    "la mise en évidence du sarcopte est difficile et demande un personnel expérimenté",
+    "l'examen des squames ou sérosités est considéré comme la méthode de référence",
+    "les prélèvements sont examinés au faible grossissement, à l'objectif 10, entre lame et lamelle",
+    "les squames sont déposées dans du sérum physiologique ou un mélange éclaircissant : KOH à 30 %, chloral-lactophénol, noir chlorazole",
+    "une coloration est indispensable"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les préparations sont examinées directement, sans coloration."
+  ],
+  [
+   "m",
+   "L'aspect microscopique du sarcopte :",
+   [
+    "il est repéré au faible grossissement",
+    "il est brunâtre, plus foncé que la kératine",
+    "il se présente sous forme de structures arrondies à contours très nets, avec des striations transversales",
+    "les œufs apparaissent clairs, avec une coque bien dessinée",
+    "il est invisible au faible grossissement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Vu le faible nombre de sarcoptes dans les lésions, plusieurs examens sont parfois nécessaires avant de conclure."
+  ],
+  [
+   "m",
+   "Les examens complémentaires dans la gale :",
+   [
+    "l'hyperéosinophilie sanguine est inconstante",
+    "en routine, il n'existe pas encore de diagnostic biologique sérologique de la gale",
+    "le dosage des IgE spécifiques dirigées contre des antigènes du sarcopte est en cours d'évaluation",
+    "la PCR sur prélèvement cutané a une excellente sensibilité, mais n'est pas réalisable en pratique courante",
+    "la sérologie est l'examen de référence"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le diagnostic doit être fait vite, pour traiter vite : la PCR arrive trop tard."
+  ],
+  [
+   "m",
+   "Les traitements acaricides de la gale :",
+   [
+    "le benzoate de benzyle (Ascabiol) s'utilise par voie externe",
+    "l'esdépalléthrine associée au pipéronyl butoxyde (Sprégal) est un pyréthrinoïde de synthèse",
+    "le lindane est également un acaricide externe",
+    "l'ivermectine (Stromectol) s'utilise par voie orale, à 200 µg/kg, soit 12 mg en une prise pour un adulte de 60 kg",
+    "aucun traitement n'existe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le but est de guérir le malade et d'éviter la contamination des sujets contacts."
+  ],
+  [
+   "m",
+   "Les indications thérapeutiques dans la gale :",
+   [
+    "dans la gale commune à lésions récentes, le traitement acaricide externe est indiqué",
+    "le traitement par voie orale peut compléter le traitement local en cas de lésions évoluées et très prurigineuses",
+    "dans la gale hyperkératosique, le traitement per os est recommandé, associé au traitement local",
+    "une seconde cure per os ou locale y est recommandée",
+    "un seul traitement local suffit toujours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chaque produit a son mode d'emploi, variable selon l'âge et les circonstances : il faut le respecter."
+  ],
+  [
+   "m",
+   "Le schéma thérapeutique de la gale :",
+   [
+    "le soir, le sujet prend un bain tiède, puis applique le produit acaricide après séchage",
+    "l'Ascabiol doit agir 12 heures chez l'enfant de moins de 2 ans et la femme enceinte",
+    "il doit agir 24 heures chez l'enfant de plus de 2 ans et l'adulte",
+    "à la fin du traitement, le sujet prend un bain",
+    "le produit s'applique sur peau mouillée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le traitement des sujets contacts est indispensable : traiter seul, c'est se réinfester."
+  ],
+  [
+   "m",
+   "Le traitement du linge dans la gale :",
+   [
+    "le linge de toilette, le linge de corps et les draps sont enfermés dans un sac plastique hermétique",
+    "ils sont préalablement mis en contact avec un scabicide pendant 72 heures",
+    "ils sont ensuite lavés au savon, si possible à plus de 60 °C",
+    "la literie, les vêtements et les chaussures peuvent être saupoudrés d'un insecticide et entreposés 5 à 7 jours",
+    "le linge n'a pas besoin d'être traité"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'acarien ne survit pas plus de quatre jours hors de la peau : l'isolement du linge suffit à le tuer."
+  ],
+  [
+   "m",
+   "Le suivi et la prévention de la gale :",
+   [
+    "après le traitement, le prurit peut persister quelques jours, par irritation due au traitement ou par échec thérapeutique",
+    "il est conseillé de faire éventuellement une seconde application une semaine après la première",
+    "il faut traiter tous les membres de la famille en même temps que le patient",
+    "les manifestations cliniques peuvent survenir seulement deux à trois semaines après le contact",
+    "un prurit persistant signe toujours un échec"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est ce délai de deux à trois semaines qui impose de traiter l'entourage, même sans aucun signe."
+  ]
+ ]
+}

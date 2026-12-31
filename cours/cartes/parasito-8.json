@@ -205,6 +205,258 @@
     3
    ],
    "Il faut aussi traiter l'entourage et laver la literie : sans cela, la famille se recontamine."
+  ],
+  [
+   "m",
+   "L'intérêt de l'oxyurose :",
+   [
+    "c'est une maladie cosmopolite très répandue dans le monde",
+    "elle touche surtout les enfants",
+    "en plus des signes digestifs, elle entraîne des manifestations extra-digestives pouvant faire errer le diagnostic",
+    "son diagnostic nécessite une technique coprologique spéciale, le scotch-test",
+    "elle touche surtout l'adulte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Même si elle n'est pas liée au péril fécal proprement dit, sa prévention passe par l'éducation des populations."
+  ],
+  [
+   "m",
+   "Classification d'Enterobius vermicularis :",
+   [
+    "phylum des Nematoda",
+    "classe des Secernentea",
+    "ordre des Ascaridida",
+    "famille des Oxyuridae",
+    "famille des Trichinellidae"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le parasite a été décrit par Linné en 1758 ; des écrits indiens de 180 avant Jésus-Christ en faisaient déjà état."
+  ],
+  [
+   "m",
+   "Le mâle d'Enterobius vermicularis :",
+   [
+    "il mesure 2 à 5 mm sur 0,1 à 0,2 mm de diamètre",
+    "son extrémité postérieure est recourbée ventralement",
+    "elle porte un spicule copulateur",
+    "son appareil génital comprend un testicule, une vésicule séminale et un canal éjaculateur",
+    "il est plus grand que la femelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le mâle meurt très souvent après la fécondation ; la femelle, elle, vit 4 à 8 semaines."
+  ],
+  [
+   "m",
+   "La femelle d'Enterobius vermicularis :",
+   [
+    "elle mesure 9 à 13 mm sur 0,3 à 0,5 mm de diamètre",
+    "son corps est droit ou légèrement arqué, avec une partie médiane plus épaisse",
+    "son extrémité postérieure est rectiligne, effilée et pointue",
+    "son utérus est rempli de milliers d'œufs, ce qui le distend",
+    "son extrémité postérieure est recourbée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La vulve s'ouvre au niveau du tiers antérieur du corps."
+  ],
+  [
+   "m",
+   "La partie céphalique de l'oxyure :",
+   [
+    "elle porte la bouche, entourée de trois lèvres rétractiles",
+    "elle présente un renflement cuticulaire vésiculaire",
+    "ce renflement est strié transversalement",
+    "l'œsophage est musculeux, avec un bulbe postérieur caractéristique",
+    "elle est dépourvue de bouche"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le bulbe œsophagien postérieur est un caractère de reconnaissance du genre."
+  ],
+  [
+   "m",
+   "La nutrition et la résistance de l'oxyure :",
+   [
+    "le parasite se nourrit de débris alimentaires",
+    "il n'est qu'exceptionnellement hématophage",
+    "les œufs vivent quelques semaines dans la nature selon les conditions climatiques",
+    "ils résistent une dizaine de jours à la dessiccation",
+    "il est franchement hématophage"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les œufs tiennent 3 semaines entre 17 et 20 °C : d'où la contamination par la literie et les jouets."
+  ],
+  [
+   "m",
+   "Le pouvoir pathogène de l'oxyure :",
+   [
+    "malgré leur nombre dans la région cæco-appendiculaire, les oxyures sont très peu responsables de complications appendiculaires",
+    "les morsures de la muqueuse anale par les femelles expliquent l'irritation et le prurit intense",
+    "l'absence de migration tissulaire rend l'hyperéosinophilie inconstante",
+    "quand elle existe, elle est légère, entre 6 et 20 %",
+    "l'hyperéosinophilie est constante et massive"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pas de migration dans les tissus, donc pas de grande éosinophilie : c'est ce qui distingue l'oxyurose de l'ascaridiose."
+  ],
+  [
+   "m",
+   "Le réservoir et la réceptivité dans l'oxyurose :",
+   [
+    "l'homme est à la fois l'hôte définitif et le réservoir de parasite",
+    "il existe d'autres espèces chez les primates, mais elles ne passent pas chez l'homme",
+    "tout homme est réceptif et il n'y a pas d'immunité naturelle",
+    "les enfants sont plus atteints que les adultes, et l'intensité de l'infestation y est plus élevée",
+    "les animaux domestiques sont le réservoir"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La variabilité entre individus tient surtout au comportement, non à l'immunité."
+  ],
+  [
+   "m",
+   "Les signes digestifs et généraux de l'oxyurose :",
+   [
+    "des gastralgies, une diarrhée, des nausées, des vomissements, une anorexie",
+    "des troubles du comportement : irritabilité, agressivité, instabilité, agitation nocturne",
+    "des signes nerveux à type de convulsions et de crises épileptiformes",
+    "une vulvo-vaginite avec prurit vulvaire et leucorrhées chez la fillette",
+    "elle ne donne aucun signe général"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Hippocrate avait déjà relié l'irritabilité et l'insomnie à la présence du ver."
+  ],
+  [
+   "m",
+   "L'examen de la marge anale dans l'oxyurose :",
+   [
+    "le prurit anal est le symptôme typique, surtout important la nuit",
+    "l'inflammation de la marge anale est piquetée de petits points rouges, traces des morsures des femelles",
+    "on observe des lésions de grattage, qui peuvent se surinfecter",
+    "on peut observer des paquets de vers au niveau du sphincter",
+    "la marge anale est toujours normale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La première infestation passe le plus souvent inaperçue : c'est l'infestation massive qui fait le prurit."
+  ],
+  [
+   "m",
+   "Les complications de l'oxyurose :",
+   [
+    "une surinfection des lésions de grattage",
+    "une dermatite anale, rare mais possible",
+    "une appendicite",
+    "des localisations atypiques : péritoine, poumons, vessie",
+    "elle n'a aucune complication"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La spécificité du diagnostic parasitologique et l'automédication font souvent sous-estimer la maladie."
+  ],
+  [
+   "m",
+   "Les résultats du diagnostic de l'oxyurose :",
+   [
+    "l'examen macroscopique des selles peut montrer de nombreux petits vers blancs et mobiles",
+    "l'examen direct des selles peut montrer les œufs lorsqu'une femelle a éclaté dans l'ampoule rectale",
+    "le diagnostic peut être fait par la découverte de vers adultes sur la literie ou les sous-vêtements",
+    "il peut aussi l'être par leur découverte au niveau de la marge anale",
+    "seule la sérologie permet le diagnostic"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Au cours de leur migration, certaines femelles bourrées d'œufs éclatent et libèrent des milliers d'œufs dans les selles."
+  ],
+  [
+   "m",
+   "Les posologies du traitement de l'oxyurose :",
+   [
+    "pamoate de pyrantel : 6 comprimés de 125 mg en une prise chez l'adulte, 10 mg/kg chez l'enfant",
+    "albendazole : 400 mg en prise unique chez l'adulte, 5 mg/kg chez l'enfant",
+    "flubendazole : 100 mg en prise unique",
+    "mébendazole : 200 mg par jour pendant 3 jours",
+    "un traitement de 21 jours est nécessaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il est impératif de renouveler la cure 15 à 21 jours plus tard, pour prévenir la rétro-infestation et l'auto-infestation."
+  ],
+  [
+   "m",
+   "La prévention de l'oxyurose :",
+   [
+    "le but est de rompre la chaîne épidémiologique et d'éviter la contamination de l'homme sain",
+    "individuellement : lavage des mains avant chaque repas, ongles coupés à ras, sous-vêtements serrés chez l'enfant",
+    "une bonne hygiène alimentaire",
+    "collectivement : dépistage et traitement des porteurs",
+    "aucune prévention n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les traitements de masse contre les géohelminthiases semblent avoir un impact sur la prévalence de l'oxyurose."
   ]
  ]
 }

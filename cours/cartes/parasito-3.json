@@ -1,1 +1,854 @@
-{"chap": "parasito-3", "src": "Trichomonoses et balantidiose (Dr M. Ndiaye)", "obj": ["Définir les trichomonoses et décrire la morphologie des agents", "Connaître le cycle biologique de Trichomonas", "Décrire les circonstances du diagnostic clinique et biologique", "Planifier le traitement et énumérer 3 mesures prophylactiques"], "cards": [["m", "La trichomonose uro-génitale :", ["est une parasitose du tractus uro-génital", "elle atteint la femme comme l'homme", "elle est sexuellement transmise", "elle est due au flagellé Trichomonas vaginalis", "elle est due à un champignon"], [0, 1, 2, 3], "Une IST à protozoaire flagellé.", "Définis la trichomonose uro-génitale."], ["m", "Trichomonas vaginalis :", ["existe uniquement sous forme de trophozoïte", "il n'a pas de forme kystique", "piriforme, de 15 à 30 µm", "4 flagelles antérieurs et une membrane ondulante", "possède une forme kystique résistante"], [0, 1, 2, 3], "Pas de kyste : fragile hors de l'organisme.", "Décris Trichomonas vaginalis."], ["m", "Le cycle de Trichomonas vaginalis :", ["est un cycle monoxène court chez l'homme", "la contamination est sexuelle", "il se multiplie par division binaire", "il siège sur les muqueuses génitales", "il passe par un hôte intermédiaire"], [0, 1, 2, 3], "Un seul hôte, transmission directe.", "Décris le cycle de Trichomonas vaginalis."], ["m", "La trichomonose chez la femme :", ["asymptomatique dans 15 à 20 % des cas", "vaginite avec leucorrhées mousseuses", "prurit intense et brûlures mictionnelles", "dyspareunie", "toujours asymptomatique"], [0, 1, 2, 3], "Leucorrhées mousseuses et prurit.", "Décris la trichomonose chez la femme."], ["m", "La trichomonose chez l'homme :", ["asymptomatique dans 90 % des cas", "sinon urétrite discrète avec goutte matinale", "prurit urétral", "complications : prostatite, épididymite", "symptomatique dans 90 % des cas"], [0, 1, 2, 3], "Presque toujours muette : d'où le traitement du partenaire.", "Décris la trichomonose chez l'homme."], ["m", "Le prélèvement pour rechercher Trichomonas vaginalis :", ["après 24 heures d'abstinence", "écouvillonnage des culs-de-sac vaginaux et de l'urètre", "premier jet d'urine du matin", "écoulement urétral chez l'homme", "selles du matin"], [0, 1, 2, 3], "Prélèvement local, acheminé vite.", "Comment fait-on le prélèvement pour rechercher Trichomonas vaginalis ?"], ["m", "Le diagnostic biologique de la trichomonose :", ["examen direct à l'état frais : parasite mobile « en tourniquet »", "colorations : MGG, Gram, Papanicolaou", "pH vaginal supérieur à 4,5", "nombreux polynucléaires", "hémoculture"], [0, 1, 2, 3], "L'état frais : le mouvement en tourniquet.", "Comment se fait le diagnostic biologique de la trichomonose ?"], ["m", "Le traitement de la trichomonose uro-génitale :", ["les nitro-imidazolés", "métronidazole (Flagyl)", "tinidazole ou secnidazole en dose unique de 2 g", "traitement simultané du partenaire", "une bêtalactamine"], [0, 1, 2, 3], "Imidazolés, et le partenaire aussi.", "Quel est le traitement de la trichomonose uro-génitale ?"], ["m", "La prophylaxie de la trichomonose :", ["le traitement du partenaire", "l'utilisation de préservatifs", "l'examen périodique des sujets à risque", "l'information sur les IST", "la vaccination"], [0, 1, 2, 3], "Partenaire, préservatif, dépistage.", "Cite 3 mesures prophylactiques de la trichomonose."], ["m", "La trichomonose intestinale :", ["est une parasitose du gros intestin", "due à Trichomonas intestinalis", "transmise par le péril fécal", "souvent bien tolérée, avec diarrhée en cas de pullulation", "est sexuellement transmise"], [0, 1, 2, 3], "Péril fécal, et peu pathogène.", "Qu'est-ce que la trichomonose intestinale ?"], ["m", "La présence de Trichomonas intestinalis dans les selles :", ["ne suffit pas à le rendre responsable des troubles", "sauf s'il est en très grand nombre", "et sans autre agent entéropathogène associé", "impose donc de chercher une autre cause", "signe toujours sa responsabilité"], [0, 1, 2, 3], "Un commensal fréquent : prudence.", "Comment interpréter la présence de Trichomonas intestinalis dans les selles ?"], ["m", "La balantidiose :", ["est due au seul cilié pathogène de l'homme", "Balantidium coli", "parasite habituel du porc", "transmise par ingestion de kystes", "est due à un flagellé"], [0, 1, 2, 3], "Balantidium coli, du porc à l'homme.", "Qu'est-ce que la balantidiose ?"], ["m", "Balantidium coli :", ["trophozoïte ovoïde géant, d'environ 100 × 50 µm", "couvert de cils", "avec un péristome antérieur", "2 noyaux : macronucleus et micronucleus", "mesure 5 µm"], [0, 1, 2, 3], "Le plus grand protozoaire parasite de l'homme.", "Décris Balantidium coli."], ["m", "La balantidiose : clinique et traitement :", ["souvent asymptomatique", "sinon diarrhée ou dysenterie avec glaires et ténesme", "elle peut simuler une amibiase", "traitement : métronidazole ou cyclines", "traitement : antipaludiques"], [0, 1, 2, 3], "Un tableau dysentérique, traité par métronidazole.", "Décris la clinique et le traitement de la balantidiose."]]}
+{
+ "chap": "parasito-3",
+ "src": "Trichomonoses et balantidiose (Dr M. Ndiaye) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitres 3 (balantidiose) et 6 (trichomonoses)",
+ "obj": [
+  "Définir les trichomonoses et décrire la morphologie des agents",
+  "Connaître le cycle biologique de Trichomonas",
+  "Décrire les circonstances du diagnostic clinique et biologique",
+  "Planifier le traitement et énumérer 3 mesures prophylactiques"
+ ],
+ "cards": [
+  [
+   "m",
+   "La trichomonose uro-génitale :",
+   [
+    "est une parasitose du tractus uro-génital",
+    "elle atteint la femme comme l'homme",
+    "elle est sexuellement transmise",
+    "elle est due au flagellé Trichomonas vaginalis",
+    "elle est due à un champignon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une IST à protozoaire flagellé.",
+   "Définis la trichomonose uro-génitale."
+  ],
+  [
+   "m",
+   "Trichomonas vaginalis :",
+   [
+    "existe uniquement sous forme de trophozoïte",
+    "il n'a pas de forme kystique",
+    "piriforme, de 15 à 30 µm",
+    "4 flagelles antérieurs et une membrane ondulante",
+    "possède une forme kystique résistante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pas de kyste : fragile hors de l'organisme.",
+   "Décris Trichomonas vaginalis."
+  ],
+  [
+   "m",
+   "Le cycle de Trichomonas vaginalis :",
+   [
+    "est un cycle monoxène court chez l'homme",
+    "la contamination est sexuelle",
+    "il se multiplie par division binaire",
+    "il siège sur les muqueuses génitales",
+    "il passe par un hôte intermédiaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un seul hôte, transmission directe.",
+   "Décris le cycle de Trichomonas vaginalis."
+  ],
+  [
+   "m",
+   "La trichomonose chez la femme :",
+   [
+    "asymptomatique dans 15 à 20 % des cas",
+    "vaginite avec leucorrhées mousseuses",
+    "prurit intense et brûlures mictionnelles",
+    "dyspareunie",
+    "toujours asymptomatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Leucorrhées mousseuses et prurit.",
+   "Décris la trichomonose chez la femme."
+  ],
+  [
+   "m",
+   "La trichomonose chez l'homme :",
+   [
+    "asymptomatique dans 90 % des cas",
+    "sinon urétrite discrète avec goutte matinale",
+    "prurit urétral",
+    "complications : prostatite, épididymite",
+    "symptomatique dans 90 % des cas"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Presque toujours muette : d'où le traitement du partenaire.",
+   "Décris la trichomonose chez l'homme."
+  ],
+  [
+   "m",
+   "Le prélèvement pour rechercher Trichomonas vaginalis :",
+   [
+    "après 24 heures d'abstinence",
+    "écouvillonnage des culs-de-sac vaginaux et de l'urètre",
+    "premier jet d'urine du matin",
+    "écoulement urétral chez l'homme",
+    "selles du matin"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Prélèvement local, acheminé vite.",
+   "Comment fait-on le prélèvement pour rechercher Trichomonas vaginalis ?"
+  ],
+  [
+   "m",
+   "Le diagnostic biologique de la trichomonose :",
+   [
+    "examen direct à l'état frais : parasite mobile « en tourniquet »",
+    "colorations : MGG, Gram, Papanicolaou",
+    "pH vaginal supérieur à 4,5",
+    "nombreux polynucléaires",
+    "hémoculture"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'état frais : le mouvement en tourniquet.",
+   "Comment se fait le diagnostic biologique de la trichomonose ?"
+  ],
+  [
+   "m",
+   "Le traitement de la trichomonose uro-génitale :",
+   [
+    "les nitro-imidazolés",
+    "métronidazole (Flagyl)",
+    "tinidazole ou secnidazole en dose unique de 2 g",
+    "traitement simultané du partenaire",
+    "une bêtalactamine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Imidazolés, et le partenaire aussi.",
+   "Quel est le traitement de la trichomonose uro-génitale ?"
+  ],
+  [
+   "m",
+   "La prophylaxie de la trichomonose :",
+   [
+    "le traitement du partenaire",
+    "l'utilisation de préservatifs",
+    "l'examen périodique des sujets à risque",
+    "l'information sur les IST",
+    "la vaccination"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Partenaire, préservatif, dépistage.",
+   "Cite 3 mesures prophylactiques de la trichomonose."
+  ],
+  [
+   "m",
+   "La trichomonose intestinale :",
+   [
+    "est une parasitose du gros intestin",
+    "due à Trichomonas intestinalis",
+    "transmise par le péril fécal",
+    "souvent bien tolérée, avec diarrhée en cas de pullulation",
+    "est sexuellement transmise"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Péril fécal, et peu pathogène.",
+   "Qu'est-ce que la trichomonose intestinale ?"
+  ],
+  [
+   "m",
+   "La présence de Trichomonas intestinalis dans les selles :",
+   [
+    "ne suffit pas à le rendre responsable des troubles",
+    "sauf s'il est en très grand nombre",
+    "et sans autre agent entéropathogène associé",
+    "impose donc de chercher une autre cause",
+    "signe toujours sa responsabilité"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un commensal fréquent : prudence.",
+   "Comment interpréter la présence de Trichomonas intestinalis dans les selles ?"
+  ],
+  [
+   "m",
+   "La balantidiose :",
+   [
+    "est due au seul cilié pathogène de l'homme",
+    "Balantidium coli",
+    "parasite habituel du porc",
+    "transmise par ingestion de kystes",
+    "est due à un flagellé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Balantidium coli, du porc à l'homme.",
+   "Qu'est-ce que la balantidiose ?"
+  ],
+  [
+   "m",
+   "Balantidium coli :",
+   [
+    "trophozoïte ovoïde géant, d'environ 100 × 50 µm",
+    "couvert de cils",
+    "avec un péristome antérieur",
+    "2 noyaux : macronucleus et micronucleus",
+    "mesure 5 µm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le plus grand protozoaire parasite de l'homme.",
+   "Décris Balantidium coli."
+  ],
+  [
+   "m",
+   "La balantidiose : clinique et traitement :",
+   [
+    "souvent asymptomatique",
+    "sinon diarrhée ou dysenterie avec glaires et ténesme",
+    "elle peut simuler une amibiase",
+    "traitement : métronidazole ou cyclines",
+    "traitement : antipaludiques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un tableau dysentérique, traité par métronidazole.",
+   "Décris la clinique et le traitement de la balantidiose."
+  ],
+  [
+   "m",
+   "La trichomonose urogénitale, définition :",
+   [
+    "c'est une infection sexuellement transmissible bénigne, cosmopolite et fréquente",
+    "elle est due à Trichomonas vaginalis, protozoaire flagellé",
+    "c'est un parasite strict des voies urogénitales",
+    "c'est la première cause d'infection sexuellement transmissible dans le monde",
+    "elle est due à une bactérie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'OMS estime à 170 millions le nombre de personnes atteintes chaque année dans le monde."
+  ],
+  [
+   "m",
+   "L'épidémiologie de la trichomonose urogénitale :",
+   [
+    "Trichomonas vaginalis est fréquemment retrouvé chez la femme entre 16 et 35 ans",
+    "il touche 20 à 25 % d'entre elles pendant la période de fertilité",
+    "la vaginite à T. vaginalis représente 50 % des vaginites avec leucorrhées",
+    "le taux de transmission lors d'un rapport sexuel est de 80 %",
+    "elle est plus fréquente chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les hommes sont en général des porteurs sains, asymptomatiques ou peu symptomatiques."
+  ],
+  [
+   "m",
+   "Les associations de germes avec Trichomonas vaginalis :",
+   [
+    "la coexistence avec Candida albicans est fréquente",
+    "l'association avec le gonocoque, les chlamydia, les mycoplasmes et le VIH est possible",
+    "T. vaginalis peut phagocyter le gonocoque",
+    "cela protège le gonocoque des traitements antibiotiques",
+    "aucune association n'est décrite"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un gonocoque abrité dans un trichomonas échappe à l'antibiotique : d'où les échecs de traitement."
+  ],
+  [
+   "m",
+   "Le pronostic de la trichomonose urogénitale :",
+   [
+    "chez la femme, on note une relation entre la parasitose et le cancer du col ou l'infertilité",
+    "au cours de la grossesse, elle peut être responsable d'une rupture prématurée des membranes",
+    "elle peut donner des enfants de petit poids à la naissance",
+    "elle augmente probablement la prédisposition à l'infection par le VIH",
+    "elle est sans conséquence"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une IST dite bénigne, mais qui pèse sur la fertilité, la grossesse et le risque d'infection par le VIH."
+  ],
+  [
+   "m",
+   "Taxonomie de Trichomonas vaginalis :",
+   [
+    "phylum des Sarcomastigophora",
+    "sous-phylum des Mastigophora",
+    "classe des Zoomastigophorea",
+    "ordre des Trichomonadida",
+    "phylum des Apicomplexa"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Mastigophora veut dire porteur de fouet : ce sont les flagellés."
+  ],
+  [
+   "m",
+   "La morphologie de Trichomonas vaginalis :",
+   [
+    "c'est un parasite strictement humain qui n'existe que sous forme végétative",
+    "il n'existe pas de forme kystique et il meurt rapidement dans le milieu extérieur",
+    "le trophozoïte est en amande, arrondi ou ovalaire, de 10 à 15 µm sur 7 à 10 µm",
+    "il porte quatre flagelles libres antérieurs et un flagelle récurrent formant une membrane ondulante",
+    "il possède une forme kystique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'absence de kyste explique que la transmission ne puisse être que directe et vénérienne."
+  ],
+  [
+   "m",
+   "Les organites de Trichomonas vaginalis :",
+   [
+    "un axostyle qui traverse la cellule et la dépasse en arrière",
+    "un noyau ovalaire à la partie antérieure du corps",
+    "un corps parabasal en forme de ruban, incurvé sur le noyau",
+    "un kinétoplaste d'où partent les flagelles",
+    "il est dépourvu d'axostyle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La membrane ondulante ne fait qu'environ la moitié de la longueur de la cellule : c'est un caractère distinctif."
+  ],
+  [
+   "m",
+   "L'habitat de Trichomonas vaginalis :",
+   [
+    "chez la femme, il parasite la cavité vaginale et l'urètre, surtout quand l'acidité vaginale est diminuée",
+    "il peut aussi siéger dans la vessie, les glandes de Skène et de Bartholin",
+    "ces glandes constituent des repères échappant au traitement, source possible de récidive",
+    "chez l'homme, il siège dans l'urètre, le sillon balano-préputial, la prostate et les vésicules séminales",
+    "il parasite l'intestin"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Traiter sans penser aux glandes de Skène et de Bartholin, c'est préparer la rechute."
+  ],
+  [
+   "m",
+   "La biologie de Trichomonas vaginalis :",
+   [
+    "il est très sensible à la dessiccation",
+    "il peut survivre 1 à 2 heures sur une surface humide et jusqu'à 24 heures dans les urines ou le sperme à 20 °C",
+    "ses conditions optimales sont 35 à 37 °C, un pH de 5,5 à 6 et l'anaérobiose",
+    "il se nourrit par osmose et se multiplie par division longitudinale",
+    "il résiste bien à la dessiccation"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il lui faut de l'humidité, de la chaleur et pas d'oxygène : autant dire les conditions du rapport sexuel."
+  ],
+  [
+   "m",
+   "La pathogénie et la transmission de la trichomonose :",
+   [
+    "50 % des cas sont asymptomatiques, surtout chez l'homme",
+    "T. vaginalis est responsable de 30 % des urétrites non gonococciques",
+    "la contamination se fait uniquement par voie sexuelle directe",
+    "le risque de transmission dépend de l'âge, de l'activité sexuelle et du nombre de partenaires",
+    "elle se transmet par l'eau"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La contamination par les linges de toilette ou les sièges de WC est exceptionnelle : le parasite ne survit pas une heure sur un objet."
+  ],
+  [
+   "m",
+   "Les facteurs favorisant la trichomonose urogénitale :",
+   [
+    "les troubles hormonaux liés à la contraception orale, la ménopause et la grossesse",
+    "l'alcalinité du pH des sécrétions vaginales",
+    "la flore associée : staphylocoque, streptocoque, lactobacille",
+    "l'humidité",
+    "un pH vaginal acide"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le pH normal du vagin se situe entre 3,8 et 4,5 : c'est son alcalinisation qui ouvre la porte au parasite."
+  ],
+  [
+   "m",
+   "La clinique de la trichomonose chez la femme :",
+   [
+    "des leucorrhées spumeuses, aérées, jaune-vert, continuelles et nauséabondes",
+    "un prurit vulvaire avec sensation de brûlure, des dyspareunies, parfois une cystite",
+    "à l'examen, la vulve est rouge vif, avec un exsudat douloureux à l'introduction du spéculum",
+    "la muqueuse vaginale est rouge écarlate avec un piqueté hémorragique plus foncé",
+    "les leucorrhées sont blanches et grumeleuses"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Des leucorrhées blanches et grumeleuses évoqueraient plutôt une candidose."
+  ],
+  [
+   "m",
+   "La clinique de la trichomonose chez l'homme :",
+   [
+    "elle est le plus souvent asymptomatique",
+    "on peut rarement observer un écoulement génital ou une goutte matinale",
+    "ou une cystite, ou une hémospermie",
+    "l'absence de signes chez l'homme favorise la dissémination du parasite",
+    "elle est toujours bruyante chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est pourquoi tous les partenaires doivent être traités, même sans aucun signe."
+  ],
+  [
+   "m",
+   "Le prélèvement dans la trichomonose urogénitale :",
+   [
+    "chez la femme, les sécrétions sont prélevées au cul-de-sac postérieur après pose d'un spéculum",
+    "avant toute toilette intime et tout traitement, et en évitant les rapports 24 à 48 heures avant",
+    "chez l'homme, on recueille la première sérosité matinale au méat et les urines du premier jet, avant toute miction",
+    "le massage de la prostate augmente la sensibilité du prélèvement",
+    "la toilette préalable est recommandée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Hors du laboratoire, un écouvillon en milieu de Stuart conserve les parasites 24 heures à température ambiante."
+  ],
+  [
+   "m",
+   "L'examen direct dans la trichomonose :",
+   [
+    "il se fait entre lame et lamelle, à l'objectif 10 ou 40",
+    "il doit être effectué le plus rapidement possible, dans une goutte d'eau physiologique à 37 °C",
+    "c'est pour éviter le refroidissement des formes végétatives",
+    "à l'état frais, le parasite a une mobilité caractéristique en tourniquet ou en tourbillon",
+    "il peut être différé sans conséquence"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La mobilité en tourniquet est le signe qui fait le diagnostic au microscope."
+  ],
+  [
+   "m",
+   "La culture et le frottis coloré dans la trichomonose :",
+   [
+    "en cas d'examen direct négatif, la culture se fait sur milieu diphasique de Pasteur ou gélose chocolat",
+    "les cultures sont maintenues en anaérobiose dans une jarre pendant 2 à 7 jours",
+    "c'est une méthode très sensible, capable de détecter quelques centaines de parasites seulement",
+    "le frottis coloré au May-Grünwald-Giemsa donne une fréquence élevée de faux négatifs",
+    "la culture est inutile"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sur frottis positif : cytoplasme bleu, organites violet pourpre, noyau allongé à la partie antérieure."
+  ],
+  [
+   "m",
+   "Le diagnostic différentiel avec Trichomonas intestinalis :",
+   [
+    "c'est un parasite du gros intestin",
+    "il peut se retrouver dans les prélèvements vaginaux, du fait de la proximité entre le vagin et l'anus",
+    "il a une forme en amande, pointue aux deux extrémités",
+    "sa membrane ondulante s'étend sur la totalité de la longueur du flagellé",
+    "aucune confusion n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Membrane ondulante sur toute la longueur pour T. intestinalis, sur la moitié seulement pour T. vaginalis."
+  ],
+  [
+   "m",
+   "L'interprétation des résultats dans la trichomonose :",
+   [
+    "chez la femme, la présence de trichomonas à l'état frais ou sur frottis confirme le diagnostic",
+    "en cas de résultat négatif, il faut chercher les causes d'erreur et reprendre le prélèvement avant de conclure",
+    "la mise en évidence de T. vaginalis n'élimine pas une infection associée à gonocoque ou à Chlamydia",
+    "chez l'homme, la recherche est aléatoire et un résultat négatif est sans valeur",
+    "un résultat négatif élimine le diagnostic"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les méthodes par PCR ont une sensibilité de 95 % et une spécificité de 98 %."
+  ],
+  [
+   "m",
+   "Le traitement de la trichomonose urogénitale :",
+   [
+    "le but est de guérir le malade, d'éviter les rechutes et les complications",
+    "tous les partenaires sexuels doivent être traités en même temps, même sans signe d'infection",
+    "les rapports sexuels doivent être proscrits pendant le traitement, ou protégés",
+    "le traitement repose sur les 5-nitro-imidazolés : métronidazole, secnidazole, tinidazole, ornidazole",
+    "seul le patient symptomatique est traité"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Traiter un seul des deux partenaires, c'est garantir la récidive au rapport suivant."
+  ],
+  [
+   "m",
+   "La balantidiose, définition :",
+   [
+    "c'est une zooanthroponose due à un infusoire, parasite habituel du porc",
+    "c'est une protozoose intestinale due à un cilié, Balantidium coli",
+    "le nom Balantidium vient du grec balanto, qui veut dire sac, en raison de sa morphologie",
+    "elle est liée au péril fécal et hydrique",
+    "elle est due à un flagellé"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est le seul cilié pathogène pour l'homme : voilà pourquoi il ne ressemble à aucun autre parasite intestinal."
+  ],
+  [
+   "m",
+   "L'intérêt de la balantidiose :",
+   [
+    "c'est une affection parasitaire rare, dont la prévalence habituelle est inférieure à 1 %",
+    "la maladie humaine est fréquente là où l'hygiène fécale et alimentaire est insuffisante",
+    "elle peut évoluer vers une forme grave avec risque de perforation intestinale",
+    "des formes extra-intestinales peuvent se développer",
+    "c'est une affection très fréquente"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle est fréquente dans les régions où l'élevage du porc est important et où le porc vit au contact de l'homme."
+  ],
+  [
+   "m",
+   "Taxonomie de Balantidium coli :",
+   [
+    "phylum des Ciliophora",
+    "classe des Kinetofragminophorea",
+    "ordre des Trichostomatida",
+    "famille des Balantiididae",
+    "phylum des Apicomplexa"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il existe d'autres espèces porcines : B. suis et B. caviae."
+  ],
+  [
+   "m",
+   "Le trophozoïte de Balantidium coli :",
+   [
+    "c'est un protozoaire de grande taille, de forme ovoïde, mesurant 50 à 200 µm sur 20 à 70 µm",
+    "son extrémité antérieure porte le cytostome, ou bouche, et est plus effilée que la partie postérieure",
+    "la partie postérieure s'ouvre par un anus",
+    "il possède deux noyaux : un macronucléus végétatif et un micronucléus de reproduction",
+    "il mesure moins de 10 µm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le micronucléus, petit et arrondi, est situé dans la concavité du macronucléus réniforme."
+  ],
+  [
+   "m",
+   "La multiplication de Balantidium coli :",
+   [
+    "la plus fréquente est la division binaire de la cellule et des noyaux : c'est la division asexuée",
+    "après un certain nombre de ces divisions se produit une multiplication sexuée, ou conjugaison",
+    "celle-ci comporte un accolement de deux parasites par fusion partielle des membranes",
+    "elle comporte surtout un échange réciproque de matériel chromatinien avant la séparation",
+    "il ne se multiplie que de façon sexuée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Division puis conjugaison : c'est le mode de reproduction propre aux ciliés."
+  ],
+  [
+   "m",
+   "Le kyste de Balantidium coli :",
+   [
+    "il est arrondi ou sphérique et mesure 50 à 60 µm de diamètre",
+    "sa paroi est épaisse et transparente",
+    "c'est la forme de résistance et de transmission du parasite",
+    "l'enkystement s'effectue dans le côlon, au sein des matières fécales déjà déshydratées",
+    "on le trouve dans les selles diarrhéiques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Justement non : comme il se forme dans des selles déshydratées, le kyste ne se trouve pas dans les selles diarrhéiques."
+  ],
+  [
+   "m",
+   "La pathogénie de la balantidiose :",
+   [
+    "Balantidium coli produit une enzyme protéolytique, la hyaluronidase",
+    "celle-ci coupe et digère les entérocytes",
+    "cela provoque une ulcération du côlon avec infiltration de lymphocytes et de polynucléaires",
+    "les lésions sont des ulcères très localisés et superficiels, avec hémorragies et infection bactérienne",
+    "le parasite n'est pas lytique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une perforation du côlon ou une appendicite peut être fatale sans prise en charge précoce."
+  ],
+  [
+   "m",
+   "Les hôtes et la contamination dans la balantidiose :",
+   [
+    "le porc est l'hôte définitif, le parasitisme de l'homme est accidentel",
+    "l'homme constitue un réservoir avec 80 % de porteurs sains",
+    "les matières fécales du porc sont infestantes pour l'homme",
+    "la transmission est oro-fécale, par ingestion d'eau ou d'aliments souillés par les kystes",
+    "la contamination est sexuelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les kystes survivent 15 jours à 20-25 °C, et 2 mois à basse température en milieu humide."
+  ],
+  [
+   "m",
+   "Le cycle de Balantidium coli :",
+   [
+    "après ingestion, les kystes se fendent et libèrent les formes végétatives dans l'intestin grêle",
+    "les trophozoïtes colonisent ensuite le gros intestin",
+    "ils s'y multiplient par division binaire transversale ou par conjugaison",
+    "certains s'enkystent pour devenir des kystes infestants",
+    "le cycle nécessite un hôte intermédiaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Gagnant la sous-muqueuse, ils peuvent progresser vers d'autres organes : voies broncho-alvéolaires, voies urinaires."
+  ],
+  [
+   "m",
+   "La clinique de la balantidiose :",
+   [
+    "les formes latentes sont fréquentes",
+    "les formes aiguës associent douleurs abdominales et diarrhée glairo-sanguinolente, simulant une dysenterie amibienne",
+    "elles peuvent se compliquer d'hémorragie, de perforation et d'abcès métastatiques",
+    "des abcès hépatiques et des colites chroniques ont été rapportés",
+    "elle est toujours symptomatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'atteinte broncho-pulmonaire ou génito-urinaire avec insuffisance rénale peut être mortelle, et de diagnostic difficile."
+  ],
+  [
+   "m",
+   "Le diagnostic parasitologique de la balantidiose :",
+   [
+    "les selles permettent de mettre en évidence les trophozoïtes et les kystes",
+    "l'examen à l'état frais montre des trophozoïtes 3 fois plus grands que les flagellés, à mouvement rapide",
+    "la coloration au lugol permet de bien visualiser leur paroi, qui apparaît double",
+    "la rectoscopie permet de rechercher les trophozoïtes au niveau des lésions",
+    "le diagnostic est uniquement sérologique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les trophozoïtes peuvent aussi être détectés dans le liquide broncho-alvéolaire ou les urines lors des localisations correspondantes."
+  ],
+  [
+   "m",
+   "Les techniques de concentration dans la balantidiose :",
+   [
+    "la concentration de Ritchie utilise le mélange formol-éther",
+    "les kystes se retrouvent dans la phase aqueuse, c'est-à-dire le culot",
+    "l'inconvénient de Ritchie est d'être limitée aux seuls kystes",
+    "le mélange merthiolate-iode-formol colore bien les kystes et les formes végétatives, et conserve les selles",
+    "aucune concentration n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le MIF a l'avantage de permettre des examens différés, sans détérioration des kystes."
+  ],
+  [
+   "m",
+   "Le diagnostic différentiel de Balantidium coli dans le liquide broncho-alvéolaire :",
+   [
+    "les formes végétatives peuvent être confondues avec les cellules épithéliales ciliées",
+    "elles sont morphologiquement semblables",
+    "la différence se fait sur la taille",
+    "Balantidium coli mesure 150 à 200 µm, les cellules épithéliales ciliées moins de 30 µm",
+    "aucune confusion n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "À l'hématoxyline-éosine, les cils sont uniformes chez B. coli et polaires dans les cellules épithéliales."
+  ]
+ ]
+}

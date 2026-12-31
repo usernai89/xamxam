@@ -1,1 +1,730 @@
-{"chap": "parasito-4", "src": "Coccidioses intestinales (Dr M. Ndiaye)", "obj": ["Définir les coccidioses intestinales et décrire la morphologie des principales espèces", "Connaître le réservoir et le mode de contamination de Cryptosporidium et Isospora belli", "Décrire le cycle biologique de chaque agent", "Indiquer les circonstances du diagnostic biologique", "Planifier le traitement et énumérer deux modes de prévention"], "cards": [["m", "Les coccidioses intestinales :", ["sont dues à des coccidies", "qui vivent dans les cellules épithéliales de l'intestin", "Cryptosporidium", "Isospora (Cystoisospora) belli et Cyclospora cayetanensis", "sont dues à des helminthes"], [0, 1, 2, 3], "Des protozoaires intracellulaires de l'entérocyte.", "Définis les coccidioses intestinales."], ["m", "L'intérêt des coccidioses intestinales :", ["ce sont des infections opportunistes", "très fréquentes au cours du VIH", "responsables de diarrhées graves et prolongées", "l'isosporose est un critère de sida", "elles ne touchent que l'immunocompétent"], [0, 1, 2, 3], "Opportunistes majeures du sida.", "Quel est l'intérêt des coccidioses intestinales ?"], ["m", "L'oocyste d'Isospora belli :", ["ovalaire allongé à extrémité effilée", "de 24-33 × 12-16 µm, à coque mince", "non sporulé à l'émission : un seul sporoblaste", "mûr, il contient 2 sporocystes de 4 sporozoïtes", "mesure 4 à 6 µm"], [0, 1, 2, 3], "Grand, allongé, non sporulé à l'émission.", "Décris l'oocyste d'Isospora belli."], ["m", "L'oocyste de Cryptosporidium :", ["petit, de 4 à 6 µm, arrondi", "contient 4 sporozoïtes sans sporocyste", "déjà infectant à l'émission", "coloré en rouge par le Ziehl-Neelsen modifié", "mesure 30 µm"], [0, 1, 2, 3], "Petit, rouge au Ziehl, infectant d'emblée.", "Décris l'oocyste de Cryptosporidium."], ["m", "L'oocyste de Cyclospora cayetanensis :", ["sphérique et réfringent, de 8 à 10 µm", "non sporulé à l'émission", "il a une autofluorescence naturelle", "mûr : 2 sporocystes de 2 sporozoïtes", "est infectant dès l'émission"], [0, 1, 2, 3], "Autofluorescent, non sporulé à l'émission.", "Décris l'oocyste de Cyclospora cayetanensis."], ["m", "Les réservoirs des coccidies intestinales :", ["Isospora belli : strictement humain", "Cryptosporidium : jeunes animaux (veaux, agneaux)", "Cryptosporidium : aussi l'homme, c'est une anthropozoonose", "Cyclospora : surtout humain", "Isospora belli : le porc"], [0, 1, 2, 3], "Isospora : l'homme ; Cryptosporidium : l'homme et l'animal.", "Quels sont les réservoirs des coccidies intestinales ?"], ["m", "La contamination par les coccidies intestinales :", ["par voie orale, par les oocystes sporulés", "par les mains sales", "par l'eau souillée", "par les aliments souillés", "par piqûre d'insecte"], [0, 1, 2, 3], "Péril fécal, eau et aliments.", "Comment se contamine-t-on par les coccidies intestinales ?"], ["m", "Les oocystes de Cryptosporidium et l'eau potable :", ["ils survivent des mois dans le milieu extérieur", "ils résistent à l'eau de Javel", "ils sont détruits par la chaleur au-delà de 72 °C", "ils sont détruits par la congélation à −70 °C", "ils sont détruits par la chloration habituelle"], [0, 1, 2, 3], "Résistants au chlore : d'où les épidémies hydriques.", "Pourquoi les oocystes de Cryptosporidium posent-ils un problème pour l'eau potable ?"], ["m", "Le cycle monoxène des coccidies intestinales :", ["ingestion d'oocystes mûrs", "libération des sporozoïtes qui envahissent les entérocytes", "schizogonie : multiplication asexuée", "puis gamogonie et formation des oocystes rejetés dans les selles", "il nécessite un hôte intermédiaire"], [0, 1, 2, 3], "Un seul hôte : schizogonie puis gamogonie.", "Décris le cycle monoxène des coccidies intestinales."], ["m", "Les facteurs favorisant les coccidioses intestinales :", ["le péril fécal", "les collectivités d'enfants, avec des épidémies en crèche", "la profession, chez les vétérinaires", "la malnutrition et surtout l'immunodépression", "l'altitude"], [0, 1, 2, 3], "Péril fécal et immunodépression.", "Quels facteurs favorisent les coccidioses intestinales ?"], ["m", "La clinique chez l'immunocompétent :", ["diarrhée liquide non sanglante", "douleurs abdominales et nausées", "fièvre", "guérison spontanée en une quinzaine de jours, sauf Cyclospora", "diarrhée sanglante prolongée"], [0, 1, 2, 3], "Bénigne et spontanément résolutive.", "Décris la clinique chez l'immunocompétent."], ["m", "La clinique chez l'immunodéprimé :", ["diarrhée cholériforme et prolongée", "déshydratation", "malabsorption", "perte de poids massive, de 20 à 30 kg", "guérison spontanée en 15 jours"], [0, 1, 2, 3], "Cholériforme, avec dénutrition majeure.", "Décris la clinique chez l'immunodéprimé."], ["m", "Le diagnostic des coccidioses intestinales :", ["recherche des oocystes dans les selles", "après concentration", "également sur tubage duodénal ou lavage broncho-alvéolaire", "coloration de Ziehl-Neelsen modifiée", "hémoculture"], [0, 1, 2, 3], "Selles concentrées + Ziehl modifié.", "Comment se fait le diagnostic des coccidioses intestinales ?"], ["m", "Le traitement des coccidioses intestinales :", ["isosporose et cyclosporose : cotrimoxazole (Bactrim forte)", "prolongé chez l'immunodéprimé", "cryptosporidiose : nitazoxanide", "cryptosporidiose : surtout restaurer l'immunité (antirétroviraux)", "cryptosporidiose : cotrimoxazole en dose unique"], [0, 1, 2, 3], "Cotrimoxazole pour l'une, restauration immunitaire pour l'autre.", "Quel est le traitement des coccidioses intestinales ?"], ["m", "La prévention des coccidioses intestinales :", ["la lutte contre le péril fécal", "l'eau potable et le lavage des mains", "le lavage des fruits et légumes", "la chimioprophylaxie par cotrimoxazole chez l'immunodéprimé", "la vaccination"], [0, 1, 2, 3], "Hygiène, et cotrimoxazole chez l'immunodéprimé.", "Cite deux modes de prévention des coccidioses intestinales."]]}
+{
+ "chap": "parasito-4",
+ "src": "Coccidioses intestinales (Dr M. Ndiaye) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 4 : coccidioses intestinales",
+ "obj": [
+  "Définir les coccidioses intestinales et décrire la morphologie des principales espèces",
+  "Connaître le réservoir et le mode de contamination de Cryptosporidium et Isospora belli",
+  "Décrire le cycle biologique de chaque agent",
+  "Indiquer les circonstances du diagnostic biologique",
+  "Planifier le traitement et énumérer deux modes de prévention"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les coccidioses intestinales :",
+   [
+    "sont dues à des coccidies",
+    "qui vivent dans les cellules épithéliales de l'intestin",
+    "Cryptosporidium",
+    "Isospora (Cystoisospora) belli et Cyclospora cayetanensis",
+    "sont dues à des helminthes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Des protozoaires intracellulaires de l'entérocyte.",
+   "Définis les coccidioses intestinales."
+  ],
+  [
+   "m",
+   "L'intérêt des coccidioses intestinales :",
+   [
+    "ce sont des infections opportunistes",
+    "très fréquentes au cours du VIH",
+    "responsables de diarrhées graves et prolongées",
+    "l'isosporose est un critère de sida",
+    "elles ne touchent que l'immunocompétent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Opportunistes majeures du sida.",
+   "Quel est l'intérêt des coccidioses intestinales ?"
+  ],
+  [
+   "m",
+   "L'oocyste d'Isospora belli :",
+   [
+    "ovalaire allongé à extrémité effilée",
+    "de 24-33 × 12-16 µm, à coque mince",
+    "non sporulé à l'émission : un seul sporoblaste",
+    "mûr, il contient 2 sporocystes de 4 sporozoïtes",
+    "mesure 4 à 6 µm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Grand, allongé, non sporulé à l'émission.",
+   "Décris l'oocyste d'Isospora belli."
+  ],
+  [
+   "m",
+   "L'oocyste de Cryptosporidium :",
+   [
+    "petit, de 4 à 6 µm, arrondi",
+    "contient 4 sporozoïtes sans sporocyste",
+    "déjà infectant à l'émission",
+    "coloré en rouge par le Ziehl-Neelsen modifié",
+    "mesure 30 µm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Petit, rouge au Ziehl, infectant d'emblée.",
+   "Décris l'oocyste de Cryptosporidium."
+  ],
+  [
+   "m",
+   "L'oocyste de Cyclospora cayetanensis :",
+   [
+    "sphérique et réfringent, de 8 à 10 µm",
+    "non sporulé à l'émission",
+    "il a une autofluorescence naturelle",
+    "mûr : 2 sporocystes de 2 sporozoïtes",
+    "est infectant dès l'émission"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Autofluorescent, non sporulé à l'émission.",
+   "Décris l'oocyste de Cyclospora cayetanensis."
+  ],
+  [
+   "m",
+   "Les réservoirs des coccidies intestinales :",
+   [
+    "Isospora belli : strictement humain",
+    "Cryptosporidium : jeunes animaux (veaux, agneaux)",
+    "Cryptosporidium : aussi l'homme, c'est une anthropozoonose",
+    "Cyclospora : surtout humain",
+    "Isospora belli : le porc"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Isospora : l'homme ; Cryptosporidium : l'homme et l'animal.",
+   "Quels sont les réservoirs des coccidies intestinales ?"
+  ],
+  [
+   "m",
+   "La contamination par les coccidies intestinales :",
+   [
+    "par voie orale, par les oocystes sporulés",
+    "par les mains sales",
+    "par l'eau souillée",
+    "par les aliments souillés",
+    "par piqûre d'insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Péril fécal, eau et aliments.",
+   "Comment se contamine-t-on par les coccidies intestinales ?"
+  ],
+  [
+   "m",
+   "Les oocystes de Cryptosporidium et l'eau potable :",
+   [
+    "ils survivent des mois dans le milieu extérieur",
+    "ils résistent à l'eau de Javel",
+    "ils sont détruits par la chaleur au-delà de 72 °C",
+    "ils sont détruits par la congélation à −70 °C",
+    "ils sont détruits par la chloration habituelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Résistants au chlore : d'où les épidémies hydriques.",
+   "Pourquoi les oocystes de Cryptosporidium posent-ils un problème pour l'eau potable ?"
+  ],
+  [
+   "m",
+   "Le cycle monoxène des coccidies intestinales :",
+   [
+    "ingestion d'oocystes mûrs",
+    "libération des sporozoïtes qui envahissent les entérocytes",
+    "schizogonie : multiplication asexuée",
+    "puis gamogonie et formation des oocystes rejetés dans les selles",
+    "il nécessite un hôte intermédiaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un seul hôte : schizogonie puis gamogonie.",
+   "Décris le cycle monoxène des coccidies intestinales."
+  ],
+  [
+   "m",
+   "Les facteurs favorisant les coccidioses intestinales :",
+   [
+    "le péril fécal",
+    "les collectivités d'enfants, avec des épidémies en crèche",
+    "la profession, chez les vétérinaires",
+    "la malnutrition et surtout l'immunodépression",
+    "l'altitude"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Péril fécal et immunodépression.",
+   "Quels facteurs favorisent les coccidioses intestinales ?"
+  ],
+  [
+   "m",
+   "La clinique chez l'immunocompétent :",
+   [
+    "diarrhée liquide non sanglante",
+    "douleurs abdominales et nausées",
+    "fièvre",
+    "guérison spontanée en une quinzaine de jours, sauf Cyclospora",
+    "diarrhée sanglante prolongée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Bénigne et spontanément résolutive.",
+   "Décris la clinique chez l'immunocompétent."
+  ],
+  [
+   "m",
+   "La clinique chez l'immunodéprimé :",
+   [
+    "diarrhée cholériforme et prolongée",
+    "déshydratation",
+    "malabsorption",
+    "perte de poids massive, de 20 à 30 kg",
+    "guérison spontanée en 15 jours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cholériforme, avec dénutrition majeure.",
+   "Décris la clinique chez l'immunodéprimé."
+  ],
+  [
+   "m",
+   "Le diagnostic des coccidioses intestinales :",
+   [
+    "recherche des oocystes dans les selles",
+    "après concentration",
+    "également sur tubage duodénal ou lavage broncho-alvéolaire",
+    "coloration de Ziehl-Neelsen modifiée",
+    "hémoculture"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Selles concentrées + Ziehl modifié.",
+   "Comment se fait le diagnostic des coccidioses intestinales ?"
+  ],
+  [
+   "m",
+   "Le traitement des coccidioses intestinales :",
+   [
+    "isosporose et cyclosporose : cotrimoxazole (Bactrim forte)",
+    "prolongé chez l'immunodéprimé",
+    "cryptosporidiose : nitazoxanide",
+    "cryptosporidiose : surtout restaurer l'immunité (antirétroviraux)",
+    "cryptosporidiose : cotrimoxazole en dose unique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cotrimoxazole pour l'une, restauration immunitaire pour l'autre.",
+   "Quel est le traitement des coccidioses intestinales ?"
+  ],
+  [
+   "m",
+   "La prévention des coccidioses intestinales :",
+   [
+    "la lutte contre le péril fécal",
+    "l'eau potable et le lavage des mains",
+    "le lavage des fruits et légumes",
+    "la chimioprophylaxie par cotrimoxazole chez l'immunodéprimé",
+    "la vaccination"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Hygiène, et cotrimoxazole chez l'immunodéprimé.",
+   "Cite deux modes de prévention des coccidioses intestinales."
+  ],
+  [
+   "m",
+   "Les coccidioses intestinales, généralités :",
+   [
+    "ce sont des affections cosmopolites provoquées par des sporozoaires",
+    "elles se caractérisent par une infestation digestive aboutissant à la production d'oocystes ou de sporocystes libérés dans les selles",
+    "leur cycle se déroule en deux phases : une phase sexuée, la gamétogonie, et une phase asexuée, la schizogonie",
+    "il en existe quatre : cystoisosporose, cryptosporidiose, cyclosporose et sarcocystose",
+    "elles sont dues à des helminthes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Trois sont dues à des parasites monoxènes ; seule la sarcocystose est due à des parasites hétéroxènes."
+  ],
+  [
+   "m",
+   "La cystoisosporose, définition :",
+   [
+    "c'est une coccidiose intestinale due à Cystoisospora belli",
+    "le parasite envahit les cellules épithéliales de l'intestin grêle",
+    "elle est liée au péril fécal",
+    "c'est une parasitose opportuniste au cours du VIH-sida",
+    "elle est due à un champignon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle est fréquente dans les régions tropicales et subtropicales, surtout chez les personnes immunodéprimées."
+  ],
+  [
+   "m",
+   "Taxonomie de Cystoisospora belli :",
+   [
+    "phylum des Apicomplexa",
+    "classe des Sporozoea",
+    "sous-classe des Coccidia",
+    "famille des Eimeriidae",
+    "phylum des Plathelminthes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le genre Cystoisospora s'appelait autrefois Isospora : les deux noms se rencontrent encore."
+  ],
+  [
+   "m",
+   "L'oocyste de Cystoisospora belli :",
+   [
+    "il est elliptique et mesure 30 à 33 µm sur 12 à 16 µm",
+    "sa membrane est lisse, mince et réfringente, avec un micropyle au pôle rétréci",
+    "à l'émission, il contient un sporoblaste : c'est l'oocyste immature, non sporulé",
+    "à maturité, il renferme 2 sporocystes contenant chacun 4 sporozoïtes en banane",
+    "il est sporulé dès l'émission"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'oocyste doit mûrir dans le milieu extérieur : il n'est pas infestant à la sortie."
+  ],
+  [
+   "m",
+   "Le cycle de Cystoisospora belli :",
+   [
+    "c'est un cycle direct, monoxène, qui se déroule dans les entérocytes",
+    "en phase asexuée, les sporozoïtes libérés pénètrent les cellules épithéliales et deviennent trophozoïtes",
+    "le schizonte mûr, ou rosace, fait éclater la cellule-hôte et libère des mérozoïtes",
+    "en phase sexuée, chaque gamétocyte mâle donne 8 microgamètes par exflagellation",
+    "le cycle nécessite un hôte intermédiaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La maturation de l'oocyste se poursuit à l'extérieur et aboutit en 3 à 4 jours. La durée totale du cycle est de 20 jours."
+  ],
+  [
+   "m",
+   "La clinique de la cystoisosporose :",
+   [
+    "chez l'immunocompétent, une entérite avec diarrhée aiguë qui guérit spontanément en quelques semaines",
+    "chez l'immunocompétent, une asthénie sans fièvre",
+    "chez l'immunodéprimé, une diarrhée chronique avec syndrome de malabsorption et déshydratation",
+    "chez l'immunodéprimé, des nausées, vomissements, douleurs abdominales en crampes et une stéatorrhée",
+    "elle est toujours grave"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une légère hyperéosinophilie et des cristaux de Charcot-Leyden dans les selles sont souvent associés à l'isosporose."
+  ],
+  [
+   "m",
+   "Le diagnostic de la cystoisosporose :",
+   [
+    "les prélèvements sont les selles et le liquide de tubage duodénal",
+    "la mise en évidence des oocystes se fait par examen direct et après concentration",
+    "les techniques diphasiques de Ritchie ou de Bailenger peuvent être utilisées",
+    "la technique de centrifugation-flottation de Faust est également utilisable",
+    "le diagnostic repose sur la sérologie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les oocystes de C. belli sont assez grands pour être vus sans coloration spéciale, contrairement à ceux de Cryptosporidium."
+  ],
+  [
+   "m",
+   "Le traitement de la cystoisosporose :",
+   [
+    "le cotrimoxazole s'administre à raison de 2 comprimés par jour pendant 7 jours",
+    "le nitazoxanide s'administre à raison de 2 comprimés de 500 mg par jour pendant 7 jours",
+    "l'association sulfadoxine-pyriméthamine peut être utilisée en dose unique de 3 comprimés, à renouveler",
+    "chez l'immunodéprimé, le traitement doit être répété car la rechute est de règle",
+    "aucun traitement n'est efficace"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez l'immunocompétent la guérison est certaine. La réhydratation est le traitement symptomatique."
+  ],
+  [
+   "m",
+   "La cryptosporidiose, définition :",
+   [
+    "c'est une coccidiose causée par des espèces du genre Cryptosporidium",
+    "elles parasitent les cellules épithéliales intestinales ou respiratoires de plusieurs vertébrés, dont l'homme",
+    "la forme intestinale est la plus courante",
+    "c'est une parasitose opportuniste au cours du VIH-sida",
+    "elle ne touche que l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'épidémie de Milwaukee en 1993, par contamination du réseau d'eau, a touché 400 000 personnes et causé 69 décès."
+  ],
+  [
+   "m",
+   "Les espèces de Cryptosporidium parasites de l'homme :",
+   [
+    "les plus fréquentes sont C. parvum et C. hominis",
+    "C. parvum s'appelait autrefois C. parvum génotype 2",
+    "C. hominis s'appelait C. parvum génotype 1",
+    "C. meleagridis, C. felis, C. canis, C. muris et C. andersoni peuvent aussi parasiter l'homme",
+    "une seule espèce parasite l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La première espèce, C. muris, a été décrite chez la souris par Tyzzer en 1907."
+  ],
+  [
+   "m",
+   "L'oocyste de Cryptosporidium, caractères morphologiques :",
+   [
+    "il est sphérique, de 4 à 6 µm de diamètre",
+    "il est réfringent, à paroi mince, avec un cytoplasme finement granuleux",
+    "il contient un corps résiduel sous forme de tache sombre et 2 ou 4 sporozoïtes en arc de cercle",
+    "ces structures internes n'étant pas toujours nettement visibles, des colorations spécifiques sont nécessaires",
+    "il mesure plus de 30 µm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Petit et transparent : sans coloration, on le confond avec une levure."
+  ],
+  [
+   "m",
+   "La pathogénie de la cryptosporidiose :",
+   [
+    "les parasites se multiplient dans les cellules épithéliales, qui éclatent sous la pression de leur nombre",
+    "cela entraîne l'atrophie et la fusion des villosités, et la disparition des microvillosités au site de fixation",
+    "le risque de passage à la chronicité est corrélé au taux de lymphocytes CD4",
+    "au-dessus de 180 CD4/µl le parasite est éliminé spontanément, en dessous plus de 80 % développent une forme chronique",
+    "le taux de CD4 n'a pas d'influence"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les atteintes biliaires, pancréatiques et pulmonaires sont généralement consécutives à l'atteinte intestinale."
+  ],
+  [
+   "m",
+   "Les deux types d'oocystes de Cryptosporidium :",
+   [
+    "les oocystes à paroi fine sont auto-infestants",
+    "leur paroi se lyse rapidement et libère les sporozoïtes qui pérennisent le cycle endogène",
+    "les oocystes à paroi épaisse sont éliminés avec les selles",
+    "ceux-ci sont capables d'infester un nouvel hôte immédiatement, et restent plusieurs mois dans le milieu extérieur",
+    "un seul type d'oocyste est produit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les oocystes à paroi fine expliquent l'auto-entretien de l'infection chez l'immunodéprimé. L'élimination commence en moyenne 7 jours après l'infestation."
+  ],
+  [
+   "m",
+   "La clinique de la cryptosporidiose :",
+   [
+    "chez l'immunocompétent, une entérite, parfois un syndrome cholériforme dans les cas extrêmes",
+    "chez l'immunodéprimé, une diarrhée profuse de 20 à 30 exonérations par jour, résistant à tout traitement classique",
+    "la perte liquidienne peut atteindre 3 à 6 litres en 24 heures",
+    "elle peut s'accompagner d'une atteinte hépatobiliaire, d'une pancréatite ou d'une atteinte pulmonaire",
+    "elle est toujours bénigne"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'atteinte pulmonaire donne toux, dyspnée et encombrement broncho-pulmonaire."
+  ],
+  [
+   "m",
+   "Les prélèvements et la concentration dans la cryptosporidiose :",
+   [
+    "les prélèvements sont les selles, le liquide de tubage duodénal et le liquide de lavage broncho-alvéolaire",
+    "l'examen direct expose à de nombreuses erreurs : on confond Cryptosporidium et les levures",
+    "il est indispensable de colorer les frottis",
+    "les techniques diphasiques de Ritchie ou de Bailenger servent à concentrer les parasites",
+    "l'examen direct suffit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le culot de concentration sert à faire les frottis qui seront colorés."
+  ],
+  [
+   "m",
+   "Les colorations des oocystes de Cryptosporidium :",
+   [
+    "la technique de Ziehl-Neelsen modifiée est la méthode de référence",
+    "elle colore les oocystes en rose pâle à rouge foncé, le corps résiduel plus foncé sur fond vert",
+    "la safranine de Visvesvara les colore en orange, la technique de Gomori-Grocott en brun",
+    "la coloration à l'auramine permet leur observation au microscope à fluorescence",
+    "aucune coloration n'est disponible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le Ziehl-Neelsen modifié colore plus de 60 % des oocystes présents sur le frottis."
+  ],
+  [
+   "m",
+   "Les tests immunologiques dans la cryptosporidiose :",
+   [
+    "les méthodes immunoenzymatiques détectent un antigène de Cryptosporidium dans les selles",
+    "leur sensibilité est supérieure à celle de la microscopie",
+    "des tests de diagnostic rapide sur membrane de nitrocellulose ont été développés",
+    "des TDR combinés Giardia-Cryptosporidium sont disponibles sur le marché",
+    "aucun test antigénique n'existe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En immunofluorescence directe, le pourtour de l'oocyste apparaît vert pomme brillant."
+  ],
+  [
+   "m",
+   "Le traitement de la cryptosporidiose :",
+   [
+    "aucune thérapeutique curative n'a fait la preuve de sa constante efficacité",
+    "le nitazoxanide s'administre à 2 comprimés de 500 mg par jour pendant 14 jours",
+    "la paromomycine peut être utilisée",
+    "la spiramycine peut être utilisée",
+    "un traitement constamment efficace existe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez l'immunodéprimé, c'est la restauration de l'immunité qui compte le plus : traiter le VIH traite la cryptosporidiose."
+  ],
+  [
+   "m",
+   "La cyclosporose, définition :",
+   [
+    "elle est causée par Cyclospora cayetanensis",
+    "ce protozoaire envahit le petit intestin, surtout chez l'immunodéprimé",
+    "il provoque un syndrome diarrhéique plus ou moins sévère",
+    "le genre Cyclospora comporte 17 espèces mais seule C. cayetanensis est pathogène pour l'homme",
+    "toutes les Cyclospora sont pathogènes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Son nom vient de l'université Cayetano au Pérou, où Ortega l'a classée comme coccidie en 1993."
+  ],
+  [
+   "m",
+   "L'oocyste de Cyclospora cayetanensis, caractères morphologiques :",
+   [
+    "il est bien sphérique, très réfringent, à contour lisse",
+    "sa taille est homogène, de 8 à 10 µm de diamètre",
+    "non sporulé, il contient 6 à 8 inclusions globuleuses ; sporulé, 2 sporocystes de 2 sporozoïtes chacun",
+    "il possède la propriété d'être autofluorescent",
+    "il mesure 4 µm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'autofluorescence bleue de sa coque, au microscope à fluorescence, est un caractère diagnostique précieux."
+  ],
+  [
+   "m",
+   "La résistance de Cyclospora cayetanensis :",
+   [
+    "son oocyste est très résistant dans le milieu extérieur",
+    "il résiste même dans l'eau d'adduction après chloration",
+    "cela explique les épidémies par le réseau de distribution",
+    "l'oocyste est non sporulé à l'émission et sporule entre 25 et 32 °C, à l'abri de la lumière",
+    "il est détruit par la chloration"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Résister à la chloration, c'est pouvoir contaminer une ville entière par son eau courante."
+  ],
+  [
+   "m",
+   "La clinique de la cyclosporose :",
+   [
+    "chez l'immunocompétent, c'est une diarrhée du voyageur, de 3 à 10 selles par jour, survenant 7 jours après l'infestation",
+    "elle est spontanément résolutive en quelques jours",
+    "chez l'immunodéprimé, la diarrhée chronique dure plus de quatre mois et peut évoluer vers la cachexie",
+    "les selles sont molles ou liquides, sans sang ni glaire, souvent décolorées par une stéatorrhée d'aspect métallisé",
+    "elle est toujours sanglante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'amaigrissement peut atteindre 5 à 10 kg et le pronostic vital peut être engagé. Une cholangite est possible."
+  ],
+  [
+   "m",
+   "La sarcocystose, définition :",
+   [
+    "appelée aussi sarcosporidiose, c'est une protozoose cosmopolite due à des espèces dixènes du genre Sarcocystis",
+    "la forme intestinale est due à Sarcocystis bovihominis et Sarcocystis suihominis",
+    "la forme musculaire, rare, correspond à l'enkystement des espèces regroupées sous le nom de Sarcocystis lindemanni",
+    "c'est la seule des quatre coccidioses intestinales due à un parasite hétéroxène",
+    "c'est un parasite monoxène"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Rommel et Heydorn ont montré en 1972 que l'ancienne Isospora hominis recouvrait deux parasites : l'un du bœuf, l'autre du porc."
+  ],
+  [
+   "m",
+   "Les formes de Sarcocystis :",
+   [
+    "l'oocyste est ovalaire, de 30 sur 15 µm, à paroi transparente et lisse",
+    "il perd rapidement sa membrane : on observe donc surtout des sporocystes ovoïdes de 14 sur 9 µm",
+    "ceux-ci contiennent 4 sporozoïtes en banane et un corps résiduel à un pôle",
+    "le sarcocyste est un kyste allongé de 1 à 4 mm dans les muscles de l'hôte intermédiaire",
+    "on observe toujours l'oocyste entier"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La paroi du sarcocyste, à deux couches, le divise en compartiments hébergeant de nombreux bradyzoïtes, ou corpuscules de Rainey."
+  ]
+ ]
+}

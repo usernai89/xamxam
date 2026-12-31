@@ -223,6 +223,258 @@
     3
    ],
    "Le scotch-test est la technique de l'oxyurose."
+  ],
+  [
+   "m",
+   "L'intérêt de la trichocéphalose :",
+   [
+    "elle est très fréquente et très répandue",
+    "elle est habituellement bénigne et asymptomatique, du fait du faible nombre de vers hébergés",
+    "les infestations élevées, surtout associées à une malnutrition, peuvent donner des complications graves chez le jeune enfant",
+    "elle est liée au péril fécal et à l'utilisation d'engrais humain, donc contrôlable par des moyens simples",
+    "elle est toujours grave"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Appartenant aux maladies tropicales négligées, elle bénéficie d'un programme mondial de lutte."
+  ],
+  [
+   "m",
+   "La partie céphalique du trichocéphale :",
+   [
+    "elle est filiforme, fine comme un brin de cheveu",
+    "elle contient un œsophage musculaire court",
+    "celui-ci est suivi d'une partie glandulaire plus longue, faite de cellules appelées stichosomes",
+    "cette partie filiforme occupe les trois quarts du ver",
+    "elle est la partie la plus large du ver"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est cette partie en fouet qui donne son nom au parasite, et qui s'implante dans la muqueuse."
+  ],
+  [
+   "m",
+   "La partie postérieure du trichocéphale :",
+   [
+    "elle est beaucoup plus large et contient la deuxième partie du tube digestif",
+    "chez le mâle, elle renferme un testicule filiforme, une vésicule séminale et un spicule copulateur dans une gaine",
+    "chez la femelle, on observe un ovaire filiforme, un oviducte et un utérus",
+    "l'orifice vulvaire est ventral et antérieur",
+    "elle est filiforme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La partie postérieure est enroulée en spirale chez le mâle, légèrement arquée chez la femelle."
+  ],
+  [
+   "m",
+   "Le réservoir de Trichuris trichiura :",
+   [
+    "l'homme en est l'unique réservoir",
+    "des trichocéphales d'animaux peuvent exceptionnellement infester l'homme",
+    "cette infestation est peu importante et de courte durée, du fait de leur mauvaise adaptation",
+    "Trichuris vulpis vient du chien et vit 12 à 16 mois, Trichuris suis vient du porc et vit 4 à 5 mois",
+    "le porc est le réservoir principal"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Trichuris trichiura est la seule espèce spécifique de l'homme."
+  ],
+  [
+   "m",
+   "La contamination et l'élimination dans la trichocéphalose :",
+   [
+    "la contamination directe se fait par les mains sales et la géophagie",
+    "la contamination indirecte se fait par l'eau et les aliments souillés",
+    "la femelle pond des œufs éliminés dans le milieu extérieur avec les selles",
+    "le trichocéphale émet environ 10 000 à 20 000 œufs par jour",
+    "la contamination est transcutanée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pas de passage par la peau : tout entre par la bouche."
+  ],
+  [
+   "m",
+   "Les facteurs favorisant la trichocéphalose :",
+   [
+    "la chaleur et l'humidité, qui favorisent l'évolution et la résistance des œufs",
+    "les conditions sanitaires défectueuses : péril fécal, dispersion des excréta, engrais humain",
+    "les conditions socio-économiques basses : promiscuité, concentration de population",
+    "la géophagie chez l'enfant et la profession d'agriculteur",
+    "la dessiccation favorise les œufs"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les œufs supportent le froid et la gelée jusqu'à -9 °C, mais sont sensibles à la dessiccation."
+  ],
+  [
+   "m",
+   "La répartition géographique de la trichocéphalose :",
+   [
+    "c'est une parasitose cosmopolite",
+    "le degré de parasitisme est variable selon les pays",
+    "selon l'OMS, 500 à 800 millions de sujets sont atteints dans le monde",
+    "elle est plus fréquente chez les enfants, sans distinction de sexe",
+    "elle est limitée à l'Afrique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les enfants constituent le groupe cible des campagnes de traitement de masse."
+  ],
+  [
+   "m",
+   "La phase d'invasion de la trichocéphalose :",
+   [
+    "la maladie passe souvent inaperçue et la découverte est fortuite, à l'occasion d'un examen de selles",
+    "on distingue une phase d'invasion et une phase de localisation intestinale",
+    "la primo-invasion est rarement massive, donc elle passe inaperçue",
+    "tout au plus observe-t-on une hyperéosinophilie sanguine suivant la courbe de Lavier",
+    "la phase d'invasion est toujours bruyante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La courbe de Lavier décrit la montée puis la décroissance de l'éosinophilie après une migration larvaire."
+  ],
+  [
+   "m",
+   "L'entérite et la recto-sigmoïdite trichocéphaliennes :",
+   [
+    "l'entérite associe gastralgies, nausées, vomissements et diarrhée de 15 à 20 selles par jour",
+    "la recto-sigmoïdo-colite est une dysenterie avec ténesmes",
+    "les évacuations y sont afécales, faites de mucus mélangé à du sang frais",
+    "le prolapsus rectal est fréquent chez l'enfant de moins de 2 ans, du fait des exonérations nombreuses",
+    "les selles sont normales"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le prolapsus laisse parfois voir les vers adultes à sa surface : c'est un diagnostic qui se fait à l'œil nu."
+  ],
+  [
+   "m",
+   "Les signes biologiques non spécifiques de la trichocéphalose :",
+   [
+    "la numération formule sanguine montre une hyperéosinophilie sanguine modérée",
+    "elle montre aussi une anémie normochrome",
+    "l'anémie ferriprive est liée à l'action spoliatrice du ver",
+    "le trichocéphale soustrait 5 microlitres de sang par parasite et par jour",
+    "il n'y a aucune anomalie biologique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un ver hématophage qui vit 5 à 10 ans : les vers s'accumulent, et l'anémie s'installe."
+  ],
+  [
+   "m",
+   "Les prélèvements et techniques dans la trichocéphalose :",
+   [
+    "on prélève les selles, de préférence fraîchement émises au laboratoire dans un récipient propre",
+    "sinon elles doivent être immédiatement acheminées au laboratoire",
+    "on fait un examen macroscopique puis un examen microscopique direct entre lame et lamelle",
+    "on peut concentrer par Ritchie, Willis, Kato-Katz ou Bailenger",
+    "le prélèvement est sanguin"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La morphologie en petit citron de l'œuf rend le diagnostic coprologique facile."
+  ],
+  [
+   "m",
+   "L'interprétation des résultats dans la trichocéphalose :",
+   [
+    "les vers adultes peuvent être retrouvés sur un prolapsus rectal",
+    "ils peuvent l'être dans les selles après traitement antiparasitaire suivi d'une purgation",
+    "il est important de renseigner le nombre d'œufs trouvés, pour le corréler au nombre de vers adultes",
+    "une infestation d'environ 1000 œufs par gramme de selles correspond à 10 à 30 vers adultes",
+    "le comptage des œufs est inutile"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Quantifier les œufs, c'est estimer la charge en vers : c'est ce qui distingue l'infection de la maladie."
+  ],
+  [
+   "m",
+   "Le traitement de la trichocéphalose :",
+   [
+    "le but est de guérir la maladie et d'éviter la survenue de complications",
+    "mébendazole : 200 mg par jour pendant 3 jours",
+    "flubendazole : 200 mg par jour pendant 3 jours",
+    "albendazole : 400 mg en une prise unique",
+    "aucun traitement n'est efficace"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ces molécules sont très efficaces et peuvent être renouvelées en cas d'échec ou de réinfestation."
+  ],
+  [
+   "m",
+   "La prévention de la trichocéphalose :",
+   [
+    "lutte contre le péril fécal : usage de latrines étanches",
+    "traitement de l'engrais humain avant son utilisation",
+    "approvisionnement des collectivités en eau potable, hygiène corporelle et alimentaire",
+    "dépistage et traitement des porteurs, traitement de masse contre les géohelminthiases",
+    "aucune prévention n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le traitement annuel ou semestriel par albendazole s'est montré bénéfique sur la croissance des enfants poly-parasités."
   ]
  ]
 }

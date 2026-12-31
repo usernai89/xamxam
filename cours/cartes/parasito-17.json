@@ -1,1 +1,596 @@
-{"chap": "parasito-17", "src": "Trichinose", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "La trichinose :", ["est une anthropozoonose cosmopolite", "due au nématode vivipare Trichinella spiralis", "transmise par l'ingestion de viande infestée", "elle évolue souvent par petites épidémies familiales", "est transmise par piqûre d'insecte"], [0, 1, 2, 3], "Trichinella spiralis, par la viande.", "Définis la trichinose."], ["m", "La contamination par la trichinose :", ["en mangeant de la viande crue ou mal cuite", "porc et sanglier", "phacochère", "ours ; la viande contient des larves enkystées", "en buvant de l'eau souillée"], [0, 1, 2, 3], "Viande mal cuite contenant des larves.", "Comment se contamine-t-on par la trichinose ?"], ["m", "Le réservoir de la trichinose :", ["le porc, réservoir domestique", "il s'infeste en mangeant des rats", "ou des carcasses de porcs", "il existe aussi une trichinose sylvatique : sanglier, phacochère", "le bœuf"], [0, 1, 2, 3], "Cycle domestique (porc, rat) et sylvatique.", "Quel est le réservoir domestique de la trichinose ?"], ["m", "Le cycle de Trichinella spiralis :", ["un même hôte est définitif et intermédiaire", "les larves ingérées deviennent adultes dans l'intestin", "les femelles pondent des larves qui gagnent la circulation", "elles s'enkystent dans les muscles striés", "il nécessite deux hôtes différents"], [0, 1, 2, 3], "Tout se passe chez le même hôte.", "Décris le cycle de Trichinella spiralis."], ["m", "Le kyste trichinien :", ["une larve enroulée en spirale", "entourée d'une réaction fibreuse ovoïde", "parallèle au grand axe des fibres musculaires", "il peut se calcifier avec le temps", "il siège dans le foie"], [0, 1, 2, 3], "Dans le muscle strié, parallèle aux fibres.", "Décris le kyste trichinien."], ["m", "La phase de début de la trichinose :", ["un catarrhe intestinal", "douleurs abdominales, vomissements, diarrhée profuse", "fièvre à 40-41 °C en plateau", "elle correspond à l'installation des adultes dans l'intestin", "elle est toujours muette"], [0, 1, 2, 3], "Diarrhée fébrile : la phase intestinale.", "Décris la phase de début de la trichinose."], ["m", "La période d'état de la trichinose :", ["fièvre et céphalées", "myalgies diffuses : douleur à la respiration, à la mastication, à la déglutition, trismus", "œdèmes de la face, surtout des paupières", "signes de migration larvaire et d'enkystement musculaire", "un prurit anal"], [0, 1, 2, 3], "Myalgies et œdème des paupières.", "Décris la période d'état de la trichinose."], ["m", "Les examens biologiques d'orientation de la trichinose :", ["une hyperéosinophilie importante, de 30 à 50 %", "une hyperleucocytose", "une vitesse de sédimentation accélérée", "une élévation des enzymes musculaires (CPK, aldolase)", "une anémie microcytaire"], [0, 1, 2, 3], "Éosinophilie massive et enzymes musculaires.", "Quels examens biologiques orientent vers une trichinose ?"], ["m", "Le diagnostic de certitude de la trichinose :", ["la biopsie musculaire", "sur le deltoïde ou un muscle douloureux", "examinée directement ou après digestion acide", "elle montre les larves enkystées", "l'examen des selles"], [0, 1, 2, 3], "La biopsie musculaire.", "Quel examen fait le diagnostic de certitude de la trichinose ?"], ["m", "Le traitement de la trichinose :", ["le plus précoce possible, avant l'enkystement", "albendazole ou flubendazole", "le thiabendazole était utilisé autrefois", "avec des corticoïdes dans les formes sévères", "la quinine"], [0, 1, 2, 3], "Vite, avant que les larves ne s'enkystent.", "Quel est le traitement de la trichinose ?"], ["m", "La prévention de la trichinose :", ["le contrôle vétérinaire des viandes", "la cuisson suffisante : les larves sont tuées à 63 °C", "la congélation prolongée à −20 °C", "sauf pour certaines espèces résistantes au froid", "le fumage suffit"], [0, 1, 2, 3], "Cuisson et contrôle vétérinaire.", "Comment prévient-on la trichinose ?"]]}
+{
+ "chap": "parasito-17",
+ "src": "Trichinose · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 13 : nématodoses intestinales (trichinose)",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "La trichinose :",
+   [
+    "est une anthropozoonose cosmopolite",
+    "due au nématode vivipare Trichinella spiralis",
+    "transmise par l'ingestion de viande infestée",
+    "elle évolue souvent par petites épidémies familiales",
+    "est transmise par piqûre d'insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Trichinella spiralis, par la viande.",
+   "Définis la trichinose."
+  ],
+  [
+   "m",
+   "La contamination par la trichinose :",
+   [
+    "en mangeant de la viande crue ou mal cuite",
+    "porc et sanglier",
+    "phacochère",
+    "ours ; la viande contient des larves enkystées",
+    "en buvant de l'eau souillée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Viande mal cuite contenant des larves.",
+   "Comment se contamine-t-on par la trichinose ?"
+  ],
+  [
+   "m",
+   "Le réservoir de la trichinose :",
+   [
+    "le porc, réservoir domestique",
+    "il s'infeste en mangeant des rats",
+    "ou des carcasses de porcs",
+    "il existe aussi une trichinose sylvatique : sanglier, phacochère",
+    "le bœuf"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cycle domestique (porc, rat) et sylvatique.",
+   "Quel est le réservoir domestique de la trichinose ?"
+  ],
+  [
+   "m",
+   "Le cycle de Trichinella spiralis :",
+   [
+    "un même hôte est définitif et intermédiaire",
+    "les larves ingérées deviennent adultes dans l'intestin",
+    "les femelles pondent des larves qui gagnent la circulation",
+    "elles s'enkystent dans les muscles striés",
+    "il nécessite deux hôtes différents"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Tout se passe chez le même hôte.",
+   "Décris le cycle de Trichinella spiralis."
+  ],
+  [
+   "m",
+   "Le kyste trichinien :",
+   [
+    "une larve enroulée en spirale",
+    "entourée d'une réaction fibreuse ovoïde",
+    "parallèle au grand axe des fibres musculaires",
+    "il peut se calcifier avec le temps",
+    "il siège dans le foie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans le muscle strié, parallèle aux fibres.",
+   "Décris le kyste trichinien."
+  ],
+  [
+   "m",
+   "La phase de début de la trichinose :",
+   [
+    "un catarrhe intestinal",
+    "douleurs abdominales, vomissements, diarrhée profuse",
+    "fièvre à 40-41 °C en plateau",
+    "elle correspond à l'installation des adultes dans l'intestin",
+    "elle est toujours muette"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Diarrhée fébrile : la phase intestinale.",
+   "Décris la phase de début de la trichinose."
+  ],
+  [
+   "m",
+   "La période d'état de la trichinose :",
+   [
+    "fièvre et céphalées",
+    "myalgies diffuses : douleur à la respiration, à la mastication, à la déglutition, trismus",
+    "œdèmes de la face, surtout des paupières",
+    "signes de migration larvaire et d'enkystement musculaire",
+    "un prurit anal"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Myalgies et œdème des paupières.",
+   "Décris la période d'état de la trichinose."
+  ],
+  [
+   "m",
+   "Les examens biologiques d'orientation de la trichinose :",
+   [
+    "une hyperéosinophilie importante, de 30 à 50 %",
+    "une hyperleucocytose",
+    "une vitesse de sédimentation accélérée",
+    "une élévation des enzymes musculaires (CPK, aldolase)",
+    "une anémie microcytaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Éosinophilie massive et enzymes musculaires.",
+   "Quels examens biologiques orientent vers une trichinose ?"
+  ],
+  [
+   "m",
+   "Le diagnostic de certitude de la trichinose :",
+   [
+    "la biopsie musculaire",
+    "sur le deltoïde ou un muscle douloureux",
+    "examinée directement ou après digestion acide",
+    "elle montre les larves enkystées",
+    "l'examen des selles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La biopsie musculaire.",
+   "Quel examen fait le diagnostic de certitude de la trichinose ?"
+  ],
+  [
+   "m",
+   "Le traitement de la trichinose :",
+   [
+    "le plus précoce possible, avant l'enkystement",
+    "albendazole ou flubendazole",
+    "le thiabendazole était utilisé autrefois",
+    "avec des corticoïdes dans les formes sévères",
+    "la quinine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Vite, avant que les larves ne s'enkystent.",
+   "Quel est le traitement de la trichinose ?"
+  ],
+  [
+   "m",
+   "La prévention de la trichinose :",
+   [
+    "le contrôle vétérinaire des viandes",
+    "la cuisson suffisante : les larves sont tuées à 63 °C",
+    "la congélation prolongée à −20 °C",
+    "sauf pour certaines espèces résistantes au froid",
+    "le fumage suffit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cuisson et contrôle vétérinaire.",
+   "Comment prévient-on la trichinose ?"
+  ],
+  [
+   "m",
+   "La trichinose, définition :",
+   [
+    "c'est une helminthiase cosmopolite",
+    "elle est due au développement dans l'organisme de Trichinella spiralis, ver rond vivipare",
+    "c'est une anthropozoonose, le parasite étant commun à l'homme et à de nombreux mammifères",
+    "elle se transmet par ingestion de viande infestée",
+    "elle est due à un ver plat"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle détermine des troubles intestinaux puis musculaires, par enkystement des larves."
+  ],
+  [
+   "m",
+   "Classification de Trichinella spiralis :",
+   [
+    "phylum des Nématodes",
+    "classe des Adenophorea",
+    "famille des Trichinellidae",
+    "genre Trichinella",
+    "classe des Secernentea"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Comme le trichocéphale, la trichine appartient à la classe des Adenophorea."
+  ],
+  [
+   "m",
+   "La morphologie de Trichinella spiralis :",
+   [
+    "c'est un petit nématode blanchâtre, visible à l'œil nu",
+    "le mâle mesure 1,5 mm de long sur 60 µm de large",
+    "la femelle est plus grande, de 3 à 5 mm de long",
+    "la partie antérieure est effilée, la partie postérieure plus large contient les glandes génitales",
+    "il mesure plusieurs centimètres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La bouche est pourvue d'un petit stylet, et l'œsophage s'étend sur plus de la moitié du corps."
+  ],
+  [
+   "m",
+   "La femelle de trichine et ses larves :",
+   [
+    "la femelle est vivipare",
+    "elle pond 1000 à 2000 larves par jour",
+    "les larves mesurent 100 µm de long sur environ 60 µm de diamètre",
+    "elles s'enroulent en spirale dans les muscles, formant un kyste",
+    "elle pond des œufs"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chaque femelle fécondée émet au total entre 6 000 et 10 000 embryons."
+  ],
+  [
+   "m",
+   "Le kyste de trichine :",
+   [
+    "il mesure 400 à 700 µm sur 250 à 300 µm",
+    "c'est une réaction fibreuse de l'hôte, faite d'histiocytes, de cellules géantes et d'éosinophiles",
+    "il entoure la larve enroulée en spirale",
+    "il est ovoïde et disposé parallèlement au grand axe des fibres musculaires",
+    "c'est une structure parasitaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le kyste est fabriqué par l'hôte, non par le parasite : c'est une réaction inflammatoire d'enkystement."
+  ],
+  [
+   "m",
+   "L'habitat de Trichinella spiralis :",
+   [
+    "les adultes vivent dans l'intestin grêle, particulièrement le jéjunum",
+    "les larves se localisent dans les muscles striés du même hôte",
+    "les hôtes sont l'homme et de nombreux animaux : porc, sanglier, chat, chien, ours blanc",
+    "le même hôte est à la fois hôte définitif et hôte intermédiaire",
+    "le parasite change d'hôte entre l'adulte et la larve"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est un parasite permanent, dont l'évolution comporte une migration entre deux organes d'un même hôte."
+  ],
+  [
+   "m",
+   "La contamination par la trichine :",
+   [
+    "l'homme s'infeste en mangeant de la viande crue ou mal cuite d'animaux infestés",
+    "porc, sanglier, phacochère, ours et phoque sont en cause",
+    "le jambon et les saucisses sont des aliments à risque",
+    "cela explique le caractère épidémique, parfois familial, de l'affection",
+    "la contamination est transcutanée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les saucisses peuvent contenir jusqu'à 100 000 larves pour 30 grammes."
+  ],
+  [
+   "m",
+   "La trichinose sylvatique :",
+   [
+    "de nombreuses espèces de carnassiers et de rongeurs sauvages sont atteintes",
+    "renard, chacal, coyote, sanglier, ours, phoques et morses sont concernés",
+    "ces prédateurs s'infestent en dévorant le cadavre d'autres prédateurs ou de rongeurs",
+    "le cannibalisme des rongeurs semble être un élément important du maintien de la trichinose sauvage",
+    "elle n'existe que chez les animaux domestiques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans le grand Nord, les petites épidémies viennent de la consommation de phoques ; en Afrique, de phacochères."
+  ],
+  [
+   "m",
+   "La trichinose domestique :",
+   [
+    "le porc et le rat y jouent un rôle prépondérant",
+    "le porc est le réservoir le plus important pour l'homme, d'autant qu'il supporte bien le parasite",
+    "il s'infeste en dévorant les rats gris des abattoirs et les carcasses d'autres porcs",
+    "le rat s'infeste surtout en dévorant ses congénères affaiblis par la maladie",
+    "le porc ne supporte pas le parasite"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un cycle qui tourne en vase clos dans l'abattoir : porc, rat, porc."
+  ],
+  [
+   "m",
+   "Le cycle de Trichinella spiralis, phase intestinale :",
+   [
+    "les larves enkystées sont absorbées avec la viande contaminée",
+    "dans l'estomac, la coque est dissoute et les larves libérées",
+    "elles muent très rapidement et deviennent adultes en 2 à 3 jours",
+    "l'accouplement a lieu dans la lumière intestinale, puis les femelles fécondées s'enfoncent dans la paroi",
+    "les larves deviennent adultes en plusieurs semaines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les femelles fécondées peuvent même gagner les ganglions mésentériques."
+  ],
+  [
+   "m",
+   "Le cycle de Trichinella spiralis, migration larvaire :",
+   [
+    "les larves pénètrent dans les capillaires portes",
+    "elles sont véhiculées jusqu'au cœur droit, le poumon, le cœur gauche, puis la circulation générale",
+    "celle-ci les disperse dans tous les muscles striés, sauf le cœur",
+    "parvenues aux muscles vers le 7e-10e jour, elles s'immobilisent et grandissent",
+    "les larves gagnent le cœur"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le myocarde est épargné par l'enkystement : c'est une particularité du parasite."
+  ],
+  [
+   "m",
+   "L'enkystement des larves de trichine :",
+   [
+    "les larves deviennent sexuellement différenciées, de 800 µm sur 30 µm",
+    "elles s'enroulent sur elles-mêmes et s'enkystent en 3 à 7 semaines",
+    "les kystes siègent surtout dans les muscles respiratoires, la région cervico-céphalique et la langue",
+    "les kystes se calcifient au bout de 1 à 2 ans et peuvent survivre jusqu'à 12 ans",
+    "les kystes disparaissent en quelques jours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ils sont détruits par la chaleur, le froid ou les irradiations : d'où l'intérêt de bien cuire ou de congeler la viande."
+  ],
+  [
+   "m",
+   "Les circonstances favorisant la trichinose :",
+   [
+    "le sexe : lors de l'épidémie de Liverpool en 1953, les femmes étaient 3 fois plus atteintes, à force de goûter la viande crue en cuisinant",
+    "l'âge : un adulte mange plus de viande qu'un enfant, et le transit rapide de l'enfant défavorise l'infestation",
+    "la saison : été et automne, du fait de la chasse, des vacances et des saucisses",
+    "le comportement : certains interdits des religions juive et musulmane protègent les populations",
+    "elle touche également les deux sexes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle s'observe surtout dans les pays où l'on consomme beaucoup de porc peu cuit : Allemagne, Angleterre, USA, Canada."
+  ],
+  [
+   "m",
+   "L'incubation et la phase de début de la trichinose :",
+   [
+    "l'incubation dure 24 à 48 heures et est silencieuse",
+    "elle correspond à la transformation des larves ingérées en adultes",
+    "la phase de début, ou catarrhe intestinal, correspond à la migration des femelles fécondées dans la paroi intestinale",
+    "elle associe douleurs abdominales, nausées, vomissements et diarrhées profuses",
+    "l'incubation dure plusieurs mois"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La fièvre à 40-41 °C se maintient en plateau pendant plusieurs semaines : la trichinose est la seule helminthiase à fièvre élevée et continue."
+  ],
+  [
+   "m",
+   "La période d'état de la trichinose, signes musculaires et œdèmes :",
+   [
+    "elle correspond à la dissémination des larves dans tous les muscles striés",
+    "le malade est fébrile, prostré, avec des céphalées violentes et des myalgies diffuses",
+    "les douleurs surviennent à la respiration, la phonation, la déglutition, la mastication, pouvant donner un trismus",
+    "les œdèmes de la face, paupières et cou, valent à la trichinose le nom allemand de maladie des grosses têtes",
+    "les muscles sont épargnés"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les phénomènes allergiques complètent le tableau : éruptions urticariennes, arthralgies, dyspnée asthmatiforme."
+  ],
+  [
+   "m",
+   "L'évolution de la trichinose :",
+   [
+    "la phase d'état peut se terminer brusquement par la mort",
+    "elle peut aussi se prolonger par une cachexie progressive avec persistance des œdèmes",
+    "des troubles neuro-psychiques et des complications broncho-pulmonaires peuvent précipiter le dénouement",
+    "non traitée, l'évolution se fait le plus souvent vers la guérison sans séquelles",
+    "elle est toujours mortelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Parfois persistent une asthénie et une atrophie musculaire, qui n'engagent pas le pronostic vital."
+  ],
+  [
+   "m",
+   "La biologie à la phase d'invasion de la trichinose :",
+   [
+    "il est exceptionnel de découvrir des parasites adultes dans les selles",
+    "l'hémogramme montre une hyperleucocytose jusqu'à 15 000 à 20 000 globules blancs",
+    "l'hyperéosinophilie peut atteindre 30 à 50 % et persister plusieurs mois",
+    "la vitesse de sédimentation est très accélérée",
+    "les parasites sont faciles à trouver dans les selles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'électrophorèse montre une diminution de l'albumine et un pic de gammaglobulines."
+  ],
+  [
+   "m",
+   "Les tests immunologiques de la trichinose :",
+   [
+    "l'intradermoréaction à l'antigène trichinien n'est ni sensible ni spécifique",
+    "le microtest de Roth met en présence des larves vivantes et le sérum du malade",
+    "il est positif quand des précipités apparaissent en quelques heures autour des larves",
+    "l'immunoélectrophorèse ne se positive que vers la fin du premier mois suivant l'infestation",
+    "l'intradermoréaction est le test de référence"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'ELISA met en évidence les IgG : plusieurs kits commercialisés permettent le diagnostic."
+  ],
+  [
+   "m",
+   "La biopsie musculaire dans la trichinose :",
+   [
+    "c'est la méthode de choix pour mettre en évidence les larves enkystées",
+    "elle est effectuée au deltoïde, aux muscles intercostaux, ou aux muscles les plus atteints",
+    "l'examen direct entre lame et lamelle permet de voir les kystes dans leur intégralité",
+    "la digestion de la pièce dans une solution d'acide chlorhydrique libère les larves et permet de les compter",
+    "elle n'a aucun intérêt"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La digestion est plus longue mais plus précise ; en revanche elle dissout les kystes anciens, calcifiés."
+  ],
+  [
+   "m",
+   "Le xénodiagnostic dans la trichinose :",
+   [
+    "il consiste à faire ingérer à un animal de laboratoire une portion de muscle suspect",
+    "on analyse ensuite ses intestins et ses muscles au bout de 4 à 5 semaines",
+    "les muscles analysés sont la langue, le masséter et le diaphragme",
+    "c'est la méthode utilisée pour l'entretien des souches au laboratoire",
+    "il donne un résultat immédiat"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Quatre à cinq semaines d'attente : c'est un outil de laboratoire, pas de diagnostic en urgence."
+  ],
+  [
+   "m",
+   "Le traitement de la trichinose, molécules et délai :",
+   [
+    "son efficacité dépend essentiellement de la rapidité de sa mise en route",
+    "son action vise les parasites encore dans l'intestin ou en migration",
+    "une fois les larves enkystées, aucun produit ne peut les atteindre",
+    "le thiabendazole est le médicament de choix, à 50 mg/kg par jour pendant 5 à 7 jours, le soir après le dîner",
+    "le traitement agit sur les larves enkystées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le flubendazole s'utilise en cure d'une semaine, l'albendazole en cure de deux semaines. La corticothérapie aide à passer le cap dangereux."
+  ]
+ ]
+}
