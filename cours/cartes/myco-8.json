@@ -1,1 +1,810 @@
-{"chap": "myco-8", "src": "La pneumocystose (Pr Ag T. Dieng)", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "La pneumocystose :", ["est une pneumopathie interstitielle diffuse", "est due à Pneumocystis jirovecii (ex-P. carinii)", "l'agent est un champignon opportuniste atypique", "survient chez les sujets immunodéprimés", "est due à un protozoaire"], [0, 1, 2, 3], "Pneumocystis jirovecii : classé parmi les champignons.", "Définis la pneumocystose."], ["m", "Les formes de Pneumocystis jirovecii :", ["des trophozoïtes petits et grands", "les grands trophozoïtes ont des filopodes", "des kystes à paroi épaisse", "les kystes contiennent jusqu'à 8 corps intrakystiques en rosace", "des levures encapsulées"], [0, 1, 2, 3], "Trophozoïtes et kystes à 8 corps : l'image du Gomori.", "Décris les formes de Pneumocystis jirovecii."], ["m", "La transmission de la pneumocystose :", ["par voie aérienne", "par inhalation de kystes", "transmission interhumaine par les gouttelettes", "risque nosocomial", "par voie digestive"], [0, 1, 2, 3], "Aérienne et interhumaine : isoler les cas à l'hôpital.", "Comment se transmet la pneumocystose ?"], ["m", "Terrains favorisant la pneumocystose :", ["VIH avec CD4 < 200/mm³", "hémopathies et collagénoses", "greffes d'organe ou de moelle", "corticothérapie prolongée et immunosuppresseurs", "VIH avec CD4 > 500/mm³"], [0, 1, 2, 3], "CD4 < 200/mm³ : le seuil de la pneumocystose.", "Quels terrains favorisent la pneumocystose ?"], ["m", "La pneumocystose de l'adulte infecté par le VIH :", ["triade fièvre, toux sèche, dyspnée progressive", "infiltrat interstitiel diffus bilatéral à la radiographie", "évolution vers l'insuffisance respiratoire", "installation progressive sur plusieurs semaines", "toux productive purulente d'emblée"], [0, 1, 2, 3], "Toux sèche + dyspnée progressive + infiltrat bilatéral.", "Décris la pneumocystose de l'adulte infecté par le VIH."], ["m", "Orientent vers une pneumocystose :", ["une pneumopathie interstitielle traînante", "rebelle aux antibiotiques", "chez un immunodéprimé", "une désaturation en oxygène", "des LDH basses"], [0, 1, 2, 3], "Les LDH sont élevées.", "Quels éléments orientent vers une pneumocystose ?"], ["m", "Le diagnostic mycologique de la pneumocystose :", ["sur lavage broncho-alvéolaire", "ou sur expectoration induite", "coloration au Giemsa : amas spumeux en nid d'abeille et corps intrakystiques", "coloration de Gomori-Grocott", "hémoculture sur milieu de Sabouraud"], [0, 1, 2, 3], "Pneumocystis ne se cultive pas : on le colore.", "Comment fait-on le diagnostic mycologique de la pneumocystose ?"], ["m", "Le traitement d'attaque de la pneumocystose :", ["cotrimoxazole", "triméthoprime 15 mg/kg/j + sulfaméthoxazole 75 mg/kg/j", "pendant 3 semaines", "2e intention : pentamidine, atovaquone, clindamycine", "amphotéricine B en première intention"], [0, 1, 2, 3], "Cotrimoxazole fortes doses, 3 semaines.", "Quel est le traitement d'attaque de la pneumocystose ?"], ["m", "La prophylaxie de la pneumocystose :", ["chez le patient VIH avec CD4 < 200/mm³ (ou < 15 %)", "sous chimiothérapie ou corticothérapie prolongée", "par cotrimoxazole, 1 comprimé par jour", "elle s'arrête quand les CD4 remontent durablement", "elle est définitive, à vie"], [0, 1, 2, 3], "On l'arrête quand les CD4 remontent durablement sous ARV.", "Quand faut-il une prophylaxie de la pneumocystose ?"]]}
+{
+ "chap": "myco-8",
+ "src": "La pneumocystose (Pr Ag T. Dieng) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 6 : pneumocystose",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "La pneumocystose :",
+   [
+    "est une pneumopathie interstitielle diffuse",
+    "est due à Pneumocystis jirovecii (ex-P. carinii)",
+    "l'agent est un champignon opportuniste atypique",
+    "survient chez les sujets immunodéprimés",
+    "est due à un protozoaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pneumocystis jirovecii : classé parmi les champignons.",
+   "Définis la pneumocystose."
+  ],
+  [
+   "m",
+   "Les formes de Pneumocystis jirovecii :",
+   [
+    "des trophozoïtes petits et grands",
+    "les grands trophozoïtes ont des filopodes",
+    "des kystes à paroi épaisse",
+    "les kystes contiennent jusqu'à 8 corps intrakystiques en rosace",
+    "des levures encapsulées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Trophozoïtes et kystes à 8 corps : l'image du Gomori.",
+   "Décris les formes de Pneumocystis jirovecii."
+  ],
+  [
+   "m",
+   "La transmission de la pneumocystose :",
+   [
+    "par voie aérienne",
+    "par inhalation de kystes",
+    "transmission interhumaine par les gouttelettes",
+    "risque nosocomial",
+    "par voie digestive"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Aérienne et interhumaine : isoler les cas à l'hôpital.",
+   "Comment se transmet la pneumocystose ?"
+  ],
+  [
+   "m",
+   "Terrains favorisant la pneumocystose :",
+   [
+    "VIH avec CD4 < 200/mm³",
+    "hémopathies et collagénoses",
+    "greffes d'organe ou de moelle",
+    "corticothérapie prolongée et immunosuppresseurs",
+    "VIH avec CD4 > 500/mm³"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "CD4 < 200/mm³ : le seuil de la pneumocystose.",
+   "Quels terrains favorisent la pneumocystose ?"
+  ],
+  [
+   "m",
+   "La pneumocystose de l'adulte infecté par le VIH :",
+   [
+    "triade fièvre, toux sèche, dyspnée progressive",
+    "infiltrat interstitiel diffus bilatéral à la radiographie",
+    "évolution vers l'insuffisance respiratoire",
+    "installation progressive sur plusieurs semaines",
+    "toux productive purulente d'emblée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Toux sèche + dyspnée progressive + infiltrat bilatéral.",
+   "Décris la pneumocystose de l'adulte infecté par le VIH."
+  ],
+  [
+   "m",
+   "Orientent vers une pneumocystose :",
+   [
+    "une pneumopathie interstitielle traînante",
+    "rebelle aux antibiotiques",
+    "chez un immunodéprimé",
+    "une désaturation en oxygène",
+    "des LDH basses"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les LDH sont élevées.",
+   "Quels éléments orientent vers une pneumocystose ?"
+  ],
+  [
+   "m",
+   "Le diagnostic mycologique de la pneumocystose :",
+   [
+    "sur lavage broncho-alvéolaire",
+    "ou sur expectoration induite",
+    "coloration au Giemsa : amas spumeux en nid d'abeille et corps intrakystiques",
+    "coloration de Gomori-Grocott",
+    "hémoculture sur milieu de Sabouraud"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pneumocystis ne se cultive pas : on le colore.",
+   "Comment fait-on le diagnostic mycologique de la pneumocystose ?"
+  ],
+  [
+   "m",
+   "Le traitement d'attaque de la pneumocystose :",
+   [
+    "cotrimoxazole",
+    "triméthoprime 15 mg/kg/j + sulfaméthoxazole 75 mg/kg/j",
+    "pendant 3 semaines",
+    "2e intention : pentamidine, atovaquone, clindamycine",
+    "amphotéricine B en première intention"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cotrimoxazole fortes doses, 3 semaines.",
+   "Quel est le traitement d'attaque de la pneumocystose ?"
+  ],
+  [
+   "m",
+   "La prophylaxie de la pneumocystose :",
+   [
+    "chez le patient VIH avec CD4 < 200/mm³ (ou < 15 %)",
+    "sous chimiothérapie ou corticothérapie prolongée",
+    "par cotrimoxazole, 1 comprimé par jour",
+    "elle s'arrête quand les CD4 remontent durablement",
+    "elle est définitive, à vie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On l'arrête quand les CD4 remontent durablement sous ARV.",
+   "Quand faut-il une prophylaxie de la pneumocystose ?"
+  ],
+  [
+   "m",
+   "La définition de la pneumocystose selon le manuel :",
+   [
+    "c'est une mycose profonde se manifestant par une pneumopathie interstitielle diffuse",
+    "elle est due à Pneumocystis jirovecii",
+    "c'est un champignon opportuniste atypique, non cultivable et insensible aux antifongiques",
+    "elle se développe chez les sujets immunodéprimés, en particulier ceux infectés par le VIH",
+    "le champignon est cultivable sur Sabouraud"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Non cultivable et insensible aux antifongiques : voilà pourquoi on la traite avec un antibiotique, le cotrimoxazole."
+  ],
+  [
+   "m",
+   "L'intérêt de la pneumocystose :",
+   [
+    "c'est une infection classant le stade sida",
+    "elle n'affectait avant que les nourrissons prématurés et les enfants malnutris",
+    "en France en 2013, elle était la pathologie inaugurale du sida la plus fréquente chez l'adulte, avec 31 % des cas",
+    "les trithérapies et la chimioprophylaxie au cotrimoxazole ont fait baisser son incidence",
+    "elle n'a jamais touché les enfants"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle reste un risque chez les transplantés, les patients atteints de cancer ou d'hémopathie maligne et ceux sous immunosuppresseurs."
+  ],
+  [
+   "m",
+   "L'histoire de Pneumocystis :",
+   [
+    "en 1909, Carlos Chagas l'observe pour la première fois et l'identifie à tort comme un trypanosome",
+    "en 1912, le couple Delanoë démontre qu'il s'agit d'un micro-organisme différent et le nomme Pneumocystis carinii",
+    "en 1976, Frenkel propose d'appeler Pneumocystis jirovecii l'espèce responsable de l'infection humaine",
+    "en 2003, Pneumocystis carinii var. hominis devient officiellement Pneumocystis jirovecii",
+    "il a toujours été classé parmi les champignons"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En 1981, le nombre de cas augmente parallèlement à celui du sida : 60 à 80 % des patients séropositifs."
+  ],
+  [
+   "m",
+   "Pourquoi Pneumocystis a d'abord été classé parmi les protozoaires :",
+   [
+    "il est impossible à cultiver sur les milieux habituels des champignons",
+    "son cycle biologique comporte trophozoïte, prékyste et kyste, comme les protozoaires",
+    "il est dépourvu d'ergostérol",
+    "il est sensible aux antiprotozoaires",
+    "il possède beaucoup d'ergostérol"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'absence d'ergostérol explique aussi son insensibilité aux antifongiques azolés, qui bloquent justement sa synthèse."
+  ],
+  [
+   "m",
+   "Pourquoi Pneumocystis est aujourd'hui classé parmi les champignons :",
+   [
+    "sa paroi a un aspect trilamellaire",
+    "elle contient de la chitine et des bêta-1,3-glucanes",
+    "il s'imprègne par la coloration argentique de Gomori-Grocott",
+    "le séquençage de son ARN 16S l'a rangé dans le règne des champignons",
+    "sa paroi est dépourvue de chitine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La biologie moléculaire suggère un lien étroit avec deux levures ascosporées, Saccharomyces cerevisiae et Schizosaccharomyces pombe."
+  ],
+  [
+   "m",
+   "Taxonomie de Pneumocystis jirovecii :",
+   [
+    "phylum des Ascomycotina",
+    "classe des Archiascomycètes",
+    "ordre des Pneumocystidales",
+    "famille des Pneumocystidaceae",
+    "phylum des Basidiomycota"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chaque espèce de Pneumocystis est inféodée à son hôte : P. carinii au rat, P. muris à la souris, P. equi au cheval, P. suis au porc, P. oryctolagi au lapin."
+  ],
+  [
+   "m",
+   "Le trophozoïte de Pneumocystis jirovecii :",
+   [
+    "c'est un élément amiboïde muni de filopodes",
+    "ces expansions tubulaires servent d'éléments de fixation aux cellules épithéliales pulmonaires",
+    "le petit trophozoïte est arrondi ou ovalaire, mesure 1,5 à 2 µm, avec un noyau et une membrane mince",
+    "le grand trophozoïte, de forme variable, mesure 3 à 5 µm et a une paroi épaisse",
+    "le trophozoïte est immobile et sans expansion"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les filopodes ne sont visibles qu'au microscope électronique."
+  ],
+  [
+   "m",
+   "Le kyste mûr ou asque de Pneumocystis :",
+   [
+    "sa paroi est épaisse et trilamellaire",
+    "il mesure 6 à 8 µm",
+    "il contient 8 noyaux enveloppés de cytoplasme, les corps intrakystiques, correspondant à des ascospores",
+    "ces corps sont disposés en rosace",
+    "il contient un seul noyau"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est la forme infectante probable du champignon."
+  ],
+  [
+   "m",
+   "Le kyste vide de Pneumocystis :",
+   [
+    "c'est un élément à paroi épaisse",
+    "il a une forme de soucoupe, de cupule ou de croissant",
+    "il résulte de la déhiscence du kyste mûr",
+    "celui-ci a évacué ses corps intrakystiques",
+    "c'est une forme immature"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La soucoupe vide est l'image que l'on cherche à la coloration argentique."
+  ],
+  [
+   "m",
+   "La glycoprotéine majeure de surface de Pneumocystis :",
+   [
+    "elle est exprimée au cours du cycle de développement dans l'organisme humain",
+    "elle est immunogène et entraîne l'apparition d'anticorps spécifiques",
+    "elle participe à l'attachement des trophozoïtes aux cellules épithéliales alvéolaires",
+    "elle interagit avec les macrophages alvéolaires, les polynucléaires neutrophiles et les lymphocytes T CD4",
+    "elle n'est pas immunogène"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez l'immunodéprimé, la prolifération crée une réaction inflammatoire intense, épaississant les cloisons alvéolaires."
+  ],
+  [
+   "m",
+   "L'habitat de Pneumocystis jirovecii :",
+   [
+    "il infecte spécifiquement l'homme",
+    "il est localisé dans les alvéoles pulmonaires, d'abord en position extracellulaire",
+    "il passe en position intracellulaire lorsqu'il est phagocyté par les macrophages ou les polynucléaires",
+    "son ADN a été retrouvé dans l'air, l'eau, le sol et les étangs",
+    "il parasite de nombreux mammifères"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il existerait un portage nasal et pharyngé chez le personnel soignant, le champignon existant dans l'air hospitalier."
+  ],
+  [
+   "m",
+   "La transmission de la pneumocystose selon le manuel :",
+   [
+    "l'hôte définitif et le seul réservoir est l'homme infesté : c'est une anthroponose",
+    "la contamination se fait probablement par voie aérienne, par inhalation des spores libérées par les kystes",
+    "la transmission interhumaine se ferait par les gouttelettes de Pflügger",
+    "le champignon est éliminé à l'extérieur par les expectorations",
+    "l'animal est le réservoir"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le champignon peut aussi être disséminé par voie sanguine, donnant de rares formes extra-pulmonaires."
+  ],
+  [
+   "m",
+   "Le cycle de Pneumocystis jirovecii :",
+   [
+    "il se déroule dans les alvéoles pulmonaires, à l'extérieur des cellules",
+    "les kystes mûrs libèrent 8 corps intrakystiques par rupture de leur paroi au niveau des bronchioles terminales",
+    "les corps intrakystiques se transforment en trophozoïtes",
+    "les petits trophozoïtes se fixent sur les pneumocytes de type I, grandissent et se multiplient",
+    "le cycle se déroule à l'intérieur des cellules"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les kystes vides prennent alors leur aspect caractéristique de cupule, soucoupe ou croissant."
+  ],
+  [
+   "m",
+   "Les prékystes et la durée du cycle de Pneumocystis :",
+   [
+    "les grands trophozoïtes se transforment en prékystes en passant par trois stades : précoce, intermédiaire et tardif",
+    "ces stades présentent progressivement 1 à 8 noyaux",
+    "le prékyste tardif à 8 noyaux se transforme en kyste mûr par condensation cytoplasmique autour de chaque noyau",
+    "ce cycle dure 4 à 6 heures",
+    "le cycle dure plusieurs semaines"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Toutes les formes évolutives peuvent être retrouvées dans les prélèvements broncho-alvéolaires."
+  ],
+  [
+   "m",
+   "Le cycle selon l'état immunitaire :",
+   [
+    "le cycle ne se déroule complètement que chez le sujet immunodéprimé",
+    "le sujet immunocompétent qui s'infecte parviendrait à éliminer le champignon",
+    "chez le sujet sain, macrophages, polynucléaires neutrophiles, TNF alpha, interférons et cytokines le détruisent",
+    "chez le patient à risque, le développement fongique lèse l'épithélium alvéolaire et épaissit les cloisons",
+    "le cycle est complet chez tout le monde"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'épaississement des cloisons conduit à l'insuffisance respiratoire et à l'hypoxémie."
+  ],
+  [
+   "m",
+   "Les terrains d'immunodépression pathologique dans la pneumocystose :",
+   [
+    "l'infection à VIH avec un taux de lymphocytes T CD4 inférieur à 200 par mm3",
+    "les hémopathies malignes",
+    "les maladies systémiques : granulomatose de Wegener, périartérite noueuse, polymyosite, lupus, sclérodermie",
+    "la malnutrition du nourrisson, la prématurité, l'âge avancé, la transplantation d'organe, la greffe de moelle",
+    "aucun terrain n'est en cause"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les causes iatrogènes s'y ajoutent : immunosuppresseurs, cytolytiques, corticoïdes au long cours."
+  ],
+  [
+   "m",
+   "La répartition de la pneumocystose :",
+   [
+    "elle est cosmopolite",
+    "avant la trithérapie, c'était l'infection opportuniste la plus fréquente chez l'immunodéprimé par le VIH dans les pays occidentaux",
+    "son incidence a baissé de 85 % depuis l'introduction de la trithérapie et de la chimioprophylaxie",
+    "sa prévalence est sous-estimée en Afrique, faute de moyens d'investigation biologique",
+    "son incidence augmente partout"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il manque les prélèvements invasifs, les colorations spéciales et les techniques moléculaires."
+  ],
+  [
+   "m",
+   "La pneumocystose en Afrique :",
+   [
+    "des taux de prévalence de 27,7 % et 42,7 % ont été rapportés en Tunisie et en Éthiopie chez des immunodéprimés",
+    "au Sénégal, la fréquence hospitalière était de 9 % parmi les sujets séropositifs présentant une pneumopathie",
+    "en Côte d'Ivoire, l'incidence était de 0,36 pour 100 personnes-mois chez des patients séropositifs",
+    "le diagnostic y est rarement posé faute de moyens",
+    "la maladie est absente d'Afrique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Rarement diagnostiquée ne veut pas dire rare : la prévalence réelle est probablement bien plus élevée."
+  ],
+  [
+   "m",
+   "Les signes cliniques évocateurs de pneumocystose :",
+   [
+    "une pneumopathie traînante et rebelle aux antibiotiques",
+    "une toux sèche, une fièvre, une dyspnée évoluant vers l'insuffisance respiratoire aiguë",
+    "une radiographie montrant un infiltrat interstitiel diffus bilatéral à prédominance hilaire",
+    "en cas de diagnostic tardif, une radiographie quasi opaque en verre dépoli, ou poumons blancs",
+    "une toux grasse et productive"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Au stade des poumons blancs, le pronostic est réservé."
+  ],
+  [
+   "m",
+   "Les anomalies biologiques non spécifiques de la pneumocystose :",
+   [
+    "une lymphopénie associée à une baisse du taux des lymphocytes T CD4",
+    "une hypoxémie grave, avec une PaO2 inférieure à 60 mmHg au stade avancé chez le sujet séropositif",
+    "un taux de lactate déshydrogénase souvent élevé",
+    "dans le lavage broncho-alvéolaire, un rapport polynucléaires neutrophiles sur lymphocytes supérieur à 0,5",
+    "le bilan biologique est toujours normal"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Des LDH élevées chez un patient séropositif avec une pneumopathie traînante : il faut y penser."
+  ],
+  [
+   "m",
+   "Le prélèvement de choix dans la pneumocystose :",
+   [
+    "c'est le liquide de lavage broncho-alvéolaire",
+    "il permet d'obtenir la plus grande quantité d'éléments fongiques",
+    "il est centrifugé à 2000 tours par minute pendant 10 à 15 minutes, et le culot est examiné",
+    "la cytocentrifugation améliore la visibilité des éléments fongiques",
+    "c'est le prélèvement de sang"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'expectoration induite après nébulisation de sérum hypertonique est une alternative, traitée par une solution mucolytique."
+  ],
+  [
+   "m",
+   "Les biopsies dans la pneumocystose :",
+   [
+    "on peut faire une biopsie pulmonaire, ou d'autres organes dans les rares formes extra-pulmonaires",
+    "les biopsies sont divisées en deux parties",
+    "celle destinée à l'examen mycologique est conservée dans du sérum physiologique, avec des frottis par apposition",
+    "celle destinée à l'examen histologique est fixée dans du liquide de Bouin",
+    "une seule partie suffit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les frottis par apposition sont réalisés avant la coloration."
+  ],
+  [
+   "m",
+   "L'examen à l'état frais dans la pneumocystose :",
+   [
+    "il est réalisable à partir du lavage broncho-alvéolaire ou de l'expectoration induite",
+    "au faible grossissement, les trophozoïtes apparaissent collés les uns aux autres",
+    "ils forment des amas spumeux très réfringents, caractéristiques",
+    "à l'immersion, les kystes sont repérables par leurs corps intrakystiques très réfringents",
+    "l'examen à l'état frais est inutile"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'amas spumeux est l'image qui fait évoquer le diagnostic avant même la coloration."
+  ],
+  [
+   "m",
+   "La coloration de Giemsa dans la pneumocystose :",
+   [
+    "elle met en évidence les trophozoïtes et les corps intrakystiques",
+    "le noyau des trophozoïtes est coloré en rouge et leur cytoplasme en bleu violacé",
+    "les corps intrakystiques se détachent en rose-violet au sein de l'amas spumeux",
+    "la paroi des kystes n'est pas colorée et apparaît en négatif, sous forme d'un halo clair",
+    "elle colore la paroi des kystes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le Giemsa montre le contenu, pas la coque : d'où le halo clair autour des corps colorés."
+  ],
+  [
+   "m",
+   "Les colorations de la paroi des kystes de Pneumocystis :",
+   [
+    "la coloration de Gomori-Grocott modifiée, ou coloration de Mutso, est une imprégnation argentique rapide, réalisable en 10 minutes",
+    "elle colore la paroi des kystes en noir sur fond vert",
+    "elle colore aussi en noir les levures éventuellement présentes",
+    "le bleu de toluidine O colore la paroi en bleu ou violet pourpre sur fond bleu, mais colore aussi la paroi des levures",
+    "aucune coloration ne montre la paroi"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La coloration de Gram-Weigert, elle, colore la paroi et les corps intrakystiques en noir sur fond rouge."
+  ],
+  [
+   "m",
+   "L'immunofluorescence dans la pneumocystose :",
+   [
+    "les kystes sont visualisés par fixation directe d'anticorps monoclonaux marqués à un fluorochrome",
+    "ou par l'intermédiaire d'une antiglobuline humaine conjuguée à un composé fluorescent",
+    "les kystes apparaissent arrondis et vert fluorescents",
+    "les kits commercialisés sont rapides et sensibles, mais coûteux",
+    "cette technique n'existe pas"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Leur usage est indiqué quand la demande est importante et régulière."
+  ],
+  [
+   "m",
+   "La sérologie et le bêta-1,3-D-glucane dans la pneumocystose :",
+   [
+    "la recherche d'anticorps sériques n'a qu'un intérêt épidémiologique chez l'immunocompétent",
+    "la présence d'anticorps témoigne d'un contage et est sans valeur diagnostique",
+    "le bêta-1,3-D-glucane est un constituant de la paroi de la plupart des champignons pathogènes",
+    "sa présence dans le plasma signe une infection fongique invasive, mais n'est pas spécifique de la pneumocystose",
+    "la sérologie fait le diagnostic"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'interprétation doit tenir compte de la clinique, de la radiographie pulmonaire et des facteurs de risque."
+  ],
+  [
+   "m",
+   "L'histologie de la pneumocystose :",
+   [
+    "les colorations PAS, Gomori-Grocott et hématoxyline-éosine-safran sont utilisées",
+    "au début de l'infection, on observe des lésions d'exsudat alvéolaire en nid d'abeille dans la lumière alvéolaire",
+    "à la phase d'état, on note un infiltrat lympho-plasmocytaire dans les cloisons inter-alvéolaires",
+    "au stade ultime, une alvéolite macrophagique est présente",
+    "l'histologie ne montre rien"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'exsudat en nid d'abeille est l'image histologique caractéristique de la pneumocystose."
+  ],
+  [
+   "m",
+   "La PCR dans la pneumocystose :",
+   [
+    "elle détecte l'ADN du champignon dans le lavage broncho-alvéolaire, l'expectoration induite ou le lavage oropharyngé",
+    "elle est plus sensible que les techniques microscopiques",
+    "elle pose un problème d'interprétation, car il existe des porteurs sains",
+    "en cas de test positif, il faut différencier colonisation et infection en quantifiant la charge par PCR quantitative",
+    "elle est moins sensible que la microscopie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le test reste positif quelques jours à quelques semaines après traitement, mais la PCR a une très forte valeur prédictive négative."
+  ],
+  [
+   "m",
+   "Les médicaments de la pneumocystose :",
+   [
+    "le traitement est à base d'antibiotiques ou de molécules antiparasitaires",
+    "le cotrimoxazole associe triméthoprime et sulfaméthoxazole",
+    "l'iséthionate de pentamidine s'administre par voie intraveineuse ou en aérosol",
+    "atovaquone, clindamycine-primaquine, dapsone-triméthoprime et trimétrexate sont des alternatives",
+    "on utilise les antifongiques azolés"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le champignon est insensible aux antifongiques : c'est bien un antibiotique qui le traite."
+  ],
+  [
+   "m",
+   "Les effets secondaires des traitements de la pneumocystose :",
+   [
+    "le cotrimoxazole peut donner éruption cutanée, fièvre, leucopénie, anémie et thrombopénie",
+    "il peut élever les transaminases",
+    "la pentamidine peut donner une insuffisance rénale, une hypotension orthostatique et une hyperglycémie",
+    "elle peut donner des troubles du rythme, une pancréatite, une hypercalcémie, une hyperkaliémie et un goût métallique",
+    "ces traitements sont sans effet secondaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La surveillance de l'hémogramme et de la fonction rénale fait partie du traitement."
+  ],
+  [
+   "m",
+   "Le traitement d'attaque de la pneumocystose selon le manuel :",
+   [
+    "il dure 3 semaines",
+    "en première intention, cotrimoxazole à 15 mg/kg par jour de triméthoprime et 75 mg/kg par jour de sulfaméthoxazole",
+    "sans dépasser 6 comprimés dosés à 160/800 mg par jour, ou 12 ampoules par jour",
+    "en deuxième intention : pentamidine 3 à 4 mg/kg par jour en intraveineux, ou atovaquone 750 mg deux fois par jour",
+    "il dure 3 jours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Autres alternatives : clindamycine 1800 mg par jour avec primaquine 30 mg, dapsone 100 mg avec triméthoprime, ou trimétrexate dans les formes sévères."
+  ],
+  [
+   "m",
+   "Le traitement d'entretien de la pneumocystose :",
+   [
+    "il est indispensable tant que le taux de lymphocytes T CD4 est inférieur à 200 par mm3",
+    "il est arrêté quand les CD4 dépassent 200 par mm3 et que la charge virale est inférieure à 1000 copies par ml",
+    "en première intention : cotrimoxazole 1 comprimé à 80/400 mg par jour, ou 1 comprimé à 160/800 mg trois fois par semaine",
+    "les alternatives sont la pentamidine en aérosol, l'atovaquone ou la dapsone",
+    "il n'y a pas de traitement d'entretien"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sans entretien, le patient encore immunodéprimé rechute."
+  ],
+  [
+   "m",
+   "Les traitements adjuvants de la pneumocystose :",
+   [
+    "la corticothérapie orale est recommandée chez le patient séropositif avec une pneumocystose hypoxémiante",
+    "elle l'est quand la PaO2 est inférieure à 70 mmHg en air ambiant",
+    "elle consiste en prednisolone 240 mg par jour pendant les 3 premiers jours, puis à dose décroissante",
+    "le traitement antirétroviral doit être instauré 2 à 3 semaines après le début du traitement spécifique",
+    "la corticothérapie est contre-indiquée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ce délai évite le syndrome de restauration immunitaire."
+  ],
+  [
+   "m",
+   "La prophylaxie de la pneumocystose, selon le manuel :",
+   [
+    "la prophylaxie primaire prévient la maladie chez les sujets à risque : CD4 inférieurs à 200, chimiothérapie, corticothérapie prolongée, transplantation, greffe de moelle",
+    "la prophylaxie secondaire évite une rechute",
+    "dans les deux cas, le protocole est analogue au traitement d'entretien",
+    "la molécule de première intention est le cotrimoxazole, l'alternative la plus efficace est l'atovaquone",
+    "aucune prophylaxie n'existe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La chimioprophylaxie est interrompue lorsque les CD4 dépassent 200 par mm3 pendant 6 mois."
+  ]
+ ]
+}

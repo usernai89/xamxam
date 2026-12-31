@@ -1,3 +1,10 @@
+## v180 — aspergilloses et pneumocystose du manuel SoAP (tome 2)
+
+- **Aspergillose pulmonaire** (ch. 9) : 38 QCM de plus, soit 50 — la tête aspergillaire unisériée ou bisériée, le filament septé à ramification dichotomique à angle aigu, la truffe et le signe du grelot, la maladie de Hinson-Pepys, le poumon de fermier, le galactomannane, et les caractères en culture d'*A. fumigatus* et d'*A. niger*.
+- **Pneumocystose** (ch. 6) : 35 QCM de plus, soit 44 — pourquoi le champignon est passé des protozoaires aux champignons, l'asque à 8 corps intrakystiques en rosace, le kyste vide en soucoupe, l'amas spumeux à l'état frais, le Giemsa qui laisse la paroi en négatif, le Grocott qui la noircit, et le protocole cotrimoxazole en trois temps.
+
+129 paquets, 3052 cartes.
+
 ## v179 — mycétomes et cryptococcose du manuel SoAP (tome 2)
 
 Début de la mycologie du tome 2, ajoutée aux cartes qui venaient déjà de tes cours.

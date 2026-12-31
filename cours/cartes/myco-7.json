@@ -1,1 +1,920 @@
-{"chap": "myco-7", "src": "Les aspergilloses (Pr Ag T. Dieng)", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "Les aspergilloses :", ["sont le plus souvent pulmonaires", "sont dues à des moisissures filamenteuses du genre Aspergillus", "sont des infections opportunistes", "A. fumigatus est l'espèce la plus fréquente", "sont dues à des levures encapsulées"], [0, 1, 2, 3], "Moisissure filamenteuse opportuniste, surtout A. fumigatus.", "Définis les aspergilloses."], ["m", "Morphologie d'Aspergillus :", ["filaments septés de 3-4 µm", "ramifiés à angle aigu", "en culture : conidiophore terminé par une tête aspergillaire", "la tête comprend vésicule, phialides et conidies", "filaments non septés à angle droit"], [0, 1, 2, 3], "Septé, à angle aigu : à opposer aux mucorales (non septées, angle droit).", "Décris la morphologie d'Aspergillus."], ["m", "La contamination par Aspergillus :", ["par inhalation des spores", "présentes dans les débris végétaux, le foin, les céréales", "dans la poussière et les climatiseurs", "plus rarement par contamination nosocomiale (travaux)", "par voie transcutanée exclusivement"], [0, 1, 2, 3], "Inhalation ; attention aux travaux à l'hôpital.", "Comment se contamine-t-on par Aspergillus ?"], ["m", "Facteurs favorisant les aspergilloses :", ["neutropénie prolongée (leucémie, chimiothérapie)", "corticothérapie, immunosuppresseurs, greffe", "cavité tuberculeuse séquellaire", "dilatation des bronches et cavités préexistantes", "hyperleucocytose"], [0, 1, 2, 3], "Généraux (immunodépression) et locaux (cavité préexistante).", "Quels facteurs favorisent les aspergilloses ?"], ["m", "L'aspergillome :", ["est une boule fongique", "colonise une cavité préexistante, souvent tuberculeuse", "donne des hémoptysies et une toux", "image en grelot (croissant gazeux) à la radiographie", "envahit le parenchyme pulmonaire"], [0, 1, 2, 3], "Boule dans une cavité : image en grelot, sans invasion.", "Qu'est-ce que l'aspergillome ?"], ["m", "L'aspergillose pulmonaire invasive :", ["est une pneumopathie avec envahissement du parenchyme", "survient chez le neutropénique ou l'immunodéprimé", "donne un syndrome infectieux grave résistant aux antibiotiques", "a une mortalité élevée", "est bénigne et régresse spontanément"], [0, 1, 2, 3], "Urgence du neutropénique : mortalité lourde.", "Qu'est-ce que l'aspergillose pulmonaire invasive ?"], ["m", "Les aspergilloses allergiques :", ["l'asthme aspergillaire", "l'aspergillose broncho-pulmonaire allergique", "l'alvéolite allergique extrinsèque", "l'aspergillome", "l'aspergillose invasive"], [0, 1, 2], "Trois formes allergiques, à distinguer des formes invasives.", "Cite les aspergilloses allergiques."], ["m", "Aspergilloses extra-pulmonaires :", ["otomycose (A. niger, A. flavus)", "sinusite maxillaire aspergillaire", "kératites (lentilles de contact)", "atteintes cérébrales", "pyélonéphrite aspergillaire isolée du sujet sain"], [0, 1, 2, 3], "Oreille, sinus, œil, cerveau.", "Cite des aspergilloses extra-pulmonaires."], ["m", "Le diagnostic mycologique d'une aspergillose :", ["prélèvements respiratoires (LBA, aspirations) ou biopsie", "examen direct : filaments septés ramifiés à angle aigu", "culture sur Sabouraud", "l'isolement chez un immunodéprimé doit être interprété avec la clinique", "une hémoculture positive est la règle"], [0, 1, 2, 3], "Les hémocultures sont presque toujours négatives.", "Comment fait-on le diagnostic mycologique d'une aspergillose ?"], ["m", "Tests immunologiques dans les aspergilloses :", ["recherche d'anticorps dans l'aspergillome", "IgE dans les formes allergiques", "antigène galactomannane par ELISA sur sérum ou LBA", "β-D-glucane", "recherche d'antigène capsulaire"], [0, 1, 2, 3], "Galactomannane et β-D-glucane pour les formes invasives.", "Quels tests immunologiques sont utiles dans les aspergilloses ?"], ["m", "Le traitement des aspergilloses :", ["aspergillome : exérèse chirurgicale en cas d'hémoptysies", "forme invasive : amphotéricine B ou itraconazole", "le voriconazole est utilisé en pratique actuelle", "formes allergiques : corticoïdes", "aspergillome : antifongiques seuls, toujours efficaces"], [0, 1, 2, 3], "Chirurgie pour l'aspergillome hémoptoïque ; antifongiques pour l'invasive.", "Quel est le traitement des aspergilloses ?"], ["m", "La prévention de l'aspergillose invasive chez le patient à risque :", ["isolement protecteur en chambre à air filtré", "élimination des poussières", "interdiction des plantes et fleurs dans la chambre", "surveillance des travaux hospitaliers", "vaccination antifongique"], [0, 1, 2, 3], "Air filtré et pas de plantes dans la chambre.", "Comment prévient-on l'aspergillose invasive chez le patient à risque ?"]]}
+{
+ "chap": "myco-7",
+ "src": "Les aspergilloses (Pr Ag T. Dieng) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 9 : aspergilloses",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les aspergilloses :",
+   [
+    "sont le plus souvent pulmonaires",
+    "sont dues à des moisissures filamenteuses du genre Aspergillus",
+    "sont des infections opportunistes",
+    "A. fumigatus est l'espèce la plus fréquente",
+    "sont dues à des levures encapsulées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Moisissure filamenteuse opportuniste, surtout A. fumigatus.",
+   "Définis les aspergilloses."
+  ],
+  [
+   "m",
+   "Morphologie d'Aspergillus :",
+   [
+    "filaments septés de 3-4 µm",
+    "ramifiés à angle aigu",
+    "en culture : conidiophore terminé par une tête aspergillaire",
+    "la tête comprend vésicule, phialides et conidies",
+    "filaments non septés à angle droit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Septé, à angle aigu : à opposer aux mucorales (non septées, angle droit).",
+   "Décris la morphologie d'Aspergillus."
+  ],
+  [
+   "m",
+   "La contamination par Aspergillus :",
+   [
+    "par inhalation des spores",
+    "présentes dans les débris végétaux, le foin, les céréales",
+    "dans la poussière et les climatiseurs",
+    "plus rarement par contamination nosocomiale (travaux)",
+    "par voie transcutanée exclusivement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Inhalation ; attention aux travaux à l'hôpital.",
+   "Comment se contamine-t-on par Aspergillus ?"
+  ],
+  [
+   "m",
+   "Facteurs favorisant les aspergilloses :",
+   [
+    "neutropénie prolongée (leucémie, chimiothérapie)",
+    "corticothérapie, immunosuppresseurs, greffe",
+    "cavité tuberculeuse séquellaire",
+    "dilatation des bronches et cavités préexistantes",
+    "hyperleucocytose"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Généraux (immunodépression) et locaux (cavité préexistante).",
+   "Quels facteurs favorisent les aspergilloses ?"
+  ],
+  [
+   "m",
+   "L'aspergillome :",
+   [
+    "est une boule fongique",
+    "colonise une cavité préexistante, souvent tuberculeuse",
+    "donne des hémoptysies et une toux",
+    "image en grelot (croissant gazeux) à la radiographie",
+    "envahit le parenchyme pulmonaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Boule dans une cavité : image en grelot, sans invasion.",
+   "Qu'est-ce que l'aspergillome ?"
+  ],
+  [
+   "m",
+   "L'aspergillose pulmonaire invasive :",
+   [
+    "est une pneumopathie avec envahissement du parenchyme",
+    "survient chez le neutropénique ou l'immunodéprimé",
+    "donne un syndrome infectieux grave résistant aux antibiotiques",
+    "a une mortalité élevée",
+    "est bénigne et régresse spontanément"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Urgence du neutropénique : mortalité lourde.",
+   "Qu'est-ce que l'aspergillose pulmonaire invasive ?"
+  ],
+  [
+   "m",
+   "Les aspergilloses allergiques :",
+   [
+    "l'asthme aspergillaire",
+    "l'aspergillose broncho-pulmonaire allergique",
+    "l'alvéolite allergique extrinsèque",
+    "l'aspergillome",
+    "l'aspergillose invasive"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Trois formes allergiques, à distinguer des formes invasives.",
+   "Cite les aspergilloses allergiques."
+  ],
+  [
+   "m",
+   "Aspergilloses extra-pulmonaires :",
+   [
+    "otomycose (A. niger, A. flavus)",
+    "sinusite maxillaire aspergillaire",
+    "kératites (lentilles de contact)",
+    "atteintes cérébrales",
+    "pyélonéphrite aspergillaire isolée du sujet sain"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Oreille, sinus, œil, cerveau.",
+   "Cite des aspergilloses extra-pulmonaires."
+  ],
+  [
+   "m",
+   "Le diagnostic mycologique d'une aspergillose :",
+   [
+    "prélèvements respiratoires (LBA, aspirations) ou biopsie",
+    "examen direct : filaments septés ramifiés à angle aigu",
+    "culture sur Sabouraud",
+    "l'isolement chez un immunodéprimé doit être interprété avec la clinique",
+    "une hémoculture positive est la règle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les hémocultures sont presque toujours négatives.",
+   "Comment fait-on le diagnostic mycologique d'une aspergillose ?"
+  ],
+  [
+   "m",
+   "Tests immunologiques dans les aspergilloses :",
+   [
+    "recherche d'anticorps dans l'aspergillome",
+    "IgE dans les formes allergiques",
+    "antigène galactomannane par ELISA sur sérum ou LBA",
+    "β-D-glucane",
+    "recherche d'antigène capsulaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Galactomannane et β-D-glucane pour les formes invasives.",
+   "Quels tests immunologiques sont utiles dans les aspergilloses ?"
+  ],
+  [
+   "m",
+   "Le traitement des aspergilloses :",
+   [
+    "aspergillome : exérèse chirurgicale en cas d'hémoptysies",
+    "forme invasive : amphotéricine B ou itraconazole",
+    "le voriconazole est utilisé en pratique actuelle",
+    "formes allergiques : corticoïdes",
+    "aspergillome : antifongiques seuls, toujours efficaces"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chirurgie pour l'aspergillome hémoptoïque ; antifongiques pour l'invasive.",
+   "Quel est le traitement des aspergilloses ?"
+  ],
+  [
+   "m",
+   "La prévention de l'aspergillose invasive chez le patient à risque :",
+   [
+    "isolement protecteur en chambre à air filtré",
+    "élimination des poussières",
+    "interdiction des plantes et fleurs dans la chambre",
+    "surveillance des travaux hospitaliers",
+    "vaccination antifongique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Air filtré et pas de plantes dans la chambre.",
+   "Comment prévient-on l'aspergillose invasive chez le patient à risque ?"
+  ],
+  [
+   "m",
+   "L'intérêt des aspergilloses, selon le manuel :",
+   [
+    "leur prévalence n'est pas encore établie de manière précise",
+    "elles peuvent se présenter sous forme localisée, invasive ou immuno-allergique",
+    "les formes invasives sont les plus graves",
+    "les formes pulmonaires sont les plus fréquentes",
+    "leur prévalence est bien connue"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elles sont de plus en plus diagnostiquées chez l'immunodéprimé, notamment dans les services d'hématologie."
+  ],
+  [
+   "m",
+   "Les difficultés du diagnostic des aspergilloses :",
+   [
+    "le diagnostic repose sur des arguments cliniques, biologiques et radiologiques",
+    "en Afrique, le diagnostic est rarement posé",
+    "les Aspergillus sont des moisissures contaminant les cultures au laboratoire, ce qui rend l'interprétation difficile",
+    "il existe de plus en plus de résistance aux azolés pour A. fumigatus",
+    "le diagnostic est simple et immédiat"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le complexe A. fumigatus est responsable de la majorité des formes cliniques observées."
+  ],
+  [
+   "m",
+   "Taxonomie des Aspergillus :",
+   [
+    "phylum des Ascomycota",
+    "classe des Ascomycètes",
+    "ordre des Eurotiales",
+    "famille des Trichocomaceae",
+    "phylum des Basidiomycota"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il existe près de 300 espèces, dont une trentaine responsables de pathologie humaine et animale."
+  ],
+  [
+   "m",
+   "Les espèces d'Aspergillus en pathologie humaine :",
+   [
+    "A. fumigatus",
+    "A. flavus",
+    "A. niger",
+    "A. nidulans et A. versicolor",
+    "A. gattii"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "A. niger est fréquemment responsable d'otomycose. Le code de nomenclature a institué en 2012 le principe « un champignon, un nom »."
+  ],
+  [
+   "m",
+   "La tête aspergillaire :",
+   [
+    "sur les filaments végétatifs, une cellule du pied donne naissance à des filaments dressés, non cloisonnés, les conidiophores",
+    "le conidiophore se termine par une vésicule qui porte les phialides",
+    "les phialides sont soit directement insérées sur la vésicule, formant une tête unisériée, soit portées par des métules, formant une tête bisériée",
+    "l'ensemble vésicule, métules, phialides et conidies constitue la tête aspergillaire, caractéristique du genre",
+    "le genre est dépourvu de tête aspergillaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La forme, la taille et la disposition de ces éléments servent à identifier les espèces."
+  ],
+  [
+   "m",
+   "Le thalle et les conidies des Aspergillus :",
+   [
+    "le thalle est formé de filaments mycéliens hyalins",
+    "ces filaments sont de diamètre fin et régulier, septés et ramifiés",
+    "les conidies bourgeonnent à l'apex des phialides",
+    "elles restent accolées les unes aux autres en chaînes non ramifiées",
+    "les filaments sont non septés"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Filament septé, fin et régulier : c'est ce qui distingue l'Aspergillus des mucorales à l'examen direct."
+  ],
+  [
+   "m",
+   "La biologie des Aspergillus :",
+   [
+    "leur croissance se fait entre 25 et 40 °C",
+    "elle est favorisée par l'humidité, mais de nombreuses espèces se développent en milieu pauvre en eau",
+    "ils se reproduisent par mode asexué, et parfois sexué pour certaines espèces",
+    "ils évoluent en milieu humide, en aérobiose",
+    "ils sont anaérobies stricts"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les Aspergillus produisent aussi des toxines, dont l'aflatoxine."
+  ],
+  [
+   "m",
+   "L'habitat des Aspergillus :",
+   [
+    "ce sont des saprophytes des matières organiques en décomposition",
+    "ils sont ubiquitaires : air, sol, surfaces, aliments, eau",
+    "les spores sont véhiculées dans l'espace aérien avec les poussières",
+    "le sol et les milieux ruraux en sont riches",
+    "ils ne vivent que chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans les habitations : logements insalubres, endroits poussiéreux, plantes. Le thé et les épices comme le poivre en contiennent aussi."
+  ],
+  [
+   "m",
+   "Les modes de contamination par Aspergillus :",
+   [
+    "la contamination se fait habituellement par voie respiratoire, par inhalation des spores avec les poussières",
+    "elle est possible par voie cutanée quand il existe une porte d'entrée",
+    "plaies, brûlures et traumatismes accidentels ou chirurgicaux sont en cause",
+    "exceptionnellement, la contamination peut être digestive",
+    "la contamination est interhumaine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Leur présence dans l'environnement augmente lors des travaux, et l'humidité favorise leur survie."
+  ],
+  [
+   "m",
+   "Les facteurs liés à l'hôte dans les aspergilloses :",
+   [
+    "l'immunodépression est le principal facteur",
+    "les anomalies de la lignée leucocytaire : agranulocytose, neutropénie profonde",
+    "l'atteinte fonctionnelle de la lignée phagocytaire, par chimiothérapie ou infection virale",
+    "l'altération de la barrière cutanée ou muqueuse, et la formation de cavités au décours d'une tuberculose",
+    "aucun terrain ne favorise la maladie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une cavité de tuberculose guérie est le terrain classique de l'aspergillome."
+  ],
+  [
+   "m",
+   "Les facteurs environnementaux des aspergilloses :",
+   [
+    "les travaux intra-hospitaliers ou proches de l'hôpital, non protégés, peuvent donner des infections nosocomiales chez l'immunodéprimé",
+    "la manipulation de plantes et de terreau au cours du jardinage",
+    "un mauvais entretien des systèmes de conditionnement de l'air, filtres et conduits de climatisation",
+    "les spores sont disséminées avec les poussières",
+    "l'environnement n'intervient pas"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les aspergilloses sont cosmopolites : zones tempérées comme tropicales sont touchées."
+  ],
+  [
+   "m",
+   "L'aspergillome, selon le manuel :",
+   [
+    "il est considéré comme une infection saprophyte, sans invasion tissulaire",
+    "il se développe à partir d'une cavité pulmonaire laissée par une tuberculose ou un emphysème",
+    "cette cavité communique avec les bronches, ou avec des voies aériennes pathologiques",
+    "les filaments associés au mucus et aux débris cellulaires forment une balle fongique, ou truffe aspergillaire",
+    "il envahit les tissus"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La truffe donne le signe radiologique du grelot. L'espèce la plus en cause est A. fumigatus."
+  ],
+  [
+   "m",
+   "La clinique de l'aspergillome :",
+   [
+    "il est le plus souvent asymptomatique",
+    "sa découverte est généralement fortuite",
+    "on peut noter une toux et des expectorations",
+    "on peut surtout noter des hémoptysies",
+    "il est toujours symptomatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est l'hémoptysie qui amène le patient, et qui peut imposer la chirurgie."
+  ],
+  [
+   "m",
+   "Les aspergilloses pulmonaires chroniques :",
+   [
+    "elles peuvent présenter une forme cavitaire, une forme nécrosante et une forme fibrosante",
+    "ces formes peuvent présenter ou non des boules fongiques",
+    "sans traitement, elles peuvent détruire un lobe entier ou même les deux poumons",
+    "le tableau associe perte de poids, fatigue, toux, dyspnée et hémoptysie évoluant depuis plus de trois mois",
+    "elles guérissent spontanément"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Plus de trois mois d'évolution : c'est le critère qui sépare le chronique de l'aigu."
+  ],
+  [
+   "m",
+   "L'aspergillose broncho-pulmonaire allergique :",
+   [
+    "on l'appelle aussi maladie de Hinson-Pepys",
+    "c'est une réaction allergique aux antigènes aspergillaires",
+    "elle associe réaction inflammatoire locale avec afflux d'éosinophiles, hypersécrétion et altération de la paroi bronchique",
+    "elle se voit souvent chez l'asthmatique et chez le patient atteint de mucoviscidose",
+    "c'est une forme invasive"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La conséquence est un encombrement des voies aériennes, qui sont souvent dilatées."
+  ],
+  [
+   "m",
+   "L'alvéolite allergique extrinsèque :",
+   [
+    "c'est une inflammation des poumons par réaction allergique à l'inhalation de poussières contenant des spores",
+    "elle survient chez des personnes non atopiques",
+    "le facteur favorisant est généralement professionnel, d'où le nom de poumon de fermier",
+    "après exposition, le patient présente une crise avec toux, fièvre et dyspnée",
+    "elle ne touche que les atopiques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une exposition prolongée fait se répéter les crises, avec bronchite ou insuffisance respiratoire chronique."
+  ],
+  [
+   "m",
+   "L'asthme aspergillaire et les atteintes ORL :",
+   [
+    "l'asthme aspergillaire est dû à l'inhalation de spores, avec toux et fièvre, et s'accompagne d'une hypersensibilité retardée",
+    "la rhino-sinusite allergique touche des sujets jeunes et donne rhinorrhée, obstruction nasale, troubles de l'odorat et éternuements",
+    "la sinusite aspergillaire est une infection chronique des sinus, le plus souvent unilatérale et maxillaire",
+    "son origine est souvent dentaire",
+    "ces formes n'existent pas"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La sinusite aspergillaire se manifeste par des céphalées, une douleur sinusienne et une obstruction nasale."
+  ],
+  [
+   "m",
+   "L'aspergillose pulmonaire invasive, terrain et tableau :",
+   [
+    "c'est la forme la plus grave",
+    "elle survient principalement chez l'immunodéprimé, notamment le patient neutropénique",
+    "c'est le plus souvent une infection nosocomiale chez les transplantés d'organe",
+    "elle se manifeste par une pneumopathie aiguë avec fièvre, toux, dyspnée et hypoxie, pouvant se disséminer",
+    "elle touche l'immunocompétent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le pronostic est redoutable, avec une mortalité très élevée : d'où l'urgence du traitement."
+  ],
+  [
+   "m",
+   "Les aspergilloses extra-respiratoires :",
+   [
+    "les formes oculaires se présentent en kératite ou choriorétinite",
+    "les otomycoses donnent une baisse de l'acuité auditive, des douleurs et de la fièvre",
+    "les formes cutanées viennent du développement du champignon sur des plaies ou des brûlures",
+    "les atteintes unguéales sont diverses : sous-unguéales, distales, leuconychies",
+    "il n'existe que des formes pulmonaires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "A. niger est l'espèce classiquement responsable des otomycoses."
+  ],
+  [
+   "m",
+   "Les anomalies biologiques non spécifiques des aspergilloses :",
+   [
+    "l'hémogramme montre une hyperéosinophilie dans les formes allergiques",
+    "les IgE totales y sont augmentées",
+    "dans les formes avec immunodépression, on note une baisse des leucocytes",
+    "elle touche le plus souvent les polynucléaires neutrophiles",
+    "l'hémogramme est toujours normal"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il faut toujours rechercher le facteur d'immunodépression."
+  ],
+  [
+   "m",
+   "Les prélèvements d'origine pulmonaire dans l'aspergillose :",
+   [
+    "les crachats sont recueillis dans un pot stérile après rinçage de la bouche",
+    "l'aspiration bronchique, le brossage endobronchique et le lavage broncho-alvéolaire sont faits sous fibroscopie",
+    "ce sont les meilleurs prélèvements, car ils viennent des voies respiratoires inférieures, plus protégées de la contamination",
+    "exceptionnellement, on peut faire une ponction-biopsie transthoracique ou une biopsie pulmonaire chirurgicale",
+    "les crachats sont les meilleurs prélèvements"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Si les prélèvements ne peuvent être acheminés tout de suite, ils sont conservés à +4 °C, le moins longtemps possible."
+  ],
+  [
+   "m",
+   "Le site de prélèvement selon la forme clinique :",
+   [
+    "le sang dans l'aspergillose invasive",
+    "un curetage des sinus en cas de sinusite",
+    "un écouvillonnage du conduit auditif externe dans les otomycoses",
+    "une biopsie ou un frottis cutané dans les formes cutanées, un prélèvement d'ongle en cas d'onyxis",
+    "un seul site convient à toutes les formes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Avec le sang, il n'est pas réalisé d'examen direct : on cherche l'antigène."
+  ],
+  [
+   "m",
+   "L'examen direct dans l'aspergillose :",
+   [
+    "sur lavage broncho-alvéolaire, urines ou liquide céphalorachidien, on dépose une goutte du culot avec une goutte de lugol",
+    "quand il est positif, il montre des filaments mycéliens de 2 à 4 µm de diamètre",
+    "ces filaments sont réguliers, hyalins et septés",
+    "ils sont souvent dichotomiques, avec des ramifications à angle aigu",
+    "les filaments sont irréguliers et non septés"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ramification dichotomique à angle aigu : c'est la signature de l'Aspergillus, contre l'angle droit des mucorales."
+  ],
+  [
+   "m",
+   "L'interprétation de l'examen direct dans l'aspergillose :",
+   [
+    "en cas de lésion aérée, sinusite, aspergillome ou otite, on peut observer des têtes aspergillaires",
+    "leur présence est une forte présomption d'aspergillose",
+    "la présence de spores sans filaments n'a pas de signification",
+    "la présence de filaments doit être signalée au clinicien",
+    "les spores isolées signent la maladie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les spores sont partout dans l'air : seules les formes tissulaires, filaments et têtes, ont une valeur."
+  ],
+  [
+   "m",
+   "Les colorations dans l'aspergillose :",
+   [
+    "le noir chlorazole se réalise de la même manière que le lugol",
+    "Giemsa, Musto et Grocott modifié se font sur frottis séchés",
+    "les colorations argentiques augmentent la sensibilité de l'examen microscopique",
+    "des fluorochromes comme le calcofluor peuvent faciliter l'observation",
+    "aucune coloration n'est utile"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le lactophénol est corrosif et le phénol toxique : le manuel ne les conseille pas pour l'examen des colonies."
+  ],
+  [
+   "m",
+   "La culture des Aspergillus :",
+   [
+    "elle se fait sur Sabouraud additionné de chloramphénicol sans cycloheximide",
+    "le cycloheximide inhibe Aspergillus, sauf en cas de forte pathogénicité",
+    "l'incubation se fait à 27 °C et à 37 °C",
+    "A. fumigatus pousse à 37 °C en 24 à 48 heures, alors que les autres espèces poussent mieux à 27 °C",
+    "le cycloheximide favorise Aspergillus"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les colonies sont typiques quand elles sont âgées de 8 à 10 jours."
+  ],
+  [
+   "m",
+   "Les milieux de repiquage dans l'aspergillose :",
+   [
+    "si les têtes aspergillaires sont mal formées ou difficiles à voir, il faut repiquer",
+    "le milieu de Czapek est le milieu de référence",
+    "on peut utiliser le milieu à l'extrait de malt",
+    "on peut utiliser le milieu à base de corn meal agar",
+    "aucun repiquage n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'isolement est meilleur en boîte, mais les milieux s'y dessèchent vite et le risque de contamination est plus grand qu'en tube."
+  ],
+  [
+   "m",
+   "L'identification macroscopique des cultures d'Aspergillus :",
+   [
+    "la couleur est blanche au début, puis varie avec l'apparition des spores : ocre, brune, noire, verte, jaune",
+    "l'aspect peut être poudreux, broussailleux ou granuleux",
+    "il existe parfois un pigment au verso qui diffuse dans la gélose",
+    "l'identification microscopique se fait sur les conidiophores d'une colonie âgée de 8 à 10 jours",
+    "la couleur ne change jamais"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La technique du drapeau, au scotch, permet d'observer la colonie sans détruire les têtes."
+  ],
+  [
+   "m",
+   "Aspergillus fumigatus en culture :",
+   [
+    "sa température optimale est de 40 à 42 °C, et il peut pousser jusqu'à 57 °C",
+    "les colonies sont blanches puis bleu-vert, puis vert foncé à gris noirâtre",
+    "sa tête aspergillaire est unisériée, en colonne compacte",
+    "sa vésicule est hémisphérique, de 20 à 30 µm",
+    "sa tête est bisériée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ses conidies sont globuleuses, vertes, échinulées et petites, de 2,5 à 3 µm ; son conidiophore est court, lisse et incolore."
+  ],
+  [
+   "m",
+   "Aspergillus niger en culture :",
+   [
+    "il pousse en 2 à 3 jours à 25-30 °C",
+    "les colonies sont d'abord blanches, puis jaunes, et enfin granuleuses noires",
+    "sa tête aspergillaire est bisériée et radiée, noire à maturité",
+    "sa vésicule est globuleuse, de 45 à 75 µm",
+    "ses colonies restent blanches"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ses phialides sont insérées par des métules disposées sur tout le pourtour de la vésicule, et son conidiophore est très long, de 1,5 à 3 mm."
+  ],
+  [
+   "m",
+   "La recherche des anticorps dans l'aspergillose :",
+   [
+    "elle sert à confirmer un aspergillome, une aspergillose broncho-pulmonaire allergique ou une forme invasive",
+    "l'immunoélectrophorèse est la technique de référence, avec un antigène issu d'A. fumigatus",
+    "la présence d'arcs de précipitation à activité catalasique et chymotrypsique confirme l'aspergillose",
+    "les IgG sont les plus recherchées, sauf dans les formes allergiques où l'on étudie les IgE",
+    "seules les IgM sont recherchées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'électrosynérèse donne les mêmes résultats que l'immunoélectrophorèse, plus vite, mais ne montre pas l'arc de la catalase."
+  ],
+  [
+   "m",
+   "Le galactomannane dans l'aspergillose :",
+   [
+    "la positivité des antigènes circulants dans le sang est un argument biologique majeur pour l'aspergillose invasive",
+    "ils sont surtout recherchés chez les patients neutropéniques",
+    "la technique la plus utilisée est l'ELISA, plus sensible que l'agglutination au latex",
+    "le galactomannane est présent dans la paroi des Aspergillus et peut être recherché dans le sang, le liquide céphalorachidien ou le lavage broncho-alvéolaire",
+    "le galactomannane est un antigène endogène"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Son dosage peut servir de marqueur de l'efficacité thérapeutique. Le 1,3-bêta-D-glucane est moins spécifique."
+  ],
+  [
+   "m",
+   "L'interprétation de la sérologie aspergillaire :",
+   [
+    "elle est difficile, du fait de la présence d'anticorps chez les sujets bien portants",
+    "chez l'immunocompétent, la présence d'anticorps est une forte présomption d'aspergillose pulmonaire chronique ou de forme localisée et allergique",
+    "chez l'immunodéprimé neutropénique, la présence d'antigènes circulants est une forte présomption de forme invasive",
+    "la recherche d'antigènes sert aussi à surveiller les greffés de moelle et les patients atteints d'hémopathies",
+    "elle est simple à interpréter"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La manipulation demande des précautions particulières, sous hotte microbiologique, car les spores sont partout dans l'environnement."
+  ],
+  [
+   "m",
+   "Le mode d'action des antifongiques dans l'aspergillose :",
+   [
+    "l'amphotéricine B est un polyène heptaénique à large spectre, actif sur les filamenteux et les levures",
+    "les azolés inhibent la biosynthèse de l'ergostérol en bloquant la lanostérol 14-alpha-déméthylase",
+    "les échinocandines freinent la synthèse du bêta-1,3-D-glucane, compromettant l'intégrité de la paroi fongique",
+    "l'amphotéricine B est fongicide in vivo, avec des risques de résistance négligeables",
+    "tous agissent sur l'ADN fongique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'ergostérol est le principal stérol membranaire fongique : le bloquer tue la cellule."
+  ],
+  [
+   "m",
+   "La pharmacologie de l'amphotéricine B :",
+   [
+    "elle ne franchit pas la barrière intestinale : la voie intraveineuse est la seule efficace",
+    "sa demi-vie est de 18 à 24 heures",
+    "son élimination se fait surtout par le foie",
+    "sa diffusion méningée est très faible, le taux dans le liquide céphalorachidien étant du dixième au trentième du taux sanguin",
+    "sa toxicité est surtout hépatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sa toxicité est surtout rénale ; les formulations lipidiques sont moins toxiques que la forme classique."
+  ],
+  [
+   "m",
+   "Les indications thérapeutiques dans l'aspergillose :",
+   [
+    "le voriconazole est actuellement le traitement de référence de l'aspergillose invasive",
+    "sa posologie est de 6 mg/kg deux fois en intraveineux le premier jour, puis 4 mg/kg deux fois par jour",
+    "l'amphotéricine B liposomale est une alternative en première ligne",
+    "l'itraconazole est indiqué dans l'aspergillome simple ne répondant pas à la chirurgie, ou en complément de celle-ci",
+    "aucun traitement n'est efficace"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'itraconazole s'administre avec une dose de charge de 600 mg par jour pendant 48 heures, puis 400 mg par jour."
+  ],
+  [
+   "m",
+   "La chirurgie et les échinocandines dans l'aspergillose :",
+   [
+    "la chirurgie vise à enlever la masse fongique par exérèse, curetage ou drainage",
+    "elle est indiquée dans les formes localisées, et dans l'aspergillose invasive surtout en cas d'hémoptysie",
+    "les échinocandines sont utilisées dans l'aspergillose invasive de l'adulte réfractaire ou intolérant à l'amphotéricine B ou à l'itraconazole",
+    "la caspofongine est la molécule la plus utilisée, à 50 mg par m2 et par jour",
+    "la chirurgie n'a aucune place"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La guérison clinique s'obtient en 2 à 6 semaines, la guérison complète vers 10 à 12 semaines de traitement."
+  ],
+  [
+   "m",
+   "Le suivi et la prévention des aspergilloses :",
+   [
+    "dans l'aspergillose invasive, le dosage du galactomannane est un bon indicateur de suivi",
+    "sa diminution ou sa disparition témoigne de l'efficacité thérapeutique, sa persistance d'un échec",
+    "la prévention repose sur l'isolement protecteur en flux laminaire",
+    "elle interdit les fleurs en pot et les plantes vertes, et impose d'isoler les zones de travaux dans l'hôpital",
+    "aucun suivi biologique n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'eau et l'alimentation distribuées aux patients à risque doivent elles aussi être exemptes de spores fongiques."
+  ]
+ ]
+}
