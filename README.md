@@ -1,3 +1,11 @@
+## v172 — les QCM de botanique expliqués
+
+Les 52 QCM du TD de botanique ne disaient plus seulement « réponse du corrigé officiel » : chacun explique maintenant pourquoi, et pourquoi les autres propositions sont fausses. Les terpènes par leur nombre de carbones, les alcaloïdes et leurs caractères, les désinences de la nomenclature (aceae, oideae, ales), les découpes du limbe (pennatifide 2/4, pennatipartite 3/4, pennatiséquée 4/4), les fruits secs et charnus, les plans floraux, les plantes à drogues et les associations molécule-plante.
+
+Deux endroits disent franchement que le corrigé ne se laisse pas justifier (l'écriture de Zingiber officinale, les polyterpènes à plus de 40 carbones) et invitent à vérifier avec le professeur, plutôt que d'inventer une raison.
+
+Nettoyé aussi : les consignes du fascicule (« CENSURE : cocher sur la grille… », « GROUPAGE », « JUMELAGE ») restaient collées à la fin de douze énoncés et propositions.
+
 ## v171 — les QCM de deux TD de plus
 
 Les deux derniers fascicules de QCM du Drive sont dans l'appli, 75 questions :

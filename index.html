@@ -2857,7 +2857,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 171; // à changer avec VERSION dans sw.js
+const APP_VER = 172; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -10870,7 +10870,7 @@ function meOffHTML(){
    <p class="small muted" style="margin:0">Tes cartes, tes notes et ta progression sont déjà sur ton téléphone : elles marchent sans connexion.</p>
    ${stLineHTML()}</div>`;
 }
-const WARM_V='5'; // à monter seulement quand les paquets de QCM du cours changent
+const WARM_V='6'; // à monter seulement quand les paquets de QCM du cours changent
 // Les QCM de tes matières arrivent tout seuls, une fois, dès qu'il y a du réseau : sinon une leçon
 // ouverte hors connexion n'en montre aucun. Environ 300 Ko pour un semestre, et c'est gardé ensuite.
 async function offWarm(){

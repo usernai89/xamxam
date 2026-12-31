@@ -1,1 +1,486 @@
-{"chap": "bota-2", "src": "Morphologie végétative (Pr K. Diatta) · QCM du TD de botanique (document de la promo) — réponses du corrigé officiel", "obj": ["Décrire la racine, citer les types de racines et les adaptations racinaires", "Décrire la tige et le bourgeon, citer les types de tiges", "Décrire la feuille, citer les types de feuilles", "Décrire les modes d'insertion des feuilles sur la tige"], "cards": [["m", "La racine :", ["assure la fixation au sol", "absorbe l'eau et les sels minéraux", "a un géotropisme positif", "porte une coiffe terminale et des poils absorbants", "porte des feuilles et des bourgeons"], [0, 1, 2, 3], "Pas de feuilles ni de bourgeons sur la racine : c'est la tige qui les porte.", "Quels sont les rôles et caractères de la racine ?"], ["m", "De l'extrémité vers le haut, la racine comprend :", ["la coiffe, qui protège le méristème", "la région pilifère, à poils absorbants", "la région subéreuse, rugueuse et brunâtre", "la région pilifère avant la coiffe", "le collet avant la coiffe"], [0, 1, 2], "Coiffe → région pilifère → région subéreuse.", "Décris les régions de la racine de l'extrémité vers le haut."], ["m", "Les types de racines :", ["pivotante : racine principale profonde (arbres, zones sèches)", "fasciculée : pas de racine principale (Poaceae)", "tubérisée : racine de réserve (manioc, carotte)", "fasciculée : chez les arbres des zones sèches", "pivotante : chez les Poaceae"], [0, 1, 2], "Pivotante, fasciculée, tubérisée.", "Cite les types de racines."], ["m", "Adaptations racinaires :", ["racines-échasses des palétuviers", "racines de réserve (manioc, betterave)", "pneumatophores d'Avicennia, à géotropisme négatif", "racines aériennes de certaines plantes", "les poils absorbants sont une adaptation au milieu aquatique"], [0, 1, 2, 3], "Échasses, réserve, pneumatophores : des adaptations au milieu.", "Donne des exemples d'adaptations racinaires."], ["m", "La tige :", ["est un axe généralement aérien", "prolonge la racine", "porte les bourgeons et les feuilles", "présente collet, nœuds et entre-nœuds", "porte les poils absorbants"], [0, 1, 2, 3], "Collet, nœuds (insertion des feuilles) et entre-nœuds.", "Décris la tige."], ["m", "Bourgeon terminal et bourgeon axillaire :", ["terminal : à l'extrémité de la tige", "terminal : assure l'allongement", "axillaire : à l'aisselle des feuilles", "axillaire : assure la ramification", "axillaire : assure l'allongement"], [0, 1, 2, 3], "Terminal = allongement ; axillaire = ramification.", "Oppose bourgeon terminal et bourgeon axillaire."], ["m", "Classement des plantes selon la hauteur de la tige :", ["herbes : moins de 50 cm", "sous-arbrisseaux : 50 cm à 1,20 m", "arbustes : 2 à 7 m", "arbres : plus de 7 m", "arbrisseaux : 2 à 7 m"], [0, 1, 2, 3], "Arbrisseaux : 1,20 à 2 m.", "Classe les plantes selon la hauteur de leur tige."], ["m", "Types de tiges aériennes :", ["pleine ou fistuleuse (creuse : bambou)", "ligneuse ou herbacée", "rampante (melon, pastèque)", "volubile (liane : Saba senegalensis)", "rhizomateuse"], [0, 1, 2, 3], "Le rhizome est une tige souterraine.", "Cite les types de tiges aériennes."], ["m", "Les tiges souterraines :", ["le rhizome, horizontal (gingembre)", "le tubercule caulinaire, de réserve (pomme de terre)", "le bulbe, à feuilles de réserve (oignon, ail)", "le stolon aérien", "la racine tubérisée du manioc"], [0, 1, 2], "Rhizome, tubercule caulinaire, bulbe. Le manioc est une racine.", "Cite les 3 types de tiges souterraines."], ["m", "La feuille comprend :", ["un pétiole, absent si la feuille est sessile", "un limbe avec marge, base, sommet et nervures", "parfois une gaine et une ligule chez les Monocotylédones", "parfois des stipules", "toujours un rachis"], [0, 1, 2, 3], "Le rachis n'existe que dans les feuilles composées.", "Décris la constitution de la feuille."], ["m", "Feuille simple et feuille composée :", ["simple : limbe entier, non divisé", "simple : nervation pennée ou palmée", "composée : limbe divisé en folioles", "composée : folioles portées par un rachis", "composée : limbe entier"], [0, 1, 2, 3], "La foliole sur un rachis signe la feuille composée.", "Oppose feuille simple et feuille composée."], ["m", "Les feuilles composées :", ["pennée, paripennée ou imparipennée (neem)", "bipennée (flamboyant)", "tripennée (Moringa oleifera)", "digitée ou palmée (baobab)", "pennée (baobab)"], [0, 1, 2, 3], "Le baobab (Adansonia digitata) a des feuilles digitées.", "Cite les types de feuilles composées avec un exemple."], ["m", "La phyllotaxie :", ["feuilles alternes distiques chez les Graminées", "feuilles alternes hélicoïdales chez le manguier", "feuilles opposées et décussées", "feuilles verticillées chez le laurier-rose", "feuilles opposées chez les Graminées"], [0, 1, 2, 3], "Isolées (distiques, hélicoïdales) ou groupées (opposées, verticillées).", "Décris les modes d'insertion des feuilles (phyllotaxie)."], ["m", "Feuilles modifiées :", ["aiguilles du pin", "épines du cactus", "écailles du filao", "cladodes : tiges aplaties en limbe (asperge)", "phyllodes : limbes aplatis en racine"], [0, 1, 2, 3], "Les phyllodes sont des pétioles aplatis.", "Donne des exemples de feuilles modifiées."], ["m", "choisissez la réponse vraie pour la feuille bipennée", ["Présence de foliolule", "Présence obligatoire de stipules", "Présence facultative de pétiole", "Présence de fleurs", "Présence de gaine"], [0], "Réponse du corrigé officiel du TD."], ["m", "Concernant une feuille pennatipartite, une seule assertion est correcte. Laquelle ?", ["- C’est une feuille à dépression 3/4 avec des nervures disposées de part et d’autre de la nervure principale", "Les nervures sont disposées comme les barbes d’une plume à dépression 3 /4 .", "Ce sont des feuilles à dépression 3/4 seulement au sommet de la feuille", "c’est une feuille composée avec dépression 3/4 et à nervation digitée", "Les nervures sont disposées de part et d’autre de la nervure principale de la feuille composée"], [0], "Réponse du corrigé officiel du TD."], ["m", "Parmi les assertions sur les fruits charnus une seule est fausse ?", ["ce sont des fruits dont l’endocarpe peut être dure", "ce sont des fruits dont l’endocarpe peut être mou", "ce sont des fruits qui peuvent être des drupes", "ils peuvent appartenir à la famille des arachides", "ce sont des fruit don le péricarpe est gorgé d’eau GROUPAGE : Cocher sur la grille des réponses pour chaque question numérotée de Q 31 à Q34, la lettre correspondant à votre choix selon le code suivant : A = 1 + 2 + 3 B = 1 + 3 C = 2 + 4 D = 4 E = autre choix"], [3], "Réponse du corrigé officiel du TD. l'arachide donne un fruit sec et déhiscent"], ["m", "la lignine est un métabolite secondaire parce qu’elle donne la dureté aux arbres et aux noix", ["Vrai et vrai, avec relation de cause à effet", "Vrai et vrai, sans relation de cause à effet", "Vrai et faux", "Faux et vrai", "Faux et faux"], [1], "Réponse du corrigé officiel du TD. vrai-vrai sans relation de cause à effet : tous les métabolites secondaires ne donnent pas la dureté"], ["m", "la mangue est un fruit charnu parce que c’est une drupe ASSOCIATION (Q37 à Q40) Associer la description ci-après correspondant à chacune des lettres", ["Vrai et vrai, avec relation de cause à effet", "Vrai et vrai, sans relation de cause à effet", "Vrai et faux", "Faux et vrai", "Faux et faux"], [1], "Réponse du corrigé officiel du TD. vrai-vrai sans relation de cause à effet"], ["m", "Concernant une feuille pennatifide, une seule assertion est correcte. Laquelle ?", ["Les nervures sont disposées comme les barbes d’une plume à dépression 2 /4 .", "Ce sont des feuilles à dépression 2/4 seulement au sommet de la feuille", "C’est une feuille à dépression 2/4 avec des nervures disposées de part et d’autre de la nervure principale", "c’est une feuille composée avec dépression 2/4 et à nervation digitée", "Les nervures sont disposées de part et d’autre de la nervure principale de la feuille composée"], [2], "Réponse du corrigé officiel du TD."], ["m", "Parmi les assertions sur les fruits secs une seule est fausse ?", ["La samare est un fruit indéhiscent", "les gousses sont des fruits secs", "le caryopse est un fruit déhiscent", "ce sont des fruit dont le péricarpe est sec", "les hespérides ne sont pas des fruits secs GROUPAGE : Cocher sur la grille des réponses pour chaque question numérotée de Q10 à Q13, la lettre correspondant à votre choix selon le code suivant : A = 1 + 2 + 3 B = 1 + 3 C = 2 + 4 D = 4 E = autre choix"], [2], "Réponse du corrigé officiel du TD."], ["m", "concernant l’ enracinement fasciculé une seule réponse est correcte", ["C’est l’enracinement de la plupart des espéces de la Famille des Graminées", "Toutes les racines sont du même ordre il n’ya pas de pivot", "C’est l’enracinement de la famille des Fabaceae", "La plupart des plantes ligneuses ont cet enracinement", "Les plantes parasites ont cet enracinement"], [1], "Réponse du corrigé officiel du TD."], ["m", "Concernant le tubercule racinaire une seule assertion est correcte", ["Elle est obtenue par accumulation de réserve nutritive au niveau du pivot", "Elle peut être retrouvée chez une racine fasciculée", "Elle peut être retrouvée chez les Poaceae", "La pomme de terre a ce type de tubercule", "Les tubercules sont des racines fasciculées"], [0], "Réponse du corrigé officiel du TD."], ["m", "Concernant la feuille à dépression 4/4 et à nervation digitée une seule réponse est correcte Laquelle ?", ["C’est une feuille pennati séquée", "C’est une feuille composée digiti séquée", "C’est une feuille de Monocotylédone", "C’est une feuille composée de Dicotylédone", "C’est une feuille palmati séquée"], [4], "Réponse du corrigé officiel du TD."], ["m", "Concernant la feuille Composée pennée une seule est correcte Laquelle ?", ["Son limbe est entier", "Elle est une feuille non divisée", "Elle est une feuille pennatipartite", "Le pétiolule peut être absent", "Elle est liée à la tige par un pédoncule"], [3], "Réponse du corrigé officiel du TD."], ["m", "Concernant une feuille composée tripennée quelle (quelles) est (sont) la (les) propositions justes ?", ["C’est une feuille dont le pétiole est divisé", "Peut être à nervation digitée", "Peut-être feuille à nervation paralléle", "Elle peut avoir des pétiolilules", "Elle présente des foliolules"], [0, 3], "Réponse du corrigé officiel du TD. pennée = foliole, bipennée = foliolule, tripennée = foliolilule"], ["m", "le bulbe est une tige aerienne parce que l’oignon est un bulbe Associer les types de feuilles suivantes aux différentes images ci - après :", ["Vrai et vrai, avec relation de cause à effet", "Vrai et vrai, sans relation de cause à effet", "Vrai et faux", "Faux et vrai", "Faux et faux"], [3], "Réponse du corrigé officiel du TD. faux-vrai : le bulbe est une tige souterraine"], ["m", "Tous les fruits suivants sont des fruits charnus sauf un seul. Lequel ?", ["hespérides.", "péponides", "chenevis", "baie", "drupe. ."], [2], "Réponse du corrigé officiel du TD. le chenevis est le fruit sec du chanvre"]]}
+{
+ "chap": "bota-2",
+ "src": "Morphologie végétative (Pr K. Diatta) · QCM du TD de botanique (document de la promo) — réponses du corrigé officiel",
+ "obj": [
+  "Décrire la racine, citer les types de racines et les adaptations racinaires",
+  "Décrire la tige et le bourgeon, citer les types de tiges",
+  "Décrire la feuille, citer les types de feuilles",
+  "Décrire les modes d'insertion des feuilles sur la tige"
+ ],
+ "cards": [
+  [
+   "m",
+   "La racine :",
+   [
+    "assure la fixation au sol",
+    "absorbe l'eau et les sels minéraux",
+    "a un géotropisme positif",
+    "porte une coiffe terminale et des poils absorbants",
+    "porte des feuilles et des bourgeons"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pas de feuilles ni de bourgeons sur la racine : c'est la tige qui les porte.",
+   "Quels sont les rôles et caractères de la racine ?"
+  ],
+  [
+   "m",
+   "De l'extrémité vers le haut, la racine comprend :",
+   [
+    "la coiffe, qui protège le méristème",
+    "la région pilifère, à poils absorbants",
+    "la région subéreuse, rugueuse et brunâtre",
+    "la région pilifère avant la coiffe",
+    "le collet avant la coiffe"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Coiffe → région pilifère → région subéreuse.",
+   "Décris les régions de la racine de l'extrémité vers le haut."
+  ],
+  [
+   "m",
+   "Les types de racines :",
+   [
+    "pivotante : racine principale profonde (arbres, zones sèches)",
+    "fasciculée : pas de racine principale (Poaceae)",
+    "tubérisée : racine de réserve (manioc, carotte)",
+    "fasciculée : chez les arbres des zones sèches",
+    "pivotante : chez les Poaceae"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Pivotante, fasciculée, tubérisée.",
+   "Cite les types de racines."
+  ],
+  [
+   "m",
+   "Adaptations racinaires :",
+   [
+    "racines-échasses des palétuviers",
+    "racines de réserve (manioc, betterave)",
+    "pneumatophores d'Avicennia, à géotropisme négatif",
+    "racines aériennes de certaines plantes",
+    "les poils absorbants sont une adaptation au milieu aquatique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Échasses, réserve, pneumatophores : des adaptations au milieu.",
+   "Donne des exemples d'adaptations racinaires."
+  ],
+  [
+   "m",
+   "La tige :",
+   [
+    "est un axe généralement aérien",
+    "prolonge la racine",
+    "porte les bourgeons et les feuilles",
+    "présente collet, nœuds et entre-nœuds",
+    "porte les poils absorbants"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Collet, nœuds (insertion des feuilles) et entre-nœuds.",
+   "Décris la tige."
+  ],
+  [
+   "m",
+   "Bourgeon terminal et bourgeon axillaire :",
+   [
+    "terminal : à l'extrémité de la tige",
+    "terminal : assure l'allongement",
+    "axillaire : à l'aisselle des feuilles",
+    "axillaire : assure la ramification",
+    "axillaire : assure l'allongement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Terminal = allongement ; axillaire = ramification.",
+   "Oppose bourgeon terminal et bourgeon axillaire."
+  ],
+  [
+   "m",
+   "Classement des plantes selon la hauteur de la tige :",
+   [
+    "herbes : moins de 50 cm",
+    "sous-arbrisseaux : 50 cm à 1,20 m",
+    "arbustes : 2 à 7 m",
+    "arbres : plus de 7 m",
+    "arbrisseaux : 2 à 7 m"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Arbrisseaux : 1,20 à 2 m.",
+   "Classe les plantes selon la hauteur de leur tige."
+  ],
+  [
+   "m",
+   "Types de tiges aériennes :",
+   [
+    "pleine ou fistuleuse (creuse : bambou)",
+    "ligneuse ou herbacée",
+    "rampante (melon, pastèque)",
+    "volubile (liane : Saba senegalensis)",
+    "rhizomateuse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le rhizome est une tige souterraine.",
+   "Cite les types de tiges aériennes."
+  ],
+  [
+   "m",
+   "Les tiges souterraines :",
+   [
+    "le rhizome, horizontal (gingembre)",
+    "le tubercule caulinaire, de réserve (pomme de terre)",
+    "le bulbe, à feuilles de réserve (oignon, ail)",
+    "le stolon aérien",
+    "la racine tubérisée du manioc"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Rhizome, tubercule caulinaire, bulbe. Le manioc est une racine.",
+   "Cite les 3 types de tiges souterraines."
+  ],
+  [
+   "m",
+   "La feuille comprend :",
+   [
+    "un pétiole, absent si la feuille est sessile",
+    "un limbe avec marge, base, sommet et nervures",
+    "parfois une gaine et une ligule chez les Monocotylédones",
+    "parfois des stipules",
+    "toujours un rachis"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le rachis n'existe que dans les feuilles composées.",
+   "Décris la constitution de la feuille."
+  ],
+  [
+   "m",
+   "Feuille simple et feuille composée :",
+   [
+    "simple : limbe entier, non divisé",
+    "simple : nervation pennée ou palmée",
+    "composée : limbe divisé en folioles",
+    "composée : folioles portées par un rachis",
+    "composée : limbe entier"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La foliole sur un rachis signe la feuille composée.",
+   "Oppose feuille simple et feuille composée."
+  ],
+  [
+   "m",
+   "Les feuilles composées :",
+   [
+    "pennée, paripennée ou imparipennée (neem)",
+    "bipennée (flamboyant)",
+    "tripennée (Moringa oleifera)",
+    "digitée ou palmée (baobab)",
+    "pennée (baobab)"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le baobab (Adansonia digitata) a des feuilles digitées.",
+   "Cite les types de feuilles composées avec un exemple."
+  ],
+  [
+   "m",
+   "La phyllotaxie :",
+   [
+    "feuilles alternes distiques chez les Graminées",
+    "feuilles alternes hélicoïdales chez le manguier",
+    "feuilles opposées et décussées",
+    "feuilles verticillées chez le laurier-rose",
+    "feuilles opposées chez les Graminées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Isolées (distiques, hélicoïdales) ou groupées (opposées, verticillées).",
+   "Décris les modes d'insertion des feuilles (phyllotaxie)."
+  ],
+  [
+   "m",
+   "Feuilles modifiées :",
+   [
+    "aiguilles du pin",
+    "épines du cactus",
+    "écailles du filao",
+    "cladodes : tiges aplaties en limbe (asperge)",
+    "phyllodes : limbes aplatis en racine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les phyllodes sont des pétioles aplatis.",
+   "Donne des exemples de feuilles modifiées."
+  ],
+  [
+   "m",
+   "choisissez la réponse vraie pour la feuille bipennée",
+   [
+    "Présence de foliolule",
+    "Présence obligatoire de stipules",
+    "Présence facultative de pétiole",
+    "Présence de fleurs",
+    "Présence de gaine"
+   ],
+   [
+    0
+   ],
+   "Réponse du corrigé officiel du TD. Dans une feuille bipennée, les folioles sont elles-mêmes divisées en folioles de second ordre : les foliolules. C'est ce qui la distingue de la feuille simplement pennée. Les stipules et le pétiole ne sont pas obligatoires, et une feuille ne porte pas de fleurs."
+  ],
+  [
+   "m",
+   "Concernant une feuille pennatipartite, une seule assertion est correcte. Laquelle ?",
+   [
+    "- C’est une feuille à dépression 3/4 avec des nervures disposées de part et d’autre de la nervure principale",
+    "Les nervures sont disposées comme les barbes d’une plume à dépression 3 /4 .",
+    "Ce sont des feuilles à dépression 3/4 seulement au sommet de la feuille",
+    "c’est une feuille composée avec dépression 3/4 et à nervation digitée",
+    "Les nervures sont disposées de part et d’autre de la nervure principale de la feuille composée"
+   ],
+   [
+    0
+   ],
+   "Réponse du corrigé officiel du TD. Une feuille pennatipartite est une feuille simple dont le limbe est découpé aux trois quarts (dépression 3/4), avec des nervures disposées de part et d'autre de la nervure principale. Si la découpe n'allait qu'aux deux quarts, ce serait une feuille pennatifide ; si elle allait jusqu'à la nervure, une feuille pennatiséquée."
+  ],
+  [
+   "m",
+   "Parmi les assertions sur les fruits charnus une seule est fausse ?",
+   [
+    "ce sont des fruits dont l’endocarpe peut être dure",
+    "ce sont des fruits dont l’endocarpe peut être mou",
+    "ce sont des fruits qui peuvent être des drupes",
+    "ils peuvent appartenir à la famille des arachides",
+    "ce sont des fruit don le péricarpe est gorgé d’eau"
+   ],
+   [
+    3
+   ],
+   "Réponse du corrigé officiel du TD. l'arachide donne un fruit sec et déhiscent L'arachide est une Fabacée : son fruit est une gousse, donc un fruit sec, pas un fruit charnu. Les autres propositions sont exactes : un fruit charnu a un péricarpe gorgé d'eau, son endocarpe peut être dur (drupe) ou mou (baie)."
+  ],
+  [
+   "m",
+   "la lignine est un métabolite secondaire parce qu’elle donne la dureté aux arbres et aux noix",
+   [
+    "Vrai et vrai, avec relation de cause à effet",
+    "Vrai et vrai, sans relation de cause à effet",
+    "Vrai et faux",
+    "Faux et vrai",
+    "Faux et faux"
+   ],
+   [
+    1
+   ],
+   "Réponse du corrigé officiel du TD. vrai-vrai sans relation de cause à effet : tous les métabolites secondaires ne donnent pas la dureté"
+  ],
+  [
+   "m",
+   "la mangue est un fruit charnu parce que c’est une drupe",
+   [
+    "Vrai et vrai, avec relation de cause à effet",
+    "Vrai et vrai, sans relation de cause à effet",
+    "Vrai et faux",
+    "Faux et vrai",
+    "Faux et faux"
+   ],
+   [
+    1
+   ],
+   "Réponse du corrigé officiel du TD. vrai-vrai sans relation de cause à effet Les deux affirmations sont vraies, mais la seconde n'est pas la cause de la première : la mangue est charnue parce que son péricarpe est gorgé d'eau. Dire que c'est une drupe précise seulement de quel type de fruit charnu il s'agit — celui dont l'endocarpe est dur, le noyau."
+  ],
+  [
+   "m",
+   "Concernant une feuille pennatifide, une seule assertion est correcte. Laquelle ?",
+   [
+    "Les nervures sont disposées comme les barbes d’une plume à dépression 2 /4 .",
+    "Ce sont des feuilles à dépression 2/4 seulement au sommet de la feuille",
+    "C’est une feuille à dépression 2/4 avec des nervures disposées de part et d’autre de la nervure principale",
+    "c’est une feuille composée avec dépression 2/4 et à nervation digitée",
+    "Les nervures sont disposées de part et d’autre de la nervure principale de la feuille composée"
+   ],
+   [
+    2
+   ],
+   "Réponse du corrigé officiel du TD. Une feuille pennatifide est une feuille simple dont le limbe est découpé aux deux quarts (dépression 2/4), avec des nervures disposées de part et d'autre de la nervure principale. À 3/4, c'est une pennatipartite ; à 4/4, une pennatiséquée."
+  ],
+  [
+   "m",
+   "Parmi les assertions sur les fruits secs une seule est fausse ?",
+   [
+    "La samare est un fruit indéhiscent",
+    "les gousses sont des fruits secs",
+    "le caryopse est un fruit déhiscent",
+    "ce sont des fruit dont le péricarpe est sec",
+    "les hespérides ne sont pas des fruits secs"
+   ],
+   [
+    2
+   ],
+   "Réponse du corrigé officiel du TD. Le caryopse — le grain des Poacées, blé, maïs, riz — est un fruit sec indéhiscent : il ne s'ouvre pas à maturité. Le dire déhiscent est donc faux. Les autres propositions sont exactes : la samare est indéhiscente, la gousse est un fruit sec, et les hespérides (agrumes) sont des fruits charnus."
+  ],
+  [
+   "m",
+   "concernant l’ enracinement fasciculé une seule réponse est correcte",
+   [
+    "C’est l’enracinement de la plupart des espéces de la Famille des Graminées",
+    "Toutes les racines sont du même ordre il n’ya pas de pivot",
+    "C’est l’enracinement de la famille des Fabaceae",
+    "La plupart des plantes ligneuses ont cet enracinement",
+    "Les plantes parasites ont cet enracinement"
+   ],
+   [
+    1
+   ],
+   "Réponse du corrigé officiel du TD. Dans un enracinement fasciculé, toutes les racines sont du même ordre et il n'y a pas de pivot. C'est l'enracinement des Poacées (graminées), pas celui des Fabacées ni des plantes ligneuses, qui ont un pivot."
+  ],
+  [
+   "m",
+   "Concernant le tubercule racinaire une seule assertion est correcte",
+   [
+    "Elle est obtenue par accumulation de réserve nutritive au niveau du pivot",
+    "Elle peut être retrouvée chez une racine fasciculée",
+    "Elle peut être retrouvée chez les Poaceae",
+    "La pomme de terre a ce type de tubercule",
+    "Les tubercules sont des racines fasciculées"
+   ],
+   [
+    0
+   ],
+   "Réponse du corrigé officiel du TD. Le tubercule racinaire se forme par accumulation de réserves nutritives au niveau du pivot : manioc, carotte, patate douce. Il suppose donc une racine pivotante, pas fasciculée. La pomme de terre, elle, est un tubercule de tige."
+  ],
+  [
+   "m",
+   "Concernant la feuille à dépression 4/4 et à nervation digitée une seule réponse est correcte Laquelle ?",
+   [
+    "C’est une feuille pennati séquée",
+    "C’est une feuille composée digiti séquée",
+    "C’est une feuille de Monocotylédone",
+    "C’est une feuille composée de Dicotylédone",
+    "C’est une feuille palmati séquée"
+   ],
+   [
+    4
+   ],
+   "Réponse du corrigé officiel du TD. Une feuille dont le limbe est découpé jusqu'à la nervure (dépression 4/4) et dont la nervation est digitée est une feuille palmatiséquée. Avec une nervation pennée, ce serait une pennatiséquée."
+  ],
+  [
+   "m",
+   "Concernant la feuille Composée pennée une seule est correcte Laquelle ?",
+   [
+    "Son limbe est entier",
+    "Elle est une feuille non divisée",
+    "Elle est une feuille pennatipartite",
+    "Le pétiolule peut être absent",
+    "Elle est liée à la tige par un pédoncule"
+   ],
+   [
+    3
+   ],
+   "Réponse du corrigé officiel du TD. Dans une feuille composée pennée, le pétiolule — le petit pétiole de chaque foliole — peut manquer : la foliole est alors sessile. Son limbe n'est pas entier puisqu'elle est divisée en folioles, et une feuille se rattache à la tige par un pétiole, non par un pédoncule, qui est celui de la fleur."
+  ],
+  [
+   "m",
+   "Concernant une feuille composée tripennée quelle (quelles) est (sont) la (les) propositions justes ?",
+   [
+    "C’est une feuille dont le pétiole est divisé",
+    "Peut être à nervation digitée",
+    "Peut-être feuille à nervation paralléle",
+    "Elle peut avoir des pétiolilules",
+    "Elle présente des foliolules"
+   ],
+   [
+    0,
+    3
+   ],
+   "Réponse du corrigé officiel du TD. pennée = foliole, bipennée = foliolule, tripennée = foliolilule"
+  ],
+  [
+   "m",
+   "le bulbe est une tige aerienne parce que l’oignon est un bulbe",
+   [
+    "Vrai et vrai, avec relation de cause à effet",
+    "Vrai et vrai, sans relation de cause à effet",
+    "Vrai et faux",
+    "Faux et vrai",
+    "Faux et faux"
+   ],
+   [
+    3
+   ],
+   "Réponse du corrigé officiel du TD. faux-vrai : le bulbe est une tige souterraine La première affirmation est fausse, la seconde vraie : le bulbe est une tige souterraine, non aérienne, et l'oignon en est bien l'exemple."
+  ],
+  [
+   "m",
+   "Tous les fruits suivants sont des fruits charnus sauf un seul. Lequel ?",
+   [
+    "hespérides.",
+    "péponides",
+    "chenevis",
+    "baie",
+    "drupe."
+   ],
+   [
+    2
+   ],
+   "Réponse du corrigé officiel du TD. le chenevis est le fruit sec du chanvre Le chenevis, fruit du chanvre, est un akène : un fruit sec indéhiscent. Hespérides, péponides, baies et drupes sont tous des fruits charnus."
+  ]
+ ]
+}

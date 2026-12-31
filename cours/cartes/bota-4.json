@@ -1,1 +1,433 @@
-{"chap": "bota-4", "src": "Plantes hallucinogènes (Pr K. Diatta) · QCM du TD de botanique (document de la promo) — réponses du corrigé officiel", "obj": ["Définir toxicomanie, accoutumance, dépendance, tolérance, assuétude, drogue", "Classer les drogues selon un critère défini", "Faire la taxonomie et indiquer la partie utilisée du chanvre indien, du pavot et du cocaïer", "Décrire ces trois plantes, citer leurs principes actifs et leurs effets"], "cards": [["m", "La toxicomanie (pharmacodépendance) selon l'OMS :", ["est un état psychique et parfois physique", "résulte de l'interaction entre un organisme et un produit", "comporte une pulsion à prendre le produit de façon continue ou périodique", "vise à retrouver ses effets ou à éviter le malaise du manque", "est toujours uniquement psychique"], [0, 1, 2, 3], "État psychique et parfois physique, avec pulsion à consommer.", "Définis la toxicomanie (pharmacodépendance) selon l'OMS."], ["m", "Parmi ces définitions :", ["accoutumance : la consommation répétée crée le désir de recommencer", "dépendance : désir psychologique et besoin physiologique invincibles", "tolérance : il faut augmenter les doses pour le même effet", "tolérance : les doses doivent être diminuées", "accoutumance et dépendance sont synonymes"], [0, 1, 2], "Accoutumance, dépendance (assuétude), tolérance.", "Définis l'accoutumance, la dépendance et la tolérance."], ["m", "Une drogue :", ["est un produit psychoactif naturel ou synthétique", "modifie l'état de conscience", "peut viser à améliorer les performances", "a un potentiel d'abus et de dépendance", "est toujours d'origine synthétique"], [0, 1, 2, 3], "Naturelle ou synthétique, psychoactive, à potentiel d'abus.", "Définis une drogue."], ["m", "Classement des drogues selon leurs effets :", ["stimulants : tabac, cocaïne, crack, amphétamines, ecstasy", "hallucinogènes : cannabis, solvants, LSD, champignons", "dépresseurs : benzodiazépines, opiacés, alcool", "le cannabis est un stimulant pur", "la cocaïne est un dépresseur"], [0, 1, 2], "Stimulants, hallucinogènes (perturbateurs), dépresseurs.", "Classe les drogues selon leurs effets."], ["m", "Le chanvre indien :", ["Cannabis sativa", "famille des Cannabinacées", "ordre des Urticales", "Dicotylédones apétales", "famille des Papavéracées"], [0, 1, 2, 3], "Cannabis sativa, Cannabinacées, Urticales.", "Donne la position systématique du chanvre indien."], ["m", "Les parties du chanvre qui constituent la drogue :", ["les feuilles et sommités : marijuana, 4-10 % de principe actif", "la résine : haschich, 10-40 %", "l'huile de cannabis : 30-60 %", "les racines, les plus riches", "les graines, principale source de THC"], [0, 1, 2], "Marijuana < haschich < huile, par richesse croissante.", "Quelles parties du chanvre indien constituent la drogue ?"], ["m", "Cannabis sativa :", ["herbe annuelle à tige dressée", "feuilles palmatiséquées à lobes lancéolés dentés", "feuilles opposées à la base, alternes au sommet", "plante dioïque", "plante à feuilles simples entières"], [0, 1, 2, 3], "Palmatiséquée et dioïque : deux caractères à retenir.", "Décris Cannabis sativa."], ["m", "Le principal principe actif du cannabis :", ["le Δ9-tétrahydrocannabinol (THC)", "parmi plus de 60 cannabinoïdes", "la morphine", "la nicotine", "le cannabidiol est le principal actif psychotrope"], [0, 1], "THC, parmi plus de 60 cannabinoïdes.", "Quel est le principal principe actif du cannabis ?"], ["m", "Les effets du cannabis :", ["ivresse cannabique aiguë avec bien-être", "perception du temps modifiée", "phase de dépression secondaire", "à long terme : troubles de mémoire et démotivation", "aucun effet à long terme"], [0, 1, 2, 3], "Ivresse aiguë puis dépression ; au long cours, mémoire, démotivation, hallucinations.", "Décris les effets du cannabis."], ["m", "Le pavot :", ["Papaver somniferum", "famille des Papavéracées", "la drogue est l'opium", "l'opium est le latex exsudé et séché des capsules", "la drogue est la racine"], [0, 1, 2, 3], "Opium = latex séché des capsules du pavot blanc (var. album).", "Donne la position systématique du pavot et la partie utilisée."], ["m", "Papaver somniferum :", ["herbe annuelle de 0,5 à 1,5 m", "feuilles alternes vert glauque", "fleurs solitaires blanches, roses ou violettes", "fruit en capsule à très nombreuses petites graines", "arbuste à feuilles opposées"], [0, 1, 2, 3], "Herbe annuelle, fleurs solitaires, fruit capsulaire.", "Décris Papaver somniferum."], ["m", "La morphine :", ["est le principal alcaloïde de l'opium (environ 10 %)", "donne euphorie et bien-être", "à forte dose : myosis, torpeur, peau froide et cyanosée", "à forte dose : dépression respiratoire, coma et mort", "donne une mydriase à forte dose"], [0, 1, 2, 3], "Myosis (pas mydriase) et dépression respiratoire : la signature des opiacés.", "Quel est le principal alcaloïde de l'opium et ses effets ?"], ["m", "La dépendance aux opiacés :", ["est physique et psychique, très forte", "le syndrome de sevrage débute 6 à 72 h après la dernière prise", "le sevrage est difficile", "la tolérance aux effets s'installe", "ne comporte pas de dépendance physique"], [0, 1, 2, 3], "Sevrage précoce (6-72 h), dépendance physique et psychique.", "Décris la dépendance aux opiacés."], ["m", "Le cocaïer :", ["Erythroxylon coca", "famille des Érythroxylacées", "les feuilles sont mâchées", "la pâte de coca, le chlorhydrate et le crack en dérivent", "famille des Solanacées"], [0, 1, 2, 3], "Erythroxylon coca, Érythroxylacées ; le crack est la cocaïne base fumée.", "Donne la position systématique du cocaïer et les formes utilisées."], ["m", "Les feuilles de coca :", ["proviennent d'un arbuste d'Amérique du Sud (Bolivie, Pérou)", "sont ovales, entières et stipulées", "sont vert jaunâtre", "portent 2 lignes arquées parallèles à la nervure centrale", "sont palmatiséquées"], [0, 1, 2, 3], "Les deux lignes arquées sont caractéristiques.", "Décris les feuilles de coca."], ["m", "Les effets de la cocaïne :", ["euphorie et énergie", "mydriase, tachycardie, HTA, sueurs", "convulsions, arythmies, coma à forte dose", "perforation de la cloison nasale au long cours", "myosis et bradycardie"], [0, 1, 2, 3], "Stimulant : mydriase et tachycardie (l'inverse des opiacés).", "Décris les effets de la cocaïne."], ["m", "que vous suggère ce groupe de mot Cannabis sativa?", ["C’est un nom de classe d’une plante", "C’est le binôme latin d’une espèce végétale", "C’est une espèce qui a pour genre sativa", "C’est la sous Famille d’une plante", "C’est le nom vernaculaire d’une espéce"], [1], "Réponse du corrigé officiel du TD. le nom vernaculaire est « yamba »"], ["m", "Consernant les molécules suivantes une seule est hallucinogéne", ["Menthol", "Codéine", "Thévétine", "Artemisinine", "Gossypol"], [1], "Réponse du corrigé officiel du TD. Papaver somniferum"], ["m", "la drogue utilisée avec le Cannabis sativa est constituée", ["Marijuana", "Haschich", "Kif", "Pasta", "papavérine JUMELAGE Cocher sur la grille de réponses pour chaque question numérotée de Q1 4 à Q15 la lettre correspondant à votre choix selon le code suivant : A = vrai-vrai avec relation de cause à effet B = vrai-vrai sans relation de cause à effet C = vrai-faux D = faux-vrai E = faux-faux"], [0, 1, 2], "Réponse du corrigé officiel du TD."], ["m", "le Dronabinol est une molécule qui provient du Cannabis sativa parce que il est molécule anticonvulsivant", ["Vrai et vrai, avec relation de cause à effet", "Vrai et vrai, sans relation de cause à effet", "Vrai et faux", "Faux et vrai", "Faux et faux"], [4], "Réponse du corrigé officiel du TD. faux-faux : le Dronabinol est un nom de spécialité"], ["m", "À quoi associer : Codéine ?", ["Datura metel", "Cannabis sativa", "Strophanthus sarmentosus", "Papaver somniferum", "Dieffebenchia picta"], [3], "Réponse du corrigé officiel du TD."], ["m", "Concernant les molécules suivantes une seule a plus de 40 atomes de carbones, Laquelle ?", ["Codéine", "polyterpénes", "Menthol", "Morphine", "Caroténoides"], [4], "Réponse du corrigé officiel du TD."], ["m", "Papaver somniferum est le Pavot parce que c’est une plante halucinogéne Associer les descriptions suivantes aux différentes lettres ci-après :", ["Vrai et vrai, avec relation de cause à effet", "Vrai et vrai, sans relation de cause à effet", "Vrai et faux", "Faux et vrai", "Faux et faux"], [1], "Réponse du corrigé officiel du TD. vrai-vrai sans relation de cause à effet"], ["m", "parmi les composés suivants une seule représente le type drogue psychoactif sur l’homme laquelle ?", ["∆9-THC", "vinblastine", "Cannabidiol", "Oleandrine", "Cannabinol"], [0], "Réponse du corrigé officiel du TD."]]}
+{
+ "chap": "bota-4",
+ "src": "Plantes hallucinogènes (Pr K. Diatta) · QCM du TD de botanique (document de la promo) — réponses du corrigé officiel",
+ "obj": [
+  "Définir toxicomanie, accoutumance, dépendance, tolérance, assuétude, drogue",
+  "Classer les drogues selon un critère défini",
+  "Faire la taxonomie et indiquer la partie utilisée du chanvre indien, du pavot et du cocaïer",
+  "Décrire ces trois plantes, citer leurs principes actifs et leurs effets"
+ ],
+ "cards": [
+  [
+   "m",
+   "La toxicomanie (pharmacodépendance) selon l'OMS :",
+   [
+    "est un état psychique et parfois physique",
+    "résulte de l'interaction entre un organisme et un produit",
+    "comporte une pulsion à prendre le produit de façon continue ou périodique",
+    "vise à retrouver ses effets ou à éviter le malaise du manque",
+    "est toujours uniquement psychique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "État psychique et parfois physique, avec pulsion à consommer.",
+   "Définis la toxicomanie (pharmacodépendance) selon l'OMS."
+  ],
+  [
+   "m",
+   "Parmi ces définitions :",
+   [
+    "accoutumance : la consommation répétée crée le désir de recommencer",
+    "dépendance : désir psychologique et besoin physiologique invincibles",
+    "tolérance : il faut augmenter les doses pour le même effet",
+    "tolérance : les doses doivent être diminuées",
+    "accoutumance et dépendance sont synonymes"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Accoutumance, dépendance (assuétude), tolérance.",
+   "Définis l'accoutumance, la dépendance et la tolérance."
+  ],
+  [
+   "m",
+   "Une drogue :",
+   [
+    "est un produit psychoactif naturel ou synthétique",
+    "modifie l'état de conscience",
+    "peut viser à améliorer les performances",
+    "a un potentiel d'abus et de dépendance",
+    "est toujours d'origine synthétique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Naturelle ou synthétique, psychoactive, à potentiel d'abus.",
+   "Définis une drogue."
+  ],
+  [
+   "m",
+   "Classement des drogues selon leurs effets :",
+   [
+    "stimulants : tabac, cocaïne, crack, amphétamines, ecstasy",
+    "hallucinogènes : cannabis, solvants, LSD, champignons",
+    "dépresseurs : benzodiazépines, opiacés, alcool",
+    "le cannabis est un stimulant pur",
+    "la cocaïne est un dépresseur"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Stimulants, hallucinogènes (perturbateurs), dépresseurs.",
+   "Classe les drogues selon leurs effets."
+  ],
+  [
+   "m",
+   "Le chanvre indien :",
+   [
+    "Cannabis sativa",
+    "famille des Cannabinacées",
+    "ordre des Urticales",
+    "Dicotylédones apétales",
+    "famille des Papavéracées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Cannabis sativa, Cannabinacées, Urticales.",
+   "Donne la position systématique du chanvre indien."
+  ],
+  [
+   "m",
+   "Les parties du chanvre qui constituent la drogue :",
+   [
+    "les feuilles et sommités : marijuana, 4-10 % de principe actif",
+    "la résine : haschich, 10-40 %",
+    "l'huile de cannabis : 30-60 %",
+    "les racines, les plus riches",
+    "les graines, principale source de THC"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Marijuana < haschich < huile, par richesse croissante.",
+   "Quelles parties du chanvre indien constituent la drogue ?"
+  ],
+  [
+   "m",
+   "Cannabis sativa :",
+   [
+    "herbe annuelle à tige dressée",
+    "feuilles palmatiséquées à lobes lancéolés dentés",
+    "feuilles opposées à la base, alternes au sommet",
+    "plante dioïque",
+    "plante à feuilles simples entières"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Palmatiséquée et dioïque : deux caractères à retenir.",
+   "Décris Cannabis sativa."
+  ],
+  [
+   "m",
+   "Le principal principe actif du cannabis :",
+   [
+    "le Δ9-tétrahydrocannabinol (THC)",
+    "parmi plus de 60 cannabinoïdes",
+    "la morphine",
+    "la nicotine",
+    "le cannabidiol est le principal actif psychotrope"
+   ],
+   [
+    0,
+    1
+   ],
+   "THC, parmi plus de 60 cannabinoïdes.",
+   "Quel est le principal principe actif du cannabis ?"
+  ],
+  [
+   "m",
+   "Les effets du cannabis :",
+   [
+    "ivresse cannabique aiguë avec bien-être",
+    "perception du temps modifiée",
+    "phase de dépression secondaire",
+    "à long terme : troubles de mémoire et démotivation",
+    "aucun effet à long terme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ivresse aiguë puis dépression ; au long cours, mémoire, démotivation, hallucinations.",
+   "Décris les effets du cannabis."
+  ],
+  [
+   "m",
+   "Le pavot :",
+   [
+    "Papaver somniferum",
+    "famille des Papavéracées",
+    "la drogue est l'opium",
+    "l'opium est le latex exsudé et séché des capsules",
+    "la drogue est la racine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Opium = latex séché des capsules du pavot blanc (var. album).",
+   "Donne la position systématique du pavot et la partie utilisée."
+  ],
+  [
+   "m",
+   "Papaver somniferum :",
+   [
+    "herbe annuelle de 0,5 à 1,5 m",
+    "feuilles alternes vert glauque",
+    "fleurs solitaires blanches, roses ou violettes",
+    "fruit en capsule à très nombreuses petites graines",
+    "arbuste à feuilles opposées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Herbe annuelle, fleurs solitaires, fruit capsulaire.",
+   "Décris Papaver somniferum."
+  ],
+  [
+   "m",
+   "La morphine :",
+   [
+    "est le principal alcaloïde de l'opium (environ 10 %)",
+    "donne euphorie et bien-être",
+    "à forte dose : myosis, torpeur, peau froide et cyanosée",
+    "à forte dose : dépression respiratoire, coma et mort",
+    "donne une mydriase à forte dose"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Myosis (pas mydriase) et dépression respiratoire : la signature des opiacés.",
+   "Quel est le principal alcaloïde de l'opium et ses effets ?"
+  ],
+  [
+   "m",
+   "La dépendance aux opiacés :",
+   [
+    "est physique et psychique, très forte",
+    "le syndrome de sevrage débute 6 à 72 h après la dernière prise",
+    "le sevrage est difficile",
+    "la tolérance aux effets s'installe",
+    "ne comporte pas de dépendance physique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sevrage précoce (6-72 h), dépendance physique et psychique.",
+   "Décris la dépendance aux opiacés."
+  ],
+  [
+   "m",
+   "Le cocaïer :",
+   [
+    "Erythroxylon coca",
+    "famille des Érythroxylacées",
+    "les feuilles sont mâchées",
+    "la pâte de coca, le chlorhydrate et le crack en dérivent",
+    "famille des Solanacées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Erythroxylon coca, Érythroxylacées ; le crack est la cocaïne base fumée.",
+   "Donne la position systématique du cocaïer et les formes utilisées."
+  ],
+  [
+   "m",
+   "Les feuilles de coca :",
+   [
+    "proviennent d'un arbuste d'Amérique du Sud (Bolivie, Pérou)",
+    "sont ovales, entières et stipulées",
+    "sont vert jaunâtre",
+    "portent 2 lignes arquées parallèles à la nervure centrale",
+    "sont palmatiséquées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les deux lignes arquées sont caractéristiques.",
+   "Décris les feuilles de coca."
+  ],
+  [
+   "m",
+   "Les effets de la cocaïne :",
+   [
+    "euphorie et énergie",
+    "mydriase, tachycardie, HTA, sueurs",
+    "convulsions, arythmies, coma à forte dose",
+    "perforation de la cloison nasale au long cours",
+    "myosis et bradycardie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Stimulant : mydriase et tachycardie (l'inverse des opiacés).",
+   "Décris les effets de la cocaïne."
+  ],
+  [
+   "m",
+   "que vous suggère ce groupe de mot Cannabis sativa?",
+   [
+    "C’est un nom de classe d’une plante",
+    "C’est le binôme latin d’une espèce végétale",
+    "C’est une espèce qui a pour genre sativa",
+    "C’est la sous Famille d’une plante",
+    "C’est le nom vernaculaire d’une espéce"
+   ],
+   [
+    1
+   ],
+   "Réponse du corrigé officiel du TD. le nom vernaculaire est « yamba » Cannabis sativa est un binôme latin : Cannabis est le genre, sativa l'épithète d'espèce. Ce n'est donc ni une classe, ni une sous-famille, ni un nom vernaculaire — et le genre est Cannabis, pas sativa."
+  ],
+  [
+   "m",
+   "Consernant les molécules suivantes une seule est hallucinogéne",
+   [
+    "Menthol",
+    "Codéine",
+    "Thévétine",
+    "Artemisinine",
+    "Gossypol"
+   ],
+   [
+    1
+   ],
+   "Réponse du corrigé officiel du TD. Papaver somniferum La codéine est le seul composé psychoactif de la liste : c'est un alcaloïde du pavot, qui agit sur le système nerveux central. Le menthol est un antiseptique, l'artémisinine un antipaludique, la thévétine un hétéroside cardiotonique et le gossypol un composé du cotonnier."
+  ],
+  [
+   "m",
+   "la drogue utilisée avec le Cannabis sativa est constituée",
+   [
+    "Marijuana",
+    "Haschich",
+    "Kif",
+    "Pasta",
+    "papavérine"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Réponse du corrigé officiel du TD. Les drogues tirées de Cannabis sativa sont la marijuana (sommités fleuries séchées), le haschich (résine) et le kif. La pasta est issue de la coca, et la papavérine est un alcaloïde du pavot."
+  ],
+  [
+   "m",
+   "le Dronabinol est une molécule qui provient du Cannabis sativa parce que il est molécule anticonvulsivant",
+   [
+    "Vrai et vrai, avec relation de cause à effet",
+    "Vrai et vrai, sans relation de cause à effet",
+    "Vrai et faux",
+    "Faux et vrai",
+    "Faux et faux"
+   ],
+   [
+    4
+   ],
+   "Réponse du corrigé officiel du TD. faux-faux : le Dronabinol est un nom de spécialité Les deux affirmations sont fausses : le dronabinol est du ∆9-THC de synthèse, il n'est pas extrait de la plante, et ce n'est pas un anticonvulsivant — il est utilisé comme antiémétique et orexigène. C'est le cannabidiol qui a une activité anticonvulsivante."
+  ],
+  [
+   "m",
+   "À quoi associer : Codéine ?",
+   [
+    "Datura metel",
+    "Cannabis sativa",
+    "Strophanthus sarmentosus",
+    "Papaver somniferum",
+    "Dieffebenchia picta"
+   ],
+   [
+    3
+   ],
+   "Réponse du corrigé officiel du TD. La codéine est un alcaloïde du pavot, Papaver somniferum, comme la morphine et la papavérine. Datura metel donne l'atropine et la scopolamine, Strophanthus des hétérosides cardiotoniques, Dieffenbachia picta de l'oxalate de calcium."
+  ],
+  [
+   "m",
+   "Concernant les molécules suivantes une seule a plus de 40 atomes de carbones, Laquelle ?",
+   [
+    "Codéine",
+    "polyterpénes",
+    "Menthol",
+    "Morphine",
+    "Caroténoides"
+   ],
+   [
+    4
+   ],
+   "Réponse du corrigé officiel du TD. Les caroténoïdes sont les tétraterpènes, à 40 atomes de carbone : c'est la réponse du corrigé. Codéine, menthol et morphine sont bien plus petits. Note que les polyterpènes dépassent eux aussi 40 carbones : si la question revient, demande à ton professeur comment il les compte."
+  ],
+  [
+   "m",
+   "Papaver somniferum est le Pavot parce que c’est une plante halucinogéne",
+   [
+    "Vrai et vrai, avec relation de cause à effet",
+    "Vrai et vrai, sans relation de cause à effet",
+    "Vrai et faux",
+    "Faux et vrai",
+    "Faux et faux"
+   ],
+   [
+    1
+   ],
+   "Réponse du corrigé officiel du TD. vrai-vrai sans relation de cause à effet Les deux affirmations sont vraies, mais la seconde n'explique pas la première : Papaver somniferum s'appelle le pavot par simple correspondance entre nom latin et nom français, et non parce que la plante serait hallucinogène."
+  ],
+  [
+   "m",
+   "parmi les composés suivants une seule représente le type drogue psychoactif sur l’homme laquelle ?",
+   [
+    "∆9-THC",
+    "vinblastine",
+    "Cannabidiol",
+    "Oleandrine",
+    "Cannabinol"
+   ],
+   [
+    0
+   ],
+   "Réponse du corrigé officiel du TD. Le ∆9-THC est le principe psychoactif du cannabis. Le cannabidiol et le cannabinol n'ont pas cet effet, la vinblastine est un anticancéreux de la pervenche de Madagascar, l'oléandrine un hétéroside cardiotonique du laurier-rose."
+  ]
+ ]
+}
