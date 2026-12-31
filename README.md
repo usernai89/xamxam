@@ -65,6 +65,9 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Les QCM que tu demandes à Claude s'ajoutent aux autres** : la consigne lui donne maintenant la
+  liste des questions que la leçon a déjà — celles du TD, celles du cours de la promo et les tiennes —
+  et lui demande d'en poser d'autres. Tu ne refais plus deux fois les mêmes.
 - **Les QCM du TD de sémiologie endocrinologique sont dans l'appli** : 35 questions du document
   de la promo, réparties sur 7 leçons — dont trois qui n'avaient encore aucune question
   (parathyroïdes, antéhypophyse, phéochromocytome). Les intitulés, les propositions et les

@@ -2829,7 +2829,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 167; // à changer avec VERSION dans sw.js
+const APP_VER = 168; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3217,6 +3217,15 @@ function buildCardPrompt(o){
   const types=o.types.map(t=>typesTxt[t]).join(', ');
   const lv=(()=>{ try{ const l=LEVELS.find(x=>x.id===myLvl()); return l?l.name+' ('+l.an+')':'L3'; }catch{ return 'L3'; } })();
   const objs=o.objs||lessonObjs(o.text), only=(o.only||[]).filter(n=>n>=1&&n<=objs.length);
+  // Les questions que la leçon a déjà : celles du TD ou du cours de la promo, et celles que tu as
+  // faites plus tôt. Claude doit en poser d'AUTRES, sinon tu refais deux fois les mêmes.
+  const deja = (()=>{ if(!o.chap) return [];
+    const vus=new Set(), out=[];
+    for(const q of [...promoQcms(o.chap), ...promoQrocs(o.chap), ...lessonQcms(o.chap), ...lessonQrocs(o.chap)]){
+      const t=plain(String(q.front||'')).replace(/\s+/g,' ').trim(); const k=preKey(t);
+      if(!t || vus.has(k)) continue; vus.add(k); out.push(t.slice(0,150)); }
+    return out.slice(0,60); })();
+  const dejaTxt = deja.length ? `\n\nCette leçon a déjà les questions ci-dessous. N'en refais AUCUNE, même reformulée : pose des questions sur d'autres points de la leçon.\n${deja.map((t,i)=>(i+1)+'. '+t).join('\n')}` : '';
   // En parasitologie, les épreuves portent surtout sur l'épidémiologie et le diagnostic biologique.
   const focus = /parasit/.test(fold(ctx.mod||'')) ? `\n\nDans ce module, les épreuves portent surtout sur l'épidémiologie (répartition géographique, cycle, mode de contamination, facteurs favorisants) et sur le diagnostic biologique (prélèvement, technique, ce qu'on observe). Donne-leur le plus de place. La thérapeutique n'est reprise que si un objectif du cours la demande, et alors brièvement.` : '';
   return `${AI_GO}
@@ -3230,6 +3239,8 @@ Voici la leçon (le cours de l'étudiant) :
 """
 ${String(o.text||'').trim().slice(0,30000)}
 """
+
+${dejaTxt}
 
 Le nombre de cartes dépend seulement des objectifs du cours. Niveau : ${o.level==='internat'?"concours de l'internat (les détails, les diagnostics différentiels et les pièges que contient la leçon)":"examen (l'essentiel de la leçon, solide et précis)"}. Types à utiliser${o.types.length>1?', en les mélangeant':''} : ${types}.
 
