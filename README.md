@@ -1,3 +1,8 @@
+## v169 — les QCM des TD de néphrologie et de botanique
+
+- **Néphrologie** : les 45 QCM du TD de sémiologie néphrologique de la promo sont entrés dans les neuf leçons de néphro (44 avec leur réponse, un écarté faute de réponse sûre). Le TD n'ayant pas de corrigé, chaque réponse a été établie d'après les huit cours de néphrologie du Drive, et la correction détaille proposition par proposition pourquoi elle est vraie ou fausse. La source de chaque paquet le dit : ce n'est pas un corrigé officiel.
+- **Botanique** : 57 QCM des TD de botanique sont entrés dans les cinq leçons, avec **le corrigé officiel** cette fois — la correction de la promo est un scan, ses réponses surlignées ont été relevées une par une. Les questions qui portent sur un schéma, celles laissées sans réponse et celles dont le corrigé était ambigu ont été écartées.
+
 # XamXam Révisions
 
 Application de révision pour les études de médecine à Dakar (L1 à D2) : cartes en répétition espacée,
