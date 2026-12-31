@@ -1,3 +1,10 @@
+## v170 — rien ne se perd, et l'appli fait le reste toute seule
+
+- **Ta sauvegarde ne peut plus disparaître.** Une copie de secours est gardée à côté, rafraîchie toutes les demi-heures. Si la sauvegarde du jour s'abîme — une écriture coupée suffit — l'appli repart de la copie au lieu de démarrer vide, et l'abîmée est mise de côté, jamais écrasée. Avant, le premier geste après l'incident effaçait le semestre.
+- **La réponse de Claude revient toute seule.** Elle était déjà prévue, mais ses réessais ne partaient jamais : le minuteur passait son propre numéro à la place du numéro d'essai. Réparé, la réponse copiée s'ajoute dès que tu reviens dans l'appli.
+- **« Juste une question » marche enfin.** Le bouton existait à deux endroits et ne faisait rien. Il lance maintenant une seule carte, et à la fin l'appli propose « Encore une » ou « Puisque j'y suis : 10 minutes ». Le plus dur, c'est la première.
+- **Quand une leçon est apprise et que tout est fait**, l'appli propose d'elle-même « D'autres QCM avec Claude » — avec la consigne qui exclut déjà les questions posées.
+
 ## v169 — les QCM des TD de néphrologie et de botanique
 
 - **Néphrologie** : les 45 QCM du TD de sémiologie néphrologique de la promo sont entrés dans les neuf leçons de néphro (44 avec leur réponse, un écarté faute de réponse sûre). Le TD n'ayant pas de corrigé, chaque réponse a été établie d'après les huit cours de néphrologie du Drive, et la correction détaille proposition par proposition pourquoi elle est vraie ou fausse. La source de chaque paquet le dit : ce n'est pas un corrigé officiel.

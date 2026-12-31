@@ -2288,9 +2288,20 @@ function qrocSweep(){
 // ---------- État ----------
 const S = { cards:{}, progress:{}, notes:{}, custom:[], stats:{days:{}}, prefs:clone(DEFAULT_PREFS), trash:{}, docs:{}, exams:{}, internat:{prog:{}, fiches:{}, tries:{}, custom:[]}, fsync:{gist:'', up:{}} };
 const LS_KEY='xamxam.v1';
+const LS_BAK=LS_KEY+'.secours';  // la sauvegarde de la veille : le filet
+const LS_BAD=LS_KEY+'.abime';    // une sauvegarde illisible : gardée, jamais écrasée
+let REPRIS='';
 function loadLocal(){
   const raw=lsGet(LS_KEY); if(!raw){ migratePrefs(); return; }
-  try{ const d=JSON.parse(raw);
+  let d=null;
+  try{ d=JSON.parse(raw); }
+  catch{
+    // Sauvegarde abîmée : une écriture coupée net suffit. Sans ce garde-fou, l'appli repartait vide
+    // et la première révision écrasait tout le semestre. On met l'abîmée de côté, on reprend le filet.
+    try{ localStorage.setItem(LS_BAD, raw); }catch{}
+    const b=lsGet(LS_BAK); if(b){ try{ d=JSON.parse(b); REPRIS='secours'; }catch{ REPRIS='perdu'; } } else REPRIS='perdu';
+  }
+  if(d) try{
     // Données abîmées (vieille version, import, synchro) : on garde ce qui tient debout. Un champ du mauvais
     // type ferait planter le démarrage, et l'écran resterait blanc sans moyen de revenir en arrière.
     const ob=x=>(x&&typeof x==='object'&&!Array.isArray(x))?x:{}, ar=x=>Array.isArray(x)?x:[];
@@ -2303,7 +2314,18 @@ function loadLocal(){
       if(!Array.isArray(c.choices)) c.choices=[]; if(!Array.isArray(c.answer)) c.answer=[];
       if(!c.srs||typeof c.srs!=='object') c.srs={state:'new', due:0, ivl:0, ease:2.5, reps:0, lapses:0, step:0, last:0}; }
   }catch{}
+  if(REPRIS) setTimeout(()=>toast(REPRIS==='secours'
+    ? "Ta sauvegarde d'aujourd'hui était abîmée : XamXam est reparti de celle d'hier. Rien d'autre n'est perdu."
+    : "Ta sauvegarde était abîmée et il n'y avait pas de copie de secours. Elle est gardée de côté : ne désinstalle pas l'appli.", 9000), 2500);
   migratePrefs();
+}
+function bakSave(){ // une copie toutes les demi-heures : au pire tu perds une demi-heure, jamais le semestre
+  try{
+    if(now()-(+(lsGet('xamxam.bakT')||0)) < 30*MIN) return;
+    const cur=lsGet(LS_KEY); if(!cur || cur.length<40) return; // rien d'utile à copier
+    if(lsSet(LS_BAK, cur)) lsSet('xamxam.bakT', String(now()));
+    else { try{ localStorage.removeItem(LS_BAK); localStorage.removeItem('xamxam.bakT'); }catch{} } // plus de place : le filet saute avant les révisions
+  }catch{}
 }
 // Passage au style « Cahier » : une seule fois (les anciens thèmes restent dans Moi → Apparence).
 // « ui » n'est volontairement pas dans DEFAULT_PREFS : son absence signale des réglages d'avant ce style.
@@ -2326,6 +2348,7 @@ function writeLocal(){
       }
     }
   }
+  bakSave(); // une fois par jour, on garde une copie de la sauvegarde : si celle du jour s'abîme, rien n'est perdu
   if(typeof gsSchedule==='function') gsSchedule();
 }
 
@@ -2623,6 +2646,11 @@ function counts(scope){
 const isHard = c => c.srs.lapses>0||c.srs.lastGrade===1||c.srs.lastGrade===2;
 function recentCards(scope){ const t=now()-7*DAY; return liveCards(scope).filter(c=>(c.created||0)>t); }
 function avgSec(){ let r=0, ms=0; const from=dayKey(now()-30*DAY); for(const [k,v] of Object.entries(S.stats.days)){ if(k>from){ r+=v.r||0; ms+=v.ms||0; } } return r>20 ? Math.max(6, Math.min(40, ms/r/1000)) : 12; }
+function oneNext(scope){ // la toute prochaine carte à revoir : de quoi s'y remettre sans y penser
+  const P=todayPlan(scope||'all'), l=[...(P.lrn||[]), ...(P.rev||[]), ...(P.nw||[])];
+  const c=l.find(x=>x && x.id && !(SESS && SESS.queue && SESS.queue.includes(x.id)));
+  return c ? c.id : (l[0] ? l[0].id : '');
+}
 function todayPlan(scope){
   const t=now(), end=dayStart(t)+DAY, c=counts(scope), dk=dayKey(); const cards=liveCards(scope);
   return { lrn:cards.filter(x=>isLearning(x)&&x.srs.due<=end),
@@ -2829,7 +2857,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 169; // à changer avec VERSION dans sw.js
+const APP_VER = 170; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -4130,6 +4158,7 @@ function startSession(mode, scope, opt){
     if(mode==='list'){ const ids=new Set(opt.ids||[]); cards=Object.values(S.cards).filter(c=>ids.has(c.id)&&(!c.tmp||opt.tmpOk)&&!c.suspended&&inScope(c,scope)); if(opt.tmpOk&&cards.some(c=>c.tmp)) opt.hasTmp=true; } // liste choisie : même les cartes en attente (rien n'est programmé)
     queue=(mode==='list'&&opt.ordered)?(ok=>(opt.ids||[]).filter(id=>ok.has(id)))(new Set(cards.map(c=>c.id))):byLvl(shuffle(cards.slice())).map(x=>x.id); // liste ordonnée : l'ordre choisi (général → détail)
     SESS={mode, scope, queue, later:[], done:0, ok:0, start:t, shown:0, total:queue.length, missed:[], seen:new Set()}; if(opt.hasTmp) SESS.hasTmp=true; if(opt.qnow) SESS.qnow=true; if(opt.errs) SESS.errs=true;
+    if(opt.one) SESS.one = opt.one===true ? (scope||'all') : opt.one; // une seule carte : à la fin, « Encore une » plutôt que rien
     if(opt.qroc||opt.write){ if(opt.qroc) SESS.qroc=opt.qroc; else SESS.qrocRe=true; if((S.prefs.ans||'flip')==='flip') SESS.ans='write'; } // QROC : on répond par écrit
   }
   if(!SESS.queue.length && !SESS.later.length){ toast('Rien à réviser dans cette sélection.'); SESS=null; return; }
@@ -7191,7 +7220,10 @@ document.addEventListener('click', async e=>{
       if(aiIsPrompt(t)){ toast('Ta copie est encore la consigne : dans Claude, touche « Copier » sous sa réponse, puis reviens.', 4600); break; }
       if(!$(F.ta) && UI.aiw && UI.aiw.k===d.k) aiReopen(UI.aiw); // depuis l'accueil : l'écran qui attend la réponse s'ouvre d'abord
       aiFeed(d.k, t); break; }
-    case 'card-go': { if(!S.cards[d.id]) break; if(UI.sheetStack.length){ UI.sheetStack=[]; paintSheet(); } startSession('list','all',{ids:[d.id]}); break; } // la question du jour
+    case 'card-go': { if(!S.cards[d.id]) break; if(UI.sheetStack.length){ UI.sheetStack=[]; paintSheet(); } startSession('list','all',{ids:[d.id], one:'all'}); break; } // la question du jour : une carte, et on propose d'enchaîner
+    case 'one-go': { const sc=d.scope||'all', id=oneNext(sc); // « Encore une » : la marche suivante est toujours d'une seule carte
+      if(!id){ toast('Plus rien à revoir pour aujourd\u2019hui. Tu es à jour.', 3600); break; }
+      if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', sc, {ids:[id], one:sc}); break; }
     case 'ot-copy': { const id=d.id; if(!CH[id]) break; const U=otState(id), L=chapObjs(id).list, {miss, all}=otTodo(id, L); if(L.length && !all.length) break;
       const text=await otText(id); if(!text && (miss.length||!L.length)){ U.err="Pas encore de cours pour cette leçon : importe d'abord ton cours dans «\u00a0Mes notes\u00a0»."; paintSheet(true); break; }
       await copyText(otPrompt(id, text, L)); U.copied=true; U.part=L.length>0 && all.length<L.length; U.err=''; paintSheet(true); break; }
@@ -10461,6 +10493,7 @@ function mqQrocHTML(id, p, n, st, nq){ // étape 2 en sémiologie : les QROC, à
      :`<p class="small ok-txt" style="margin:0"><strong>Tes ${tot} QROC sont faites ✓</strong> L'appli te les ramène au bon moment.</p>
       <button class="btn btn-ghost" data-act="qroc-go" data-id="${id}" data-all="1">Les refaire quand même</button>`):''}
     ${nm?`<button class="btn btn-soft" data-act="qnow-go" data-id="${id}"${mLeft?'':' data-all="1"'}>${mLeft?'Les QCM du TD · '+plural(mLeft,'question'):'Refaire les '+nm+' QCM du TD'}</button>`:''}
+    ${(statusOf(id)>=2 && !mLeft && !left)?`<button class="btn btn-primary" data-act="gen-for" data-id="${id}">D'autres questions avec Claude</button>`:''}
     <p class="small muted" style="margin:0">${nr?'Les QROC de tes objectifs traités et tes cartes question-réponse de la leçon':''}${nr&&np?", et les ":''}${np?(nr?'':'Les ')+np+" du cours de la promo, des années passées (elles ne sont pas enregistrées)":''}${tot?'.':''}</p>
     <p class="small" style="margin:0"><strong>${p.qd&&p.qs!=null?'Ton score\u00a0: '+p.qs+'\u00a0%'+' · '+esc(fmtShort(new Date(p.qd))):'QROC de ta fac'}</strong>${p.qd&&p.qs!=null?'':' (annales, fascicules)&nbsp;: fais-les, puis touche ton score.'}</p>
     <div class="chips" role="group" aria-label="Ton score aux QROC">${[0,10,20,30,40,50,60,70,80,90,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
@@ -10498,6 +10531,7 @@ function mqSheet(){
       <p class="small muted" style="margin:0">Dans l'appli, tout de suite, rien à préparer.</p>`
      :`<p class="small ok-txt" style="margin:0"><strong>Tes ${nq} QCM sont faits ✓</strong> L'appli te les ramène au bon moment.</p>
       <button class="btn btn-ghost" data-act="qnow-go" data-id="${id}" data-all="1">Les refaire quand même</button>`):''}
+    ${(statusOf(id)>=2 && !nqLeft)?`<button class="btn btn-primary" data-act="gen-for" data-id="${id}">D'autres QCM avec Claude</button>`:''}
     <p class="small" style="margin:0"><strong>${p.qd?'Ton score'+(p.qs!=null?'\u00a0: '+p.qs+'\u00a0%':''):'Puis touche ton score'}</strong>${p.qd?' · '+esc(fmtShort(new Date(p.qd))):''}</p>
     <div class="chips" role="group" aria-label="Ton score aux QCM">${[0,10,20,30,40,50,60,70,80,90,100].map(v=>`<button class="chip" data-act="mq-qs" data-v="${v}" aria-pressed="${!!(p.qd&&p.qs===v)}">${v}&nbsp;%</button>`).join('')}</div>
     <label class="sc-x">ou mon chiffre exact <input type="number" min="0" max="100" step="1" inputmode="numeric" data-input="mq-qx" value="${p.qd&&p.qs!=null?p.qs:''}" aria-label="Mon score exact en pour cent"> %</label>
@@ -12055,10 +12089,10 @@ if(PWA){
   try{ if(navigator.storage&&navigator.storage.persist) navigator.storage.persist(); }catch{}
   // Aller-retour avec Claude : à ton retour, sa réponse copiée s'ajoute toute seule (si tu as autorisé XamXam à lire ta copie)
   try{ const w=JSON.parse(lsGet('xamxam.aiw')||'null'); if(w && AIF[w.k] && now()-w.t<3*HOUR) UI.aiw=w; }catch{}
-  aiPerm(); window.addEventListener('focus', ()=>setTimeout(aiAuto, 300));
+  aiPerm(); window.addEventListener('focus', ()=>setTimeout(()=>aiAuto(0), 300)); // sans le 0, le minuteur passait son propre numéro : les réessais ne partaient jamais
   document.addEventListener('toggle', e=>{ const x=e.target; if(x && x.classList && x.classList.contains('ai-man')) UI.aiMan=x.open?x.dataset.key:(UI.aiMan===x.dataset.key?null:UI.aiMan); }, true); // « coller à la main » reste ouvert
-  document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible') setTimeout(aiAuto, 500); });
-  if(UI.aiw) setTimeout(aiAuto, 1500);
+  document.addEventListener('visibilitychange', ()=>{ if(document.visibilityState==='visible'){ aiPerm(); setTimeout(()=>aiAuto(0), 500); } });
+  if(UI.aiw) setTimeout(()=>aiAuto(0), 1500);
 }
 </script>
 
