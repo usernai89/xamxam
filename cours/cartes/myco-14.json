@@ -1,1 +1,900 @@
-{"chap": "myco-14", "src": "Les dermatophyties (Dr S. Lélo)", "obj": ["Support très court (diapositives de titres) : cartes faites sur les points présents, complétées hors cours"], "cards": [["m", "Les dermatophyties :", ["sont des mycoses superficielles", "sont dues aux dermatophytes", "champignons filamenteux septés kératinophiles", "atteignent la peau et les phanères (ongles, poils, cheveux)", "sont dues à des levures"], [0, 1, 2, 3], "Filamenteux kératinophiles : peau et phanères.", "Définis les dermatophyties."], ["m", "Les 3 genres de dermatophytes :", ["Trichophyton : peau, poils, ongles", "Microsporum : peau et cheveux, pas les ongles", "Epidermophyton floccosum : peau et ongles, pas les cheveux", "Candida", "Malassezia"], [0, 1, 2], "Trichophyton, Microsporum, Epidermophyton.", "Quels sont les 3 genres de dermatophytes ?"], ["m", "Classement des dermatophytes selon leur origine :", ["anthropophiles : T. rubrum, T. soudanense, M. audouinii", "zoophiles : Microsporum canis, T. mentagrophytes", "telluriques (géophiles) : Microsporum gypseum", "les zoophiles donnent des lésions très inflammatoires", "les anthropophiles viennent du chat et du chien"], [0, 1, 2, 3], "Anthropophile, zoophile, géophile.", "Classe les dermatophytes selon leur origine."], ["m", "La transmission des dermatophyties :", ["contact interhumain", "sol souillé (douches, piscines)", "objets : peignes, brosses, vêtements", "contact avec un animal (chat, chien)", "par voie sanguine"], [0, 1, 2, 3], "Contact direct, sol, objets, animaux.", "Comment se transmettent les dermatophyties ?"], ["m", "Facteurs favorisant les dermatophyties :", ["manque d'hygiène", "humidité et macération", "coiffure et rasage en salon", "immunodépression (VIH)", "climat froid et sec"], [0, 1, 2, 3], "Macération et promiscuité.", "Quels facteurs favorisent les dermatophyties ?"], ["m", "Les formes cliniques des dermatophyties :", ["épidermophytie circinée (« herpès circiné »)", "intertrigos, dont le pied d'athlète", "teignes du cuir chevelu, tondantes ou faviques", "onyxis (atteinte des ongles)", "pityriasis versicolor"], [0, 1, 2, 3], "Le pityriasis versicolor est dû à Malassezia.", "Cite les formes cliniques des dermatophyties."], ["m", "Hors cours — les teignes tondantes :", ["plaques d'alopécie squameuses du cuir chevelu", "surviennent chez l'enfant", "cheveux cassés courts", "grandes plaques microsporiques, fluorescentes à la lampe de Wood", "petites plaques trichophytiques, fluorescentes"], [0, 1, 2, 3], "Hors cours : microsporiques = grandes plaques fluorescentes ; trichophytiques = petites plaques, non fluorescentes.", "Hors cours : décris les teignes tondantes."], ["m", "Les prélèvements pour une dermatophytie :", ["cheveux cassés et squames dans les teignes", "squames du bord de la lésion dans une épidermophytie", "écouvillonnage des lésions suintantes", "fragments d'ongle dans un onyxis", "hémoculture"], [0, 1, 2, 3], "On prélève au bord actif de la lésion.", "Quels prélèvements fait-on pour une dermatophytie ?"], ["m", "Le diagnostic mycologique d'une dermatophytie :", ["examen direct après éclaircissement à la potasse à 30 %", "filaments septés, parasitisme du cheveu", "culture sur Sabouraud + chloramphénicol + actidione", "identification par l'aspect des colonies et l'examen microscopique", "culture sur Sabouraud sans actidione"], [0, 1, 2, 3], "L'actidione garde les dermatophytes et élimine les contaminants.", "Comment fait-on le diagnostic mycologique d'une dermatophytie ?"], ["m", "Hors cours — le traitement des dermatophyties :", ["antifongiques locaux (imidazolés, terbinafine) pour les épidermophyties limitées", "antifongiques oraux pour les teignes", "griséofulvine ou terbinafine par voie orale", "traitement oral pour les onyxis étendus", "un traitement local suffit pour une teigne"], [0, 1, 2, 3], "Hors cours : une teigne se traite toujours par voie orale.", "Hors cours : quel est le traitement des dermatophyties ?"]]}
+{
+ "chap": "myco-14",
+ "src": "Les dermatophyties (Dr S. Lélo) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 4 : dermatophytoses",
+ "obj": [
+  "Support très court (diapositives de titres) : cartes faites sur les points présents, complétées hors cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les dermatophyties :",
+   [
+    "sont des mycoses superficielles",
+    "sont dues aux dermatophytes",
+    "champignons filamenteux septés kératinophiles",
+    "atteignent la peau et les phanères (ongles, poils, cheveux)",
+    "sont dues à des levures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Filamenteux kératinophiles : peau et phanères.",
+   "Définis les dermatophyties."
+  ],
+  [
+   "m",
+   "Les 3 genres de dermatophytes :",
+   [
+    "Trichophyton : peau, poils, ongles",
+    "Microsporum : peau et cheveux, pas les ongles",
+    "Epidermophyton floccosum : peau et ongles, pas les cheveux",
+    "Candida",
+    "Malassezia"
+   ],
+   [
+    0,
+    1,
+    2
+   ],
+   "Trichophyton, Microsporum, Epidermophyton.",
+   "Quels sont les 3 genres de dermatophytes ?"
+  ],
+  [
+   "m",
+   "Classement des dermatophytes selon leur origine :",
+   [
+    "anthropophiles : T. rubrum, T. soudanense, M. audouinii",
+    "zoophiles : Microsporum canis, T. mentagrophytes",
+    "telluriques (géophiles) : Microsporum gypseum",
+    "les zoophiles donnent des lésions très inflammatoires",
+    "les anthropophiles viennent du chat et du chien"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Anthropophile, zoophile, géophile.",
+   "Classe les dermatophytes selon leur origine."
+  ],
+  [
+   "m",
+   "La transmission des dermatophyties :",
+   [
+    "contact interhumain",
+    "sol souillé (douches, piscines)",
+    "objets : peignes, brosses, vêtements",
+    "contact avec un animal (chat, chien)",
+    "par voie sanguine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Contact direct, sol, objets, animaux.",
+   "Comment se transmettent les dermatophyties ?"
+  ],
+  [
+   "m",
+   "Facteurs favorisant les dermatophyties :",
+   [
+    "manque d'hygiène",
+    "humidité et macération",
+    "coiffure et rasage en salon",
+    "immunodépression (VIH)",
+    "climat froid et sec"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Macération et promiscuité.",
+   "Quels facteurs favorisent les dermatophyties ?"
+  ],
+  [
+   "m",
+   "Les formes cliniques des dermatophyties :",
+   [
+    "épidermophytie circinée (« herpès circiné »)",
+    "intertrigos, dont le pied d'athlète",
+    "teignes du cuir chevelu, tondantes ou faviques",
+    "onyxis (atteinte des ongles)",
+    "pityriasis versicolor"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le pityriasis versicolor est dû à Malassezia.",
+   "Cite les formes cliniques des dermatophyties."
+  ],
+  [
+   "m",
+   "Hors cours — les teignes tondantes :",
+   [
+    "plaques d'alopécie squameuses du cuir chevelu",
+    "surviennent chez l'enfant",
+    "cheveux cassés courts",
+    "grandes plaques microsporiques, fluorescentes à la lampe de Wood",
+    "petites plaques trichophytiques, fluorescentes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Hors cours : microsporiques = grandes plaques fluorescentes ; trichophytiques = petites plaques, non fluorescentes.",
+   "Hors cours : décris les teignes tondantes."
+  ],
+  [
+   "m",
+   "Les prélèvements pour une dermatophytie :",
+   [
+    "cheveux cassés et squames dans les teignes",
+    "squames du bord de la lésion dans une épidermophytie",
+    "écouvillonnage des lésions suintantes",
+    "fragments d'ongle dans un onyxis",
+    "hémoculture"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On prélève au bord actif de la lésion.",
+   "Quels prélèvements fait-on pour une dermatophytie ?"
+  ],
+  [
+   "m",
+   "Le diagnostic mycologique d'une dermatophytie :",
+   [
+    "examen direct après éclaircissement à la potasse à 30 %",
+    "filaments septés, parasitisme du cheveu",
+    "culture sur Sabouraud + chloramphénicol + actidione",
+    "identification par l'aspect des colonies et l'examen microscopique",
+    "culture sur Sabouraud sans actidione"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'actidione garde les dermatophytes et élimine les contaminants.",
+   "Comment fait-on le diagnostic mycologique d'une dermatophytie ?"
+  ],
+  [
+   "m",
+   "Hors cours — le traitement des dermatophyties :",
+   [
+    "antifongiques locaux (imidazolés, terbinafine) pour les épidermophyties limitées",
+    "antifongiques oraux pour les teignes",
+    "griséofulvine ou terbinafine par voie orale",
+    "traitement oral pour les onyxis étendus",
+    "un traitement local suffit pour une teigne"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Hors cours : une teigne se traite toujours par voie orale.",
+   "Hors cours : quel est le traitement des dermatophyties ?"
+  ],
+  [
+   "m",
+   "Les dermatophytoses, définition du manuel :",
+   [
+    "ce sont des affections dues à des champignons microscopiques filamenteux ayant une affinité pour la kératine",
+    "les trois principaux genres sont Trichophyton, Microsporum et Epidermophyton",
+    "ils produisent des spores diverses : microconidies, macroconidies, arthrospores et chlamydospores",
+    "elles résultent de la colonisation des tissus contenant de la kératine : couche cornée, ongles et cheveux",
+    "elles atteignent les muqueuses"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les dermatophytes sont toujours pathogènes et respectent toujours les muqueuses."
+  ],
+  [
+   "m",
+   "Les tableaux selon la localisation des dermatophytoses :",
+   [
+    "le parasitisme du revêtement cutané provoque les dermatophytoses cutanées",
+    "l'atteinte des ongles détermine l'onyxis dermatophytique",
+    "le parasitisme pilaire provoque les teignes du cuir chevelu, avec perte des cheveux",
+    "le sycosis est une atteinte de la barbe",
+    "toutes les formes sont identiques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Peau, ongles, cheveux, barbe : la kératine, partout où elle se trouve."
+  ],
+  [
+   "m",
+   "L'épidémiologie des dermatophytoses cutanées :",
+   [
+    "Trichophyton soudanense est fréquemment rencontré en Afrique",
+    "au Gabon, T. rubrum domine avec 43,4 % des cas",
+    "en Europe, T. rubrum est impliqué dans 70 à 80 % des dermatophytoses des plis",
+    "Epidermophyton floccosum y est en cause dans 5 % des cas",
+    "une seule espèce est en cause partout"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les agents ont une distribution géographique préférentielle : l'origine géographique du patient oriente le diagnostic."
+  ],
+  [
+   "m",
+   "Les teignes du cuir chevelu :",
+   [
+    "c'est l'affection fongique du cuir chevelu la plus répandue au monde",
+    "elles sont plus fréquentes chez l'enfant, mais rapportées aussi chez l'adulte",
+    "elles sont observées le plus souvent en zone intertropicale",
+    "en Afrique, les fréquences chez les enfants d'âge scolaire varient de 17 % en zone sahélienne du Mali à 59,5 % en zone soudanienne",
+    "elles ne touchent que l'adulte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Leur contagiosité est forte, réalisant des épidémies dans les écoles ou en milieu familial ; l'impact esthétique tient à la perte des cheveux."
+  ],
+  [
+   "m",
+   "Taxonomie des dermatophytes :",
+   [
+    "division des Ascomycotina",
+    "classe des Ascomycètes",
+    "ordre des Onygénales",
+    "famille des Arthrodermataceae",
+    "famille des Trichocomaceae"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Microsporum et Trichophyton représentent la forme asexuée, dont la forme sexuée s'appelle Arthroderma."
+  ],
+  [
+   "m",
+   "Les dermatophytes anthropophiles :",
+   [
+    "ils sont adaptés à l'homme et transmis par contamination interhumaine",
+    "Epidermophyton floccosum est la seule espèce anthropophile de son genre",
+    "Microsporum audouinii, M. ferrugineum et M. langeronii en font partie",
+    "Trichophyton rubrum, T. soudanense, T. tonsurans, T. violaceum et T. schoenleinii en font partie",
+    "ils viennent des animaux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "M. langeronii est la variété africaine de M. audouinii."
+  ],
+  [
+   "m",
+   "Les dermatophytes zoophiles et telluriques :",
+   [
+    "Microsporum canis vient des chats et des chiens",
+    "Trichophyton verrucosum vient du bétail, T. equinum du cheval, T. simii du singe",
+    "Microsporum persicolor et T. mentagrophytes var. granulosum viennent des rongeurs",
+    "les espèces telluriques, adaptées au sol, sont M. gypseum, T. ajelloi et T. terrestre",
+    "toutes les espèces sont anthropophiles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "M. equinum vient du cheval et M. nanum du porc : le contact professionnel ou domestique oriente l'enquête."
+  ],
+  [
+   "m",
+   "Le genre Epidermophyton :",
+   [
+    "il est caractérisé par des macroconidies en massue",
+    "leurs parois et cloisons sont minces",
+    "il se caractérise par l'absence de microconidies",
+    "Epidermophyton floccosum est la seule espèce du genre",
+    "il produit de nombreuses microconidies"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En culture, ses macroconidies lisses se disposent en régime de bananes."
+  ],
+  [
+   "m",
+   "Le genre Microsporum :",
+   [
+    "ses macroconidies sont en fuseau",
+    "elles sont de grande taille",
+    "leurs parois sont épaisses et leur surface échinulée",
+    "ses microconidies sont piriformes",
+    "ses macroconidies ont une paroi lisse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Macroconidie échinulée, c'est-à-dire à paroi rugueuse : c'est le caractère du genre Microsporum."
+  ],
+  [
+   "m",
+   "Le genre Trichophyton :",
+   [
+    "ses macroconidies sont fusiformes",
+    "leurs parois sont toujours minces",
+    "elles peuvent être rares, voire absentes sur les milieux de culture usuels selon les souches",
+    "ses microconidies sont rondes ou piriformes",
+    "ses macroconidies ont une paroi épaisse et échinulée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les trois genres se définissent d'après les caractères morphologiques des éléments de reproduction asexués en culture."
+  ],
+  [
+   "m",
+   "Les types de parasitisme pilaire :",
+   [
+    "dans le parasitisme endothrix, les filaments mycéliens et les spores sont à l'intérieur du cheveu",
+    "dans le parasitisme endo-ectothrix, les filaments sont à l'intérieur et les spores à l'extérieur",
+    "le type favique montre des filaments à l'intérieur du cheveu",
+    "le type de parasitisme se reconnaît à la taille et à la disposition des spores",
+    "les spores sont toujours à l'extérieur"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est l'examen direct à la potasse qui montre le type de parasitisme, et oriente vers le genre en cause."
+  ],
+  [
+   "m",
+   "Les variétés de parasitisme pilaire selon les spores :",
+   [
+    "le parasitisme microsporique a de petites spores de 2 à 4 µm, serrées les unes contre les autres et disposées en palissade, comme M. canis",
+    "le parasitisme microïde a de petites spores de 2 à 3 µm disposées en chaînettes, comme T. mentagrophytes",
+    "le parasitisme mégasporé a des arthroconidies volumineuses de 4 à 12 µm, comme T. verrucosum",
+    "ces arthroconidies sont les spores issues de la fragmentation des filaments",
+    "toutes les spores ont la même taille"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Palissade, chaînette ou grosses spores : trois images qui désignent trois agents différents."
+  ],
+  [
+   "m",
+   "Les facteurs favorisant les dermatophytoses, selon le manuel :",
+   [
+    "la vie en collectivité, la promiscuité, le faible niveau socio-économique, le manque d'hygiène",
+    "l'utilisation commune de peignes, brosses et foulards pour les teignes",
+    "la chaleur et l'humidité, les microtraumatismes, la macération, la grossesse",
+    "le diabète, le VIH, les hémopathies malignes",
+    "aucun facteur n'intervient"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'usage sans discernement des antibiotiques, des antituberculeux, des contraceptifs oraux, des anticancéreux, des corticoïdes et des immunosuppresseurs favorise aussi les champignons."
+  ],
+  [
+   "m",
+   "Le facteur hormonal dans les teignes du cuir chevelu :",
+   [
+    "à la puberté apparaissent des substances fongicides dans le sébum",
+    "cela explique la disparition spontanée des lésions de teigne à la puberté",
+    "cela explique leur plus grande fréquence chez l'enfant",
+    "les teignes tondantes microsporiques touchent l'enfant avant la puberté",
+    "la puberté aggrave les teignes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un enfant teigneux guérit souvent spontanément à l'adolescence : c'est le sébum pubertaire qui soigne."
+  ],
+  [
+   "m",
+   "Les épidermophyties circinées :",
+   [
+    "on les appelait autrefois herpès circiné",
+    "elles débutent par une zone érythémateuse à croissance centrifuge",
+    "elles prennent la forme d'un anneau inflammatoire",
+    "de petites vésicules siègent à la périphérie des lésions",
+    "elles sont dues à un virus"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les espèces responsables sont E. floccosum, T. rubrum, T. mentagrophytes, T. verrucosum et M. canis."
+  ],
+  [
+   "m",
+   "Les lésions palmo-plantaires et les folliculites dermatophytiques :",
+   [
+    "l'atteinte palmaire est rare, érythémato-squameuse et intensément prurigineuse, surtout aux plis palmaires, due à T. rubrum",
+    "l'atteinte plantaire est plus fréquente, avec papules prurigineuses, hyperkératose et desquamation",
+    "les folliculites touchent tous les follicules pileux sauf pubiens et axillaires",
+    "elles sont liées à des microtraumatismes, à l'usage local de corticoïdes ou à des troubles circulatoires",
+    "l'atteinte palmaire est la plus fréquente"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La péri-folliculite granulomateuse de Wilson est une folliculite chronique de la jambe."
+  ],
+  [
+   "m",
+   "L'intertrigo dermatophytique interdigito-plantaire :",
+   [
+    "il concerne surtout l'adulte",
+    "il touche préférentiellement les 3e et 4e espaces interdigitaux",
+    "la lésion prend l'aspect d'une desquamation sèche ou suintante, avec parfois fissures, vésicules ou bulles",
+    "la peau du fond du pli s'épaissit et devient blanc nacré",
+    "il touche surtout l'enfant"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les espèces responsables sont anthropophiles : T. rubrum, T. mentagrophytes var. interdigitale et E. floccosum."
+  ],
+  [
+   "m",
+   "L'intertrigo dermatophytique des grands plis :",
+   [
+    "aux plis inguinaux, on l'appelait autrefois eczéma marginé de Hébra",
+    "il réalise un placard érythémato-squameux prurigineux et extensif",
+    "il est souvent bilatéral et asymétrique, à contours circinés",
+    "il s'étend sur la face interne de la cuisse",
+    "il est toujours symétrique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les espèces responsables sont T. rubrum et E. floccosum."
+  ],
+  [
+   "m",
+   "L'onyxis dermatophytique :",
+   [
+    "l'atteinte unguéale est presque toujours associée à celle des espaces interdigitaux ou des plantes",
+    "elle débute généralement dans la partie distale et latérale de la tablette unguéale",
+    "il en résulte un épaississement de la tablette avec une hyperkératose sous-unguéale",
+    "l'onycholyse est le décollement distal de la tablette unguéale",
+    "elle débute à la lunule"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On parle d'onychomycose sous-unguéale distale, ou disto-latérale si seule cette partie est affectée."
+  ],
+  [
+   "m",
+   "Les formes cliniques de l'onychomycose :",
+   [
+    "l'onychomycose sous-unguéale distale est la plus fréquente",
+    "les ongles s'épaississent, deviennent friables et prennent une couleur jaune à brune",
+    "l'onychomycose proximale est rare, observée surtout chez l'immunodéprimé, et débute par une tache blanche de la lunule",
+    "l'onychomycodystrophie totale est une destruction totale de l'ongle avec atteinte de la matrice",
+    "toutes les formes sont également fréquentes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Toutes les atteintes unguéales peuvent évoluer vers une destruction totale de l'ongle."
+  ],
+  [
+   "m",
+   "La teigne tondante microsporique :",
+   [
+    "elle touche l'enfant avant la puberté",
+    "elle entraîne de grandes plages alopéciques de 2 à 7 cm, uniques ou en petit nombre",
+    "leur surface est sale, couverte de squames grisâtres",
+    "les cheveux sont coupés courts, à quelques millimètres de leur émergence",
+    "les plages sont petites et nombreuses"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les cheveux atteints sont fluorescents à la lumière de Wood. Les espèces sont M. langeronii, M. audouinii, M. ferrugineum et M. canis."
+  ],
+  [
+   "m",
+   "La teigne tondante trichophytique :",
+   [
+    "elle réalise de petites plages alopéciques de 1 à 2 cm, en grand nombre, pouvant confluer",
+    "les lésions sont squamo-croûteuses, parfois pustuleuses, engluant des cheveux cassés très court",
+    "il y a persistance de cheveux sains dans la zone de lésion",
+    "il n'y a pas de fluorescence sous la lumière de Wood",
+    "elle est fluorescente sous lumière de Wood"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les espèces incriminées sont T. soudanense, T. tonsurans et T. violaceum."
+  ],
+  [
+   "m",
+   "Le favus ou teigne favique :",
+   [
+    "il débute de façon insidieuse",
+    "il réalise des plaques croûteuses surélevées, grises, jaunâtres ou jaune soufre, irrégulières",
+    "les plaques alopéciques sont inflammatoires et cicatricielles",
+    "elles sont marquées de petites dépressions remplies de croûtes, les godets faviques",
+    "il guérit spontanément sans séquelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'espèce causale est T. schoenleinii. L'alopécie y est définitive, car cicatricielle."
+  ],
+  [
+   "m",
+   "Le kérion de Celse :",
+   [
+    "c'est une teigne inflammatoire, le plus souvent d'origine animale ou tellurique",
+    "elle entraîne une réaction inflammatoire majeure de l'hôte",
+    "les lésions sont nodulaires, pustuleuses et douloureuses, avec une plaque érythémateuse et du pus s'écoulant des orifices pilaires",
+    "il n'y a pas de fluorescence sous lumière de Wood",
+    "il n'est jamais douloureux"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il est parfois secondaire à une corticothérapie locale inappropriée ; on note souvent de petites adénopathies satellites, mais pas de fièvre."
+  ],
+  [
+   "m",
+   "Le sycosis ou teigne de la barbe :",
+   [
+    "il se présente comme une folliculite aiguë suppurée",
+    "on observe des plages papuleuses inflammatoires, pustuleuses, parfois verruqueuses",
+    "il est difficile à distinguer cliniquement d'une folliculite bactérienne",
+    "seul le prélèvement mycologique fera la preuve de l'atteinte dermatophytique",
+    "le diagnostic est purement clinique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les espèces causales sont les mêmes que celles du kérion : zoophiles et telluriques."
+  ],
+  [
+   "m",
+   "Les formes cliniques rares des dermatophytoses :",
+   [
+    "la maladie de Hadida et Schousboë est caractérisée par l'envahissement des tissus profonds à partir d'un point de départ cutané",
+    "les dermatophytes peuvent donner des mycétomes, tumeurs inflammatoires chroniques polyfistulisées dont le diagnostic nécessite une biopsie",
+    "chez l'immunodéprimé, la bordure évolutive et le prurit sont absents, avec profusion des lésions et extension rapide",
+    "les dermatophytides sont des réactions allergiques à expression cutanée, à proximité ou à distance d'un foyer dermatophytique",
+    "toutes les formes sont typiques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans les dermatophytides, l'examen mycologique au niveau des lésions est négatif : c'est une réaction, non une colonisation."
+  ],
+  [
+   "m",
+   "Le diagnostic différentiel de l'intertrigo dermatophytique des grands plis :",
+   [
+    "l'intertrigo candidosique, avec érythème vernissé et suintant, fissuré au fond du pli, recouvert d'un enduit blanchâtre",
+    "il s'y ajoute des papulo-pustules au-delà de la périphérie de la lésion",
+    "l'érythrasma à Corynebacterium minutissimum, placard brun chamois finement squameux",
+    "celui-ci montre une fluorescence rose-corail sous lumière de Wood",
+    "aucune confusion n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Psoriasis inversé, dermite d'irritation et eczéma de contact complètent la liste."
+  ],
+  [
+   "m",
+   "Le diagnostic différentiel des lésions annulaires :",
+   [
+    "les lésions annulaires sont souvent considérées comme synonymes de dermatophytose, surtout chez l'enfant",
+    "il faut les distinguer d'une dermatite atopique",
+    "il faut les distinguer d'un eczéma nummulaire ou d'un psoriasis annulaire",
+    "il faut les distinguer d'un pityriasis rosé de Gibert",
+    "toute lésion annulaire est une dermatophytose"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chez l'immunodéprimé s'ajoute le lupus érythémateux au diagnostic différentiel."
+  ],
+  [
+   "m",
+   "Le prélèvement dans les dermatophytoses :",
+   [
+    "il est effectué à distance d'un traitement antifongique : au moins 14 jours pour la peau, un à deux mois pour un ongle",
+    "il doit être en quantité suffisante, recueilli dans une boîte de Pétri stérile",
+    "dans les lésions cutanées, on prélève les squames par grattage sur les lésions sèches",
+    "on écouvillonne avec un écouvillon humidifié à l'eau stérile pour les lésions inflammatoires",
+    "le traitement en cours ne gêne pas le prélèvement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Prélever sous antifongique, c'est préparer un faux négatif."
+  ],
+  [
+   "m",
+   "La lampe de Wood dans les teignes :",
+   [
+    "elle émet des ultraviolets",
+    "elle permet de visualiser les cheveux microsporiques",
+    "ceux-ci présentent une fluorescence verte caractéristique",
+    "les squames et les cheveux sont recueillis au grattoir, les cheveux fluorescents prélevés à la pince",
+    "la fluorescence est rouge"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pas de fluorescence dans les teignes trichophytiques ni dans le kérion : la lampe trie les teignes."
+  ],
+  [
+   "m",
+   "Le prélèvement d'un onyxis :",
+   [
+    "si l'atteinte est distale ou disto-latérale, on prélève la tablette unguéale",
+    "on va jusqu'à la jonction entre la zone contaminée et la zone saine de l'ongle",
+    "s'il s'agit d'une leuconychie, on racle la partie supérieure affectée, blanchâtre, de l'ongle",
+    "en cas de folliculite, on prélève les poils à la pince à épiler",
+    "on prélève seulement le bord libre"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est à la jonction entre sain et malade que le champignon est vivant : le bord libre ne contient que des filaments morts."
+  ],
+  [
+   "m",
+   "L'examen direct dans les dermatophytoses :",
+   [
+    "les prélèvements sont déposés dans une goutte d'hydroxyde de potasse à 30 %",
+    "la potasse éclaircit et détruit la kératine",
+    "elle permet de visualiser les deux types d'atteinte pilaire : endo-ectothrix microsporique et endothrix trichophytique",
+    "dans les dermatophytoses cutanées, l'examen direct met en évidence des filaments mycéliens cloisonnés arthrosporés",
+    "la potasse colore le champignon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le chloral-lactophénol conserve plus longtemps les éléments fongiques ; le noir chlorazole éclaircit et colore à la fois."
+  ],
+  [
+   "m",
+   "La mise en culture des dermatophytes :",
+   [
+    "les prélèvements sont ensemencés sur deux milieux",
+    "le Sabouraud avec chloramphénicol et cycloheximide inhibe les moisissures",
+    "le Sabouraud avec chloramphénicol seul inhibe les bactéries",
+    "l'incubation dure 3 à 4 semaines à 26-27 °C",
+    "la culture pousse en 48 heures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La lecture se fait tous les jours ou tous les deux jours, et il faut attendre au moins 3 semaines avant de déclarer une culture négative."
+  ],
+  [
+   "m",
+   "L'identification microscopique des cultures de dermatophytes :",
+   [
+    "on peut prélever quelques fragments de colonie à l'öse et les déposer dans du bleu coton entre lame et lamelle",
+    "on peut utiliser la technique du drapeau de Roth",
+    "on note la présence de filaments mycéliens en raquette ou en bambou",
+    "on note les chlamydospores intercalaires ou terminales, les microconidies et les macroconidies",
+    "l'identification est seulement macroscopique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les aspects observés sont comparés à une clé d'identification standardisée."
+  ],
+  [
+   "m",
+   "Les ornementations des dermatophytes en culture :",
+   [
+    "l'organe pectiné a la forme d'un peigne, comme chez M. audouinii et T. schoenleinii",
+    "l'organe nodulaire a la forme d'un nœud, comme chez T. schoenleinii",
+    "le chandelier favique et le clou favique s'observent chez T. schoenleinii",
+    "la vrille s'observe chez M. persicolor et T. mentagrophytes",
+    "les dermatophytes n'ont pas d'ornementation"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chandelier et clou faviques : deux images qui, à elles seules, désignent T. schoenleinii, l'agent du favus."
+  ],
+  [
+   "m",
+   "Les principes du traitement des dermatophytoses :",
+   [
+    "dans les teignes, il faut associer un antifongique systémique à un antifongique local",
+    "la voie systémique permet d'atteindre le bulbe pileux, inaccessible par voie cutanée",
+    "l'application locale diminue la contagiosité",
+    "dans les dermatophytoses cutanées, l'application locale peut suffire, sauf si les lésions sont trop importantes",
+    "le traitement local suffit dans les teignes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans les onyxis, le traitement est local seulement en l'absence d'atteinte de la matrice ; sinon il faut y ajouter la voie générale."
+  ],
+  [
+   "m",
+   "Le traitement des teignes du cuir chevelu :",
+   [
+    "chez l'enfant jusqu'à 15 ans, on privilégie la griséofulvine par voie orale, à 15-20 mg/kg par jour pendant 6 à 8 semaines",
+    "on y associe un traitement local par dérivés azolés",
+    "chez l'adulte, on donne la terbinafine par voie orale à 250 mg par jour",
+    "le rasage des cheveux et une corticothérapie brève sont des adjuvants dans les lésions très inflammatoires",
+    "aucun traitement général n'est nécessaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La terbinafine est efficace surtout sur les Trichophyton, et peu efficace sur Microsporum canis."
+  ],
+  [
+   "m",
+   "Le traitement des onyxis dermatophytiques :",
+   [
+    "on applique un vernis antifongique pendant 3 à 6 mois, voire plus",
+    "on peut pratiquer une avulsion chimique par l'urée, associée à un meulage",
+    "en cas d'atteinte matricielle, la terbinafine orale est donnée 6 semaines à 3 mois pour les mains, 3 à 6 mois voire plus pour les pieds",
+    "l'itraconazole peut être donné en pulse-thérapie, 200 mg matin et soir une semaine par mois, 2 à 3 mois consécutifs",
+    "un traitement de deux semaines suffit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le fluconazole, beaucoup moins cher, s'utilise aussi en pulse-thérapie, à 150 à 400 mg une fois par semaine pendant 3 à 6 mois."
+  ],
+  [
+   "m",
+   "La prévention des dermatophytoses :",
+   [
+    "éviter de marcher pieds nus dans les piscines et les saunas",
+    "restreindre à l'usage individuel serviettes, linge et outils de coiffure",
+    "bien se sécher après la toilette, les zones humides étant favorables aux champignons",
+    "préférer les chaussures aérées aux baskets et éviter le contact direct avec le pelage des animaux parasités",
+    "aucune prévention n'est utile"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pour stopper une épidémie de teigne, il faut une enquête familiale ou scolaire, pour identifier et traiter les contacts."
+  ]
+ ]
+}

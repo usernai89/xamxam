@@ -1,1 +1,757 @@
-{"chap": "myco-13", "src": "Les malassezioses (Dr S. Lélo)", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "Les malassezioses (pityrosporoses) :", ["sont des mycoses superficielles", "sont dues à des levures du genre Malassezia (Pityrosporum)", "ces levures sont commensales de la peau", "M. furfur est l'espèce principale", "sont des mycoses profondes du poumon"], [0, 1, 2, 3], "Levures commensales de la peau, surtout M. furfur.", "Définis les malassezioses."], ["m", "Malassezia furfur :", ["petite levure globuleuse à cylindrique de 3-6 µm", "bourgeonnement unipolaire à base large", "isolée à l'état commensal", "en amas de levures avec filaments à l'état pathogène", "levure encapsulée de 10 µm"], [0, 1, 2, 3], "« Spaghetti et boulettes » à l'état pathogène.", "Décris Malassezia furfur."], ["m", "La particularité biologique de Malassezia :", ["elle est lipophile", "elle est lipodépendante", "elle exige des lipides pour pousser", "M. pachydermatis du chien fait exception", "elle pousse sur milieu sans lipides"], [0, 1, 2, 3], "Lipodépendante : il faut ajouter de l'huile au milieu.", "Quelle est la particularité biologique de Malassezia ?"], ["m", "Facteurs favorisant les malassezioses :", ["chaleur et humidité des régions tropicales", "peau grasse, laits et huiles corporels", "hypercorticisme", "âge adulte et immunodépression", "froid sec"], [0, 1, 2, 3], "Chaleur, sueur, corps gras et cortisol.", "Quels facteurs favorisent les malassezioses ?"], ["m", "Le pityriasis versicolor :", ["macules arrondies brunes, chamois ou achromiques", "finement squameuses (signe du copeau)", "siège sur le tronc", "fluorescence jaune-vert à la lampe de Wood", "lésions très prurigineuses et inflammatoires"], [0, 1, 2, 3], "Signe du copeau + fluorescence jaune-vert.", "Décris le pityriasis versicolor."], ["m", "Les autres malassezioses superficielles :", ["la dermite séborrhéique", "lésions érythémato-squameuses du visage, sourcils, sillons naso-géniens", "le pityriasis capitis (pellicules, prurit du cuir chevelu)", "la folliculite à Malassezia", "le mycétome du pied"], [0, 1, 2, 3], "Dermite séborrhéique, pityriasis capitis, folliculite.", "Cite les autres malassezioses superficielles."], ["m", "Une malasseziose profonde :", ["fongémie ou méningite à M. furfur ou M. pachydermatis", "survient chez le prématuré", "ou chez l'immunodéprimé recevant des lipides en perfusion", "impose le retrait du cathéter", "n'existe pas"], [0, 1, 2, 3], "Lipides en perfusion + cathéter : la porte d'entrée.", "Qu'est-ce qu'une malasseziose profonde ?"], ["m", "Le diagnostic du pityriasis versicolor :", ["scotch-test ou grattage des squames", "examen au microscope", "amas de levures en grappe de raisin", "filaments courts, aspect « spaghetti et boulettes »", "hémoculture"], [0, 1, 2, 3], "Le scotch-test suffit.", "Comment fait-on le diagnostic d'un pityriasis versicolor ?"], ["m", "Le traitement du pityriasis versicolor :", ["sulfure de sélénium 2,5 % en local", "ou kétoconazole gel 2 % en application unique sur tout le corps", "kétoconazole oral dans les formes étendues ou rebelles", "la dépigmentation persiste plusieurs semaines après la guérison", "une application locale d'une heure suffit à faire disparaître les taches"], [0, 1, 2, 3], "Les taches blanches mettent des semaines à se repigmenter : ce n'est pas un échec.", "Quel est le traitement du pityriasis versicolor ?"], ["m", "Le traitement de la dermite séborrhéique et du pityriasis capitis :", ["imidazolés locaux", "éconazole, kétoconazole", "isoconazole, miconazole", "en crème sur la peau, en lotion sur les zones pileuses", "amphotéricine B par voie intraveineuse"], [0, 1, 2, 3], "Imidazolés locaux, forme adaptée à la zone.", "Comment traiter la dermite séborrhéique et le pityriasis capitis ?"]]}
+{
+ "chap": "myco-13",
+ "src": "Les malassezioses (Dr S. Lélo) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 2 — Affections mycosiques, chapitre 5 : malassezioses",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les malassezioses (pityrosporoses) :",
+   [
+    "sont des mycoses superficielles",
+    "sont dues à des levures du genre Malassezia (Pityrosporum)",
+    "ces levures sont commensales de la peau",
+    "M. furfur est l'espèce principale",
+    "sont des mycoses profondes du poumon"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Levures commensales de la peau, surtout M. furfur.",
+   "Définis les malassezioses."
+  ],
+  [
+   "m",
+   "Malassezia furfur :",
+   [
+    "petite levure globuleuse à cylindrique de 3-6 µm",
+    "bourgeonnement unipolaire à base large",
+    "isolée à l'état commensal",
+    "en amas de levures avec filaments à l'état pathogène",
+    "levure encapsulée de 10 µm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "« Spaghetti et boulettes » à l'état pathogène.",
+   "Décris Malassezia furfur."
+  ],
+  [
+   "m",
+   "La particularité biologique de Malassezia :",
+   [
+    "elle est lipophile",
+    "elle est lipodépendante",
+    "elle exige des lipides pour pousser",
+    "M. pachydermatis du chien fait exception",
+    "elle pousse sur milieu sans lipides"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Lipodépendante : il faut ajouter de l'huile au milieu.",
+   "Quelle est la particularité biologique de Malassezia ?"
+  ],
+  [
+   "m",
+   "Facteurs favorisant les malassezioses :",
+   [
+    "chaleur et humidité des régions tropicales",
+    "peau grasse, laits et huiles corporels",
+    "hypercorticisme",
+    "âge adulte et immunodépression",
+    "froid sec"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chaleur, sueur, corps gras et cortisol.",
+   "Quels facteurs favorisent les malassezioses ?"
+  ],
+  [
+   "m",
+   "Le pityriasis versicolor :",
+   [
+    "macules arrondies brunes, chamois ou achromiques",
+    "finement squameuses (signe du copeau)",
+    "siège sur le tronc",
+    "fluorescence jaune-vert à la lampe de Wood",
+    "lésions très prurigineuses et inflammatoires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Signe du copeau + fluorescence jaune-vert.",
+   "Décris le pityriasis versicolor."
+  ],
+  [
+   "m",
+   "Les autres malassezioses superficielles :",
+   [
+    "la dermite séborrhéique",
+    "lésions érythémato-squameuses du visage, sourcils, sillons naso-géniens",
+    "le pityriasis capitis (pellicules, prurit du cuir chevelu)",
+    "la folliculite à Malassezia",
+    "le mycétome du pied"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dermite séborrhéique, pityriasis capitis, folliculite.",
+   "Cite les autres malassezioses superficielles."
+  ],
+  [
+   "m",
+   "Une malasseziose profonde :",
+   [
+    "fongémie ou méningite à M. furfur ou M. pachydermatis",
+    "survient chez le prématuré",
+    "ou chez l'immunodéprimé recevant des lipides en perfusion",
+    "impose le retrait du cathéter",
+    "n'existe pas"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Lipides en perfusion + cathéter : la porte d'entrée.",
+   "Qu'est-ce qu'une malasseziose profonde ?"
+  ],
+  [
+   "m",
+   "Le diagnostic du pityriasis versicolor :",
+   [
+    "scotch-test ou grattage des squames",
+    "examen au microscope",
+    "amas de levures en grappe de raisin",
+    "filaments courts, aspect « spaghetti et boulettes »",
+    "hémoculture"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le scotch-test suffit.",
+   "Comment fait-on le diagnostic d'un pityriasis versicolor ?"
+  ],
+  [
+   "m",
+   "Le traitement du pityriasis versicolor :",
+   [
+    "sulfure de sélénium 2,5 % en local",
+    "ou kétoconazole gel 2 % en application unique sur tout le corps",
+    "kétoconazole oral dans les formes étendues ou rebelles",
+    "la dépigmentation persiste plusieurs semaines après la guérison",
+    "une application locale d'une heure suffit à faire disparaître les taches"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les taches blanches mettent des semaines à se repigmenter : ce n'est pas un échec.",
+   "Quel est le traitement du pityriasis versicolor ?"
+  ],
+  [
+   "m",
+   "Le traitement de la dermite séborrhéique et du pityriasis capitis :",
+   [
+    "imidazolés locaux",
+    "éconazole, kétoconazole",
+    "isoconazole, miconazole",
+    "en crème sur la peau, en lotion sur les zones pileuses",
+    "amphotéricine B par voie intraveineuse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Imidazolés locaux, forme adaptée à la zone.",
+   "Comment traiter la dermite séborrhéique et le pityriasis capitis ?"
+  ],
+  [
+   "m",
+   "Les malassezioses, définition du manuel :",
+   [
+    "ce sont des épidermomycoses dues à des levures lipophiles du genre Malassezia",
+    "ces levures sont kératinophiles et majoritairement lipodépendantes",
+    "elles appartiennent à la flore commensale de la peau de l'homme et des animaux à sang chaud",
+    "ce sont des affections fréquentes, sans caractère de gravité, caractérisées par leurs habituelles récidives",
+    "ce sont des affections graves"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On les appelle aussi pityrosporoses. Elles ne sont pas transmissibles : c'est le passage du commensal au pathogène qui fait la maladie."
+  ],
+  [
+   "m",
+   "Les tableaux provoqués par Malassezia :",
+   [
+    "le pityriasis versicolor",
+    "le pityriasis capitis et la dermite séborrhéique",
+    "la pseudo-acné et la folliculite",
+    "très rarement des infections systémiques",
+    "une atteinte du cheveu lui-même"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le micromycète ne parasite pas le cheveu : l'atteinte est celle du cuir chevelu, non du poil. À ce jour, au moins 14 espèces ont été décrites."
+  ],
+  [
+   "m",
+   "L'histoire du genre Malassezia :",
+   [
+    "le champignon a été décrit pour la première fois en 1846",
+    "on doit à Baillon, en 1889, la création du genre Malassezia et le nom de Malassezia furfur",
+    "la forme levure pure était rattachée au pityriasis capitis",
+    "la forme levuriforme avec filaments était rattachée au pityriasis versicolor",
+    "le genre a été créé en 1961"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "En 1961, le genre ne comptait que deux espèces ; en 1995, il s'était élargi à sept."
+  ],
+  [
+   "m",
+   "Les anciens noms des Malassezia :",
+   [
+    "les formes rondes du pityriasis versicolor étaient appelées Pityrosporum orbiculare",
+    "les formes ovales du pityriasis capitis étaient appelées Pityrosporum ovale",
+    "Malassezia pachydermatis s'appelait autrefois Pityrosporum canis",
+    "M. pachydermatis est surtout isolée des oreilles saines ou infectées du chien",
+    "ces noms sont toujours en usage"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Rond ou ovale, c'était la même espèce : M. furfur, selon la classification de 1961."
+  ],
+  [
+   "m",
+   "Taxonomie des Malassezia :",
+   [
+    "sur le plan asexué, phylum des Deuteromycotina",
+    "classe des Blastomycètes",
+    "ordre des Cryptococcales",
+    "sur le plan sexué, elles sont assimilées aux Basidiomycètes",
+    "phylum des Ascomycota"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'ordre des Cryptococcales les rapproche des levures capsulées, mais Malassezia n'a pas de capsule."
+  ],
+  [
+   "m",
+   "Les espèces de Malassezia en pathologie humaine :",
+   [
+    "M. furfur est l'un des principaux agents du pityriasis versicolor",
+    "M. sympodialis, M. globosa, M. restricta, M. obtusa et M. slooffiae sont aussi impliquées",
+    "M. pachydermatis est isolée du chien et du chat, M. slooffiae surtout du porc",
+    "d'autres espèces ont été rapportées : M. dermatis, M. equina, M. japonica, M. nana, M. yamatoensis",
+    "une seule espèce est pathogène"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "M. yamatoensis a été décrite en 2008 : le genre s'enrichit encore."
+  ],
+  [
+   "m",
+   "La lipodépendance des Malassezia :",
+   [
+    "toutes les espèces du genre sont lipophiles et kératinophiles",
+    "toutes sont lipodépendantes, sauf M. pachydermatis",
+    "M. pachydermatis est la seule espèce qui pousse sur milieu de Sabouraud sans adjonction de lipides",
+    "ce sont des levures strictement épicommensales",
+    "aucune espèce n'a besoin de lipides"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est pourquoi le médecin doit écrire sur l'ordonnance : recherche de Malassezia sp. Sans cela, le laboratoire ensemence un milieu où rien ne poussera."
+  ],
+  [
+   "m",
+   "La répartition de Malassezia sur le corps :",
+   [
+    "elles sont particulièrement abondantes là où la peau est grasse, riche en glandes sébacées",
+    "le thorax, le visage, le cuir chevelu et l'oreille sont les sièges de prédilection",
+    "elles sont absentes des paumes des mains et des plantes des pieds",
+    "sur la peau normale, elles se trouvent en faible quantité, sous forme levure",
+    "elles sont réparties uniformément"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Là où il y a du sébum, il y a Malassezia : la carte des glandes sébacées est la carte de la maladie."
+  ],
+  [
+   "m",
+   "La morphologie des Malassezia :",
+   [
+    "ce sont des levures de petite taille, de 3 à 8 µm",
+    "elles sont polymorphes : rondes, ovalaires ou cylindriques",
+    "la reproduction se fait par bourgeonnement unipolaire, à base large",
+    "la cellule mère porteuse prend un aspect en étui ou en petit flacon",
+    "elles se reproduisent par bourgeonnement multipolaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'aspect en petit flacon vient du large collet laissé par le bourgeon unipolaire."
+  ],
+  [
+   "m",
+   "La pathogénie des malassezioses :",
+   [
+    "les Malassezia sont des levures commensales de la peau",
+    "elles prolifèrent dans l'épiderme en produisant du mycélium",
+    "la chaleur et l'humidité expliquent la fréquence du pityriasis versicolor en région tropicale",
+    "une peau grasse ou l'application de corps gras favorise cette prolifération",
+    "le champignon vient de l'extérieur"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "S'y ajoutent les facteurs hormonaux — grossesse, hypercorticisme — et la diminution de l'immunité cellulaire au cours du sida."
+  ],
+  [
+   "m",
+   "Les facteurs favorisant les malassezioses, selon le manuel :",
+   [
+    "les facteurs physiologiques : peaux grasses ou séborrhéiques, hyperhidrose, transpiration, malnutrition",
+    "les huiles corporelles, les crèmes hydratantes, les huiles solaires",
+    "les facteurs individuels : hypercorticisme, grossesse, déficit de l'immunité cellulaire",
+    "la chaleur et l'humidité, qui augmentent la sécrétion sudorale",
+    "les malassezioses sont transmissibles d'une personne à l'autre"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les malassezioses ne sont pas des infections transmissibles : on ne les attrape pas, on les développe."
+  ],
+  [
+   "m",
+   "La répartition géographique des malassezioses :",
+   [
+    "ce sont des affections cosmopolites et bénignes",
+    "elles sont très fréquentes dans les régions tropicales",
+    "dans les pays tempérés, elles surviennent en saison estivale",
+    "elles atteignent l'adolescent et l'adulte jeune",
+    "elles sont limitées aux zones tempérées"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'intervalle d'âge varie selon les séries : 18 à 45 ans au Gabon en 2017, 15 à 30 ans en Tunisie en 2004."
+  ],
+  [
+   "m",
+   "Le pityriasis versicolor, présentation clinique :",
+   [
+    "il réalise des macules arrondies",
+    "elles sont hypochromiques, voire hyperchromiques sur peau noire",
+    "elles sont peu prurigineuses et finement squameuses",
+    "elles peuvent confluer en grandes nappes à contours géographiques",
+    "les lésions sont très prurigineuses"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Il s'observe souvent chez des sujets jeunes venant des régions tropicales, et en saison estivale dans les pays tempérés."
+  ],
+  [
+   "m",
+   "Le signe de Copeau :",
+   [
+    "c'est le signe du copeau, recherché dans le pityriasis versicolor",
+    "le grattage de la macule au vaccinostyle ou à la curette ramène des squames",
+    "ces squames se détachent comme un copeau de bois",
+    "c'est un signe clinique simple, qui oriente d'emblée le diagnostic",
+    "c'est un signe radiologique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les squames ainsi recueillies servent aussi de prélèvement pour l'examen microscopique."
+  ],
+  [
+   "m",
+   "Le pityriasis capitis et la dermite séborrhéique :",
+   [
+    "le pityriasis capitis est un état pelliculaire du cuir chevelu, sec ou plus ou moins gras",
+    "la dermite séborrhéique siège généralement sur le visage",
+    "elle est favorisée par le stress et l'immunodépression",
+    "les lésions érythémato-squameuses se voient sur les sourcils, les plis nasogéniens et la lisière du cuir chevelu",
+    "le prurit y est absent"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le prurit est habituel. Chez le nourrisson, on constate l'atteinte du cuir chevelu et des plis."
+  ],
+  [
+   "m",
+   "La folliculite et la pseudo-acné à Malassezia :",
+   [
+    "c'est une dermatose papuleuse et folliculaire",
+    "elle est prurigineuse, parfois pustuleuse",
+    "elle est fréquente chez l'homme jeune et a été décrite chez l'immunodéprimé",
+    "elle siège généralement sur le dos, la poitrine, parfois le visage",
+    "elle siège aux paumes et aux plantes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La pseudo-acné à Malassezia est une forme clinique rare. Des atteintes plus rares à type de blépharite ou d'affection rétro-auriculaire existent aussi."
+  ],
+  [
+   "m",
+   "La physiopathologie de la dermite séborrhéique :",
+   [
+    "elle met en jeu une altération de la perméabilité de la barrière cutanée",
+    "cette altération est aggravée par une production locale irritante d'acide oléique",
+    "cet acide oléique est produit par les lipases des espèces du genre Malassezia",
+    "l'importance de la dermite séborrhéique chez les sidéens témoigne du rôle de l'immunité cellulaire",
+    "la levure n'y joue aucun rôle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La levure digère le sébum, et le produit de cette digestion irrite la peau : la maladie est autant chimique que microbienne."
+  ],
+  [
+   "m",
+   "Les fongémies à Malassezia :",
+   [
+    "ces malassezioses sont rares",
+    "elles sont constatées chez des prématurés ou des immunodéprimés",
+    "ces patients sont en général nourris par des intralipides par voie intraveineuse",
+    "le retrait du cathéter peut faire disparaître la fongémie",
+    "elles touchent le sujet sain"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La levure lipodépendante trouve dans la perfusion lipidique l'aliment qui lui manque : c'est la nutrition parentérale qui fait la maladie."
+  ],
+  [
+   "m",
+   "La lampe de Wood dans les malassezioses :",
+   [
+    "le diagnostic est en général facile",
+    "dans les cas douteux, on peut mettre en évidence une fluorescence des lésions",
+    "cette fluorescence est jaune vert pâle",
+    "elle est caractéristique sous l'effet de la lumière de Wood",
+    "la fluorescence est verte vive, comme dans les teignes microsporiques"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Jaune vert pâle pour Malassezia, vert vif pour les teignes microsporiques, rose corail pour l'érythrasma : la lampe de Wood trie."
+  ],
+  [
+   "m",
+   "Le scotch-test dans le pityriasis versicolor :",
+   [
+    "on colle fortement un morceau de ruban adhésif transparent sur la macule suspecte",
+    "on le détache, puis on l'applique sur une lame porte-objet, observée directement au microscope",
+    "on peut ajouter une goutte de bleu lactophénol sur la lame avant d'y appliquer le scotch",
+    "la technique n'est pas recommandée sur le cuir chevelu ni sur une région pileuse",
+    "le scotch-test convient à toutes les localisations"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans ce cas, on gratte les lésions au vaccinostyle ou à la curette, et on examine les squames dans la potasse à 30 % ou le noir chlorazole."
+  ],
+  [
+   "m",
+   "L'examen direct dans le pityriasis versicolor :",
+   [
+    "l'examen est réalisé à l'objectif 20 ou 25",
+    "on met en évidence des amas de blastospores rondes ou ovales, à paroi épaisse, de 2 à 5 µm",
+    "elles sont disposées en grappes",
+    "elles sont parfois associées à des filaments fins, trapus et courts",
+    "on ne voit que des filaments"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Blastospores en grappes et courts filaments : le fameux aspect en spaghettis et boulettes de viande."
+  ],
+  [
+   "m",
+   "L'examen direct dans les autres malassezioses :",
+   [
+    "dans la dermite séborrhéique et le pityriasis capitis, les Malassezia se présentent en levures ovales sans filaments associés",
+    "dans la folliculite du dos, on observe des manchons de levures rondes à paroi épaisse autour des poils",
+    "il n'y a pas de filaments dans la folliculite",
+    "l'aspect de l'examen direct diffère donc selon la forme clinique",
+    "l'aspect est identique dans toutes les formes"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les filaments signent la forme pathogène du pityriasis versicolor ; dans les autres formes, la levure seule suffit à faire la maladie."
+  ],
+  [
+   "m",
+   "La culture des Malassezia :",
+   [
+    "elle est rarement réalisée en pratique courante, car elle n'est pas indispensable au diagnostic",
+    "elle permet d'identifier l'espèce en cause",
+    "la température optimale de croissance varie de 30-32 °C pour toutes les espèces, à 37 °C pour certaines",
+    "les colonies poussent en 8 à 15 jours environ, blanchâtres à jaunâtres",
+    "la culture est indispensable au diagnostic"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'examen microscopique de la culture révèle des blastospores de 1,5 à 4 µm, ovoïdes à allongées, à bourgeonnement unipolaire sur base large."
+  ],
+  [
+   "m",
+   "Les milieux de culture des Malassezia :",
+   [
+    "Malassezia sp. ne pousse pas sur les milieux de Sabouraud habituels, sauf M. pachydermatis",
+    "la croissance se fait sur des milieux à base d'huiles naturelles",
+    "on utilise le Sabouraud additionné d'huile d'olive, le milieu de Dixon, ou le milieu de Leeming et Notman modifié",
+    "dans les infections systémiques, il faut des hémocultures sur milieu enrichi en lipides, rarement positives",
+    "le Sabouraud ordinaire suffit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans une fongémie, le retrait du cathéter souillé et la mise en culture d'un segment sur milieu spécifique permettent le diagnostic."
+  ],
+  [
+   "m",
+   "L'identification des espèces de Malassezia :",
+   [
+    "la culture sur milieu de Dixon modifié à différentes températures sépare les espèces",
+    "M. furfur, M. sympodialis, M. pachydermatis et M. slooffiae se développent à température élevée, jusqu'à 40 °C",
+    "M. globosa, M. obtusa et M. restricta ont un optimum de 32 à 35 °C",
+    "l'identification repose sur la lipodépendance, la morphologie des blastospores, l'activité catalasique et l'assimilation des tweens",
+    "toutes les espèces poussent à 40 °C"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Aucune espèce de Malassezia ne fermente les sucres, et toutes sont uréase positive."
+  ],
+  [
+   "m",
+   "Le traitement local du pityriasis versicolor :",
+   [
+    "dans les lésions isolées et peu étendues, on applique un topique antifongique matin et soir pendant 2 à 4 semaines",
+    "dans les lésions squameuses étendues, un décapage local mécanique par une solution détergente est préconisé",
+    "on applique ensuite un topique azolé en gel moussant sur tout le corps, cuir chevelu compris",
+    "une deuxième application est recommandée une semaine après",
+    "le traitement se limite aux lésions visibles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Traiter tout le corps, cuir chevelu compris : les levures sont partout où il y a du sébum, pas seulement sur les macules vues."
+  ],
+  [
+   "m",
+   "Le sulfure de sélénium dans le pityriasis versicolor :",
+   [
+    "après décapage de la peau, on applique le produit sur tout le corps à l'aide d'un gant de toilette humide",
+    "on laisse en contact 15 à 20 minutes",
+    "on rince ensuite abondamment",
+    "les applications sont bihebdomadaires pendant 2 à 4 semaines",
+    "on laisse le produit toute la nuit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les autres moyens sont le kétoconazole, le bifonazole et la ciclopirox olamine, en crème, solution ou shampoing."
+  ],
+  [
+   "m",
+   "Le traitement général du pityriasis versicolor :",
+   [
+    "il est réservé aux lésions étendues ou rebelles au traitement local",
+    "l'itraconazole peut être prescrit pendant 15 jours",
+    "la posologie est de 200 mg par jour",
+    "le fluconazole, voire la griséofulvine, sont utilisés par certains auteurs",
+    "le traitement général est systématique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les autres formes — dermite séborrhéique, folliculite du dos ou du décolleté — relèvent d'un traitement par topique antifongique."
+  ],
+  [
+   "m",
+   "Le traitement du pityriasis capitis :",
+   [
+    "on prescrit un shampoing à base de ciclopirox olamine ou de kétoconazole",
+    "le traitement curatif est bihebdomadaire pendant un mois",
+    "le traitement préventif qui lui succède est d'une fois par semaine pendant deux mois",
+    "le but du traitement est d'arrêter la multiplication des levures et de faire disparaître les lésions",
+    "un seul shampoing suffit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Une phase curative puis une phase préventive : c'est le schéma qui tient compte des récidives habituelles."
+  ],
+  [
+   "m",
+   "Le traitement des fongémies à Malassezia :",
+   [
+    "elles sont souvent liées à la présence d'un cathéter et d'une alimentation parentérale lipidique",
+    "le retrait du cathéter peut faire disparaître la fongémie",
+    "l'amphotéricine B intraveineuse est prescrite à 1 mg/kg par jour pendant 10 jours",
+    "le kétoconazole, à 200 à 400 mg par jour pendant 10 jours, est aussi indiqué dans ces formes systémiques",
+    "aucun traitement n'est nécessaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Retirer le cathéter, c'est retirer à la fois la porte d'entrée et le milieu de culture."
+  ],
+  [
+   "m",
+   "La prévention des malassezioses :",
+   [
+    "le but est d'éviter les facteurs qui favorisent le développement de Malassezia",
+    "le pityriasis versicolor tend à récidiver, surtout l'été",
+    "il faut porter des sous-vêtements en coton et les changer fréquemment après une transpiration excessive",
+    "un traitement préventif hebdomadaire par sulfure de sélénium ou mensuel par kétoconazole est proposé en cas de récidives fréquentes",
+    "la maladie ne récidive pas"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ce traitement préventif est conseillé pendant les périodes très chaudes et humides, plusieurs mois par an."
+  ]
+ ]
+}

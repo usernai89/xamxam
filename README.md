@@ -1,3 +1,12 @@
+## v182 — la mycologie du manuel SoAP est complète (tome 2)
+
+- **Dermatophytoses** (ch. 4) : 39 QCM de plus, soit 49 — les trois genres et leurs macroconidies, anthropophiles contre zoophiles et telluriques, endothrix contre endo-ectothrix, les parasitismes microsporique, microïde et mégasporé, teigne microsporique contre trichophytique, favus, kérion, sycosis, la lampe de Wood, et griséofulvine chez l'enfant contre terbinafine chez l'adulte.
+- **Malassezioses** (ch. 5) : 31 QCM de plus, soit 41 — la lipodépendance sauf M. pachydermatis, le signe du copeau, le scotch-test, les blastospores en grappes avec courts filaments, la fluorescence jaune vert pâle, l'acide oléique des lipases dans la dermite séborrhéique, et la fongémie du prématuré sous intralipides.
+
+**Les 14 leçons de mycologie portent désormais le manuel : 503 QCM.** Avec la parasitologie du tome 1 (957 QCM sur 24 leçons), les deux livres du Drive sont dépouillés.
+
+129 paquets, 3184 cartes.
+
 ## v181 — histoplasmoses et sporotrichose du manuel SoAP (tome 2)
 
 - **Histoplasmoses** (ch. 10) : 31 QCM de plus, soit 42 — les deux variétés, la maladie de Darling à petites levures intramacrophagiques contre la forme africaine à grandes levures dans les plasmodes, le faux aspect de capsule, l'uréase qui sépare les deux variétés, la macrospore échinulée, et l'histoplasmose vertébrale qui imite le mal de Pott.
