@@ -1,3 +1,21 @@
+## v183 — l'organigramme dessiné : cinq formes, d'après tes modèles
+
+Dans l'organigramme d'une leçon, un troisième affichage à côté de **Lecture** et **Carte** : **Dessin**. Toute la leçon devient une seule image, d'un seul tenant, qui se zoome à deux doigts — la leçon au centre ou en haut, ses objectifs autour, et sous chacun les points de sa réponse.
+
+Cinq formes au choix, reprises des modèles envoyés :
+
+| forme | ce qu'elle donne |
+|---|---|
+| **Rayonnant** | la leçon au milieu, chaque objectif en gros rond avec ses points en petits ronds autour |
+| **Anneaux** | la leçon au cœur, les objectifs sur un premier anneau, tous leurs points sur un second |
+| **Pyramide** | la leçon en haut, les objectifs en rang, leurs points en dessous, trois par ligne |
+| **Arbre** | l'organigramme d'entreprise : une colonne par objectif, ses points empilés dessous |
+| **Moulinet** | des flèches qui convergent vers la leçon, avec leurs points écrits à côté |
+
+Le choix est gardé : la forme reste celle qu'on a prise, d'une leçon à l'autre.
+
+« Tout voir » montre maintenant vraiment tout, même un dessin très large : le plancher du zoom est descendu de 15 % à 8 %.
+
 ## v182 — la mycologie du manuel SoAP est complète (tome 2)
 
 - **Dermatophytoses** (ch. 4) : 39 QCM de plus, soit 49 — les trois genres et leurs macroconidies, anthropophiles contre zoophiles et telluriques, endothrix contre endo-ectothrix, les parasitismes microsporique, microïde et mégasporé, teigne microsporique contre trichophytique, favus, kérion, sycosis, la lampe de Wood, et griséofulvine chez l'enfant contre terbinafine chez l'adulte.

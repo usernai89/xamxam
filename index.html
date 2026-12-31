@@ -475,6 +475,26 @@ button.kpi:disabled{opacity:1;cursor:default}
 .mm-svg path{stroke:var(--line2);stroke-width:2}
 .mm-svg .o0{stroke:var(--xm0)}.mm-svg .o1{stroke:var(--xm1)}.mm-svg .o2{stroke:var(--xm3)}.mm-svg .o3{stroke:var(--xm2)}
 .mm-svg .mm-ar{stroke-width:1.75}
+/* L'organigramme dessiné : la même leçon en image, cinq formes au choix */
+.og-svg{display:block;font-family:var(--font-body);font-weight:700}
+.og-svg .og-l{stroke:var(--line2);stroke-width:2;fill:none}
+.og-svg .og-ar{stroke:var(--line2);stroke-width:2.25;fill:none}
+.og-svg .og-ah{fill:var(--line2);stroke:none}
+.og-svg text{text-anchor:middle}
+.og-svg .og-t{fill:var(--fg)}
+.og-svg .og-tw{fill:#fff}
+.og-svg .og-tl{fill:var(--fg);text-anchor:start}
+.og-svg .og-f{fill:var(--ok);stroke:none}
+.og-svg .og-sat{fill:var(--surface);stroke:var(--ok);stroke-width:2}
+.og-svg .og-hub{fill:var(--accent);stroke:none}
+.og-svg .og-hubt{fill:var(--accent-ink)}
+.og-svg .og-lab.og-h{fill:var(--ok);font-weight:800}
+.og-svg .og-lab.og-s{fill:var(--fg);font-weight:600}
+.og-k0{--ok:#C0504D}.og-k1{--ok:#D97757}.og-k2{--ok:#C98A3E}.og-k3{--ok:#6E8F4E}
+.og-k4{--ok:#3E8F86}.og-k5{--ok:#4A74B0}.og-k6{--ok:#7A5FA8}.og-k7{--ok:#B0557F}
+.og-forms{margin:8px 0 0;gap:6px}
+.og-forms .chip{padding:7px 11px;font-size:.8125rem}
+@media print{.og-svg{max-width:100%;height:auto}}
 .mm-t{display:flex;align-items:center}
 .mm-t[data-o="0"]{--oc:var(--xm0)}.mm-t[data-o="1"]{--oc:var(--xm1)}.mm-t[data-o="2"]{--oc:var(--xm3)}.mm-t[data-o="3"]{--oc:var(--xm2)}
 .mm-w{flex:none;box-sizing:border-box;padding-right:12px}
@@ -2068,7 +2088,7 @@ const FONTS = {
  system:{name:'Système', css:"system-ui,-apple-system,'Segoe UI',Roboto,sans-serif"}
 };
 const HOME_SECTIONS = {hero:'Bienvenue', next:'Ta prochaine action', glob:'Ta progression globale', tiles:'Raccourcis', day:'Programme du jour', mix:'Répartition et QCM à faire', goal:'Ma mission (internat)', today:'Révisions du jour', countdown:'Prochain examen', todo:'Objectifs et QCM à faire', learn:'Leçons à apprendre', reussite:'Réussite par matière', stats:'Objectif, série et semaine', plan:"Programme d'examen", resume:'Reprendre', weak:'Points faibles à travailler', train:"S'entraîner", exams:'Mes examens', internat:'Internat', syn:'Fiches syndromes', tri:'Triades', exa:'Examen clinique', cas:'Cas cliniques', img:"Analyse d'images", edt:'Cours du jour', progress:'Progression par module', heatmap:"Calendrier d'activité"};
-const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, cu:null, cuOff:'', bkSeen:'', wkSeen:'', qcmSync:0, orgMode:'', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
+const DEFAULT_PREFS = {t:0, name:'', pre:{}, org:{}, exd:{}, exdPast:{}, cu:null, cuOff:'', bkSeen:'', wkSeen:'', qcmSync:0, orgMode:'', ogF:'rayon', theme:'cahier', mode:'auto', accent:'', font:'atkinson', heads:'expressive', size:17, radius:'round', density:'normal', anim:'flip', buttons:4, autoGrade:'1', haptic:'1', qcmRecall:'0',
   semStart:'2026-11-19', examDate:'', newPerDay:25, maxRev:300, capExam:true, quick:10, lastExport:0,
   home:[['today',1],['exams',1],['internat',1],['syn',1],['tri',1],['countdown',1],['edt',1],['progress',1],['heatmap',1],['plan',1]]};
 
@@ -2895,7 +2915,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 182; // à changer avec VERSION dans sw.js
+const APP_VER = 183; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -7202,7 +7222,8 @@ document.addEventListener('click', async e=>{
       UI.mqId=d.id; UI.mq=null; if(mqState(d.id)===1||d.f==='qcm') UI.mqFocus='qcm'; openSheet(mqSheet); if(UI.mqFocus) mqFocusGo(); break; }
     case 'mq-all': UI.mqAll=!UI.mqAll; rerender(); break;
     case 'ob-all': UI.obAll=d.id; paintSheet(true); break;
-    case 'org-mode': S.prefs.orgMode=d.v==='carte'?'carte':'lire'; savePrefs(); haptic(); paintSheet(); break;
+    case 'org-mode': S.prefs.orgMode=d.v==='carte'?'carte':d.v==='dessin'?'dessin':'lire'; savePrefs(); haptic(); paintSheet(); break;
+    case 'og-form': if(OG_SHAPES[d.v]){ S.prefs.ogF=d.v; savePrefs(); haptic(); paintSheet(); } break; // la forme du dessin
     case 'org-go': { const L=chapObjs(UI.orgId).list; const i=Math.max(0, Math.min(L.length-1, (UI.orgI|0)+(+d.d||0))); if(i===(UI.orgI|0)) break; UI.orgI=i; haptic(); paintSheet(); break; }
     case 'org-list': openSheet(orgListSheet); break;
     case 'ex-paper': UI.exPaperKey=false; openSheet(()=>examPaperSheet(UI.examId)); break;
@@ -10839,6 +10860,154 @@ function schFormSheet(){ // choisir la forme : les 8 formes, celle qui est dessi
    ${schPicked(k)?`<button class="btn btn-ghost" data-act="sch-pick" data-ty="">Revenir à la forme proposée (${esc(otTypeName(base.type))})</button>`:''}
    <button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
 }
+// ---------- Les organigrammes dessinés : toute la leçon en une image, cinq formes au choix ----------
+const OG_SHAPES = {rayon:'Rayonnant', anneaux:'Anneaux', pyramide:'Pyramide', arbre:'Arbre', moulinet:'Moulinet'};
+const ogShape = () => OG_SHAPES[S.prefs.ogF]?S.prefs.ogF:'rayon';
+function ogWrap(s, per){ const w=String(s==null?'':s).replace(/\s+/g,' ').trim().split(' ').filter(Boolean), L=[]; let c='';
+  for(const x of w){ const t=c?c+' '+x:x; if(!c||t.length<=per) c=t; else { L.push(c); c=x; } }
+  if(c) L.push(c); return L.length?L:['—']; }
+const ogWide = l => Math.max.apply(null, l.map(s=>s.length));
+const ogR = (l, fs) => Math.ceil(Math.hypot(ogWide(l)*fs*.56, l.length*fs*1.2)/2)+10; // le rayon d'un rond qui contient tout son texte
+const ogY0 = (cy, n, fs) => R2(cy-(n-1)*fs*.6+fs*.34); // la première ligne, pour que le bloc tombe au milieu
+const R2 = v => Math.round(v*10)/10;
+const ogT = (l, x, y, fs, cls) => `<text class="${cls}" x="${R2(x)}" y="${R2(y)}" font-size="${fs}">`+
+  l.map((s,i)=>`<tspan x="${R2(x)}"${i?` dy="${R2(fs*1.2)}"`:''}>${esc(s)}</tspan>`).join('')+`</text>`;
+const ogP = (cx, cy, r, a) => [cx+r*Math.cos(a), cy+r*Math.sin(a)];
+const ogLn = (x1,y1,x2,y2,c) => `<line class="${c||'og-l'}" x1="${R2(x1)}" y1="${R2(y1)}" x2="${R2(x2)}" y2="${R2(y2)}"/>`;
+function ogArr(x1,y1,x2,y2,sz){ sz=sz||10; const a=Math.atan2(y2-y1,x2-x1), p=o=>[R2(x2-sz*Math.cos(a+o)), R2(y2-sz*Math.sin(a+o))];
+  const A=p(.42), B=p(-.42);
+  return ogLn(x1,y1,x2,y2,'og-ar')+`<polygon class="og-ah" points="${R2(x2)},${R2(y2)} ${A[0]},${A[1]} ${B[0]},${B[1]}"/>`; }
+const ogBox = (x,y,w,h,cls,rr) => `<rect class="${cls}" x="${R2(x)}" y="${R2(y)}" width="${R2(w)}" height="${R2(h)}" rx="${rr==null?10:rr}"/>`;
+function ogData(id, L, m){ // la leçon au centre, ses objectifs autour, et sous chacun les points de son organigramme
+  const c=CH[id]||{};
+  const it=L.map((t,i)=>{ const cs=otSort(m[i]||[]); if(!cs.length) return {t:otSubj(t), c:[]};
+    const ss=otSchs(t, cs), s=schView(schKey(id,i,0), ss[0])||ss[0], n=schNodes(s);
+    let ns=(n.it||[]).map(x=>String(x.t||'').trim()).filter(Boolean);
+    if(!ns.length&&n.t) ns=[String(n.t)];
+    return {t:otSubj(t), c:ns.slice(0,7)}; });
+  return {t:c.title||'', it:it.length?it:[{t:'—', c:[]}]};
+}
+function ogRayon(D){ // le rayonnant : la leçon au milieu, chaque objectif en satellite avec ses points autour
+  const F=15, F2=11.5, n=D.it.length, st=2*Math.PI/n;
+  const tl=ogWrap(D.t, 15), R0=Math.max(60, ogR(tl, 17));
+  const B=D.it.map(x=>{ const l=ogWrap(x.t, 14), r=Math.max(46, ogR(l, F));
+    const sat=(x.c||[]).map(s=>{ const sl=ogWrap(s, 12); return {l:sl, r:Math.max(33, ogR(sl, F2))}; });
+    const rs=sat.length?Math.max.apply(null, sat.map(s=>s.r)):0;
+    return {l, r, sat, rs, W:r+(sat.length?2*rs+18:0)}; });
+  const Wm=Math.max.apply(null, B.map(b=>b.W)), R1=Math.max(R0+Wm+52, n>1?Wm/Math.sin(st/2):0);
+  const S=Math.ceil(R1+Wm+30), cx=S, cy=S;
+  let l1='', l2='', l3='';
+  B.forEach((o,i)=>{ const a=-Math.PI/2+i*st, bp=ogP(cx,cy,R1,a), k=o.sat.length, Rs=o.r+o.rs+14, kc='og-k'+(i%8);
+    const e1=ogP(bp[0],bp[1],o.r+4,a+Math.PI), e2=ogP(cx,cy,R0+11,a);
+    l1+=ogArr(e1[0],e1[1],e2[0],e2[1]);
+    o.sat.forEach((s,j)=>{ const sa=a+(k>1?(-1+2*j/(k-1))*2.05:0), sp=ogP(bp[0],bp[1],Rs,sa);
+      l1+=ogLn(bp[0],bp[1],sp[0],sp[1]);
+      l2+=`<circle class="og-sat ${kc}" cx="${R2(sp[0])}" cy="${R2(sp[1])}" r="${s.r}"/>`+ogT(s.l, sp[0], ogY0(sp[1], s.l.length, F2), F2, 'og-t'); });
+    l3+=`<circle class="og-f ${kc}" cx="${R2(bp[0])}" cy="${R2(bp[1])}" r="${o.r}"/>`+ogT(o.l, bp[0], ogY0(bp[1], o.l.length, F), F, 'og-tw'); });
+  return {w:2*S, h:2*S, b:l1+l2+l3+`<circle class="og-hub" cx="${cx}" cy="${cy}" r="${R0}"/>`+ogT(tl, cx, ogY0(cy, tl.length, 17), 17, 'og-hubt')};
+}
+function ogAnneaux(D){ // les anneaux : la leçon au cœur, les objectifs sur l'anneau intérieur, leurs points sur l'extérieur
+  const F=14, F2=11, n=D.it.length;
+  const tl=ogWrap(D.t, 14), R0=Math.max(62, ogR(tl, 17));
+  const B=D.it.map(x=>{ const l=ogWrap(x.t, 13), r=Math.max(44, ogR(l, F));
+    return {l, r, sat:(x.c||[]).map(s=>{ const sl=ogWrap(s, 11); return {l:sl, r:Math.max(31, ogR(sl, F2))}; })}; });
+  const slots=B.reduce((s,o)=>s+Math.max(1, o.sat.length), 0);
+  const rb=Math.max.apply(null, B.map(o=>o.r)), rs=Math.max.apply(null, [32].concat(B.map(o=>o.sat.length?Math.max.apply(null, o.sat.map(s=>s.r)):0)));
+  const Rin=Math.max(R0+rb+42, n>1?rb*1.18/Math.sin(Math.PI/n):0);
+  const Rout=Math.max(Rin+rb+rs+42, slots*(2*rs+14)/(2*Math.PI));
+  const S=Math.ceil(Rout+rs+28), cx=S, cy=S;
+  let l1='', l2='', l3='', idx=0;
+  B.forEach((o,i)=>{ const k=Math.max(1, o.sat.length), as=[]; for(let j=0;j<k;j++) as.push(-Math.PI/2+(idx+j+.5)*2*Math.PI/slots);
+    idx+=k; const a=(as[0]+as[as.length-1])/2, bp=ogP(cx,cy,Rin,a), kc='og-k'+(i%8);
+    l1+=ogLn(ogP(cx,cy,R0,a)[0], ogP(cx,cy,R0,a)[1], bp[0], bp[1]);
+    o.sat.forEach((s,j)=>{ const sp=ogP(cx,cy,Rout,as[j]);
+      l1+=ogLn(bp[0],bp[1],sp[0],sp[1]);
+      l2+=`<circle class="og-sat ${kc}" cx="${R2(sp[0])}" cy="${R2(sp[1])}" r="${s.r}"/>`+ogT(s.l, sp[0], ogY0(sp[1], s.l.length, F2), F2, 'og-t'); });
+    l3+=`<circle class="og-f ${kc}" cx="${R2(bp[0])}" cy="${R2(bp[1])}" r="${o.r}"/>`+ogT(o.l, bp[0], ogY0(bp[1], o.l.length, F), F, 'og-tw'); });
+  return {w:2*S, h:2*S, b:l1+l2+l3+`<circle class="og-hub" cx="${cx}" cy="${cy}" r="${R0}"/>`+ogT(tl, cx, ogY0(cy, tl.length, 17), 17, 'og-hubt')};
+}
+function ogPyramide(D){ // la pyramide : la leçon en haut, ses objectifs en dessous, et sous chacun ses points
+  const F=14, F2=11, GAP=16, CG=28, PER=3, VG=20;
+  const tl=ogWrap(D.t, 20), rT=Math.max(66, ogR(tl, 17));
+  const B=D.it.map(x=>{ const l=ogWrap(x.t, 12), r=Math.max(44, ogR(l, F));
+    const sat=(x.c||[]).map(s=>{ const sl=ogWrap(s, 11); return {l:sl, r:Math.max(31, ogR(sl, F2))}; });
+    const rows=[]; for(let i=0;i<sat.length;i+=PER) rows.push(sat.slice(i, i+PER)); // au-delà de trois points, on passe à la ligne
+    const rw=rows.map(q=>q.reduce((s,z)=>s+2*z.r+GAP, 0)-GAP), ws=rows.length?Math.max.apply(null, rw):0;
+    return {l, r, sat, rows, rw, ws, W:Math.max(2*r, ws)}; });
+  const tot=B.reduce((s,o)=>s+o.W+CG, 0)-CG, PAD=28;
+  const rsMax=Math.max.apply(null, [0].concat(B.map(o=>o.sat.length?Math.max.apply(null, o.sat.map(s=>s.r)):0)));
+  const rbMax=Math.max.apply(null, B.map(o=>o.r)), nR=Math.max(1, Math.max.apply(null, B.map(o=>o.rows.length)));
+  const w=Math.max(tot+2*PAD, 2*rT+2*PAD), y0=PAD+rT, y1=y0+rT+90+rbMax, y2=y1+rbMax+74+rsMax;
+  const h=y2+(nR-1)*(2*rsMax+VG)+rsMax+PAD, cx=w/2, bus=y1-rbMax-46;
+  let l1=ogLn(cx, y0+rT, cx, bus), l2='', l3='';
+  let x=(w-tot)/2;
+  B.forEach((o,i)=>{ const bx=x+o.W/2, kc='og-k'+(i%8);
+    l1+=ogLn(bx, bus, bx, y1-o.r)+ogLn(Math.min(cx,bx), bus, Math.max(cx,bx), bus);
+    o.rows.forEach((row,ri)=>{ let sx=bx-o.rw[ri]/2; const ry=y2+ri*(2*rsMax+VG);
+      row.forEach(s=>{ const px=sx+s.r;
+        l1+=ogLn(bx, y1+o.r, px, ry-s.r);
+        l2+=`<circle class="og-sat ${kc}" cx="${R2(px)}" cy="${R2(ry)}" r="${s.r}"/>`+ogT(s.l, px, ogY0(ry, s.l.length, F2), F2, 'og-t'); sx+=2*s.r+GAP; }); });
+    l3+=`<circle class="og-f ${kc}" cx="${R2(bx)}" cy="${R2(y1)}" r="${o.r}"/>`+ogT(o.l, bx, ogY0(y1, o.l.length, F), F, 'og-tw');
+    x+=o.W+CG; });
+  return {w:Math.ceil(w), h:Math.ceil(h), b:l1+l2+l3+`<circle class="og-hub" cx="${R2(cx)}" cy="${y0}" r="${rT}"/>`+ogT(tl, cx, ogY0(y0, tl.length, 17), 17, 'og-hubt')};
+}
+function ogArbre(D){ // l'arbre : la leçon en haut, une colonne par objectif, ses points empilés dessous
+  const F=14, F2=12, PAD=26, CG=26, VG=12, LH=1.25;
+  const cw = (l, fs) => Math.ceil(ogWide(l)*fs*.58)+26, ch = (l, fs) => Math.ceil(l.length*fs*LH)+18;
+  const tl=ogWrap(D.t, 34), tw=cw(tl, 17), th=ch(tl, 17);
+  const B=D.it.map(x=>{ const l=ogWrap(x.t, 18), sat=(x.c||[]).map(s=>{ const sl=ogWrap(s, 20); return {l:sl, w:cw(sl, F2), h:ch(sl, F2)}; });
+    const W=Math.max(cw(l, F), sat.length?Math.max.apply(null, sat.map(s=>s.w)):0);
+    return {l, h:ch(l, F), sat, W}; });
+  const tot=B.reduce((s,o)=>s+o.W+CG, 0)-CG, w=Math.max(tot, tw)+2*PAD;
+  const hb=Math.max.apply(null, B.map(o=>o.h));
+  const y0=PAD, y1=y0+th+56, bus=y1-28, cx=w/2;
+  let hmax=0, l1=ogLn(cx, y0+th, cx, bus), l2='';
+  let x=(w-tot)/2;
+  B.forEach((o,i)=>{ const bx=x+o.W/2, kc='og-k'+(i%8);
+    l1+=ogLn(bx, bus, bx, y1)+ogLn(Math.min(cx,bx), bus, Math.max(cx,bx), bus);
+    l2+=ogBox(bx-o.W/2, y1, o.W, o.h, 'og-f '+kc)+ogT(o.l, bx, R2(y1+o.h/2-(o.l.length-1)*F*LH/2+F*.34), F, 'og-tw');
+    let y=y1+o.h, rail=bx-o.W/2+16;
+    o.sat.forEach(s=>{ const ty=y+VG;
+      l1+=ogLn(rail, y, rail, ty+s.h/2)+ogLn(rail, ty+s.h/2, bx-o.W/2+26, ty+s.h/2);
+      l2+=ogBox(bx-o.W/2+26, ty, o.W-26, s.h, 'og-sat '+kc)+`<text class="og-tl" x="${R2(bx-o.W/2+38)}" y="${R2(ty+s.h/2-(s.l.length-1)*F2*LH/2+F2*.34)}" font-size="${F2}">`+
+        s.l.map((q,j)=>`<tspan x="${R2(bx-o.W/2+38)}"${j?` dy="${R2(F2*LH)}"`:''}>${esc(q)}</tspan>`).join('')+`</text>`;
+      y=ty+s.h; });
+    hmax=Math.max(hmax, y); x+=o.W+CG; });
+  return {w:Math.ceil(w), h:Math.ceil(Math.max(hmax, y1+hb)+PAD), b:l1+l2+ogBox(cx-tw/2, y0, tw, th, 'og-hub', 12)+ogT(tl, cx, R2(y0+th/2-(tl.length-1)*17*LH/2+17*.34), 17, 'og-hubt')};
+}
+function ogMoulinet(D){ // le moulinet : des flèches qui convergent vers la leçon, leurs points écrits à côté
+  const F=15, F2=11.5, n=D.it.length, st=2*Math.PI/n;
+  const tl=ogWrap(D.t, 14), R0=Math.max(58, ogR(tl, 17));
+  const B=D.it.map(x=>{ const l=ogWrap(x.t, 16), c=(x.c||[]).map(s=>ogWrap(s, 26));
+    const H=l.length*F*1.25+c.reduce((s,q)=>s+q.length*F2*1.25+5, 0);
+    const W=Math.max.apply(null, [ogWide(l)*F*.58].concat(c.map(q=>ogWide(q)*F2*.58)));
+    return {l, c, H, W}; });
+  const Hm=Math.max.apply(null, B.map(o=>o.H)), ri=R0+20;
+  const ro=Math.max(ri+120, ri+34*Math.max.apply(null, B.map(o=>o.l.length)), n>2?n*(Hm+16)/(2*Math.PI)-26:0);
+  const half=Math.min(st*.42, .55);
+  let b1='', b2='', mnx=-ro, mxx=ro, mny=-ro, mxy=ro;
+  B.forEach((o,i)=>{ const a=-Math.PI/2+i*st, kc='og-k'+(i%8), P=(r,d)=>ogP(0,0,r,a+d);
+    const p=[P(ri,0), P(ri+(ro-ri)*.45, half*.76), P(ro, half), P(ro*.93, 0), P(ro, -half), P(ri+(ro-ri)*.45, -half*.76)];
+    b1+=`<polygon class="og-f ${kc}" points="${p.map(q=>R2(q[0])+','+R2(q[1])).join(' ')}"/>`;
+    const lp=ogP(0,0,ro+20,a), co=Math.cos(a), an=co>.25?'start':co<-.25?'end':'middle';
+    const pxs=p.map(q=>q[0]), ax=an==='start'?Math.max.apply(null,pxs)+16:an==='end'?Math.min.apply(null,pxs)-16:lp[0];
+    const x0=an==='start'?ax:an==='end'?ax-o.W:ax-o.W/2;
+    const yT=an!=='middle'?lp[1]-o.H/2:(Math.sin(a)<0?lp[1]-o.H-6:lp[1]+6);
+    let y=yT+F*.95;
+    [{t:o.l, fs:F, c:'og-h'}].concat(o.c.map(q=>({t:q, fs:F2, c:'og-s'}))).forEach(L=>{
+      b2+=`<text class="og-lab ${L.c}" x="${R2(ax)}" y="${R2(y)}" font-size="${L.fs}" text-anchor="${an}">`+
+        L.t.map((q,j)=>`<tspan x="${R2(ax)}"${j?` dy="${R2(L.fs*1.25)}"`:''}>${esc(q)}</tspan>`).join('')+`</text>`;
+      y+=L.t.length*L.fs*1.25+5; });
+    mnx=Math.min(mnx, x0); mxx=Math.max(mxx, x0+o.W); mny=Math.min(mny, yT); mxy=Math.max(mxy, yT+o.H); });
+  const PAD=26, w=Math.ceil(mxx-mnx+2*PAD), h=Math.ceil(mxy-mny+2*PAD);
+  const hub=`<circle class="og-hub" cx="0" cy="0" r="${R0}"/>`+ogT(tl, 0, ogY0(0, tl.length, 17), 17, 'og-hubt');
+  return {w, h, b:`<g transform="translate(${R2(PAD-mnx)},${R2(PAD-mny)})">${b1+hub+b2}</g>`};
+}
+function ogSvg(id, L, m){ // la leçon dessinée, dans la forme choisie
+  const D=ogData(id, L, m), f=ogShape();
+  const r=(f==='anneaux'?ogAnneaux:f==='pyramide'?ogPyramide:f==='arbre'?ogArbre:f==='moulinet'?ogMoulinet:ogRayon)(D);
+  return `<svg class="og-svg" width="${r.w}" height="${r.h}" viewBox="0 0 ${r.w} ${r.h}" role="img" aria-label="Organigramme de la leçon, forme ${esc(OG_SHAPES[f])}">${r.b}</svg>`;
+}
 // ---------- Mes examens : une date par matière, « suis-je dans les temps », plan express ----------
 const RUSH_SOON = 10; // jours : en dessous, l'appli passe en mode dernier moment
 const exdAll = () => (S.prefs.exd && typeof S.prefs.exd==='object') ? S.prefs.exd : (S.prefs.exd={});
@@ -10908,7 +11077,7 @@ function meOffHTML(){
    <p class="small muted" style="margin:0">Tes cartes, tes notes et ta progression sont déjà sur ton téléphone : elles marchent sans connexion.</p>
    ${stLineHTML()}</div>`;
 }
-const WARM_V='15'; // à monter seulement quand les paquets de QCM du cours changent
+const WARM_V='16'; // à monter seulement quand les paquets de QCM du cours changent
 // Les QCM de tes matières arrivent tout seuls, une fois, dès qu'il y a du réseau : sinon une leçon
 // ouverte hors connexion n'en montre aucun. Environ 300 Ko pour un semestre, et c'est gardé ensuite.
 async function offWarm(){
@@ -11446,7 +11615,7 @@ function exdSheet(){
 }
 
 // ---------- L'organigramme en vue lecture : un objectif à la fois, de haut en bas, rien à zoomer ----------
-const orgMode = () => S.prefs.orgMode==='carte'?'carte':'lire';
+const orgMode = () => S.prefs.orgMode==='carte'?'carte':S.prefs.orgMode==='dessin'?'dessin':'lire';
 const rdQ = () => !!UI.orgQ; // « Me tester » : les réponses sont voilées, une touche les montre
 const qvI = (inner, on) => on&&rdQ()?`<span class="rd-qv" data-act="rd-rev" role="button" tabindex="0" aria-label="Caché : toucher pour voir">${inner}</span>`:inner;
 const qvB = (inner, on) => on&&rdQ()?`<div class="rd-qv" data-act="rd-rev" role="button" tabindex="0" aria-label="Caché : toucher pour voir">${inner}</div>`:inner;
@@ -11546,13 +11715,23 @@ function orgSheet(){ // toute la leçon en carte mentale : rien n'est coupé, on
   const O=chapObjs(id), L=O.list, n=L.length;
   const MO=orgMode();
   const head=`<div class="stack" style="gap:4px"><p class="eyebrow">${esc(SUBS[c.sub]?SUBS[c.sub].name:'')}</p><h2 style="margin:0">${esc(c.title)}</h2>
-    <p class="small muted no-print" style="margin:0">${MO==='lire'?"Un objectif à la fois : son essentiel, puis son organigramme, déroulés de haut en bas. Rien à zoomer.":"Toute la leçon sur une carte : chaque objectif, son essentiel, puis son organigramme. Touche une case pour replier ou déplier sa branche ; zoome avec deux doigts ou les boutons."}</p>
-    <div class="seg" role="group" aria-label="Affichage de l’organigramme" style="margin-top:6px"><button data-act="org-mode" data-v="lire" aria-pressed="${MO==='lire'}">Lecture</button><button data-act="org-mode" data-v="carte" aria-pressed="${MO==='carte'}">Carte</button></div></div>`;
+    <p class="small muted no-print" style="margin:0">${MO==='lire'?"Un objectif à la fois : son essentiel, puis son organigramme, déroulés de haut en bas. Rien à zoomer.":MO==='dessin'?"Toute la leçon en une image. Choisis la forme, zoome à deux doigts.":"Toute la leçon sur une carte : chaque objectif, son essentiel, puis son organigramme. Touche une case pour replier ou déplier sa branche ; zoome avec deux doigts ou les boutons."}</p>
+    <div class="seg" role="group" aria-label="Affichage de l’organigramme" style="margin-top:6px"><button data-act="org-mode" data-v="lire" aria-pressed="${MO==='lire'}">Lecture</button><button data-act="org-mode" data-v="carte" aria-pressed="${MO==='carte'}">Carte</button><button data-act="org-mode" data-v="dessin" aria-pressed="${MO==='dessin'}">Dessin</button></div></div>`;
   if(!n) return top+head.replace(/<div class="seg"[\s\S]*?<\/div>/, '')+`<section class="panel stack"><p style="margin:0">L'organigramme se fait à partir des objectifs de la leçon : ils ne sont pas encore relevés. Dans « Objectifs traités », Claude les relève dans ton cours.</p><button class="btn btn-primary" data-act="mq-open" data-id="${id}">Objectifs traités</button></section><button class="btn btn-ghost" data-act="sheet-back">Fermer</button>`;
   if(!UI.mm||UI.mm.id!==id){ UI.mm={id, x:new Set()}; if(L.length>2 && (!UI.pn||UI.pn.id!==id||UI.pn.focus==null)) L.forEach((t,i)=>UI.mm.x.add('0.'+i)); } // la carte s'ouvre pliée sur les objectifs : lisible sans zoomer, on déplie celui qu'on veut
   if(UI.orgOf!==id){ UI.orgOf=id; UI.orgI=0; }
   const M=otMap(id, L);
   if(MO==='lire') return top+head+rdBody(id, L, M)+`<div class="row"><button class="btn btn-soft" style="flex:1" data-act="mq-open" data-id="${id}">Objectifs traités</button><button class="btn btn-ghost" style="flex:1" data-act="sheet-back">Fermer</button></div>`;
+  if(MO==='dessin'){ const f=ogShape(), miss=M.filter(x=>!x.length).length;
+    return top+head+`<div class="chips og-forms" role="group" aria-label="Forme du dessin">${Object.keys(OG_SHAPES).map(k=>`<button class="chip" data-act="og-form" data-v="${k}" aria-pressed="${f===k}">${esc(OG_SHAPES[k])}</button>`).join('')}</div>
+    <div class="pn-bar" id="pnBar" role="group" aria-label="Zoom du dessin">
+      <button class="btn btn-soft pn-zb" data-act="pn-zoom" data-z="-1" aria-label="Dézoomer">−</button>
+      <button class="btn btn-soft pn-pct" id="pnPct" data-act="pn-zoom" data-z="1:1" aria-label="Taille réelle">100&nbsp;%</button>
+      <button class="btn btn-soft pn-zb" data-act="pn-zoom" data-z="1" aria-label="Zoomer">+</button>
+      <button class="btn btn-soft" data-act="pn-zoom" data-z="0">Tout voir</button></div>
+    <div class="pn-vp" id="pnVp" data-id="${id}|${f}"><div class="pn-sz" id="pnSz"><div class="pn" id="pnP">${ogSvg(id, L, M)}</div></div></div>
+    ${miss?`<p class="small muted" style="margin:0">${miss>1?miss+' objectifs ne sont pas encore traités':"1 objectif n'est pas encore traité"} : ${miss>1?'leurs points viendront':'ses points viendront'} sur le dessin une fois ${miss>1?'traités':'traité'}.</p>`:''}
+    <div class="row"><button class="btn btn-soft" style="flex:1" data-act="mq-open" data-id="${id}">Objectifs traités</button><button class="btn btn-ghost" style="flex:1" data-act="sheet-back">Fermer</button></div>`; }
   const m=M, miss=m.filter(x=>!x.length).length, P=UI.pn&&UI.pn.id===id&&UI.pn.s?UI.pn:null, fo=L.some((t,i)=>UI.mm.x.has('0.'+i));
   return top+head+`<div class="pn-bar" id="pnBar" role="group" aria-label="Zoom de la carte">
       <button class="btn btn-soft pn-zb" data-act="pn-zoom" data-z="-1" aria-label="Dézoomer">−</button>
@@ -11565,7 +11744,7 @@ function orgSheet(){ // toute la leçon en carte mentale : rien n'est coupé, on
     <div class="row"><button class="btn btn-soft" style="flex:1" data-act="mq-open" data-id="${id}">Objectifs traités</button><button class="btn btn-ghost" style="flex:1" data-act="sheet-back">Fermer</button></div>`;
 }
 // La carte se zoome : deux doigts, Ctrl + molette, ou les boutons ; à la souris, on la fait glisser
-const PN_MIN=.15, PN_MAX=2.5;
+const PN_MIN=.08, PN_MAX=2.5;
 const pnEls = () => { const vp=$('#pnVp'), sz=vp&&$('#pnSz'), p=vp&&$('#pnP'); return p&&sz?{vp, sz, p}:null; };
 const pnFit = e => Math.max(PN_MIN, Math.min(1, (e.vp.clientWidth-2)/Math.max(1, e.p.offsetWidth)));
 const pnTop = () => { const b=$('#pnBar'), lt=$('#sheetIn>.layer-top'); return (lt?lt.offsetHeight:0)+(b?b.offsetHeight:0); };
