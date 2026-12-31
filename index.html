@@ -2895,7 +2895,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 175; // à changer avec VERSION dans sw.js
+const APP_VER = 176; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -6933,7 +6933,7 @@ function modSheet(){
   return h;
 }
 // ---------- Cartes prêtes : faites à partir des objectifs des cours de la promo ----------
-const READY=/*READY*/{"biochim-1":18,"biochim-2":12,"biochim-3":18,"biochim-4":15,"biochim-5":11,"biochim-7":16,"bota-1":34,"bota-2":28,"bota-3":27,"bota-4":24,"bota-5":29,"cardio-1":23,"cardio-10":16,"cardio-11":13,"cardio-12":15,"cardio-2":26,"cardio-3":19,"cardio-4":20,"cardio-5":19,"cardio-6":13,"cardio-7":20,"cardio-8":13,"cardio-9":16,"dig-1":22,"dig-2":26,"dig-3":21,"dig-4":19,"dig-5":16,"dig-6":14,"dig-7":27,"endoc-1":24,"endoc-2":21,"endoc-3":27,"endoc-4":19,"endoc-5":4,"endoc-6":27,"endoc-7":10,"endoc-8":5,"gen-1":23,"gen-2":17,"gen-3":14,"gen-5":18,"gen-6":13,"hemato-1":4,"hemato-11":22,"hemato-12":16,"hemato-13":13,"hemato-15":17,"hemato-17":22,"hemato-2":16,"hemato-3":15,"hemato-4":22,"hemato-6":13,"hemato-7":13,"hemato-9":18,"hemsemio-1":21,"hemsemio-2":23,"hemsemio-3":19,"immuno-1":30,"immuno-2":18,"immuno-3":14,"immuno-4":13,"immuno-5":15,"immuno-6":15,"myco-1":22,"myco-10":23,"myco-11":23,"myco-12":20,"myco-13":10,"myco-14":10,"myco-2":14,"myco-3":9,"myco-4":13,"myco-5":22,"myco-6":29,"myco-7":12,"myco-8":9,"myco-9":11,"nephro-1":24,"nephro-2":17,"nephro-3":29,"nephro-4":26,"nephro-5":33,"nephro-6":19,"nephro-7":14,"nephro-8":16,"nephro-9":16,"neuro-1":17,"neuro-2":16,"neuro-3":23,"neuro-4":14,"neuro-5":22,"neuro-6":16,"neuro-7":19,"neuro-9":18,"parasito-1":46,"parasito-10":43,"parasito-11":30,"parasito-12":30,"parasito-13":13,"parasito-14":12,"parasito-15":15,"parasito-16":10,"parasito-17":11,"parasito-18":14,"parasito-19":44,"parasito-2":51,"parasito-20":14,"parasito-21":18,"parasito-22":42,"parasito-23":36,"parasito-3":14,"parasito-4":15,"parasito-5":89,"parasito-6":46,"parasito-7":24,"parasito-8":11,"parasito-9":12,"pharmaco-1":16,"pharmaco-10":11,"pharmaco-2":14,"pharmaco-3":17,"pharmaco-4":15,"pharmaco-5":15,"pharmaco-6":10,"pharmaco-7":14,"rhumato-2":79,"rhumato-3":23}/*/READY*/;
+const READY=/*READY*/{"biochim-1":18,"biochim-2":12,"biochim-3":18,"biochim-4":15,"biochim-5":11,"biochim-7":16,"bota-1":34,"bota-2":28,"bota-3":27,"bota-4":24,"bota-5":29,"cardio-1":23,"cardio-10":16,"cardio-11":13,"cardio-12":15,"cardio-2":26,"cardio-3":19,"cardio-4":20,"cardio-5":19,"cardio-6":13,"cardio-7":20,"cardio-8":13,"cardio-9":16,"dig-1":22,"dig-2":26,"dig-3":21,"dig-4":19,"dig-5":16,"dig-6":14,"dig-7":27,"endoc-1":24,"endoc-2":21,"endoc-3":27,"endoc-4":19,"endoc-5":4,"endoc-6":27,"endoc-7":10,"endoc-8":5,"gen-1":23,"gen-2":17,"gen-3":14,"gen-5":18,"gen-6":13,"hemato-1":4,"hemato-11":22,"hemato-12":16,"hemato-13":13,"hemato-15":17,"hemato-17":22,"hemato-2":16,"hemato-3":15,"hemato-4":22,"hemato-6":13,"hemato-7":13,"hemato-9":18,"hemsemio-1":21,"hemsemio-2":23,"hemsemio-3":19,"immuno-1":30,"immuno-2":18,"immuno-3":14,"immuno-4":13,"immuno-5":15,"immuno-6":15,"myco-1":22,"myco-10":23,"myco-11":23,"myco-12":20,"myco-13":10,"myco-14":10,"myco-2":14,"myco-3":9,"myco-4":13,"myco-5":22,"myco-6":29,"myco-7":12,"myco-8":9,"myco-9":11,"nephro-1":24,"nephro-2":17,"nephro-3":29,"nephro-4":26,"nephro-5":33,"nephro-6":19,"nephro-7":14,"nephro-8":16,"nephro-9":16,"neuro-1":17,"neuro-2":16,"neuro-3":23,"neuro-4":14,"neuro-5":22,"neuro-6":16,"neuro-7":19,"neuro-9":18,"parasito-1":46,"parasito-10":43,"parasito-11":30,"parasito-12":30,"parasito-13":41,"parasito-14":35,"parasito-15":45,"parasito-16":33,"parasito-17":11,"parasito-18":14,"parasito-19":44,"parasito-2":51,"parasito-20":14,"parasito-21":18,"parasito-22":42,"parasito-23":36,"parasito-3":14,"parasito-4":15,"parasito-5":89,"parasito-6":46,"parasito-7":24,"parasito-8":11,"parasito-9":12,"pharmaco-1":16,"pharmaco-10":11,"pharmaco-2":14,"pharmaco-3":17,"pharmaco-4":15,"pharmaco-5":15,"pharmaco-6":10,"pharmaco-7":14,"rhumato-2":79,"rhumato-3":23}/*/READY*/;
 const READY_DATA={};
 async function readyLoad(chap){ if(READY_DATA[chap]) return READY_DATA[chap]; const r=await fetch('cours/cartes/'+chap+'.json'); if(!r.ok) throw new Error('http'); return READY_DATA[chap]=await r.json(); }
 const readyHas = chap => Object.values(S.cards).some(c=>c.ready===chap);
@@ -10908,7 +10908,7 @@ function meOffHTML(){
    <p class="small muted" style="margin:0">Tes cartes, tes notes et ta progression sont déjà sur ton téléphone : elles marchent sans connexion.</p>
    ${stLineHTML()}</div>`;
 }
-const WARM_V='8'; // à monter seulement quand les paquets de QCM du cours changent
+const WARM_V='9'; // à monter seulement quand les paquets de QCM du cours changent
 // Les QCM de tes matières arrivent tout seuls, une fois, dès qu'il y a du réseau : sinon une leçon
 // ouverte hors connexion n'en montre aucun. Environ 300 Ko pour un semestre, et c'est gardé ensuite.
 async function offWarm(){

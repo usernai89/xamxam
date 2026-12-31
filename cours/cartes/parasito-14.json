@@ -1,1 +1,654 @@
-{"chap": "parasito-14", "src": "Loaose", "obj": ["Définir la loaose et décrire la morphologie de la microfilaire de Loa loa", "Décrire le cycle biologique de Loa loa", "Décrire les étapes du diagnostic parasitologique de la loaose", "Citer deux molécules avec leurs indications et deux moyens de prévention"], "cards": [["m", "La loaose :", ["est une filariose", "due au nématode vivipare Loa loa", "l'adulte vit dans le tissu sous-cutané", "la microfilaire est sanguine, à périodicité diurne", "est due à un cestode"], [0, 1, 2, 3], "Loa loa : le ver sous la peau et sous la conjonctive.", "Définis la loaose."], ["m", "La microfilaire de Loa loa :", ["mesure 250 à 300 µm", "elle a une gaine", "espace céphalique court", "gros noyaux somatiques qui se chevauchent jusqu'à l'extrémité caudale", "elle est sans gaine"], [0, 1, 2, 3], "Avec gaine, noyaux jusqu'au bout de la queue.", "Décris la microfilaire de Loa loa."], ["m", "Le vecteur de la loaose :", ["le Chrysops, un taon", "diptère de 1 à 1,5 cm", "des zones forestières proches de l'eau", "il pique le jour, et seule la femelle est hématophage", "la simulie"], [0, 1, 2, 3], "Le Chrysops pique le jour : d'où la périodicité diurne.", "Décris le vecteur de la loaose."], ["m", "Le cycle de Loa loa :", ["c'est un cycle dixène", "le Chrysops ingère les microfilaires sanguines", "elles deviennent larves L3 en 8 à 12 jours", "inoculées à l'homme, elles deviennent adultes sous la peau", "l'homme est le seul hôte"], [0, 1, 2, 3], "Homme et Chrysops.", "Décris le cycle de Loa loa."], ["m", "Les manifestations cliniques de la loaose :", ["l'œdème de Calabar, œdème allergique fugace et migrateur", "le passage du ver sous la conjonctive", "avec larmoiement et photophobie", "le prurit et la reptation sous-cutanée", "l'éléphantiasis des membres"], [0, 1, 2, 3], "Calabar et le ver dans l'œil.", "Cite les manifestations cliniques de la loaose."], ["m", "Le diagnostic parasitologique de la loaose :", ["prélèvement de sang dans la journée, vers midi", "examen à l'état frais", "goutte épaisse calibrée colorée au Giemsa", "elle permet d'identifier et de compter les microfilaires", "prélèvement nocturne"], [0, 1, 2, 3], "De jour : la microfilarémie est diurne.", "Comment fait-on le diagnostic parasitologique de la loaose ?"], ["m", "La loaose occulte :", ["est une loaose symptomatique sans microfilarémie", "le diagnostic est sérologique : ELISA, IFI, Western blot", "l'éosinophilie y est élevée", "elle ne doit pas faire écarter le diagnostic", "elle s'affirme sur la goutte épaisse"], [0, 1, 2, 3], "Sérologie et éosinophilie quand le sang est négatif.", "Qu'est-ce que la loaose occulte et comment la diagnostiquer ?"], ["m", "Le principal danger du traitement de la loaose :", ["l'encéphalite filarienne post-thérapeutique", "par lyse massive des microfilaires", "surtout si la microfilarémie est élevée", "d'où la nécessité de compter les microfilaires avant de traiter", "une insuffisance rénale aiguë"], [0, 1, 2, 3], "Compter avant de traiter.", "Quel est le principal danger du traitement de la loaose ?"], ["m", "Le traitement de la loaose :", ["la diéthylcarbamazine, macro- et microfilaricide", "à doses très progressives, avec des corticoïdes", "l'ivermectine 200 µg/kg, microfilaricide", "le traitement se fait sous surveillance", "la quinine"], [0, 1, 2, 3], "DEC progressive, ou ivermectine.", "Cite deux molécules du traitement de la loaose et leurs indications."], ["m", "L'extraction du ver adulte dans l'œil :", ["elle se fait chirurgicalement", "sous collyre anesthésique", "lors du passage du ver sous la conjonctive", "c'est un geste simple et rapide", "elle est impossible"], [0, 1, 2, 3], "On saisit le ver pendant son passage.", "Comment extrait-on un ver adulte de Loa loa de l'œil ?"], ["m", "La prévention de la loaose :", ["le port de vêtements longs, car les piqûres sont diurnes", "la chimioprophylaxie individuelle", "DEC hebdomadaire ou ivermectine", "la lutte contre les gîtes des Chrysops", "la moustiquaire imprégnée la nuit"], [0, 1, 2, 3], "Le Chrysops pique le jour : la moustiquaire ne suffit pas.", "Cite deux moyens de prévention de la loaose."], ["m", "Évaluer la loaose avant les distributions de masse d'ivermectine :", ["dans les zones de co-endémie onchocercose-loaose", "l'ivermectine peut déclencher une encéphalite", "chez les sujets très fortement microfilarémiques", "d'où une cartographie préalable de la loaose", "l'ivermectine est sans risque dans ces zones"], [0, 1, 2, 3], "La co-endémie impose la prudence.", "Pourquoi évaluer la loaose avant les distributions de masse d'ivermectine ?"]]}
+{
+ "chap": "parasito-14",
+ "src": "Loaose · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 15 : loaose",
+ "obj": [
+  "Définir la loaose et décrire la morphologie de la microfilaire de Loa loa",
+  "Décrire le cycle biologique de Loa loa",
+  "Décrire les étapes du diagnostic parasitologique de la loaose",
+  "Citer deux molécules avec leurs indications et deux moyens de prévention"
+ ],
+ "cards": [
+  [
+   "m",
+   "La loaose :",
+   [
+    "est une filariose",
+    "due au nématode vivipare Loa loa",
+    "l'adulte vit dans le tissu sous-cutané",
+    "la microfilaire est sanguine, à périodicité diurne",
+    "est due à un cestode"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Loa loa : le ver sous la peau et sous la conjonctive.",
+   "Définis la loaose."
+  ],
+  [
+   "m",
+   "La microfilaire de Loa loa :",
+   [
+    "mesure 250 à 300 µm",
+    "elle a une gaine",
+    "espace céphalique court",
+    "gros noyaux somatiques qui se chevauchent jusqu'à l'extrémité caudale",
+    "elle est sans gaine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Avec gaine, noyaux jusqu'au bout de la queue.",
+   "Décris la microfilaire de Loa loa."
+  ],
+  [
+   "m",
+   "Le vecteur de la loaose :",
+   [
+    "le Chrysops, un taon",
+    "diptère de 1 à 1,5 cm",
+    "des zones forestières proches de l'eau",
+    "il pique le jour, et seule la femelle est hématophage",
+    "la simulie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le Chrysops pique le jour : d'où la périodicité diurne.",
+   "Décris le vecteur de la loaose."
+  ],
+  [
+   "m",
+   "Le cycle de Loa loa :",
+   [
+    "c'est un cycle dixène",
+    "le Chrysops ingère les microfilaires sanguines",
+    "elles deviennent larves L3 en 8 à 12 jours",
+    "inoculées à l'homme, elles deviennent adultes sous la peau",
+    "l'homme est le seul hôte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Homme et Chrysops.",
+   "Décris le cycle de Loa loa."
+  ],
+  [
+   "m",
+   "Les manifestations cliniques de la loaose :",
+   [
+    "l'œdème de Calabar, œdème allergique fugace et migrateur",
+    "le passage du ver sous la conjonctive",
+    "avec larmoiement et photophobie",
+    "le prurit et la reptation sous-cutanée",
+    "l'éléphantiasis des membres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Calabar et le ver dans l'œil.",
+   "Cite les manifestations cliniques de la loaose."
+  ],
+  [
+   "m",
+   "Le diagnostic parasitologique de la loaose :",
+   [
+    "prélèvement de sang dans la journée, vers midi",
+    "examen à l'état frais",
+    "goutte épaisse calibrée colorée au Giemsa",
+    "elle permet d'identifier et de compter les microfilaires",
+    "prélèvement nocturne"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "De jour : la microfilarémie est diurne.",
+   "Comment fait-on le diagnostic parasitologique de la loaose ?"
+  ],
+  [
+   "m",
+   "La loaose occulte :",
+   [
+    "est une loaose symptomatique sans microfilarémie",
+    "le diagnostic est sérologique : ELISA, IFI, Western blot",
+    "l'éosinophilie y est élevée",
+    "elle ne doit pas faire écarter le diagnostic",
+    "elle s'affirme sur la goutte épaisse"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sérologie et éosinophilie quand le sang est négatif.",
+   "Qu'est-ce que la loaose occulte et comment la diagnostiquer ?"
+  ],
+  [
+   "m",
+   "Le principal danger du traitement de la loaose :",
+   [
+    "l'encéphalite filarienne post-thérapeutique",
+    "par lyse massive des microfilaires",
+    "surtout si la microfilarémie est élevée",
+    "d'où la nécessité de compter les microfilaires avant de traiter",
+    "une insuffisance rénale aiguë"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Compter avant de traiter.",
+   "Quel est le principal danger du traitement de la loaose ?"
+  ],
+  [
+   "m",
+   "Le traitement de la loaose :",
+   [
+    "la diéthylcarbamazine, macro- et microfilaricide",
+    "à doses très progressives, avec des corticoïdes",
+    "l'ivermectine 200 µg/kg, microfilaricide",
+    "le traitement se fait sous surveillance",
+    "la quinine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "DEC progressive, ou ivermectine.",
+   "Cite deux molécules du traitement de la loaose et leurs indications."
+  ],
+  [
+   "m",
+   "L'extraction du ver adulte dans l'œil :",
+   [
+    "elle se fait chirurgicalement",
+    "sous collyre anesthésique",
+    "lors du passage du ver sous la conjonctive",
+    "c'est un geste simple et rapide",
+    "elle est impossible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On saisit le ver pendant son passage.",
+   "Comment extrait-on un ver adulte de Loa loa de l'œil ?"
+  ],
+  [
+   "m",
+   "La prévention de la loaose :",
+   [
+    "le port de vêtements longs, car les piqûres sont diurnes",
+    "la chimioprophylaxie individuelle",
+    "DEC hebdomadaire ou ivermectine",
+    "la lutte contre les gîtes des Chrysops",
+    "la moustiquaire imprégnée la nuit"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le Chrysops pique le jour : la moustiquaire ne suffit pas.",
+   "Cite deux moyens de prévention de la loaose."
+  ],
+  [
+   "m",
+   "Évaluer la loaose avant les distributions de masse d'ivermectine :",
+   [
+    "dans les zones de co-endémie onchocercose-loaose",
+    "l'ivermectine peut déclencher une encéphalite",
+    "chez les sujets très fortement microfilarémiques",
+    "d'où une cartographie préalable de la loaose",
+    "l'ivermectine est sans risque dans ces zones"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La co-endémie impose la prudence.",
+   "Pourquoi évaluer la loaose avant les distributions de masse d'ivermectine ?"
+  ],
+  [
+   "m",
+   "La loaose, définition :",
+   [
+    "c'est une helminthose africaine",
+    "elle est sous-cutanée par les adultes et sanguicole par les embryons",
+    "elle est due à une filaire strictement humaine, Loa loa",
+    "elle est transmise par des insectes du genre Chrysops",
+    "elle est transmise par un moustique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Sous-cutanée pour les adultes, sanguicole pour les microfilaires : c'est la clé de son diagnostic et de sa clinique."
+  ],
+  [
+   "m",
+   "La répartition de la loaose :",
+   [
+    "elle est strictement limitée au bloc forestier de l'Afrique centrale et occidentale",
+    "elle s'étend aussi à la savane du Sud-Soudan",
+    "le nombre d'individus microfilarémiques est estimé entre 3 et 13 millions",
+    "sa zone va du sud-est du Bénin à l'Angola, sans atteindre la côte orientale",
+    "elle est cosmopolite"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Forte prévalence au Gabon, au Cameroun, au Congo, en Guinée équatoriale, au sud du Nigeria."
+  ],
+  [
+   "m",
+   "La prévalence de la loaose en zone d'endémie :",
+   [
+    "la prévalence des porteurs de microfilaires dépasse rarement 35 % de la population",
+    "elle augmente jusqu'à un âge moyen de 20 ans puis reste stable",
+    "ce sont les mêmes individus qui restent microfilarémiques",
+    "le taux d'infection oscille entre 3 et 35 % de la population",
+    "la prévalence atteint 90 %"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On évalue à 20 millions le nombre de personnes atteintes."
+  ],
+  [
+   "m",
+   "La gravité de la loaose :",
+   [
+    "elle est grave par les complications de la thérapeutique chez les patients à microfilarémie élevée",
+    "les complications sont viscérales : néphropathies, cardiomyopathies, rétinopathies",
+    "des méningites et des hémorragies oculaires peuvent survenir en cas de microfilarémie très élevée",
+    "de rares cas de lymphœdèmes et de lymphadénites ont été rapportés",
+    "c'est le parasite lui-même qui tue toujours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est le traitement, chez un sujet très chargé, qui fait courir le plus grand risque : d'où la numération obligatoire avant de traiter."
+  ],
+  [
+   "m",
+   "Taxonomie de Loa loa :",
+   [
+    "c'est une filaire vivipare localisée dans le tissu sous-cutané",
+    "classe des Secernentea",
+    "super-famille des Filarioidea",
+    "famille des Loaidae",
+    "famille des Onchocercidae"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Genre Loa, espèce Loa loa : une seule espèce, strictement humaine."
+  ],
+  [
+   "m",
+   "La macrofilaire de Loa loa :",
+   [
+    "c'est un ver rond, filiforme, blanc, opalescent et transparent",
+    "le mâle mesure 3 à 3,5 cm sur 0,4 mm, la femelle 5 à 7 cm sur 0,5 mm",
+    "l'extrémité caudale du mâle est recourbée, celle de la femelle arrondie",
+    "la durée de vie des adultes est de 15 ans en moyenne",
+    "le mâle est plus grand que la femelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La femelle, vivipare, pond 10 000 embryons par jour."
+  ],
+  [
+   "m",
+   "La microfilaire de Loa loa, caractères morphologiques :",
+   [
+    "mesure 250 à 300 µm de long sur 7 à 8 µm de diamètre",
+    "elle est pourvue d'une gaine, qui est l'enveloppe ovulaire",
+    "son extrémité céphalique est arrondie et son extrémité caudale effilée et mousse",
+    "ses gros noyaux somatiques ovoïdes remplissent le corps jusqu'à l'extrémité postérieure",
+    "elle est dépourvue de gaine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les noyaux jusqu'au bout de la queue : c'est ce qui la distingue de la microfilaire de W. bancrofti."
+  ],
+  [
+   "m",
+   "La périodicité de la microfilarémie dans la loaose :",
+   [
+    "les microfilaires circulent dans les vaisseaux superficiels aux heures chaudes de la journée",
+    "elles ont une périodicité diurne",
+    "leur durée de vie est de 8 à 15 jours dans la circulation sanguine",
+    "le prélèvement se fait entre 10 heures et 14 heures",
+    "la périodicité est nocturne"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Périodicité diurne, car le Chrysops pique le jour : le parasite se règle sur son vecteur."
+  ],
+  [
+   "m",
+   "Les hôtes de la loaose :",
+   [
+    "l'homme est l'hôte définitif et le principal réservoir",
+    "il héberge les adultes mâles et femelles dans le tissu sous-cutané",
+    "le gorille pourrait constituer un réservoir accessoire",
+    "le Chrysops est l'hôte intermédiaire",
+    "le chien est le réservoir principal"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un réservoir essentiellement humain, comme pour la plupart des filarioses africaines."
+  ],
+  [
+   "m",
+   "Le Chrysops, vecteur de la loaose, caractères du genre :",
+   [
+    "il appartient à la famille des Tabanidae",
+    "les deux vectrices majeures sont Chrysops silacea et Chrysops dimidiata",
+    "ce sont des diptères de 6 à 25 mm, de couleur ocre à brun clair",
+    "leurs ailes portent une large bande pigmentée brune et transversale caractéristique",
+    "c'est un Culicidae"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Chrysops zahrai et C. distinctipennis sont des vecteurs accessoires. Au repos, les ailes sont disposées en lame de ciseaux ouverts."
+  ],
+  [
+   "m",
+   "La biologie du Chrysops :",
+   [
+    "seule la femelle est hématophage, par telmophagie",
+    "elle pique pendant le jour, avec un maximum d'agressivité vers midi",
+    "elle absorbe 0,2 ml de sang pour un repas complet",
+    "le vecteur ne devient dangereux qu'au troisième repas sanguin",
+    "le mâle est aussi hématophage"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'évolution de la larve vers le stade infestant prend 10 à 12 jours, et la digestion du repas 7 à 9 jours."
+  ],
+  [
+   "m",
+   "Le biotope du Chrysops :",
+   [
+    "cette filariose prédomine en zone forestière",
+    "sa fréquence est plus élevée chez les forestiers",
+    "les plantations de caoutchouc et les bananeraies ont créé des conditions favorables au vecteur",
+    "les Chrysops sont attirés par la fumée des feux de bois",
+    "le vecteur vit en zone désertique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les œufs sont pondus par amas de 50 à 200 sur les plantes aquatiques, dans la vase et les sols marécageux."
+  ],
+  [
+   "m",
+   "Le cycle de Loa loa chez le vecteur :",
+   [
+    "le Chrysops femelle ingère les microfilaires, ou larves de stade 1, au repas sanguin",
+    "elles traversent la paroi stomacale en perdant leur gaine et gagnent la cavité générale",
+    "elles passent du stade L2 immobile au stade L3 infestant, très mobile",
+    "le stade L3 gagne les pièces buccales, le labium, du Chrysops",
+    "le cycle chez le vecteur dure plusieurs mois"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La durée du cycle chez le vecteur est de 10 à 12 jours. C'est un parasite dixène : deux hôtes sont nécessaires."
+  ],
+  [
+   "m",
+   "Le cycle de Loa loa chez l'homme :",
+   [
+    "les larves L3 s'échappent du labium à la faveur d'un repas de sang",
+    "elles pénètrent activement par la solution de continuité créée par la piqûre",
+    "elles traversent l'épiderme et deviennent adultes dans le tissu sous-cutané en 3 à 16 mois",
+    "les adultes se déplacent dans le tissu cellulaire sous-cutané, les séreuses et sous la conjonctive",
+    "les larves sont injectées directement dans le sang"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les femelles fécondées émettent des microfilaires qui gagnent la circulation par voie capillaire lymphatique."
+  ],
+  [
+   "m",
+   "Les signes subjectifs de la loaose :",
+   [
+    "un prurit au niveau du tronc, à prédominance vespérale",
+    "des céphalées",
+    "des arthralgies, en particulier des blocages articulaires de quelques minutes",
+    "l'anamnèse recherche le domicile et les séjours en zone d'endémie",
+    "un prurit matinal du cuir chevelu"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Prurit du soir, blocages articulaires brefs : des signes discrets mais évocateurs chez un sujet de zone forestière."
+  ],
+  [
+   "m",
+   "La migration visible des filaires adultes :",
+   [
+    "sous la peau, la macrofilaire réalise un tracé serpigineux à progression rapide",
+    "ce tracé disparaît en une à deux heures et donne des sensations de fourmillements",
+    "le passage sous la conjonctive est relativement fréquent",
+    "il provoque photophobie, conjonctivite, larmoiement et œdème périorbitaire",
+    "la migration est invisible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La traversée rétro-conjonctivale dure quelques minutes : c'est le moment d'extraire le ver. Il peut passer d'un œil à l'autre."
+  ],
+  [
+   "m",
+   "L'œdème de Calabar :",
+   [
+    "il s'accompagne d'un prurit important",
+    "il siège surtout au dos des mains, aux avant-bras et aux poignets, mais aussi au tronc, aux pieds et au visage",
+    "il est fugace, durant de quelques heures à plusieurs jours",
+    "il est mobile, passant d'un membre à un autre",
+    "il laisse toujours des séquelles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ses signes négatifs sont caractéristiques : pas de godet, pas de douleur, pas de changement de couleur, aucune séquelle."
+  ],
+  [
+   "m",
+   "Les complications de la loaose :",
+   [
+    "neurologiques : des encéphalites ont été attribuées à la loaose",
+    "cardiaques : une fibrose endomyocardique devant une insuffisance cardiaque droite avec éosinophilie élevée",
+    "rénales : une protéinurie après plusieurs années d'infestation",
+    "ophtalmologiques : hémorragies du vitré, choriorétinite, microfilaires dans la chambre antérieure",
+    "elle ne se complique jamais"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les complications ophtalmologiques s'observent chez les porteurs de charges microfilariennes élevées."
+  ],
+  [
+   "m",
+   "L'hémogramme dans la loaose :",
+   [
+    "il met en évidence une hyperéosinophilie",
+    "son taux relatif est élevé : 30 à 50 %, voire au-delà",
+    "en cas de filariose ancienne, l'éosinophilie peut être subnormale ou normale",
+    "elle est souvent plus élevée dans la loaose amicrofilarémique",
+    "l'éosinophilie est toujours normale"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le taux des immunoglobulines E est également élevé."
+  ],
+  [
+   "m",
+   "Les techniques de recherche des microfilaires de Loa loa :",
+   [
+    "l'examen direct porte sur 10 µl de sang entre lame et lamelle à l'objectif 10",
+    "la technique de Ho Thi Sang et Petithory, ou leucoconcentration, utilise la saponine à 2 %",
+    "le frottis sanguin et la goutte épaisse permettent aussi la mise en évidence des microfilaires",
+    "l'examen direct permet la numération, donc la charge parasitaire, avant tout microfilaricide",
+    "l'examen des selles fait le diagnostic"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La leucoconcentration permet le diagnostic des loaoses à faible microfilarémie."
+  ],
+  [
+   "m",
+   "Le diagnostic différentiel des microfilaires de Loa loa :",
+   [
+    "avec les petites microfilaires Mansonella perstans et Mansonella ozzardi",
+    "avec les grandes microfilaires Wuchereria bancrofti et Brugia malayi",
+    "il se fonde sur la présence ou l'absence de gaine",
+    "il se fonde aussi sur la morphologie et la disposition des noyaux, l'espace céphalique et l'extrémité postérieure",
+    "aucune confusion n'est possible"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Quatre éléments à vérifier au microscope : gaine, noyaux, espace céphalique, extrémité postérieure."
+  ],
+  [
+   "m",
+   "La loaose occulte, définition :",
+   [
+    "elle est définie par la présence de signes cliniques de loaose",
+    "avec une absence de microfilarémie",
+    "et la positivité des réactions immunologiques",
+    "les réactions sérologiques sont d'autant plus marquées que la microfilarémie est faible ou absente",
+    "elle n'existe pas"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'intérêt de la sérologie est limité par les réactions croisées entre nématodes, mais elle sert précisément dans ce cas."
+  ],
+  [
+   "m",
+   "La diéthylcarbamazine dans la loaose :",
+   [
+    "elle est indiquée dans les loaoses à microfilarémie inférieure à 1000 microfilaires par ml de sang",
+    "elle est indiquée aussi dans les loaoses occultes",
+    "sa posologie est de 400 mg par 24 h chez l'adulte et 6 mg/kg par 24 h chez l'enfant",
+    "la durée du traitement est de 21 jours",
+    "elle est indiquée quelle que soit la microfilarémie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La microfilarémie élevée est une contre-indication : traiter fort un sujet très chargé expose aux accidents graves."
+  ]
+ ]
+}

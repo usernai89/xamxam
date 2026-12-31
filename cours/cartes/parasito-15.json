@@ -1,1 +1,838 @@
-{"chap": "parasito-15", "src": "Filarioses lymphatiques et péritonéales", "obj": ["Définir les filarioses lymphatiques et péritonéales", "Décrire les aspects morphologiques des filaires", "Mener le diagnostic clinique et biologique", "Traiter les filarioses lymphatiques et péritonéales", "Citer 4 mesures prophylactiques"], "cards": [["m", "Les filarioses lymphatiques :", ["sont des helminthiases", "les filaires adultes vivent dans les vaisseaux et ganglions lymphatiques", "Wuchereria bancrofti", "Brugia malayi et Brugia timori", "les adultes vivent dans le derme"], [0, 1, 2, 3], "Des filaires du système lymphatique.", "Définis les filarioses lymphatiques."], ["m", "Les vecteurs des filarioses lymphatiques :", ["des moustiques Culicidés", "Culex et Anopheles", "Aedes", "Mansonia ; seules les femelles sont hématophages", "la simulie"], [0, 1, 2, 3], "Quatre genres de moustiques.", "Quels sont les vecteurs des filarioses lymphatiques ?"], ["m", "La microfilaire de Wuchereria bancrofti :", ["mesure environ 300 µm", "elle a une gaine", "espace céphalique court, petits noyaux arrondis bien séparés", "extrémité caudale sans noyau terminal", "elle est sans gaine"], [0, 1, 2, 3], "Avec gaine, queue sans noyau terminal.", "Décris la microfilaire de Wuchereria bancrofti."], ["m", "Le cycle de Wuchereria bancrofti :", ["le moustique ingère les microfilaires", "elles perdent leur gaine", "elles deviennent larves L3 dans ses muscles thoraciques en 10 à 14 jours", "inoculées à l'homme, elles gagnent les lymphatiques", "le cycle dure 24 heures chez le moustique"], [0, 1, 2, 3], "Dix à quatorze jours chez le moustique.", "Décris le cycle de Wuchereria bancrofti."], ["m", "Les manifestations aiguës de la filariose lymphatique :", ["fièvre et lymphangites récidivantes", "à évolution centrifuge", "lymphangite des membres : œdème chaud et douloureux", "avec adénopathie satellite ; aussi orchi-épididymite et funiculite", "l'éléphantiasis d'emblée"], [0, 1, 2, 3], "Lymphangite centrifuge : signe clé.", "Décris les manifestations aiguës de la filariose lymphatique."], ["m", "Les manifestations chroniques de la filariose lymphatique :", ["l'hydrocèle, récidivant après ponction", "les adénites et les varices lymphatiques", "la chylurie, urines laiteuses par fistule lympho-urinaire", "l'éléphantiasis", "la cécité"], [0, 1, 2, 3], "Hydrocèle, chylurie, éléphantiasis.", "Décris les manifestations chroniques de la filariose lymphatique."], ["m", "Le siège de l'éléphantiasis selon l'espèce :", ["bancroftose : membres inférieurs", "bancroftose : scrotum, pénis, vulve, seins", "brugiose : toujours au-dessus du genou", "brugiose : sans atteinte génitale", "brugiose : scrotum et pénis"], [0, 1, 2, 3], "Génital pour bancrofti, jamais pour brugia.", "Où siège l'éléphantiasis selon l'espèce ?"], ["m", "Le poumon éosinophile filarien :", ["est une filariose occulte", "toux nocturne et dyspnée asthmatiforme", "opacités pulmonaires", "hyperéosinophilie élevée et IgE très augmentées", "s'accompagne d'une microfilarémie massive"], [0, 1, 2, 3], "Occulte : pas de microfilaires dans le sang.", "Qu'est-ce que le poumon éosinophile filarien ?"], ["m", "Le prélèvement pour rechercher Wuchereria bancrofti :", ["la nuit, entre 22 h et minuit", "du fait de la périodicité nocturne", "vers 13 h pour les souches subpériodiques diurnes", "le moment du prélèvement conditionne le résultat", "à n'importe quelle heure"], [0, 1, 2, 3], "La nuit, sauf souches diurnes.", "Quand prélever le sang pour rechercher Wuchereria bancrofti ?"], ["m", "Les techniques de diagnostic des filarioses lymphatiques :", ["l'examen à l'état frais", "la goutte épaisse et le frottis colorés", "la concentration : saponine, filtration sur membrane", "la recherche d'antigènes circulants et la PCR", "la coproscopie"], [0, 1, 2, 3], "État frais, colorations, concentration, antigènes.", "Quelles techniques permettent le diagnostic des filarioses lymphatiques ?"], ["m", "Les caractères d'identification d'une microfilaire :", ["la présence ou non d'une gaine", "l'espace céphalique", "la forme de l'extrémité postérieure et ses noyaux", "le corps interne et la taille", "la couleur du sang"], [0, 1, 2, 3], "Gaine, céphalique, queue, noyaux.", "Quels caractères servent à identifier une microfilaire ?"], ["m", "Les médicaments des filarioses lymphatiques :", ["la diéthylcarbamazine (Notézine)", "micro- et partiellement macrofilaricide", "l'ivermectine, microfilaricide", "l'albendazole", "la quinine"], [0, 1, 2, 3], "DEC, ivermectine, albendazole.", "Quels médicaments traitent les filarioses lymphatiques ?"], ["m", "La stratégie OMS d'élimination de la filariose lymphatique :", ["l'administration massive annuelle de 2 médicaments", "albendazole + ivermectine là où existe l'onchocercose", "DEC + albendazole ailleurs", "pendant plusieurs années consécutives", "le traitement individuel des seuls malades"], [0, 1, 2, 3], "Traitement de masse annuel, bithérapie.", "Quelle est la stratégie OMS d'élimination de la filariose lymphatique ?"], ["m", "La prophylaxie des filarioses lymphatiques :", ["le traitement de masse annuel", "les moustiquaires imprégnées", "les pulvérisations intradomiciliaires", "l'assainissement des gîtes larvaires", "la vaccination"], [0, 1, 2, 3], "Masse, moustiquaires, insecticides, gîtes.", "Cite 4 mesures prophylactiques contre les filarioses lymphatiques."], ["m", "Mansonella perstans :", ["est une filaire péritonéale", "fréquente au Sénégal", "transmise par des culicoïdes", "microfilaire sans gaine, petite, à extrémité caudale arrondie", "est transmise par l'anophèle"], [0, 1, 2, 3], "Peu pathogène, mais fréquente au Sénégal.", "Qu'est-ce que Mansonella perstans ?"]]}
+{
+ "chap": "parasito-15",
+ "src": "Filarioses lymphatiques et péritonéales · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 14 : filarioses lymphatiques et péritonéales",
+ "obj": [
+  "Définir les filarioses lymphatiques et péritonéales",
+  "Décrire les aspects morphologiques des filaires",
+  "Mener le diagnostic clinique et biologique",
+  "Traiter les filarioses lymphatiques et péritonéales",
+  "Citer 4 mesures prophylactiques"
+ ],
+ "cards": [
+  [
+   "m",
+   "Les filarioses lymphatiques :",
+   [
+    "sont des helminthiases",
+    "les filaires adultes vivent dans les vaisseaux et ganglions lymphatiques",
+    "Wuchereria bancrofti",
+    "Brugia malayi et Brugia timori",
+    "les adultes vivent dans le derme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Des filaires du système lymphatique.",
+   "Définis les filarioses lymphatiques."
+  ],
+  [
+   "m",
+   "Les vecteurs des filarioses lymphatiques :",
+   [
+    "des moustiques Culicidés",
+    "Culex et Anopheles",
+    "Aedes",
+    "Mansonia ; seules les femelles sont hématophages",
+    "la simulie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Quatre genres de moustiques.",
+   "Quels sont les vecteurs des filarioses lymphatiques ?"
+  ],
+  [
+   "m",
+   "La microfilaire de Wuchereria bancrofti :",
+   [
+    "mesure environ 300 µm",
+    "elle a une gaine",
+    "espace céphalique court, petits noyaux arrondis bien séparés",
+    "extrémité caudale sans noyau terminal",
+    "elle est sans gaine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Avec gaine, queue sans noyau terminal.",
+   "Décris la microfilaire de Wuchereria bancrofti."
+  ],
+  [
+   "m",
+   "Le cycle de Wuchereria bancrofti :",
+   [
+    "le moustique ingère les microfilaires",
+    "elles perdent leur gaine",
+    "elles deviennent larves L3 dans ses muscles thoraciques en 10 à 14 jours",
+    "inoculées à l'homme, elles gagnent les lymphatiques",
+    "le cycle dure 24 heures chez le moustique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dix à quatorze jours chez le moustique.",
+   "Décris le cycle de Wuchereria bancrofti."
+  ],
+  [
+   "m",
+   "Les manifestations aiguës de la filariose lymphatique :",
+   [
+    "fièvre et lymphangites récidivantes",
+    "à évolution centrifuge",
+    "lymphangite des membres : œdème chaud et douloureux",
+    "avec adénopathie satellite ; aussi orchi-épididymite et funiculite",
+    "l'éléphantiasis d'emblée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Lymphangite centrifuge : signe clé.",
+   "Décris les manifestations aiguës de la filariose lymphatique."
+  ],
+  [
+   "m",
+   "Les manifestations chroniques de la filariose lymphatique :",
+   [
+    "l'hydrocèle, récidivant après ponction",
+    "les adénites et les varices lymphatiques",
+    "la chylurie, urines laiteuses par fistule lympho-urinaire",
+    "l'éléphantiasis",
+    "la cécité"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Hydrocèle, chylurie, éléphantiasis.",
+   "Décris les manifestations chroniques de la filariose lymphatique."
+  ],
+  [
+   "m",
+   "Le siège de l'éléphantiasis selon l'espèce :",
+   [
+    "bancroftose : membres inférieurs",
+    "bancroftose : scrotum, pénis, vulve, seins",
+    "brugiose : toujours au-dessus du genou",
+    "brugiose : sans atteinte génitale",
+    "brugiose : scrotum et pénis"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Génital pour bancrofti, jamais pour brugia.",
+   "Où siège l'éléphantiasis selon l'espèce ?"
+  ],
+  [
+   "m",
+   "Le poumon éosinophile filarien :",
+   [
+    "est une filariose occulte",
+    "toux nocturne et dyspnée asthmatiforme",
+    "opacités pulmonaires",
+    "hyperéosinophilie élevée et IgE très augmentées",
+    "s'accompagne d'une microfilarémie massive"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Occulte : pas de microfilaires dans le sang.",
+   "Qu'est-ce que le poumon éosinophile filarien ?"
+  ],
+  [
+   "m",
+   "Le prélèvement pour rechercher Wuchereria bancrofti :",
+   [
+    "la nuit, entre 22 h et minuit",
+    "du fait de la périodicité nocturne",
+    "vers 13 h pour les souches subpériodiques diurnes",
+    "le moment du prélèvement conditionne le résultat",
+    "à n'importe quelle heure"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La nuit, sauf souches diurnes.",
+   "Quand prélever le sang pour rechercher Wuchereria bancrofti ?"
+  ],
+  [
+   "m",
+   "Les techniques de diagnostic des filarioses lymphatiques :",
+   [
+    "l'examen à l'état frais",
+    "la goutte épaisse et le frottis colorés",
+    "la concentration : saponine, filtration sur membrane",
+    "la recherche d'antigènes circulants et la PCR",
+    "la coproscopie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "État frais, colorations, concentration, antigènes.",
+   "Quelles techniques permettent le diagnostic des filarioses lymphatiques ?"
+  ],
+  [
+   "m",
+   "Les caractères d'identification d'une microfilaire :",
+   [
+    "la présence ou non d'une gaine",
+    "l'espace céphalique",
+    "la forme de l'extrémité postérieure et ses noyaux",
+    "le corps interne et la taille",
+    "la couleur du sang"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Gaine, céphalique, queue, noyaux.",
+   "Quels caractères servent à identifier une microfilaire ?"
+  ],
+  [
+   "m",
+   "Les médicaments des filarioses lymphatiques :",
+   [
+    "la diéthylcarbamazine (Notézine)",
+    "micro- et partiellement macrofilaricide",
+    "l'ivermectine, microfilaricide",
+    "l'albendazole",
+    "la quinine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "DEC, ivermectine, albendazole.",
+   "Quels médicaments traitent les filarioses lymphatiques ?"
+  ],
+  [
+   "m",
+   "La stratégie OMS d'élimination de la filariose lymphatique :",
+   [
+    "l'administration massive annuelle de 2 médicaments",
+    "albendazole + ivermectine là où existe l'onchocercose",
+    "DEC + albendazole ailleurs",
+    "pendant plusieurs années consécutives",
+    "le traitement individuel des seuls malades"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Traitement de masse annuel, bithérapie.",
+   "Quelle est la stratégie OMS d'élimination de la filariose lymphatique ?"
+  ],
+  [
+   "m",
+   "La prophylaxie des filarioses lymphatiques :",
+   [
+    "le traitement de masse annuel",
+    "les moustiquaires imprégnées",
+    "les pulvérisations intradomiciliaires",
+    "l'assainissement des gîtes larvaires",
+    "la vaccination"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Masse, moustiquaires, insecticides, gîtes.",
+   "Cite 4 mesures prophylactiques contre les filarioses lymphatiques."
+  ],
+  [
+   "m",
+   "Mansonella perstans :",
+   [
+    "est une filaire péritonéale",
+    "fréquente au Sénégal",
+    "transmise par des culicoïdes",
+    "microfilaire sans gaine, petite, à extrémité caudale arrondie",
+    "est transmise par l'anophèle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Peu pathogène, mais fréquente au Sénégal.",
+   "Qu'est-ce que Mansonella perstans ?"
+  ],
+  [
+   "m",
+   "Les filaires, caractères généraux :",
+   [
+    "ce sont des nématodes tissulaires filiformes et blancs",
+    "elles sont vivipares : elles pondent non pas des œufs mais des larves appelées microfilaires",
+    "elles sont transmises par des arthropodes",
+    "un milliard de sujets sont exposés et plus de 200 millions de personnes atteintes",
+    "elles pondent des œufs"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Vivipares : c'est pourquoi on cherche des microfilaires dans le sang, et non des œufs dans les selles."
+  ],
+  [
+   "m",
+   "Le classement des filarioses selon la localisation des adultes :",
+   [
+    "les filarioses sous-cutanées : dracunculose, onchocercose, loaose",
+    "les filarioses lymphatiques : filariose de Bancroft, du Pacifique, de Malaisie",
+    "les filarioses péritonéales : mansonelloses à M. perstans et M. ozzardi",
+    "la dracunculose est la seule dont les microfilaires sont pondues dans l'eau et qui se transmet par voie buccale",
+    "toutes se transmettent par piqûre d'insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La dracunculose est l'exception : contamination par l'eau de boisson, pas par piqûre."
+  ],
+  [
+   "m",
+   "Les filarioses lymphatiques, définition :",
+   [
+    "ce sont des helminthioses dues à la présence de filaires dans les ganglions et les canaux lymphatiques",
+    "Wuchereria bancrofti représente 89 % des cas",
+    "Brugia malayi et Brugia timori représentent 11 % des cas",
+    "les microfilaires circulent périodiquement dans le sang et en permanence dans la lymphe",
+    "elles sont dues à un protozoaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Deux genres seulement : Wuchereria et Brugia. La transmission se fait par piqûre de moustique."
+  ],
+  [
+   "m",
+   "L'épidémiologie des filarioses lymphatiques :",
+   [
+    "elles menacent un milliard de sujets dans 72 pays",
+    "120 millions de personnes sont déjà infectées dans le monde",
+    "49 % en Asie, 34 % en Afrique et 16 % au Pacifique occidental",
+    "l'Inde est le pays le plus touché, avec 45,5 millions de personnes infectées",
+    "l'Afrique est le continent le plus touché"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La région subsaharienne vient en deuxième position, avec 41 millions de personnes."
+  ],
+  [
+   "m",
+   "L'intérêt clinique des filarioses lymphatiques :",
+   [
+    "elles mettent rarement en danger le pronostic vital",
+    "elles sont la deuxième cause mondiale de handicap et d'invalidité",
+    "25 millions d'hommes ont une hydrocèle dans le monde",
+    "plus de 15 millions de personnes souffrent de lymphœdème",
+    "elles sont très souvent mortelles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Au moins 36 millions de personnes gardent ces manifestations chroniques : c'est un handicap fonctionnel et esthétique."
+  ],
+  [
+   "m",
+   "Taxonomie des filaires lymphatiques :",
+   [
+    "classe des Nematoda",
+    "ordre des Spirurida",
+    "super-famille des Filarioidea",
+    "genres Wuchereria et Brugia",
+    "ordre des Rhabditida"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Famille des Filariidae, sous-famille des Onchocercinae."
+  ],
+  [
+   "m",
+   "Morphologie des filaires lymphatiques adultes :",
+   [
+    "ce sont des vers ronds présentant un dimorphisme sexuel",
+    "le mâle mesure 4 cm sur 100 µm",
+    "la femelle mesure 10 cm sur 300 µm",
+    "les femelles vivipares pondent des embryons qui passent de la lymphe dans le sang",
+    "mâle et femelle ont la même taille"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ce sont des microfilaires sanguicoles : c'est dans le sang qu'on les cherche."
+  ],
+  [
+   "m",
+   "La microfilaire de Wuchereria bancrofti, caractères morphologiques :",
+   [
+    "mesure environ 300 µm de long sur 7 µm d'épaisseur",
+    "elle est entourée d'une gaine, plus longue qu'elle, visible aux deux extrémités",
+    "son extrémité antérieure est arrondie, son extrémité postérieure effilée",
+    "elle possède un espace céphalique vide de noyaux et un corps interne unique et allongé",
+    "elle n'a pas de gaine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Au May-Grünwald-Giemsa, la gaine se colore en rose et le corps interne en rouge vermillon."
+  ],
+  [
+   "m",
+   "La microfilaire de Brugia malayi :",
+   [
+    "mesure 230 à 270 µm de long sur 5 à 6 µm d'épaisseur",
+    "sur la goutte épaisse, elle présente des courbures irrégulières lui donnant un aspect tortillé",
+    "son extrémité caudale présente un noyau terminal et un noyau sub-terminal, d'où deux renflements",
+    "son corps interne est divisé en trois masses distinctes",
+    "elle est identique à celle de W. bancrofti"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ses noyaux ovoïdes sont serrés et se chevauchent, laissant un espace céphalique plus long que large."
+  ],
+  [
+   "m",
+   "La biologie des filaires lymphatiques adultes :",
+   [
+    "elles vivent dans le système lymphatique, en amont des ganglions",
+    "mâles et femelles se trouvent côte à côte, enroulés en pelotons",
+    "ils gênent ainsi la circulation lymphatique",
+    "leur longévité peut atteindre 15 ans",
+    "elles vivent dans le sang"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ne pouvant traverser les ganglions, elles y meurent et s'y calcifient. Les microfilaires, elles, vivent un à deux ans au maximum."
+  ],
+  [
+   "m",
+   "La périodicité des microfilaires :",
+   [
+    "la variété à périodicité nocturne est abondante dans le sang la nuit",
+    "la variété apériodique se trouve dans le sang à n'importe quelle heure du nycthémère",
+    "cette périodicité correspond à la période d'activité des vecteurs",
+    "elle conditionne le moment du prélèvement sanguin",
+    "la périodicité n'a pas d'intérêt pratique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Prélever au mauvais moment, c'est ne rien trouver chez un sujet pourtant parasité."
+  ],
+  [
+   "m",
+   "La pathogénie des filarioses lymphatiques :",
+   [
+    "à la phase aiguë, les filaires obstruent les vaisseaux lymphatiques",
+    "elles irritent les endothéliums et favorisent des accidents aigus précoces",
+    "à la phase chronique, la stagnation de la lymphe forme des lymphœdèmes",
+    "du fait de la longévité des vers, ces œdèmes s'organisent en déformations handicapantes",
+    "il n'y a pas de phase chronique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'éléphantiasis est l'aboutissement : une hypertrophie scléro-fibreuse du derme et de l'hypoderme."
+  ],
+  [
+   "m",
+   "Les réservoirs des filarioses lymphatiques :",
+   [
+    "le réservoir est strictement humain pour Wuchereria bancrofti",
+    "il est essentiellement humain pour Brugia malayi",
+    "il existe pour B. malayi des réservoirs animaux : le chat, les singes Macaca et Presbytis",
+    "Brugia timori n'a été trouvé que chez l'homme",
+    "le réservoir est toujours animal"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un réservoir strictement humain, comme celui de W. bancrofti, rend l'élimination possible par traitement de masse."
+  ],
+  [
+   "m",
+   "Les vecteurs des filarioses lymphatiques, genres en cause :",
+   [
+    "ce sont des Culicidae",
+    "seules les femelles sont hématophages et vectrices",
+    "les genres Anopheles, Culex, Mansonia et Aedes sont concernés",
+    "les moustiques sont les hôtes intermédiaires du parasite",
+    "le vecteur est une mouche"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Culex pipiens fatigans est réparti dans tout le globe au niveau des zones chaudes."
+  ],
+  [
+   "m",
+   "Les vecteurs selon l'espèce et la périodicité :",
+   [
+    "W. bancrofti à périodicité nocturne est transmise par des Anophèles, des Culex et des Aedes",
+    "pour la variété apériodique de W. bancrofti, le vecteur est constitué par les Aedes",
+    "Brugia malayi à périodicité nocturne est transmise par Aedes, Anopheles et Mansonia",
+    "Brugia timori est transmise par les Anopheles",
+    "un seul genre de moustique transmet toutes les filarioses"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pour la variété apériodique de B. malayi, ce sont les Mansonia qui transmettent la maladie."
+  ],
+  [
+   "m",
+   "Les modes de transmission des filarioses lymphatiques :",
+   [
+    "le principal mode est la piqûre d'un moustique femelle infesté",
+    "les microfilaires transmises par transfusion peuvent survivre quelques mois",
+    "elles ne se développeront cependant pas en filaires adultes chez le transfusé",
+    "la voie de sortie est transcutanée, par le repas sanguin du moustique",
+    "la transmission se fait par l'eau de boisson"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La transfusion transmet des microfilaires, mais pas la maladie : sans passage par le moustique, pas d'adultes."
+  ],
+  [
+   "m",
+   "Le cycle des filaires lymphatiques chez l'insecte vecteur :",
+   [
+    "l'insecte aspire des microfilaires engainées au stade L1",
+    "celles-ci perdent leur gaine, traversent le tube digestif et gagnent les muscles thoraciques",
+    "elles y deviennent courtes et trapues : ce sont les stades saucisses, de 150 × 10 µm",
+    "après deux mues, elles passent au stade L3, forme grêle infestante, qui migre vers la trompe",
+    "le parasite se multiplie chez le moustique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le cycle chez le vecteur dure 10 à 14 jours. C'est une transformation, non une multiplication."
+  ],
+  [
+   "m",
+   "Le cycle des filaires lymphatiques chez l'homme :",
+   [
+    "au cours d'un repas sanguin, la gaine de la trompe se replie",
+    "les microfilaires infestantes sont déposées sur la peau et gagnent le derme par la plaie de piqûre",
+    "après deux mues de croissance, elles deviennent adultes dans les lymphatiques",
+    "la maturité sexuelle est atteinte au bout de 3 mois",
+    "le parasite est injecté directement dans le sang"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La larve n'est pas injectée : elle est déposée sur la peau et entre par la piqûre."
+  ],
+  [
+   "m",
+   "Les manifestations aiguës précoces de la filariose lymphatique :",
+   [
+    "elles surviennent au cours de la première année suivant l'infestation",
+    "les signes généraux sont la fièvre, les céphalées et l'insomnie",
+    "la lymphangite aiguë du scrotum peut évoluer vers une hydrocèle chyleuse",
+    "la lymphangite aiguë des membres est caractérisée par son évolution centrifuge, de la racine vers l'extrémité",
+    "la lymphangite évolue de façon centripète"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Centrifuge : c'est l'inverse de la lymphangite bactérienne, qui remonte vers la racine du membre."
+  ],
+  [
+   "m",
+   "Le siège des lymphangites aiguës selon l'espèce :",
+   [
+    "la lymphangite atteint les membres inférieurs dans la bancroftose",
+    "elle atteint surtout les membres supérieurs dans la brugiose",
+    "elle est fugace mais récidivante",
+    "la lymphangite aiguë profonde touche le canal thoracique, avec fièvre et douleurs thoraciques ou abdominales",
+    "le siège est le même dans les deux maladies"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Bancroftose en bas, brugiose en haut : un bon repère d'orientation."
+  ],
+  [
+   "m",
+   "Les manifestations chroniques tardives de la filariose lymphatique :",
+   [
+    "l'hydrocèle, avec un liquide citrin, hématique ou chyleux qui se reproduit après ponction",
+    "l'orchi-épididymite et les adénites inguinales ou axillaires",
+    "l'adéno-lymphocèle, tumeur molle indolente et non inflammatoire",
+    "les fistules lympho-urinaires, qui rendent l'urine laiteuse ou en eau de riz",
+    "elles apparaissent dès la première semaine"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elles résultent de la répétition des poussées et de l'obstruction progressive des lymphatiques."
+  ],
+  [
+   "m",
+   "L'éléphantiasis filarien :",
+   [
+    "c'est la manifestation la plus évidente de la maladie",
+    "il s'agit d'une hypertrophie scléro-fibreuse du derme et de l'hypoderme",
+    "il survient progressivement là où se succèdent les crises de lymphangite aiguë",
+    "dans la bancroftose, les sièges par ordre décroissant sont : membres inférieurs, scrotum, pénis, vulve, seins",
+    "il apparaît brutalement"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Dans la brugiose, le siège typique est toujours au-dessus du genou, et il n'y a pas d'atteinte génitale."
+  ],
+  [
+   "m",
+   "La filariose occulte, ou éosinophilie pulmonaire tropicale :",
+   [
+    "elle se manifeste par une toux chronique nocturne, une dyspnée asthmatiforme et une fièvre modérée",
+    "la radiographie montre des opacités miliaires ou nodulaires, bilatérales, prédominant aux bases",
+    "l'hyperéosinophilie sanguine est constante et élevée",
+    "les microfilaires sont absentes du sang périphérique mais présentes dans les poumons, la rate et les ganglions",
+    "les microfilaires abondent dans le sang"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'évolution spontanée est interminable, mais la guérison s'obtient rapidement sous Notézine."
+  ],
+  [
+   "m",
+   "Le prélèvement pour la recherche de microfilaires :",
+   [
+    "il se fait entre 22 h et 4 h du matin pour les variétés nocturnes",
+    "le pic se situe entre 0 h et 1 h",
+    "pour les espèces diurnes, il se fait entre 10 h et 18 h",
+    "on fait un prélèvement veineux sur anticoagulant, avec examen à l'état frais d'abord",
+    "l'heure du prélèvement n'a pas d'importance"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "À l'état frais, les microfilaires apparaissent comme des éléments filiformes très mobiles."
+  ],
+  [
+   "m",
+   "Les techniques de recherche des microfilaires :",
+   [
+    "la goutte épaisse ou le frottis colorés au May-Grünwald-Giemsa permettent le diagnostic d'espèce",
+    "la leucoconcentration associe une lyse des globules rouges par la saponine et une concentration des parasites",
+    "la filtration sur membrane millipore ou nucléopore utilise du sang hémolysé",
+    "on peut aussi retrouver des microfilaires dans le liquide chyleux d'une hydrocèle",
+    "le diagnostic repose sur les selles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les techniques de concentration s'imposent quand la microfilarémie est faible."
+  ],
+  [
+   "m",
+   "Le diagnostic immunologique des filarioses lymphatiques :",
+   [
+    "on détecte les antigènes circulants de W. bancrofti par immunochromatographie sur bandelette",
+    "le kit détecte l'antigène AD-12 (ICT Filariasis, Filariasis Test Strip)",
+    "il est très utilisé dans les enquêtes de masse",
+    "des tests ELISA détectent l'antigène Og4C3",
+    "aucun test antigénique n'existe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La bandelette est devenue l'outil d'évaluation des programmes internationaux de lutte."
+  ],
+  [
+   "m",
+   "La recherche d'anticorps antifilariens :",
+   [
+    "elle est d'autant plus utile que les microfilaires circulantes sont peu nombreuses",
+    "l'immunofluorescence indirecte, l'immunoélectrophorèse et l'ELISA peuvent être utilisées",
+    "les réactions croisées rendent l'interprétation difficile",
+    "Bm14, WbSXP et BmR1 sont des antigènes recombinants spécifiques du genre Brugia",
+    "elle permet toujours de préciser l'espèce"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Pour W. bancrofti, l'anticorps récent est le Wb123 IgG4, recherché par ELISA."
+  ],
+  [
+   "m",
+   "L'échographie dans la filariose lymphatique :",
+   [
+    "elle remplace avec succès la lymphographie",
+    "elle permet de visualiser les vers adultes dans les lymphatiques scrotaux",
+    "elle montre les dilatations lymphatiques anormales",
+    "les mouvements des vers, ou danse filaire (dancing worm), permettent leur détection",
+    "elle n'a aucun intérêt"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La danse filaire à l'échographie du scrotum est un signe direct, spectaculaire et spécifique."
+  ],
+  [
+   "m",
+   "La diéthylcarbamazine (Notézine) dans la filariose lymphatique :",
+   [
+    "elle se présente en comprimés dosés à 100 mg",
+    "c'est un microfilaricide très puissant, avec aussi une action macrofilaricide",
+    "sa posologie est de 6 mg/kg/jour en prise unique",
+    "les effets secondaires de type allergique imposent parfois des antihistaminiques ou des corticoïdes",
+    "elle est dépourvue d'effets secondaires"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Certains vers adultes survivent même après plusieurs cures : d'où les traitements répétés."
+  ],
+  [
+   "m",
+   "L'ivermectine (Mectizan) dans la filariose lymphatique :",
+   [
+    "elle se présente en comprimés de 6 mg",
+    "c'est un microfilaricide, qui arrête quelques mois la reproduction des microfilaires",
+    "sa posologie habituelle est de 100 à 200 µg/kg en prise unique",
+    "ses contre-indications sont la grossesse et l'âge inférieur à 5 ans",
+    "elle est indiquée chez la femme enceinte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Effets secondaires les plus fréquents : fièvre, céphalées, troubles digestifs, asthénie, douleurs articulaires."
+  ]
+ ]
+}

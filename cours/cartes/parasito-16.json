@@ -1,1 +1,613 @@
-{"chap": "parasito-16", "src": "Dracunculose (Dr S. Lélo)", "obj": ["Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"], "cards": [["m", "La dracunculose :", ["est une affection cutanéo-dermique", "due à un ver rond, Dracunculus medinensis", "appelé filaire de Médine ou ver de Guinée", "elle est rarement mortelle mais très invalidante", "est due à un protozoaire"], [0, 1, 2, 3], "Le ver de Guinée.", "Définis la dracunculose."], ["m", "Dracunculus medinensis n'est pas une vraie filaire :", ["il n'est pas transmis par un insecte", "il n'émet pas de microfilaires mais des larves (embryons)", "sa morphologie est différente", "son hôte intermédiaire est un crustacé", "il est transmis par un moustique"], [0, 1, 2, 3], "Ni insecte vecteur, ni microfilaires.", "Pourquoi Dracunculus medinensis n'est-il pas une vraie filaire ?"], ["m", "La femelle de Dracunculus medinensis :", ["est le plus long nématode parasite de l'homme", "elle mesure 50 à 80 cm sur 2 mm de large", "blanche et ferme", "vivipare, son utérus contient des centaines de milliers de larves", "mesure 2 cm"], [0, 1, 2, 3], "Jusqu'à 80 cm.", "Décris la femelle de Dracunculus medinensis."], ["m", "L'hôte intermédiaire de la dracunculose :", ["un petit crustacé d'eau douce", "le cyclope (Cyclops)", "il héberge une larve", "qui devient infestante en 12 à 14 jours", "le moustique"], [0, 1, 2, 3], "Le cyclope, avalé avec l'eau.", "Quel est l'hôte intermédiaire de la dracunculose ?"], ["m", "La contamination par la dracunculose :", ["par l'ingestion d'eau de boisson", "provenant de mares ou de puits", "contenant des cyclopes infestés", "d'où le rôle de l'eau potable dans l'éradication", "par pénétration transcutanée"], [0, 1, 2, 3], "On boit le cyclope.", "Comment se contamine-t-on par la dracunculose ?"], ["m", "Le cycle de Dracunculus medinensis :", ["les larves sont libérées dans l'estomac", "elles traversent l'intestin et deviennent adultes", "le mâle meurt, la femelle migre sous la peau", "au contact de l'eau, elle libère ses larves qui sont ingérées par les cyclopes", "le cycle se fait entièrement chez l'homme"], [0, 1, 2, 3], "L'eau referme le cycle.", "Décris le cycle de Dracunculus medinensis."], ["m", "La clinique de la dracunculose :", ["incubation d'environ un an", "ver palpable comme un cordon sous la peau", "signes allergiques", "puis phlyctène de 2 à 4 cm qui se rompt au contact de l'eau", "incubation de 48 heures"], [0, 1, 2, 3], "Un an, puis la phlyctène.", "Décris la clinique de la dracunculose."], ["m", "Les complications de la dracunculose :", ["arthrites et épanchements articulaires de voisinage", "abcès si le ver se rompt", "surinfection : cellulite, gangrène", "tétanos", "cécité"], [0, 1, 2, 3], "Surinfection, arthrite, tétanos.", "Cite les complications de la dracunculose."], ["m", "Le traitement de la dracunculose :", ["il n'existe pas de médicament efficace", "extraction lente et progressive du ver", "enroulé sur un bâtonnet", "ou extraction chirurgicale, avec pansements et prévention du tétanos", "l'ivermectine en prise unique"], [0, 1, 2, 3], "On enroule le ver, jour après jour.", "Quel est le traitement de la dracunculose ?"], ["m", "La prévention de la dracunculose :", ["l'approvisionnement en eau potable", "la filtration de l'eau de boisson par un tamis fin", "le traitement des points d'eau au téméphos", "empêcher les malades d'entrer dans l'eau", "la vaccination"], [0, 1, 2, 3], "Filtrer l'eau et protéger les points d'eau.", "Comment prévient-on la dracunculose ?"]]}
+{
+ "chap": "parasito-16",
+ "src": "Dracunculose (Dr S. Lélo) · Manuel de la Société Africaine de Parasitologie (SoAP), tome 1 — Maladies parasitaires endémiques en Afrique, chapitre 16 : dracunculose",
+ "obj": [
+  "Pas d'objectifs écrits dans le support : cartes faites sur les points clés du cours"
+ ],
+ "cards": [
+  [
+   "m",
+   "La dracunculose :",
+   [
+    "est une affection cutanéo-dermique",
+    "due à un ver rond, Dracunculus medinensis",
+    "appelé filaire de Médine ou ver de Guinée",
+    "elle est rarement mortelle mais très invalidante",
+    "est due à un protozoaire"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le ver de Guinée.",
+   "Définis la dracunculose."
+  ],
+  [
+   "m",
+   "Dracunculus medinensis n'est pas une vraie filaire :",
+   [
+    "il n'est pas transmis par un insecte",
+    "il n'émet pas de microfilaires mais des larves (embryons)",
+    "sa morphologie est différente",
+    "son hôte intermédiaire est un crustacé",
+    "il est transmis par un moustique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ni insecte vecteur, ni microfilaires.",
+   "Pourquoi Dracunculus medinensis n'est-il pas une vraie filaire ?"
+  ],
+  [
+   "m",
+   "La femelle de Dracunculus medinensis :",
+   [
+    "est le plus long nématode parasite de l'homme",
+    "elle mesure 50 à 80 cm sur 2 mm de large",
+    "blanche et ferme",
+    "vivipare, son utérus contient des centaines de milliers de larves",
+    "mesure 2 cm"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Jusqu'à 80 cm.",
+   "Décris la femelle de Dracunculus medinensis."
+  ],
+  [
+   "m",
+   "L'hôte intermédiaire de la dracunculose :",
+   [
+    "un petit crustacé d'eau douce",
+    "le cyclope (Cyclops)",
+    "il héberge une larve",
+    "qui devient infestante en 12 à 14 jours",
+    "le moustique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le cyclope, avalé avec l'eau.",
+   "Quel est l'hôte intermédiaire de la dracunculose ?"
+  ],
+  [
+   "m",
+   "La contamination par la dracunculose :",
+   [
+    "par l'ingestion d'eau de boisson",
+    "provenant de mares ou de puits",
+    "contenant des cyclopes infestés",
+    "d'où le rôle de l'eau potable dans l'éradication",
+    "par pénétration transcutanée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On boit le cyclope.",
+   "Comment se contamine-t-on par la dracunculose ?"
+  ],
+  [
+   "m",
+   "Le cycle de Dracunculus medinensis :",
+   [
+    "les larves sont libérées dans l'estomac",
+    "elles traversent l'intestin et deviennent adultes",
+    "le mâle meurt, la femelle migre sous la peau",
+    "au contact de l'eau, elle libère ses larves qui sont ingérées par les cyclopes",
+    "le cycle se fait entièrement chez l'homme"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'eau referme le cycle.",
+   "Décris le cycle de Dracunculus medinensis."
+  ],
+  [
+   "m",
+   "La clinique de la dracunculose :",
+   [
+    "incubation d'environ un an",
+    "ver palpable comme un cordon sous la peau",
+    "signes allergiques",
+    "puis phlyctène de 2 à 4 cm qui se rompt au contact de l'eau",
+    "incubation de 48 heures"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un an, puis la phlyctène.",
+   "Décris la clinique de la dracunculose."
+  ],
+  [
+   "m",
+   "Les complications de la dracunculose :",
+   [
+    "arthrites et épanchements articulaires de voisinage",
+    "abcès si le ver se rompt",
+    "surinfection : cellulite, gangrène",
+    "tétanos",
+    "cécité"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Surinfection, arthrite, tétanos.",
+   "Cite les complications de la dracunculose."
+  ],
+  [
+   "m",
+   "Le traitement de la dracunculose :",
+   [
+    "il n'existe pas de médicament efficace",
+    "extraction lente et progressive du ver",
+    "enroulé sur un bâtonnet",
+    "ou extraction chirurgicale, avec pansements et prévention du tétanos",
+    "l'ivermectine en prise unique"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "On enroule le ver, jour après jour.",
+   "Quel est le traitement de la dracunculose ?"
+  ],
+  [
+   "m",
+   "La prévention de la dracunculose :",
+   [
+    "l'approvisionnement en eau potable",
+    "la filtration de l'eau de boisson par un tamis fin",
+    "le traitement des points d'eau au téméphos",
+    "empêcher les malades d'entrer dans l'eau",
+    "la vaccination"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Filtrer l'eau et protéger les points d'eau.",
+   "Comment prévient-on la dracunculose ?"
+  ],
+  [
+   "m",
+   "La dracunculose, définition et autres noms :",
+   [
+    "c'est une helminthiase afro-asiatique habituellement rattachée au groupe des filarioses",
+    "elle est due à l'ingestion de cyclopidés infectés par la larve de Dracunculus medinensis",
+    "on l'appelle aussi ver de Guinée ou dracontiase",
+    "le parasite est aussi appelé filaire de Médine, dragonneau ou fil d'Avicenne",
+    "elle est transmise par une piqûre d'insecte"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est la seule filariose qui s'attrape en buvant : pas de vecteur piqueur, mais un crustacé avalé."
+  ],
+  [
+   "m",
+   "L'histoire de la dracunculose :",
+   [
+    "elle est connue depuis l'Antiquité",
+    "Avicenne la nomme maladie de Médine, tellement elle est habituelle dans la région",
+    "les explorateurs européens l'appellent ver de Guinée à partir du XVIe siècle",
+    "Linné lui donne son nom scientifique Dracunculus medinensis en 1758",
+    "c'est une maladie découverte au XXe siècle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Fedchenko découvre en 1870 le rôle du cyclops comme hôte intermédiaire ; le cycle est établi par Leiper et Turkhud."
+  ],
+  [
+   "m",
+   "L'éradication de la dracunculose :",
+   [
+    "au milieu des années 1980, on estimait à 3,5 millions le nombre de cas dans le monde, dans 20 pays",
+    "une campagne mondiale d'éradication a été lancée par l'OMS depuis 1990",
+    "en 2020, seuls cinq pays africains restaient endémiques, avec une trentaine de cas en tout",
+    "elle sera la première maladie parasitaire éradiquée",
+    "aucun programme d'éradication n'existe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Tchad, Éthiopie, Soudan du Sud, Angola et Mali : les derniers foyers. Le président Jimmy Carter a soutenu ces programmes."
+  ],
+  [
+   "m",
+   "Taxinomie de Dracunculus medinensis :",
+   [
+    "classe des Secernentea",
+    "ordre des Camallanida",
+    "super-famille des Dracunculoidea",
+    "famille des Dracunculidae",
+    "ordre des Spirurida"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Elle est rattachée aux filarioses par commodité, mais son ordre est différent de celui des vraies filaires."
+  ],
+  [
+   "m",
+   "La femelle adulte de Dracunculus medinensis :",
+   [
+    "c'est un ver blanc qui mesure 50 à 100 cm sur 1,5 mm",
+    "elle ne possède pas d'orifice de ponte et est vivipare",
+    "tout son corps est constitué d'un utérus contenant des microfilaires",
+    "l'intestin est totalement comprimé par l'utérus volumineux",
+    "elle mesure quelques millimètres"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un mètre de ver, entièrement rempli de larves : c'est le plus long des parasites tissulaires de l'homme."
+  ],
+  [
+   "m",
+   "Le mâle et les microfilaires de Dracunculus medinensis :",
+   [
+    "le mâle ne dépasse pas 2 à 3 cm de long",
+    "il est rarement découvert dans les infestations",
+    "après l'accouplement, il meurt rapidement et n'a pas de rôle pathogène",
+    "la microfilaire mesure 500 à 700 µm sur 15 à 20 µm et n'a pas de gaine",
+    "le mâle est plus grand que la femelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La cuticule de la microfilaire est striée transversalement, son extrémité antérieure amincie."
+  ],
+  [
+   "m",
+   "L'habitat et la nutrition de Dracunculus medinensis :",
+   [
+    "l'adulte se trouve dans le tissu sous-cutané de l'homme",
+    "la femelle a tendance à se diriger vers les parties déclives",
+    "essentiellement les membres inférieurs et le scrotum",
+    "les adultes sont des vers lymphophages",
+    "les adultes sont hématophages"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les microfilaires expulsées dans le milieu extérieur poursuivent leur développement dans l'eau douce, où elles ne vivent que quelques jours."
+  ],
+  [
+   "m",
+   "Les hôtes de la dracunculose :",
+   [
+    "l'homme est le principal hôte définitif",
+    "d'autres mammifères peuvent l'héberger : le chien, le singe, le cheval",
+    "l'hôte intermédiaire est un petit crustacé d'eau douce de la famille des Cyclopidae",
+    "en Afrique, les hôtes intermédiaires appartiennent aux genres Thermocyclops, Mesocyclops et Microcyclops",
+    "l'hôte intermédiaire est un mollusque"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le genre Cyclops lui-même est absent d'Afrique, bien qu'on parle couramment de cyclops."
+  ],
+  [
+   "m",
+   "Le cyclops, hôte intermédiaire :",
+   [
+    "son corps est segmenté avec un céphalon, un thorax, un abdomen et une furca munie de soies",
+    "les femelles mesurent 0,5 à 2 mm, visibles à l'œil nu comme des points se déplaçant par bonds",
+    "les œufs sont contenus dans un sac ovigère attaché latéralement à l'abdomen",
+    "il vit dans les mares et les plans d'eau stagnante ou à courant faible",
+    "il est invisible à l'œil nu"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Visible à l'œil nu : d'où l'efficacité du simple filtrage de l'eau avec un tissu pour couper la transmission."
+  ],
+  [
+   "m",
+   "Les modes de contamination de la dracunculose :",
+   [
+    "la contamination se fait par voie orale",
+    "par ingestion de cyclops parasités par les larves L3 infestantes avec l'eau de boisson",
+    "ou par les viscères mal cuits d'un hôte paraténique",
+    "le poisson et la grenouille peuvent être des hôtes paraténiques",
+    "la contamination est transcutanée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "C'est aussi par les hôtes paraténiques que se contaminent les animaux carnivores hôtes définitifs."
+  ],
+  [
+   "m",
+   "Le cycle de Dracunculus medinensis chez le cyclops :",
+   [
+    "le cyclops ingère les microfilaires sous forme de larves L1",
+    "ces larves passent dans la cavité générale",
+    "elles se transforment en L2 puis en L3 infestantes",
+    "cette transformation demande 4 à 5 semaines",
+    "le cyclops est un hôte définitif"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le cyclops est un hôte intermédiaire passif : il avale les larves en filtrant l'eau."
+  ],
+  [
+   "m",
+   "Le cycle de Dracunculus medinensis chez l'homme :",
+   [
+    "les L3 sont libérées dans le tube digestif puis muent en filaires adultes",
+    "la copulation a lieu après 2 ou 3 mois, suivie de la disparition des mâles",
+    "les femelles fécondées migrent vers le tissu sous-cutané des membres inférieurs",
+    "le temps entre la contamination et l'apparition du ver sous la peau est d'environ 12 mois",
+    "le ver apparaît en quelques jours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Au contact de l'eau, la papule s'ulcère, l'utérus se rompt et les larves s'échappent, avalées par les cyclops : la boucle est bouclée."
+  ],
+  [
+   "m",
+   "La voie de sortie du ver de Guinée :",
+   [
+    "elle se fait par effraction cutanée, au contact de l'eau",
+    "c'est ce contact qui permet au ver d'expulser ses microfilaires",
+    "par erreur de migration dans une cavité articulaire, il peut expulser ses larves au contact du liquide synovial",
+    "cela engendre alors une hydarthrose",
+    "le ver sort par les selles"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Le ver a besoin d'eau pour pondre : c'est pourquoi le malade plonge instinctivement sa plaie dans la mare, et entretient le cycle."
+  ],
+  [
+   "m",
+   "Les facteurs favorisant la dracunculose :",
+   [
+    "les difficultés d'accès à l'eau potable",
+    "l'utilisation des eaux de surface comme principale source d'approvisionnement : mares, étangs, marigots",
+    "l'ignorance du mode de contamination",
+    "des croyances attribuant la maladie à un sort, un rival ou une malédiction",
+    "un bon accès à l'eau courante"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Un forage dans le village suffit à faire disparaître la maladie : c'est pourquoi l'éradication est possible."
+  ],
+  [
+   "m",
+   "L'incubation de la dracunculose :",
+   [
+    "elle dure 9 à 12 mois",
+    "elle est asymptomatique",
+    "il n'y a généralement aucune manifestation clinique évocatrice pendant cette période",
+    "les manifestations sont contingentes de la sortie de la femelle adulte",
+    "l'incubation dure quelques jours"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Près d'un an sans rien : le malade ne fait pas le lien avec l'eau qu'il a bue."
+  ],
+  [
+   "m",
+   "Les signes de début de la dracunculose :",
+   [
+    "une sensation de brûlure et un prurit à l'endroit où la femelle va émerger",
+    "un empâtement douloureux et une tuméfaction",
+    "l'apparition d'une phlyctène au bout de 1 à 3 jours",
+    "la phlyctène se rompt 7 à 10 jours plus tard, le plus souvent au contact de l'eau",
+    "il n'y a aucun signe local"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La rupture permet au ver d'expulser ses embryons par l'utérus."
+  ],
+  [
+   "m",
+   "La phase d'état de la dracunculose :",
+   [
+    "les phénomènes inflammatoires persistent durant 10 jours au moins",
+    "leur rétrocession commence lorsque le sac utérin a fini de se vider",
+    "l'expulsion totale du ver est obtenue après 2 à 3 semaines si sa localisation est superficielle",
+    "elle est dominée par une douleur lancinante et hyperesthésique entraînant l'insomnie",
+    "le ver sort en une journée"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'impotence conduit, en cas d'évolution longue, à des états de grabatisme avec amaigrissement notable."
+  ],
+  [
+   "m",
+   "Les symptômes généraux de la dracunculose :",
+   [
+    "à la phase initiale, des réactions de type allergique : urticaire, asthme",
+    "des vomissements et une diarrhée",
+    "une fièvre avec céphalées",
+    "une nervosité et une légère asthénie",
+    "aucun signe général"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Ces signes généraux accompagnent l'émergence du ver, pas l'incubation."
+  ],
+  [
+   "m",
+   "Les surinfections de la dracunculose :",
+   [
+    "locales : abcès septique au point d'émergence, le plus souvent à staphylocoque doré",
+    "régionales : phlegmon, lymphangite, gangrène",
+    "générales : tétanos par le bacille tétanique, ou septicémies",
+    "elles peuvent entraîner des cas de décès",
+    "elle ne se surinfecte jamais"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les surinfections régionales sont secondaires à la rupture du ver dans les tissus sous-cutanés."
+  ],
+  [
+   "m",
+   "Les localisations des vers dans la dracunculose :",
+   [
+    "les localisations habituelles portent sur les membres inférieurs, dans 92 % des cas",
+    "toutes les parties du corps peuvent être des points de sortie",
+    "il peut y avoir des localisations dans l'œil, les seins, les testicules",
+    "les localisations articulaires donnent des arthrites infectieuses ou aseptiques réactionnelles",
+    "seuls les membres inférieurs sont touchés"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Les arthrites aseptiques sont dues aux toxines libérées sur place par le ver ou ses embryons."
+  ],
+  [
+   "m",
+   "Les séquelles de la dracunculose :",
+   [
+    "l'évolution sans traitement d'une hydarthrose suppurée est très longue et laisse toujours une ankylose",
+    "les localisations dans l'œil ou l'oreille engendrent des lésions irréversibles : cécité, surdité",
+    "celles touchant les organes génitaux sont responsables de stérilité définitive",
+    "des calcifications de vers peuvent être découvertes fortuitement en radiographie",
+    "elle guérit toujours sans séquelle"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "L'invalidité est la conséquence des surinfections, des localisations articulaires et de la longue durée d'expulsion."
+  ],
+  [
+   "m",
+   "Le diagnostic de la dracunculose :",
+   [
+    "il est essentiellement clinique",
+    "à l'état adulte, le ver apparaît comme un cordon induré roulant sous les téguments",
+    "un diagnostic rétrospectif est possible sur des clichés radiologiques montrant le ver calcifié",
+    "des microfilaires peuvent être découvertes dans la sérosité émise à l'orifice de sortie",
+    "le diagnostic repose sur la sérologie"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "La biologie n'intervient qu'avant l'émergence du ver. L'hyperéosinophilie est discrète, à 10-15 %."
+  ],
+  [
+   "m",
+   "Le traitement de la dracunculose, buts et moyens :",
+   [
+    "le but est de soulager la douleur, prévenir les surinfections et faciliter l'expulsion totale du ver",
+    "un adage indien dit : un seul ver de Guinée, mille remèdes",
+    "cette diversité indique l'inefficacité générale des remèdes traditionnels",
+    "aucune des molécules antihelminthiques essayées entre 1952 et 1970 n'a une efficacité prouvée",
+    "un antiparasitaire efficace existe"
+   ],
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   "Diéthylcarbamazine, mébendazole, métronidazole, niridazole, thiabendazole : toutes essayées, aucune efficace. La prévention est tout."
+  ]
+ ]
+}

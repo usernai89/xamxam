@@ -1,3 +1,14 @@
+## v176 — les filarioses du manuel SoAP (tome 1)
+
+Les quatre chapitres de filarioses du manuel, ajoutés aux cartes qui venaient déjà du TD :
+
+- **Filarioses lymphatiques** (ch. 14) : 30 QCM de plus, soit 45 en tout — Wuchereria et Brugia, les microfilaires et leur périodicité, l'éléphantiasis, la danse filaire à l'échographie.
+- **Onchocercose** (ch. 17) : 28 QCM de plus, soit 41 — la cécité des rivières, savane contre forêt, peau de léopard et peau de lézard, le test de Mazzotti.
+- **Loaose** (ch. 15) : 23 QCM de plus, soit 35 — le Chrysops, le passage du ver sous la conjonctive, l'œdème de Calabar et ses signes négatifs.
+- **Dracunculose** (ch. 16) : 23 QCM de plus, soit 33 — le ver de Guinée, le cyclops, les douze mois d'incubation, l'éradication en cours.
+
+128 paquets, 2695 cartes.
+
 ## v175 — la parasitologie du manuel SoAP (tome 1)
 
 Les QCM du manuel de la Société Africaine de Parasitologie, tome 1 (Maladies parasitaires endémiques en Afrique), sont entrés dans l'appli, chapitre par chapitre, ajoutés aux cartes qui venaient déjà du TD :
