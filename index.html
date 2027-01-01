@@ -250,6 +250,21 @@ details.mod>summary+.sub-h{border-top:0}
 .qg-row{width:100%;justify-content:space-between;gap:12px;background:transparent;color:var(--fg);font:inherit;text-align:left;min-height:46px;padding:11px 14px;border-left:0;border-right:0;border-bottom:0}
 .qg-row .t{font-weight:700}
 .qg-row .d{color:var(--muted);font-size:.8125rem;white-space:nowrap}
+.seg-taxo{margin-bottom:-2px}
+.taxo-par{margin:14px 0 0;font-size:.6875rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.taxo-g{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.taxo-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.taxo-t{font-weight:700}
+.taxo-d{color:var(--muted);font-size:.8125rem;white-space:nowrap}
+.taxo-note{margin:0}
+.taxo-g .btn-sm{align-self:flex-start}
+.pickrow{display:flex;align-items:center;gap:10px;width:100%;padding:12px 14px;background:none;border:0;border-bottom:1px solid var(--line);text-align:left;font:inherit;color:inherit;cursor:pointer}
+.pickrow:last-child{border-bottom:0}
+.pickrow .chap-t{flex:1;min-width:0}
+.pickrow[aria-pressed="true"]{background:var(--accent-soft)}
+.pickmark{width:18px;text-align:center;color:var(--accent);font-weight:700}
+.fus-go{position:sticky;bottom:0;padding:10px 0 4px;background:linear-gradient(to top,var(--bg) 70%,transparent)}
+.fus-go .btn{width:100%}
 .mis-t{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
 .mis-t b{display:block;font-size:0.9375rem;line-height:1.3;overflow-wrap:anywhere}
 .mis-t .small{display:block}
@@ -1772,6 +1787,38 @@ const PROGRAMME = [
  ]}
 ];
 
+// ---------- Les parasites rangés par groupe : on apprend une famille, pas une liste ----------
+// Chaque leçon de parasitologie porte le groupe de son parasite. Les numéros du programme ne changent pas.
+const TAXO_G = [
+ {k:'gen',  par:'',              name:'Pour commencer',                 note:""},
+ {k:'rhiz', par:'Protozoaires',  name:'Rhizopodes (amibes)',            note:"ils se déplacent par pseudopodes"},
+ {k:'flag', par:'Protozoaires',  name:'Flagellés',                      note:"ils se déplacent par un flagelle"},
+ {k:'apic', par:'Protozoaires',  name:'Apicomplexa (sporozoaires)',     note:"tous intracellulaires, à complexe apical"},
+ {k:'nem',  par:'Helminthes',    name:'Nématodes (vers ronds)',         note:"non segmentés, sexes séparés"},
+ {k:'cest', par:'Helminthes',    name:'Cestodes (vers plats segmentés)',note:"en anneaux, sans tube digestif"},
+ {k:'trem', par:'Helminthes',    name:'Trématodes (douves, bilharzies)',note:"plats, non segmentés, à ventouses"},
+ {k:'arth', par:'Arthropodes',   name:'Arthropodes',                    note:"à pattes articulées"}
+];
+const TAXO_BY = Object.fromEntries(TAXO_G.map(g => [g.k, g]));
+const TAXO = { // leçon → groupe
+ 'parasito-1':'gen',
+ 'parasito-22':'rhiz',
+ 'parasito-2':'flag', 'parasito-3':'flag', 'parasito-10':'flag', 'parasito-23':'flag',
+ 'parasito-4':'apic', 'parasito-5':'apic', 'parasito-6':'apic',
+ 'parasito-7':'nem', 'parasito-8':'nem', 'parasito-9':'nem', 'parasito-11':'nem', 'parasito-12':'nem',
+ 'parasito-13':'nem', 'parasito-14':'nem', 'parasito-15':'nem', 'parasito-16':'nem', 'parasito-17':'nem',
+ 'parasito-18':'cest', 'parasito-21':'cest',
+ 'parasito-19':'trem', 'parasito-20':'trem',
+ 'parasito-24':'arth'
+};
+const TAXO_NB = { // ce que le groupe ne dit pas tout seul
+ 'parasito-3':"la trichomonose est due à un flagellé, la balantidiose à un cilié : c'est la seule leçon à deux groupes",
+ 'parasito-13':'filaire', 'parasito-14':'filaire', 'parasito-15':'filaires'
+};
+const taxoOf = id => TAXO_BY[TAXO[id]] || null;
+const taxoSub = sub => Object.keys(TAXO).some(id => (CH[id]||{}).sub === sub);
+const taxoOn = () => String(S.prefs.taxo||'1') === '1'; // rangé par groupe par défaut
+
 // Icônes des matières (traits, 24 × 24)
 const MI={
  stetho:'<path d="M5 3v5a5 5 0 0 0 10 0V3"/><path d="M10 13v2.5a5 5 0 0 0 10 0V14"/><circle cx="20" cy="12" r="2"/>',
@@ -2279,6 +2326,7 @@ const plain = s => String(s||'').replace(/\{\{(.+?)\}\}/g,'[$1]').replace(/[*#=]
 const MODS={}, SUBS={}, CH={}, ALLMODS=[];
 const byCreated=(x,y)=>(x.created||0)-(y.created||0);
 function buildIndex(){
+  fusMap();
   for(const o of [CH,MODS,SUBS]) for(const k in o) delete o[k];
   ALLMODS.length=0;
   const cus=(S.custom||[]).filter(c=>c && !c.del);
@@ -2289,11 +2337,16 @@ function buildIndex(){
       const list=s.ch.map((t,i)=>({id:s.id+'-'+(i+1), title:t, sub:s.id, mod:m.id, custom:false}));
       const extra=cus.filter(c=>!c.kind && c.sub===s.id).sort(byCreated).map(c=>({id:c.id, title:c.title, sub:s.id, mod:m.id, custom:true}));
       const hid=new Set(hiddenChaps());
-      s.all=list.concat(extra).filter(c=>!hid.has(c.id)); s.all.forEach((c,i)=>{ c.n=i+1; CH[c.id]=c; });
+      const tous=list.concat(extra), ti=new Map(tous.map(c=>[c.id, c.title]));
+      s.all=tous.filter(c=>!hid.has(c.id) && fusLead(c.id)===c.id);
+      for(const c of s.all){ const g=fusOf(c.id); if(g.length>1){ c.fus=g.slice(); c.titles=g.map(x=>ti.get(x)||'').filter(Boolean);
+        if(c.titles.length>1) c.title=c.titles.join(' · '); } }
+      s.all.forEach((c,i)=>{ c.n=i+1; CH[c.id]=c; });
     }
   }
   buildInt();
 }
+const chOf = id => CH[id] || CH[fusLead(id)] || null; // la leçon, même si elle a été fusionnée dans une autre
 const allChapters = () => Object.values(CH);
 
 let QSWEEP={fix:0, libres:0}; // ce que le ménage des questions-réponses a trouvé au démarrage
@@ -2621,7 +2674,7 @@ function nextSrs(srs, g, fuzz=true, cap=null){
 }
 const isLearning = c => c.srs.state==='learning'||c.srs.state==='relearning';
 // Cartes prêtes : elles restent en attente tant que la leçon n'est pas marquée « Appris »
-const isHeld = c => !c.tmp && !!c.chap && !!CH[c.chap] && statusOf(c.chap)<2 && (!!c.ready || !c.srs || c.srs.state==='new'); // leçon pas encore « Appris » : ses nouvelles cartes attendent
+const isHeld = c => !c.tmp && !!c.chap && !!chOf(c.chap) && statusOf(fusLead(c.chap))<2 && (!!c.ready || !c.srs || c.srs.state==='new'); // leçon pas encore « Appris » : ses nouvelles cartes attendent
 const isLive = c => !c.tmp && !c.suspended && !c.ref && !isHeld(c); // c.ref : la réponse d'un objectif qui a ses QCM, à apprendre, pas en révision
 
 // ---------- Portée & files ----------
@@ -2636,14 +2689,16 @@ function inScope(c, scope){
   if(scope.startsWith('e:')) return c.exam===scope.slice(2);
   const [k,v]=scope.split(':'); const ch=CH[c.chap];
   if(k==='y') return !!c.syn && !!SYN_BY[c.syn] && SYN_BY[c.syn].sys===v;
-  if(k==='c') return c.chap===v;
-  if(!ch) return false;
-  if(k==='s') return ch.sub===v;
-  if(k==='m') return ch.mod===v;
+  if(k==='g') return !!c.chap && TAXO[c.chap]===v; // tout un groupe de parasites
+  if(k==='c') return c.chap===v || (fusIn(v) && fusOf(v).includes(c.chap));
+  const ch2=ch||chOf(c.chap); if(!ch2) return false;
+  if(k==='s') return ch2.sub===v;
+  if(k==='m') return ch2.mod===v;
   return true;
 }
 function scopeLabel(scope){
   if(!scope||scope==='all') return 'Tout le programme';
+  if(scope.startsWith('g:') && TAXO_BY[scope.slice(2)]) return TAXO_BY[scope.slice(2)].name;
   if(scope==='syn') return 'Fiches syndromes';
   if(scope==='tri') return 'Triades';
   if(scope==='exa') return 'Examen clinique';
@@ -2919,7 +2974,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 184; // à changer avec VERSION dans sw.js
+const APP_VER = 185; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3126,11 +3181,11 @@ function fbSheet(){
    <button class="btn btn-ghost" data-act="fb-again">Recommencer la feuille blanche</button></section>`;
 }
 // ---------- QCM de l'appli sur une leçon : en secours, quand tu n'as pas de QCM de la fac sous la main ----------
-const lessonQcms = id => Object.values(S.cards).filter(c=>c.chap===id && c.type==='qcm' && !c.tmp && !c.suspended && (c.answer||[]).length && (c.choices||[]).length);
+const lessonQcms = id => Object.values(S.cards).filter(c=>(c.chap===id||fusOf(id).includes(c.chap)) && c.type==='qcm' && !c.tmp && !c.suspended && (c.answer||[]).length && (c.choices||[]).length);
 // En sémiologie, l'examen pose des QROC : après les objectifs, on répond par écrit, corrigé élément par élément
 const isQroc = id => { const c=CH[id], m=c&&MODS[c.mod]; return !!m && /semio/.test(fold(m.name||'')); };
 const genTypesFor = id => isQroc(id)?['qa']:['qcm']; // les cartes d'une leçon : questions-réponses en sémiologie, QCM ailleurs
-const lessonQrocs = id => otSort(Object.values(S.cards).filter(c=>c.chap===id && c.type==='qa' && !c.tmp && !c.suspended && !c.ref && String(c.back||'').trim()));
+const lessonQrocs = id => otSort(Object.values(S.cards).filter(c=>(c.chap===id||fusOf(id).includes(c.chap)) && c.type==='qa' && !c.tmp && !c.suspended && !c.ref && String(c.back||'').trim()));
 const mqDone = ids => ids.every(isQroc)?'QROC faites':ids.some(isQroc)?'QCM et QROC faits':'QCM faits';
 // ---------- QCM : propositions mélangées à chaque passage ----------
 // Sinon on retient la place des bonnes réponses (« A, B, D », le dessin vert et rouge) au lieu de ce qu'elles disent.
@@ -3815,6 +3870,8 @@ function chapterSheet(id){
   const allCards=UI.chapAll===id || cards.length<=CARDS_SHOW;
   return sheetTop(s.name+' · '+c.n+'/'+s.all.length)+`
    <h2 style="font-size:1.5rem">${tMk(c.title,id)}</h2>
+   ${(()=>{ const g=taxoOf(id); if(!g||g.k==='gen') return ''; const nb=TAXO_NB[id]; // à quel groupe ce parasite appartient
+     return `<p class="small muted" style="margin:-6px 0 0">${g.par?esc(g.par)+' · ':''}${esc(g.name)}${nb?' · '+esc(nb):''}</p>`; })()}
    ${flowBanner(id)}
    ${genLineHTML(id)}${ocrLineHTML(id)}${chapDocs(id).length?'':`<button class="mis-line" data-act="doc-add" data-id="${id}"><span>Ton cours n'est pas encore déposé<span class="small muted" style="display:block">PDF, Word, photos</span></span><span class="mis-go">Déposer</span></button>`}
    ${obTopPanel(id)}
@@ -3834,6 +3891,8 @@ function chapterSheet(id){
    ${(()=>{ // le reste est là, replié : l'écran reste court
      const more=[synChapPanel(id), triChapPanel(id), readyPanel(id), exaChapPanel(id), trainChapPanel(id), intChapPanel(id), docsSection(id)].filter(x=>x&&x.trim()).join('');
      return more?`<details class="panel ch-more"${UI.chMore?' open':''}><summary data-act="ch-more"><strong>Plus sur cette leçon</strong></summary><div class="ch-more-in">${more}</div></details>`:''; })()}
+   ${(()=>{ const g=fusOf(id); if(g.length>1) return `<button class="btn btn-ghost" data-act="fus-split" data-id="${id}">Séparer ${plural(g.length,'leçon')}</button>`;
+     return SUBS[c.sub] && SUBS[c.sub].all.length>1 ? `<button class="btn btn-ghost" data-act="fus-open" data-id="${id}">Fusionner avec une autre leçon</button>` : ''; })()}
    ${c.custom?`<button class="btn danger" data-act="del-chap" data-id="${id}">Supprimer cette leçon</button>`
     :`<button class="btn btn-ghost" data-act="ch-hide" data-id="${id}">Nous ne faisons pas cette leçon : la masquer</button>`}`;
 }
@@ -6882,13 +6941,21 @@ const myLvl = () => LV[S.prefs.level] ? S.prefs.level : 'L3';
 const mySem = () => S.prefs.levelSem===2 ? 2 : 1;
 const hiddenMods = () => Array.isArray(S.prefs.hide) ? S.prefs.hide : [];
 const hiddenChaps = () => Array.isArray(S.prefs.chHide) ? S.prefs.chHide : []; // les leçons qu'on ne fait pas
+// ---------- Fusionner des leçons : plusieurs cours qui vont ensemble n'en font plus qu'un ----------
+// Rien n'est effacé : la première leçon du groupe porte les autres, et « Séparer » les rend telles quelles.
+const fusAll = () => (Array.isArray(S.prefs.fus)?S.prefs.fus:[]).filter(g=>Array.isArray(g)&&g.length>1);
+const FUS_M = new Map(); // leçon → son groupe, refait à chaque buildIndex
+function fusMap(){ FUS_M.clear(); for(const g of fusAll()) for(const id of g) if(!FUS_M.has(id)) FUS_M.set(id, g); }
+const fusOf   = id => FUS_M.get(id) || [id];          // toutes les leçons du groupe
+const fusLead = id => (FUS_M.get(id) || [id])[0];     // celle qui les porte
+const fusIn   = id => FUS_M.has(id);
 function modsOf(lvl, sem, all){ return ALLMODS.filter(m=>m.lvl===lvl && (!sem||m.sem===sem) && (all||!hiddenMods().includes(m.id))); }
 const modChaps = m => m.allSubs.flatMap(s=>s.all);
 function progOf(chs){ const st=[0,0,0,0]; chs.forEach(c=>st[statusOf(c.id)]++); const n=chs.length; return {n, st, pct:n?Math.round((st[2]+st[3])/n*100):0}; }
 function stBar(p){ const w=i=>p.n?p.st[i]/p.n*100:0; return `<span class="bar" role="img" aria-label="${p.st[3]} maîtrisés, ${p.st[2]} appris, ${p.st[1]} vus sur ${p.n}">${p.st[3]?`<i class="b3" style="width:${w(3)}%"></i>`:''}${p.st[2]?`<i class="b2" style="width:${w(2)}%"></i>`:''}${p.st[1]?`<i class="b1" style="width:${w(1)}%"></i>`:''}</span>`; }
 // matières proposées dans les listes de choix : celles de mon année, plus celles où j'ai déjà des cartes
 function myScopeMods(){ const set=new Set(modsOf(myLvl(),0).map(m=>m.id)); for(const c of Object.values(S.cards)){ const ch=CH[c.chap]; if(ch) set.add(ch.mod); } return ALLMODS.filter(m=>set.has(m.id)); }
-function chapMetaMaps(){ const cc={}, dc={}; for(const c of Object.values(S.cards)) cc[c.chap]=(cc[c.chap]||0)+1; for(const d of Object.values(S.docs)) dc[d.chap]=(dc[d.chap]||0)+1; return {cc, dc}; }
+function chapMetaMaps(){ const cc={}, dc={}; for(const c of Object.values(S.cards)){ const k=fusLead(c.chap); cc[k]=(cc[k]||0)+1; } for(const d of Object.values(S.docs)){ const k=fusLead(d.chap); dc[k]=(dc[k]||0)+1; } return {cc, dc}; }
 function chapRow(c, K, path){ const st=statusOf(c.id), n=K.cc[c.id]||0, open=UI.chOpen===c.id;
   const miss=!K.dc[c.id], press=miss&&st>=1; // leçon commencée sans son cours : c'est dit en toutes lettres ; sinon une pastille discrète
   const meta=[path?esc(MODS[c.mod].short+' › '+SUBS[c.sub].name):'', n?plural(n,'carte'):'', S.notes[c.id]&&S.notes[c.id].text?'notes':'', K.dc[c.id]?plural(K.dc[c.id],'document'):'', press?'<span class="miss">cours à déposer</span>':''].filter(Boolean).join(' · ');
@@ -6959,7 +7026,7 @@ function modSheet(){
   return h;
 }
 // ---------- Cartes prêtes : faites à partir des objectifs des cours de la promo ----------
-const READY=/*READY*/{"biochim-1":18,"biochim-2":12,"biochim-3":18,"biochim-4":15,"biochim-5":11,"biochim-6":28,"biochim-7":16,"bota-1":34,"bota-2":28,"bota-3":27,"bota-4":24,"bota-5":29,"cardio-1":23,"cardio-10":16,"cardio-11":13,"cardio-12":15,"cardio-2":26,"cardio-3":19,"cardio-4":20,"cardio-5":19,"cardio-6":13,"cardio-7":20,"cardio-8":13,"cardio-9":16,"dig-1":22,"dig-2":26,"dig-3":21,"dig-4":19,"dig-5":16,"dig-6":14,"dig-7":27,"endoc-1":24,"endoc-2":21,"endoc-3":27,"endoc-4":21,"endoc-5":7,"endoc-6":27,"endoc-7":14,"endoc-8":6,"gen-1":23,"gen-2":17,"gen-3":14,"gen-5":18,"gen-6":13,"hemato-1":4,"hemato-10":24,"hemato-11":22,"hemato-12":16,"hemato-13":13,"hemato-14":23,"hemato-15":17,"hemato-16":13,"hemato-17":22,"hemato-18":24,"hemato-2":16,"hemato-3":15,"hemato-4":22,"hemato-5":35,"hemato-6":13,"hemato-7":13,"hemato-8":19,"hemato-9":18,"hemsemio-1":21,"hemsemio-2":23,"hemsemio-3":19,"immuno-1":30,"immuno-2":18,"immuno-3":14,"immuno-4":13,"immuno-5":15,"immuno-6":15,"immuno-7":23,"immuno-8":35,"myco-1":22,"myco-10":23,"myco-11":23,"myco-12":20,"myco-13":41,"myco-14":49,"myco-2":49,"myco-3":40,"myco-4":49,"myco-5":22,"myco-6":29,"myco-7":50,"myco-8":44,"myco-9":42,"nephro-1":24,"nephro-2":17,"nephro-3":29,"nephro-4":26,"nephro-5":33,"nephro-6":19,"nephro-7":14,"nephro-8":16,"nephro-9":16,"neuro-1":17,"neuro-2":16,"neuro-3":23,"neuro-4":14,"neuro-5":22,"neuro-6":16,"neuro-7":19,"neuro-9":18,"parasito-1":46,"parasito-10":43,"parasito-11":30,"parasito-12":30,"parasito-13":41,"parasito-14":35,"parasito-15":45,"parasito-16":33,"parasito-17":32,"parasito-18":45,"parasito-19":44,"parasito-2":51,"parasito-20":36,"parasito-21":44,"parasito-22":42,"parasito-23":36,"parasito-24":29,"parasito-3":46,"parasito-4":39,"parasito-5":89,"parasito-6":46,"parasito-7":24,"parasito-8":25,"parasito-9":26,"pharmaco-1":16,"pharmaco-10":11,"pharmaco-11":19,"pharmaco-2":14,"pharmaco-3":17,"pharmaco-4":15,"pharmaco-5":15,"pharmaco-6":10,"pharmaco-7":14,"pharmaco-8":32,"pharmaco-9":35,"rhumato-2":79,"rhumato-3":23}/*/READY*/;
+const READY=/*READY*/{"biochim-1":18,"biochim-2":12,"biochim-3":18,"biochim-4":15,"biochim-5":11,"biochim-6":28,"biochim-7":16,"bota-1":34,"bota-2":28,"bota-3":27,"bota-4":24,"bota-5":29,"cardio-1":23,"cardio-10":16,"cardio-11":13,"cardio-12":15,"cardio-2":26,"cardio-3":19,"cardio-4":20,"cardio-5":19,"cardio-6":13,"cardio-7":20,"cardio-8":13,"cardio-9":16,"dig-1":22,"dig-2":26,"dig-3":21,"dig-4":19,"dig-5":16,"dig-6":14,"dig-7":27,"endoc-1":24,"endoc-2":21,"endoc-3":27,"endoc-4":21,"endoc-5":7,"endoc-6":27,"endoc-7":14,"endoc-8":6,"gen-1":23,"gen-2":17,"gen-3":14,"gen-4":18,"gen-5":18,"gen-6":13,"hemato-1":4,"hemato-10":24,"hemato-11":22,"hemato-12":16,"hemato-13":13,"hemato-14":23,"hemato-15":17,"hemato-16":13,"hemato-17":22,"hemato-18":24,"hemato-2":16,"hemato-3":15,"hemato-4":22,"hemato-5":35,"hemato-6":13,"hemato-7":13,"hemato-8":19,"hemato-9":18,"hemsemio-1":21,"hemsemio-2":23,"hemsemio-3":19,"immuno-1":30,"immuno-2":18,"immuno-3":14,"immuno-4":13,"immuno-5":15,"immuno-6":15,"immuno-7":23,"immuno-8":35,"myco-1":22,"myco-10":23,"myco-11":23,"myco-12":20,"myco-13":41,"myco-14":49,"myco-2":49,"myco-3":40,"myco-4":49,"myco-5":22,"myco-6":29,"myco-7":50,"myco-8":44,"myco-9":42,"nephro-1":24,"nephro-2":17,"nephro-3":29,"nephro-4":26,"nephro-5":33,"nephro-6":19,"nephro-7":14,"nephro-8":16,"nephro-9":16,"neuro-1":21,"neuro-2":17,"neuro-3":24,"neuro-4":16,"neuro-5":25,"neuro-6":21,"neuro-7":21,"neuro-8":26,"neuro-9":21,"parasito-1":46,"parasito-10":43,"parasito-11":30,"parasito-12":30,"parasito-13":41,"parasito-14":35,"parasito-15":45,"parasito-16":33,"parasito-17":32,"parasito-18":45,"parasito-19":44,"parasito-2":51,"parasito-20":36,"parasito-21":44,"parasito-22":42,"parasito-23":36,"parasito-24":29,"parasito-3":46,"parasito-4":39,"parasito-5":89,"parasito-6":46,"parasito-7":24,"parasito-8":25,"parasito-9":26,"pharmaco-1":16,"pharmaco-10":11,"pharmaco-11":19,"pharmaco-2":14,"pharmaco-3":17,"pharmaco-4":15,"pharmaco-5":15,"pharmaco-6":10,"pharmaco-7":14,"pharmaco-8":32,"pharmaco-9":35,"rhumato-1":41,"rhumato-2":79,"rhumato-3":23}/*/READY*/;
 const READY_DATA={};
 async function readyLoad(chap){ if(READY_DATA[chap]) return READY_DATA[chap]; const r=await fetch('cours/cartes/'+chap+'.json'); if(!r.ok) throw new Error('http'); return READY_DATA[chap]=await r.json(); }
 const readyHas = chap => Object.values(S.cards).some(c=>c.ready===chap);
@@ -6992,10 +7059,25 @@ function subSheet(){
    ${nCards?`<button class="btn btn-primary btn-lg" data-act="start" data-mode="${cnt.rev+cnt.lrn+cnt.nw?'srs':'cram'}" data-scope="s:${s.id}">Réviser · ${plural(nCards,'carte')}</button>`:''}
    ${readySubPanel(s)}
    ${misLineHTML(m.id)}
-   <div class="listbox">${s.all.map(c=>chapRow(c,K)).join('')||''}<button class="add-chap" data-act="add-chap" data-sub="${s.id}">+ Ajouter un cours</button></div>
+   ${taxoSub(s.id)?`<div class="seg seg-taxo" role="tablist"><button role="tab" data-act="taxo-view" data-v="1" aria-selected="${taxoOn()}">Par groupe</button><button role="tab" data-act="taxo-view" data-v="0" aria-selected="${!taxoOn()}">Programme</button></div>`:''}
+   ${taxoSub(s.id)&&taxoOn()?taxoListHTML(s,K):`<div class="listbox">${s.all.map(c=>chapRow(c,K)).join('')||''}<button class="add-chap" data-act="add-chap" data-sub="${s.id}">+ Ajouter un cours</button></div>`}
    ${(()=>{ const h=hiddenChaps().map(x=>({id:x, t:chTitleOf(x, s.id)})).filter(x=>x.t);
      return h.length?`<details class="peek"><summary>${plural(h.length,'leçon masquée','leçons masquées')}</summary><div class="chips" style="margin-top:6px">${h.map(x=>`<button class="chip" data-act="ch-unhide" data-id="${x.id}">Réafficher ${esc(x.t)}</button>`).join('')}</div></details>`:''; })()}
    ${s.custom?`<button class="btn danger" data-act="sub-del" data-id="${s.id}">Supprimer cette sous-matière</button>`:''}`;
+}
+function taxoListHTML(s, K){ // les leçons rangées par groupe de parasite, dans l'ordre où on les apprend
+  const reste=s.all.filter(c=>!TAXO[c.id]), vu=new Set();
+  const blocs=TAXO_G.map(g=>{ const cs=s.all.filter(c=>TAXO[c.id]===g.k); cs.forEach(c=>vu.add(c.id)); if(!cs.length) return '';
+    const p=progOf(cs), nC=cs.reduce((a,c)=>a+(K.cc[c.id]||0),0), par=g.par&&g.par!==(TAXO_G[TAXO_G.findIndex(x=>x.k===g.k)-1]||{}).par?g.par:'';
+    return (par?`<p class="taxo-par">${esc(par)}</p>`:'')+`<section class="taxo-g">
+      <div class="taxo-h"><span class="taxo-t">${esc(g.name)}</span><span class="taxo-d">${plural(cs.length,'leçon')} · ${p.pct} %</span></div>
+      ${g.note?`<p class="small muted taxo-note">${esc(g.note)}</p>`:''}
+      <div class="listbox">${cs.map(c=>chapRow(c,K)).join('')}</div>
+      ${nC?`<button class="btn btn-ghost btn-sm" data-act="start" data-mode="cram" data-scope="g:${g.k}">Réviser ce groupe · ${plural(nC,'carte')}</button>`:''}
+     </section>`; }).join('');
+  const autres=reste.length?`<section class="taxo-g"><div class="taxo-h"><span class="taxo-t">Ajoutées par toi</span><span class="taxo-d">${plural(reste.length,'leçon')}</span></div>
+    <div class="listbox">${reste.map(c=>chapRow(c,K)).join('')}</div></section>`:'';
+  return blocs+autres+`<div class="listbox"><button class="add-chap" data-act="add-chap" data-sub="${s.id}">+ Ajouter un cours</button></div>`;
 }
 function modAddSheet(){ const a=UI.modAdd;
   const prev={name:a.name, icon:a.icon, color:a.color, allSubs:[]};
@@ -7005,6 +7087,18 @@ function modAddSheet(){ const a=UI.modAdd;
    <div class="field"><span>Couleur du cahier</span><div class="colors">${COVERS.map((c,i)=>`<button data-act="mod-add-col" data-i="${i}" aria-pressed="${a.color===i}" aria-label="Couleur ${i+1}" style="background:${c}"></button>`).join('')}</div></div>
    <div class="field"><span>Aperçu</span><div class="cahiers" style="grid-template-columns:minmax(0,190px)" id="modAddPrev">${cahierCard(prev,true)}</div></div>
    <button class="btn btn-primary btn-lg" data-act="mod-add-go">Créer la matière</button>`; }
+function fusSheet(){ const id=UI.fusId, c=CH[id], s=SUBS[c.sub], pick=UI.fusPick||[];
+  const ti=new Map(); for(const x of (s.ch||[])) ti.set(s.id+'-'+((s.ch||[]).indexOf(x)+1), x);
+  const autres=s.all.filter(x=>x.id!==id), g=TAXO[id]||'';
+  const proches=g?autres.filter(x=>TAXO[x.id]===g):[], loin=autres.filter(x=>!proches.includes(x));
+  const rang = x => `<button class="pickrow" data-act="fus-pick" data-id="${x.id}" aria-pressed="${pick.includes(x.id)}"><span class="chap-n">${pad(x.n)}</span><span class="chap-t">${esc(x.title)}</span><span class="pickmark">${pick.includes(x.id)?'✓':''}</span></button>`;
+  const gn = g&&TAXO_BY[g] ? TAXO_BY[g].name : '';
+  return sheetTop('Fusionner des leçons')+`<p>Réunis <strong>${esc(c.title)}</strong> avec les leçons qui vont avec. Elles n'en feront plus qu'une : mêmes QCM, mêmes objectifs, une seule progression.</p>
+   ${!autres.length?'<p class="small muted">Il n\'y a pas d\'autre leçon ici.</p>':''}
+   ${proches.length?`<p class="taxo-par">${esc(gn)}</p><div class="listbox">${proches.map(rang).join('')}</div>`:''}
+   ${loin.length?`${proches.length?'<p class="taxo-par">Le reste de la sous-matière</p>':''}<div class="listbox">${loin.map(rang).join('')}</div>`:''}
+   ${autres.length?`<div class="fus-go"><button class="btn btn-primary btn-lg" data-act="fus-go"${pick.length?'':' disabled'}>Fusionner ${pick.length?plural(pick.length+1,'leçon'):'les leçons'}</button>
+   <p class="small muted" style="margin:6px 0 0">Rien n'est effacé : tu pourras les séparer à tout moment.</p></div>`:''}`; }
 function subAddSheet(){ const m=MODS[UI.subAddMod];
   return sheetTop('Nouvelle sous-matière')+`<p>Ajoute une sous-matière à <strong>${esc(m.name)}</strong> : une partie du programme, un enseignant, des travaux dirigés…</p>
    <label class="field">Nom<input type="text" id="subAddName" placeholder="Ex. Sémiologie respiratoire"></label>
@@ -7018,7 +7112,7 @@ function goMod(id, subId){ const m=MODS[id]; if(!m) return; UI.tab='prog'; lsSet
   UI.modId=id; UI.sheetStack.push(modSheet); if(subId && SUBS[subId] && m.allSubs.length>1){ UI.subId=subId; UI.sheetStack.push(subSheet); } paintSheet(); }
 document.addEventListener('click', e=>{
   const a=e.target.closest('[data-act]'); if(!a) return; const act=a.dataset.act, d=a.dataset;
-  if(!/^(pv-|mod-|sub-|set-level$|pref-lsem$)/.test(act)) return;
+  if(!/^(pv-|mod-|sub-|taxo-|fus-|ch-hide$|ch-unhide$|set-level$|pref-lsem$)/.test(act)) return;
   switch(act){
     case 'pv-root': UI.pvLvl='root'; UI.progQuery=''; window.scrollTo(0,0); render(); break;
     case 'pv-lvl': if(UI.pvLvl!==d.l){ UI.pvSem=(d.l===S.prefs.level)?mySem():1; } UI.pvLvl=d.l; UI.progQuery=''; window.scrollTo(0,0); render(); break;
@@ -7028,6 +7122,7 @@ document.addEventListener('click', e=>{
     case 'pref-lsem': S.prefs.levelSem=+d.s===2?2:1; if(!S.prefs.level) S.prefs.level=myLvl(); savePrefs(); rerender(); break;
     case 'mod-open': UI.modId=d.id; openSheet(modSheet); break;
     case 'sub-open': UI.subId=d.id; openSheet(subSheet); break;
+    case 'taxo-view': S.prefs.taxo=d.v==='1'?'1':'0'; savePrefs(); paintSheet(true); break;
     case 'mod-add': UI.modAdd={lvl:d.l, sem:+d.s===2?2:1, name:'', icon:'book', color:(modsOf(d.l,+d.s,true).length+3)%10}; openSheet(modAddSheet); break;
     case 'mod-add-ico': UI.modAdd.icon=d.k; paintSheet(true); break;
     case 'mod-add-col': UI.modAdd.color=+d.i; paintSheet(true); break;
@@ -7043,6 +7138,20 @@ document.addEventListener('click', e=>{
     case 'ch-hide': { const id=d.id, t=(CH[id]||{}).title||''; S.prefs.chHide=hiddenChaps().filter(x=>x!==id).concat(id); savePrefs(); buildIndex(); closeSheet();
       toast('« '+t+' » masquée. Tu la retrouves en bas de sa sous-matière.', 4200); break; }
     case 'ch-unhide': S.prefs.chHide=hiddenChaps().filter(x=>x!==d.id); savePrefs(); buildIndex(); paintSheet(true); rerender(); break;
+    case 'fus-open': UI.fusId=d.id; UI.fusPick=[]; openSheet(fusSheet); break;
+    case 'fus-pick': { const p=UI.fusPick||[]; UI.fusPick=p.includes(d.id)?p.filter(x=>x!==d.id):p.concat(d.id); paintSheet(true); break; }
+    case 'fus-go': { const id=UI.fusId, g=[id].concat(UI.fusPick||[]);
+      const ord=SUBS[CH[id].sub].all.map(x=>x.id), rang=x=>{ const i=ord.indexOf(x); return i<0?999:i; };
+      const ids=[...new Set(g)].sort((a,b)=>rang(a)-rang(b));
+      const st=Math.max(...ids.map(statusOf)); // la leçon qui porte le groupe garde l'état le plus avancé
+      S.prefs.fus=fusAll().filter(x=>!x.some(y=>ids.includes(y))).concat([ids]); savePrefs();
+      buildIndex(); setStatus(ids[0], st); ids.forEach(x=>preLoad(x));
+      UI.chapId=ids[0]; closeSheet(); openSheet(()=>chapterSheet(ids[0])); rerender();
+      toast(plural(ids.length,'leçon')+' fusionnées', 3600); break; }
+    case 'fus-split': { const g=fusOf(d.id), st=statusOf(fusLead(d.id));
+      S.prefs.fus=fusAll().filter(x=>x!==FUS_M.get(d.id)); savePrefs(); buildIndex();
+      g.forEach(x=>{ if(CH[x] && statusOf(x)<st) setStatus(x, st); });
+      closeSheet(); rerender(); toast('Leçons séparées', 3000); break; }
     case 'mod-del': armConfirm(a,'Confirmer : supprimer la matière',()=>{ const id=d.id; const subs=new Set(MODS[id].allSubs.map(s=>s.id));
       orphanCards(ch=>ch.mod===id); removeCustom(c=>c.id===id || (c.kind==='sub'&&c.mod===id) || (!c.kind&&subs.has(c.sub)));
       saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Matière supprimée (ses cartes sont gardées sans leçon)'); }); break;
@@ -10263,9 +10372,9 @@ function chapObjs(id){ // les tiens, sinon ceux relevés dans tes notes, dans te
   if(mine.length) return {src:p.obs==='claude'?'claude':'mine', list:mine, junk};
   const n=obOk(lessonObjs((S.notes[id]||{}).text||'')); if(n.length) return {src:'notes', list:n, junk};
   docScan(id); const dl=obOk(docObjs(id)); if(dl.length) return {src:'doc', list:dl, junk};
-  const g=obOk(objGroups(Object.values(S.cards).filter(c=>c.chap===id && !c.tmp)).map(x=>x.t).filter(Boolean)), r=READY_DATA[id];
-  if(!r && READY[id] && !MQ_LD.has(id)){ MQ_LD.add(id); readyLoad(id).then(()=>{ if(UI.sheetStack.length) paintSheet(true); else if(UI.chOpen===id) rerender(); }).catch(()=>{}); }
-  const ro=r&&Array.isArray(r.obj)?r.obj.map(String).filter(t=>t.trim() && !OBJ_NONE.test(t)):[];
+  const g=obOk(objGroups(Object.values(S.cards).filter(c=>fusOf(id).includes(c.chap) && !c.tmp)).map(x=>x.t).filter(Boolean));
+  for(const x of fusOf(id)){ if(!READY_DATA[x] && READY[x] && !MQ_LD.has(x)){ MQ_LD.add(x); readyLoad(x).then(()=>{ if(UI.sheetStack.length) paintSheet(true); else if(UI.chOpen===id) rerender(); }).catch(()=>{}); } }
+  const ro=[...new Set(fusOf(id).flatMap(x=>{ const d=READY_DATA[x]; return d&&Array.isArray(d.obj)?d.obj.map(String).filter(t=>t.trim() && !OBJ_NONE.test(t)):[]; }))];
   if(g.length && g.length>=ro.length) return {src:'cards', list:g, junk}; // tes cartes, si elles couvrent autant d'objectifs que le cours de la promo
   if(ro.length) return {src:'promo', list:ro, junk};
   return {src:'', list:[], junk};
@@ -10773,11 +10882,11 @@ async function qcmFix(){ // tes anciennes questions-réponses hors sémio devien
 const QG_K = {c:'cards', e:'exam', a:'ann'}; // les trois groupes de QCM d'une leçon
 const QG_N = {c:'QCM du cours', e:'Qui peuvent tomber', a:'Annales'};
 const QG_D = {c:'Le cours et le livre de la matière', e:'Dans le style des épreuves, objectif par objectif', a:'Les vraies épreuves des années passées'};
-const promoQcmsG = (id, g) => { const r=READY_DATA[id], k=QG_K[g]||'cards', a=r&&Array.isArray(r[k])?r[k]:[];
+const promoQcmsG = (id, g) => { const k=QG_K[g]||'cards', a=fusOf(id).flatMap(x=>{ const r=READY_DATA[x]; return r&&Array.isArray(r[k])?r[k]:[]; });
   return a.filter(x=>Array.isArray(x)&&x[0]==='m'&&x[1]&&Array.isArray(x[2])&&Array.isArray(x[3]))
     .map(x=>({type:'qcm', g, front:String(x[1]), choices:x[2].map(String), answer:x[3].slice(), back:String(x[4]||'')})); };
 const promoQcms = id => [...promoQcmsG(id,'c'), ...promoQcmsG(id,'e'), ...promoQcmsG(id,'a')]; // hors sémio : le cours de la promo en QCM
-const promoQrocs = id => { const r=READY_DATA[id]; return r&&Array.isArray(r.cards)?r.cards.filter(x=>Array.isArray(x)&&x[0]==='q'&&x[1]&&x[2]).map(x=>({front:String(x[1]), back:String(x[2])})):[]; };
+const promoQrocs = id => fusOf(id).flatMap(x=>{ const r=READY_DATA[x]; return r&&Array.isArray(r.cards)?r.cards.filter(y=>Array.isArray(y)&&y[0]==='q'&&y[1]&&y[2]).map(y=>({front:String(y[1]), back:String(y[2])})):[]; });
 const preKey = t => fold(plain(t)).replace(/[^a-z0-9]/g,'');
 const qKey = q => preKey(String(q.front||'')) + '#' + preKey((q.choices||[]).join('|')); // deux QCM ne se confondent que si l'énoncé et les propositions se ressemblent
 function qBucket(id, g){ // ce que contient un groupe, et ce qu'il te reste à y faire
@@ -10794,7 +10903,7 @@ function qByObj(id, ids){ // les questions arrivent objectif par objectif
   return ids.slice().sort((a,b)=>(r.has(a)?r.get(a):L.length)-(r.has(b)?r.get(b):L.length));
 }
 const preCan = id => !!(CH[id] && chapObjs(id).list.length && (READY[id] || lessonQrocs(id).length)); // de quoi poser une question par objectif
-async function preLoad(id){ if(READY[id] && !READY_DATA[id]){ try{ await readyLoad(id); }catch{} } }
+async function preLoad(id){ for(const x of fusOf(id)){ if(READY[x] && !READY_DATA[x]){ try{ await readyLoad(x); }catch{} } } }
 async function preQuestions(id){ // une question par objectif : la tienne si tu en as une, sinon celle du cours de la promo qui lui va
   await preLoad(id); // le cours de la promo d'abord : c'est lui qui porte les objectifs quand tu n'en as pas saisi
   const L=chapObjs(id).list; if(!L.length) return [];
@@ -11115,7 +11224,7 @@ function meOffHTML(){
    <p class="small muted" style="margin:0">Tes cartes, tes notes et ta progression sont déjà sur ton téléphone : elles marchent sans connexion.</p>
    ${stLineHTML()}</div>`;
 }
-const WARM_V='17'; // à monter seulement quand les paquets de QCM du cours changent
+const WARM_V='18'; // à monter seulement quand les paquets de QCM du cours changent
 // Les QCM de tes matières arrivent tout seuls, une fois, dès qu'il y a du réseau : sinon une leçon
 // ouverte hors connexion n'en montre aucun. Environ 300 Ko pour un semestre, et c'est gardé ensuite.
 async function offWarm(){

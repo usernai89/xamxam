@@ -213,10 +213,38 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   QCM à 5 propositions (`["m", énoncé, [props], [bonnes], explication]`). L'examen d'abord et
   « QCM de l'appli » servent ces QCM ; les QROC restent à la sémiologie seule.
   Code : `promoQcms`, `preQuestions`, `qnow-go`. Converties : toutes les matières hors sémiologie,
-  soit 2573 QCM (parasitologie 957, mycologie 503, hématologie 328, pharmacologie 198, immunologie 163,
+  soit 2593 QCM (parasitologie 957, mycologie 503, hématologie 328, pharmacologie 198, immunologie 163,
   botanique 142, biochimie 118) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Fusionner des leçons qui vont ensemble** : au bas d'une leçon, « Fusionner avec une autre
+  leçon » ouvre la liste de sa sous-matière — les leçons du même groupe de parasite d'abord —
+  et les leçons choisies n'en font plus qu'une : un seul titre, les QCM réunis, les objectifs
+  réunis, une seule progression, une seule révision. Rien n'est effacé : « Séparer » les remet
+  telles quelles, avec leurs cartes et l'état le plus avancé du groupe.
+  Code : `S.prefs.fus`, `fusOf`, `fusLead`, `fusSheet`, actions `fus-open` / `fus-pick` /
+  `fus-go` / `fus-split`.
+- **Le bouton « Nous ne faisons pas cette leçon : la masquer » répond enfin** : son clic était
+  écarté par le filtre du gestionnaire, la leçon restait dans la liste. Corrigé, et vérifié par
+  une suite de tests à part.
+- **La parasitologie rangée par groupe de parasite** : dans la sous-matière, les leçons arrivent
+  par famille — **Protozoaires** (rhizopodes, flagellés, **Apicomplexa**), **Helminthes** (nématodes,
+  cestodes, trématodes) et **Arthropodes** — chaque groupe avec son nombre de leçons, son
+  pourcentage appris, le trait qui le distingue en une ligne, et un bouton « Réviser ce groupe ».
+  Les numéros du programme ne changent pas. Un bouton « Par groupe / Programme » bascule et le
+  choix est gardé ; l'écran d'une leçon rappelle son groupe sous le titre.
+  Code : `TAXO`, `TAXO_G`, `TAXO_NB`, `taxoOf`, `taxoListHTML`, portée `g:<groupe>`.
+- **Les QCM du TD de sémiologie neurologique sont dans l'appli** : 21 questions du document de la
+  promo, réparties sur 8 leçons (compression médullaire, HTIC, syndrome méningé, réflexes et
+  syndrome neurogène périphérique, syndrome pyramidal, comas, syndrome parkinsonien, nerfs crâniens).
+  Les intitulés et les propositions sont ceux du document ; les corrigés n'y figurant pas, ils sont
+  établis d'après les cours de sémiologie neurologique, et chaque correction le dit.
+  Les deux questions dont l'énoncé ne collait pas à ses propositions ont été laissées de côté.
+- **Trois leçons de sémiologie qui n'avaient aucune question en ont maintenant** : troubles de
+  l'équilibre, de la marche et syndrome cérébelleux (26 QROC), lésions élémentaires en
+  dermatologie (18) et ostéoporose et ostéomalacie (41), d'après les cours des professeurs
+  déposés sur le Drive. Du semestre 5, seule « Immunologie des cancers » reste sans question :
+  son cours n'est pas encore sur le Drive.
 - **Trois groupes de QCM par leçon, et un bouton qui prend tout** : sous « 2. Les QCM de la leçon »,
   un premier bouton **« Tous ensemble »** lance la totalité, puis trois lignes séparent
   **« QCM du cours »** (le cours et le livre de la matière), **« Qui peuvent tomber »**
