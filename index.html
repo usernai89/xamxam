@@ -247,6 +247,9 @@ details.mod>summary+.sub-h{border-top:0}
 .mis-list{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--surface)}
 .mis-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--line)}
 .mis-row:first-child{border-top:0}
+.qg-row{width:100%;justify-content:space-between;gap:12px;background:transparent;color:var(--fg);font:inherit;text-align:left;min-height:46px;padding:11px 14px;border-left:0;border-right:0;border-bottom:0}
+.qg-row .t{font-weight:700}
+.qg-row .d{color:var(--muted);font-size:.8125rem;white-space:nowrap}
 .mis-t{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
 .mis-t b{display:block;font-size:0.9375rem;line-height:1.3;overflow-wrap:anywhere}
 .mis-t .small{display:block}
@@ -2285,7 +2288,8 @@ function buildIndex(){
     for(const s of m.allSubs){ s.mod=m.id; SUBS[s.id]=s;
       const list=s.ch.map((t,i)=>({id:s.id+'-'+(i+1), title:t, sub:s.id, mod:m.id, custom:false}));
       const extra=cus.filter(c=>!c.kind && c.sub===s.id).sort(byCreated).map(c=>({id:c.id, title:c.title, sub:s.id, mod:m.id, custom:true}));
-      s.all=list.concat(extra); s.all.forEach((c,i)=>{ c.n=i+1; CH[c.id]=c; });
+      const hid=new Set(hiddenChaps());
+      s.all=list.concat(extra).filter(c=>!hid.has(c.id)); s.all.forEach((c,i)=>{ c.n=i+1; CH[c.id]=c; });
     }
   }
   buildInt();
@@ -2915,7 +2919,7 @@ try{ new MutationObserver(applyTheme).observe(document.documentElement,{attribut
 
 // ---------- Claude (IA) ----------
 const PWA = !!window.XAMXAM_PWA;
-const APP_VER = 183; // à changer avec VERSION dans sw.js
+const APP_VER = 184; // à changer avec VERSION dans sw.js
 let installEvt=null;
 const AI = { sample:null, images:null, ready:false };
 async function aiInit(){
@@ -3830,7 +3834,8 @@ function chapterSheet(id){
    ${(()=>{ // le reste est là, replié : l'écran reste court
      const more=[synChapPanel(id), triChapPanel(id), readyPanel(id), exaChapPanel(id), trainChapPanel(id), intChapPanel(id), docsSection(id)].filter(x=>x&&x.trim()).join('');
      return more?`<details class="panel ch-more"${UI.chMore?' open':''}><summary data-act="ch-more"><strong>Plus sur cette leçon</strong></summary><div class="ch-more-in">${more}</div></details>`:''; })()}
-   ${c.custom?`<button class="btn danger" data-act="del-chap" data-id="${id}">Supprimer cette leçon</button>`:''}`;
+   ${c.custom?`<button class="btn danger" data-act="del-chap" data-id="${id}">Supprimer cette leçon</button>`
+    :`<button class="btn btn-ghost" data-act="ch-hide" data-id="${id}">Nous ne faisons pas cette leçon : la masquer</button>`}`;
 }
 const CARDS_SHOW=0; // aucune carte en aperçu : la liste s'ouvre d'un bouton
 function noteLong(t){ return !!t && (t.length>1200 || t.split('\n').length>18); }
@@ -4511,9 +4516,9 @@ async function generate(){
 function saveGenerated(){ // les cartes de Claude vont directement dans la leçon, sans étape de relecture
   const g=UI.gen; const ids=[];
   const base=now(); let k=0; // créées du général au détail : les nouvelles cartes arrivent dans cet ordre
-  const have=new Set(Object.values(S.cards).filter(c=>c.chap===g.chap && !c.tmp).map(c=>preKey(c.front))); let dup=0; // une question déjà dans la leçon n'y entre pas deux fois
+  const have=new Set(Object.values(S.cards).filter(c=>c.chap===g.chap && !c.tmp).map(qKey)); let dup=0; // une question déjà dans la leçon n'y entre pas deux fois
   for(const r of byLvl((g.results||[]).filter(r=>!r.off))){
-    const k2=preKey(r.front); if(k2 && have.has(k2)){ dup++; continue; } if(k2) have.add(k2);
+    const k2=qKey(r); if(k2!=='#' && have.has(k2)){ dup++; continue; } if(k2!=='#') have.add(k2);
     const c=newCard({chap:g.chap, type:r.type, front:r.front, back:r.back, hint:r.hint||'', obj:r.obj||'', lvl:r.lvl||0, redo:REDO_V, created:base+(k++)*10, choices:r.choices||[], answer:r.answer||[]}); saveCard(c); ids.push(c.id); }
   if(g.chap && statusOf(g.chap)===0) setStatus(g.chap,1);
   g.results=null; g.saved=ids.length?{ids, chap:g.chap, text:g.text, objs:lessonObjs(g.text)}:null; updateDueDot();
@@ -6876,6 +6881,7 @@ document.addEventListener('toggle', e=>{ const el=e.target; if(el.matches && el.
 const myLvl = () => LV[S.prefs.level] ? S.prefs.level : 'L3';
 const mySem = () => S.prefs.levelSem===2 ? 2 : 1;
 const hiddenMods = () => Array.isArray(S.prefs.hide) ? S.prefs.hide : [];
+const hiddenChaps = () => Array.isArray(S.prefs.chHide) ? S.prefs.chHide : []; // les leçons qu'on ne fait pas
 function modsOf(lvl, sem, all){ return ALLMODS.filter(m=>m.lvl===lvl && (!sem||m.sem===sem) && (all||!hiddenMods().includes(m.id))); }
 const modChaps = m => m.allSubs.flatMap(s=>s.all);
 function progOf(chs){ const st=[0,0,0,0]; chs.forEach(c=>st[statusOf(c.id)]++); const n=chs.length; return {n, st, pct:n?Math.round((st[2]+st[3])/n*100):0}; }
@@ -6953,7 +6959,7 @@ function modSheet(){
   return h;
 }
 // ---------- Cartes prêtes : faites à partir des objectifs des cours de la promo ----------
-const READY=/*READY*/{"biochim-1":18,"biochim-2":12,"biochim-3":18,"biochim-4":15,"biochim-5":11,"biochim-7":16,"bota-1":34,"bota-2":28,"bota-3":27,"bota-4":24,"bota-5":29,"cardio-1":23,"cardio-10":16,"cardio-11":13,"cardio-12":15,"cardio-2":26,"cardio-3":19,"cardio-4":20,"cardio-5":19,"cardio-6":13,"cardio-7":20,"cardio-8":13,"cardio-9":16,"dig-1":22,"dig-2":26,"dig-3":21,"dig-4":19,"dig-5":16,"dig-6":14,"dig-7":27,"endoc-1":24,"endoc-2":21,"endoc-3":27,"endoc-4":19,"endoc-5":4,"endoc-6":27,"endoc-7":10,"endoc-8":5,"gen-1":23,"gen-2":17,"gen-3":14,"gen-5":18,"gen-6":13,"hemato-1":4,"hemato-11":22,"hemato-12":16,"hemato-13":13,"hemato-15":17,"hemato-17":22,"hemato-2":16,"hemato-3":15,"hemato-4":22,"hemato-6":13,"hemato-7":13,"hemato-9":18,"hemsemio-1":21,"hemsemio-2":23,"hemsemio-3":19,"immuno-1":30,"immuno-2":18,"immuno-3":14,"immuno-4":13,"immuno-5":15,"immuno-6":15,"myco-1":22,"myco-10":23,"myco-11":23,"myco-12":20,"myco-13":41,"myco-14":49,"myco-2":49,"myco-3":40,"myco-4":49,"myco-5":22,"myco-6":29,"myco-7":50,"myco-8":44,"myco-9":42,"nephro-1":24,"nephro-2":17,"nephro-3":29,"nephro-4":26,"nephro-5":33,"nephro-6":19,"nephro-7":14,"nephro-8":16,"nephro-9":16,"neuro-1":17,"neuro-2":16,"neuro-3":23,"neuro-4":14,"neuro-5":22,"neuro-6":16,"neuro-7":19,"neuro-9":18,"parasito-1":46,"parasito-10":43,"parasito-11":30,"parasito-12":30,"parasito-13":41,"parasito-14":35,"parasito-15":45,"parasito-16":33,"parasito-17":32,"parasito-18":45,"parasito-19":44,"parasito-2":51,"parasito-20":36,"parasito-21":44,"parasito-22":42,"parasito-23":36,"parasito-24":29,"parasito-3":46,"parasito-4":39,"parasito-5":89,"parasito-6":46,"parasito-7":24,"parasito-8":25,"parasito-9":26,"pharmaco-1":16,"pharmaco-10":11,"pharmaco-2":14,"pharmaco-3":17,"pharmaco-4":15,"pharmaco-5":15,"pharmaco-6":10,"pharmaco-7":14,"rhumato-2":79,"rhumato-3":23}/*/READY*/;
+const READY=/*READY*/{"biochim-1":18,"biochim-2":12,"biochim-3":18,"biochim-4":15,"biochim-5":11,"biochim-6":28,"biochim-7":16,"bota-1":34,"bota-2":28,"bota-3":27,"bota-4":24,"bota-5":29,"cardio-1":23,"cardio-10":16,"cardio-11":13,"cardio-12":15,"cardio-2":26,"cardio-3":19,"cardio-4":20,"cardio-5":19,"cardio-6":13,"cardio-7":20,"cardio-8":13,"cardio-9":16,"dig-1":22,"dig-2":26,"dig-3":21,"dig-4":19,"dig-5":16,"dig-6":14,"dig-7":27,"endoc-1":24,"endoc-2":21,"endoc-3":27,"endoc-4":21,"endoc-5":7,"endoc-6":27,"endoc-7":14,"endoc-8":6,"gen-1":23,"gen-2":17,"gen-3":14,"gen-5":18,"gen-6":13,"hemato-1":4,"hemato-10":24,"hemato-11":22,"hemato-12":16,"hemato-13":13,"hemato-14":23,"hemato-15":17,"hemato-16":13,"hemato-17":22,"hemato-18":24,"hemato-2":16,"hemato-3":15,"hemato-4":22,"hemato-5":35,"hemato-6":13,"hemato-7":13,"hemato-8":19,"hemato-9":18,"hemsemio-1":21,"hemsemio-2":23,"hemsemio-3":19,"immuno-1":30,"immuno-2":18,"immuno-3":14,"immuno-4":13,"immuno-5":15,"immuno-6":15,"immuno-7":23,"immuno-8":35,"myco-1":22,"myco-10":23,"myco-11":23,"myco-12":20,"myco-13":41,"myco-14":49,"myco-2":49,"myco-3":40,"myco-4":49,"myco-5":22,"myco-6":29,"myco-7":50,"myco-8":44,"myco-9":42,"nephro-1":24,"nephro-2":17,"nephro-3":29,"nephro-4":26,"nephro-5":33,"nephro-6":19,"nephro-7":14,"nephro-8":16,"nephro-9":16,"neuro-1":17,"neuro-2":16,"neuro-3":23,"neuro-4":14,"neuro-5":22,"neuro-6":16,"neuro-7":19,"neuro-9":18,"parasito-1":46,"parasito-10":43,"parasito-11":30,"parasito-12":30,"parasito-13":41,"parasito-14":35,"parasito-15":45,"parasito-16":33,"parasito-17":32,"parasito-18":45,"parasito-19":44,"parasito-2":51,"parasito-20":36,"parasito-21":44,"parasito-22":42,"parasito-23":36,"parasito-24":29,"parasito-3":46,"parasito-4":39,"parasito-5":89,"parasito-6":46,"parasito-7":24,"parasito-8":25,"parasito-9":26,"pharmaco-1":16,"pharmaco-10":11,"pharmaco-11":19,"pharmaco-2":14,"pharmaco-3":17,"pharmaco-4":15,"pharmaco-5":15,"pharmaco-6":10,"pharmaco-7":14,"pharmaco-8":32,"pharmaco-9":35,"rhumato-2":79,"rhumato-3":23}/*/READY*/;
 const READY_DATA={};
 async function readyLoad(chap){ if(READY_DATA[chap]) return READY_DATA[chap]; const r=await fetch('cours/cartes/'+chap+'.json'); if(!r.ok) throw new Error('http'); return READY_DATA[chap]=await r.json(); }
 const readyHas = chap => Object.values(S.cards).some(c=>c.ready===chap);
@@ -6970,6 +6976,12 @@ function readyReadHTML(d){ return d.cards.map(c=>c[0]==='m'
     : c[0]==='c'
     ? `<div class="panel" style="padding:12px">${md(c[1].replace(/\{\{(.+?)\}\}/g,'**$1**'))}</div>`
     : `<div class="panel" style="padding:12px"><p style="margin:0 0 6px"><strong>${esc(c[1])}</strong></p>${md(c[2]||'')}</div>`).join(''); }
+function chTitleOf(id, sub){ // le titre d'une leçon masquée de cette sous-matière
+  const s=SUBS[sub]; if(!s) return '';
+  const i=String(id).startsWith(sub+'-') ? +String(id).slice(sub.length+1) : 0;
+  if(i>=1 && s.ch && s.ch[i-1]) return s.ch[i-1];
+  const c=(S.custom||[]).find(x=>x && x.id===id && x.sub===sub); return c?c.title:'';
+}
 function subSheet(){
   const s=SUBS[UI.subId]; if(!s) return sheetTop('Sous-matière')+'<p>Cette sous-matière n\'existe plus.</p>';
   const m=MODS[s.mod], p=progOf(s.all), K=chapMetaMaps();
@@ -6981,6 +6993,8 @@ function subSheet(){
    ${readySubPanel(s)}
    ${misLineHTML(m.id)}
    <div class="listbox">${s.all.map(c=>chapRow(c,K)).join('')||''}<button class="add-chap" data-act="add-chap" data-sub="${s.id}">+ Ajouter un cours</button></div>
+   ${(()=>{ const h=hiddenChaps().map(x=>({id:x, t:chTitleOf(x, s.id)})).filter(x=>x.t);
+     return h.length?`<details class="peek"><summary>${plural(h.length,'leçon masquée','leçons masquées')}</summary><div class="chips" style="margin-top:6px">${h.map(x=>`<button class="chip" data-act="ch-unhide" data-id="${x.id}">Réafficher ${esc(x.t)}</button>`).join('')}</div></details>`:''; })()}
    ${s.custom?`<button class="btn danger" data-act="sub-del" data-id="${s.id}">Supprimer cette sous-matière</button>`:''}`;
 }
 function modAddSheet(){ const a=UI.modAdd;
@@ -7026,6 +7040,9 @@ document.addEventListener('click', e=>{
       const t=now(); S.custom.push({id:uid('s'), kind:'sub', mod:UI.subAddMod, title:name, created:t, t}); saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Sous-matière ajoutée'); break; }
     case 'mod-hide': { const id=d.id; S.prefs.hide=hiddenMods().filter(x=>x!==id).concat(id); savePrefs(); closeSheet(); toast('Matière masquée. Tu peux la réafficher en bas de la page.', 3600); break; }
     case 'mod-unhide': S.prefs.hide=hiddenMods().filter(x=>x!==d.id); savePrefs(); rerender(); break;
+    case 'ch-hide': { const id=d.id, t=(CH[id]||{}).title||''; S.prefs.chHide=hiddenChaps().filter(x=>x!==id).concat(id); savePrefs(); buildIndex(); closeSheet();
+      toast('« '+t+' » masquée. Tu la retrouves en bas de sa sous-matière.', 4200); break; }
+    case 'ch-unhide': S.prefs.chHide=hiddenChaps().filter(x=>x!==d.id); savePrefs(); buildIndex(); paintSheet(true); rerender(); break;
     case 'mod-del': armConfirm(a,'Confirmer : supprimer la matière',()=>{ const id=d.id; const subs=new Set(MODS[id].allSubs.map(s=>s.id));
       orphanCards(ch=>ch.mod===id); removeCustom(c=>c.id===id || (c.kind==='sub'&&c.mod===id) || (!c.kind&&subs.has(c.sub)));
       saveLocal(); cloudPut('progress'); buildIndex(); closeSheet(); toast('Matière supprimée (ses cartes sont gardées sans leçon)'); }); break;
@@ -7292,16 +7309,16 @@ document.addEventListener('click', async e=>{
     case 'fb-open': UI.fb={id:d.id, lv:[1,2,3].includes(+d.lv)?+d.lv:1, text:'', res:null}; openSheet(fbSheet); break;
     case 'fb-check': { const F=UI.fb; if(!F) break; const t=$('#fbText'); if(t) F.text=t.value; if(!String(F.text||'').trim()){ toast("Écris d'abord ce dont tu te souviens."); break; } fbCheck(); paintSheet(); break; }
     case 'fb-again': if(UI.fb){ UI.fb.res=null; UI.fb.text=''; paintSheet(); } break;
-    case 'qnow-go': { const id0=d.id; await preLoad(id0);
-      const own0=lessonQcms(id0), seen0=new Set(own0.map(c=>preKey(c.front))), ids=own0.map(c=>c.id); let tmp0=false;
-      antPurge(); for(const q of promoQcms(id0)){ const k=preKey(q.front); if(seen0.has(k)) continue; seen0.add(k);
-        const c=newCard({chap:id0, type:'qcm', front:q.front, back:q.back, choices:q.choices, answer:q.answer, redo:REDO_V}); saveCard(c); ids.push(c.id); tmp0=false; } // ces QCM sont ceux de ton cours : ils restent, et reviennent en révision
+    case 'qnow-go': { const id0=d.id, g0=QG_K[d.g]?d.g:''; await preLoad(id0);
+      const own0=lessonQcms(id0).filter(c=>!g0||(c.g||'c')===g0), seen0=new Set(own0.map(qKey)), ids=own0.map(c=>c.id); let tmp0=false;
+      antPurge(); for(const q of (g0?promoQcmsG(id0, g0):promoQcms(id0))){ const k=qKey(q); if(seen0.has(k)) continue; seen0.add(k);
+        const c=newCard({chap:id0, type:'qcm', front:q.front, back:q.back, choices:q.choices, answer:q.answer, g:q.g||'c', redo:REDO_V}); saveCard(c); ids.push(c.id); tmp0=false; } // ces QCM sont ceux de ton cours : ils restent, et reviennent en révision
       // On ne refait pas ce qui est déjà su : seulement ce que tu n'as jamais vu, et ce que l'appli te redemande
       // aujourd'hui. « Les refaire quand même » reprend tout.
       if(d.all!=='1'){ const left=ids.filter(x=>S.cards[x] && qLeft(S.cards[x]));
         if(!left.length){ toast('Tes QCM de cette leçon sont faits. L\'appli te les ramène au bon moment.', 3600); break; }
         ids.length=0; ids.push(...left); }
-      if(!ids.length) break; const stack=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+d.id, {ids, qnow:true, tmpOk:tmp0}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
+      if(!ids.length) break; const stack=UI.sheetStack.slice(); UI.sheetStack=[]; paintSheet(); if(SESS){ $('#session').hidden=true; SESS=null; } startSession('list', 'c:'+d.id, {ids:qByObj(id0, ids), qnow:true, tmpOk:tmp0}); if(SESS) SESS.stack=stack; else { UI.sheetStack=stack; paintSheet(true); } break; }
     case 'qnow-ai': antMode('qcm'); antOpen(d.id); break;
     case 'qroc-ai': antMode('qroc'); antOpen(d.id); break; // QROC préparées par Claude, rien n'est enregistré
     case 'sh-how': if(UI.share){ UI.share.how=d.k; paintSheet(true); } break;
@@ -10543,7 +10560,7 @@ function mqQrocHTML(id, p, n, st, nq){ // étape 2 en sémiologie : les QROC, à
   const nr=rOwn.length, np=rNew.length, tot=nr+np, left=np+rOwn.filter(qLeft).length, P=preOf(id);
   // Quand le TD de la promo pose aussi des QCM sur cette leçon, ils sont là : en sémiologie,
   // l'examen pose des QROC, mais les QCM du TD servent à se fixer après coup.
-  const mOwn=lessonQcms(id), mNew=promoQcms(id).filter(q=>!mOwn.some(c=>preKey(c.front)===preKey(q.front)));
+  const mOwn=lessonQcms(id), mNew=promoQcms(id).filter(q=>!mOwn.some(c=>qKey(c)===qKey(q)));
   const nm=mOwn.length+mNew.length, mLeft=mNew.length+mOwn.filter(qLeft).length;
   return `<section class="panel stack${UI.mqFocus==='qcm'?' mq-hi':''}" id="mqQ"><h3 style="margin:0">2. Tes QROC</h3>
     <p class="small" style="margin:0">En sémiologie, l'examen pose des QROC. ${p.od?'Maintenant, réponds':'Ensuite, réponds'} par écrit aux questions de cette leçon : l'appli corrige élément par élément${tot?' et note ton score':''}.</p>
@@ -10582,12 +10599,14 @@ function mqSheet(){
     ${p.od?`<p class="small ok-txt" style="margin:0"><strong>Objectifs appris le ${esc(fmtShort(new Date(p.od)))} ✓</strong></p>`
      :`<button class="btn btn-primary" id="mqOd" data-act="mq-od">J'ai appris mes objectifs</button>`}
    </section>`;
-  const qOwn=lessonQcms(id), qNew=promoQcms(id).filter(q=>!qOwn.some(c=>preKey(c.front)===preKey(q.front)));
+  const qOwn=lessonQcms(id), qNew=promoQcms(id).filter(q=>!qOwn.some(c=>qKey(c)===qKey(q)));
   const nq=qOwn.length+qNew.length, nqLeft=qNew.length+qOwn.filter(qLeft).length;
-  const s2=isQroc(id)?mqQrocHTML(id, p, n, st, nq):`<section class="panel stack${UI.mqFocus==='qcm'?' mq-hi':''}" id="mqQ"><h3 style="margin:0">2. Tes QCM de la fac</h3>
-    <p class="small" style="margin:0">${p.od?'Maintenant, fais':'Ensuite, fais'} les QCM de ta fac sur cette leçon&nbsp;: annales, fascicules, QCM de ta promo.</p>
-    ${nq?(nqLeft?`<button class="btn btn-soft" data-act="qnow-go" data-id="${id}">Les QCM du cours · ${plural(nqLeft,'question')}</button>
-      <p class="small muted" style="margin:0">Dans l'appli, tout de suite, rien à préparer.</p>`
+  const QB=['c','e','a'].map(g=>({g, ...qBucket(id, g)})).filter(b=>b.n);
+  const s2=isQroc(id)?mqQrocHTML(id, p, n, st, nq):`<section class="panel stack${UI.mqFocus==='qcm'?' mq-hi':''}" id="mqQ"><h3 style="margin:0">2. Les QCM de la leçon</h3>
+    <p class="small" style="margin:0">${p.od?'Maintenant, fais':'Ensuite, fais'} les QCM de cette leçon. Ils arrivent objectif par objectif.</p>
+    ${nq?(nqLeft?`<button class="btn btn-soft" data-act="qnow-go" data-id="${id}">${QB.length>1?'Tous ensemble':'Les QCM du cours'} · ${plural(nqLeft,'question')}</button>
+      ${QB.length>1?`<div class="mis-list">${QB.map(b=>`<button class="mis-row qg-row" data-act="qnow-go" data-id="${id}" data-g="${b.g}"${b.left?'':' data-all="1"'}><span class="t">${QG_N[b.g]}</span><span class="d">${plural(b.n,'question')}${b.left?' · '+b.left+' à faire':' · fait ✓'}</span></button>`).join('')}</div>`
+       :'<p class="small muted" style="margin:0">Dans l\'appli, tout de suite, rien à préparer.</p>'}`
      :`<p class="small ok-txt" style="margin:0"><strong>Tes ${nq} QCM sont faits ✓</strong> L'appli te les ramène au bon moment.</p>
       <button class="btn btn-ghost" data-act="qnow-go" data-id="${id}" data-all="1">Les refaire quand même</button>`):''}
     ${(statusOf(id)>=2 && !nqLeft)?`<button class="btn btn-primary" data-act="gen-for" data-id="${id}">D'autres QCM avec Claude</button>`:''}
@@ -10751,10 +10770,29 @@ async function qcmFix(){ // tes anciennes questions-réponses hors sémio devien
   if(n){ updateDueDot(); rerender(); toast(n>1?n+' de tes questions-réponses sont devenues des QCM':'Une de tes questions-réponses est devenue un QCM', 4500); }
   return n;
 }
-const promoQcms = id => { const r=READY_DATA[id]; return r&&Array.isArray(r.cards)?r.cards.filter(x=>Array.isArray(x)&&x[0]==='m'&&x[1]&&Array.isArray(x[2])&&Array.isArray(x[3]))
-  .map(x=>({type:'qcm', front:String(x[1]), choices:x[2].map(String), answer:x[3].slice(), back:String(x[4]||'')})):[]; }; // hors sémio : le cours de la promo en QCM
+const QG_K = {c:'cards', e:'exam', a:'ann'}; // les trois groupes de QCM d'une leçon
+const QG_N = {c:'QCM du cours', e:'Qui peuvent tomber', a:'Annales'};
+const QG_D = {c:'Le cours et le livre de la matière', e:'Dans le style des épreuves, objectif par objectif', a:'Les vraies épreuves des années passées'};
+const promoQcmsG = (id, g) => { const r=READY_DATA[id], k=QG_K[g]||'cards', a=r&&Array.isArray(r[k])?r[k]:[];
+  return a.filter(x=>Array.isArray(x)&&x[0]==='m'&&x[1]&&Array.isArray(x[2])&&Array.isArray(x[3]))
+    .map(x=>({type:'qcm', g, front:String(x[1]), choices:x[2].map(String), answer:x[3].slice(), back:String(x[4]||'')})); };
+const promoQcms = id => [...promoQcmsG(id,'c'), ...promoQcmsG(id,'e'), ...promoQcmsG(id,'a')]; // hors sémio : le cours de la promo en QCM
 const promoQrocs = id => { const r=READY_DATA[id]; return r&&Array.isArray(r.cards)?r.cards.filter(x=>Array.isArray(x)&&x[0]==='q'&&x[1]&&x[2]).map(x=>({front:String(x[1]), back:String(x[2])})):[]; };
 const preKey = t => fold(plain(t)).replace(/[^a-z0-9]/g,'');
+const qKey = q => preKey(String(q.front||'')) + '#' + preKey((q.choices||[]).join('|')); // deux QCM ne se confondent que si l'énoncé et les propositions se ressemblent
+function qBucket(id, g){ // ce que contient un groupe, et ce qu'il te reste à y faire
+  const own=lessonQcms(id).filter(c=>(c.g||'c')===g), seen=new Set(own.map(qKey));
+  const neuf=promoQcmsG(id, g).filter(q=>!seen.has(qKey(q)));
+  return {n:own.length+neuf.length, left:neuf.length+own.filter(qLeft).length};
+}
+function qByObj(id, ids){ // les questions arrivent objectif par objectif
+  const L=chapObjs(id).list; if(L.length<2) return ids;
+  const W=L.map(preWd), r=new Map();
+  for(const x of ids){ const c=S.cards[x]; if(!c) continue;
+    const w=preWd(String(c.front||'')+' '+String(c.back||'')+' '+(c.choices||[]).join(' '));
+    let bi=L.length, bs=.18; W.forEach((ow,i)=>{ const sc=preHit(ow, w); if(sc>bs){ bs=sc; bi=i; } }); r.set(x, bi); }
+  return ids.slice().sort((a,b)=>(r.has(a)?r.get(a):L.length)-(r.has(b)?r.get(b):L.length));
+}
 const preCan = id => !!(CH[id] && chapObjs(id).list.length && (READY[id] || lessonQrocs(id).length)); // de quoi poser une question par objectif
 async function preLoad(id){ if(READY[id] && !READY_DATA[id]){ try{ await readyLoad(id); }catch{} } }
 async function preQuestions(id){ // une question par objectif : la tienne si tu en as une, sinon celle du cours de la promo qui lui va
@@ -11077,7 +11115,7 @@ function meOffHTML(){
    <p class="small muted" style="margin:0">Tes cartes, tes notes et ta progression sont déjà sur ton téléphone : elles marchent sans connexion.</p>
    ${stLineHTML()}</div>`;
 }
-const WARM_V='16'; // à monter seulement quand les paquets de QCM du cours changent
+const WARM_V='17'; // à monter seulement quand les paquets de QCM du cours changent
 // Les QCM de tes matières arrivent tout seuls, une fois, dès qu'il y a du réseau : sinon une leçon
 // ouverte hors connexion n'en montre aucun. Environ 300 Ko pour un semestre, et c'est gardé ensuite.
 async function offWarm(){

@@ -213,10 +213,39 @@ Bibliothèques incluses dans `lib/` : pdf.js 4.10.38 (Apache-2.0) et Tesseract.j
   QCM à 5 propositions (`["m", énoncé, [props], [bonnes], explication]`). L'examen d'abord et
   « QCM de l'appli » servent ces QCM ; les QROC restent à la sémiologie seule.
   Code : `promoQcms`, `preQuestions`, `qnow-go`. Converties : toutes les matières hors sémiologie,
-  soit 990 QCM (biochimie 90, botanique 85, mycologie 88, pharmacologie 112, immunologie 105,
-  hématologie 190, parasitologie 320) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
+  soit 2573 QCM (parasitologie 957, mycologie 503, hématologie 328, pharmacologie 198, immunologie 163,
+  botanique 142, biochimie 118) ; il ne reste plus une seule question-réponse hors sémio. Chaque QCM garde
   la question d'origine en 6e élément : `qcmFix` s'en sert pour convertir toute seule les anciennes
   cartes question-réponse déjà créées, sans rien refaire et sans toucher à la progression.
+- **Trois groupes de QCM par leçon, et un bouton qui prend tout** : sous « 2. Les QCM de la leçon »,
+  un premier bouton **« Tous ensemble »** lance la totalité, puis trois lignes séparent
+  **« QCM du cours »** (le cours et le livre de la matière), **« Qui peuvent tomber »**
+  (dans le style des épreuves, objectif par objectif) et **« Annales »** (les vraies épreuves
+  des années passées). Chaque ligne annonce son nombre de questions et ce qu'il reste à y faire.
+  Les questions arrivent dans l'ordre des objectifs du cours, pas au hasard.
+  Dans le fichier d'une leçon, les trois groupes sont les clés `cards`, `exam` et `ann`.
+  Code : `QG_K`, `QG_N`, `QG_D`, `promoQcmsG`, `qBucket`, `qByObj`.
+- **Deux QCM qui commencent pareil ne se confondent plus** : la clé de dédoublonnage ne regardait
+  que l'énoncé, si bien que deux vraies questions de TD posées sous le même intitulé
+  (« Cocher les propositions justes. ») n'en faisaient qu'une. Elle tient compte maintenant de
+  l'énoncé **et** des propositions (`qKey`) : cinq questions de la fac qui disparaissaient sont revenues.
+- **« Nous ne faisons pas cette leçon »** : en bas de l'écran d'une leçon du programme, un bouton la
+  masque ; elle sort des listes, du programme du jour et des comptes. On la retrouve en bas de sa
+  sous-matière, dans « Leçons masquées », et un appui la remet. Rien n'est effacé : ni ses cartes,
+  ni sa progression. Une leçon ajoutée soi-même se supprime toujours pour de bon, par le bouton rouge.
+  Code : `hiddenChaps`, `ch-hide`, `ch-unhide`, `chTitleOf`.
+- **Neuf leçons qui n'avaient aucune question en ont maintenant** : groupes sanguins érythrocytaires (35),
+  hémolyse physiologique (19), thrombopoïèse et plaquettes (24), lymphopoïèse et lymphocyte (23),
+  explorations des organes hématopoïétiques (13), explorations de l'hémostase (24), les cytokines (23),
+  immunité anti-infectieuse (35) et marqueurs cardiaques (28). Les QCM sont écrits d'après le cours
+  du professeur déposé sur le Drive de la promo, objectif par objectif, et chaque paquet nomme sa source.
+- **Pharmacologie, trois leçons de plus** : mécanismes d'action des médicaments (32), interactions
+  médicamenteuses (35), sensibilité de l'organisme aux médicaments (19), d'après les cours du Drive.
+- **Ce que contient le Drive, leçon par leçon** : les deux dossiers « QCM » du semestre 5
+  (hémato-immuno-biochimie et sémiologie) sont vides ; les seuls documents de questions du semestre
+  sont le TD de sémiologie endocrinologique, le TD d'examen locomoteur et la correction du TD de
+  botanique, tous déjà recopiés dans l'appli. Les sept fichiers « TP parasitologie » sont des atlas
+  de photographies, sans question. Les vraies annales du Drive portent toutes sur le semestre 6.
 - **Les QCM que tu demandes à Claude s'ajoutent aux autres** : la consigne lui donne maintenant la
   liste des questions que la leçon a déjà — celles du TD, celles du cours de la promo et les tiennes —
   et lui demande d'en poser d'autres. Tu ne refais plus deux fois les mêmes.
